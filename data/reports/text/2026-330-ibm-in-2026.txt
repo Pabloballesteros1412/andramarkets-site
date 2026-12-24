@@ -1,0 +1,878 @@
+Andra Markets · Global Markets Research
+US Equities · Software and IT Services
+
+Thematic Research
+Report No. 2026-330 · Thursday, 24 December 2026
+
+Equity Research · IBM in 2026, from the Q3 10-Q to the closes of 23 December
+
+IBM in 2026: A Mainframe
+Hole, a Confluent Bet and a
+Quantum Bid
+IBM’s revenue will grow about 4% to 5% in 2026 and its earnings about 10%, yet its
+shares had their worst day since at least 1962. This report reads software, consulting, the
+z17 cycle, the AI book of business, quantum, cash and the dividend, and the shares against
+software and IT services.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. IBM closed on 23 December at $280.08, 5.4% lower in 2026, or 3.2% lower
+
+14 Jul
+−25.2%
+
+with its $6.75 of dividends, against a fall of 2.0% in the software ETF and 16.6% in Accenture. The
+year was decided on eight days. Anthropic’s COBOL post took 13.1% on 23 February; a preliminary
+second quarter, with the mainframe and its software short of plan, took 25.2% on 14 July; a quantum
+foundry, a $10 billion quantum plan and a post-quantum encryption call from the NSA added it back.
+The business moved less: nine-month revenue rose 4.9% and operating earnings per share 10.5%, and
+the full-year guide was cut in July to 4% to 5% at constant currency while free cash flow is guided
+above $15.7 billion. The z17 cycle is ending on schedule; the shares were priced as if it would not. At
+22.8 times trailing operating earnings, IBM already pays for its quantum option; we would hold.
+IBM, 2026 to date
+
+Revenue, first nine months
+
+IBM Z revenue, Q3 2026
+
+−5.4%
+
++4.9%
+
+−20%
+
+$280.08 on 23 Dec; IGV
+−2.0%
+
+$50.18bn; FY guide 4-5%
+cc
+
+after +67% in Q4 2025
+
+SOFTWARE ETF IGV (R1) 98.0
+
+> $15.7bn
+2025: $14.7bn; yield ≈
+5.9%
+
+ACCENTURE (R1) 83.5
+
+S&P 500 (R1) 107.8
+107.8
+
+100.0
+98.0
+94.5
+83.5
+
+22 Jul low
+$205.77
+
+80.0
+
+60.0
+
+IBM minus S&P 500 (pts)
+
+0
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, IBM, IGV, ACN and the S&P 500, 31 December 2025 to 23 December 2026. Lower panel: IBM
+minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+22.8x trailing
+operating EPS
+
+Free cash flow guide,
+2026
+
+Exhibit 1. IBM against the software ETF (IGV), Accenture and the S&P 500 in 2026 (31 December 2025 = 100),
+with the gap to the S&P 500 in points
+IBM (R1) 94.5
+
+IBM −5.4%
+in 2026
+
+IBM IN 2026
+
+1 OF 6
+
+2 Jun high
+$329.23
+
+1.0 A Year Decided on Eight Days
+worst day
+since 1962
+
+Events, not earnings
+
+IBM is not a volatile stock, but 2026 made it one. On 23 February it fell 13.1%, its worst day since
+2000 according to Reuters, after Anthropic wrote that Claude Code could do most of the analysis in a
+COBOL modernisation, the work that keeps banks on IBM mainframes. After the first-quarter report it
+fell 8.3% on a beat because the guide was held, not raised. In late May it rose 46% in nine sessions on
+a quantum foundry backed by the Commerce Department and a $10 billion quantum plan, and reached
+its high of $329.23 on 2 June. Then on 14 July IBM published a preliminary second quarter and the
+shares lost 25.2% in a day, more than on 19 October 1987 and the largest fall in Yahoo’s daily data,
+which go back to 1962. From the July low of $205.77 they have recovered 36.1%, 24.8% of it since 20
+November, as the third quarter came in ahead and quantum headlines returned. Table A lists the eight
+days; together they explain more of the year than the four reports.
+
++24.8% since
+20 Nov
+
+Exhibit A. The eight largest daily moves in IBM shares in 2026
+
+Date
+
+Move
+
+Close What happened
+
+23 Feb
+
+−13.1%
+
+$223.35 Anthropic post on COBOL modernisation
+
+23 Apr
+
+−8.3%
+
+$231.08 Q1 beat, full-year guide held
+
+21 May
+
++12.4%
+
+$252.97 Anderon quantum foundry letter of intent
+
+29 May
+
++12.7%
+
+$297.80 > $10bn quantum plan, investor meetings
+
+1 Jun
+
++7.6%
+
+$320.42 follow-through; high on 2 June
+
+14 Jul
+
+−25.2%
+
+$217.07 preliminary Q2: Z and software short
+
+3 Dec
+
++8.7%
+
+$274.67 NSA post-quantum encryption advisory
+
+8 Dec
+
++6.8%
+
+$286.19 IBM post-quantum security events
+
+Sources: Yahoo Finance daily closes; IBM 8-Ks of 22 April, 28 May and 14 July 2026 via SEC EDGAR; Reuters, The Motley Fool,
+Barchart and Trefis for the causes of the moves without a filing (secondary).
+
+2.0 Results: A Good Year With a Bad Quarter
+Q2: +1.1%
+Q3: +4.7%
+
+Four reports, one cut
+
+The reported numbers are steadier than the share price. Revenue for the first nine months rose 4.9% to
+$50.18 billion and operating earnings per share 10.5% to $7.79; the GAAP figure rose 11% to $5.86,
+helped by a tax rate of 12.3% against 19.3%. The shape was uneven. The first quarter grew 9.5% with
+currency help; the second grew 1.1%, as IBM Z revenue fell 42% against the z17 launch quarter of
+2025 and transaction-processing software fell 8% when, in IBM’s words, ‘numerous large deals failed
+to close’; the third grew 4.7% as some of those deals came back. In July IBM cut the constant-currency
+revenue guide from ‘more than 5%’ to 4% to 5%; in October it kept it and lifted the free cash flow
+guide. The guide implies fourth-quarter growth of only 1.9% to 5.3%, against the 12.2% of a year ago,
+when the z17 was at its peak.
+
+op. EPS
+9M +10.5%
+
+Exhibit 2. IBM revenue growth by segment and in total, by quarter, year on year as reported (%)
+Software
+
+Consulting
+
+Infrastructure
+
+Total
+
+z17 launch
+Q2 2025
+
+20%
+15%
+10%
+
+8%
+
+5%
+
+5%
+4%
+
+0%
+
+0%
+
+−5%
+
+Q2 2026: the July shortfall
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: IBM quarterly results releases (8-K exhibits 99.1), April 2025 to 21 October 2026, via SEC EDGAR; growth computed from
+segment revenue in dollars. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IBM IN 2026
+
+2 OF 6
+
+Exhibit B. The third quarter against a year earlier ($ million)
+
+Item
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+17,103
+
+16,331
+
++4.7%
+
+Software (segment profit margin)
+
+7,804 (35.0%)
+
+7,209 (32.9%)
+
++8.3%
+
+Consulting (segment profit margin)
+
+5,335 (12.2%)
+
+5,324 (12.9%)
+
++0.2%
+
+Infrastructure (segment profit margin)
+
+3,707 (19.3%)
+
+3,559 (18.1%)
+
++4.2%
+
+Operating (non-GAAP) gross margin
+
+58.5%
+
+58.7%
+
+−0.2 pts
+
+Operating (non-GAAP) diluted EPS ($)
+
+2.95
+
+2.65
+
++11%
+
+Free cash flow ($ billion)
+
+3.0
+
+2.3
+
++$0.7bn
+
+2,378
+
+2,082
+
++14.2%
+
+Total revenue
+
+R&D expense
+
+Source: IBM third-quarter results release (8-K exhibit 99.1, 21 October 2026) and Form 10-Q for the quarter (segment profit). Free cash
+flow rounded as released. Andra Markets arithmetic.
+
+3.0 Software: Red Hat, HashiCorp, Confluent
+Confluent
+$11.6bn
+
+Bought growth, mostly
+
+Software is now 45% of IBM’s revenue and most of its segment profit, and in 2026 it was bought as
+much as built. Confluent, the Kafka data-streaming company, joined on 17 March for a purchase price
+of $11.6 billion, about ten times its 2025 revenue of $1.17 billion; it is why the Data line grew 19% in
+every quarter. HashiCorp, bought in February 2025, now sits in Automation, which slowed from 18%
+growth in the fourth quarter of 2025 to a 3% fall in the third quarter of 2026 against a strong
+comparison. Red Hat grew 11% to 13% each quarter, with OpenShift annual recurring revenue near
+$2.4 billion, and software ARR reached $24.9 billion, about $2 billion more than a year earlier, which
+IBM attributes to Confluent and organic growth together. Without Confluent, software growth would
+have been in low single digits for the year, by our rough estimate; IBM does not split it out. In July
+IBM added Lightwell, a $5 billion open-source security service launched with Red Hat after the
+introduction of Mythos, which had made 7,500 patches available within two weeks.
+
+ARR $24.9bn
+≈ +$2bn
+
+Exhibit C. Software revenue growth by line, as reported (%)
+
+Line
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026 Driver
+
+Hybrid Cloud (Red Hat)
+
++10%
+
++13%
+
++11%
+
++11% OpenShift ≈ $2.4bn ARR
+
+Automation
+
++18%
+
++10%
+
++4%
+
+−3% HashiCorp; tough comparison
+
+Data
+
++22%
+
++19%
+
++19%
+
++19% Confluent from 17 March
+
+Transaction Processing
+
++8%
+
++6%
+
+−8%
+
++9% mainframe software; Q2 slips
+
+Software segment
+
++14%
+
++11%
+
++5%
+
++8% ARR $24.9bn at Q3
+
+Sources: IBM results releases (8-K exhibits 99.1) of 28 January, 22 April, 22 July and 21 October 2026; ARR and OpenShift from the Q3
+2026 10-Q (MD&A). Q2 2026 Red Hat growth as reported, no constant-currency figure given.
+
+4.0 Infrastructure: The z17 Cycle
+Z: +67%
+then −42%
+
+Ending on schedule
+
+Mainframes are sold in cycles: a new machine ships, revenue jumps for four quarters and falls for the
+next four. The z17 shipped in June 2025, and IBM Z revenue rose 70%, 61% and 67% in the next three
+quarters and 51% in the first quarter of 2026. IBM had expected infrastructure to start declining in the
+second quarter; the problem was the size. Z fell 42% in the second quarter, because, IBM said, clients
+moved capital spending in late June to servers, storage and memory before price rises, and fell 20% in
+the third. The rest of the hardware went the other way: Distributed Infrastructure, Power servers and
+storage, rose 37% and 31% with a backlog of about $500 million, so total infrastructure revenue grew
+4% in the third quarter. IBM says the z17 programme is still running at about 130% of the z16’s, with
+more than $1 billion of extra revenue over six quarters, and clients holding 85% of installed capacity
+have kept or added to it. The cycle did what cycles do; the second quarter showed only that the trough
+came early and deep.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IBM IN 2026
+
+3 OF 6
+
+Power, storage
++31% to +37%
+
+Exhibit 3. IBM Z revenue growth by quarter, year on year as reported (%)
+80%
+
++70%
+
++67%
+
++61%
+
+60%
+
++51%
+
+40%
+
+z16 cycle
+ending
+
+20%
+0%
+−20%
+
+−15%
+
+−20%
+
+−40%
+
+−42%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: IBM quarterly results releases (8-K exhibits 99.1), April 2025 to 21 October 2026, via SEC EDGAR. The z17 became generally
+available in June 2025.
+
+5.0 Consulting and the AI Book of Business
+GenAI book
+> $12.5bn
+
+A number that went quiet
+
+In January IBM said its generative AI book of business, which counts software sold since 2023 and
+consulting signings for AI work, stood at more than $12.5 billion, about four-fifths of it consulting.
+None of this year’s four releases updates the figure, though IBM still defines it. Instead, the October
+presentation said AI work was embedded in engagements representing about 35% of consulting
+backlog, according to reports of the charts. Accenture stopped publishing its AI bookings a year ago
+(Andra Markets 2026-282), and IBM has moved the same way. Consulting itself is flat: revenue grew
+0.2% in the second and third quarters, third-quarter signings fell 3.7% to $5.03 billion, backlog was
+$30.2 billion and the segment margin slipped to 12.2%. AI is changing what the consultants sell, not
+yet how much.
+
+backlog
+$30.2bn
+
+Exhibit 4. Change in 2026 to 23 December, IBM, software and IT services shares and indices (%)
+
++186.6%
+
+Dell
++108.0%
+
+HP Enterprise
++10.4%
+
+Nasdaq 100
+
++7.8%
+
+S&P 500
+Software ETF (IGV)
+
+−2.0%
+
+Microsoft
+
+−4.8%
+−5.4%
+
+IBM
+
+−16.6%
+
+Accenture
+Cognizant
+
+hardware
+won, services
+lost
+
+−28.0%
+
+IonQ
+
+−30.4%
+
+Infosys (ADR)
+
+−32.8%
+
+Kyndryl
+
+−36.8%
+
+Oracle
+
+−39.6%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
++200.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026. Infosys is the New York ADR. Andra Markets arithmetic.
+
+6.0 Quantum: From Roadmap to Bid
+Anderon:
+$1bn + $1bn
+
+A $10 billion option
+
+Quantum computing earns IBM almost nothing today and moved its share price more than any
+business line. In May IBM signed a letter of intent with the Commerce Department for Anderon, a
+quantum wafer foundry in Albany, and finalised it on 14 September: up to $1 billion of CHIPS money,
+$650 million at closing and $350 million on milestones, matched by $1 billion of IBM cash, with the
+government taking a minority stake. On 28 May it told investors it would spend more than $10 billion
+on quantum over five years, and that it had deployed more than 90 systems. On 11 November it said
+2026 brought verifiable quantum advantage on its Nighthawk processor, as Andra Markets 2026-259
+reported, and it still targets Starling, a fault-tolerant machine, for 2029. In December the NSA’s call to
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IBM IN 2026
+
+4 OF 6
+
+Starling
+2029
+
+move to post-quantum encryption by 2027 sent the shares up 8.7% in a day. Investors are paying for
+quantum through IBM rather than through the pure plays, which are 30% to 66% lower this year.
+Exhibit D. IBM’s quantum year
+
+Date
+
+Event
+
+Detail
+
+21 May
+
+Anderon letter of intent
+
+quantum wafer foundry, Albany NY
+
+28 May
+
+Investor meetings (8-K)
+
+> $10bn over five years; > 90 systems
+
+14 Sep
+
+Anderon award finalised
+
+$650m at close, $350m on milestones
+
+Oct
+
+DARPA QBI Stage C
+
+IBM among the final-stage companies
+
+11 Nov
+
+‘Year of advantage’
+
+Nighthawk r2, 120 qubits
+
+2-3 Dec
+
+NSA post-quantum advisory
+
+shares +8.7% on 3 December
+
+2029
+
+Starling target
+
+first large-scale fault-tolerant machine
+
+Sources: IBM 8-K of 28 May and Form 10-Q for Q3 2026 (Anderon terms) via SEC EDGAR; IBM Quantum (11 November); Andra
+Markets 2026-259 (DARPA); Trefis and Crypto Briefing for the NSA advisory (secondary).
+
+7.0 Cash, Debt and the Dividend
+dividend
+$6.76 a year
+
+The 31st rise, paid from cash
+
+Cash is the steadiest part of IBM. Free cash flow was $14.7 billion in 2025 and is guided to rise by
+more than $1 billion this year; it was $7.8 billion in the first nine months, which leaves more than $7.9
+billion for the fourth quarter, the seasonal peak. The dividend rose in April for the 31st year to $1.69 a
+quarter and costs about $6.4 billion a year, roughly 40% of guided free cash flow. The rest went on
+deals: $11.4 billion of acquisitions in nine months, Confluent above all, paid from cash and $9.4 billion
+of new debt in nine months, and ¥108.8 billion of notes followed in November. Debt outside the
+financing arm rose to $51.2 billion and cash fell to $11.1 billion, so net debt is about $40 billion, some
+2.6 times free cash flow. IBM buys back stock only to cover tax on employee awards, so the share
+count rises about 1% a year, to 945 million.
+
+8.0 The Share Price and Our Reading
+
+A premium for quantum
+
+Exhibit E. IBM valuation at 23 December 2026
+
+Measure
+
+Value
+
+Note
+
+Close, 23 Dec
+
+$280.08
+
+−5.4% in 2026; +27.4% in two years
+
+Market value / enterprise value
+
+≈ $264.7bn / ≈ $304.8bn
+
+945.1m shares; net debt ex-financing ≈ $40.1bn
+
+Price / trailing operating EPS
+
+22.8x
+
+$12.31, Q4 2025 to Q3 2026
+
+Free cash flow yield, 2026 guide
+
+≈ 5.9%
+
+> $15.7bn
+
+Dividend yield
+
+2.4%
+
+$1.69 a quarter
+
+Accenture, for comparison
+
+15.6x
+
+FY27 guided EPS, Andra Markets 2026-282
+
+Sources: Yahoo Finance close; IBM 8-K exhibits 99.1 and Q3 2026 10-Q via SEC EDGAR (share count from the XBRL cover data).
+Operating EPS: $4.52, $1.91, $2.93 and $2.95. Andra Markets arithmetic.
+
+hold;
+buy < $246
+
+Against software, IBM did well this year; against its own earnings, it did not. Operating earnings per
+share rose about 10% while the price fell 5%, so the multiple came down to 22.8 times trailing
+earnings, still well above Accenture’s 15.6 times and far above the single-digit multiples of Adobe and
+Salesforce (Andra Markets 2026-315 and 2026-238). The premium buys a mix of recurring software, a
+mainframe franchise that Anthropic’s post questioned and the z17 numbers did not, growing free cash
+flow, and a quantum option the market now values day by day. We would hold IBM, and buy below
+about $246, twenty times trailing earnings, the level it visited twice this year. The test is the fourthquarter report in late January and the 2027 guide that comes with it, the first full year without z17
+growth and with Confluent in every quarter. Since 20 November the shares have risen 24.8%, against
+13.0% for the software ETF, 6.8% for the S&P 500 and 1.2% for Accenture, the services peer that
+faces the same question about AI as IBM’s consulting arm.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IBM IN 2026
+
+5 OF 6
+
+net debt
+≈ $40bn
+
+Exhibit 5. What IBM would be worth at different multiples of its trailing operating earnings ($ a share)
+
+350
+
+each turn of the multiple is worth $12
+
+300
+
+26.7x ≈ the
+2 Jun high
+
+332
+308
+280
+
+246
+
+250
+209
+
+200
+150
+100
+50
+0
+
+17x (22 Jul low)
+
+20x
+
+25x
+
+22.8x (23 Dec)
+
+27x
+
+Sources: IBM operating (non-GAAP) EPS for the four quarters to September 2026, $12.31 (8-K exhibits 99.1); Yahoo Finance close of 23
+December 2026 ($280.08). Andra Markets arithmetic, not a price target.
+
+Exhibit F. The calendar for IBM shares
+
+Date
+
+Event
+
+Why it matters
+
+Late Jan 2027
+
+Q4 2026 results, 2027 guide
+
+first year without z17 growth
+
+27 Jan 2027
+
+Federal Reserve decision
+
+rates behind a 22.8x multiple
+
+Feb 2027
+
+Form 10-K for 2026
+
+Confluent contribution, AI disclosure
+
+Apr 2027
+
+Q1 results, dividend
+
+a 32nd consecutive increase
+
+2027
+
+Nighthawk r3, linked chips
+
+next step to Starling
+
+2029
+
+Starling
+
+fault-tolerant machine promised
+
+Sources: IBM releases and 8-Ks via SEC EDGAR; IBM Quantum; Andra Markets 2026-259. Results dates are expected from IBM’s usual
+timetable (Q4 2025 was reported on 28 January 2026), not yet announced.
+
+reading: a z17 hangover, a bought software year and a quantum bid.
+earnings up 10%, shares down 5%. hold at 22.8x; buy nearer twenty
+times
+Methodology and Source Notes
+Method. This report is based on IBM’s quarterly results releases (8-K exhibits 99.1) of 28 January, 22 April, 22 July and 21 October
+2026 and of April, July and October 2025 for the prior-year segment and IBM Z figures, the letter of 14 July 2026 with its preliminary
+second-quarter results, the 8-K of 28 May 2026 on quantum investment, the Form 10-K for 2025 and the Forms 10-Q for the second
+and third quarters of 2026 via SEC EDGAR (segment profit, ARR, OpenShift, signings and backlog, the Confluent purchase price,
+debt, Anderon terms), and the XBRL cover data for the share count. The fourth-quarter growth implied by the guide assumes neutral
+currency, as IBM said in October. Our estimate that software growth would have been low single digits without Confluent is a rough
+one, from Confluent’s 2025 revenue; IBM does not split it out. The z17 programme comparison, the $1 billion of extra revenue,
+OpenShift growth, the 35% AI share of consulting backlog and Lightwell’s pipeline come from reports of the calls and charts
+(Constellation Research, Futurum), and the causes of share moves without a filing from Reuters, Bloomberg, The Motley Fool,
+Barchart and Trefis; these are secondary. Free cash flow for 2023 is as implied by IBM’s 2024 release. Returns are price returns unless
+stated. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. IBM (8-K, 10-Q, 10-K via SEC EDGAR); IBM Quantum; Yahoo Finance; Constellation Research; Futurum;
+Reuters; Bloomberg; Trefis; The Motley Fool; Andra Markets 2026-185, 2026-238, 2026-259, 2026-282 and 2026-315.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+IBM IN 2026
+
+6 OF 6

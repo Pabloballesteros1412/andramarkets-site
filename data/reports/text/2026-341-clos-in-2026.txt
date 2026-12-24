@@ -1,0 +1,795 @@
+Andra Markets · Global Markets Research
+Credit · Collateralised Loan Obligations
+
+Thematic Research
+Report No. 2026-341 · Thursday, 24 December 2026
+
+Analysis · The Credit Desk
+
+CLOs in 2026: Safe at the Top,
+Squeezed at the Bottom
+Collateralised loan obligations buy most of America’s leveraged loans and fund them with
+bonds from AAA down to BB and a thin slice of equity. In 2026 the bonds did their job:
+AAA funds returned almost 5% and ETFs kept buying. The equity did not. This report reads
+issuance and the record year of refinancings, spreads and returns by tranche, the ETFs,
+loan defaults and liability-management deals, the managers, and 2027.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Janus Henderson AAA CLO fund (JAAA) has returned 4.6% this year with
+
+refis: record
+$115bn
+
+distributions, more than Treasury bills and far more than high-yield bonds’ 0.4%, while Oxford Lane,
+the largest listed holder of CLO equity, has lost 51.3% and Eagle Point Credit 44.7%. The structure
+worked as designed: losses and thinner margins fell on the equity, and the bonds above it were paid.
+Managers used the year to cut their own funding costs, with about $267 billion of resets and
+refinancings in the US by early December, a record $115 billion of them refinancings, while new
+issuance fell to about $164 billion from 2025’s record $209 billion. Defaults are low by payment and
+high once distressed exchanges are counted, 1.05% against 2.96% of loan issuers in November. The
+squeeze on equity is a margin problem more than a default problem. We would own AAA and AA,
+avoid BB until spreads pay more, and treat listed CLO equity at a 31-49% discount as a trade, not an
+income.
+AAA CLO fund (JAAA),
+2026
+
+Listed CLO equity
+(OXLC)
+
+US resets and
+
+Loan defaults incl. LMEs
+
+refinancings
+
++4.6%
+
+−51.3%
+
+$267bn
+
+2.96%
+
+total return; BBB-B fund
++3.8%; HYG +0.4%
+
+total return; ECC −44.7%;
+NAV −36% at ECC
+
+to early Dec; new issue
+~$164bn vs $209bn
+
+BBB-B CLO (R1) 104
+
+LOANS (R1) 104
+
+OXLC (R1) 49
+
+ECC (R1) 55
+105
+104
+
+100
+90
+80
+70
+
+the equity:
+halved
+
+60
+55
+
+50
+49
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance adjusted closes (distributions reinvested), 31 December 2025 to 23 December 2026. JAAA: Janus Henderson AAA
+CLO ETF; JBBB: Janus Henderson B-BBB CLO ETF; BKLN: Invesco Senior Loan ETF; HYG: iShares iBoxx $ High Yield; OXLC:
+Oxford Lane Capital; ECC: Eagle Point Credit. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+loans: 1.05%
+or 2.96%
+
+by issuer, Nov; payment
+only 1.05%
+
+Exhibit 1. Total return in 2026 across the CLO stack: AAA (JAAA) and BBB-B (JBBB) CLO funds, leveraged
+loans (BKLN), high-yield bonds (HYG) and listed CLO equity (OXLC, ECC) (31 December 2025 = 100)
+AAA CLO (R1) 105
+
+JAAA +4.6%;
+OXLC −51.3%
+
+CLOS IN 2026
+
+1 OF 6
+
+the bonds:
++4% to +5%
+
+1.0 The Year in the Stack
+SOFR 3.87%
+→ 4.19%
+
+Paid at the top, cut at the bottom
+
+A CLO is a pool of about 200 leveraged loans funded by bonds rated AAA to BB, about nine-tenths of
+the capital, and by equity, which takes what is left. Everything floats over SOFR, which rose from
+3.87% to 4.19% with the Fed’s hikes in September and December, so the bonds’ coupons rose with it.
+So the AAA and BBB-B funds returned 4-5%, about a point more than bills, with little change in price:
+JAAA’s price is 0.3% lower than a year ago, and its monthly payout has risen from $0.18 in January to
+$0.22. The equity was the shock absorber. Eagle Point Credit’s own estimate of its net asset value per
+share fell from $5.70 at the end of 2025 to $3.62 at the end of November, 36%, and Oxford Lane’s
+from $15.51 at the end of 2025 to $9.95 at the end of September. Both cut their monthly distributions
+in April, Eagle Point from $0.14 to $0.06 and Oxford Lane from $0.40 to $0.20. A CLO’s bonds are
+paid from the same loans whose margin the equity lives on, and 2026 showed which of the two gives
+way first.
+
+ECC NAV
+$5.70 → $3.62
+
+Exhibit 2. Total return in 2026 to 23 December, CLO funds by tranche, loans, bonds and listed CLO equity (%,
+distributions reinvested)
+AAA CLO (CLOA)
+
++4.8%
+
+AAA CLO (JAAA)
+
++4.6%
+
+Loans (BKLN)
+
++4.0%
+
+BBB-B CLO (JBBB)
+
++3.8%
++3.7%
+
+T-bills (SGOV)
+
++0.4%
+
+High yield (HYG)
+−1.9%
+
+IG bonds (LQD)
+−21.3%
+
+CLO debt+equity (EIC)
+−44.7%
+
+CLO equity (ECC)
+−51.3%
+
+CLO equity (OXLC)
+CLO equity (OCCI)
+
+debt above bills;
+equity −21% to
+−63%
+
+−62.6%
+
+−70.0%
+
+−60.0%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance adjusted closes, 31 December 2025 and 23 December 2026. CLOA: iShares AAA CLO Active; CLOI: VanEck
+CLO; CLOB: VanEck AA-BB CLO; CLOZ: Eldridge BBB-B CLO; SGOV: iShares 0-3 Month Treasury; EIC: Eagle Point Income; OCCI:
+OFS Credit. Andra Markets arithmetic.
+
+2.0 Issuance
+new: ~$164bn
+vs $209bn
+
+Fewer new deals, a record in refinancing
+
+New CLOs need new loans, and 2026 had few: leveraged buyouts stayed scarce and the loan market
+shut in February, when software borrowers were sold on fears that AI coding tools would erode their
+revenue (Andra Markets 2026-223). PitchBook puts US new issuance at about $164 billion by 3
+December, on course for about $170 billion against 2025’s record $209 billion; Octus counts $123
+billion of broadly syndicated CLOs, $35 billion behind the same point of 2025, and $36 billion of
+private credit CLOs. The activity went into existing deals. A reset extends a CLO’s life and
+reinvestment period and reprices its bonds; a refinancing only reprices them. Managers did about $267
+billion of the two by early December, a record $115 billion of it refinancings, as AAA spreads near
+SOFR plus 1.15-1.23% were well below those of deals struck in 2023 and 2024. Refinancing is the
+equity’s only defence against thinner loan margins, and as equity values fell, cheaper refinancings took
+share from resets, which need fresh capital. Europe kept pace: new issuance was €58.6 billion, level
+with 2025.
+Exhibit 3. US CLO activity in 2026 to early December, broadly syndicated (BSL) and private credit ($ billions)
+158
+
+150
+
+128
+
+123
+
+115
+
+100
+50
+
+36
+14
+
+0
+
+BSL new, 2025
+
+BSL new, 2026
+
+BSL resets
+
+BSL refinancings
+
+Private credit new Private credit resets
+
+Source: Octus, ‘Current YTD CLO issuance lags behind record 2025 levels’, 7 December 2026. BSL: broadly syndicated loan CLOs. 2025
+bar is new BSL issuance to the same point of 2025.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CLOS IN 2026
+
+2 OF 6
+
+refi record
+$115bn
+
+existing deals
+busier than new
+
+3.0 Spreads and the Equity
+assets S+3.04%;
+AAA S+1.151.23%
+
+The arbitrage that thinned
+
+Equity earns the gap between what the loans pay and what the bonds cost. That gap was cut in 2025,
+when borrowers repriced their loans lower: the median reinvesting CLO’s loans paid SOFR plus 3.04%
+at the end of March, while new AAA bonds cost SOFR plus 1.15% at their tightest in February and
+1.23% at the end of the quarter, according to XAI Octagon’s report to shareholders. The median
+quarterly payment to equity fell from 3.3% of notional to 2.8%, and Barclays puts the median
+annualised cash yield for 2026 at 10.8%, a record low. February’s sell-off ended the repricing but
+added losses: CLOs lost 0.33% of par in the first quarter on defaults and sales of CCC loans. Oxford
+Lane’s weighted cash distribution yield on its CLO equity fell to 12.4% from 16.3% a quarter earlier,
+and in November it halved its monthly payout again, to $0.10 from January. Down the stack, BBB and
+BB spreads widened by about 0.35 and 0.88 points in the half-year to March, and forecasters now start
+from new BB spreads of 505-525 basis points. The AAA buyer is paid more than a year ago for the
+same risk; the equity holder is paid less for more.
+
+cash yield
+16.3% → 12.4%
+
+Exhibit 4. Eagle Point Credit: management’s month-end estimate of net asset value per share and the share price ($),
+with the discount (%) below
+NAV per share (estimate)
+
+Oct: NAV −9%,
+price −23%
+
+Share price
+
+5.00
+4.00
+
+3.62
+
+3.00
+
+2.65
+
+0
+
+Price against NAV (%)
+
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Eagle Point Credit Forms 8-K, January to December 2026 (midpoint of management’s estimated NAV range; no estimate for
+January); Yahoo Finance month-end closes. Discount: price against NAV midpoint. Andra Markets arithmetic.
+
+Exhibit A. The CLO stack at the end of 2026
+
+Layer
+
+Typical
+Spread or yield
+share
+
+AAA
+
+~62% S+1.15-1.23% (Q1, new
+issue)
+
+AA-A
+
+~18% n/a
+
+BBB-BB
+
+~11% BB ~505-525bp (Dec)
+
+Equity
+
+~9% cash yield 10.8% (median)
+
+Loans
+(assets)
+
+100% S+3.04% (median, Mar)
+
+2026 return What moved it
++4.6% (JAAA) coupon rose with SOFR
++4.0% (CLOB, AA- steady; ETF demand
+BB)
++3.8% (JBBB) wider in Feb and Oct
+−44.7% to −51.3% margins, losses,
+discounts
++4.0% (BKLN) index 95.32 at 30 Sep
+
+Sources: XAI Octagon Floating Rate & Alternative Income Trust, Form N-CSR (SEC EDGAR); Oxford Lane Capital, Form N-CSRS (30
+September 2026); Barclays and Morgan Stanley BB levels as reported by PitchBook (16 December 2026); Yahoo Finance. Shares of the
+stack are a typical new-issue structure and are indicative.
+
+4.0 The ETFs
+45 ETFs,
+>$60bn
+
+A third of the new supply
+
+The buyer that changed the market is the exchange-traded fund. About 45 CLO ETFs now hold more
+than $60 billion after $23-25 billion of inflows this year, and Barclays estimates they took about a third
+of net new US BSL supply, PitchBook reports. Most of the money sits in AAA funds such as JAAA
+and CLOA, bought as a floating-rate alternative to money-market funds: JAAA’s December payout of
+$0.22 a share is an annual rate of about 5.2% on its price, against SOFR at 4.19%. That demand kept
+AAA spreads tight through two sell-offs and made refinancing cheap. It also adds a risk the market has
+not tested: an ETF promises daily liquidity on bonds that trade by dealer. In the February sell-off,
+secondary spreads widened beyond primary ones and trading volumes rose; TRACE volume reached
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CLOS IN 2026
+
+3 OF 6
+
+DB: $80-90bn
+by end-2027
+
+about $310 billion this year, up 40%. Outflows from the AAA funds would be the first real test of that
+promise, and a hiking Fed, which raises their payouts, makes outflows less likely, not more.
+
+5.0 Defaults and LMEs
+22 LMEs in
+12 months
+
+Low by payment, high by exchange
+
+Defaults in CLO loans depend on what is counted. LCD’s payment default rate for the Morningstar
+LSTA index was 0.54% by amount and 1.05% by issuer at the end of November, well below its tenyear average of 1.45%. Counting liability-management exercises, in which a borrower swaps or
+extends its debt with some lenders, often at the expense of others, the rate is 2.96%, and 22 index
+borrowers did one in the past year, 65% of all defaults. Fitch, which counts differently, had 4.0% for
+loans in October and expects 5.5-6.0% in 2027 (Andra Markets 2026-223). LMEs matter more to
+CLOs than bankruptcies, because the new debt often comes in at a lower rating or price, and a CLO
+must mark its CCC holdings above a limit of about 7.5% at market, eating into the cushions that
+protect its bonds. Those cushions are thinning: the median CCC bucket is 3.8%, but the median BB
+overcollateralisation cushion fell to 103.7% from 105.0%, and 17% of BB tranches are below 101%,
+Bank of America estimates. The share of loans priced below 80 cents rose to 8.54% in November, the
+fourth-highest reading in ten years. The next defaults are already visible in prices.
+
+distress ratio
+8.54%
+
+Exhibit B. US leveraged loan default measures and the CLO cushions
+
+Measure
+
+Latest
+
+Earlier Source
+
+Payment default rate, by issuer
+
+1.05% (Nov)
+
+1.44% (Mar) LCD; XAI Octagon
+
+Dual-track rate incl. LMEs, by issuer
+
+2.96% (Nov)
+
+3.48% (Mar) LCD; XAI Octagon
+
+Morningstar LSTA rate incl. out-of-court
+
+2.97% (Sep)
+
+3.30% (Mar) Oxford Lane N-CSRS
+
+Fitch, US leveraged loans
+
+4.0% (Oct)
+
+2027: 5.5-6.0% Andra Markets 2026-223
+
+Loans priced below 80 (distress ratio)
+
+8.54% (Nov)
+
+Median BB overcollateralisation
+
+8.01% (Oct) LCD
+
+103.7%
+
+105.0% BofA via PitchBook
+
+Sources: PitchBook LCD (2 December 2026); XAI Octagon Form N-CSR and Oxford Lane Form N-CSRS (SEC EDGAR); Fitch via
+Andra Markets 2026-223; Bank of America as reported by PitchBook (16 December 2026). Measures are not comparable with one
+another.
+
+Exhibit 5. Leveraged loan prices: the Invesco Senior Loan ETF (BKLN), January 2025 to December 2026 ($, price
+only)
+BKLN price
+
+27 Feb: $20.21,
+near Apr 2025
+low
+
+21.00
+20.75
+20.50
+
+20.47
+
+20.25
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 2 January 2025 to 23 December 2026, price only; a proxy for the loans CLOs hold. The Morningstar
+LSTA index itself was 95.32 at 30 September 2026 (Oxford Lane, Form N-CSRS).
+
+BKLN −2.5%
+in price
+
+Loan prices tell the same story more gently. The loan fund fell to $20.21 on 27 February, close to its
+tariff-shock low of April 2025, recovered to $20.65 by mid-September and has drifted back to $20.47,
+2.5% below the end of 2025; its 4.0% total return is all coupon. A CLO buys at these prices and is paid
+at par if the loan is repaid, so a lower average price helps new deals and hurts the market value
+cushions of old ones. For equity, price is a mark; coupon and losses are cash.
+
+6.0 The Managers
+US collateral
+$1.23tn
+
+Scale wins; listed parents did not
+
+CLO management is a scale business: the largest managers issue most often, get the tightest AAA
+spreads and can reset when others cannot. US CLOs held about $1.23 trillion of loans at the end of
+June, and the ten largest managers by collateral were Golub, Blackstone, Apollo’s Redding Ridge,
+Carlyle, Ares, CIFC, UBS, Elmwood, BlackRock and Bain Capital Credit. Golub’s place at the top
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CLOS IN 2026
+
+4 OF 6
+
+reflects the growth of private credit CLOs, which pool loans to smaller companies and are now about a
+fifth of new issuance. For the listed parents the fees were the steady part of a bad year: Carlyle’s shares
+are down 38.3%, Blackstone’s 26.3%, Apollo’s 20.1% and Ares’s 19.1%, sold with private credit
+(Andra Markets 2026-262). A portfolio overlap of 22% among the 2026 vintages, a post-crisis high on
+Bank of America’s count, means the same loans sit in most deals, so manager skill shows mainly in
+avoiding the next LME.
+
+CG −38.3%;
+BX −26.3%
+
+Exhibit C. The ten largest US CLO managers by collateral, 30 June 2026, and their listed parents
+
+Rank Manager
+
+Listed parent
+
+Share price, 2026
+
+1 Golub Capital
+
+private (GBDC is a BDC)
+
+2 Blackstone
+
+Blackstone (BX)
+
+−26.3%
+
+3 Redding Ridge (Apollo)
+
+Apollo (APO)
+
+−20.1%
+
+4 Carlyle
+
+Carlyle (CG)
+
+−38.3%
+
+5 Ares
+
+Ares (ARES)
+
+−19.1%
+
+BlackRock (BLK)
+
++5.5%
+
+6-10 CIFC, UBS, Elmwood, BlackRock, Bain Capital Credit
+
+GBDC −14.0%
+
+Sources: CLO Premium, US CLO manager rankings by collateral AUM as of 30 June 2026 (ranks only); Yahoo Finance closes, 31
+December 2025 to 23 December 2026, price only.
+
+7.0 The Outlook for 2027
+new issue
+$135-170bn
+
+Less supply, steady demand, more LMEs
+
+The forecasts published this month agree on the shape of 2027: less new supply, steady demand and
+plenty of refinancing. New issuance is seen at $135-170 billion, averaging about $152 billion, as few
+buyouts are financed; resets and refinancings at $155-305 billion, because Barclays counts $805 billion
+of deals that become callable. AAA spreads are expected near SOFR plus 1.15-1.28%, about where
+they are, and Deutsche Bank expects CLO ETF assets of $80-90 billion by the end of 2027. The
+disagreement is lower down: Morgan Stanley sees new BB spreads at 565 basis points from 525,
+Barclays 525 from 505 and Deutsche Bank 700. Bank of America expects heavy LME activity in
+building products, which accounted for 18% of this year’s CCC downgrades, and 8.5% of software
+loans are already rated CCC. If the Fed hikes twice more, as futures price (Andra Markets 2026-305),
+loan borrowers’ interest bills rise again. 2027 is a year for CLO bonds to collect their coupons and for
+the equity to hope for cheaper refinancing.
+Exhibit D. Forecasts for US CLOs in 2027
+
+Item
+
+Forecasts
+
+2026
+
+New issuance
+
+$135bn (JPMorgan) to $170bn (KBRA); avg ~$152bn
+
+~$170bn expected
+
+Resets and refinancings
+
+$155bn (BNP) to $305bn (Morgan Stanley)
+
+~$267bn to early Dec
+
+AAA spread, year-end
+
+S+115bp (Barclays) to S+128bp (Deutsche, blended)
+
+S+115-123bp (Q1)
+
+BB spread, new issue
+
+525bp (Barclays) to 700bp (Deutsche)
+
+~505-525bp
+
+CLO ETF assets
+
+$80-90bn (Deutsche Bank)
+
+>$60bn, 45 funds
+
+Source: dealer and agency forecasts as reported by PitchBook, ‘2027 US CLO Outlook: Demand intact, but supply constrained’ (16
+December 2026). Not checked against the banks’ own publications.
+
+Exhibit E. The calendar for CLOs
+
+Date
+
+Event
+
+Why it matters
+
+early Jan
+
+December default and issuance tallies
+
+full-year LMEs and new issue
+
+mid-Jan
+
+Eagle Point December NAV estimate
+
+the year-end mark for CLO equity
+
+27-28 Jan
+
+FOMC
+
+a hike lifts coupons and borrowers’ costs
+
+Jan 2027
+
+Oxford Lane payout falls to $0.10
+
+income for listed equity holders
+
+Feb-Mar 2027
+
+CLO equity funds report the fourth quarter
+
+NAVs and payouts for 2027
+
+Sources: Federal Reserve; Eagle Point Credit 8-K pattern; Oxford Lane distribution announcement as reported (5 November 2026); Bank
+of America as cited in market reports. Dates other than the FOMC are indicative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CLOS IN 2026
+
+5 OF 6
+
+BB: 525-700bp
+forecasts
+
+Exhibit F. The two largest listed CLO equity funds at the close of 23 December 2026
+
+Fund
+
+Price Latest NAV
+
+Price vs
+Monthly payout
+NAV
+
+Payout
+yield
+
+2026
+return
+
+Eagle Point Credit
+(ECC)
+
+$2.49 $3.62 (30 Nov,
+est.)
+
+−31.2% $0.14 → $0.06
+(Apr)
+
+28.9%
+
+−44.7%
+
+Oxford Lane
+(OXLC)
+
+$5.07 $9.95 (30 Sep)
+
+−49.0% $0.40 → $0.20 →
+$0.10
+
+23.7%
+
+−51.3%
+
+Sources: Eagle Point Credit Form 8-K (10 December 2026, midpoint of range); Oxford Lane Form N-CSRS (30 September 2026); Yahoo
+Finance closes and dividend records; Oxford Lane’s $0.10 from January 2027 as reported (5 November 2026). Payout yield: current
+monthly payout times twelve over price (Oxford Lane at $0.10). Total return with distributions. Andra Markets arithmetic.
+
+8.0 Our Reading
+own AAA-AA
+
+what would
+change it
+
+Own the coupon, not the residual
+
+CLOs passed a real test in 2026: two sell-offs, a hiking Fed and rising distressed exchanges, and not
+one AAA or BBB fund lost money over the year. We would keep owning the top of the stack, where
+SOFR plus 1.2% on a floating coupon pays more than bills for very little default risk, and AA and A,
+where the extra spread is still paid for little extra risk. We would avoid new BB bonds until spreads
+reach the 600s, given thinning cushions and 8.5% of loans in distress. Listed CLO equity, at discounts
+of 31% for Eagle Point and 49% for Oxford Lane to their latest NAVs (Exhibit F), prices in much of
+the damage, and its headline payout yields of 24-29% say more about the price than the cash; it is a
+trade on cheaper refinancing, not a source of income, because payouts are being cut to what the deals
+actually distribute. The risk to this view is a recession that turns LMEs into losses fast enough to reach
+the BB and BBB tranches; the 17% of BBs below 101% cover is where that would show first.
+Two things would make us more positive on the equity. A pick-up in buyouts and mergers would bring
+new loans at wider margins than the repriced ones in today’s deals, and a second year of cheap
+refinancing would cut liability costs for the 2023 and 2024 vintages, which pay the most. Two would
+make us more cautious on the bonds: outflows from the AAA ETFs, which have never faced a long run
+of redemptions, and an LME cycle that spreads from building products and software into the larger
+borrowers that every CLO owns. The overlap of 22% means one large default is felt in hundreds of
+deals at once.
+
+reading: the structure worked. own aaa and aa for the floating coupon,
+wait on bb until 600bp, and treat listed clo equity at a deep discount as
+a trade on refinancing, not an income
+Methodology and Source Notes
+Method. Returns are Yahoo Finance adjusted closes (distributions reinvested) from 31 December 2025 to 23 December 2026;
+distributions per share are Yahoo Finance dividend records. Eagle Point Credit’s NAV estimates are from its Forms 8-K; Oxford
+Lane’s NAV, loan index prices, issuance and default rate are from its Form N-CSRS for the half-year to 30 September 2026; AAA
+spreads, median loan spreads, equity distributions, par losses and the March default rates are from XAI Octagon Floating Rate &
+Alternative Income Trust’s Form N-CSR; CLO equity mid prices from Eagle Point’s third-quarter report (Form N-30B-2), all on SEC
+EDGAR. SOFR is from FRED. Not checked against a primary source: issuance and reset totals (Octus, PitchBook), LCD default and
+distress rates (PitchBook, 2 December), Barclays, Deutsche Bank, Morgan Stanley, Bank of America, JPMorgan, BNP and KBRA
+forecasts and statistics (PitchBook, 16 December), Oxford Lane’s cash yields and January distribution (press summary of its results),
+manager rankings (CLO Premium) and Fitch’s rates (Andra Markets 2026-223). Stack shares are indicative. Data as of 24 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Eagle Point Credit, Oxford Lane Capital, XAI Octagon (SEC EDGAR); FRED; Yahoo Finance; Octus; PitchBook
+LCD; CLO Premium; Andra Markets 2026-223, 2026-262 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CLOS IN 2026
+
+6 OF 6
+
+equity: a trade,
+not an income

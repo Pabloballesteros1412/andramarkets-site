@@ -1,0 +1,920 @@
+Andra Markets · Global Markets Research
+US Equities · Home Improvement
+
+Thematic Research
+Report No. 2026-328 · Thursday, 24 December 2026
+
+Analysis · Home Depot and Lowe’s in 2026, after the third-quarter results and Lowe’s investor day of 9 December;
+closes of Wednesday 23 December
+
+Fixing, Not Moving: Home
+Depot and Lowe’s in 2026
+Home Depot had its best comparable sales in four years in the quarter to October and
+Lowe’s its sixth positive quarter in a row, while Americans bought fewer existing homes
+than at any time since 2010. Repairs and bigger tickets are carrying the stores; moving
+house is not. This report reads comparable sales, big-ticket and Pro demand, the housing
+freeze, the SRS, GMS and FBM deals, margins, guidance, tariffs and what the shares now
+price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Both chains are selling more without more customers. Home Depot’s
+
+3.49m sales,
+lowest
+since 2010
+
+comparable sales rose 2.2% in its third quarter, to 1 November, on a 3.0% higher ticket and 0.5%
+fewer transactions, and Lowe’s rose 1.8% on the same pattern. Purchases above $1,000 grew 4.5% at
+Home Depot and Lowe’s had its best appliance quarter in five years. The housing market gives no
+help: existing-home sales fell to an annual 3.49 million in November, the fewest since 2010, with the
+30-year mortgage rate at 7.15% against 6.21% a year ago. Profit lags: Home Depot’s gross margin fell
+64 basis points, and Lowe’s adjusted earnings rose 1.3% only because $250 million of tariff refunds
+added $0.34 a share. The shares are down 3.7% and 9.5% this year, against 7.8% for the S&P 500. The
+stores are doing well in a bad market. We prefer Home Depot at 22 times earnings to Lowe’s at 18
+times; neither re-rates until mortgage rates fall.
+Home Depot comps, Q3
+
+Lowe’s comps, Q3
+
+30-year mortgage rate
+
+Existing-home sales, Nov
+
++2.2%
+
++1.8%
+
+7.15%
+
+3.49m
+
+ticket +3.0%; transactions
+−0.5%
+
+ticket +3.5%; transactions
+−1.7%
+
+Freddie Mac, 17 Dec; a
+year ago 6.21%
+
+annual rate; −14.7% y/y
+
+HD +2.2%,
+LOW +1.8%
+
+refunds:
+$0.34 of
+LOW’s $3.10
+
+Exhibit 1. Home Depot, Lowe’s, the homebuilders’ fund (XHB) and the S&P 500 in 2026 (31 December 2025 = 100),
+with Lowe’s gap to Home Depot in points
+HD (R1) 96
+
+LOW (R1) 90
+
+XHB (R1) 93
+
+both bottomed
+on 5 Oct
+
+S&P 500 (R1) 108
+120
+110
+108
+100
+
+96
+93
+90
+90
+
+80
+
+Lowe’s minus Home Depot (pts)
+0
+
+LOW behind
+by 6 pts
+
+−10
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Lower panel: Lowe’s minus Home Depot, index points.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOME DEPOT AND LOWE’S IN 2026
+
+1 OF 6
+
+1.0 A Better Quarter at the Till
+Sep +3.8%
+at HD
+
+Higher tickets, fewer trips
+
+The third quarter was the best for the two chains in years, and it came from the size of the basket.
+Home Depot’s comparable sales rose 2.2%, its fastest since 2022, after 0.6% in the spring and 1.7% in
+the summer; September alone was up 3.8%. Customers made 0.5% fewer trips but spent $93.09 a visit,
+3.0% more. Lowe’s comparable sales rose 1.8%, its sixth positive quarter in a row, with the ticket up
+3.5% to $110.09 and transactions down 1.7%; a late Labor Day moved about 1.5 points of sales from
+August into September. Online sales at Lowe’s grew 17.4% and added about 2.15 points to its
+comparable sales. Some of the higher ticket is price: building-material and diesel costs are up and
+Lowe’s put diesel at ‘right around $6’ a gallon. Much of it is mix. People are repairing and replacing
+what they have rather than buying new homes to fill.
+
+LOW online
++17.4%
+
+Exhibit 2. Home Depot and Lowe’s comparable sales by fiscal quarter (%, on a year earlier)
+Home Depot
+
+HD ahead
+for three
+quarters
+
+Lowe’s
+
+3.0%
+2.2%
+
+2.0%
+
+1.8%
+
+1.7%
+1.3%
+
+1.0% 1.1%
+
+1.0%
+
+0.2%
+
+0.4%
+
+0.6% 0.6%
+
+0.4%
+
+0.2%
+
+0.0%
+−0.3%
+
+−1.0%
+−1.7%
+
+−2.0%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Home Depot and Lowe’s quarterly results releases (8-K exhibits 99.1 and 99.2) and 10-Q filings via SEC EDGAR, first quarter
+fiscal 2025 to third quarter fiscal 2026. Home Depot’s quarters end about a day after Lowe’s; total-company comparable sales.
+
+Exhibit A. The third quarter side by side
+
+Measure
+
+Home Depot (to 1 Nov)
+
+Lowe’s (to 30 Oct)
+
+Net sales
+
+$43.40bn, +4.9%
+
+$22.76bn, +9.3%
+
++2.2%
+
++1.8%
+
+Comparable transactions / ticket
+
+−0.5% / +3.0%
+
+−1.7% / +3.5%
+
+Gross margin
+
+32.8%, −64 bp
+
+32.9%, −124 bp
+
+Adjusted operating margin
+
+13.0%, −28 bp
+
+11.7%, −67 bp
+
+Adjusted diluted EPS
+
+$3.86, +3.2%
+
+$3.10, +1.3%
+
+of which IEEPA tariff refunds
+
+not disclosed
+
+$0.34
+
+Pro distribution segment sales
+
+$4.87bn, +25.1%
+
+$1.98bn (vs $0.41bn)
+
+Shares on results day
+
+−2.4% (17 Nov)
+
++1.1% (18 Nov)
+
+Comparable sales
+
+Sources: results releases of 17 and 18 November 2026 and 10-Q filings via SEC EDGAR; Yahoo Finance closes. Pro distribution is Home
+Depot’s ‘Other’ segment (SRS, including GMS) and Lowe’s ‘Other’ segment (FBM and ADG). Margin changes are Andra Markets
+arithmetic.
+
+2.0 Big Tickets and the Pro
+>$1,000
++4.5%
+
+The contractor is still working
+
+The surprise of the autumn is that large purchases came back first. At Home Depot, transactions above
+$1,000 rose 4.5% on a year, helped by power tools, outdoor equipment and appliances, and both Pro
+and do-it-yourself customers had positive comparable sales, the Pro ahead. Lowe’s chief executive
+Marvin Ellison called its appliance comparable ‘the largest we’ve seen in five years’, and outdoor
+power equipment grew by double digits. These are replacements, not projects: a broken refrigerator or
+a new mower cannot wait for a lower mortgage rate, a new kitchen can. Home Depot’s managers said
+the large discretionary remodel is still under pressure from financing costs, and Lowe’s described
+single-family construction as ‘really tough right now’. The contractor doing repair and remodel work is
+busy enough; the one building houses is not, which matters most for the distributors the two chains
+have just bought.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOME DEPOT AND LOWE’S IN 2026
+
+2 OF 6
+
+appliances:
+best in
+five years
+
+Exhibit B. Fewer trips, bigger baskets: comparable transactions and average ticket by quarter
+
+Quarter
+
+HD transactions
+
+HD ticket
+
+HD ticket ($)
+
+LOW transactions
+
+LOW ticket
+
+LOW ticket ($)
+
+Q4 FY25
+
+−1.6%
+
++2.4%
+
+91.28
+
+−2.3%
+
++3.6%
+
+107.28
+
+Q1 FY26
+
+−1.3%
+
++2.2%
+
+92.76
+
+−0.9%
+
++1.5%
+
+107.59
+
+Q2 FY26
+
+−1.0%
+
++2.8%
+
+92.50
+
+−2.1%
+
++2.3%
+
+107.85
+
+Q3 FY26
+
+−0.5%
+
++3.0%
+
+93.09
+
+−1.7%
+
++3.5%
+
+110.09
+
+Sources: Home Depot results releases (selected sales data; excluding HD Supply and SRS) and Lowe’s results infographics (8-K exhibits
+99.2), via SEC EDGAR. Changes are comparable, on a year earlier.
+
+3.0 The Housing Freeze
+starts
+−9.7% y/y
+
+Turnover has not moved in four years
+
+Home improvement follows home sales with a lag, because a house that changes hands gets painted,
+floored and furnished. That engine is off. Existing-home sales fell 6.2% in November to an annual
+3.49 million, 14.7% below a year earlier and the fewest since July 2010, as the 30-year mortgage rate
+rose from 5.98% in February to 7.40% in October after the Fed began to hike (Andra Markets 2026157). Housing starts fell to 1.19 million, 9.7% fewer than a year ago, and new-home sales to 562,000, a
+quarter fewer; Lennar’s orders fell a fifth in its latest quarter (2026-283). ‘Housing turnover hasn’t
+moved in four years now,’ Home Depot’s new chief executive Richard McPhail said, and ‘a rising
+interest rate environment puts pressure on our customer’. Owners who locked in at 3% stay put and fix
+up; that supports repairs but caps the big projects that a moving market would bring. Store sales of
+building materials still rose 4.7% on a year in November, much of it price.
+
+McPhail:
+‘hasn’t moved
+in 4 years’
+
+Exhibit 3. US housing starts and new-home sales (millions, seasonally adjusted annual rate) and the 30-year
+mortgage rate (%, monthly average), January 2019 to November 2026
+Housing starts (m, left)
+
+New-home sales (m, left)
+
+building
+follows the
+rate down
+
+30-year mortgage rate (%, right)
+
+1.8
+7.2
+7.0
+
+1.6
+1.4
+
+6.0
+
+1.2
+
+1.2
+5.0
+
+1.0
+4.0
+
+0.8
+
+3.0
+0.6
+
+0.6
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: Census Bureau via FRED (HOUST, HSN1F); Freddie Mac via FRED (MORTGAGE30US, monthly average of weekly surveys).
+Right axis: mortgage rate. Existing-home sales are in Andra Markets 2026-157.
+
+4.0 Buying the Pro: SRS, GMS and FBM
+HD Other:
+3.0% margin
+
+Sales up, margins diluted
+
+Both companies spent the last two years buying their way into distribution to the professional
+contractor. Home Depot bought SRS, a roofing, landscape and pool distributor, in June 2024 for about
+$18.25 billion, and SRS bought GMS, a drywall and steel-framing distributor, on 4 September 2025 for
+about $5.5 billion including debt. Lowe’s answered with Artisan Design Group, an installer of interior
+finishes, in June 2025 ($1.3 billion) and Foundation Building Materials, a GMS rival, on 9 October
+2025 ($8.8 billion). The deals now show in the accounts. Home Depot’s Other segment sold
+$4.87 billion in the quarter, 25.1% more, but earned $147 million, a 3.0% margin against 13.8% in the
+stores, and SRS’s organic growth for the year is now guided at a low single digit, with roofing weak.
+Lowe’s Other segment sold $1.98 billion. Both distributors lean on new construction and commercial
+work: about 55% of FBM’s business is commercial. They add sales and dilute margins until building
+recovers.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOME DEPOT AND LOWE’S IN 2026
+
+3 OF 6
+
+FBM ≈ 55%
+commercial
+
+Exhibit C. The Pro distribution deals and what they sell now
+
+Price
+
+Q3 2026 segment
+sales
+
+Deal
+
+Buyer
+
+Closed
+
+SRS Distribution (roofing, pool,
+landscape)
+
+Home Depot
+
+Jun 2024
+
+≈
+$18.25bn
+
+$4.87bn, +25.1%
+
+GMS (drywall, ceilings, steel framing)
+
+Home Depot
+(SRS)
+
+4 Sep
+2025
+
+≈ $5.5bn
+
+in SRS
+
+Artisan Design Group (interior finishes)
+
+Lowe’s
+
+2 Jun 2025
+
+$1.3bn
+
+$1.98bn
+
+Foundation Building Materials
+
+Lowe’s
+
+9 Oct
+2025
+
+$8.8bn
+
+in Other
+
+Operating margin, Pro segment vs stores
+
+Home Depot
+
+3.0% vs 13.8%
+
+Sources: Home Depot 10-K for fiscal 2025 (GMS cash consideration including repaid debt) and 10-Q for the third quarter of fiscal 2026;
+Lowe’s 10-K for fiscal 2025 (net assets acquired) and 10-Q for the third quarter. The SRS price is from Home Depot’s announcement of
+March 2024. Lowe’s does not disclose segment profit in its release; FBM’s commercial share is from Lowe’s third-quarter call.
+
+5.0 Margins, Tariffs and the Guide
+LOW ex refunds
+≈ $2.76,
+−9.8%
+
+Refunds hide a weaker margin
+
+Sales are growing faster than profit. Home Depot blamed its 64-point fall in gross margin on ‘a rising
+cost environment’ and the lower margin of the distributors, and Lowe’s on the cost of its acquisitions,
+fuel and freight and mix. The tariff refunds that followed the Supreme Court’s February ruling against
+the emergency tariffs (Andra Markets 2026-177) flattered the numbers: Lowe’s booked about $250
+million in the quarter, roughly 1.2 points of gross margin and $0.34 a share, and plans to reinvest twothirds of it in the fourth quarter. Without it, adjusted earnings per share would have been about $2.76,
+9.8% lower than a year ago. Home Depot includes refunds in its guide but has not put a number on
+them. The guides moved in opposite directions on sales and profit. Home Depot now expects
+comparable sales of about 1.4% and adjusted earnings of about $14.98 a share, 2% more; Lowe’s
+raised its comparable guide to 0.5% but cut its margin, and its $12.25 is the bottom of its February
+range. The new duties are the next risk: the Section 301 proposal of 25 November would put up to 35%
+on fourteen economies, with hearings from 25 January. Neither company has given a 2027 number, and
+Home Depot said it will do so with its fourth quarter.
+
+HD guide:
+comps ≈ +1.4%
+
+Exhibit D. Fiscal 2026 guidance: February and now
+
+Item
+
+Home Depot, Feb
+
+Home Depot, 17 Nov
+
+Lowe’s, Feb
+
+Lowe’s, 18 Nov
+
++2.5% to +4.5%
+
+≈ +4.5%
+
+$92-94bn
+
+≈ $92.5bn
+
+Comparable sales
+
+flat to +2%
+
+≈ +1.4%
+
+flat to +2%
+
+≈ +0.5%
+
+Adjusted operating margin
+
+12.8-13.0%
+
+≈ 12.8%
+
+11.6-11.8%
+
+≈ 11.5%
+
+Adjusted EPS
+
+flat to +4%
+
+≈ +2% ($14.98)
+
+$12.25-12.75
+
+≈ $12.25
+
+Diluted EPS
+
+flat to +4%
+
+≈ +1.5% ($14.44)
+
+$11.75-12.25
+
+≈ $11.75
+
+Total sales
+
+Sources: Home Depot releases of 24 February, 18 August and 17 November 2026; Lowe’s releases of 25 February, 19 August and 18
+November 2026 (Lowe’s ‘February’ column is the original range restated as ‘previously’ in August). Home Depot’s dollar EPS figures are
+Andra Markets arithmetic on its growth guide from $14.69 adjusted and $14.23 diluted in fiscal 2025.
+
+Exhibit 4. Sales at US building-material and garden stores (% change on a year earlier, nominal), January 2024 to
+November 2026
+Building materials and garden stores
+5%
+
+5%
+
+2%
+0%
+−2%
+−5%
+−8%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: US Census Bureau advance monthly retail sales via FRED (RSBMGESD, seasonally adjusted); November 2026 is $44.3bn. Andra
+Markets arithmetic. Nominal sales include price increases.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOME DEPOT AND LOWE’S IN 2026
+
+4 OF 6
+
++4.7% in
+November
+
+HD: $4.9bn
+debt repaid
+
+The cash tells the same story as the margins: plenty of it, spent on the balance sheet rather than on
+shareholders. Home Depot generated $15.5 billion from operations in the first nine months, $2.5
+billion more than a year earlier as working capital absorbed less cash; it paid $7.0 billion in dividends
+and $1.8 billion for further acquisitions, and repaid $4.9 billion of long-term debt; its long-term debt is
+$42.9 billion against $46.3 billion a year ago. Lowe’s generated $8.7 billion, repaid $2.4 billion of
+debt, bought back only $368 million of shares and ended October with $3.4 billion of cash, against
+$0.6 billion a year earlier. Both are paying down the deals before they return to buybacks, which leaves
+the dividend, raised 1.3% at Home Depot in February and 4.2% at Lowe’s from the second quarter, as
+the only cash return. Buybacks are a 2027 or 2028 story, and they are one of the levers that could lift
+earnings per share faster than sales when they come back.
+
+6.0 Leadership and Lowe’s Investor Day
+McPhail CEO
+from 23 Nov
+
+LOW cash
+$3.4bn
+
+A new CEO, a $40m option
+
+Home Depot changed its chief executive this autumn. Ted Decker took medical leave in August and,
+on his return, handed the job to Richard McPhail, the finance chief who negotiated SRS and GMS,
+from 23 November; Decker stays as chair, Ann-Marie Campbell becomes president and Jordan Broggi
+finance chief. Home Depot has not bought back shares since March 2024 and does not plan to in fiscal
+2026 while it pays down debt. At Lowe’s investor day on 9 December, Ellison put the market at about
+$1 trillion and said ‘we are not waiting for the housing market to recover in order to grow’; trade press
+reported a target of $2 billion of cost savings over three years and more than 30 new stores. The board
+then gave Ellison an option worth about $40 million that vests only if the shares average at least $250,
+$275, $300 and $325 within four years, granted on 16 December. The first hurdle is 14.6% above
+Wednesday’s close.
+
+7.0 The Shares and Our Reading
+
+hurdles
+$250-325
+
+Paid for patience
+
+Exhibit 5. Change in 2026 to 23 December: home-improvement retailers, suppliers and builders (%)
+Fastenal
+Masco
+S&P 500
+Sherwin-Williams
+Williams-Sonoma
+Consumer discretionary (XLY)
+Home Depot
+Homebuilders (XHB)
+Lowe’s
+Floor & Decor
+Tractor Supply
+Builders FirstSource
+
++29.7%
++21.6%
++7.8%
++6.3%
+−0.7%
+−0.9%
+−3.7%
+−7.3%
+−9.5%
+
+housinglinked names
+lag
+
+−28.7%
+−29.3%
+−54.4%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026; price only. XHB is the SPDR S&P Homebuilders fund
+and XLY the Consumer Discretionary Select Sector fund. Andra Markets arithmetic.
+
+HD 22.1x,
+LOW 17.8x
+
+The shares have paid for the housing market rather than for the quarters. Both peaked on 13 February,
+when the mortgage rate was near its low, fell about 28% and 38% to 5 October and have since
+recovered 17.9% and 21.5%. Home Depot trades at 22.1 times its adjusted guide with a 2.8% dividend
+yield; Lowe’s at 17.8 times with 2.3%, a discount that reflects its weaker margin and its reliance on
+refunds this year. Lowe’s is also the more rate-sensitive share: measured from the end of 2023 it was
+14% ahead of Home Depot when the mortgage rate touched 6% in February, and is now only 2.5%
+ahead after the rate rose (Exhibit 6). We prefer Home Depot: its stores are growing faster, its Pro
+business is larger and its debt is falling. Lowe’s is cheaper and has more to gain if housing turns, and
+its chief executive is now paid for a 15% rise. Neither re-rates while the mortgage rate is above 7% and
+the Fed is still hiking (Andra Markets 2026-154). The risks are a weaker consumer, new tariffs in
+January and a cold start to the spring season. What would change our mind is the rate: a 30-year
+mortgage back below 6.5% and existing-home sales above four million would make Lowe’s the better
+buy.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOME DEPOT AND LOWE’S IN 2026
+
+5 OF 6
+
+what changes
+our mind:
+rates < 6.5%
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value
+
+Net debt
+
+P/E
+
+Yield
+
+Home Depot
+
+$331.41
+
+−3.7%
+
+$330.7bn
+
+$50.5bn
+
+22.1x
+
+2.8%
+
+Lowe’s
+
+$218.14
+
+−9.5%
+
+$122.4bn
+
+$33.8bn
+
+17.8x
+
+2.3%
+
+Sources: Yahoo Finance closes; shares outstanding from 10-Q covers (997.9 million on 17 November; 561.0 million on 23 November); net
+debt is short- and long-term debt less cash (and Lowe’s short-term investments) at the end of the third quarter, excluding leases; P/E on
+fiscal 2026 adjusted EPS guidance ($14.98 and $12.25); yield on the current quarterly dividends of $2.33 and $1.25. Andra Markets
+arithmetic.
+
+Exhibit 6. Lowe’s share price relative to Home Depot’s (29 December 2023 = 100) and the 30-year mortgage rate
+(%), weekly, December 2023 to December 2026
+Lowe’s relative to Home Depot (left)
+
+30-year mortgage rate (%, right)
+
+115
+7.2
+110
+
+7.0
+
+105
+
+6.8
+102
+6.5
+
+100
+
+6.2
+95
+
+6.0
+2024
+
+2025
+
+2026
+
+Sources: Yahoo Finance closes, sampled every fifth trading day to 23 December 2026; Freddie Mac via FRED (MORTGAGE30US), latest
+survey on or before each date. Andra Markets arithmetic; price only. Right axis: mortgage rate.
+
+Exhibit F. The calendar into the spring
+
+Date
+
+Event
+
+Why it matters
+
+5 Jan 2027
+
+Section 301 excess-capacity comments due
+
+the next tariff layer on imports
+
+10 Jan 2027
+
+US-China tariff truce expires
+
+20% duty on Chinese goods
+
+Late Jan 2027
+
+December existing-home sales; FOMC, 27 Jan
+
+turnover and the mortgage rate
+
+Late Feb 2027
+
+Home Depot and Lowe’s Q4 results
+
+first fiscal 2027 guidance
+
+Mar-May 2027
+
+Spring selling season
+
+the biggest quarter for both chains
+
+Sources: Andra Markets 2026-177 (Section 301 and truce dates) and 2026-154 (FOMC). Results dates are expected from each company’s
+usual timing and are not yet announced.
+
+reading: the stores are winning a frozen market, one repair at a time.
+own home depot, watch lowe’s for the turn, and watch the mortgage
+rate more than either
+Methodology and Source Notes
+Method. This report is based on the quarterly results releases (8-K exhibits 99.1 and 99.2), 10-Q filings for the third quarter of fiscal
+2026 and 10-K filings for fiscal 2025 of Home Depot and Lowe’s, and on their 8-K filings on leadership (12 August and 17
+November) and compensation (2 and 15 December), all via SEC EDGAR. Housing and retail data are NAR, Census and Freddie Mac
+series via FRED; share prices are Yahoo Finance closes, price only. Secondary: the big-ticket figure, monthly comparable sales, SRS
+organic growth and Mr McPhail’s remarks (Home Depot call of 17 November, third-party transcript); the appliance, diesel, refund
+reinvestment and FBM remarks (Lowe’s call of 18 November, third-party transcript); the cost-savings and store targets of the investor
+day (trade press); the SRS price (Home Depot’s announcement of March 2024, not re-read). Lowe’s ticket-size breakdown is not used
+because its infographic does not label it clearly. Multiples, margins and changes are Andra Markets arithmetic. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. The Home Depot and Lowe’s Companies (8-K, 10-Q, 10-K via SEC EDGAR); National Association of Realtors,
+US Census Bureau and Freddie Mac via FRED; Yahoo Finance; Andra Markets 2026-154, 2026-157, 2026-177 and 2026-283.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HOME DEPOT AND LOWE’S IN 2026
+
+6 OF 6
+
+LOW peaked
+relative to HD
+on 20 Feb

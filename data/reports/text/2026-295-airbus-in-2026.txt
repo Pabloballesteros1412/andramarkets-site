@@ -1,0 +1,888 @@
+Andra Markets · Global Markets Research
+European Equities · Aerospace and Defence
+
+Thematic Research
+Report No. 2026-295 · Tuesday, 22 December 2026
+
+Company Analysis · November deliveries, the December run-rate, the nine-month results and the 2029 plan
+
+Airbus in 2026: A Record
+December to Find, an Engine
+Queue to Clear
+Airbus delivered 709 aircraft in eleven months and needs 161 in December, more than in
+any month of its history, to reach its target of about 870. Engines from Pratt & Whitney
+still set the pace, the former Spirit AeroSystems plants slow the A350, and the shares are up
+4.5% this year against a fall of 25.8% at Boeing. This report reads the deliveries, the
+bottlenecks, the rate plans, the backlog, defence and space, the results and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Airbus closed in Paris on 21 December at €207.25, up 3.9% on the day and
+
+2026: +4.5%
+Boeing −25.8%
+
+4.5% in 2026, while Boeing is down 25.8% and Safran up 8.1%. The year’s deliveries are behind and
+catching up. Airbus handed over 88 aircraft in November, its second-best month of the year, for 709 to
+the end of November, and Cirium counted 52 more in the first seventeen days of December. That
+leaves about 109 for the last two weeks to reach 870, or 89 to reach the bottom of the ‘within 20
+aircraft either side’ range Guillaume Faury gave in October. Pratt & Whitney engines remain ‘the main
+so-called pacing item’, a quality flaw in A321neo fuselage stringers slipped jets into the fourth quarter,
+and Kinston, the A350 fuselage plant bought from Spirit AeroSystems a year ago, is behind. Ninemonth cash flow was −€1.3 billion against a full-year guide of +€4.5 billion. The demand is not in
+doubt; the market is pricing a year that ends close to plan and a 2029 that depends on engines arriving
+on time.
+Airbus, 2026 to 21 Dec
+
+Deliveries, Jan-Nov
+
+Free cash flow, 9 months
+
+Order backlog, 30 Sep
+
++4.5%
+
+709
+
+−€1.27bn
+
+9,310
+
+€207.25; high €220.20 on
+13 Jan; Boeing −25.8%
+
++52 to 17 Dec (Cirium);
+target ≈ 870 ± 20
+
+before customer financing;
+guide ≈ €4.5bn
+
+aircraft; net orders 1,105
+in nine months
+
+21 Dec
++3.9%
+
+≈ 109 jets in
+14 days for 870
+
+Exhibit 1. Airbus against Boeing and Safran in 2026 (31 December 2025 = 100)
+AIRBUS (R1) 104.5
+
+SAFRAN (R1) 108.1
+
+BOEING (R1) 74.2
+
+high 13 Jan
+€220.20
+
+120.0
+110.0
+
+108.1
+104.5
+
+100.0
+
+Airbus 30 pts
+ahead of Boeing
+
+90.0
+
+FY results, 19 Feb: −6.8%
+Jan 2026
+
+Apr 2026
+
+80.0
+
+€5bn buyback, 22 Jul: +7.0%
+
+74.2
+
+70.0
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026; Airbus and Safran in euros in Paris, Boeing in dollars in
+New York, carried forward on Paris trading days. The Euro Stoxx 50 rose 6.3% over the same period. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRBUS IN 2026
+
+1 OF 6
+
+1.0 A Year Decided in December
+Dec record:
+138 (2019)
+
+709 in eleven months
+
+Airbus delivered 19 aircraft in January and 35 in February, its slowest first quarter since 2009 with
+114, and has climbed since: 237 in the second quarter, 196 in the third and 162 in October and
+November. Of the 709 to November, 552 were A320-family jets, 87 A220s, 50 A350s and 20 A330s.
+The target of about 870 therefore needs 161 in December. Airbus has never delivered more than 138 in
+a month, in December 2019, and delivered 136 last December, a pace that would end the year near 845.
+Cirium’s count of 52 by 17 December, reported by Travel Extra, is ahead of last year’s rhythm, and
+Citi noted on 17 December that Airbus had 800 first flights against 746 deliveries by the 15th, so it
+needs fewer than 70 more first flights to close the gap. The jets largely exist; the question is how many
+can be handed over in fourteen working days, with a Christmas break in the middle. Analysts quoted
+by Travel Extra expect 845 to 855, inside the range Faury gave but below its midpoint. Airbus’s
+November letter to shareholders said its teams were ‘fully mobilised for a disciplined and focused
+year-end rally’.
+
+Dec 2025:
+136
+
+Exhibit 2. Airbus commercial deliveries by month in 2026, with December to the 17th and what the target of about
+870 needs (aircraft)
+
+grey: what
+870 needs
+
+161
+
+150
+
+100
+
+81
+60
+
+50
+
+89
+
+67
+
+88
+67
+
+72
+
+74
+
+57
+
+52
+
+35
+19
+
+0
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov Dec 1-17 Needed
+
+Sources: Airbus monthly orders and deliveries releases (January to November); Cirium via Travel Extra (December to the 17th,
+provisional, unofficial). ‘Needed’ is 870 less 709, Andra Markets arithmetic.
+
+2.0 Engines, Stringers and Kinston
+‘main pacing
+item’
+
+≈ 500 A321neos;
+no safety risk
+
+Three bottlenecks, one calendar
+
+The constraint on the A320 is engines. In February Airbus blamed ‘Pratt & Whitney’s failure to
+commit to the number of engines ordered by Airbus’ for a slower ramp-up, and on 28 October Faury
+called them ‘the main so-called pacing item’, with enough promised for 2026 and the profile for 2027
+built on Pratt’s plan. Pratt is producing more: RTX said output of the PW1100, the A320neo’s geared
+turbofan, rose 35% in the third quarter and about 30% in nine months, but its 10-Q still expects aircraft
+on the ground from the powder-metal inspections to stay elevated through 2026, at a cash cost of about
+$0.7 billion this year. CFM, the GE and Safran venture that makes the rival LEAP, is the steadier
+supplier: Safran counted 1,565 LEAP deliveries in nine months, 26% more than a year earlier, and
+expects the high teens for the year. Airbus will not build engine-less ‘gliders’ for 2028 in advance,
+Faury said; it will build to the engines it is promised. In July he said none of the jets then waiting had
+been held back by engines alone.
+Two problems are of Airbus’s own making. In late September Airbus confirmed a coating deviation on
+stringers, the stiffeners of the forward fuselage, of A321neos; a source cited by Reuters put the number
+at about 500, half delivered, and EASA saw no immediate safety concern. Customers can take the
+aircraft and repair later, but industry sources told Reuters up to 20 deliveries slipped into the fourth
+quarter. The second is the A350. Airbus took over five Spirit AeroSystems activities on 8 December
+2025, with $439 million of compensation: A350 fuselage sections in Kinston, North Carolina and
+Saint-Nazaire, A220 wings and mid-fuselage in Belfast, parts in Casablanca and wing components in
+Prestwick. Integration cost €188 million in 2025 and €235 million of EBIT in nine months of 2026, a
+‘low triple-digit’ hit for the year with a ‘high triple-digit’ cash cost, and section 15 of the A350 is on
+the critical path; in May Airbus warned some airlines of further A350 delays linked to Kinston, Reuters
+reported. On 15 December work began on a 33,910 square-metre extension at Kinston, with $203
+million of investment and 300 jobs. Smaller delays, which Airbus has not quantified, add to the queue:
+the A330 needed extra quality inspections, which Airbus says the aircraft now leaving the line have
+passed, and A350 cabin interiors have arrived late, Travel Extra reported.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRBUS IN 2026
+
+2 OF 6
+
+PW1100 output
++35% in Q3
+
+Spirit: −€235m
+EBIT in 9 months
+
+Exhibit A. Deliveries and production plans by programme
+
+Programme 2025
+
+Jan-Nov
+2026
+
+Rate target Timing
+
+Main constraint
+
+A220
+
+93
+
+87
+
+13 a month 2028
+
+Pratt engines only; Belfast
+wings
+
+A320 family
+
+607
+
+552
+
+70-75, then end-2027; 75 from early
+75 2028
+
+Pratt engines; A321 stringers
+
+A330neo
+
+36
+
+20
+
+5 a month 2029
+
+extra quality inspections
+
+A350
+
+57
+
+50
+
+12 a month 2028; higher rate studied
+
+Kinston fuselage sections,
+cabins
+
+Total
+
+793
+
+709
+
+≈ 1,100 a 2029
+year
+
+≈ 870 targeted for 2026
+
+Sources: Airbus FY 2025 and 9m 2026 results releases (rates, 2025 deliveries); Airbus monthly orders and deliveries (Jan-Nov 2026, as
+compiled by Aerospace Global News); Airbus Business Update of 21 July 2026 (1,100 deliveries ‘milestone’ by 2029); Travel Extra and
+Reuters (constraints).
+
+3.0 The Backlog and the Rate Plans
+net orders
+1,326 to Nov
+
+Orders double, rates wait for engines
+
+Demand has not been the issue. Airbus booked 1,174 gross and 1,105 net orders in nine months, more
+than twice the 514 net a year earlier, and 1,326 net to November. The backlog was 9,310 aircraft at the
+end of September, up 7% in a year, and 9,366 at the end of November, according to Forecast
+International; at this year’s pace that is about eleven years of output. The A321 is about 75% of the
+A320-family backlog, which helps the margin. The rate plans are unchanged since February: 70 to 75
+A320s a month by the end of 2027 and 75 shortly after the start of 2028, 13 A220s in 2028, 12 A350s
+in 2028 and 5 A330s in 2029. The ten A320 final assembly lines are built and all can assemble A321s,
+so the ceiling is the supply chain, not the factories. At the Business Update on 21 July Airbus said it is
+studying higher rates on both wide-bodies and stretched versions of the A220 and the A350, and the
+A350 freighter, which has begun flight tests, is due to enter service in the second half of 2027.
+
+≈ 11 years
+of 2026 output
+
+Exhibit B. Airbus, nine months of 2025 and 2026 (€ million unless stated)
+
+Measure
+
+9m 2025
+
+9m 2026
+
+Change
+
+Q3 2026
+
+FY 2026 guide
+
+507
+
+547
+
++40
+
+196
+
+≈ 870
+
+Revenues
+
+47,436
+
+50,645
+
++7%
+
+17,469
+
+EBIT Adjusted
+
+4,146
+
+4,495
+
++8%
+
+1,768
+
+of which Commercial Aircraft
+
+3,270
+
+3,362
+
++3%
+
+1,375
+
+of which Helicopters
+
+495
+
+445
+
+−10%
+
+205
+
+of which Defence and Space
+
+420
+
+672
+
++60%
+
+185
+
+EBIT (reported)
+
+3,365
+
+4,550
+
++35%
+
+1,805
+
+Earnings per share (€)
+
+3.34
+
+4.54
+
++36%
+
+1.70
+
+FCF before customer financing
+
+−914
+
+−1,268
+
+−354
+
+12,171*
+
+7,042
+
+−5,129
+
+Commercial deliveries (aircraft)
+
+Net cash, end of period
+
+≈ 7,500
+
+≈ 4,500
+
+Source: Airbus nine-month 2026 results release, 28 October 2026. *Net cash at 31 December 2025. Q3 EBIT Adjusted fell 9% from
+€1,942 million as deliveries fell to 196 from 201.
+
+4.0 Nine Months, and a Heavy Fourth Quarter
+Q4 needs
+≈ €5.8bn cash
+
+€3bn of EBIT, €5.8bn of cash
+
+The results of 28 October kept every target: about 870 deliveries, EBIT Adjusted of about €7.5 billion
+and free cash flow before customer financing of about €4.5 billion. Nine months produced €4.5 billion
+of EBIT Adjusted, up 8%, so the fourth quarter must earn about €3.0 billion, as it did in 2025. The cash
+is the steeper climb. Airbus used €1.3 billion in nine months as inventory rose by about €10 billion to
+€51 billion, which the finance chief Thomas Toepfer said was ‘not excess inventory’ but the jets and
+parts for a back-loaded year. Reaching €4.5 billion needs about €5.8 billion in the fourth quarter,
+against €5.5 billion in the same quarter of 2025. Net cash fell to €7.0 billion from €12.2 billion. Every
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRBUS IN 2026
+
+3 OF 6
+
+inventory
+€41bn → €51bn
+
+jet that slips from December into January moves its final payment with it, which is why the delivery
+count and the cash guide stand or fall together.
+Exhibit 3. Commercial deliveries by programme, 2025 and January-November 2026 (aircraft)
+2025
+
+Jan-Nov 2026
+607
+
+600
+
+A350 needs
+7+ in Dec to
+match 2025
+
+552
+
+400
+200
+0
+
+93
+
+87
+
+A220
+
+36
+
+57
+
+20
+
+A330
+
+A320 family
+
+50
+
+A350
+
+Sources: Airbus FY 2025 results release (2025); Airbus monthly orders and deliveries, January to November 2026, as compiled by
+Aerospace Global News.
+
+4.5 Three Ways the Year Can End
+our base:
+≈ 855
+
+December decides the cash
+
+Airbus’s commercial business earned €36.7 billion of revenue on 547 deliveries in nine months, about
+€67 million per aircraft including services, so every ten jets that slip into January move roughly €0.7
+billion of revenue, and most of the final payments, into 2027. Our base case is the analysts’ 855, eight
+more in December than the monthly record: it meets the range but leaves fourth-quarter cash a few
+hundred million euros short of €5.8 billion. A total below 850 would be the third year running below
+the target set in February, after about 800 cut to about 770 in 2024 and about 820 cut to about 790 in
+2025, and would weigh on the 2029 plan more than on 2026 earnings.
+
+each jet ≈ €67m
+of revenue
+
+Exhibit C. What each outcome for 2026 needs in December
+
+Full-year deliveries
+
+December needed
+
+Still needed after 17 Dec
+
+Against record of 138
+
+845, last December’s pace
+
+136
+
+84
+
+−2
+
+850, bottom of the range
+
+141
+
+89
+
++3
+
+870, the target
+
+161
+
+109
+
++23
+
+890, top of the range
+
+181
+
+129
+
++43
+
+Sources: Airbus (709 to November; target and range from the 9m 2026 call); Cirium via Travel Extra (52 to 17 December, provisional);
+Travel Extra (analysts’ 845-855). Andra Markets arithmetic.
+
+5.0 Defence and Space, and the 2029 Plan
+D&S orders
+€11.5bn, +70%
+
+€250m per
+cent of FX
+
+The fastest-growing division
+
+Defence and Space is the division where profits are rising fastest. Its nine-month revenue rose 5% to
+€9.3 billion and EBIT Adjusted by 60% to €672 million, and order intake reached €11.5 billion, up
+70%, after a record €17.7 billion in 2025. On 17 December the Bundeswehr ordered two geostationary
+infrared early-warning satellites from Airbus, with OHB as a subcontractor, and on the same day
+Cerberus completed its purchase of Airbus’s US space business. The larger change is Bromo, the joint
+venture that would put Airbus’s satellites with those of Thales and Leonardo, with Airbus holding 35%.
+In October Airbus said talks with Brussels were ‘constructive’ and that it aimed to sign in 2026 and
+close in 2027; we found no announcement of a signing by 21 December. The fighter is going the other
+way: France and Germany ended the FCAS aircraft in June after Airbus and Dassault failed to agree on
+who would lead it.
+On 21 July Airbus set a target of €12 billion to €13 billion of EBIT Adjusted in 2029, about 75% more
+than the record €7.1 billion of 2025: Commercial Aircraft from €5.5 billion to about €10 billion,
+Helicopters from €0.9 billion to €1.2 billion and Defence and Space from €0.8 billion to €1.3 billion,
+and a cash conversion of about one, which would turn most of that profit into free cash flow. It
+assumes more than 1,100 deliveries a year and a hedged euro of $1.22; each cent of difference is worth
+about €250 million of EBIT by then. With it came a buyback of up to €5 billion by July 2029, whose
+first tranche of up to €800 million runs from 9 November to 23 December; the shares rose 7.0% the
+next day. The plan is credible only if the A320 reaches rate 75, and that depends on engines Airbus
+does not make.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRBUS IN 2026
+
+4 OF 6
+
+Bromo: sign
+2026, close 2027
+
+6.0 The Shares Against Boeing and Safran
+low €159.18
+on 30 Mar
+
+Up a little, while Boeing fell
+
+The year has been a round trip with a gain. Airbus fell 6.8% on 19 February, when its 2026 targets
+came in below hopes, and reached its low of €159.18 on 30 March, the day the S&P 500 also made its
+low for the year. It recovered with the order book and the buyback, lost ground again as cash flow
+lagged in the autumn and has risen 7.1% since the end of November as the deliveries picked up.
+Boeing has gone one way: down 25.8% since December 2025, though up 6.6% since its 14 December
+low (Andra Markets 2026-242). Safran, which makes half the LEAP engine and gains from every
+flight hour, is up 8.1% but 11.6% below its August high. In dollars Airbus is roughly flat for the year,
+because the euro has fallen 9.1% to $1.068. Airbus is now worth about 37% more than Boeing in the
+same currency.
+
+Boeing +6.6%
+since 14 Dec
+
+Exhibit 4. Airbus’s largest moves on the news in 2026 (% change on the day, Paris)
+19 Feb, FY results, 2026 guide
+
+−6.8%
+
+the buyback
+moved it most
+
+−4.1%
+
+20 Nov, market sell-off
+
+−2.8%
+
+30 Jul, after H1 results
+
++2.3%
+
+29 Oct, after 9m results
+
++3.9%
+
+21 Dec, sector rebound
+
++7.0%
+
+22 Jul, 2029 plan, €5bn buyback
+
+−8.0% −6.0% −4.0% −2.0%
+0.0%
++2.0% +4.0% +6.0% +8.0%
+Source: Yahoo Finance daily closes (Euronext Paris). Triggers: FY 2025 results and 2026 guidance (19 February); H1 results, released
+after the close on 29 July (30 July); Business Update and buyback, 21 July (22 July); nine-month results, released after the close on 28
+October (29 October); a broad sell-off in equities (20 November); a sector rebound and the Bundeswehr satellite order of 17 December
+(21 December).
+
+7.0 Valuation
+≈ 21x 2026
+EBIT guide
+
+Paying for 2029, at a lower price than Boeing
+
+At €207.25 and about 790 million shares, implied by nine-month earnings per share, Airbus is worth
+about €164 billion and, net of its €7.0 billion of cash, about €157 billion as an enterprise. That is
+21 times the €7.5 billion of EBIT Adjusted guided for 2026 and 12.5 times the €12.5 billion midpoint
+for 2029. On the last twelve months of reported earnings, €7.81 a share, the price is 26.5 times. The
+free cash flow guided for 2026 is a yield of 2.7% and the dividend of €3.20 1.5%, before the buyback.
+Airbus is not cheap on this year; it is reasonable on 2029 if the A320 gets its engines.
+Exhibit D. Airbus, Boeing and Safran at the close of 21 December 2026
+
+Measure
+
+Airbus
+
+Boeing
+
+Safran
+
+Close
+
+€207.25
+
+$161.18
+
+€321.40
+
+Change in 2026
+
++4.5%
+
+−25.8%
+
++8.1%
+
+−5.9% (13 Jan)
+
+−36.1% (23 Jan)
+
+−11.6% (12 Aug)
+
+≈ €164bn
+
+≈ $128bn
+
+€7.0bn
+
+($25.2bn)
+
+Valuation measure
+
+EV 21x 2026 EBIT guide
+
+12.8x 2029 FCF target
+
+On the 2029 plan
+
+EV 12.5x EBIT €12.5bn
+
+EV 15.3x FCF $10bn
+
+709
+
+569
+
+From 2026 closing high
+Market value
+Net cash (debt), 30 Sep
+
+Deliveries, Jan-Nov 2026
+
+12.5x the
+2029 midpoint
+
+1,565 LEAP (9m)
+
+Sources: Yahoo Finance closes; Airbus 9m 2026 release and Business Update; Boeing figures from Andra Markets 2026-242 (792.4
+million shares, net debt at 30 September); Safran third-quarter 2026 revenue release as reported by Securities.io. Market values,
+enterprise values and multiples are Andra Markets arithmetic.
+
+8.0 What to Watch, and Our Reading
+below 850:
+the cash slips
+
+The count, then February
+
+The first test comes in early January, when Airbus publishes its deliveries for the year. A total between
+850 and 890 meets the target; the analysts quoted by Travel Extra expect the low half of that. Then
+come the full-year results and the 2027 guide in February, where we will look for the A320 rate path,
+any change in Pratt’s engine commitments, the cash flow and whether the A350 still reaches 12 a
+month in 2028. We hold the shares. Airbus has the stronger order book, the better balance sheet and the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRBUS IN 2026
+
+5 OF 6
+
+hold; buy
+under €185
+
+more profitable defence business of the two planemakers, and the buyback supports the price. But a
+2026 that ends below 850 would cut the cash flow and push the 2029 plan back, and the multiple
+leaves little room for that. We would add below about €185, near 19 times the 2026 EBIT guide, or on
+a 2027 guide that shows the A320 ramp intact and the cash conversion near one. Brokers are split:
+Morgan Stanley lifted its target to €262 on 15 December, while Rothschild & Co Redburn cut its to
+€195 on 1 December with a neutral rating. Our view would turn negative if Pratt cut its engine
+commitments for 2027, because the 2029 plan has no room for a second year of rationed A320s.
+
+risks: engines,
+Kinston, tariffs
+
+The risks are mostly outside Airbus’s walls. Pratt’s powder-metal inspections still keep A320neos on
+the ground and compete for the same engines as new aircraft; Kinston must deliver A350 fuselage
+sections at a rate it has never reached; and the guidance includes only the tariffs now in force, so any
+new US duty on European aircraft or parts would fall outside it. The upside is the backlog itself: with
+more than 9,300 jets on order, every engine Pratt and CFM can add turns quickly into a delivery and a
+final payment. A stronger dollar also helps over time, since Airbus sells in dollars and pays many of its
+costs in euros, though its hedges delay the benefit by several years.
+Exhibit E. The calendar for Airbus
+
+Date
+
+Event
+
+Why it matters
+
+23 Dec
+
+End of first buyback tranche
+
+up to €800m of the €5bn programme
+
+Early Jan 2027
+
+Full-year 2026 deliveries
+
+850-890 meets the target; 870 needs 161 in Dec
+
+Late Jan 2027
+
+Boeing fourth-quarter results
+
+the rival’s cash plan and 737 rate
+
+Late Jan 2027
+
+RTX fourth-quarter results
+
+GTF output and engine plan for 2027
+
+Feb 2027
+
+FY 2026 results and 2027 guidance
+
+the €4.5bn cash test; A320 rate path
+
+Feb 2027
+
+Safran FY 2026 results
+
+LEAP output plan for 2027
+
+2027
+
+Bromo closing; A350F entry into service
+
+space carve-out; freighter in the second half
+
+End-2027
+
+A320 at 70 to 75 a month
+
+engine supply from Pratt and CFM
+
+Sources: Airbus releases and 9m 2026 call; Andra Markets 2026-242. January and February dates follow the usual timetables and are not
+yet confirmed.
+
+reading: the jets are built, the engines are late. 709 delivered, 161
+needed in December, €5.8bn of cash due in one quarter, a 2029 plan
+that needs rate 75. hold; buy near €185 or on a clean 2027 guide
+Methodology and Source Notes
+Method. This report is based on Airbus’s results releases for FY 2025 (19 February 2026) and the nine months of 2026 (28 October
+2026), its monthly orders and deliveries data, the release on the closing of the Spirit AeroSystems acquisition (8 December 2025), the
+buyback release of November 2026 and the transcript of the Business Update of 21 July 2026 published by Airbus. Comments from
+the nine-month call are from the Investing.com transcript; RTX figures are from its third-quarter 2026 10-Q and call. Secondary
+sources: Cirium via Travel Extra and Citi via Investing.com (December deliveries); Aerospace Global News (deliveries by type);
+Forecast International (November backlog); Reuters (A321neo stringers); Securities.io (Safran); ad-hoc-news (Bundeswehr order,
+Kinston, Morgan Stanley); Idéal Investisseur (Redburn); Euronews (FCAS). Share prices are Yahoo Finance closes to 21 December
+2026. Cirium’s December count is provisional and may differ from Airbus’s official total. Share count, multiples and fourth-quarter
+requirements are Andra Markets arithmetic. Data as of 22 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Airbus SE (results releases, monthly orders and deliveries, Business Update transcript, buyback releases); RTX
+Corporation (SEC EDGAR: 10-Q); Safran; Yahoo Finance; Cirium; Citi; Reuters; Aerospace Global News; Forecast International;
+Leeham News; Travel Extra; Andra Markets 2026-196 and 2026-242.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRBUS IN 2026
+
+6 OF 6

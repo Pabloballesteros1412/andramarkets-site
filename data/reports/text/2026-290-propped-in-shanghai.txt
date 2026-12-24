@@ -1,0 +1,907 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Equities · China and Hong Kong
+
+Report No. 2026-290 · Tuesday, 22 December 2026
+
+Equities · China and Hong Kong, closes of Monday 21 December
+
+Propped in Shanghai, Bought in
+Hong Kong: China’s Equities
+End 2026 in a Bear Market
+The Hang Seng and the CSI 300 are both down about 14% this year and more than 20%
+from their highs. Beijing’s national team sold its ETFs and bought them back; mainland
+savers kept buying Hong Kong. We read the indices, flows, chips and export controls,
+property, valuation and IPOs.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Hang Seng closed at 22,214.80 on Monday, 13.3% lower this year and
+national team:
+sold, then
+bought back
+
+20.6% below its 29 January record; the Hang Seng Tech index is down 33.9% and the CSI 300 13.9%,
+while the S&P 500 rose 7.4% and the MSCI Emerging Markets index 5.6%. The selling came from
+three places: the AI trade turning on China’s platforms, a fifth year of falling property, and the state
+itself, whose three largest CSI 300 ETFs in Shanghai shrank from ¥951 billion to ¥191 billion in the
+first half before it bought back in. Mainland investors bought a net HK$178 billion of Hong Kong
+shares through Stock Connect from June, and Hong Kong raised HK$410 billion in IPOs in eleven
+months, second in the world. The listings have mostly fallen since. At 11.7 times earnings Hong Kong
+is cheap; we buy the dividend payers the state and mainland savers support, not the platforms or the
+builders.
+Hang Seng, 21 Dec
+
+CSI 300, 21 Dec
+
+Southbound, 1 Jun-21 Dec
+
+HK IPOs, Jan-Nov
+
+22,214.80
+
+3,987.46
+
+HK$178bn
+
+HK$410bn
+
+−13.3% in 2026; −20.6%
+from 27,968 (29 Jan)
+
+−13.9% in 2026; −21.2%
+from 22 Jun high
+
+net buying via Stock
+Connect (HKEX)
+
+130 listings; second
+globally (HKEX)
+
+HSI −13.3%,
+S&P +7.4%
+
+IPOs
+HK$410bn,
+2nd globally
+
+Exhibit 1. China and Hong Kong against the S&P 500 and emerging markets in 2026 (31 December 2025 = 100), with
+the Hang Seng’s distance from its running high below
+
+S&P and EM
+up; China
+down
+
+S&P 500 (R1) 107
+
+MSCI EM (R1) 106
+
+HSI record 27,968, 29 Jan
+
+CSI 300 (R1) 86
+
+HANG SENG (R1) 87
+
+HS TECH (R1) 66
+
+CSI 300 and EM peak, 22 Jun
+
+140
+120
+107
+106
+
+100
+
+87
+86
+
+80
+
+66
+
+60
+0
+
+Hang Seng, % below its running high
+
+−10
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, CSI, MSCI, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (^HSI, ^GSPC; Hang Seng Tech through the CSOP Hang Seng TECH Index ETF, 3033.HK, whose 21 December
+close is taken from Yahoo’s previous-close field); China Securities Index (CSI 300); MSCI (Emerging Markets, USD price index). Daily
+closes, 31 December 2025 to 21 December 2026, carried forward over local holidays. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA EQUITIES IN 2026
+
+1 OF 6
+
+a bear
+market since
+24 Nov
+
+1.0 The Year: Two Peaks and a Bear Market
+
+Hong Kong in January, Shanghai in
+June
+
+HSI low of
+the year
+21,873, 17 Dec
+
+China’s two markets peaked at different times and ended in the same place. Hong Kong made its high
+first: the Hang Seng closed at a record 27,968.09 on 29 January, at the top of the AI re-rating that had
+lifted it 27.8% in 2025, and it has fallen most of the way since, first closing more than 20% below the
+high on 24 November and making its lowest close of the year, 21,872.67, last Wednesday. The
+mainland held up longer. The CSI 300 rose to 5,059.66 on 22 June, 9.3% up on the year, on the same
+AI and chip enthusiasm that carried MSCI’s emerging markets index to its high that day, then lost
+22.9% to its low of 3,898.24 on 25 November. Both now stand about 14% lower on the year and 21%
+below their highs. The rest of the world did better: the S&P 500 is up 7.4% and the emerging-markets
+index 5.6%, so MSCI China, down 22.3% in dollars, trailed the emerging-markets index by 28 points.
+The yuan is not the reason: it is 4.3% stronger against the dollar this year (Andra Markets 2026-269).
+The technology end has done worst. The Hang Seng Tech index, at 3,642.78, is 33.9% lower, as the
+platforms that led 2025 gave back their AI premium (Andra Markets 2026-244).
+
+MSCI China
+−22.3% in $
+
+Exhibit A. The 2026 scoreboard (closes of 21 December; price returns in local currency unless stated)
+
+Index
+
+21 Dec
+
+2026
+
+2026 high (date)
+
+From high
+
+Hang Seng
+
+22,214.80
+
+−13.3%
+
+27,968.09 (29 Jan)
+
+−20.6%
+
+Hang Seng China Enterprises
+
+7,603.50
+
+−14.7%
+
+9,552.58 (29 Jan)
+
+−20.4%
+
+Hang Seng Tech
+
+3,642.78
+
+−33.9%
+
+ETF high, 14 Jan
+
+≈ −38%
+
+CSI 300
+
+3,987.46
+
+−13.9%
+
+5,059.66 (22 Jun)
+
+−21.2%
+
+Shanghai Composite
+
+3,624.26
+
+−8.7%
+
+4,242.57 (13 May)
+
+−14.6%
+
+MSCI China, US$
+
+64.20
+
+−22.3%
+
+MSCI Emerging Markets, US$
+
+1,483.39
+
++5.6%
+
+1,802.77 (22 Jun)
+
+−17.7%
+
+S&P 500
+
+7,349.16
+
++7.4%
+
+7,818.93 (6 Oct)
+
+−6.0%
+
+Sources: Yahoo Finance; China Securities Index; MSCI end-of-day index levels. Hang Seng Tech: index level from Yahoo Finance, 2025
+close of about 5,515 as reported by Hang Seng Indexes via the press; its distance from the high is estimated from the CSOP ETF. Andra
+Markets arithmetic.
+
+2.0 The National Team: Seller, Then Buyer
+
+Central Huijin’s ETFs
+
+Exhibit 2. Value of the three largest CSI 300 ETFs listed in Shanghai, 2026 (¥ billion, units outstanding times
+closing price)
+1,000
+
+¥951bn →
+¥191bn →
+¥491bn
+
+951
+
+800
+600
+
+472
+
+427
+
+400
+
+316
+
+200
+0
+
+end-25
+
+Jan
+
+Mar
+
+May
+
+470
+
+491
+
+27 Nov
+
+18 Dec
+
+305
+191
+
+203
+
+198
+
+Jun
+
+Aug
+
+Sep
+
+Oct
+
+Sources: Shanghai Stock Exchange ETF scale data (510300 Huatai-PineBridge, 510310 E Fund, 510330 ChinaAMC), units outstanding
+on the dates shown; Yahoo Finance closing prices. Andra Markets arithmetic. Units held by all investors; Central Huijin is the largest
+holder but its own position is disclosed only twice a year.
+
+units −81%
+to end-June
+
+The state’s role changed sign during the year. Central Huijin, the domestic arm of China Investment
+Corp, is the largest holder of the big CSI 300 ETFs it bought in 2024 and 2025, and the Shanghai Stock
+Exchange’s own figures show what happened to them. The units outstanding of the three largest,
+Huatai-PineBridge, E Fund and ChinaAMC, fell from 202 billion at the end of 2025 to
+38 billion on 30 June, a 81% fall; at market prices that is ¥951 billion down to ¥191 billion. The
+redemptions started in mid-January, when the market was near its high, and continued while the CSI
+300 rose into June, which suggests the state was taking profit and cooling the rally rather than
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA EQUITIES IN 2026
+
+2 OF 6
+
+defending a floor. Bloomberg Intelligence estimated in October that Huijin raised about $231 billion
+from ETF sales in the first half. The buying resumed in July and accelerated in the autumn: units rose
+to 120.5 billion by 18 December, worth ¥491 billion, and units of the two largest STAR 50 ETFs nearly
+quadrupled from June. On 27 November the State Council named the ‘national team’ as a stabiliser for
+the first time (Andra Markets 2026-147), and on 14 December the office of the Central Financial and
+Economic Affairs Commission repeated it. The state is now a buyer of the CSI 300 near 4,000, which
+is why the mainland index, unlike Hong Kong’s, has not made a new low since 25 November.
+
+3.0 Southbound: The Mainland Keeps Buying Hong Kong
+Q3 southbound
+turnover
+−30% y/y
+
+27 Nov: State
+Council names
+the national team
+
+Stock Connect
+
+While the state was selling in Shanghai, mainland savers kept buying in Hong Kong. HKEX’s daily
+Stock Connect statistics, which we have from 27 May, show net southbound buying of HK$178 billion
+from 1 June to 21 December, with July and September the strongest months at HK$58 billion and
+HK$61 billion. October was the only month of net selling, HK$24 billion, as the AI trade broke;
+November and December have brought the buyers back, HK$22 billion and HK$24 billion, though in
+smaller size, and on Friday they sold a net HK$12.6 billion. The flows are steady but less heavy than in
+2025: southbound turnover averaged HK$107.3 billion a day in the third quarter, 30% less than a year
+earlier, HKEX reported. The mainland buyer favours what the market at home cannot offer, the
+platforms that are listed only in Hong Kong and the high-dividend state banks, and from this year
+mainland insurers may buy Hong Kong ETFs through the link. That is why the state banks are up 2331% in a falling market, while the platforms lost a third to three fifths.
+
+biggest day
+HK$23.4bn,
+3 Nov
+
+Exhibit 3. Net southbound buying of Hong Kong shares through Stock Connect, by month, June to 21 December 2026
+(HK$ billion)
+
+Oct: the
+only month
+of selling
+
+40.0
+
++60.8
+
++58.3
+
+60.0
+
++27.1
+
+20.0
+
++21.7
+
++23.9
+
+Nov*
+
+Dec (to 21)
+
++10.4
+
+0.0
+−20.0
+−24.4
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct*
+
+Source: HKEX Stock Connect daily statistics, Shanghai and Shenzhen southbound buy turnover less sell turnover, summed by Andra
+Markets. *HKEX’s files for 30 October, 23 November and 27 November could not be read, so those days are missing; daily files before 27
+May are no longer published.
+
+4.0 Chips: Records in the Accounts, Policy in the Price
+
+SMIC, Cambricon,
+export controls
+
+SMIC A/H
+premium
+91% → 179%
+
+China’s chipmakers had record years in the accounts and a round trip in the market. SMIC’s thirdquarter revenue was a record $3,190.0 million, up 34% on a year, with gross margin 29.9% against
+22.0%; it guided to 4-6% more revenue in the fourth quarter at a 26-28% margin. Cambricon, the AIchip designer meant to replace Nvidia, doubled its third-quarter revenue to ¥3.53 billion and made
+¥1.40 billion of profit, though revenue was about half of what analysts had expected. The shares
+peaked in late June and early July, when the CSI Semiconductor index reached 11,377.82, and have
+lost about 40% since; Cambricon is 42.6% below its high and Hua Hong in Hong Kong 66.3%. The
+chip stocks are now priced on policy. Washington’s remote-access rule of 19 November closed the
+route by which Chinese labs rented Nvidia capacity in Southeast Asia, and Beijing answered on 27
+November with the national-team pledge that lifted the chip index a record 17.6% (Andra Markets
+2026-147). The trade truce, and with it the suspension of the US affiliates rule, runs to 10 January 2027
+(Andra Markets 2026-104). The two listings of SMIC tell the story: its Shanghai shares are down 4.5%
+this year and its Hong Kong shares 31.1%, so the A shares now trade at 2.8 times the H-share price.
+Even after its fall, the CSI Semiconductor index trades at 85 times trailing earnings, China Securities
+Index reports, against 13 for the CSI 300; investors are paying for the substitution of Nvidia, not for
+this year’s profits.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA EQUITIES IN 2026
+
+3 OF 6
+
+CSI Semis
++37.2%, but
+−40% from Jul
+
+Exhibit 4. SMIC’s Shanghai and Hong Kong shares in 2026 (31 December 2025 = 100), with the A-share premium
+over the H share below (%)
+SMIC SHANGHAI (R1) 96
+
+SMIC HONG KONG (R1) 69
+
+both peak, 30 Jun-9 Jul
+
+same company,
+two prices
+
+150
+125
+100
+96
+75
+
+69
+
+50
+200
+
+A-share premium over H share (%)
+
+100
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (688981.SS, 0981.HK, CNY=X, HKD=X), 31 December 2025 to 21 December 2026. Lower panel:
+A-share price converted to Hong Kong dollars divided by the H-share price, less one; Andra Markets arithmetic.
+
+5.0 Property: Year Five, and the Builders Still Falling
+
+Vanke, Longfor, the
+state-owned
+
+investment
+−22.1% Jan-Nov
+
+Property is in its fifth year of decline and the shares show no floor. Investment in real-estate
+development fell 22.1% in the first eleven months and new-home sales 14.7% by value, and in October
+new-home prices fell from September in 49 of 70 cities (Andra Markets 2026-269). The listed builders
+have split by owner. The state-owned developers with access to funding held up: China Resources
+Land is down 3.8% and China Overseas 12.9%. The private and mixed-owner names did not: Longfor
+has lost 58.8%, Greentown 44.7% and Vanke’s Hong Kong shares 41.9%. Vanke, whose largest
+shareholder is Shenzhen Metro, reported a third-quarter net loss of ¥8.99 billion and is asking holders
+of a ¥1.2 billion bond due in December for a three-year extension, the press reports; it has avoided
+default only with shareholder loans and extensions since last December. The five-year loan prime rate,
+which sets mortgage costs, has not moved since May 2025. Without a household-income policy, falling
+home prices keep mainland savers in deposits, bonds and dividend shares, which is the same money
+that is bidding up the banks.
+Exhibit B. Hong Kong-listed developers in 2026 (HK$; price return to 21 December)
+
+Developer
+
+Owner
+
+21 Dec
+
+2026
+
+From 2026 high
+
+China Resources Land
+
+state
+
+26.18
+
+−3.8%
+
+−31.8%
+
+China Overseas Land
+
+state
+
+10.67
+
+−12.9%
+
+−35.4%
+
+Vanke (H share)
+
+Shenzhen Metro largest
+
+1.905
+
+−41.9%
+
+−52.8%
+
+Greentown
+
+mixed
+
+4.64
+
+−44.7%
+
+−59.8%
+
+Longfor
+
+private
+
+3.52
+
+−58.8%
+
+−66.5%
+
+Country Garden
+
+private, restructured
+
+0.10
+
+−75.9%
+
+−75.6%
+
+Sources: Yahoo Finance closes (1109, 0688, 2202, 3900, 0960, 2007.HK); National Bureau of Statistics as in Andra Markets 2026-269;
+Vanke’s loss and bond request as reported by Longbridge and Chiang Rai Times (secondary). Country Garden’s price reflects shares
+issued in its 2025-26 restructuring.
+
+6.0 Earnings, Valuation and the Winners
+CSI 300
+14.3× → 13.1×
+
+Cheap, and getting cheaper
+
+Lower prices have not made the markets dear, because earnings fell less than prices. The CSI 300
+trades at 13.1 times trailing earnings, China Securities Index reports, against 14.3 at the end of 2025;
+with the index down 13.9%, that implies index earnings about 6% lower on our arithmetic. The Hang
+Seng was on 11.7 times trailing and 9.6 times forward earnings at the end of November, Siblis
+Research estimates, with index earnings down 2% over the year. The spread of returns inside the
+market is wider than the averages: the state banks and Moutai rose, the platforms, carmakers and
+private builders fell 30-60%, and the gap follows one line, whether the company pays a reliable
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA EQUITIES IN 2026
+
+4 OF 6
+
+state-owned
+hold up
+
+dividend in a year when the ten-year government bond yields about 1.5% (Andra Markets 2026-269).
+Alibaba and Tencent, the two largest technology weights, are down 40.9% and 41.7% because their AI
+spending has turned free cash flow negative (Andra Markets 2026-244); the index cannot recover
+without them, and their cash burn is still rising.
+
+HSI 11.7×
+trailing
+
+Exhibit 5. Selected China and Hong Kong shares and indices in 2026, to 21 December (%)
+China Construction Bank
+ICBC
+Kweichow Moutai (Shanghai)
+Cambricon (Shanghai)
+HSBC
+Hua Hong (Hong Kong)
+China Resources Land
+SMIC (Shanghai)
+Hang Seng Index
+HKEX
+CSI 300
+SMIC (Hong Kong)
+Hang Seng Tech
+BYD
+Alibaba
+Tencent
+Vanke (H share)
+Longfor
+
++31.3%
++23.5%
++9.0%
++0.7%
+−2.1%
+−2.2%
+−3.8%
+−4.5%
+−13.3%
+−13.4%
+−13.9%
+−31.1%
+−33.9%
+−40.8%
+−40.9%
+−41.7%
+−41.9%
+
+dividends
+up, AI and
+builders down
+
+−58.8%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Sources: Yahoo Finance daily closes in local currency, 31 December 2025 to 21 December 2026 (Hong Kong listings unless stated);
+China Securities Index; Hang Seng Tech from its index level. Price returns, dividends excluded.
+
+7.0 The IPO Market: Record Money, Poor After-Market
+
+130 listings in
+eleven months
+
+Jan-Sep
+HK$388bn vs
+HK$188bn
+
+Hong Kong has had a record listing pace even as its index fell. HKEX’s year in review, published on
+Monday, counts 130 listings that raised HK$410.3 billion in the first eleven months, second in the
+world behind Nasdaq and its SpaceX and Anthropic deals (Andra Markets 2026-197), and more than
+HK$607 billion of follow-on and equity-linked issuance. In the first nine months IPO money more
+than doubled, to a nine-month record of HK$388.4 billion from HK$188.3 billion. The largest was
+Zhongji InnoLight’s HK$61.4 billion H-share listing in July, the second-largest technology IPO in
+Hong Kong’s history, followed by mainland groups such as Luxshare and Chaozhou Three-Circle;
+Alibaba’s chip unit T-Head has applied. The after-market has been harsh, as in New York: InnoLight is
+44.5% below its first-day close, Three-Circle 46.0% and Luxshare 26.1%, and of the January AI
+debutants MiniMax is 28.2% below its first close while Zhipu is still more than four times above it,
+despite a 77% fall from June. Supply has met a falling market: HK$1 trillion of new and follow-on
+shares this year is a large weight for a market whose cash turnover rose only 2%.
+Exhibit C. Selected 2026 Hong Kong listings and their after-market (HK$)
+
+Company
+
+Listed
+
+First-day close
+
+21 Dec
+
+Change
+
+Zhipu (2513)
+
+Jan
+
+131.50
+
+565.00
+
++329.7%
+
+MiniMax (0100)
+
+Jan
+
+345.00
+
+247.60
+
+−28.2%
+
+Luxshare (2475)
+
+Jul
+
+62.30
+
+46.02
+
+−26.1%
+
+Chaozhou Three-Circle (6951)
+
+Jul
+
+105.00
+
+56.65
+
+−46.0%
+
+Zhongji InnoLight (3308)
+
+Jul, HK$61.4bn
+
+960.00
+
+533.00
+
+−44.5%
+
+407.80 (end-2025)
+
+353.20
+
+−13.4%
+
+HKEX (0388), the exchange
+
+Sources: HKEX 2026 Year in Review (21 December 2026) and third-quarter 2026 results (6 November 2026) for listing counts and funds
+raised; Yahoo Finance for first-day and latest closes. First-day close is the first daily bar, not the offer price.
+
+8.0 Our Reading
+HSI range
+20,500-24,500
+
+Own what the state and the savers own
+
+China’s markets end 2026 cheap, supported and unloved. The support is real but selective: the state
+buys the CSI 300 when it falls toward 4,000 and sold it as it rose toward 5,000, so it caps volatility in
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA EQUITIES IN 2026
+
+5 OF 6
+
+HKEX shares
+−13.4%
+
+both directions, and the mainland buyer in Hong Kong wants dividends more than growth. Neither will
+buy the platforms out of their AI spending or the builders out of their debts.
+We expect the Hang Seng to trade between 20,500 and 24,500 into the National People’s Congress in
+March, and the CSI 300 between 3,800 and 4,400. We prefer the state banks, the telecoms and the Ashare large caps the national team holds to the technology index, and we would add to Alibaba and
+Tencent only when their capital spending stops rising. The chip stocks are a policy trade with record
+accounts; at 2.8 times its H-share price, SMIC’s Shanghai line prices more policy than the Hong Kong
+one, which we prefer. What would change our view is a household-income package at the NPC or a
+fall in the platforms’ capital spending. The risks are the end of the truce on 10 January and a stronger
+dollar.
+Exhibit D. The Hang Seng into the March NPC: the desk’s scenarios
+
+Scenario
+
+Hang Seng
+
+Odds What it needs
+
+Truce extended, modest NPC budget
+
+21,500-24,500
+
+50% southbound and state buying hold
+
+Household package at the NPC
+
+24,500-27,000
+
+20% consumption support, capex peaking
+
+Truce lapses, chip controls widen
+
+19,000-21,500
+
+30% tariffs back; dollar stronger
+
+Source: Andra Markets Equity Strategy Desk. Odds are the desk’s judgement, not market pricing.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+10 Jan 2027
+
+US-China truce and affiliates-rule suspension end
+
+tariffs, chip controls, rare earths
+
+Mid-Jan 2027
+
+China’s December data and fourth-quarter GDP
+
+whether the home economy is turning
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike; the dollar and EM flows
+
+Mid-Feb 2027
+
+Licence deadline under the remote-access rule
+
+Southeast Asian compute for Chinese labs
+
+Mar 2027
+
+NPC: growth target, deficit, household support
+
+the case for consumption and property
+
+Feb-Mar 2027
+
+Alibaba and Tencent results
+
+whether capex has peaked
+
+Daily
+
+Southbound flows; CSI 300 ETF units
+
+the two buyers of last resort
+
+Sources: Andra Markets 2026-104 and 2026-147 (truce and licence dates); NPC usual timetable; companies’ usual reporting calendars.
+Dates marked by month are expected, not announced.
+
+reading: cheap, propped and unloved. the state caps the swings and
+mainland savers buy the dividends; own the banks, not the platforms or
+the builders, until capex peaks
+Methodology and Source Notes
+Method. Index levels are from Yahoo Finance (Hang Seng, Hang Seng China Enterprises, Shanghai Composite, S&P 500), China
+Securities Index (CSI 300, CSI Semiconductor, P/E) and MSCI (Emerging Markets, China); the Hang Seng Tech index history is
+charted through the CSOP ETF because Yahoo gives only its latest level, and its 2025 close is as reported by the press. Southbound
+flows are buy less sell turnover from HKEX’s daily Stock Connect files; three days could not be read and days before 27 May are no
+longer published. ETF units are from the Shanghai Stock Exchange; holdings by Central Huijin itself are not disclosed daily, and the
+Bloomberg Intelligence estimate is secondary. SMIC’s results and HKEX’s statistics are from the companies; Cambricon’s results,
+Vanke’s loss and bond request, the Hang Seng P/E (Siblis Research), the 14 December commission statement and the affiliates-rule
+date are from press and data reports and are secondary. Share returns are price returns in local currency. Data as of 22 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; China Securities Index; MSCI; HKEX (Stock Connect daily statistics, 2026 Year in Review, Q3
+2026 results); Shanghai Stock Exchange; SMIC; Cambricon via SCMP and TechNews; Bloomberg Intelligence via Bloomberg; Siblis
+Research; Longbridge; Andra Markets 2026-104, 2026-147, 2026-197, 2026-244 and 2026-269.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA EQUITIES IN 2026
+
+6 OF 6
+
+risk: truce
+ends 10 Jan

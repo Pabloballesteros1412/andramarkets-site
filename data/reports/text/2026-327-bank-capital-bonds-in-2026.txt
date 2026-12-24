@@ -1,0 +1,883 @@
+Andra Markets · Global Markets Research
+Credit · Bank Capital
+
+Thematic Research
+Report No. 2026-327 · Thursday, 24 December 2026
+
+Sector Review · AT1 CoCos, Tier 2 and US bank preferreds after a year of rate hikes
+
+Bank Capital Bonds in 2026:
+The Spread Held, the Coupon
+Rose
+Three years after Credit Suisse, the bonds that absorb a bank’s losses had a quiet year in a
+loud market. European AT1s returned more than investment-grade bonds and far more
+than American bank preferreds, their spreads touched record lows in August, and the banks
+kept calling them. What changed was the price of new money. This report reads returns,
+spreads, issuance, calls, the Swiss legacy, the US preferred market and 2027.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Invesco USD AT1 CoCo fund has returned 1.2% this year to Wednesday,
+
+< 200 bp in
+August, a
+record
+
+against −1.9% for the main investment-grade bond fund, +0.4% for high yield and −5.5% for the
+largest US preferred fund. Spreads on contingent convertibles fell below 200 basis points for the first
+time in August, according to Bloomberg, and have widened only modestly since the Fed began to hike.
+Coupons did the adjusting: HSBC paid 6.75% for a dollar AT1 in May and 7.625% in November, U.S.
+Bancorp 7.20% for a preferred in October. Banks kept calling, and have already raised money for
+nearly two thirds of the larger 2027 calls. The Credit Suisse write-down is still unresolved in court. The
+asset class is pricing calls as certain and spreads as stable. We prefer Tier 2 and high-reset AT1s to lowreset bonds and long fixed-rate preferreds for 2027.
+USD AT1 fund, 2026 total
+return
+
+US preferred fund (PFF),
+2026
+
++1.2%
+
+−5.5%
+
+Invesco AT1; IG fund
+−1.9%; HY +0.4%
+
+total return; −8.1% since
+13 Aug
+
+HSBC dollar AT1 coupon
+
+EUR AT1 supply, 2026
+
+7.625%
+
+€15bn+
+
+5 Nov, T+300 bp; 6.750%
+at T+251 bp in May
+
+to 30 Oct (ING); Tier 2
+€27bn; €20bn seen in 2027
+
+AT1 +1.2%;
+PFF −5.5%
+
+HSBC: 6.75%
+→ 7.625%
+
+Exhibit 1. Total return in 2026: USD AT1 CoCos, US investment grade, US high yield and US preferreds (31
+December 2025 = 100); AT1 minus preferreds in points below
+USD AT1 (R1) 101.2
+
+US HY (R1) 100.4
+
+US IG (R1) 98.1
+
+Iran war:
+AT1 −3.2%
+in a month
+
+US PREFS (R1) 94.5
+102.5
+
+101.2
+100.4
+100.0
+98.1
+
+97.5
+
+95.0
+94.5
+92.5
+10
+
+AT1 minus US preferreds (pts)
+
+AT1 ahead of
+preferreds by
+6.8 pts
+
+5
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes and distributions, 31 December 2025 to 23 December 2026: Invesco USD AT1 CoCo Bond UCITS
+ETF (AT1.L, accumulating), iShares LQD, HYG and PFF with distributions reinvested. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BANK CAPITAL BONDS IN 2026
+
+1 OF 6
+
+1.0 Returns
+5-year UST
+3.73% → 4.86%
+
+Short calls beat long coupons
+
+In a year when the five-year Treasury yield rose 113 basis points to 4.86%, a bond’s return depended
+on how long the market expected to wait for its money. Dollar AT1s are priced to a call five to ten
+years away, and the coupon covered most of the price loss: the Invesco fund, which tracks an iBoxx
+index of developed-market AT1s, returned 1.2% to 23 December. The investment-grade fund LQD,
+with its longer duration, lost 1.9%, and high yield returned 0.4% as spreads widened (Andra Markets
+2026-222 and 2026-223). American preferreds did worst: PFF lost 5.5%, the Invesco preferred fund
+PGX, which holds long fixed-rate issues, 9.2%, while the floating-rate VRP gained 0.6%. The pattern
+held in both stresses. When the Iran war began, AT1s fell 3.2% between 27 February and 30 March,
+more than investment grade; since the Fed’s first hike they are 0.3% higher while preferreds are down
+5.3%. The AT1 market behaved like short credit, not like equity.
+
+since 15 Sep:
+AT1 +0.3%,
+PFF −5.3%
+
+Exhibit 2. Total return in 2026 to 23 December, bank capital and other US dollar credit funds (%)
++1.2%
+
+USD AT1 (Invesco)
+
++0.6%
+
+Variable-rate preferreds (VRP)
+
++0.4%
+
+US high yield (HYG)
+−1.9%
+
+US investment grade (LQD)
+
+−2.0%
+
+AT1, multi-currency (WisdomTree)
+
+−2.7%
+
+Preferred and income (FPE)
+−5.5%
+
+US preferreds (PFF)
+−7.1%
+
+US preferreds (PFFD)
+Fixed-rate preferreds (PGX)
+
+−9.2%
+
+−10.0%
+
+−8.0%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
+fixed-rate
+preferreds
+lost most
+
+Source: Yahoo Finance closes and distributions, 31 December 2025 to 23 December 2026, distributions reinvested. AT1 funds: Invesco
+USD AT1 CoCo (AT1.L) and WisdomTree AT1 CoCo (COCB.L, which also holds euro and sterling bonds). Preferred funds: VRP, FPE,
+PFF, PFFD, PGX. Andra Markets arithmetic.
+
+2.0 Spreads
+Sep: 207 →
+232 bp; long-run
+average ≈ 420
+
+A record low, then a gentle rise
+
+Spreads on bank capital started the year near their tightest and went tighter. The global CoCo index fell
+below 200 basis points over government bonds for the first time in the week to 20 August, Bloomberg
+reported, when its average yield was 5.7%, and AT1s had been 75% less volatile than high-grade
+corporate bonds over rolling ten-day periods, after twice as volatile during the war. September reversed
+part of it: GAM’s Romain Miginiac measured AT1 spreads widening from about 207 to
+232 basis points, against a long-run average near 420, as more than $6.5 billion of new bonds met the
+Fed’s first hike and many fell one to two points below issue. By the end of October ING put the euro
+AT1 index only 19 basis points wider for the year, near its two-year median of 295 over swaps.
+Ordinary credit widened more: the US BB spread rose from 169 to 208 basis points and euro high yield
+from 270 to 352. Bank capital is the one part of credit that did not reprice for the hikes.
+
+EUR AT1 ≈
+asw+295 bp
+
+Exhibit 3. Credit spreads in 2026: US BBB and BB corporates and euro high yield, option-adjusted (basis points)
+Euro high yield
+
+US BB
+
+US BBB
+352
+
+350
+300
+250
+
+208
+
+200
+150
+
+121
+
+100
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: ICE BofA indices via FRED (BAMLC0A4CBBB, BAMLH0A1HYBB, BAMLHE00EHYIOAS), daily, 31 December 2025 to 23
+December 2026. AT1 indices are not published on FRED; AT1 spread levels in the text are from GAM, Bloomberg and ING.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BANK CAPITAL BONDS IN 2026
+
+2 OF 6
+
+highs of the
+year on
+15-16 Dec
+
+3.0 Issuance
+T+251 bp
+→ T+300 bp
+
+Smaller supply, higher coupons
+
+Supply fell from 2025’s record. ING counted a little over €15 billion of euro AT1s by 30 October, in
+line with its forecast, and €27 billion of euro Tier 2, short of the €30 billion it expected; September
+alone brought more than $6.5 billion of AT1s, GAM said, against $30 billion of orders. The dollar
+deals filed with the SEC show how the price moved. HSBC sold $1.5 billion at 6.75% in May, 251
+basis points over Treasuries, and $1.5 billion at 7.625% on 5 November, at 300; Santander paid 7.25%
+in May for a bond that cannot be called for ten years. Barclays paid 8.625% for £750 million in
+November, 421 over sterling swaps. HSBC alone raised $5.5 billion in four dollar AT1s, more than any
+other bank in our sample. Banks are also stretching first calls, to seven and ten years, which moves
+extension risk onto the investor. The spread on old bonds held; the cost of new ones rose with the
+Treasury curve and a little more.
+
+Barclays:
+8.625% in
+sterling
+
+Exhibit A. AT1 deals registered with the SEC in 2026
+
+Issuer
+
+Priced
+
+Size
+
+Coupon First reset
+
+Margin at issue
+
+HSBC Holdings
+
+17 Mar
+
+$1.25bn
+
+6.750% Sep 2031
+
+T+291 bp
+
+HSBC Holdings
+
+17 Mar
+
+$1.25bn
+
+7.000% Mar 2036
+
+T+280 bp
+
+HSBC Holdings
+
+11 May
+
+$1.50bn
+
+6.750% May 2033
+
+T+251 bp
+
+Banco Santander
+
+27 May
+
+$1.50bn
+
+7.250% Jun 2036
+
+T+284 bp
+
+Barclays
+
+2 Nov
+
+£750m
+
+8.625% Mar 2034
+
+swaps+421 bp
+
+HSBC Holdings
+
+5 Nov
+
+$1.50bn
+
+7.625% May 2032
+
+T+300 bp
+
+Sources: issuers’ pricing term sheets (Form FWP) via SEC EDGAR. The margin is the reset spread over the five-year Treasury (sterling
+swap rate for Barclays) fixed at pricing. Bonds callable in the six months before the first reset date (Santander: on it). Many euro and
+Swiss deals are not SEC-registered and are not shown.
+
+4.0 Calls and Extensions
+extension
+risk 6% in Sep
+(GAM)
+
+A bank calls an AT1 when it can refinance more cheaply than the bond’s reset coupon; otherwise it
+may leave it outstanding, and the bond is then priced to perpetuity. Banks kept calling in 2026, ING
+says, and the market expects them to keep doing so: the share of AT1s priced to perpetuity rather than
+to call rose only to 6% in September, near its historical low, GAM measured. Bloomberg reported on
+11 December that banks have already raised money for nearly two thirds of the major calls due in
+2027, some more than a year ahead. The risk is that the market has stopped telling bonds apart. The
+yield gap between AT1s with high and low reset spreads is near its narrowest in more than four years,
+Morgan Stanley says, and the dispersion of reset spreads hit a record low this year. HSBC’s March pair
+shows how little investors charge for a later call: the bond that resets in 2036 carries a smaller reset
+margin, 280 basis points, than the one that resets in 2031, at 291. ING sees a few near-term bonds with
+resets below 380 basis points but low extension risk for them. If one large bank skips a call in a weak
+market, the low-reset bonds will reprice together.
+
+4.5 Tier 2 Against AT1
+AT1 over
+callable T2
+≈ 150 bp
+
+Priced as if no bank will skip
+
+Half the spread, far less structure
+
+Tier 2 is the quieter half of bank capital, and in 2026 it was the better buy for its risk. It is dated, its
+coupons cannot be cancelled and it absorbs losses only when a bank is failing, yet ING puts the gap
+between euro AT1s and callable Tier 2 at only about 150 basis points over swaps. ING also finds that
+AT1s rated BBB− now trade at the same spreads as those rated BB+ and BB−, another sign that the
+market is paying little for quality. It is cheaper for the banks too, though it counts only toward total
+capital, not Tier 1. Supply tells the same story: banks sold nearly twice as much euro Tier 2 as AT1 this
+year. Tier 2 trades with investment grade, and investment grade barely moved: the US BBB corporate
+spread, the nearest index we can chart, rose only from 101 to 121 basis points this year after a low of
+92 in May, while the BB spread rose almost twice as much. An investor gives up about half the AT1
+spread in Tier 2 and removes the coupon, trigger and extension risks.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+2/3 of 2027
+calls already
+funded
+
+BANK CAPITAL BONDS IN 2026
+
+3 OF 6
+
+BBB− AT1s =
+BB AT1s
+
+5.0 The Credit Suisse Legacy
+CS write-down
+≈ CHF 16bn
+($17bn)
+
+Still in court, still in the rules
+
+The write-down of about CHF 16 billion of Credit Suisse AT1s in March 2023 still shapes the market.
+In October 2025 the Federal Administrative Court ruled that FINMA’s order lacked a legal basis;
+FINMA and UBS appealed, and the Federal Supreme Court let the write-down stand while it decides.
+We found no ruling on the merits as of mid-November, and the bonds remain worthless pending one.
+Switzerland also faces investment-treaty claims. The rules moved further. The Federal Council chose
+in its final capital ordinance not to change the treatment of AT1s for now, and on 23 September the
+upper house of parliament voted for UBS to back its foreign subsidiaries with 90% common equity,
+rejecting a proposal to allow AT1s for half. UBS says that would need about $16 billion more CET1,
+on top of $15 billion already required since the takeover. The lower house votes next. Switzerland is
+the one market where AT1s are losing their role in bank capital. Elsewhere ING sees no sign of AT1s
+being phased out, though an EU review of buffers could trim issuance slightly.
+
+UBS: $16bn
+more CET1
+
+Exhibit E. Three kinds of bank capital bond compared
+
+Feature
+
+European AT1 (CoCo)
+
+European Tier 2
+
+US bank preferred
+
+Maturity
+
+perpetual
+
+dated, at least 5 years
+
+perpetual
+
+Coupon
+
+discretionary, non-cumulative
+
+contractual
+
+discretionary, noncumulative
+
+Loss
+absorption
+
+write-down or conversion at a CET1 trigger,
+or at non-viability
+
+at non-viability
+
+below debt; no trigger
+
+First call
+
+usually 5 to 10 years
+
+usually 1 year before
+maturity
+
+usually 5 years
+
+2026 return
+proxy
+
++1.2% (USD AT1 fund)
+
+no fund available
+
+−5.5% (PFF)
+
+Sources: EU Capital Requirements Regulation (Articles 52 and 63) and UK and Swiss equivalents for AT1 and Tier 2; the term sheets in
+Exhibits A and C for typical call structures; returns as in Exhibit 2. Simplified; terms vary by issue.
+
+Exhibit B. The Credit Suisse legacy: the court case and the Swiss rules
+
+Date
+
+Event
+
+Status
+
+19 Mar 2023
+
+FINMA orders AT1 write-down at the UBS takeover
+
+≈ CHF 16bn written off
+
+Oct 2025
+
+Federal Administrative Court: order unlawful
+
+FINMA and UBS appeal
+
+10 Dec 2025
+
+Federal Supreme Court grants suspensive effect
+
+bonds stay written down
+
+2026
+
+Capital ordinance final; AT1 changes deferred
+
+awaits international work
+
+23 Sep 2026
+
+Council of States: 90% CET1 for foreign units
+
+UBS: +$16bn CET1
+
+2027
+
+National Council vote; Supreme Court ruling
+
+both pending
+
+Sources: UBS media release (23 September 2026); Swiss Federal Department of Finance, too-big-to-fail FAQ (April 2026); Lindemann
+Law and Oxford Business Law Blog on the court case; IISD on treaty claims. Court steps as reported; we did not read the judgments.
+
+6.0 US Bank Preferreds
+spread over
+5-year: 1.87
+to 2.38 pts
+
+The losers of the year
+
+American bank preferreds are the US cousin of the AT1: perpetual, non-cumulative, callable after five
+years, but without a conversion trigger. They had a poor year because many are long fixed-rate
+securities sold when rates were low. Bloomberg reported in November that a $22 billion group of
+fixed-for-life bank preferreds from the pandemic years had lost 8.5% this year and nearly 40% since
+issue, and that every issuer had skipped the chance to redeem them. New issues reset every five years
+against the Treasury, and their coupons rose with it: Charles Schwab paid 6.10% in April, BNY Mellon
+6.15% in July and 7.125% in October, U.S. Bancorp 7.20% two days later. The spread over the fiveyear Treasury stayed between 1.87 and 2.38 points, so the whole rise came from rates. The final capital
+rule of 10 December lowers the need for this capital (Andra Markets 2026-186), which is why supply
+is shrinking. Preferred buyers paid for duration, not for credit.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BANK CAPITAL BONDS IN 2026
+
+4 OF 6
+
+fixed-for-life:
+−8.5%; ≈ −40%
+from issue
+
+Exhibit 4. US bank preferreds sold in 2026: coupon to first reset and the five-year Treasury yield on the trade date
+(%)
+Coupon
+8.00
+6.00
+
+6.25
+
+6.10
+
+3.86
+
+4.00
+
+coupon
+followed the
+Treasury
+
+Five-year Treasury
+
+4.28
+
+4.28
+
+BNY 16 Jul
+
+M&T 16 Jul
+
+4.12
+
+7.12
+
+6.75
+
+6.62
+
+6.15
+
+7.20
+
+6.35
+
+4.37
+
+4.94
+
+4.95
+
+BNY 19 Oct
+
+USB 21 Oct
+
+4.33
+
+2.00
+0.00
+
+Schwab 20 Apr Truist 12 May
+
+Citizens 21 Jul
+
+State St 5 Aug
+
+Sources: issuers’ pricing term sheets (Form FWP) via SEC EDGAR; five-year Treasury constant-maturity yield from FRED (DGS5).
+Schwab, Truist, BNY Mellon, State Street, Citizens and U.S. Bancorp: fixed-rate reset; M&T: fixed perpetual ($25 retail).
+
+Exhibit C. US bank preferred issues of 2026
+
+Issuer
+
+Trade date
+
+Size
+
+Coupon
+
+Reset spread First reset
+
+Charles Schwab (Series L)
+
+20 Apr
+
+$1.50bn
+
+6.100%
+
++2.250% Jun 2031
+
+Truist (Series S)
+
+12 May
+
+$0.50bn
+
+6.250%
+
++2.129% Jun 2031
+
+BNY Mellon (Series N)
+
+16 Jul
+
+$0.50bn
+
+6.150%
+
++1.868% Sep 2031
+
+Citizens (Series J)
+
+21 Jul
+
+$0.40bn
+
+6.750%
+
++2.379% Oct 2031
+
+State Street (Series L)
+
+5 Aug
+
+$0.50bn
+
+6.350%
+
++2.023% Sep 2031
+
+BNY Mellon (Series O)
+
+19 Oct
+
+$1.25bn
+
+7.125%
+
++2.192% Dec 2031
+
+U.S. Bancorp (Series P)
+
+21 Oct
+
+$1.00bn
+
+7.200%
+
++2.269% Jan 2032
+
+Sources: pricing term sheets (Form FWP) via SEC EDGAR. Reset spread over the five-year Treasury rate. M&T’s $600m 6.625% Series L
+(16 July) is fixed for life and not shown. Our search covered SEC-registered issues of the larger US banks that do not issue structured
+notes; JPMorgan, Bank of America, Citigroup, Wells Fargo, Goldman Sachs and Morgan Stanley were not searched.
+
+7.0 The Outlook for 2027
+AT1 net
+supply ≈ +€6bn
+
+More supply, less room to tighten
+
+Next year brings more paper into a market that has little room to tighten. ING expects €20 billion of
+euro AT1s against €14 billion of calls, and €35 billion of Tier 2, and it sees more scope for spreads to
+stay wide than to narrow. The rates backdrop is harder than in 2026: the Fed is at 4.00-4.25% with a
+third hike priced for January (Andra Markets 2026-305), the ECB raised its deposit rate to 2.75% on
+17 December and left the door open to more (Andra Markets 2026-276), and French bank AT1s
+already trade wide of other countries’ on sovereign worries. Bank fundamentals are the support:
+European banks earn returns of 11% on equity, with bad loans at 1.83% (Andra Markets 2026-265),
+and HSBC, Barclays and Santander all raised capital this year without strain. Carry, not spread, is what
+AT1s can offer in 2027, and carry is worth most in the bonds least likely to be extended.
+
+T2 €35bn
+(ING)
+
+Exhibit 5. Euro bank capital supply and calls: 2026 to 30 October and ING’s forecasts for 2027 (€ billion)
+40
+
+calls cover
+70% of 2027
+AT1 supply
+
+35
+
+35
+30
+
+27
+
+25
+20
+
+20
+15
+
+15
+
+14
+
+10
+5
+0
+
+AT1, 2026 to Oct
+
+AT1, 2027 f
+
+AT1 calls, 2027
+
+Tier 2, 2026 to Oct
+
+Tier 2, 2027 f
+
+Source: ING Research, ‘Why AT1 still matters in 2027’ (30 October 2026). 2026 figures are issuance to that date; ING expected €30bn of
+Tier 2 for the full year. Euro-denominated deals only.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BANK CAPITAL BONDS IN 2026
+
+5 OF 6
+
+Exhibit D. What to watch for bank capital in 2027
+
+When
+
+Event
+
+Why it matters
+
+Jan
+
+Primary market reopens; first-quarter calls
+
+the price of new AT1s after the hikes
+
+26-27 Jan
+
+FOMC
+
+a third hike would weigh on preferreds
+
+Feb to Mar
+
+European banks’ full-year results
+
+capital ratios and 2027 call plans
+
+2027
+
+Swiss National Council vote on UBS capital
+
+the role of AT1s in Switzerland
+
+2027
+
+Federal Supreme Court on the CS write-down
+
+precedent for regulators’ powers
+
+1 Jan 2028
+
+US final capital rules effective
+
+less need for US preferreds
+
+Sources: Federal Reserve FOMC calendar; UBS (23 September 2026); Federal Reserve Board (10 December 2026); ING (30 October
+2026). European results dates follow each bank’s usual schedule.
+
+8.0 Our Reading
+prefer T2 and
+high-reset AT1
+
+what would
+change it
+
+Own the coupon, not the structure
+
+Bank capital bonds came through a year of hikes, a war and a regional-bank failure with their spreads
+close to record lows, because the banks behind them are strong and the market trusts them to call. That
+trust is the risk. When reset spreads stop mattering, the bonds most likely to be extended trade like the
+safest, and the protection that a high reset offers is free. We prefer Tier 2 and high-reset AT1s from
+large, profitable banks to low-reset bonds, and new dollar AT1s at 7.5% or more to fixed-rate US
+preferreds, which still carry long duration in a hiking cycle. Among preferreds, the new fixed-rate reset
+issues at 7% are fairly priced; the pandemic-era fixed-for-life issues are cheap only if rates fall.
+Two things would change this reading. A large bank skipping a call on a low-reset AT1 would widen
+the whole low-reset group at once and make the high-reset bonds look cheap in hindsight. A Fed that
+pauses in January with the five-year back below 4.5% would favour the long fixed-rate preferreds that
+lost most this year. The coupon is real; the call is a promise.
+
+reading: the spread held, the coupon rose. own the carry in tier 2 and
+high-reset at1s; the market is pricing every call as certain, and that is
+the risk
+Methodology and Source Notes
+Method. This report is based on the pricing term sheets (Form FWP) of the 2026 AT1 deals of HSBC, Banco Santander and Barclays
+and the preferred deals of Charles Schwab, Truist, BNY Mellon, M&T, Citizens, State Street and U.S. Bancorp via SEC EDGAR;
+UBS’s statement of 23 September 2026; ICE BofA spread indices and Treasury yields via FRED; and Yahoo Finance closes and
+distributions to 23 December for the AT1, preferred and bond funds, which stand in for indices we could not access. Fund returns
+include fees and the Invesco AT1 fund holds dollar bonds only. Secondary, not checked against the original: AT1 spread and extension
+measures (GAM via RankiaPro, 19 November), the CoCo index spread and volatility (Bloomberg via WealthManagement.com, 20
+August), the call-funding and reset-dispersion figures (Bloomberg via Swissinfo, 11 December), the fixed-for-life preferred returns
+(Bloomberg, 12 November), euro supply and forecasts (ING, 30 October), and the Credit Suisse court steps (law-firm and academic
+commentary). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. HSBC Holdings, Banco Santander, Barclays, Charles Schwab, Truist, BNY Mellon, M&T, Citizens, State Street,
+U.S. Bancorp (SEC EDGAR); UBS; Swiss Federal Department of Finance; FRED; ICE BofA; ING Research; GAM; Bloomberg;
+Yahoo Finance; Andra Markets 2026-186, 2026-222, 2026-223, 2026-265, 2026-276 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BANK CAPITAL BONDS IN 2026
+
+6 OF 6
+
+risk: one
+skipped call

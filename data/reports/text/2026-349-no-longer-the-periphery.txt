@@ -1,0 +1,973 @@
+Andra Markets · Global Markets Research
+Rates · Euro Area Periphery
+
+Thematic Research
+Report No. 2026-349 · Thursday, 24 December 2026
+
+Analysis · Greece, Portugal and Ireland: spreads, ratings, surpluses, stock markets and banks
+
+No Longer the Periphery:
+Greece and Portugal Pay Less
+Than France
+Fourteen years after Greece’s ten-year spread over the Bund reached 27 percentage points,
+it is 89 basis points, less than Italy’s and France’s. Portugal pays 45 and Ireland 13. All
+three run budget surpluses, Portugal won two upgrades this year, and Athens and Lisbon
+beat the euro area’s big markets again. This report reads the spreads, the ratings, the
+public finances, the stock markets, the banks and the valuations.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Greece’s ten-year bond yielded 4.15% on Wednesday, 89 basis points over the
+
+debt: 209%
+→ 145%
+
+Bund, against 107 for Italy and 144 for France; Portugal’s paid 3.71%, a spread of 45, and Ireland’s 13.
+The three former bail-out countries ran budget surpluses in 2025 while France ran a deficit of 5.1% of
+GDP, and Greek debt has fallen from 209% of GDP in 2020 to 145%. 2026 was harder than 2025: the
+energy shock and three ECB hikes pushed every spread wider in the autumn, Greece’s from 62bp in
+January to 99bp in October, and the Athens index is 9.5% below its September high. Even so, Athens is
+up 16.8% this year and Lisbon 18.1%, against 7.7% for the Euro Stoxx 50. Our reading: prefer
+Portuguese and Greek bonds to French ones, and Greek banks to the Greek index.
+Greece 10-year spread
+over Bund, 23 Dec
+
+89bp
+63bp in Dec 2025
+(monthly); 2,739bp in Feb
+2012
+
+Portugal 10-year spread
+
+Greek public debt, 2025
+
+45bp
+
+145.4%
+
+upgraded by Fitch (A+)
+and Moody’s (A2)
+
+of GDP; 209.4% in 2020
+(Eurostat)
+
+Athens General Index,
+2026
+
+Italy 120
+
+France 152
+
+PSI +18.1%; Euro Stoxx
+50 +7.7%
+
+Portugal 45
+300
+
+Greece, Oct 2022: 268
+
+250
+200
+152
+150
+120
+
+100
+90
+50
+45
+0
+
+Bund: below
+zero → 3.3%
+
+German ten-year yield (%)
+2.0
+
+0.0
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+ECB, MONTHLY AVERAGES, JAN2021-NOV2026
+
+Andra Markets
+
+Source: European Central Bank, long-term interest rates for convergence purposes (ten-year benchmark yields, monthly averages),
+January 2021 to November 2026. Spreads: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Athens +16.8%,
+Lisbon +18.1%
+
++16.8%
+
+Exhibit 1. Ten-year government bond spreads over Germany since 2021: Greece, Portugal, Italy and France, with
+the German ten-year yield (basis points; % below)
+Greece 90
+
+Greece 89bp,
+France 144bp
+
+EUROPE’S FORMER PERIPHERY
+
+1 OF 6
+
+France now
+above all
+of them
+
+1.0 The Spreads
+Greece below
+France since
+Aug 2025
+
+France crossed over
+
+The ranking of the euro area’s bond markets has turned over. On the ECB’s monthly averages Greece
+has paid less than Italy for ten years since the start of 2023, and less than France in every month since
+August 2025 except March to May this year; Portugal has paid less than Spain since 2023 and less than
+France since mid-2024; Italy itself dropped below France in August. On Wednesday’s closes the tenyear paid 4.15% in Athens, 3.71% in Lisbon and 3.39% in Dublin, against 3.82% in Madrid, 4.32% in
+Rome and 4.70% in Paris, with the Bund at 3.26% (Andra Markets 2026-306). This was not a quiet
+year. The war with Iran and three ECB rate increases lifted the Bund from 2.8% to 3.3%, and the
+spreads widened with it: Greece’s from 62bp in January to 99bp in October, Portugal’s from 38bp to
+50bp. Both have narrowed since, and Greece has still never yielded less than Spain, whose economy
+and rating remain a step ahead.
+
+never below
+Spain
+
+Exhibit A. Ten-year yields and spreads over the Bund, December 2025 and 23 December 2026
+
+Yield, Dec
+2025
+
+Spread, Dec
+2025
+
+Yield, 23
+Dec
+
+Spread, 23
+Dec
+
+Change in
+spread
+
+Debt 2025, %
+GDP
+
+Ireland
+
+3.01%
+
+20bp
+
+3.39%
+
+13bp
+
+−7bp
+
+34.8
+
+Portugal
+
+3.14%
+
+33bp
+
+3.71%
+
+45bp
+
++12bp
+
+89.2
+
+Spain
+
+3.27%
+
+46bp
+
+3.82%
+
+56bp
+
++10bp
+
+100.5
+
+Greece
+
+3.44%
+
+63bp
+
+4.15%
+
+89bp
+
++26bp
+
+145.4
+
+Italy
+
+3.55%
+
+74bp
+
+4.32%
+
+107bp
+
++33bp
+
+136.7
+
+France
+
+3.56%
+
+75bp
+
+4.70%
+
+144bp
+
++69bp
+
+115.7
+
+Germany
+
+2.81%
+
+3.26%
+
+62.8
+
+Sources: ECB long-term interest rate statistics (December 2025 monthly averages); closing yields on 23 December from Investing.com for
+Greece, Portugal and Ireland and from Andra Markets 2026-306 for Germany, Italy, Spain and France; Eurostat, October 2026 fiscal
+notification. The two dates are measured differently (a monthly average and a close).
+
+Exhibit 2. Who pays more: Greece’s ten-year yield minus Italy’s and France’s, and Portugal’s minus Spain’s, since
+2019 (basis points; below zero, the first country pays less)
+Greece minus Italy
+
+Greece minus France
+
+below the
+line since
+2023
+
+Portugal minus Spain
+
+400
+300
+200
+100
+0
+−100
+
+−14
+−30
+−62
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: European Central Bank, long-term interest rates for convergence purposes, monthly averages, January 2019 to November 2026.
+Andra Markets arithmetic.
+
+1.5 The Ratings
+Portugal:
+sixth upgrade
+since 2024
+
+Portugal moved, Greece waits
+
+Portugal collected the year’s upgrades. Fitch raised it to A+ in September and Moody’s to A2 in
+November, the government’s sixth upgrade from the big agencies since April 2024; S&P has it at A+
+on a positive outlook and DBRS at A (high), also positive since May. Its bonds have yielded less than
+Spain’s every month since 2023. Greece had a quieter year: none of the three big agencies moved its
+rating, which is BBB at S&P and Fitch and Baa3 at Moody’s, the lowest investment grade. Moody’s
+put Greece on a positive outlook in September, as did DBRS, and Scope raised it to BBB+. The market
+already prices Greece better than its rating: at 89bp it trades inside Italy, rated BBB+ by S&P and
+Fitch, a gap that would close with a Moody’s upgrade in 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S FORMER PERIPHERY
+
+2 OF 6
+
+Moody’s Baa3
+positive
+
+Exhibit B. Sovereign ratings at the end of 2026, with the year’s actions
+
+S&P
+
+Moody’s
+
+Fitch
+
+DBRS
+
+Action in 2026
+
+BBB
+(stable)
+
+Baa3
+(positive)
+
+BBB
+(stable)
+
+BBB (positive)
+
+Moody’s outlook to positive, 18 Sep;
+Scope to BBB+
+
+Portugal A+
+(positive)
+
+A2 (stable)
+
+A+ (stable)
+
+A (high)
+(positive)
+
+Fitch up 4 Sep; Moody’s up in Nov
+
+Ireland
+
+Aa3
+
+AA
+
+Greece
+
+AA
+
+none found
+
+Sources: Public Debt Management Agency of Greece, ratings page (Greece); Portuguese government and agency announcements as
+reported by Lusa, Reuters and ECO (Portugal); agency announcements as reported in the press (Ireland). Ireland’s outlooks and DBRS
+rating omitted: we could not confirm them.
+
+2.0 The Public Finances
+primary
+surplus 3.6%
+
+Surpluses in the south
+
+The fiscal record explains the spreads. Eurostat’s October notification shows Greece with a
+surplus of 2.0% of GDP in 2025, Ireland 1.8% and Portugal 0.7%, against deficits of 2.4% in Spain,
+3.1% in Italy and 5.1% in France. Greek debt fell to 145.4% of GDP from 153.5% in 2024 and 209.4%
+at the pandemic peak, helped by inflation, growth and early repayment: Athens paid back €6.94 billion
+of its first bail-out loans ahead of schedule in June. Its 2027 budget targets a primary surplus of about
+3.2% of GDP after 3.6% this year and debt near 136% of GDP at the end of 2026, level with Italy’s
+136.7% in 2025, and 128.5% in 2027. The risk is complacency, not arithmetic: Greek inflation was
+4.5% in November, against 3.7% in the euro area.
+
+Greece: debt
+153% → 145%
+
+Exhibit 3. General government debt since 2007: Greece, Italy, Portugal, Ireland and the euro area (% of GDP)
+Greece
+
+Italy
+
+Portugal
+
+Ireland
+
+Greece and
+Italy cross
+in 2027?
+
+Euro area
+
+200
+
+150
+
+145
+
+100
+
+89
+
+50
+
+0
+
+35
+
+2007
+
+2010
+
+2013
+
+2016
+
+2019
+
+2022
+
+2025
+
+Source: Eurostat, government deficit and debt, October 2026 notification (gov_10dd_edpt1), annual, 2007 to 2025. Euro area of 20
+members.
+
+Exhibit 4. General government balance in 2019 and 2025 (% of GDP; a positive figure is a surplus)
+2019
++2.0%
+
+2025
++2.0%
+
++0.8%
+
++1.8%
++0.4%
+
++0.0%
+
+France
+−5.1%
+
++1.3%
+
++0.7%
++0.1%
+
+−0.5%
+−1.5%
+
+−2.0%
+−2.4%
+−3.1%
+
+−4.0%
+−6.0%
+
+−2.9%
+
+−2.4%
+−3.1%
+
+−3.0%
+
+−5.1%
+
+Greece
+
+Ireland
+
+Portugal
+
+Spain
+
+Germany
+
+Italy
+
+France
+
+Euro area
+
+Source: Eurostat, October 2026 notification. Greece’s balance in 2019 as notified.
+
+2027 surplus
+0.1% of GDP
+
+Portugal’s case is the simpler one. Output grew 2.4% in the year to the third quarter, inflation was
+2.2% in November, well below Greece’s, and the government expects debt to fall from about 87.5% of
+GDP this year to 84.5% in 2027 with a surplus of 0.1%. The 2027 budget, passed on 24 November
+with the Socialists abstaining, has been with President António José Seguro since 15 December for
+promulgation. The weak spot is housing: Fitch notes that prices are about 99% above their level at the
+end of 2019, which makes Portugal’s banks, not its state, the place to watch.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S FORMER PERIPHERY
+
+3 OF 6
+
+2.5 Ireland
+spread 13bp
+
+Rich, but on borrowed profits
+
+Ireland is the case where the market has stopped distinguishing at all. Its ten-year pays 13 basis points
+over the Bund, debt is 34.8% of GDP, the budget ran a surplus of 1.8% in 2025, and corporation tax
+brought in €22.6 billion in the first nine months of this year against €18.2 billion a year earlier, with
+another €5.3 billion in November alone (KPMG). The weakness is the source of that money: a few
+dozen multinationals, mostly American, whose tax bills depend on Washington’s trade and tax policy,
+and GDP that overstates what the state can tax. At 13bp the bonds price none of that, which is why we
+would not add here. Dublin’s market is just as concentrated: the ISEQ is up 12.7%, with Kerry up
+42.2% and Bank of Ireland 10.7%, while CRH, which moved its main listing to New York in 2023, is
+down 30.8%.
+
+3.0 The Stock Markets
+Athens: high
+2,738 on
+30 Sep
+
+CRH −30.8%,
+Kerry +42.2%
+
+A second good year, a weak autumn
+
+Athens and Lisbon beat the big euro-area markets for a second year, by less than in 2025. The Athens
+General Index closed at 2,478 on Wednesday, up 16.8% after 44.3% last year; the PSI in Lisbon is up
+18.1%, at its high for the year, after 29.6%; Dublin’s ISEQ is up 12.7%. The Euro Stoxx 50 gained
+7.7%, the DAX 7.4% and the CAC 40 2.5%. The paths differed. Athens fell 17% from its February
+high as the war began, to 2,007 on 30 March, rallied 36% to 2,738 at the end of September and has lost
+9.5% since, as bank shares gave back part of their gains when yields rose. Lisbon never closed below
+its end-2025 level and made new highs this month, led by Galp, EDP and the telecoms group NOS. For
+a dollar investor all three gains shrink: the euro has fallen 8.9% this year, to $1.07.
+Exhibit 5. European stock indices in 2026 and 2025 (% price change in euros, local indices; 2026 to 23 December)
++18.1%
+
+Lisbon, PSI
+
++16.8%
+
+Athens General
+
+Lisbon at
+its high
+the south
+leads again
+
++13.9%
+
+Milan, FTSE MIB
+Dublin, ISEQ
+
++12.7%
+
+Madrid, IBEX 35
+
++12.5%
++10.8%
+
+STOXX Europe 600
++7.7%
+
+Euro Stoxx 50
+
++7.4%
+
+Frankfurt, DAX
++2.5%
+
+Paris, CAC 40
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
++10.0%
+
++12.5%
+
++15.0%
+
++17.5%
+
++20.0%
+
+Source: Yahoo Finance daily closes (Athens General, PSI, FTSE MIB, ISEQ Overall, IBEX 35, STOXX Europe 600, Euro Stoxx 50, DAX,
+CAC 40). Price returns. Andra Markets arithmetic.
+
+Exhibit 6. The Athens General Index against the Euro Stoxx 50 in 2026, with Athens’s lead (price indices, 31
+December 2025 = 100; percentage points below)
+Athens General 116.8
+
+Athens
+−9.5% from
+the high
+
+Euro Stoxx 50 107.7
+130.0
+120.0
+
+116.8
+
+110.0
+
+107.7
+
+100.0
+
+30 Mar: 2,007, the war low
+
+lead: 19%
+in Sep,
+8.5% now
+
+20
+
+Athens relative to Euro Stoxx 50 (%)
+
+10
+0
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (Athens General Index, Euro Stoxx 50), 31 December 2025 to 23 December 2026. Lower panel:
+Athens index divided by the Euro Stoxx 50, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S FORMER PERIPHERY
+
+4 OF 6
+
+4.0 The Greek Banks
+€4.4bn in
+nine months
+
+Cheap, but no longer very cheap
+
+Greek banks remain the core of the Athens market and its best earnings story. The seven listed banks
+earned €4.4 billion in the first nine months, 9.4% more than a year earlier, with returns on tangible
+equity near 15%, bad-loan ratios of 2-3% and capital ratios of 13-17.5%; all four big banks paid
+interim dividends. Their shares rose 15-35% this year, after leading Europe’s banks for much of the
+year (Andra Markets 2026-265), but all are below their September highs. On the numbers they publish
+they are no longer deep value: Piraeus, at €9.01, trades at about 10 times its guidance of €0.90 a share
+for 2026, and Alpha, at €4.14, at about 1.2 times its tangible book of €3.52. What they still offer is the
+payout: higher rates have kept interest income rising, by 9-11% at Eurobank and Alpha, and capital
+ratios above 14% leave room for distributions near half of profits. The risk is the other side of the same
+rates: an ECB that cuts in 2027 would squeeze margins.
+Exhibit 7. Selected Greek and Portuguese shares in 2026 (% price change, 31 December 2025 to 23 December 2026)
++98.3%
+
+Helleniq Energy
++63.9%
+
+NOS
+Motor Oil
+
++63.2%
+
+Euronext Athens
+
++63.0%
++32.6%
+
+Piraeus
+
++30.6%
+
+Galp
+
++19.8%
+
+BCP
+
++18.3%
+
+National Bank of Greece
+
++15.5%
+
+Alpha Bank
+−5.0%
+
+Jerónimo Martins
+Titan
+CTT
+
+refiners
+won the
+war
+
++35.4%
+
+Eurobank
+
+banks: +15%
+to +35%
+
+Piraeus:
+about 10x
+earnings
+
+−21.0%
+−24.8%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes on Euronext Athens and Euronext Lisbon. Price returns, before dividends.
+
+Exhibit C. The Greek banks and Portugal’s BCP: nine-month results and share prices
+
+Price, 23
+Dec
+
+2026
+
+Profit, 9M
+2026
+
+RoTE /
+RoE
+
+Eurobank
+
+€4.64 +35.4%
+
+€1.16bn
+
+15.5% NII +9%; NPE 2.4%
+
+Piraeus
+
+€9.01 +32.6%
+
+€893m
+
+15.4% 12.9% NPE 2.0%; €650m accrued
+payout
+
+Bank of Cyprus
+
+€10.32 +30.0%
+
+National Bank of
+Greece
+
+€15.39 +18.3%
+
+€996m
+
+15.7% 17.5% €230m interim dividend
+
+Alpha Bank
+
+€4.14 +15.5%
+
+€766m
+
+14.5% 14.5% TBV €3.52 a share; NII
++10.7%
+
+BCP (Portugal)
+
+€1.07 +19.8%
+
+€874m
+
+14.9% 16.9% +92.9% in 2025
+
+CET1 Note
+
+listed in Athens and
+London
+
+Sources: Yahoo Finance (prices); bank nine-month results releases and press reports (Capital.gr, Naftemporiki, ECO, Reuters). RoTE for
+Piraeus is its return on tangible book value. Blank cells: not reported on a comparable basis.
+
+4.5 Growth, Tourism and the Index Upgrade
+MSCI:
+May 2027
+
+Why buyers stay
+
+Both economies still grow faster than the euro area. Greek output rose 2.0% in the year to the third
+quarter and Portugal’s 2.4%. Tourism held up through the war: Greek travel receipts were about
+€24.4 billion in the first ten months, 9.4% more than a year earlier, already above 2025’s full-year
+€23.6 billion, according to Bank of Greece data reported by the press. The market structure is changing
+too. FTSE Russell moved Greece to developed-market status in September, STOXX and S&P already
+count it as developed, and MSCI will do so in May 2027. That will swap emerging-market funds,
+which own Greek stocks as a large weight, for developed funds that own them as a small one; the
+flows around the date are likely to be outward before they are inward.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S FORMER PERIPHERY
+
+5 OF 6
+
+travel
+receipts
++9.4%
+
+5.0 Our Reading
+Greece
+over France
+
+Own the bonds, pick the banks
+
+The former periphery is no longer where the euro area’s fiscal risk sits; France is. We prefer Greek and
+Portuguese bonds to French ones: Greece pays 55 basis points less than France with a surplus against a
+5% deficit and debt falling by eight points a year, and a Moody’s upgrade to Baa2 is the obvious next
+step. Portugal at 45bp is fairly priced for an A+ credit. In equities we prefer Greek banks to the Athens
+index: they earn about 15% on tangible equity, Piraeus trades near 10 times earnings and payouts are
+rising, while the MSCI switch in May may weigh on the market as a whole. Lisbon, at its high, has less
+room left.
+
+5.5 What Would Change Our View
+ECB: 4 Feb
+
+Three risks
+
+Three things would change our view. First, the ECB: a fourth hike in March, which Andra Markets
+2026-276 expects, would lift the Bund again and widen spreads as it did in October. Second, Greek
+inflation at 4.5%, which flatters the debt ratio but erodes real wages. Third, France: if Paris’s spread
+narrowed sharply after its budget, the relative case for Athens would weaken.
+Exhibit D. Greece into mid-2027: desk scenarios
+
+Scenario
+
+Odds Greece 10y spread
+
+Portugal 10y spread
+
+Trigger
+
+Upgrade and calm
+
+45% 60-80bp
+
+30-45bp
+
+Moody’s to Baa2; ECB stops at 3%
+
+Status quo
+
+35% 80-100bp
+
+40-55bp
+
+one more hike; oil near $90
+
+Energy shock returns
+
+20% 120-150bp
+
+60-80bp
+
+Brent above $110; ECB hikes twice
+
+Source: Andra Markets Rates Research Desk. Ranges and odds are the desk’s judgement, not market pricing.
+
+Exhibit E. The calendar
+
+Date
+
+Event
+
+What to watch
+
+4 Feb
+
+ECB Governing Council
+
+Lagarde’s last meeting; a hint for March
+
+March
+
+ECB, under a new president
+
+a fourth hike to 3.00%; Greek spread
+
+April
+
+Eurostat spring fiscal notification
+
+2026 surpluses and debt
+
+May 2027
+
+MSCI reclassifies Greece
+
+index flows around the date
+
+Sources: ECB (Andra Markets 2026-276); MSCI announcement of 31 March 2026; Eurostat release calendar.
+
+reading: the periphery is not the periphery anymore; france is. prefer
+greek and portuguese bonds to oats, and greek banks to the athens
+index
+Methodology and Source Notes
+Method. Monthly ten-year yields and spreads are the ECB’s long-term interest rate statistics for convergence purposes; the 23
+December yields for Greece, Portugal and Ireland are Investing.com closes and those for Germany, Italy, Spain and France come from
+Andra Markets 2026-306. Debt and balances are Eurostat’s October 2026 notification. Equity returns are Yahoo Finance closes, before
+dividends. Greek ratings are from the PDMA. Portuguese and Irish ratings, the Greek and Portuguese budgets, inflation, GDP and
+house prices, bank results, tourism receipts, Irish tax receipts and index reclassifications are from press reports and company releases
+and are not verified against a primary source. Scenarios are the desk’s judgement. Data as of 24 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. European Central Bank; Eurostat; Public Debt Management Agency (Greece); Yahoo Finance; Investing.com;
+ELSTAT and INE via the press; Lusa; ECO; Reuters; Capital.gr; Naftemporiki; Kathimerini; Andra Markets 2026-265, 2026-276 and
+2026-306.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S FORMER PERIPHERY
+
+6 OF 6
+
+Portugal:
+at 45bp,
+fair

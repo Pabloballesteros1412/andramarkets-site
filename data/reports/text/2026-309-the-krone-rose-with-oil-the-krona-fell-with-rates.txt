@@ -1,0 +1,841 @@
+Andra Markets · Global Markets Research
+FX · Nordics
+
+Thematic Research
+Report No. 2026-309 · Thursday, 24 December 2026
+
+Analysis · Norway, Sweden and Denmark at year-end
+
+The Krone Rose With Oil, the
+Krona Fell With Rates: Nordic
+Markets in 2026
+The Norwegian krone has gained 11% against the euro this year and the Swedish krona has
+lost 4%. Oil and interest rates did the sorting. Oslo is up 29%, Copenhagen carries Novo
+Nordisk’s fall and salmon got cheaper. This report reads the currencies, the central banks,
+the markets and housing.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The euro closed at 10.6206 Norwegian kroner on Wednesday 23 December,
+17 Dec:
+krona's low
+11.366
+
+10.0% below the end of 2025: the krone has gained 11.2% against the euro this year. The Swedish
+krona closed at 11.2462 per euro, 3.9% weaker. Norges Bank raised its rate twice, to 4.50%; the
+Riksbank, below the ECB all year, raised once, to 2.00%. Brent is $90.65, up 49%. Equinor has gained
+62.1% and the OBX 29.3%; Novo Nordisk has lost 15.8% and Copenhagen’s C25 has gained only
+9.7%. Our reading: hold the krone for carry but no longer for oil, buy the krona as the Riksbank closes
+the gap to the ECB, and prefer Oslo’s banks and defence to its oil and salmon.
+EUR/NOK, 23 Dec
+
+EUR/SEK, 23 Dec
+
+close
+
+close
+
+Policy rates: Norges
+Bank / Riksbank
+
+10.6206
+
+11.2462
+
+4.50 / 2.00%
+
+−10.0% in 2026;
+krone +11.2%
+
++4.1% in 2026;
+krona −3.9%
+
+two hikes / one hike; ECB
+2.75%
+
+krone +11.2%
+krona −3.9%
+
+Equinor
++62.1%
+
+OBX / OMXSPI / OMXC25, 2026
+
++29.3 / +13.0 / +9.7%
+Novo Nordisk −15.8%
+
+Exhibit 1. The Norwegian krone, the Swedish krona and the Danish krone against the euro in 2026 (value in euros, 31
+December 2025 = 100)
+Norwegian krone 111.2
+
+2 Nov:
+krone's high,
+EUR/NOK 10.279
+
+Danish krone 100.0
+
+a fifteenpoint gap
+
+Swedish krona 96.1
+
+October: oil and a September hike
+
+115.0
+111.2
+
+110.0
+
+105.0
+
+100.0
+100.0
+
+96.1
+
+krona: the Riksbank below the ECB all year
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+95.0
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (EURNOK=X, EURSEK=X, EURDKK=X), 31 December 2025 to 23 December 2026. A rise is a
+stronger currency. The Danish krone is pegged to the euro. Rebasing is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE KRONE ROSE, THE KRONA FELL
+
+1 OF 6
+
+1.0 Two Kronor, Two Directions
+krona high
+10.512 on
+4 Feb
+
+One rose, one fell, one is pegged
+
+The two floating Nordic currencies began the year level and end it fifteen points apart. The krona was
+the stronger in January, at 10.512 per euro on 4 February, its best of the year, then gave it all back. The
+krone did the reverse: it rose with oil after the war began and kept climbing, to 10.279 per euro on 2
+November. It is now 3.3% off that high. Against a dollar that rose 8.9% against the euro, the krone is
+the only one of the three that has gained, by 1.3%; the krona has lost 12.5% and the Danish krone
+moved with the euro, to which it is pegged at 7.46.
+
+1.5 Why They Split
+Brent
++49%
+
+Oil and carry
+
+Two things separated them. The first is oil. Brent ended 2025 at $60.85 and closed on Wednesday at
+$90.65, after the Iran war took it above $117 in October and a peace premium took it back to $83 in
+mid-December (Andra Markets 2026-163). Norway sells oil and gas; Sweden buys them. The second
+is the interest rate. Norges Bank kept its rate at 4.00% or more all year, against an ECB deposit rate of
+2.00% to 2.75%, so an investor who held kroner instead of euros earned about two points a year. The
+Riksbank sat at 1.75% from October 2025, a quarter-point below the ECB, and each ECB hike made
+the krona pay less than the euro: the gap was three-quarters of a point by September, and is again after
+the ECB’s third rise on 17 December (Andra Markets 2026-276).
+
+2.0 Two Central Banks
+NB: 4.00 →
+4.50%
+
+vs dollar:
+NOK +1.3%
+SEK −12.5%
+
+SEK carry
+negative
+all year
+
+Norges Bank hikes, the Riksbank follows late
+
+Norges Bank cut twice in 2025, to 4.00%, then turned. It raised to 4.25% in May and to 4.50% in
+September and held on 16 December, saying that ‘inflation has been above target for several years’ and
+that ‘it may become necessary to raise the policy rate’. The Riksbank raised to 2.00% from 11
+November and held on 16 December, citing ‘stronger economic conditions, rising costs for companies
+and the weakening of the krona’; it expects to raise again ‘some way into 2027’, but sees a hike early
+in the year as less likely than before. Its path reaches 2.38% by the end of 2027.
+
+'may become
+necessary
+to raise'
+
+Exhibit 2. Policy rates of Norges Bank, the Riksbank and the ECB since January 2025 (%, weekly)
+Norges Bank
+
+Riksbank
+
+ECB deposit rate
+
+5.0%
+4.5%
+
+4.0%
+
+3.0%
+
+2.8%
+2.0%
+
+2.0%
+
+1.0%
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Norges Bank API (key policy rate); Sveriges Riksbank API (policy rate); ECB Data Portal (deposit facility rate). Effective dates.
+
+Exhibit A. The three central banks in 2026
+
+Central bank
+
+Rate, endMoves in 2026
+2025
+
+Rate now
+
+Latest
+decision
+
+Guidance
+
+Norges Bank
+
+4.00% +25bp each, from 8
+May, 25 Sep
+
+4.50% hold, 16 Dec
+
+a hike ‘may become
+necessary’
+
+Riksbank
+
+1.75% +25bp, effective 11
+Nov
+
+2.00% hold, 16 Dec
+
+a hike ‘some way into
+2027’
+
+Danmarks
+Nationalbank
+
+1.60% +25bp with each ECB
+hike
+
+about hike, 17 Dec
+2.35%
+
+keeps the peg
+
+ECB (reference)
+
+2.00% +25bp: June, Sept, Dec
+
+2.75% hike, 17 Dec
+
+no promise (2026-276)
+
+Sources: Norges Bank and Sveriges Riksbank press releases and APIs, 16 December 2026; Danmarks Nationalbank as reported by the
+press; ECB (Andra Markets 2026-276).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE KRONE ROSE, THE KRONA FELL
+
+2 OF 6
+
+Riksbank below
+the ECB
+all year
+
+2.5 Inflation
+NO CPI 3.3%
+CPI-ATE 3.0%
+
+Too high in Norway, distorted in Sweden
+
+Norwegian consumer prices rose 3.3% in the year to November and 3.0% excluding energy and tax
+changes, above the 2% target for a fifth year. Swedish inflation is harder to read. CPIF inflation was
+1.9% in November, but electricity prices rose 40.8% and alone added 1.5 points; excluding energy the
+CPIF rose only 0.2%, held down by a temporary cut in VAT on food. The Riksbank forecasts CPIF
+inflation of 2.2% in 2027 as the cut ends. The Riksbank is raising rates into underlying inflation of
+almost zero, betting that costs and the weak krona push it up.
+
+SE CPIF-XE
+0.2%
+
+Exhibit 3. Harmonised consumer-price inflation in Norway, Sweden and Denmark since January 2024 (% a year)
+Norway
+
+Sweden
+
+Denmark
+
+5.0%
+4.0%
+3.3%
+
+3.0%
+
+2.3%
+
+2.0%
+
+1.6%
+
+Sweden:
+0.3% in
+August
+
+1.0%
+0.0%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: Eurostat HICP (2025 = 100) via FRED (CP0000NOM086NEST, CP0000SEM086NEST, CP0000DKM086NEST), monthly to
+November 2026; annual rates are Andra Markets arithmetic. National measures differ: Norway CPI 3.3%, Sweden CPIF 1.9% in
+November.
+
+3.0 Oslo: Oil, Banks and Defence
+OSEBX
+2,154.98,
+a record
+
+A record on oil
+
+The Oslo benchmark index closed at a record 2,154.98 on Wednesday, 27.7% higher on the year, and
+the OBX of the 25 most traded shares is up 29.3%. Oil did most of it. Equinor has gained 62.1% to
+NOK 384.1, though it is 15% below its October high; Vår Energi has gained 33.5%, Aker 32.3% and
+Aker BP 21.1%. Equinor’s adjusted operating income doubled in the third quarter, to $12.35 billion,
+and it is buying back $3 billion of shares this year. On nine months’ earnings annualised it trades on
+about seven times, cheap for a reason: the oil price that doubled its profit has fallen by almost a quarter
+since October. DNB has gained 13.5%, Telenor has lost 4.9% and Norsk Hydro, the aluminium maker,
+14.7%. Kongsberg, the defence group, is up 56.6% in price even after it split off Kongsberg Maritime
+in April (Andra Markets 2026-195).
+Exhibit B. Equinor and Novo Nordisk: the two heavyweights
+
+Equinor
+
+Novo Nordisk
+
+Share price, 23 Dec; 2026
+
+NOK 384.1; +62.1%
+
+DKK 273.95; −15.8%
+
+Q3 result
+
+adj. operating income $12.35bn,
++99%
+
+sales DKK 79.2bn, +4% CER; adj. op. profit
++27%
+
+Earnings, nine months
+
+adj. EPS $4.02
+
+adj. diluted EPS DKK 18.60
+
+Price / annualised 9M
+earnings
+
+about 7x
+
+about 11x
+
+Cash to shareholders
+
+$3bn buyback in 2026
+
+free cash flow guide DKK 60-70bn
+
+What moves it next
+
+Brent; gas prices in Europe
+
+CagriSema launch; US prices; Wegovy pill
+
+Sources: Equinor third-quarter 2026 report; Novo Nordisk third-quarter 2026 report (form 6-K); Yahoo Finance closes. Multiples are
+Andra Markets arithmetic at Wednesday’s closes and USD/NOK 9.93.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE KRONE ROSE, THE KRONA FELL
+
+3 OF 6
+
+Equinor high
+NOK 453.8
+23 Oct
+
+Exhibit 4. Oslo, Stockholm and Copenhagen, the STOXX Europe 600 and Novo Nordisk in 2026 (31 December 2025
+= 100)
+OBX 129
+
+OMXSPI 113
+
+C25 110
+
+STOXX 600 111
+
+Novo 84
+130
+129
+
+Novo:
+−17.2% on 4 Feb,
+−16.5% on 23 Feb
+
+120
+113
+111
+110
+110
+
+100
+90
+84
+
+80
+70
+60
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes: OBX (total-return index, NOK), OMX Stockholm PI (SEK), OMX Copenhagen 25 (DKK), STOXX
+Europe 600 (EUR) and Novo Nordisk B (DKK), 31 December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+3.5 Salmon: More Fish, Lower Prices
+NOK 78.61/kg
+avg 2026
+
+Volume up 13%
+
+The salmon farmers had the opposite year. Norway exported 1.23 million tonnes of fresh salmon in the
+first 51 weeks, 13% more than a year earlier, and the export price averaged NOK 78.61 a kilo, against
+81.36 in 2025 and 94.10 in 2024. The price fell from 100.4 in the first week to 67.31 in July and was
+80.81 last week. Mowi has lost 7.8%, SalMar 9.7%, Lerøy 13.8% and Bakkafrost 20.5%. Grieg
+Seafood’s price has fallen 72.8%, but most of that is a special dividend of NOK 35.64 a share paid in
+April; with it the loss is about 27%. Higher volumes have not made up for lower prices, and the
+resource-rent tax on salmon farming still takes a share of the profit.
+
+Grieg: special
+dividend
+NOK 35.64
+
+Exhibit 5. Norwegian fresh salmon export price by week in 2024, 2025 and 2026 (NOK per kg)
+2024
+
+2025
+
+2026
+
+120
+112
+
+week 27:
+NOK 67.31
+
+104
+
+100
+
+81
+
+80
+
+60
+W1
+
+W7
+
+W13
+
+W19
+
+W25
+
+W31
+
+W37
+
+W43
+
+W49
+
+Source: Statistics Norway (SSB), table 03024, export of fresh farmed salmon, weekly to week 51 of 2026. Averages in the text are Andra
+Markets arithmetic.
+
+4.0 Copenhagen and Novo Nordisk
+Novo DKK
+273.95; high
+401.35 23 Jan
+
+Copenhagen’s C25 is up 9.7%, behind Europe, because of one company. Novo Nordisk, capped at
+about 17% of the index at the February rebalancing, closed at DKK 273.95, 15.8% lower on the year
+and 32% below its January high. Two days did the damage: 4 February, when it guided to a fall of 5%
+to 13% in 2026 sales, and 23 February, when CagriSema failed to match Eli Lilly’s tirzepatide in a
+head-to-head trial (Andra Markets 2026-25). Since then the news has improved: third-quarter sales
+rose 4% at constant exchange rates, the Wegovy pill sold DKK 5.4 billion, guidance was raised on 4
+November to between −2% and +2%, and CagriSema won US approval on 17 December (Andra
+Markets 2026-281). At about eleven times annualised earnings, Novo is priced for decline. Outside it
+Copenhagen did well: Genmab gained 81.9%, Maersk 48.8% and Ørsted 28.2%.
+
+4.5 Stockholm
+Saab +41.0%,
+a high
+
+A sixth of the index, falling
+
+Defence, gaming and the banks
+
+Stockholm’s all-share index is up 13.0%, closing at its high of the year, roughly in line with Europe.
+Saab, the defence group, has gained 41.0% and closed at a record; Evolution 44.4%, Investor 29.0%,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE KRONE ROSE, THE KRONA FELL
+
+4 OF 6
+
+Genmab
++81.9%
+
+Ericsson 24.4% and Swedbank 23.7%. H&M has lost 6.3%. In kronor the gains look smaller to a euro
+investor, who lost 3.9% on the currency. Politics were not a cost: the election of 13 September gave no
+bloc a majority, and after 78 days the Riksdag re-elected Ulf Kristersson on 30 November to lead a
+minority government of the Moderates, Christian Democrats and Liberals with the Centre Party’s
+support. In Denmark, Mette Frederiksen began a third term in June at the head of a four-party minority
+government that plans to cut corporate tax by three points.
+
+Kristersson
+re-elected
+30 Nov
+
+Exhibit 6. Selected Nordic stocks and indices in 2026 (% price change in local currency, to 23 December)
+Genmab
+Equinor
+Maersk
+Evolution
+Saab
+OBX (Oslo)
+Ørsted
+Ericsson
+Swedbank
+Danske Bank
+DNB
+OMXSPI (Stockholm)
+OMXC25 (Copenhagen)
+SEB
+Telenor
+H&M
+Mowi
+SalMar
+Norsk Hydro
+Novo Nordisk
+Bakkafrost
+
++29.3%
++28.2%
++24.4%
++23.7%
++14.8%
++13.5%
++13.0%
++9.7%
++5.8%
+
+−4.9%
+−6.3%
+−7.8%
+−9.7%
+−14.7%
+−15.8%
+−20.5%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++48.8%
++44.4%
++41.0%
+
++40.0%
+
++81.9%
+
++62.1%
+
+oil, defence
+and banks up;
+salmon and
+Novo down
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes in local currency, 31 December 2025 to 23 December 2026. Price returns, dividends excluded; the
+OBX is a total-return index. Kongsberg (demerger in April) and Grieg Seafood (special dividend) are left out. Andra Markets arithmetic.
+
+5.0 The Oil Fund
+NOK 22.01tn
+on 30 Sep
+
+Worth less in a stronger krone
+
+Norway’s Government Pension Fund Global was worth NOK 22.01 trillion at the end of September. It
+returned 12.95% in the first half and lost 0.5% in the third quarter, and the krone’s rise cut its value in
+kroner by NOK 472 billion in that quarter alone. That is the other side of the krone’s year: a stronger
+krone shrinks the fund in kroner and the room in the budget, which may spend about 3% of it a year.
+
+5.5 Housing
+SE real
+−17% from
+2022 peak
+
+krone effect
+−NOK 472bn
+
+Denmark at a record, Sweden still below 2022
+
+House prices tell the rate story with a lag. Swedish prices are 1.7% below their 2022 peak in kroner
+and 17% below it after inflation, according to the BIS. Norwegian prices reached a nominal record in
+the second quarter; Eiendom Norge reports a fall of 0.8% in November and a rise of 2.4% this year, to
+an average of NOK 4.86 million. Danish prices are at a record in both nominal and real terms.
+Norway’s households carry floating-rate mortgages at 4.5% plus a margin, and the next hike would
+reach them within weeks; Sweden’s, at 2%, have the most room.
+
+Norway Nov
+−0.8%, +2.4%
+this year
+
+Exhibit 7. Real house prices in Sweden, Norway and Denmark since 2015 (2015 Q1 = 100, quarterly)
+Denmark
+
+Norway
+
+Sweden
+
+Denmark:
+a real
+record
+
+150
+142
+
+140
+130
+120
+
+111
+109
+
+110
+100
+90
+2015
+
+2016
+
+2017
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Bank for International Settlements residential property prices, real, via FRED (QSER628BIS, QNOR628BIS, QDKR628BIS), to
+Q3 2026 (Denmark Q2). Rebasing is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE KRONE ROSE, THE KRONA FELL
+
+5 OF 6
+
+6.0 Our Reading
+EUR/NOK
+10.40-10.90
+by June
+
+Carry in Oslo, catch-up in Stockholm
+
+The Nordic year sorted currencies by oil and by rates. We think rates matter more in 2027. Oil is a
+quarter below its October high and a peace would take more; the krone’s two-point carry is what is left,
+and Norges Bank is more likely to raise than to cut. We hold the krone for carry, with EUR/NOK at
+10.40-10.90 by June. The krona has the better case: the Riksbank intends to raise, the economy is
+forecast to grow 2.9% this year, and the krona is at its weakest of the year. We buy it against the euro,
+with EUR/SEK at 10.90-11.30. In shares, we prefer Oslo’s banks and defence to its oil and salmon,
+hold Stockholm’s cyclicals and would buy Novo Nordisk only on evidence that US prices have
+stopped falling.
+Exhibit C. The Nordics into mid-2027: desk scenarios from Wednesday’s closes
+
+EUR/NOK, endQ2
+
+EUR/SEK, endQ2
+
+Scenario
+
+Odds
+
+Trigger
+
+Rates lead: both banks hike
+once
+
+50% 10.40-10.90
+
+10.90-11.30
+
+Riksbank hike in spring; Brent
+$80-95
+
+Peace: oil falls, krone gives
+back
+
+30% 10.90-11.40
+
+10.80-11.20
+
+Brent below $75; Norges Bank
+holds
+
+Risk-off: both kronor
+weaken
+
+20% 11.00-11.60
+
+11.40-11.80
+
+equities fall; ECB keeps raising
+
+Source: Andra Markets FX Strategy Desk. Ranges and odds are the desk’s judgement, not market pricing.
+
+Exhibit D. The calendar for the Nordics
+
+Date
+
+Event
+
+What to watch
+
+Early Jan
+
+Norwegian and Swedish December inflation
+
+electricity; Sweden’s food-VAT effect
+
+21 Jan
+
+Norges Bank decision
+
+whether ‘may’ becomes ‘will’
+
+Early
+Feb
+
+ECB decision; Equinor and Novo Nordisk full-year
+results
+
+Equinor’s 2027 buyback; Novo’s 2027
+guide
+
+Q1
+
+Riksbank decisions
+
+a hike ‘some way into 2027’
+
+Q1
+
+CagriSema launch in the US
+
+first prescriptions
+
+Sources: Norges Bank; Sveriges Riksbank; ECB; company calendars as reported. Only Norges Bank’s date is confirmed from the bank’s
+own schedule.
+
+reading: the krone for carry, not for oil; the krona to buy as the
+riksbank catches up; Oslo's banks and defence over its oil and salmon;
+Novo only when US prices stop falling
+Methodology and Source Notes
+Method. Exchange rates and share prices are Yahoo Finance daily closes to 23 December 2026, measured from 31 December 2025.
+Policy rates and ten-year yields are from the Norges Bank and Riksbank APIs, the ECB deposit rate from the ECB Data Portal, HICP
+(Eurostat) and real house prices (BIS) via FRED, salmon prices and volumes from Statistics Norway. Equinor and Novo Nordisk
+figures are from their third-quarter reports. Norwegian CPI detail, Swedish CPIF detail, Danmarks Nationalbank’s rate, Novo’s index
+weight, the oil fund’s figures, Eiendom Norge and the Swedish and Danish elections are secondary sources as named. Multiples are
+Andra Markets arithmetic; scenarios are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Norges Bank; Sveriges Riksbank; ECB; Eurostat, BIS and FRED; Statistics Norway; Yahoo Finance; Equinor;
+Novo Nordisk; Statistics Sweden; Eiendom Norge; NBIM; Nasdaq; Reuters; Andra Markets 2026-25, 2026-163, 2026-195, 2026-276
+and 2026-281.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE KRONE ROSE, THE KRONA FELL
+
+6 OF 6
+
+EUR/SEK
+10.90-11.30

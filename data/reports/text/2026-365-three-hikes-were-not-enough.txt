@@ -1,0 +1,897 @@
+Andra Markets · Global Markets Research
+FX · Euro
+
+Thematic Research
+Report No. 2026-365 · Thursday, 24 December 2026
+
+Analysis · EUR/USD in 2026
+
+Three Hikes Were Not Enough:
+Why the Euro Lost 9% in 2026
+The euro ends the year at its lowest since March 2025, 9% below where it started, even
+though the ECB raised rates three times and foreign investors bought more euro-area
+bonds than a year ago. This report checks the fall, sets the ECB against the Fed, reads the
+gas shock, growth and the flows, and sets out our range for 2027.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ECB fixed the euro at $1.0678 on Wednesday 23 December, its lowest of
+−1.3% to
+end-August,
+−7.9% since
+
+the year, 9.1% below the end of 2025 and 10.8% below the high of $1.1974 on 28 January; on New
+York closes the fall is 8.9%. Almost all of it came after August: at the end of that month the euro was
+down only 1.3%. The ECB raised its deposit rate three times, to 2.75%, and the Fed twice, so the gap
+between the two policy rates is narrower than a year ago, at 150 basis points. The market gap widened
+instead: the two-year Treasury now yields 179 basis points more than the Schatz, from 136. Gas
+explains March and October, not December, and the flows were not the problem: foreigners bought
+€954 billion of euro-area securities in ten months. Our reading: the euro has one more leg down while
+the Fed hikes, toward $1.04-1.05, and recovers to $1.09-1.13 by the end of 2027 once it stops.
+EUR/USD, ECB fixing, 23
+Dec
+
+ECB deposit rate / Fed
+upper bound
+
+US 2-year minus German
+2-year
+
+Speculators’ net euro
+futures, 21 Dec
+
+1.0678
+
+2.75 / 4.25%
+
+179bp
+
+−83,079
+
+−9.1% in 2026; low since 4
+Mar 2025
+
++75bp / +50bp in 2026;
+gap 150bp
+
+136bp at end-2025; low
+111bp on 23 Mar
+
++157,465 at end-2025;
+−157,791 on 3 Nov
+
+Exhibit 1. EUR/USD, ECB reference rate, daily since January 2025 (dollars per euro), with the US two-year yield
+minus the German two-year yield below (basis points)
+
+28 Jan:
+high 1.1974
+
+EUR/USD, ECB FIXING (R1) 1.0678
+
+2025: +13.1%
+
+1.2000
+
+1.1500
+
+1.1000
+1.0678
+
+September to December: −7.9%
+
+1.0500
+
+1.0000
+
+US 2-year minus German 2-year (bp)
+
+200
+
+100
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+ECB, US TREASURY, BUNDESBANK, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: ECB Data Portal, euro foreign exchange reference rates, 2 January 2025 to 23 December 2026; US Treasury par yield curve
+and FRED (DGS2); Deutsche Bundesbank, listed Federal securities (Svensson method). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUR/USD IN 2026
+
+1 OF 6
+
+−9.1% (ECB)
+−8.9% (NY)
+policy gap
+175 → 150bp;
+2-year 136 →
+179
+
+a new low
+for the year
+on Wednesday
+
+1.0 Checking the 9%
+ECB fix
+1.1750 →
+1.0678
+
+Down 1.3% to August, 7.9% since
+
+The figure holds. On the ECB’s reference rate the euro fell from $1.1750 on 31 December 2025 to
+$1.0678 on 23 December, a loss of 9.1%; on New York closes, from $1.1747 to $1.0703, it is 8.9%.
+Measured the other way, the dollar has gained 9.8% against the euro. The fixing is the lowest since 4
+March 2025, below the $1.0704 of 18 December that we reported on Monday (Andra Markets 2026276). The shape matters more than the size. The euro was only 1.3% lower at the end of August, after a
+high in January, a fall when the war began in March and a recovery to $1.17 in April. Then came the
+Fed’s first hike on 16 September, an energy price that peaked in late October, and a 7.9% fall in under
+four months: 2.1% in September, 1.6% in October, 2.5% in November and 2.0% so far in December.
+Only March, at 2.6%, was a worse month.
+
+1.5 The ECB Against the Fed
+ECB +75bp
+Fed +50bp
+
+new low since
+our 21 Dec
+note: 1.0704
+
+More hikes, less effect
+
+On policy rates alone the euro should have risen. The ECB raised its deposit rate in June, September
+and December, to 2.75%, and the Fed only in September and December, to 4.00-4.25%, so the gap
+between the Fed’s upper bound and the deposit rate fell from 175 to 150 basis points. The market
+looked further ahead. By 23 December fed funds futures priced about two and a half more hikes by
+September 2027 (Andra Markets 2026-305), while the €STR curve prices one more ECB move and a
+plateau near 3.0% (Andra Markets 2026-276). The two-year Treasury yield rose 139 basis points this
+year and the two-year Bund 96, so the gap that matters for currency investors widened from 136 to 179
+basis points. The ECB hiked to contain an energy shock and said it would not pre-commit; the Fed
+hiked into growth of 4.3% and its officials asked for more.
+
+€STR peak
+≈3.0% autumn
+2027
+
+Exhibit 2. The ECB deposit rate and the upper bound of the Fed’s target range since January 2024 (%)
+Fed, upper bound
+
+ECB deposit rate
+
+gap 175bp
+→ 150bp
+
+6.00%
+5.50%
+
+2026: both hike, the ECB more
+
+5.00%
+4.50%
+
+4.25%
+
+4.00%
+3.50%
+3.00%
+
+2.75%
+
+2.50%
+2.00%
+1.50%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: ECB and Federal Reserve via FRED (ECBDFR, DFEDTARU), effective dates, to 23 December 2026, when the ECB’s December
+hike took effect.
+
+Exhibit A. The euro area and the United States in 2026
+
+Euro area
+
+United
+States
+
+Gap, end2025
+
+Gap
+now
+
+2.75%
+
+4.25%
+
+175bp
+
+150bp
+
+three: Jun, Sep,
+Dec
+
+two: Sep,
+Dec
+
+Two-year yield, 23 Dec
+
+3.07%
+
+4.86%
+
+136bp
+
+179bp
+
+Ten-year yield, 23 Dec
+
+3.32%
+
+5.03%
+
+124bp
+
+171bp
+
+Inflation, November (HICP; CPI)
+
+3.7%
+
+3.7%
+
+Core inflation, November (HICP ex energy, food;
+core PCE)
+
+2.4%
+
+3.4%
+
+Real GDP, Q3, year on year
+
+1.3%
+
+2.3%
+
+Policy rate (deposit rate; Fed upper bound)
+Hikes in 2026
+
+Sources: ECB and Federal Reserve via FRED; US Treasury par yield curve; Deutsche Bundesbank (Svensson curve); Eurostat (HICP,
+ECOICOP 2; GDP, seasonally and calendar adjusted); BLS, BEA via FRED (CPIAUCSL, PCEPILFE, GDPC1). Year-on-year rates and
+gaps are Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUR/USD IN 2026
+
+2 OF 6
+
+2.0 The Gas Shock
+TTF €28 →
+€104 →
+€66.5
+
+It explains March and October, not December
+
+Europe pays for its energy in dollars and buys most of it abroad, so an energy shock is a terms-of-trade
+shock to the euro. The war that began on 28 February took the Dutch TTF gas contract from about €32
+to a peak of €103.94 per megawatt-hour on 30 October, with storage at its lowest for the season since
+records began (Andra Markets 2026-68). The euro’s two steepest falls line up with it: 2.6% in March
+and 3.7% in September and October. Energy prices were up 21.0% on the year in October and 17.9%
+in November, and the euro-area goods surplus has shrunk by more than a quarter. But since the peak
+the link has broken. TTF has fallen 36%, to €66.51 on Wednesday, as American LNG arrived (Andra
+Markets 2026-172), and the euro has fallen another 4.3% over the same weeks. By December the
+currency was trading the Fed, not the gas price.
+
+HICP energy
++21.0% Oct,
++17.9% Nov
+
+Exhibit 3. EUR/USD (dollars per euro, left) and Dutch TTF front-month gas (€ per MWh, right) in 2026, daily
+EUR/USD (left)
+
+TTF gas, €/MWh (right)
+
+1.15
+
+gas −36%
+since 30 Oct;
+euro −4.3%
+
+100
+
+1.20
+
+80
+
+28 Feb: the war begins
+
+66.51
+60
+
+1.10
+40
+1.05
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes (EURUSD=X, TTF=F), 31 December 2025 to 23 December 2026, dated in each market’s own time
+zone.
+
+2.5 Growth: A Gap, Not a Recession
+EA Q3 +0.4%
+q/q; US +4.3%
+annualised
+
+Spain grows, France shrinks
+
+The euro area did not fall into recession, but it fell behind. GDP rose 0.4% in the third quarter and
+1.3% on the year, against 2.3% in the United States, where the quarter ran at an annual rate of 4.3% on
+the AI build-out (Andra Markets 2026-304). Inside the euro area the spread is wide. Spain grew 2.7%,
+Germany 1.1% and Italy 0.9%, while France’s output was 0.2% lower than a year earlier after falling
+in two of the last three quarters, the country where budgets and politics added a risk premium (Andra
+Markets 2026-248). The ECB’s staff expect 1.1% this year and 1.4% in each of the next three (Andra
+Markets 2026-276). A growth gap of about a point is not unusual; what is unusual is that it comes with
+the same headline inflation on both sides, 3.7% in November, and a central bank in Frankfurt that is
+less sure than Washington that it needs to keep going.
+
+France −0.2%
+y/y
+
+Exhibit 4. Real GDP growth in the third quarter of 2026, year on year (%): the euro area, its four largest
+economies and the United States
+3.0%
+
+Spain leads
+the euro area
+
++2.7%
++2.3%
+
+2.0%
++1.3%
+
++1.1%
+
+1.0%
+
++0.9%
+
+0.0%
+−0.2%
+
+Spain
+
+United States
+
+Euro area
+
+Germany
+
+Italy
+
+France
+
+Sources: Eurostat, GDP and main components, chain-linked volumes, seasonally and calendar adjusted (namq_10_gdp), third quarter
+2026; BEA via FRED (GDPC1). Andra Markets arithmetic for the United States.
+
+3.0 Inflation: Same Headline, Different Core
+core: 2.4%
+vs 3.4%
+
+Why the Fed hikes harder
+
+Headline inflation reached 3.7% on both sides of the Atlantic in November, but the composition
+differs. In the euro area it is energy: core inflation, excluding energy, food, alcohol and tobacco, was
+2.4%, barely above January’s 2.2%, and services inflation eased to 3.1%. In the United States core
+PCE inflation has risen for three months, to 3.4%. That is the cleanest explanation of why the Fed has
+the harder stance with the smaller number of hikes. The weak euro feeds back: ECB staff assumed
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUR/USD IN 2026
+
+3 OF 6
+
+staff: $1.10
+
+$1.10 for 2027 in their December projections (Andra Markets 2026-276), and the euro is now three
+cents below that. Every cent lower adds to imported prices, which is now an argument for a fourth
+ECB hike in March rather than a consequence of the third.
+
+assumed
+
+Exhibit 5. Inflation in the euro area and the United States since January 2025: headline and core (% a year,
+monthly)
+Euro area, HICP
+
+Euro area, core
+
+US, CPI
+
+both 3.7%
+in November
+
+US, core PCE
+
+4.0%
+
+3.7%
+3.4%
+
+3.0%
+2.4%
+
+2.0%
+1.0%
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Eurostat HICP (prc_hicp_minr; total and excluding energy, food, alcohol and tobacco), to November 2026; BLS CPI and BEA
+core PCE via FRED (CPIAUCSL, PCEPILFE), to November 2026; the US October 2025 CPI was not published. Annual rates for the US
+are Andra Markets arithmetic.
+
+3.5 Flows: Money Came In, the Euro Fell Anyway
+portfolio:
+net inflow
+€317bn
+
+€954bn of purchases
+
+The balance of payments does not show capital fleeing the euro. In the ten months to October nonresidents bought €954 billion of euro-area shares and bonds, 38% more than a year earlier, drawn by
+Bund yields above 3% and, from late October, narrower French spreads. Euro-area investors bought
+€637 billion of foreign securities, 16% less. The result is a net portfolio inflow of €317 billion, against
+an outflow of €64 billion in the same months of 2025. The current account weakened, from a surplus
+of €218 billion to €168 billion, as the energy bill cut the goods surplus by €78 billion. These flows
+cushioned the euro; they did not drive it. We think the marginal seller was elsewhere: in futures,
+hedging and the dollar funding markets, where the rate gap is paid every day.
+
+goods surplus
+€278bn →
+€200bn
+
+Exhibit B. The euro area’s balance of payments with the rest of the world, January to October (€ billion)
+
+Jan-Oct 2025
+
+Jan-Oct 2026
+
+Change
+
+Current account balance
+
+218.4
+
+168.4
+
+−50.0
+
+of which goods
+
+278.1
+
+199.7
+
+−78.4
+
+of which services
+
+120.7
+
+148.7
+
++28.0
+
+Portfolio investment: euro-area purchases abroad
+
+755.3
+
+636.5
+
+−118.8
+
+Portfolio investment: foreign purchases of euro-area securities
+
+691.7
+
+953.8
+
++262.1
+
+Net portfolio flow (+ outflow, − inflow)
+
++63.6
+
+−317.4
+
+Net direct investment (+ outflow)
+
++170.6
+
++223.0
+
++52.4
+
+Source: Eurostat, euro indicators, balance of payments, monthly (ei_bpm6ca_m, ei_bpm6fa_m), not seasonally adjusted, extra-euro area
+transactions: the 20-member euro area for 2025 and the 21-member euro area, with Bulgaria, for 2026. Sums and changes are Andra
+Markets arithmetic.
+
+Exhibit 6. Foreign purchases of euro-area shares and bonds by month, January to October, 2025 and 2026 (€ billion)
+2025
+
+June: €311bn,
+the month of
+the first hike
+
+2026
+311
+
+300
+
+200
+135
+
+100
+
+97
+67
+
+130
+92
+
+66
+
+84
+
+62
+
+92
+
+81
+
+65
+
+39
+
+21
+
+105
+
+100
+62
+39
+12
+
+0
+−13
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Source: Eurostat, euro indicators, balance of payments (ei_bpm6fa_m), portfolio investment liabilities, not seasonally adjusted, extraeuro area: 20 members in 2025, 21 in 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUR/USD IN 2026
+
+4 OF 6
+
+4.0 Positioning: The Short Has Been Halved
+3 Nov:
+−157,791,
+short since
+Jan 2016
+
+From a large long to a 2016-size short
+
+Speculators turned on the euro more than on any other currency. At the end of 2025 they were net long
+157,465 euro futures contracts in Chicago; the position turned short in July and reached 157,791 short
+on 3 November, the largest since January 2016. Since then they have bought back about 75,000
+contracts and were 83,079 short on 21 December. That matters for 2027: the euro has kept falling while
+shorts were covered, so the decline of the past seven weeks rests on rates, not on fresh bets, and a short
+half the size of November’s leaves less fuel for a squeeze than the price suggests.
+Exhibit 7. Speculators’ net position in euro futures since January 2023 (thousands of contracts, weekly)
+Net non-commercial position, thousands
+200
+
++157k end-2025;
+−158k 3 Nov;
+−83k now
+
+100
+0
+−83
+
+−100
+−200
+
+2024
+
+2025
+
+2026
+
+Source: CFTC Commitments of Traders, legacy futures-only report, Euro FX (CME), non-commercial long minus short, to 21 December
+2026.
+
+4.5 Not Only the Dollar
+EUR/GBP
+−4.1%;
+EUR/JPY −5.9%
+
+Weaker than the pound and the yen
+
+The euro’s year was not only a dollar story. It lost 4.1% against the pound, whose central bank kept
+Bank Rate 125 basis points above the deposit rate (Andra Markets 2026-233), and 5.9% against the
+yen, even though the yen itself fell against the dollar and Tokyo spent ¥27 trillion to hold it up. It lost
+most against the currencies of Asia’s exporters, 15.3% against the won and 12.7% against the yuan
+(Andra Markets 2026-269), and 10.0% against the oil-backed Norwegian krone. It gained only where
+rates or politics were weaker still: 5.2% against the zloty and 4.1% against the Swedish krona, whose
+central bank sat below the ECB all year (Andra Markets 2026-309). An energy importer with the
+lowest policy rate among the large economies lost to almost everyone.
+
+won +15.3%,
+yuan +12.7%
+vs the euro
+
+Exhibit 8. The euro against 13 currencies in 2026 (% change, 31 December 2025 to 23 December 2026)
+Polish zloty
+Swedish krona
+Mexican peso
+Swiss franc
+Pound
+Canadian dollar
+Yen
+Indian rupee
+Australian dollar
+US dollar
+Norwegian krone
+Chinese yuan
+Korean won
+
++5.2%
++4.1%
++1.0%
+
+weaker than
+the pound and
+the yen too
+
+−0.5%
+−4.1%
+−4.6%
+−5.9%
+−5.9%
+−6.2%
+−8.9%
+−10.0%
+−12.7%
+−15.3%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. A positive figure means the euro has gained against that
+currency. Andra Markets arithmetic.
+
+5.0 Our 2027 View
+H1: $1.04-1.09
+end-2027:
+$1.09-1.13
+
+One more leg down, then a recovery
+
+Three things decide the euro in 2027, and they point different ways over the year. The first half belongs
+to the Fed: we expect hikes on 27 January and 17 March, to 4.50-4.75% (Andra Markets 2026-305),
+and the ECB to add one more, to 3.00% in March under Pablo Hernández de Cos, who takes over from
+Christine Lagarde on 7 February (Andra Markets 2026-276). That keeps the rate gap where it is and
+leaves the euro at $1.04-1.09 through June, with a test of $1.05 if January’s US data are strong. The
+second half belongs to the turn. A Fed that holds while the ECB stays at its peak lets the gap narrow;
+gas storage will matter again before next winter; and the inflows into euro bonds are already there. We
+see $1.09-1.13 at the end of 2027. The cheapest way to own that view is to wait for the March
+meetings, not to buy the euro at Christmas.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUR/USD IN 2026
+
+5 OF 6
+
+March: ECB
+and Fed
+both meet
+
+5.5 What Would Change Our View
+storage ~59%
+on 10 Dec
+
+Gas, Paris and the Fed
+
+Three risks could break the range. The first is the winter: EU gas storage was about 59% full on 10
+December after the fastest early-winter draw on record (Andra Markets 2026-172), and a cold
+February would bring back the October trade, with the euro below $1.04. The second is Paris: France’s
+2027 budgets were adopted on 18 December and its spread over Bunds is back to 135 basis points,
+from 176 in October (Andra Markets 2026-276), but a new crisis would add a risk premium the ECB
+cannot hike away. The third is the Fed itself: a softer run of US data in January would take the March
+hike out and pull our recovery forward by a quarter. On the other side, an ECB that signals a fourth
+hike on 4 February would lift the euro faster than we expect.
+Exhibit C. EUR/USD in 2027: desk scenarios from Wednesday’s closes
+
+EUR/USD,
+end-Q2
+
+EUR/USD, end2027
+
+55% 3.00% / 4.75%
+
+1.04-1.09
+
+1.09-1.13
+
+US core PCE eases
+from spring
+
+AI credit bust: Fed cuts
+from summer
+
+25% 2.75% / 3.75%
+
+1.08-1.12
+
+1.15-1.20
+
+high-yield spread
+above 4 points
+
+US keeps outgrowing;
+ECB pauses
+
+20% 2.75% / 4.50%
+
+1.02-1.06
+
+1.02-1.08
+
+core PCE stays above
+3%
+
+Scenario
+
+Odds
+
+Fed stops in March, ECB
+at 3.00%
+
+ECB / Fed,
+end-2027
+
+Trigger
+
+Source: Andra Markets FX Strategy Desk. Fed paths and odds follow Andra Markets 2026-165 and 2026-305; the ECB path follows
+2026-276. Ranges are the desk’s judgement, not market pricing.
+
+Exhibit D. The calendar for EUR/USD
+
+Date
+
+Event
+
+What to watch
+
+Early Jan
+
+Euro-area December inflation flash; US payrolls
+
+the start of the 3.9% first-quarter peak
+
+13 Jan
+
+US December consumer prices
+
+core above 0.3% a month
+
+26-27 Jan
+
+FOMC
+
+a hike priced at about 86%
+
+4 Feb
+
+ECB, Lagarde’s last meeting
+
+language on March
+
+18 Mar
+
+ECB with new projections; FOMC on 16-17 Mar
+
+our base case: both hike, then stop
+
+Sources: ECB Governing Council and FOMC calendars for 2027; Andra Markets 2026-276 and 2026-305.
+
+reading: the euro fell on the gap the market priced, not on the hikes the
+ECB delivered; one more leg down while the Fed hikes, then a slow
+recovery once it stops
+Methodology and Source Notes
+Method. EUR/USD is the ECB’s daily reference rate to 23 December 2026 from the ECB Data Portal, checked against Yahoo Finance
+New York closes; other exchange rates and TTF gas are Yahoo Finance daily closes dated in each market’s own time zone. Policy rates
+are from FRED; two- and ten-year yields from the US Treasury and the Deutsche Bundesbank; inflation, GDP and the balance of
+payments from Eurostat, with US data from BLS and BEA via FRED; positions from the CFTC. The euro-area balance of payments is
+not seasonally adjusted and changes membership in 2026. The fed funds futures pricing, the €STR curve, the ECB staff projections,
+gas storage and the French political background are from earlier Andra Markets reports, which cite their own sources, and are not
+checked again here. Changes, gaps and sums are Andra Markets arithmetic; scenarios are the desk’s judgement. Data as of 24
+December 2026. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. European Central Bank; Eurostat; Deutsche Bundesbank; Federal Reserve and FRED; US Treasury; BLS; BEA;
+CFTC; Yahoo Finance; Andra Markets 2026-68, 2026-165, 2026-172, 2026-248, 2026-276, 2026-304 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUR/USD IN 2026
+
+6 OF 6
+
+France 135bp
+over Bunds

@@ -1,0 +1,853 @@
+Andra Markets · Global Markets Research
+Equities · IT Services
+
+Thematic Research
+Report No. 2026-345 · Thursday, 24 December 2026
+
+Equity Research · TCS, Infosys, Wipro, HCLTech, Tech Mahindra and Cognizant, closes of Wednesday 23
+December
+
+The Deflation Year: Indian IT
+Services in 2026
+The six largest Indian-heritage IT firms grew between 0.6% and 7% in constant currency,
+signed large deals and kept margins, and their shares still fell up to 32%. AI is handing
+clients the savings, Washington is raising the price of the visas the model was built on and
+the rupee has turned. This report reads the results, the deals, the deflation, the H-1B rules,
+margins and the rupee, and asks what the shares now price, with the January results
+ahead.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Nifty IT index closed at 32,353.10 on Wednesday 23 December, 14.6%
+
+growth
+0.6% to 7.2%
+
+lower in 2026 against a 2.3% fall in the Nifty 50, and 7.9% below its 9 December close. Infosys is
+down 31.5%, Wipro 29.0%, Cognizant 28.0%, TCS 22.0% and HCLTech 12.2%; only Tech Mahindra,
+up 16.2% on a margin recovery, has risen. The quarter to September showed why: constant-currency
+growth of 0.6% at Wipro, 1.5% at Infosys and 2.8% at TCS, with Infosys cutting its full-year guide to
+1% to 2%. Clients are taking the gains from AI as lower prices, which HCLTech puts at 2% to 3% a
+year across its book. Washington has added a costlier visa: on 11 December the Labor Department
+doubled the entry-level H-1B wage percentile, from 9 February. The shares now price slow growth for
+ever, at 10 to 19 times earnings. We prefer the companies still growing, HCLTech, Tech Mahindra and
+Cognizant, to Infosys and Wipro, and expect the stronger rupee to cost the December quarter some
+margin.
+Nifty IT, 23 Dec close
+
+Infosys FY27 revenue
+
+Large deals, Q2 FY27
+
+Infosys, trailing P/E
+
+−14.6%
+
+guide
+
+$9.6bn
+
+14.6x
+
+TCS TCV; Infosys $5.2bn,
+HCLTech $3.3bn
+
+Cognizant 10.4x
+
+32,353.10; Nifty 50 −2.3%
+in 2026
+
+1%-2%
+constant currency; Q2
+growth +1.5%
+
+Nifty IT
+−14.6% in 2026
+
+H-1B wage
+floor up
+
+₹1,106; TCS ≈ 16x,
+
+Exhibit 1. The Nifty IT index since January 2025, and its performance against the Nifty 50 below (% since 2 January
+2025)
+NIFTY IT (R1) 32,353
+45,000
+40,000
+35,000
+32,353
+
+1 Jul low:
+25,769.80
+
+30,000
+25,000
+0
+
+Nifty IT relative to the Nifty 50 (%)
+
+−20
+−40
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE ^CNXIT, ^NSEI, DAILY, 02JAN2025-23DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the Nifty IT (^CNXIT) and Nifty 50 (^NSEI) indices, 2 January 2025 to 23 December 2026. Lower
+panel: ratio of the two indices rebased, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIAN IT SERVICES IN 2026
+
+1 OF 6
+
+31 points
+behind the
+Nifty 50
+
+1.0 The Year in the Shares
+−34% to
+1 Jul
+
+Two scares, a rally and a relapse
+
+Indian IT has had the year of an industry that investors think is being automated. The Nifty IT index
+fell 34% from its 16 January high to 1 July, through the February scare over AI coding tools (Andra
+Markets 2026-176) when it lost 5.9% on 4 February, and another 5.6% on 3 June. It then rose 36% to
+35,143.80 on 9 December, helped by TCS’s October results, with AI revenue above $3 billion and $9.6
+billion of deals. Since then the index has fallen 7.9%, with six losing sessions in a row to 17 December,
+as US ten-year yields returned to 5%, Accenture reported falling managed-services bookings on 17
+December (Andra Markets 2026-282) and the Labor Department published its H-1B wage rule. Over
+two years Infosys has lost 41% and TCS 39%, while the Nifty 50 is up 8%; against the index the sector
+has given up 31 points since January 2025. The mid-sized firms did better: Coforge is up 37.6% this
+year and Persistent is flat.
+
+9 Dec:
+35,143.80
+
+Exhibit 2. Change in 2026 to 23 December: Indian and US-listed IT services, indices and software (%, local
+currency)
+Coforge
+Tech Mahindra
+S&P 500 ($)
+Persistent
+Software ETF, IGV ($)
+Nifty 50
+HCLTech
+Nifty IT
+Mphasis
+Accenture ($)
+TCS
+EPAM ($)
+Cognizant ($)
+Wipro
+Infosys
+
++37.6%
++16.2%
++7.8%
+−0.7%
+−2.0%
+−2.3%
+
+the big six:
+only TechM up
+
+−12.2%
+−14.6%
+−15.5%
+−16.6%
+−22.0%
+−23.9%
+−28.0%
+−29.0%
+−31.5%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. Indian shares in rupees on the NSE;
+Cognizant, Accenture, EPAM, IGV and the S&P 500 in dollars. Tech Mahindra is adjusted for its 1:1 bonus issue. Andra Markets
+arithmetic.
+
+2.0 The September Quarter
+TCS +2.8% cc
+Infosys +1.5%
+Wipro +0.6%
+
+Growth from zero to seven per cent
+
+The results for July to September split the six into growers and stallers. Tech Mahindra grew 7.2% in
+constant currency to $1.69 billion as its turnaround lifted the margin to 14.8% from 12.1%. Cognizant
+grew 4.8% to $5.66 billion, with financial services up 12%, and narrowed its 2026 guide to 4.0% to
+4.4%. TCS grew 2.8%, and 0.5% on the quarter, to ₹73,188 crore at a 24.0% operating margin.
+HCLTech grew 2.6%, with services up 4%, and lifted the bottom of its full-year guide to 2.5% to 4%.
+Infosys grew 1.5% to $5,145 million and cut its fiscal 2027 guide to 1% to 2%, while keeping a 20% to
+22% margin. Wipro’s IT services revenue was flat at $2,611.5 million, 0.6% higher than a year earlier,
+and it guided to between a 1.5% fall and a 0.5% rise for the December quarter. In rupees the five
+Indian companies grew by 9% to 16%, because the rupee averaged 95.6 to the dollar against 87.3 a
+year earlier; that currency gain, not demand, is what kept the margins.
+
+TechM +7.2%
+CTSH +4.8%
+
+Exhibit 3. Revenue growth in the latest reported quarter, year on year in constant currency (%)
+8.0%
+
+the labour
+sellers grow
+least
+
++7.2%
+
+6.0%
+
++5.0%
+
++4.8%
+
+4.0%
++2.8%
+
++2.6%
+
+2.0%
+
++1.5%
++0.6%
+
+0.0%
+
+Tech Mahindra
+
+Accenture
+
+Cognizant
+
+TCS
+
+HCLTech
+
+Infosys
+
+Wipro
+
+Sources: Infosys Form 6-K (23 October 2026); Wipro Form 6-K (results of 15 October; IT services); Cognizant 8-K (29 October);
+Accenture 8-K (17 December, quarter to November, local currency); TCS, HCLTech and Tech Mahindra results as reported by the press
+(8, 12 and 15 October). Quarter to September 2026 except Accenture.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIAN IT SERVICES IN 2026
+
+2 OF 6
+
+Exhibit A. The six in the quarter to September 2026
+
+Company
+
+Revenue
+
+CC growth,
+y/y
+
+Op.
+margin
+
+TCS
+
+₹73,188cr
+
++2.8%
+
+24.0%
+
+$9.6bn TCV
+
+598,056 none given
+
+Infosys
+
+$5,145m
+
++1.5%
+
+21.0%
+
+$5.2bn large
+
+332,542 FY27 +1% to +2%
+
+HCLTech
+
+₹35,620cr
+
++2.6%
+
+18.2%
+
+$3.3bn new
+
++6,450 q/q FY27 +2.5% to +4%
+
+Wipro (IT
+services)
+
+$2,611.5m
+
++0.6%
+
+16.5%
+
+$2.6bn total
+
+236,328 Q3 −1.5% to +0.5%
+q/q
+
+Tech Mahindra
+
+$1,693m
+
++7.2%
+
+14.8%
+
+$1.0bn
+
+Cognizant
+
+$5,664m
+
++4.8%
+
+16.3% adj.
+
+$28.7bn
+TTM
+
+Deals Headcount Full-year guide
+
+n/a 15% margin aim
+359,900 2026 +4.0% to
++4.4%
+
+Sources: Infosys and Wipro Forms 6-K and Cognizant 8-K via SEC EDGAR (read at source); TCS, HCLTech and Tech Mahindra figures
+and the Infosys and Wipro headcounts from press reports of the results (secondary). Deal measures are not comparable: TCS reports total
+contract value, Infosys deals above $50 million, HCLTech new bookings, Wipro all bookings, Cognizant trailing twelve months.
+
+3.0 Deals Without Growth
+Infosys mega
+deal > $2bn
+
+Bookings hold, revenue does not follow
+
+The order books are not empty, which is the puzzle. TCS signed $9.6 billion of contracts in the quarter,
+including a five-year AI partnership with Porsche put at €1.25 billion. Infosys booked $5.2 billion of
+large deals, 62% of it new business and one of them a seven-year mega deal above $2 billion that it
+expects to add more than a point to next year’s growth. HCLTech’s new bookings rose 27% to $3.26
+billion, and Tech Mahindra passed $1 billion for a fourth quarter running. Cognizant’s bookings over
+twelve months were $28.7 billion, 1.3 times revenue. The exception was Wipro, whose large-deal
+bookings fell 58.6% on the quarter to $674 million. The deals are real, but they buy less work per
+dollar than they used to: renewals come with productivity commitments, so a contract of the same size
+carries fewer people, and Accenture’s fall in managed-services bookings in the quarter to November
+shows the long outsourcing contracts shrinking at the source.
+
+Wipro large
+deals −58.6%
+
+Exhibit 4. Deals signed in the quarter to September 2026, as each company defines them ($ billion)
+10.0
+
+9.6
+
+8.0
+6.0
+
+5.2
+
+4.0
+
+3.3
+
+2.6
+
+2.0
+0.0
+
+1.0
+
+TCS
+
+Infosys
+
+HCLTech
+
+Wipro
+
+Tech Mahindra
+
+Sources: as Exhibit A. TCS: total contract value; Infosys: large deals; HCLTech: new deal bookings; Wipro: total bookings; Tech
+Mahindra: new deal wins. Cognizant reports a trailing twelve-month figure ($28.7 billion) and is not shown.
+
+4.0 AI Deflation
+HCLTech:
+2-3% a year
+
+Who keeps the savings
+
+The mechanism is now explicit. When a client’s own engineers and the vendor’s both use coding and
+testing agents, the same scope needs fewer billable hours, and the client wants the saving in the price.
+HCLTech puts deflation in the services most exposed to AI at 3% to 5% a year, or 2% to 3% across its
+whole portfolio, and its chief executive has said a $100 million deal can now come in at $80 million.
+Kotak Institutional Equities built a base case of 3.5% price erosion, arriving as large multi-year
+contracts are renewed, and noted that the weak rupee had so far hidden it. TCS’s chief executive has
+put the productivity passed to clients at 10% to 15% on affected work, as reported, and Infosys listed
+‘AI productivity sharing’ among its second-half headwinds. The firms are selling AI too: TCS’s AI
+revenue runs at $3.1 billion a year, above 10% of the total, Infosys’s rose 29% on the quarter to 10.5%
+of revenue and HCLTech’s advanced AI revenue was $219 million. So far the new work replaces the
+old at a discount, which is the arithmetic of 1% to 3% growth.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIAN IT SERVICES IN 2026
+
+3 OF 6
+
+$100m deal
+→ $80m
+
+big five
++13,918 staff
+
+The headcount says the same thing more quietly. The five largest Indian firms added a net 13,918
+people in the quarter, and Cognizant 3,200, while Wipro cut 6,716. TCS has 598,056 staff and Infosys
+332,542. None is shrinking its way to growth, and none is hiring in the way it did when a contract
+meant a team: Cognizant grew revenue 4.8% with 2.9% more staff, and says more than half of its code
+is now written with AI assistance. The labour pyramid is getting narrower at the base, which is where
+the H-1B rules now bite.
+
+5.0 The H-1B Bill
+Level I:
+17th → 34th
+percentile
+
+Fees in court, wages by rule
+
+The visa that carried the offshore model to US client sites has become expensive in three ways. The
+$100,000 payment on new H-1B petitions, imposed by proclamation in September 2025 and renewed
+to September 2027, is not being collected: a Massachusetts court vacated it on 8 June, the First Circuit
+refused to stay that ruling on 24 July and a California court blocked it again on 30 September. A second
+fee, $103,265 on every cap-subject petition, was proposed by Homeland Security on 25 August and is
+not final. The rule that will bind is the Labor Department’s, published on 11 December: from 9
+February the four prevailing-wage levels rise from the 17th, 34th, 50th and 67th percentiles of local
+pay to the 34th, 52nd, 70th and 88th, so the entry-level H-1B worker must be paid like a mid-ranking
+American. With the weighted lottery that replaced random selection, the White House says
+registrations by the largest IT staffing and outsourcing firms fell 92%. The Indian firms have prepared,
+with local hiring and near-shore centres, but every US role now costs more to fill.
+
+IT firms’
+registrations
+−92%
+
+Exhibit B. The H-1B rules in 2026
+
+Date
+
+Measure
+
+Status on 24 December
+
+Sep 2025
+
+$100,000 payment on new petitions (proclamation)
+
+renewed to 21 Sep 2027
+
+8 Jun 2026
+
+District of Massachusetts vacates the payment
+
+not collected
+
+24 Jul 2026
+
+First Circuit refuses a stay
+
+appeal pending
+
+25 Aug 2026
+
+DHS proposes $103,265 fee on cap petitions
+
+proposed; comments closed 24 Sep
+
+30 Sep 2026
+
+Northern District of California blocks payment
+
+rulemaking required
+
+11 Dec 2026
+
+DOL prevailing-wage rule, final
+
+applies from 9 Feb 2027
+
+Sources: Federal Register documents 2026-17324 (25 August) and 2026-25225 (11 December), read at source; SHRM (21 September),
+Newsweek and law-firm notes (Littler, Clark Hill) for the court rulings and the wage percentiles; the 92% figure is the White House’s, as
+reported by SHRM.
+
+6.0 Margins and the Rupee
+Q2 avg 95.6
+Q3 so far 94.1
+
+attrition
+12.6%-13.8%
+
+The tailwind turns
+
+Margins held this year because the rupee fell. On the Federal Reserve’s noon rates it averaged 89.1 per
+dollar in the last quarter of 2025, 94.6 in April to June and 95.6 in July to September, and every rupee
+of weakness lifts the margin of a company that earns in dollars and pays in rupees. That has reversed.
+After the Reserve Bank’s two increases, to a 6.00% repo rate on 4 December (Andra Markets 2026176), the rupee closed at 92.75 on Wednesday, 3.2% weaker than at the end of 2025 and close to its
+strongest since March, and the December quarter has averaged about 94.1, 1.6% stronger than the
+September quarter. Wipro built its December-quarter guide on 95.76. The quarter to December will be
+the first in a year in which the currency takes margin away, at the same time as Infosys and others
+absorb wage increases, so margins near the bottom of guided ranges are the likelier outcome. The
+hedges soften the turn rather than prevent it: the large firms hedge a part of their dollar receipts a few
+quarters ahead, so the strong-rupee rates of December reach the income statement gradually through
+2027.
+The companies have room to absorb some of it. Attrition is low and steady, at 13.3% over twelve
+months at TCS, 13.8% at Wipro and 12.6% at Cognizant, so wage pressure comes from annual
+increases rather than from staff leaving. Cash generation is intact: Infosys turned 18% of its quarterly
+revenue into $928 million of free cash flow. And the firms that sell in dollars and pay in rupees still
+enjoy a rupee 3.2% weaker than at the end of 2025, which is a smaller cushion, not a vanished one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIAN IT SERVICES IN 2026
+
+4 OF 6
+
+Wipro planned
+on 95.76
+
+Exhibit 5. Rupees per US dollar since January 2025 (a higher line is a weaker rupee)
+Rupees per dollar
+
+rupee back
+to spring
+levels
+
+98
+Wipro’s December-quarter guidance rate, 95.76
+
+95
+93
+
+92
+90
+88
+85
+Apr 2025
+
+Oct 2025
+
+Jul 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Federal Reserve H.10 noon buying rates via FRED (DEXINUS), 2 January 2025 to 18 December 2026; Yahoo Finance closes
+for 21 to 23 December. Wipro’s guidance rate is from its Form 6-K of 15 October.
+
+7.0 Valuation
+
+Priced for three per cent for ever
+
+Exhibit C. Price and earnings multiple at the closes of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+From 2026 high
+
+P/E Earnings basis
+
+TCS
+
+₹2,500.00
+
+−22.0%
+
+−24.1%
+
+Infosys
+
+₹1,106.00
+
+−31.5%
+
+−34.5%
+
+HCLTech
+
+₹1,425.00
+
+−12.2%
+
+−17.6%
+
+≈ 18.8x Q2 FY27 profit ×4
+
+Wipro
+
+₹187.06
+
+−29.0%
+
+−30.9%
+
+≈ 14.5x first-half EPS ×2
+
+Cognizant
+
+$59.72
+
+−28.0%
+
+−31.1%
+
+10.4x 2026 adjusted EPS guide
+
+Accenture
+
+$223.89
+
+−16.6%
+
+−22.4%
+
+15.6x FY27 EPS guide
+
+≈ 16.3x Q2 FY27 profit ×4
+14.6x trailing four quarters
+
+Sources: Yahoo Finance closes; Infosys, Wipro and Cognizant filings via SEC EDGAR; Accenture 8-K (17 December, Andra Markets
+2026-282); TCS and HCLTech quarterly profit from press reports with 361.8 crore and 271.4 crore shares. Multiples marked ≈ annualise
+a part year and are Andra Markets arithmetic.
+
+Kotak: 3-4%
+in perpetuity
+
+The sector trades on 10 to 19 times earnings, well below the multiples the large firms commanded
+when they grew at double digits. Kotak estimated in April that the prices implied dollar growth of 3%
+to 4% in perpetuity at stable margins, a floor rather than a reason to buy, and the shares have fallen
+further since. Infosys at 14.6 times trailing earnings and Wipro near 14.5 are priced as utilities. What
+they lack is not cheapness but a catalyst: until renewals stop arriving with a discount, a growth rate of
+1% to 3% does not justify a higher multiple, and the cheapest, Cognizant at 10.4 times, is cheap partly
+because its 16.3% adjusted margin is below those of TCS, Infosys and HCLTech.
+Exhibit 6. The five Indian firms in 2026 (31 December 2025 = 100; rupees)
+TCS
+
+Infosys
+
+Wipro
+
+HCLTech
+
+Tech Mahindra
+
+120
+
+116
+
+100
+88
+
+80
+
+78
+71
+68
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; NSE prices in rupees; Tech Mahindra adjusted for its
+bonus issue. Rebased by Andra Markets.
+
+8.0 Our Reading
+prefer HCLTech,
+TechM, CTSH
+
+Own the growers, not the cheapest
+
+AI is not ending the Indian services model; it is shrinking the price of each unit of it, and the market
+has priced that. We would own the firms that are still growing in constant currency and expanding
+margins: HCLTech, with services up 4% and a raised floor on its guide, Tech Mahindra, whose
+turnaround is in the numbers, and Cognizant, the cheapest of the six at 10.4 times with growth near
+5%. We would not buy Infosys or Wipro on valuation alone: Infosys’s mega deal helps next year, but a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIAN IT SERVICES IN 2026
+
+5 OF 6
+
+TechM alone
+above 100
+
+guide of 1% to 2% leaves no room for error, and Wipro’s bookings fell by more than half. TCS sits in
+between. Into the January results the rupee is the near-term risk to margins, and the H-1B wage rule
+from February the slower one to costs.
+
+avoid Wipro
+
+Exhibit D. The calendar for Indian IT services
+
+Date
+
+Event
+
+Why it matters
+
+Second week of Jan
+
+TCS Q3 FY27 results
+
+first read on December-quarter demand
+
+Mid-Jan
+
+Infosys, HCLTech, Wipro Q3 results
+
+Infosys guide; Wipro bookings
+
+27 Jan
+
+FOMC
+
+US yields at 5%
+
+Early Feb
+
+Cognizant Q4 results and 2027 guide
+
+first full-year guide in dollars
+
+3-5 Feb
+
+Reserve Bank of India
+
+the rupee after two increases
+
+9 Feb
+
+DOL H-1B wage levels apply
+
+costs of US placements
+
+Pending
+
+First Circuit ruling; DHS fee rule
+
+$100,000 and $103,265
+
+Sources: Andra Markets 2026-176 (RBI dates) and 2026-310 (FOMC); Federal Register; company schedules from earlier years. TCS,
+Infosys, HCLTech and Wipro had not confirmed their January dates in what we read; dates marked as weeks are estimates.
+
+January:
+five numbers
+
+The January results are a preview of 2027, and five numbers will matter more than the headlines.
+Growth on the quarter in constant currency, where Wipro’s own range runs from a 1.5% fall to a 0.5%
+rise and the December quarter is seasonally weak for furloughs. Margins, where the stronger rupee and
+wage increases arrive together. The share of renewals signed at lower prices, which the companies
+have started to describe but not to measure. AI revenue, now above a tenth of sales at TCS and Infosys.
+And the first comments on fiscal 2028, when Infosys’s mega deal ramps up and the higher H-1B wage
+floors apply to every new US placement.
+Two things would change our reading. A December quarter in which TCS and Infosys both grow on
+the quarter in constant currency, with renewals at stable prices, would say the deflation has peaked, and
+the cheapest names would then lead. A US appeals ruling that reinstates the $100,000 payment, or a
+final $103,265 fee, would raise costs most for the companies most dependent on new visas, and we
+would expect Wipro and Infosys to be hit first.
+
+reading: ai deflation is real and priced. own the growers, hcltech, tech
+mahindra and cognizant; do not buy infosys or wipro for cheapness; the
+rupee takes margin in the december quarter
+Methodology and Source Notes
+Method. Share and index prices are Yahoo Finance closes to Wednesday 23 December 2026, price only, in local currency; Tech
+Mahindra is adjusted for its bonus issue. The rupee is the Federal Reserve’s H.10 noon rate via FRED to 18 December and Yahoo
+Finance for 21 to 23 December; quarterly averages are Andra Markets arithmetic. Read at source: the Infosys and Wipro Forms 6-K,
+the Cognizant 8-K, and Federal Register documents 2026-17324 and 2026-25225. Secondary, not checked against the companies’ own
+releases: TCS, HCLTech and Tech Mahindra results (Goodreturns, Webull, YourStory, Staffing Industry Analysts and others), the
+Infosys and Wipro headcounts (People Matters, Free Press Journal), the Infosys second-half headwinds (IndMoney), HCLTech’s and
+TCS’s deflation comments (Analytics India Magazine and others), Kotak’s estimates (The Tribune), the H-1B court rulings, the wage
+percentiles and the 92% figure (SHRM, Newsweek, Littler), and the Porsche contract value (press reports). Price-earnings ratios
+marked ≈ use annualised partial-year earnings and published share counts. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED (Federal Reserve H.10); SEC EDGAR (Infosys, Wipro, Cognizant); Federal Register; Tata
+Consultancy Services; HCLTech; Tech Mahindra; US Department of Labor; US Department of Homeland Security; SHRM; Littler;
+Kotak Institutional Equities; Analytics India Magazine; People Matters; Goodreturns; Webull; Andra Markets 2026-176, 2026-185,
+2026-264 and 2026-282.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INDIAN IT SERVICES IN 2026
+
+6 OF 6
+
+what would
+change it

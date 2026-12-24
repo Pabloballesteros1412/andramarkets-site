@@ -1,0 +1,924 @@
+Andra Markets · Global Markets Research
+US Equities · Refining
+
+Thematic Research
+Report No. 2026-356 · Thursday, 24 December 2026
+
+Sector Review · Crack spreads, diesel, the war, closures, results and valuation
+
+US Refiners in 2026: Paid
+Double for the War, Now Priced
+on It
+Valero and Marathon Petroleum have more than doubled this year, Phillips 66 and HF
+Sinclair almost have, because the war took refineries and export routes out of the market
+and left US plants running flat out. The margin that paid for it is now half its autumn level.
+This report measures the cracks, the diesel shortage, the closures and sales, the third
+quarter and what the shares discount.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The war made 2026 the best year for US refining since 2022, and the third
+
+3-2-1: $66 →
+$34
+
+quarter the best on record for the four companies in this report: they earned $21.9 billion between
+them, against $3.0 billion a year earlier. The NYMEX 3-2-1 crack, the margin from turning three
+barrels of crude into two of gasoline and one of diesel, averaged $66.0 a barrel in the third quarter; it
+was $34.08 on Wednesday and has averaged $34.5 in December. The shares have followed only part of
+the way: Valero is still up 125.6% this year but 20.1% below its October high. On war earnings the
+group trades at 4–8 times; on 2025 earnings it trades at 23–49 times. The price assumes a margin well
+above normal for longer than the futures do. We prefer Valero and Phillips 66 to Marathon and HF
+Sinclair, and would wait for a lower price.
+Valero, 2026 to 23 Dec
+
++125.6%
+$367.29; −20.1% from 14
+Oct high
+
+NYMEX 3-2-1 crack, 23
+Dec
+
+US distillate stocks, 18
+Dec
+
+Q3 net income, four
+
+$34.08
+
+115.0m bbl
+
+$21.9bn
+
+Q3 avg $66.0; end-2025
+$20.02
+
+30 Oct low 99.3m, least
+since 2003
+
+Q3 2025: $3.0bn
+
+Q3: $21.9bn
+vs $3.0bn
+
+cheap on war
+profits only
+
+refiners
+
+Exhibit 1. Valero, Marathon Petroleum, Phillips 66, HF Sinclair, the XLE energy fund and the S&P 500 in 2026
+(31 December 2025 = 100); the NYMEX 3-2-1 crack spread below ($ a barrel)
+S&P 500 108
+
+XLE 138
+
+VALERO 226
+
+MARATHON 224
+
+PHILLIPS 66 195
+
+HF SINCLAIR 191
+
+peak 14 Oct,
+then −15 to
+−31%
+
+300
+250
+226
+224
+
+200
+195
+191
+150
+
+138
+108
+
+100
+
+NYMEX 3-2-1 crack ($/bbl)
+
+crack peak
+$75.31, 28 Aug
+
+50
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. Lower panel: (2 × RBOB gasoline + 1 ×
+heating oil, each × 42, − 3 × WTI) ÷ 3, NYMEX front months; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REFINERS IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+refiners beat
+producers 3 to 1
+
+Doubled, then a fifth back
+
+Refining was the best way to own the war. Valero rose 125.6% this year to Wednesday’s close of
+$367.29 and Marathon 124.3%, Phillips 66 95.1% and HF Sinclair 91.3%; PBF Energy, the most
+leveraged to margins, rose 128.0%. The XLE energy fund rose 37.6%, Exxon and Chevron 32.3% and
+36.8%, and the shale producers 28.4% on average (Andra Markets 2026-320). The S&P 500 rose 7.8%.
+The top came on 13 and 14 October, two weeks before the third-quarter results, and since then the
+group has given back a fifth: Valero is 20.1% below its high, Marathon 24.8%, Phillips 66 15.3% and
+HF Sinclair 31.2%. The exception is CVR Energy, flat on the year at +0.9% after it issued shares to
+buy two Marathon refineries. The shares peaked with the margin, and have fallen less than it has.
+Exhibit 2. Change in share price in 2026 to 23 December: US refiners, the majors, the energy fund and the S&P 500
+(%)
+PBF Energy
+Valero
+Marathon Petroleum
+Phillips 66
+Delek US
+HF Sinclair
+Par Pacific
+CRAK refiners ETF
+XLE energy fund
+Chevron
+ExxonMobil
+S&P 500
+CVR Energy
+
+CVR +0.9%:
+bought, diluted
+the four in
+this report: +91–
+126%
+
++128.0%
++125.6%
++124.3%
++95.1%
++92.7%
++91.3%
++83.0%
++37.9%
++37.6%
++36.8%
++32.3%
++7.8%
++0.9%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
++120.0%
+
++140.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. CRAK is the VanEck Oil Refiners ETF, which
+holds refiners worldwide. Andra Markets arithmetic.
+
+2.0 The Cracks: Diesel Led, Gasoline Has Gone
+diesel crack
+$114.52, 16 Sep
+
+Half the margin since October
+
+The margin came mostly from diesel. On NYMEX futures, heating oil (the diesel contract) traded
+$114.52 a barrel above Brent on 16 September, against $28.22 at the end of 2025; it averaged $89.9 in
+the third quarter and $75.4 so far in the fourth, and was $47.38 on Wednesday. Gasoline rose later and
+has fallen further: its crack averaged $45.3 in the third quarter, $18.9 since October and $13.39 on
+Wednesday, close to its 2025 average. That matches the turn RBN Energy described in 2026-187, when
+the Gulf Coast diesel crack fell from $47.34 on 18 November to $32.34 on 1 December on its own
+measure, and it is why the 3-2-1 crack has halved from $66.0 in the third quarter to $34.5 in December.
+It is still high: the 3-2-1 averaged $24.5 in 2025. What is left is a diesel premium, and that is the part
+the war created.
+Exhibit 3. NYMEX diesel (heating oil) and gasoline (RBOB) cracks against Brent, January 2025 to 23 December
+2026 ($ a barrel)
+Diesel crack
+
+Gasoline crack
+
+100
+80
+60
+47
+
+40
+20
+
+13
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance front-month futures (HO=F, RB=F, BZ=F), daily closes; product prices × 42 less Brent. Andra Markets
+arithmetic. Before 1 November Yahoo dates futures one day early; the series are not adjusted.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REFINERS IN 2026
+
+2 OF 6
+
+gasoline back
+to 2025 levels
+diesel still
+twice 2025
+
+Exhibit A. Product margins in Valero’s markets, third quarter 2025 and 2026 ($ a barrel)
+
+Market
+
+Margin
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+US Gulf Coast
+
+ULS diesel less Brent
+
+21.05
+
+72.27
+
++51.22
+
+US Gulf Coast
+
+CBOB gasoline less Brent
+
+7.78
+
+24.08
+
++16.30
+
+Mid-Continent
+
+ULS diesel less WTI
+
+26.16
+
+73.54
+
++47.38
+
+North Atlantic
+
+ULS diesel less Brent
+
+24.64
+
+77.12
+
++52.48
+
+US West Coast
+
+CARB diesel less Brent
+
+29.83
+
+81.83
+
++52.00
+
+All
+
+Renewable volume obligation (cost)
+
+6.38
+
+14.34
+
++7.96
+
+Source: Valero, third-quarter 2026 earnings release (Form 8-K, 22 October 2026), average market reference prices; margins are RVOadjusted. The RVO line is the cost of meeting the biofuel mandate per barrel, a charge against the margin.
+
+3.0 Diesel: The Shortage the War Made
+98.2% of
+capacity, 18 Dec
+
+Lowest stocks since 2003
+
+The war took product, not only crude, out of the market. Strikes on Ras Tanura and Rabigh and on
+shipping through Hormuz (Andra Markets 2026-150 and 2026-207) removed Gulf refinery exports,
+and buyers in Europe and Latin America turned to the US Gulf Coast. US distillate exports averaged
+1.47 million barrels a day this year, 16% more than in 2025, and 1.66 million in the third quarter.
+Stocks paid for it: US distillate inventories fell to 99.3 million barrels on 30 October, the lowest since
+May 2003, against 111.5 million a year earlier. They have rebuilt to 115.0 million, below the 118.7
+million of a year ago and the 119.2 million average for the same week of 2021–2025, with plants
+running at 98.2% of capacity. Last week’s Houthi strike on Saudi product terminals (2026-320) is a
+reminder that the supply can be interrupted again. Diesel is tight because stocks are low, not because
+demand is strong, so it should ease as they rebuild.
+
+exports +16%
+this year
+
+Exhibit 4. US distillate fuel oil stocks, weekly, January 2024 to 18 December 2026 (million barrels); dotted line:
+2021–2025 average for the week of 18 December, 119.2
+Distillate stocks
+
+99.3 on 30 Oct,
+lowest since 2003
+
+135
+130
+125
+120
+115
+
+115
+110
+105
+100
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: US Energy Information Administration, Weekly Petroleum Status Report, series WDISTUS1 (ending stocks of distillate fuel oil,
+excluding the SPR).
+
+4.0 Closures, Sales and a Restart
+Houston:
+$320.5m
+
+Capacity changes hands
+
+The closures announced before the war are done, and the war’s margins have started to reverse them.
+Phillips 66 stopped making fuel at its Los Angeles refinery in the fourth quarter of 2025 and Valero
+finished idling Benicia, near San Francisco, in April; together they took roughly 280,000 barrels a day
+out of California, which is why the state’s CARB diesel margin was the highest in Exhibit A.
+LyondellBasell closed its Houston refinery in 2025, and on 30 October Valero agreed to buy the site for
+$320.5 million and restart 165,000 barrels a day of crude capacity by the end of 2027. Marathon sold
+its St. Paul Park and Mandan refineries, 177,000 barrels a day, to CVR Energy for a base price of $4.2
+billion; CVR paid $4.84 billion with inventory when the deal closed on 15 December, funded partly by
+a share sale. HF Sinclair will retire its Mississauga base-oil plant in 2027 and spin off its lubricants
+arm. Capacity is moving to the Gulf Coast, where exports are, and a restart at what Valero calls a
+fraction of replacement value says buyers do not think the margin is permanent.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REFINERS IN 2026
+
+3 OF 6
+
+CVR paid
+$4.84bn in all
+
+Exhibit B. US refinery closures, sales and restarts, 2025–2027
+
+Company
+
+Plant
+
+Capacity Action
+
+Date
+
+Phillips 66
+
+Los Angeles, CA
+
+≈ 139 kb/d fuel production ceased
+
+Q4 2025
+
+Valero
+
+Benicia, CA
+
+≈ 145 kb/d idled; now redevelopment
+
+Apr 2026
+
+Valero (from
+LyondellBasell)
+
+Houston, TX
+
+165 kb/d bought for $320.5m;
+restart
+
+YE 2027
+
+Marathon → CVR
+Energy
+
+St. Paul Park, MN;
+Mandan, ND
+
+105 + 72 sold, $4.2bn base
+kb/d
+
+closed 15
+Dec
+
+HF Sinclair
+
+Mississauga, ON (base oils)
+
+— retirement; lubricants
+spin-off
+
+H2 2027
+
+Sources: Valero 8-Ks of 22 and 30 October 2026; Phillips 66 third-quarter 2026 supplemental data (8-K, 28 October); Marathon 8-K of 3
+November; CVR Energy 8-K of 15 December; HF Sinclair 8-K of 28 October. Capacities for Los Angeles and Benicia are the companies’
+earlier published figures; CVR’s are from press reports.
+
+5.0 The Third Quarter
+MPC 100%
+utilisation
+
+A record, priced as a peak
+
+Every company in this report earned more in the third quarter than in any quarter we can find. Valero’s
+refining margin was $39.24 a barrel of throughput, three times the $13.14 of a year earlier, and its
+adjusted EPS $23.90 against $3.66. Marathon ran at 100% of capacity, earned $45.70 a barrel and
+$26.93 a share, returned $3.3 billion and added a $5 billion buyback authorisation; Phillips 66 earned
+$38.00 a barrel and $14.08 a share and cut net debt by $3.8 billion; HF Sinclair’s margin was $54.22 a
+barrel, helped by small-refinery waivers from the biofuel mandate. The shares did not rise on the
+numbers: Valero fell 2.4% on results day, HF Sinclair 2.0% and Marathon 0.7%, then 8.1% the next
+day; only Phillips 66 rose, 1.9%. Valero’s release also shows the cost the margin hides: its biofuel
+compliance cost rose to $14.34 a barrel. Investors treated the quarter as a peak, and the fourth will be
+lower.
+
+results days:
+−2.4% to +1.9%
+
+Exhibit 5. Net income of Valero, Marathon Petroleum, Phillips 66 and HF Sinclair combined, by quarter ($ million)
+25,000
+
+7× a year
+earlier
+
+21,906
+
+20,000
+13,597
+
+15,000
+10,000
+5,547
+
+5,000
+0
+
+−186
+
+Q1 25
+
+3,015
+
+3,001
+
+Q2 25
+
+Q3 25
+
+2,629
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Forms 10-Q and 10-K via SEC EDGAR XBRL (net income attributable to each company); fourth quarter 2025 is the year less
+nine months. Phillips 66’s Q4 2025 includes about $2.0 billion of pre-tax gains on asset sales.
+
+Exhibit C. Third-quarter 2026 results
+
+Company
+
+Margin, $/bbl
+
+Q3 2025
+
+Adj. EPS
+
+Q3 2025
+
+Returned
+
+Valero
+
+39.24
+
+13.14
+
+$23.90
+
+$3.66
+
+52% of CFO
+
+Marathon Petroleum
+
+45.70
+
+17.60
+
+$26.93
+
+$3.01
+
+$3.3bn
+
+Phillips 66
+
+38.00
+
+12.15
+
+$14.08
+
+$2.52
+
+$2.8bn
+
+HF Sinclair
+
+54.22
+
+19.16
+
+$11.75
+
+$2.44
+
+$572m
+
+Sources: third-quarter releases (8-Ks of 22 October, Valero; 3 November, Marathon; 28 October, Phillips 66 and HF Sinclair). Margins
+are each company’s own measure (Valero per barrel of throughput, Marathon R&M margin, Phillips 66 realized margin, HF Sinclair per
+produced barrel sold) and are not comparable across companies.
+
+6.0 Valuation
+VLO 8.3x
+trailing
+
+Cheap on 2026, dear on 2025
+
+The four are worth about $315 billion together; at end-2025 prices the same shares were worth $148
+billion. On the past four quarters of reported earnings they look cheap: Valero trades at 8.3 times,
+Phillips 66 at 8.0, Marathon at 7.1 and HF Sinclair at 4.5. On third-quarter earnings annualized the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REFINERS IN 2026
+
+4 OF 6
+
+multiples are 2–5 times. Those earnings came from a margin that has since halved. On 2025 earnings, a
+year with a 3-2-1 crack of about $24, Valero trades at 48.5 times, HF Sinclair 28.6, Marathon 27.6 and
+Phillips 66 23.3. The truth is in between: a crack that settles in the $30s, as the futures and S&P
+Global’s 2027 diesel forecast of about $44 imply, would give earnings well above 2025 and well below
+2026. Dividend yields are low, 1.2–2.4%, because the companies pay through buybacks, and the
+balance sheets are strong: Valero’s net debt is 4% of capital. The multiple is low because the earnings
+are not expected to last, and it is not low enough to buy at the top of the cycle.
+
+on 2025 EPS:
+23–49x
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+P/E, last 4 qtrs
+
+P/E, 2025
+
+Yield
+
+Valero
+
+$367.29
+
++125.6%
+
+$102bn
+
+8.3x
+
+48.5x
+
+1.3%
+
+Marathon Petroleum
+
+$364.73
+
++124.3%
+
+$99bn
+
+7.1x
+
+27.6x
+
+1.2%
+
+Phillips 66
+
+$251.76
+
++95.1%
+
+$98bn
+
+8.0x
+
+23.3x
+
+2.1%
+
+HF Sinclair
+
+$88.17
+
++91.3%
+
+$15bn
+
+4.5x
+
+28.6x
+
+2.4%
+
+Sources: Yahoo Finance closes; share counts from 10-Q cover pages (HF Sinclair’s less 4.45 million shares bought from REH in
+November, 8-Ks of 30 October and 5 November). P/E on diluted GAAP EPS from SEC XBRL; yields on the latest quarterly dividend
+annualized. Andra Markets arithmetic, not consensus.
+
+Exhibit 6. Share-price change on results and deal days, autumn 2026 (%)
+
++3.9%
+
+Valero, Houston purchase (30 Oct)
++1.9%
+
+Phillips 66 Q3 (28 Oct)
+−0.7%
+
+Marathon Q3 (3 Nov)
+HF Sinclair Q3 (28 Oct)
+
+−2.0%
+
+Valero Q3 (22 Oct)
+
+−2.4%
+−8.1%
+
+Marathon, day after (4 Nov)
+CVR Energy, deal (3 Nov)
+
+records sold,
+deals bought
+
+−13.1%
+
+−15.0% −12.5% −10.0%
+
+−7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
++2.5%
+
++5.0%
+
+Source: Yahoo Finance closes, change on the day. Dates from the companies’ 8-K filings.
+
+6.5 Where the Cash Went
+VLO share
+count −7.8%
+
+Buybacks and balance sheets
+
+The windfall went to shareholders and lenders, not to new capacity. Valero’s diluted share count
+averaged 285 million in the third quarter, 7.8% fewer than a year earlier, and it paid out 52% of $7.3
+billion of adjusted operating cash flow and ended September with more cash than debt. Marathon had
+275 million shares, down from 283 million, $13.6 billion of cash and $8.1 billion of buyback authority
+after a new $5 billion, before the $3.45 billion it receives from CVR. Phillips 66 cut debt by $2.0
+billion in the quarter to $18.5 billion and bought back $2.3 billion of stock. HF Sinclair bought 4.45
+million shares from REH, the Sinclair family company, for $490 million at $109.37 and $110.81 in
+early November; they trade at $88.17 today. Buybacks near the top of the cycle lock in a high price.
+Exhibit F. Cash, debt and returns at 30 September 2026
+
+Company
+
+Cash
+
+Debt
+
+Q3 returned
+
+Shares, y/y
+
+Valero
+
+$9.8bn
+
+$8.6bn
+
+≈ $3.8bn
+
+−7.8%
+
+Marathon Petroleum
+
+$13.6bn
+
+$6.4bn
+
+$3.3bn
+
+−2.8%
+
+Phillips 66
+
+$5.8bn
+
+$18.5bn
+
+$2.8bn
+
+−1.6%
+
+HF Sinclair
+
+$3.3bn
+
+$2.8bn
+
+$572m
+
+—
+
+Sources: third-quarter releases (8-Ks of 22 and 28 October, 3 November 2026). Marathon: cash incl. $1.3bn at MPLX, debt excl. MPLX.
+Share counts: Valero, Phillips 66 diluted averages; Marathon period-end. Valero’s return is 52% of $7.3bn.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REFINERS IN 2026
+
+5 OF 6
+
+DINO bought
+at ≈ $110
+
+7.0 What to Watch
+
+The first quarter of 2027
+
+Exhibit E. The calendar for refiners
+
+Date
+
+Event
+
+Why it matters
+
+Weekly,
+Wednesdays
+
+EIA distillate stocks
+
+rebuilding toward 119m bbl eases diesel
+
+Late Jan–Feb 2027
+
+Q4 results: Valero, Marathon, Phillips 66, HF
+Sinclair
+
+Q4 crack 28% below Q3; 2027 buyback
+pace
+
+H1 2027
+
+Marathon reinvests $3.45bn of proceeds
+
+Gulf Coast deal or buybacks
+
+2027
+
+HF Sinclair lubricants spin-off
+
+≥ 80.1% distribution to holders
+
+YE 2027
+
+Valero restarts Houston (165 kb/d)
+
+new Gulf Coast supply
+
+Open
+
+Hormuz shipping; Gulf refinery repairs
+
+the source of the diesel premium
+
+Sources: EIA; Marathon, HF Sinclair and Valero 8-Ks (October–November 2026). Results months follow each company’s schedule in
+early 2026 and are not confirmed.
+
+8.0 Our Reading
+prefer VLO,
+PSX
+
+two risks
+
+A cycle, not a new level
+
+What is new since 2026-187 is that the margin has kept falling and the shares have stopped following
+it: the 3-2-1 crack is 48% below its October average, while Valero has bounced 10.5% since 11
+December with crude. We prefer Valero, with the lowest net debt and a cheap Gulf Coast restart, and
+Phillips 66, whose midstream arm earned $3.8 billion of EBITDA in 2025 and steadies the rest.
+Marathon has sold capacity at a good price and has $8.1 billion of buyback authority, but is down
+15.3% since its results. HF Sinclair, the smallest and most inland, has the lowest multiple for a reason.
+None is cheap enough to buy before the fourth-quarter results show how far margins have fallen.
+Two things could keep the margin high. The first is the war: another strike on Gulf refineries or
+terminals, like last week’s, would take diesel back toward the autumn’s levels, and Goldman Sachs
+expects diesel and jet cracks of $30–50 into 2027 even if the conflict eases, as China limits exports
+(S&P Global). The second is stocks that stay low into the winter. Against both, the futures curve, rising
+utilisation and new capacity point down. Distillate stocks back at the five-year average would be our
+signal that the war premium is gone.
+What would make us buy is price, not news: Valero nearer 25 times its 2025 earnings, about $190,
+would pay for a margin that stays in the $30s.
+
+reading: the war doubled refiners and halved since; the margin is leaving
+faster than the shares. prefer valero and phillips 66, buy lower
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 releases of Valero, Marathon Petroleum, Phillips 66 and HF Sinclair (8-K exhibits via
+SEC EDGAR), Phillips 66’s supplemental data, Valero’s Houston purchase (8-K, 30 October), CVR Energy’s closing 8-K (15
+December) and SEC XBRL company facts for quarterly net income and EPS. Crack spreads are Andra Markets arithmetic on
+NYMEX front-month futures from Yahoo Finance; distillate stocks and exports are EIA weekly data. Multiples use GAAP diluted
+EPS and cover-page share counts. Secondary: the Los Angeles and Benicia capacities and CVR’s plant sizes (press reports), RBN
+Energy’s cracks and the Gulf attacks (Andra Markets 2026-150, 2026-187, 2026-207, 2026-320), and the Goldman Sachs and S&P
+Global forecasts (S&P Global, December 2026). Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Valero, Marathon Petroleum, Phillips 66, HF Sinclair, CVR Energy (SEC EDGAR); US Energy Information
+Administration; Yahoo Finance; S&P Global; Andra Markets 2026-150, 2026-163, 2026-187, 2026-207 and 2026-320.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REFINERS IN 2026
+
+6 OF 6
+
+buy lower,
+after Q4

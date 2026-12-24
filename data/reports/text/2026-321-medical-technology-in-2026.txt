@@ -1,0 +1,940 @@
+Andra Markets · Global Markets Research
+Global Equities · Medical Technology
+
+Thematic Research
+Report No. 2026-321 · Thursday, 24 December 2026
+
+Sector Analysis · Intuitive, Boston Scientific, Medtronic, Abbott, Stryker, Edwards, Dexcom and Insulet
+
+Medical Technology in 2026:
+Procedures Grew, the Shares
+Did Not
+Hospitals did more operations in 2026 than ever, and the device makers mostly grew sales
+by 7% to 22%. Yet the medtech index is down 8.1% in a year when health care rose 16.1%,
+the year’s best growth story fell by half, and the market paid for a handful of names it
+trusted. This report reads procedures, GLP-1 drugs, tariffs, the products, results and
+guides, the deals and the price.
+Global Markets Research · Health Care Desk · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of seven large device makers is down 8.9% in 2026 to
+
+BSX guide cut
+four times
+
+Wednesday’s close and the iShares medical devices fund 8.1%, while the health-care sector fund
+gained 16.1% and the S&P 500 7.8%. The gap between devices and health care is 24 points, almost all
+of it opened since the spring. Demand was not the problem: Intuitive’s procedures grew 15% to 18% a
+quarter and Medtronic’s heart-rhythm ablation business 58%. The damage came from expectations.
+Boston Scientific cut its organic growth guide four times, from 10–11% to about 3.75%, and is down
+51.2%; Insulet halved on slowing growth. Investors bought certainty instead: Edwards rose 24.1% and
+Dexcom 21.4%, and drugmakers took the GLP-1 money. Most of medtech now trades at 15 to 20 times
+earnings, against about 37 for Lilly. We prefer Medtronic and Boston Scientific to Intuitive at 40 times.
+Medtech seven, 2026
+
+Intuitive procedures, Q3
+
+Boston Scientific 2026
+
+Boston Scientific, 2026
+
+−8.9%
+
++15%
+
+organic guide
+
+−51.2%
+
+equal-weighted; health
+care fund +16.1%
+
+da Vinci +14%, Ion +31%;
+546 systems placed
+
+≈ 3.75%
+from 10–11% in February
+
+devices −8.1%
+health care
++16.1%
+
+growth is not
+the problem
+
+14.7x 2026 guide;
+Penumbra pending
+
+Exhibit 1. Seven large device makers, the medical devices fund, health care and the S&P 500 in 2026 (31 December
+2025 = 100); devices relative to health care below (%)
+MEDTECH SEVEN 91.1
+
+IHI DEVICES 91.9
+
+XLV HEALTH CARE 116.1
+
+health care
+left devices behind
+
+S&P 500 107.8
+120.0
+
+116.1
+
+110.0
+107.8
+100.0
+91.9
+91.1
+90.0
+
+80.0
+
+IHI relative to XLV (%)
+
+0
+
+−26.5% at worst,
+30 Oct
+
+−10
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Medtech seven: equal-weighted Intuitive, Boston Scientific,
+Medtronic, Abbott, Stryker, Edwards and Dexcom. IHI: iShares U.S. Medical Devices ETF; XLV: Health Care Select Sector SPDR. Price
+returns; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEDICAL TECHNOLOGY IN 2026
+
+1 OF 6
+
+1.0 A Split Year
+EW +24.1%,
+DXCM +21.4%
+
+Down 24 points on health care
+
+The year started well and broke in the first week. The device fund peaked on 6 January, the day
+Intuitive closed at its high of $592.85, and Boston Scientific and Insulet peaked the next day. Then
+came a run of results-day falls: Abbott lost 10.0% on 22 January, Boston Scientific 17.6% on 4
+February when it guided 2026, Intuitive 14.1% on 17 July and Insulet 20.1% on 5 August. The basket
+touched its low on 11 May, 23.7% down. Health care, led by Lilly and Johnson & Johnson, both up
+about 24%, recovered from April and left devices behind; at the end of October the device fund was
+26.5% behind it. The winners are the names with a clean story: Edwards, up 24.1% and 2.0% from its
+high, helped by Medicare’s final coverage decision for its aortic valves, Dexcom, up 21.4%, and the
+makers of hospital supplies and orthopaedics, Becton Dickinson and Baxter up 38.1% each and
+Zimmer Biomet 17.9%. Size and safety did not help: Abbott, the largest, is down 14.8% and Stryker
+15.9%.
+
+BSX −51.2%,
+PODD −50.1%
+
+Exhibit 2. Change in share price in 2026 to 23 December: device makers, drugmakers and indices (%)
++38.1%
++38.1%
+
+Becton Dickinson
+Baxter
+Edwards
+Johnson & Johnson
+Eli Lilly
+Dexcom
+Zimmer Biomet
+Health care (XLV)
+S&P 500
+Penumbra
+Medtronic
+Medical devices (IHI)
+Abbott
+Stryker
+Novo Nordisk
+Intuitive
+Insulet
+Boston Scientific
+
++24.1%
++23.8%
++23.7%
++21.4%
++17.9%
++16.1%
+
+drugmakers took
+the GLP-1 money
+
++7.8%
++5.0%
+−2.8%
+−8.1%
+−14.8%
+−15.9%
+−22.8%
+−23.0%
+−50.1%
+−51.2%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026. Novo Nordisk is its New York listing. Andra Markets
+arithmetic.
+
+2.0 Procedures: Demand Held Up
+546 da Vinci
+placed, from 427
+
+Growth slowed, from a high level
+
+The volumes were there. Intuitive’s procedures grew 18% in the last quarter of 2025 and 17%, 16%
+and 15% in the first three of 2026; it placed 546 da Vinci systems in the third quarter, against 427 a
+year earlier, including 315 of the new da Vinci 5, and its installed base rose 12% to 12,094. Revenue
+grew faster than procedures, 22%, as hospitals paid for new systems. Medtronic’s cardiac ablation
+business grew 58% in its October quarter, 80% in the United States, as pulsed-field ablation replaced
+older ways of treating atrial fibrillation; Edwards’ mitral and tricuspid business grew 44%. Stryker’s
+organic growth was 7.7%, which it called short of its own expectations, and Abbott’s devices grew
+7.8% on a comparable basis. The slowdown is from very high rates: Intuitive guides da Vinci
+procedures up 14% to 15% this year, nearer the midpoint.
+
+ablation
++58%
+
+Exhibit 3. Intuitive: growth in worldwide procedures and in revenue, by quarter, year on year (%)
+Procedures
++25%
++20%
+
++23%
++18%
+
+procedures 18 →
+15; revenue 19–
+23
+
+Revenue
+
++19%
+
++17%
+
++22%
++19%
++16%
+
++15%
+
++15%
+
++10%
++5%
++0%
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Intuitive Surgical results releases (8-Ks of January, April, July and October 2026). Procedures are da Vinci and Ion combined, as
+reported (approximate).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEDICAL TECHNOLOGY IN 2026
+
+2 OF 6
+
+Exhibit A. Latest quarter and the guide for the year
+
+Company (quarter)
+
+Sales Reported
+
+Organic
+
+Adj.
+Guide for the fiscal year
+EPS
+
+Abbott (Sep)
+
+$13.01bn
+
++14.5%
+
++7.0%*
+
+$1.42 comparable ≈ 6.0%; EPS $5.50–5.55
+
+Medtronic (Oct)
+
+$9.36bn
+
++4.5%
+
++6.5%
+
+$1.34 FY27 organic 7.25–7.75%; EPS $5.94–
+6.00
+
+Stryker (Sep)
+
+$6.5bn
+
++7.7%
+
++7.7%
+
+$3.52 organic 6.5–7.0%; EPS $14.80–14.90
+
+Boston Scientific
+(Sep)
+
+$5.14bn
+
++1.5%
+
++1.5%
+
+$0.73 organic ≈ 3.75%; EPS $3.16–3.18
+
+Intuitive (Sep)
+
+$3.05bn
+
++22%
+
+n/a
+
+$3.00 da Vinci procedures +14% to +15%
+
+Edwards (Sep)
+
+$1.72bn
+
++10.5%
+
++11.2%†
+
+Dexcom (Sep)
+
+$1.34bn
+
++11%
+
++11%
+
+Insulet (Sep)
+
+$842m
+
++19.2% +19.6%†
+
+$0.80 sales ≈ +11.5%; EPS $2.97–3.05
+≈ $0.72 revenue $5.20–5.25bn, +12% to +13%
+$1.99 n/a in release
+
+Sources: results 8-Ks of Abbott (21 October), Intuitive (20 October), Boston Scientific (28 October), Stryker and Dexcom (29 October),
+Edwards and Insulet (4 November) and Medtronic (24 November). *Comparable, after Exact Sciences. †Constant currency. Dexcom EPS
+is Andra Markets arithmetic from non-GAAP net income.
+
+3.0 Boston Scientific: Four Cuts
+−17.6% on
+4 February
+
+From best story to worst share
+
+Boston Scientific was the sector’s growth leader for three years, and 2026 undid it. It guided organic
+growth of 10% to 11% and adjusted earnings of $3.43 to $3.49 a share in February, and the shares fell
+17.6% that day. It cut to 6.5–8.0% in April, a day the shares rose 9.0% on a better quarter, and to 5–6%
+in July, and in August it found a cybersecurity incident that disrupted taking and shipping orders; in
+October it cut again, to about 3.75% and $3.16 to $3.18 a share, with fourth-quarter sales guided 1% to
+3% lower than a year earlier. Third-quarter sales grew only 1.5%. Its left atrial appendage device,
+Watchman, a growth engine since 2023, was reported down 6% in the third quarter (secondary). The
+company has not stood still: it agreed in January to buy Penumbra, a maker of clot-removal devices,
+for about $14.5 billion, raised $3 billion and €4.25 billion of bonds on 1 December to pay for it, and on
+7 December agreed to sell its embolization coils to Merit Medical for $750 million, a sale that closes
+with Penumbra. At 14.7 times this year’s guide it is priced for the cuts to continue.
+
+cyber incident,
+25 August
+
+Exhibit 4. Boston Scientific: its guide for 2026 organic sales growth at each update (midpoint, %)
++12.50%
+
+EPS guide
+$3.46 → $3.17
+
++10.50%
+
++10.00%
++7.25%
+
++7.50%
+
++5.50%
+
++5.00%
+
++3.75%
+
++2.50%
++0.00%
+
+February
+
+April
+
+July
+
+October
+
+Source: Boston Scientific results 8-Ks of 4 February, 22 April, 29 July and 28 October 2026. The October guide is ‘approximately 3.75%’.
+
+4.0 GLP-1: The Drug Is Winning the Argument
+Lilly +23.7%;
+Novo −22.8%
+
+Diabetes devices split
+
+The weight-loss drugs touch medtech in two ways. They cut operations for obesity: Intuitive’s US
+bariatric procedures fell by a high single-digit rate in the second quarter, though bariatrics is now under
+3% of its US da Vinci volume (secondary, from the earnings call). And they change diabetes care. Lilly
+sold $16.1 billion of tirzepatide in the third quarter alone and won approval for a weight-loss pill in
+April (Andra Markets 2026-281), and investors have asked how many people will still need insulin
+pumps. Insulet’s sales grew 23.5% in the second quarter and the stock still fell 20.1%; it is down
+50.1% for the year. Glucose sensors gained instead, as Dexcom’s CONNECT trial in the New England
+Journal of Medicine showed benefits for type 2 patients not on insulin, and Dexcom rose until 3
+December, when it fell 15.9% after Medicare contractors proposed narrower coverage of sensors for
+those patients (secondary). Coverage, not the drugs, now decides the diabetes devices.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEDICAL TECHNOLOGY IN 2026
+
+3 OF 6
+
+Dexcom −15.9%
+on 3 Dec
+
+Exhibit 5. The GLP-1 makers and the diabetes devices in 2026 (31 December 2025 = 100)
+Eli Lilly
+
+Novo Nordisk
+
+Dexcom
+
+Insulet
+
+140
+124
+121
+
+120
+100
+80
+
+77
+
+60
+50
+
+Jan 2026
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (Novo Nordisk New York listing, carried forward on US
+trading days). Andra Markets arithmetic.
+
+5.0 Tariffs: A Smaller Cost Than Feared
+ISRG tariff
+0.9% of revenue
+
+Refunds flowed back
+
+Tariffs mattered less than the sector expected a year ago. After the Supreme Court struck down the
+emergency-powers tariffs on 20 February (Andra Markets 2026-177), companies began booking
+refunds: Intuitive took a $22 million benefit after tax in the third quarter, Boston Scientific $83 million,
+and Stryker reversed $158 million of 2025 tariff costs in nine months. Intuitive still expects tariffs to
+cost about 0.9% of revenue in gross margin this year, within a guide of 68.7% to 69.3%. We have
+found no Section 232 tariff on medical devices; the only one on our list is on semiconductors, from 14
+January. Tariffs are a margin footnote, not the story of the year.
+
+6.0 Deals: Buying Growth, Splitting Off Diabetes
+PEN $326 vs
+$322 implied
+
+Penumbra, Exact, MiniMed
+
+The sector bought growth and shed slow businesses. Abbott closed its purchase of Exact Sciences, the
+cancer-screening company, on 23 March, which is why its reported growth of 14.5% runs twice its
+comparable 7.0%. Medtronic floated its diabetes business, MiniMed, in March and completed the splitoff on 15 October, retiring 55.0 million of its own shares in exchange for MiniMed’s and booking a
+$2.0 billion gain; it is also buying Contego Medical. Boston Scientific’s Penumbra deal pays $374 a
+share, about 73% in cash and 27% in Boston Scientific shares at 3.8721 to one. With Boston Scientific
+at $46.53 the blended value is about $322, and Penumbra trades at $326.33: the market expects the
+deal to close, not to be improved. It is expected in early 2027, after regulatory approval.
+Exhibit B. The year’s main deals and portfolio moves
+
+Company
+
+Deal
+
+Value Status
+
+Boston Scientific
+
+buys Penumbra (clot removal)
+
+Boston Scientific
+
+sells embolization coils to Merit Medical
+
+$750m with Penumbra
+
+Abbott
+
+bought Exact Sciences (cancer screening)
+
+n/a here closed 23 Mar
+
+Medtronic
+
+split off MiniMed (diabetes)
+
+Medtronic
+
+buys Contego Medical (carotid)
+
+not disclosed announced Nov
+
+Intuitive
+
+bought back its own shares, Q3
+
+$2.94bn 7.8m shares
+
+EV ≈ $14.5bn agreed 15 Jan; early 2027
+
+55.0m shares retired completed 15 Oct
+
+Sources: Boston Scientific 8-Ks of 15 January, 1 and 7 December; Abbott results 8-K of 21 October; Medtronic results 8-K of 24
+November and 10-Q; Intuitive results 8-K of 20 October.
+
+7.0 Valuation Against Health Care
+BSX 14.7x;
+ISRG 40.3x
+
+15 to 40 times
+
+On each company’s own guide, Boston Scientific trades at 14.7 times this year’s earnings and
+Medtronic at 15.6 times; Insulet is at 17.8 times its third quarter annualized, Abbott at 19.3 times and
+Stryker at 19.9 times. At the top, Dexcom is at about 28 times its third quarter annualized, Edwards at
+35.1 times and Intuitive at 40.3 times its trailing earnings. The large health-care sector trades at 19 to
+20 times (Andra Markets 2026-182) and Lilly at about 37 times (2026-281). Two things stand out. The
+market pays a premium only for certainty, Intuitive’s and Edwards’; and the companies that
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEDICAL TECHNOLOGY IN 2026
+
+4 OF 6
+
+sensors up,
+pumps halved
+
+disappointed are now cheaper than the sector they belong to. Medtronic at 15.6 times, with ablation
+growing 58% and diabetes gone, is the cheapest growth in the group.
+
+Lilly ≈ 37x
+(2026-281)
+
+Exhibit 6. Price to earnings at the close of 23 December 2026 (times)
+
+certainty costs
+35–40x
+
+40.3x
+
+Intuitive
+Edwards
+Dexcom
+Stryker
+Abbott
+Insulet
+Medtronic
+Boston Scientific
+
+35.1x
+28.0x
+19.9x
+19.3x
+17.8x
+15.6x
+14.7x
+
+0.0x
+
+10.0x
+
+20.0x
+
+30.0x
+
+40.0x
+
+Sources: Yahoo Finance closes; company guidance midpoints (Boston Scientific, Medtronic, Abbott, Stryker, Edwards), third-quarter
+adjusted EPS times four (Dexcom, Insulet) and trailing four quarters of non-GAAP EPS (Intuitive). Andra Markets arithmetic, not
+consensus.
+
+Exhibit C. The eight at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+Off 2026 high
+
+Market value
+
+EPS used
+
+P/E
+
+Abbott
+
+$106.77
+
+−14.8%
+
+−16.4%
+
+$186bn
+
+$5.53 (2026)
+
+19.3x
+
+Intuitive
+
+$436.00
+
+−23.0%
+
+−26.5%
+
+$153bn
+
+$10.83 (TTM)
+
+40.3x
+
+Medtronic
+
+$93.34
+
+−2.8%
+
+−11.1%
+
+$114bn
+
+$5.97 (FY27)
+
+15.6x
+
+Stryker
+
+$295.44
+
+−15.9%
+
+−23.7%
+
+$114bn
+
+$14.85 (2026)
+
+19.9x
+
+Boston Scientific
+
+$46.53
+
+−51.2%
+
+−52.8%
+
+$68bn
+
+$3.17 (2026)
+
+14.7x
+
+Edwards
+
+$105.77
+
++24.1%
+
+−2.0%
+
+$61bn
+
+$3.01 (2026)
+
+35.1x
+
+Dexcom
+
+$80.56
+
++21.4%
+
+−12.8%
+
+$31bn
+
+$2.88 (Q3 × 4)
+
+28.0x
+
+Insulet
+
+$141.85
+
+−50.1%
+
+−52.6%
+
+$10bn
+
+$7.96 (Q3 × 4)
+
+17.8x
+
+Sources: Yahoo Finance closes; shares outstanding from the latest 10-Qs and releases; guidance from Exhibit A. Andra Markets
+arithmetic.
+
+7.5 Results Days Set the Price
+PODD: US guide
+20–22% → 17–
+19%
+
+Guides, not quarters
+
+Most of the year’s damage was done in a handful of sessions, and nearly all of them followed results.
+The pattern is consistent: the quarter rarely mattered, the guide did. Insulet’s sales grew 23.5% in the
+second quarter, but it cut its 2026 guide for US Omnipod growth to 17–19% from 20–22%, and the
+shares fell 20.1%. Boston Scientific rose 9.0% in April, with first-quarter earnings at the top of its
+range, even as it cut its guide. The two large rises, Abbott’s 10.7% and Dexcom’s 12.0% after their
+second quarters, both followed weak first halves. In 2027 the January guides will matter more than the
+December quarters.
+Exhibit E. The largest one-day moves of 2026 and what came before them
+
+Company
+
+Session
+
+Move Trigger
+
+Insulet
+
+5 Aug
+
+−20.1% Q2 results; US Omnipod 2026 guide cut to 17–19%
+
+Boston Scientific
+
+4 Feb
+
+−17.6% Q4 results; 2026 organic guide 10–11%
+
+Dexcom
+
+3 Dec
+
+−15.9% proposed Medicare sensor coverage (secondary)
+
+Intuitive
+
+17 Jul
+
+−14.1% Q2 results of 16 July
+
+Abbott
+
+22 Jan
+
+−10.0% Q4 results and 2026 guide
+
+Intuitive, Stryker
+
+4 Nov
+
++9.4% sector rally; device fund +6.7% that day
+
+Boston Scientific
+
+22 Apr
+
++9.0% Q1 results; guide cut to 6.5–8.0%
+
+Abbott
+
+16 Jul
+
++10.7% Q2 results
+
+Dexcom
+
+31 Jul
+
++12.0% Q2 results of 30 July
+
+Sources: Yahoo Finance daily closes; results dates from the companies’ 8-Ks (Item 2.02). The Dexcom trigger is from press reports. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEDICAL TECHNOLOGY IN 2026
+
+5 OF 6
+
+8.0 Our Reading
+prefer MDT,
+BSX
+
+Buy the disappointments, carefully
+
+Medtech had a good year in hospitals and a bad one in the market, and the gap is now a valuation
+argument. We prefer Medtronic, which grew 6.5% organically with the fastest-growing heart business
+in the sector and now trades at 15.6 times, and Boston Scientific, where four guide cuts and a cyber
+incident are in a price of 14.7 times and Penumbra adds a new market in 2027. Intuitive is the best
+business in the sector at the highest price: 40 times trailing earnings for procedure growth that is
+slowing a point a quarter. Edwards has earned its rise, and at 35 times it needs the moderate aortic
+stenosis market to open. In diabetes devices we would wait for Medicare’s final sensor coverage before
+buying either Dexcom or Insulet.
+Abbott and Stryker sit in between, at 19.3 and 19.9 times, growing 7.0% (comparable) and 7.7%
+(organic); Stryker has added $3 billion to its buyback. We hold both.
+
+risks: hospital
+budgets, GLP-1
+
+The risks are on the demand side we have so far called safe. Hospital budgets depend on insurance
+coverage, and the expiry of enhanced ACA subsidies was named by analysts as one reason Intuitive
+fell in July (secondary). And the drugs keep improving. Fourth-quarter results in late January will tell
+us whether 2027 guides start where 2026 ended.
+
+8.5 What to Watch
+
+January guides, Penumbra, Medicare
+
+Exhibit D. The calendar for medtech
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Joe Fitzgerald becomes BSX operating chief
+
+execution after the cuts
+
+Mid-Jan 2027
+
+J.P. Morgan health-care conference
+
+first 2027 outlooks; Intuitive procedures
+
+Late Jan 2027
+
+Intuitive, Abbott, Stryker, Boston Scientific Q4
+
+2027 guides
+
+Early 2027
+
+Boston Scientific closes Penumbra
+
+coil sale to Merit closes with it
+
+Pending
+
+Medicare sensor coverage, final decision
+
+Dexcom, Abbott Libre
+
+Mid-Feb 2027
+
+Medtronic Q3 FY27
+
+ablation growth after MiniMed
+
+Sources: Boston Scientific 8-Ks of 7 October and 7 December; Medicare contractor proposal as reported (secondary). Conference and
+results dates follow each company’s usual timetable and are not confirmed.
+
+reading: procedures grew, the shares did not. devices −8.1% against
+health care +16.1%. prefer Medtronic and Boston Scientific at 15x;
+Intuitive great but at 40x
+Methodology and Source Notes
+Method. This report is based on the results 8-Ks of Intuitive (20 October 2026 and earlier quarters), Abbott (21 October), Boston
+Scientific (4 February to 28 October), Stryker and Dexcom (29 October), Edwards and Insulet (4 November) and Medtronic (24
+November), Medtronic’s 10-Q and Boston Scientific’s deal and financing 8-Ks. Prices are Yahoo Finance closes to 23 December 2026.
+Baskets, relative returns, market values and multiples (guidance midpoints, or the latest quarter times four where no guide is given)
+are Andra Markets arithmetic. Secondary: Intuitive’s bariatric trends and the reasons for its July fall (earnings-call coverage),
+Watchman’s third-quarter sales and the Medicare contractors’ proposed sensor coverage (press reports); we have not read the
+contractors’ text. Lilly figures are from Andra Markets 2026-281. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Intuitive, Abbott, Boston Scientific, Medtronic, Stryker, Edwards, Dexcom, Insulet, Penumbra (SEC EDGAR);
+Yahoo Finance; Andra Markets 2026-177, 2026-182 and 2026-281.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MEDICAL TECHNOLOGY IN 2026
+
+6 OF 6
+
+ISRG: great,
+fully priced
+ABT, SYK:
+hold

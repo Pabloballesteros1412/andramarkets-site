@@ -1,0 +1,988 @@
+Andra Markets · Global Markets Research
+Commodities · Fertilisers
+
+Thematic Research
+Report No. 2026-351 · Thursday, 24 December 2026
+
+Commodities · Nitrogen, phosphate and potash, and the companies that make them, closes of Wednesday 23 December
+
+Gas, Sulfur and Quotas:
+Nitrogen Calms, Phosphate
+Stays Dear
+The war in the Gulf doubled the price of urea by April, and it was back where it started by
+July. Phosphate kept climbing as China kept its exports shut, potash barely moved, and
+Europe’s gas bill rose again. This report covers the three nutrients, gas costs, China’s
+export curbs, the Gulf’s urea, US farm incomes, and the results and valuation of Nutrien,
+CF Industries, Mosaic, Yara and ICL.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The World Bank’s urea benchmark averaged $414 a tonne in November, 1%
+DAP +10%
+on a year
+
+more than a year earlier and less than half its April peak of $857, when the war in the Gulf cut the
+region’s exports. Phosphate did not come back: DAP averaged $780, 10% more on a year, because
+China has virtually halted its exports and sulfur from the Gulf cost Mosaic $715 a tonne. Potash held
+near $355. Gas is the new divide: Dutch TTF closed at €66.51 a megawatt-hour, up 136% this year,
+while CF Industries paid $2.87 per MMBtu in the third quarter. US net farm income falls 11.8% to
+$143.6 billion this year as fertiliser spending reaches its highest since 2022. CF rose 41.7% in 2026;
+Mosaic fell 6.5% and ICL 20.0%. We expect urea at $400-500 and DAP at $700-800 in the first half of
+2027, and prefer CF and Nutrien to Mosaic and Yara.
+Urea, f.o.b. Middle East,
+Nov
+
+$414
+a tonne; +1.2% y/y; April
+peak $857
+
+DAP, US Gulf, Nov
+
+Dutch TTF gas, 23 Dec
+
+US net farm income, 2026
+
+$780
+
+€66.51
+
+−11.8%
+
+a tonne; +10.1% y/y;
+China exports halted
+
+a MWh; +136% in 2026;
+high €103.94
+
+to $143.6bn (USDA ERS, 2
+Dec)
+
+urea Nov
+$414,
+−52% from Apr
+
+TTF +136%,
+CF gas $2.87
+
+Exhibit 1. Urea, DAP and potash, World Bank monthly averages since January 2024 ($ a tonne), with the price of gas
+in Europe below ($ per MMBtu)
+UREA (R1) 414
+
+DAP (R1) 780
+
+urea: war
+spike, then
+China’s quotas
+
+POTASH (R1) 354
+
+urea $857, Apr 2026
+
+800
+780
+
+600
+414
+400
+354
+
+urea $390, Aug 2026
+Natural gas, Europe, $ per MMBtu
+20.0
+
+Europe gas
+×2.4 in 2026
+
+0.0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+WORLD BANK PINK SHEET, MONTHLY, JAN2024-NOV2026
+
+Andra Markets
+
+Source: World Bank Pink Sheet monthly prices, updated 2 December 2026: urea prill f.o.b. Middle East, DAP f.o.b. US Gulf, potassium
+chloride c.f.r. Brazil, natural gas Europe. January 2024 to November 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FERTILISERS IN 2026
+
+1 OF 6
+
+1.0 Nitrogen: The War’s Spike, Then China
+Feb $472 →
+Apr $857 →
+Aug $390
+
+Urea doubled and halved in five months
+
+Nitrogen had the year’s wildest ride. The Gulf ships a large part of the world’s traded urea, and when
+the war began on 28 February and Qatar stopped its LNG on 2 March (Andra Markets 2026-66), the
+World Bank’s urea benchmark went from $472 a tonne in February to $857 in April; New Orleans urea
+reached $782 (Andra Markets 2026-188). Three things brought it down. Buyers stopped buying, China
+opened export quotas from late May, and the Islamabad memorandum of 17 June reopened the strait
+for a while. Urea was $400 in July and $390 in August, and neither the collapse of the truce on 8 July
+nor the strait’s second closure on 26 October took it back up: it averaged $414 in November. CF
+Industries estimates that only about half of the Middle East’s usual urea exports have left the Gulf
+since the war began, so the gap was filled elsewhere. China shipped 4.92 million tonnes in January to
+October, the most since 2016, the trade press reports, and India, which CF expects to import more than
+10 million tonnes this year, was tendering for 1.5 million tonnes in December with urea near $400.
+
+only half of
+Gulf urea
+got out (CF)
+
+Exhibit A. Fertiliser and input prices: World Bank monthly averages and forecasts ($ a tonne unless stated)
+
+Jan
+2026
+
+2026 peak
+(month)
+
+Nov
+2026
+
+Change on Nov
+2025
+
+WB
+2026f
+
+WB
+2027f
+
+Urea, f.o.b. Middle East
+
+415
+
+857 (Apr)
+
+414
+
++1.2%
+
+510
+
+429
+
+DAP, f.o.b. US Gulf
+
+619
+
+803 (Oct)
+
+780
+
++10.1%
+
+735
+
+602
+
+TSP, US Gulf
+
+529
+
+736 (Jun)
+
+676
+
++6.2%
+
+646
+
+550
+
+Potash, c.f.r. Brazil
+
+366
+
+405 (May)
+
+354
+
++0.1%
+
+383
+
+347
+
+Phosphate rock, Morocco
+
+153
+
+170 (Jul-Oct)
+
+130
+
+−14.8%
+
+161
+
+158
+
+Natural gas, Europe
+($/MMBtu)
+
+11.8
+
+28.5 (Oct)
+
+28.4
+
++172.3%
+
+Maize, US Gulf
+
+205
+
+240 (Sep)
+
+212
+
++4.9%
+
+Source: World Bank Pink Sheet monthly prices (2 December 2026) and Commodity Markets Outlook forecasts (October 2026), annual
+averages. The Bank expects its fertiliser index to fall 12.4% in 2027. Changes are Andra Markets arithmetic.
+
+2.0 Gas: Europe Pays Twice
+37% of EU
+ammonia off
+in October
+
+TTF up 136%, Henry Hub down 4%
+
+Ammonia is made from gas, and gas is where the war still bites. Dutch TTF closed at €66.51 a
+megawatt-hour on 23 December, up 136% this year, after reaching €103.94 on 30 October when the
+strait closed again; Ras Laffan is producing at about half its pre-war rate (Andra Markets 2026-172).
+Henry Hub closed at $3.54 per MMBtu, 3.9% lower on the year. In November the World Bank put gas
+in Europe at $28.37 per MMBtu against $2.87 paid by CF Industries in the third quarter, so a European
+plant pays about ten times as much for the same feedstock and loses money at today’s urea price.
+About 37% of Europe’s ammonia capacity was offline or running at reduced rates in October, CF says,
+and 35% of Trinidad’s is closing for good for lack of gas. Yara is cutting about 270,000 tonnes of
+ammonia a quarter, and its European earnings fell 62% in the third quarter.
+Exhibit B. The year’s supply shocks and what urea and DAP did
+
+Date
+
+Event
+
+Price signal
+
+28 Feb-2 Mar
+
+War in the Gulf; Qatar halts LNG
+
+urea $472 (Feb) → $726 (Mar)
+
+April
+
+Gulf urea exports cut; buyers scramble
+
+urea peaks at $857
+
+Late May
+
+China opens urea export quotas
+
+urea $771 (May)
+
+17 Jun-8 Jul
+
+Islamabad memorandum; truce collapses
+
+urea $453 (Jun), $400 (Jul)
+
+All year
+
+China’s phosphate exports virtually halted
+
+DAP $619 (Jan) → $803 (Oct)
+
+26-30 Oct
+
+Strait closed again; TTF at €103.94
+
+37% of EU ammonia offline
+
+December
+
+India tenders 1.5 Mt of urea
+
+urea near $400; DAP $780
+
+Sources: World Bank monthly averages; CF Industries Q3 2026 release (SEC EDGAR); Andra Markets 2026-66, 2026-146, 2026-172 and
+2026-188; China’s export policy and India’s tender from S&P Global, Argus and the trade press (secondary).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FERTILISERS IN 2026
+
+2 OF 6
+
+gas gap
+≈ $25/MMBtu
+
+3.0 Phosphate: China Closed the Door
+Mosaic:
+−$105/t
+phosphate GM
+
+DAP up, margins down
+
+Phosphate is the nutrient that stayed dear, and the reason is China. Beijing suspended phosphate
+exports through August and has kept them virtually shut all year, after shipping 5.3 million tonnes in
+2025, according to S&P Global. DAP at the US Gulf rose from $619 a tonne in January to
+$803 in October and was $780 in November, 10% more than a year earlier. Yet producers outside
+China are not making money. Sulfur, which turns rock into acid, comes largely from Gulf refineries
+and gas plants, and Mosaic paid $715 a long ton for it in the third quarter. Its phosphate gross margin
+was minus $105 a tonne even with DAP at $838, and its adjusted EBITDA fell from $806 million to
+$324 million. Mosaic is selling its Faustina nitrogen plant to CF for $600 million, and Nutrien will
+close White Springs in the second quarter of 2027. Volumes are falling: Mosaic sold less in every
+segment, and US retail DAP was about $947 a ton in November, and phosphate rock fell 15% on the
+year.
+
+4.0 Potash: The Quiet Nutrient
+China 2027
+contract
+$355 CFR
+
+sulfur
+$715/lt
+in Q3
+
+Record volumes, flat prices
+
+Potash, mined mostly in Canada, Russia and Belarus, needs no gas and had a quiet year. The Brazilian
+price peaked at $405 a tonne in May and was $354 in November, almost exactly where it was a year
+earlier. Volumes were the story: Nutrien raised its 2026 sales guidance to 14.3-14.8 million tonnes, a
+record, and expects world shipments of 74-77 million tonnes this year and 75-79 million in 2027. ICL
+received $370 a tonne c.i.f. in the third quarter, $17 more on a year, and on 17 December agreed to
+supply China with 785,000 tonnes in 2027 at $355 c.f.r., a benchmark that caps the price for the first
+half. The margin is in the cost: Mosaic sold its potash at $276 a tonne at the mine in the third quarter
+against a cash cost of $73.
+
+shipments
+74-77 Mt
+
+Exhibit 2. How far each price stood from its 2026 monthly peak in November (%)
+
+−2.9%
+
+DAP, US Gulf
+−8.2%
+
+TSP, US Gulf
+Maize, US Gulf
+
+−11.6%
+
+Potash, Brazil
+
+−12.5%
+−23.5%
+
+Phosphate rock
+Urea, Middle East
+
+urea gave
+it all back;
+gas did not
+
+−0.5%
+
+Gas, Europe
+
+−51.6%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: World Bank Pink Sheet monthly averages, January to November 2026; Andra Markets arithmetic. Peaks: urea $857 (April),
+potash $405 (May), TSP $736 (June), maize $240 (September), DAP $803 and gas in Europe $28.50 (October), phosphate rock $170
+(July to October).
+
+5.0 The Farmer’s Bill
+net farm income
+$143.6bn,
+−11.8%
+
+Income down, costs up
+
+Farmers paid for the year’s shocks. The USDA’s Economic Research Service forecast on 2 December
+that US net farm income falls $19.2 billion, or 11.8%, to $143.6 billion in 2026, and net cash farm
+income 6.5% to $163.4 billion. Production expenses rise $26.5 billion, or 5.6%: fuel and oil by 37% to
+$23 billion, and fertiliser spending to its highest since 2022. Government payments of nearly $44
+billion, about $16 billion more than last year, soften the blow; without them income would be about
+$90 billion, the lowest since 2020, and the average farm business’s net cash income slips just under 1%
+to $112,800. Crop prices have not helped: Chicago corn closed at 447 cents a bushel on 23 December,
+up only 1.5% this year. The producer-price index for nitrogen fertilisers peaked in May and was still
+15.6% higher on a year in November, while the phosphate index was up 5.3%. Affordability is the limit
+on prices in 2027: a farmer who paid $655 a ton for urea this spring will cut rates if corn stays near
+$4.50.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FERTILISERS IN 2026
+
+3 OF 6
+
+ex-support
+≈ $90bn,
+lowest since 2020
+
+Exhibit 3. US producer prices for nitrogen and phosphate fertilisers, change on a year earlier (%)
+Nitrogen
+
+Phosphate
+
+40.0%
+20.0%
+
+15.6%
+
+nitrogen PPI
+peak +46% y/y
+in June
+
+5.3%
+
+0.0%
+−20.0%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: FRED (BLS producer price indexes PCU325311325311, nitrogenous fertilizer manufacturing, and PCU325312325312,
+phosphatic fertilizer manufacturing), January 2024 to November 2026. Andra Markets arithmetic.
+
+Exhibit C. US farm finances in 2026: the USDA’s forecast of 2 December
+
+Measure
+
+2026 forecast
+
+Change on 2025
+
+Net farm income
+
+$143.6bn
+
+−$19.2bn (−11.8%)
+
+Net cash farm income
+
+$163.4bn
+
+about −$11bn (−6.5%)
+
+Cash receipts from commodity sales
+
+about −$2bn (under −1%)
+
+Direct government payments
+
+nearly $44bn
+
+about +$16bn
+
+Total production expenses
+
++$26.5bn (+5.6%)
+
+Fuel and oil expenses
+
+about $23bn
+
+about +$6.3bn (+37%)
+
+highest since 2022
+
+higher
+
+Income excluding government support
+
+about $90bn
+
+lowest since 2020
+
+Average farm business, net cash income
+
+$112,800
+
+just under −1%
+
+Fertiliser, lime and soil conditioners
+
+Source: USDA Economic Research Service, farm income forecast and webinar of 2 December 2026. Blank cells were given only as
+changes. Nominal dollars.
+
+6.0 The Companies: Gas Decides
+
+Nutrien, CF, Mosaic, Yara, ICL
+
+Exhibit 4. Nutrien, CF Industries, Mosaic, Yara, ICL and the S&P 500 in 2026 (31 December 2025 = 100, local
+currency), with Dutch TTF gas below (€ a MWh)
+CF (R1) 142
+
+NTR (R1) 108
+
+S&P (R1) 108
+
+YARA (R1) 98
+
+MOS (R1) 93
+
+ICL (R1) 80
+
+CF high
+2 Sep,
++80%
+
+180
+160
+142
+140
+
+120
+
+108
+100
+98
+93
+80
+80
+
+100
+
+Dutch TTF gas, front month, € a MWh
+
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (NTR, CF, MOS, YAR.OL, ICL, ^GSPC, TTF=F), 31 December 2025 to 23 December 2026; Oslo
+closes of the same or previous day. Price returns, dividends excluded.
+
+CF adj
+EBITDA
++25%
+
+The third quarter sorted the producers by their gas. CF Industries, with cheap American gas and no
+Gulf exposure, lifted adjusted EBITDA 25% to $833 million and earned $11.60 a share in nine months,
+including about $170 million from a legal settlement; it bought back $612 million of stock and is
+buying Faustina. Nutrien’s adjusted EBITDA fell 8% to $1.31 billion as record potash volumes offset
+weaker nitrogen and a loss in phosphate; at its investor day on 30 November it promised $1 billion
+more free cash flow by 2029 and at least $1.5 billion a year for shareholders. Mosaic swung to a $72
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FERTILISERS IN 2026
+
+4 OF 6
+
+Yara Europe
+EBITDA −62%
+
+million net loss on sulfur. Yara’s EBITDA excluding special items fell 16% to $675 million as Europe’s
+fell 62%, and it is buying Gulf Coast Ammonia in Texas. ICL, which mines potash and phosphate in
+Israel and Spain and sells specialties, held EBITDA at $402 million and kept its 2026 guide of $1.5-1.7
+billion.
+Exhibit 5. Change in adjusted EBITDA, third quarter of 2026 against the third quarter of 2025 (%)
++24.9%
+
+CF Industries
+
+−8.5%
+
+Nutrien
+−16.0%
+
+Yara
+Mosaic
+
+Mosaic
+$806m →
+$324m
+
++1.0%
+
+ICL
+
+−59.8%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Sources: Nutrien (6-K, 4 November), CF Industries (8-K, 4 November), Mosaic (8-K, 3 November) and ICL (6-K, 11 November) via SEC
+EDGAR; Yara EBITDA excluding special items, 22 October, as reported by the press. Andra Markets arithmetic.
+
+Exhibit D. The five producers: results and valuation
+
+Nutrien
+
+CF Industries
+
+Mosaic
+
+Yara
+
+ICL
+
+Q3 adj. EBITDA
+
+$1,310m
+
+$833m
+
+$324m
+
+$675m
+
+$402m
+
+change on a year
+
+−8.5%
+
++24.9%
+
+−59.8%
+
+−16.0%
+
++1.0%
+
+record potash
+
+US gas $2.87
+
+sulfur $715/lt
+
+EU gas
+
+potash $370
+
+Share price, 23 Dec
+
+$66.77
+
+$109.59
+
+$22.52
+
+NOK 404.6
+
+$4.57
+
+Change in 2026
+
++8.2%
+
++41.7%
+
+−6.5%
+
+−2.3%
+
+−20.0%
+
+P/E, trailing
+
+14.6x
+
+7.7x
+
+loss
+
+n.a.
+
+n.a.
+
+Dividend yield
+
+3.3%
+
+2.2%
+
+3.9%
+
+n.a.
+
+4.6%
+
+Main driver
+
+Sources: company releases via SEC EDGAR (Nutrien, CF, Mosaic, ICL); Yara via the press; Yahoo Finance prices. Trailing P/E uses
+nine-month 2026 adjusted EPS plus the fourth quarter of 2025 (Nutrien $4.56; CF $14.18, about 8x excluding the settlement gain). Yields
+use the latest quarterly dividend annualised; ICL’s the 2026 payments.
+
+Exhibit 6. Price return of fertiliser makers, farm suppliers and inputs in 2026, to 23 December (%)
++41.7%
+
+CF Industries
++16.2%
+
+LSB Industries
+
++14.6%
+
+Intrepid Potash
++8.2%
+
+Nutrien
+S&P 500
+
++7.8%
+
+ADM
+
++6.7%
++3.5%
+
+K+S (Frankfurt)
+
++1.5%
+
+Corn, Chicago*
+−2.3%
+
+Yara (Oslo)
+
+−3.9%
+
+Henry Hub gas*
+
+−6.5%
+
+Mosaic
+
+−9.3%
+
+CVR Partners
+ICL
+
+nitrogen up,
+phosphate
+down
+
++37.1%
+
+Deere
+
+−20.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Sources: Yahoo Finance daily closes in local currency, 31 December 2025 to 23 December 2026. *CBOT corn and NYMEX Henry Hub
+continuous front-month futures. Dutch TTF gas (+136.2%) is left out of the scale. Price returns, dividends excluded.
+
+7.0 Our Reading: 2027
+WB: index
+−12.4%
+in 2027
+
+Nitrogen set by gas, phosphate by China
+
+The World Bank expects fertiliser prices to fall 12.4% in 2027, with urea averaging $429 and DAP
+$602. We think that is too low for phosphate and about right for potash. Nitrogen now has a floor and a
+ceiling. The floor is Europe: at $28 gas, the gas in a tonne of urea alone costs about $600, so its plants
+stay shut and it keeps importing. The ceiling is China’s quota and India’s tender, which met near $400
+this autumn. We expect urea at $400-500 in the first half of 2027, DAP at $700-800 while China stays
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FERTILISERS IN 2026
+
+5 OF 6
+
+Europe
+sets the
+floor
+
+shut, and potash at $340-380 on the Chinese contract. The risk is the strait: a third closure that cuts
+Gulf exports again would send urea back above $600, and a lasting peace would take it towards $350
+and gas with it.
+
+CF 7.7x,
+US gas
+
+We prefer CF Industries, at about 8 times trailing earnings with American gas below $4 and Europe’s
+closures working for it, and Nutrien, whose potash volumes and cash returns make it the steadiest of
+the five at 14.6 times. We would avoid Mosaic until sulfur and its phosphate costs come down, and
+Yara, whose European plants depend on TTF and the strait. ICL yields 4.6% but has lost a fifth this
+year; we are neutral. The risk to our view is a quick peace in the Gulf, which would cut gas in Europe
+and help Yara most, while a weak spring in the US would hit CF and Nutrien together.
+Exhibit E. Three cases for the first half of 2027
+
+Case
+
+Urea ($/t)
+
+DAP ($/t)
+
+Potash ($/t)
+
+Odds What it takes
+
+Easy
+
+330-400
+
+600-700
+
+320-350
+
+30% strait reopens; China widens quotas
+
+Central
+
+400-500
+
+700-800
+
+340-380
+
+50% strait contested; China as in 2026
+
+Tight
+
+550-750
+
+800-900
+
+370-420
+
+20% Gulf exports cut again; TTF above €90
+
+Source: Andra Markets estimates, World Bank benchmarks (urea f.o.b. Middle East, DAP US Gulf, potash c.f.r. Brazil). Ranges are
+averages over the half, not single days.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Daily
+
+Strait of Hormuz; Dutch TTF
+
+Gulf urea and sulfur; Europe’s plants
+
+Jan 2027
+
+China’s 2027 export quotas
+
+urea ceiling; whether phosphate reopens
+
+Jan-Feb 2027
+
+India’s urea tenders
+
+the marginal buyer’s price
+
+Feb 2027
+
+Yara, CF, Nutrien, Mosaic, ICL results
+
+2027 guides and gas costs
+
+Feb 2027
+
+USDA ERS farm income forecast
+
+what farmers can pay
+
+End-Mar 2027
+
+USDA Prospective Plantings
+
+corn acres and nitrogen demand
+
+Mar-May 2027
+
+Northern spring application
+
+nitrogen and potash volumes
+
+Q2 2027
+
+White Springs closes; Faustina sale
+
+phosphate supply in the US
+
+Sources: USDA calendars; company statements. Exact dates for the January and February items had not been published when this report
+went to press.
+
+reading: nitrogen is a gas trade with a floor in europe, phosphate a
+china trade, potash the calm one. urea $400-500, dap $700-800. own
+cf and nutrien; avoid mosaic and yara
+Methodology and Source Notes
+Method. Fertiliser, gas and maize prices are World Bank Pink Sheet monthly averages (updated 2 December 2026) and its October
+2026 forecasts. Share, gas and futures prices are Yahoo Finance daily closes to 23 December 2026, price only. US producer prices are
+BLS series on FRED. Farm income is from the USDA Economic Research Service forecast of 2 December 2026. Company figures are
+from results releases on SEC EDGAR (Nutrien, CF Industries, Mosaic, ICL); Yara’s are from press reports of its third-quarter release.
+China’s export volumes and policy, India’s tender, US retail DAP and urea prices and spot quotes are from S&P Global, Argus, the
+trade press and Andra Markets 2026-188, and are secondary. Ranges, odds and P/E arithmetic are the desk’s. Data as of 24 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. World Bank; Yahoo Finance; FRED (BLS); USDA ERS; Nutrien, CF Industries, Mosaic and ICL (SEC EDGAR);
+Yara via the press; S&P Global; Argus; Andra Markets 2026-66, 2026-146, 2026-172 and 2026-188.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FERTILISERS IN 2026
+
+6 OF 6
+
+Mosaic:
+wait for
+sulfur

@@ -1,0 +1,858 @@
+Andra Markets · Global Markets Research
+Equities · Switzerland
+
+Thematic Research
+Report No. 2026-291 · Tuesday, 22 December 2026
+
+Analysis · Swiss equities and the franc in 2026, closes of Monday 21 December
+
+The SMI in 2026: Drugmakers
+Carried Zurich, the Dollar Took
+Most of It Back
+Switzerland’s blue chips are up 11.7% this year, ahead of Europe and Wall Street in francs,
+and set 32 records, the last in November. This report reads the three heavyweights, Nestlé,
+Roche and Novartis, and UBS under its new capital rules, follows the US tariffs from 39%
+to 12.5%, and asks what a franc that is flat against the euro but 9% weaker against the
+dollar, and an SNB still at zero, mean for the market’s price and its dividends.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The SMI closed at 14,815.49 on Monday 21 December, 11.7% above the end of
+Roche +23.0%,
+Novartis +16.0%
+
+2025 and 2.5% below the record of 15,192.58 it set on 16 November; with dividends the broader SPI
+has returned 14.6%. The drugmakers did the heavy lifting: Roche is up 23.0% and Novartis 16.0%,
+after Washington capped the tariff on Swiss medicines at 15% and both companies signed price deals,
+while Nestlé added 7.8% on a turnaround that is gaining pace and UBS 1.6%, held back by a capital
+bill that parliament has now delayed to March. The franc ends the year where it began against the euro,
+at 0.93, but 9.3% weaker against the dollar, so the SMI has returned 12.1% to a euro investor and only
+2.2% to a dollar investor. The SNB is the last large central bank at zero, with inflation at 1.4%. Our
+reading: a defensive market that did its job; the drugmakers are no longer cheap and the next gain is
+more likely to come from UBS and the franc than from Basel.
+SMI, 21 Dec close
+
+SMI in dollars
+
+EUR/CHF, ECB fixing
+
+SNB policy rate
+
+14,815.49
+
++2.2%
+
+0.9277
+
+0%
+
++11.7% in 2026; −2.5%
+from the 16 Nov record
+
+USD/CHF 0.7927 →
+0.8664, +9.3%
+
+0.9314 at end-2025; range
+0.9008–0.9478
+
+held 10 Dec; Swiss CPI
+1.4% in Nov
+
+record
+15,192.58, 16
+Nov
+
+in dollars
+only +2.2%
+
+Exhibit 1. The SMI since January 2025 (index level; lower panel: % below the running record close)
+SMI (R1) 14,816
+
++14.4% in 2025
+
+record, 16 Nov
+
+14,014 before the war
+
+16,000
+15,000
+14,816
+14,000
+
+war low
+12,321, 20 Mar
+
+13,000
+
+Iran war: −12.1%
+
+12,000
+11,000
+10,000
+0
+
+Below the record close (%)
+
+−5
+
+−17.3% in
+April 2025
+
+−10
+−15
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 03JAN2025-21DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance (^SSMI) daily closes, 3 January 2025 to 21 December 2026. Lower panel: Andra Markets arithmetic, distance
+from the highest close to date.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SWISS EQUITIES IN 2026
+
+1 OF 6
+
+1.0 A Defensive Market’s Year
++5.6% by
+27 Feb
+
+Down with the war, up with the drugs
+
+The SMI began 2026 at 13,267.48 after a 14.4% rise in 2025 and reached 14,014.30 by 27 February,
+5.6% up, on the last session before the United States and Israel attacked Iran. The war cost it 12.1%
+from its February record in three weeks, more than Spain’s IBEX lost, to 12,320.99 on 20 March;
+UBS, Roche and Richemont all made their lows for the year that day. The recovery was steady rather
+than fast. The index set records again from 24 June and its best stretch came in the autumn, when the
+Federal Reserve began to hike, the AI trade broke and money looked for earnings it could trust (Andra
+Markets 2026-168 and 2026-182): 15,192.58 on 16 November was the 32nd record of the year. Since
+then it has drifted 2.5% lower, while the S&P 500 has rebounded 6.6% since 15 December.
+In francs the SMI is ahead of the STOXX Europe 600, up 8.7% in francs, and of the S&P 500, up 7.4%
+in dollars. Translated, the ranking reverses. The dollar has gained 9.3% against the franc this year, so
+the S&P 500 has returned 17.4% to a Swiss investor and the SMI 2.2% to an American one, down from
+10.1% at the start of November. A euro investor, by contrast, has kept all of the gain and a little more,
+12.1%, because the franc is almost unchanged against the euro.
+
+32 records;
+the last
+16 Nov
+S&P 500
+in francs:
++17.4%
+
+Exhibit 2. The SMI in francs, euros and dollars against the S&P 500 in francs in 2026 (30 December 2025 = 100)
+SMI (CHF)
+
+SMI in euros
+
+SMI in dollars
+
+S&P 500 in francs
+
+120
+117
+
+115
+112
+112
+
+110
+
+the gap is
+the dollar
+
+105
+102
+
+100
+95
+90
+
+March: the war
+Apr 2026
+
+SMI in dollars: peak +10.1% on 4 Nov
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes (^SSMI, ^GSPC), 30 December 2025 (the SMI’s last 2025 session) to 21 December 2026; EUR/CHF
+and USD/CHF from ECB reference rates (USD/CHF as the cross of the CHF and USD fixings: 0.7927 on 31 December 2025, 0.8664 on
+21 December 2026). A missing value is carried forward. Andra Markets arithmetic.
+
+2.0 The Heavyweights
+three names
+≈ half the
+index
+
+Roche 9M
++6% at CER
+
+Two drugmakers and a food company
+
+The SMI is three companies and seventeen others. Nestlé, Roche and Novartis make up about half of
+it, and health care, financials and luxury goods together just over 60%, according to Lombard Odier. In
+September SIX added Galderma and Sandoz and removed Swisscom and Kuehne+Nagel, which tilted
+the index further towards medicine. Health care led the year: Sonova rose 51.1%, Sandoz 41.4%,
+Lonza 31.8%, Roche 23.0% and Novartis 16.0%, and Givaudan, the flavours maker, 33.3%. The losers
+were the companies that live on deal flow, luxury or building: Partners Group, the private-markets
+firm, lost 40.2% as private-markets valuations came under pressure, Holcim 7.5%, Geberit 7.2% and
+Richemont 3.5%.
+The two drugmakers earned their gains. Roche’s sales rose 6% at constant exchange rates in nine
+months, to CHF 46.5 billion, and 7% in the third quarter; it confirmed guidance for mid-single-digit
+sales growth and high-single-digit growth in core earnings per share, promised another dividend
+increase, and reported 15.5% weight loss at 48 weeks for enicepatide, its obesity drug. Novartis grew
+third-quarter sales 4% to $14.5 billion and core operating income 10% at constant currency, lifted its
+core margin to 41.6% and raised its profit guidance, despite a $1.9 billion impairment on del-desiran.
+What changed most was the risk: both are among the drugmakers that signed price deals with
+Washington and are building US plants, Roche as part of a $50 billion programme, so the 100%
+Section 232 tariff on patented medicines does not reach them (Andra Markets 2026-182).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SWISS EQUITIES IN 2026
+
+2 OF 6
+
+Sandoz
++41.4%
+
+Novartis:
+core margin
+41.6%
+
+Exhibit 3. The 20 members of the SMI in 2026 (% price change, 30 December 2025 to 21 December 2026)
+Sonova
+Sandoz
+Givaudan
+Lonza
+Roche
+Sika
+ABB
+Novartis
+Zurich
+Galderma
+Swiss Re
+Nestlé
+Swiss Life
+Alcon
+Logitech
+UBS
+Richemont
+Geberit
+Holcim
+Partners Group
+
+health care:
+six of the
+top eight
+
++51.1%
++41.4%
++33.3%
++31.8%
++23.0%
++18.3%
++17.0%
++16.0%
++12.7%
++12.2%
++11.7%
++7.8%
++5.3%
++5.2%
++3.7%
++1.6%
+−3.5%
+−7.2%
+−7.5%
+−40.2%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes in francs, SIX Swiss Exchange. Members as at 21 December 2026 (Galderma and Sandoz since 21
+September). Roche is the non-voting participation certificate (ROP). Price returns, excluding dividends. Andra Markets arithmetic.
+
+Nestlé Q3
+organic +4.0%
+
+Nestlé is the slower recovery. Its organic growth reached 4.0% in the third quarter, the best this year,
+with 2.8% from volume, and 3.7% for nine months; but reported sales were flat at CHF 65.9 billion
+after a 3.7% currency drag, and in September Russia placed its local business under external
+administration, costing about 2% of sales. Philipp Navratil, chief executive since September 2025, kept
+guidance for organic growth of 3% to 4% and free cash flow above CHF 9 billion. The shares are 18%
+above their January low and up 7.8% for the year.
+Exhibit 4. Nestlé, Roche, Novartis and UBS in 2026 (30 December 2025 = 100)
+Roche
+
+Novartis
+
+Nestlé
+
+UBS
+
+130
+
+UBS peaks, 8 Sep
+
+123
+
+120
+
+116
+
+110
+
+108
+102
+
+100
+90
+
+20 Mar: the war low
+
+80
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes in francs, 30 December 2025 to 21 December 2026 (Roche: participation certificate, ROP). Price
+only; Andra Markets arithmetic.
+
+Exhibit A. The three heavyweights: latest results
+
+Company Period
+
+Sales
+
+Growth Profit measure
+
+Guidance
+
+Roche
+
+9M to
+Sep
+
+CHF
+46.5bn
+
++6% CER core EPS high single
+digit
+
+Novartis
+
+Q3
+
+$14.5bn
+
++4% cc core op. income +10% cc
+
+core income raised
+
+Nestlé
+
+9M to
+Sep
+
+CHF
+65.9bn
+
++3.7% UTOP margin to improve
+organic
+
+3–4% organic; FCF >CHF
+9bn
+
+confirmed; dividend up
+
+Sources: Roche, nine-month sales release, 22 October 2026; Novartis, third-quarter results (SEC Form 6-K), 27 October 2026; Nestlé,
+nine-month sales, 22 October 2026. CER and cc = constant exchange rates; UTOP = underlying trading operating profit.
+
+3.0 UBS and Its Capital Bill
+90%, not
+100%
+
+Up 22% in September, flat now
+
+UBS had a profitable year and a flat share price. It earned $2.7 billion in the third quarter, its costincome ratio fell to 72.3% from 77% and its CET1 ratio stood at 14.7%; it will finish its $3 billion
+buyback in February, earlier than planned. The shares rose 21.8% by 8 September with the European
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SWISS EQUITIES IN 2026
+
+3 OF 6
+
+UBS: +21.8%
+on 8 Sep,
+now +1.6%
+
+banks and have since lost all of it (Andra Markets 2026-265). The capital bill is the reason the discount
+persists. The Federal Council wants UBS to back the full value of its foreign subsidiaries with common
+equity at the parent, against 45% today. On 23 September the Council of States voted for 90%, a
+milder version that would still require about $18 billion more capital, Reuters reported; the National
+Council’s committee backed the same figure, but on 11 December the chamber moved its debate to the
+spring session in March. A referendum remains possible. Until the law is settled UBS cannot say how
+much it will hand back in 2027, and it plans to address that with its results in February.
+
+≈$18bn
+more CET1
+
+Exhibit B. The road to UBS’s capital rules
+
+Date
+
+Step
+
+What it means
+
+Jun 2025
+
+Federal Council proposal
+
+full deduction of foreign stakes; UBS: ≈$26bn
+
+22 Apr 2026
+
+Dispatch to parliament
+
+100% backing; ordinance softened
+
+23 Sep 2026
+
+Council of States votes
+
+90% backing; ≈$18bn more CET1
+
+11 Dec 2026
+
+National Council postpones
+
+debate moved to March 2027
+
+Feb 2027
+
+UBS full-year results
+
+targets, dividend and 2027 buybacks
+
+Sources: Swiss Federal Council and Federal Department of Finance releases (April 2026); Swiss Parliament news, 23 September 2026;
+Reuters via Börsen-Zeitung, 11 December 2026; UBS third-quarter results as reported (secondary); Swissinfo (June 2025 estimate).
+
+4.0 Tariffs: From 39% to 12.5%
+Supreme Court,
+20 Feb
+
+The year’s quiet relief
+
+Switzerland began the year paying less than it feared. The 39% tariff imposed in August 2025 had been
+cut to 15% under the framework agreed on 14 November 2025. On 20 February the US Supreme Court
+ruled that the emergency-powers law did not allow such tariffs, and their collection stopped four days
+later; a temporary 10% surcharge under Section 122 replaced them until 24 July, when a Section 301
+duty took over, bringing the total on most Swiss goods to 12.5%, with the normal duty credited against
+it. Medicines, Switzerland’s largest export to the US, pay a Section 232 tariff of up to 15% from 31
+July, which does not stack. For the SMI that cap matters more than any other trade rule; Nestlé’s
+margin guidance leaves out any refund of duties paid before February. Switzerland is still negotiating a
+binding agreement.
+
+pharma capped
+at 15%
+
+Exhibit C. US tariffs on Swiss goods, 2025 and 2026
+
+From
+
+Measure
+
+Rate on most Swiss goods
+
+7 Aug 2025
+
+IEEPA ‘reciprocal’ tariff
+
+39%
+
+Nov 2025
+
+US-Swiss framework (14 Nov)
+
+15%
+
+24 Feb 2026
+
+IEEPA duties end; Section 122 surcharge
+
+24 Jul 2026
+
+Section 301 duty replaces Section 122
+
+31 Jul 2026
+
+Section 232 on patented medicines
+
+10% + MFN
+12.5% incl. MFN
+up to 15%
+
+Sources: SECO, Swiss-US trade relations (chronology to August 2026); Andra Markets 2026-182 and 2026-183 (39% and 15%,
+Proclamation 11020); Nestlé nine-month release. Rates are the additional US duties as described by SECO.
+
+5.0 The Franc and the SNB
+EUR/CHF
+0.9008 on
+9 Mar
+
+Flat on the euro, down on the dollar
+
+The franc had two years in one. In March the war sent money into it: on the ECB’s fixing it reached
+0.9008 per euro on 9 March, a decade high, and the SNB bought CHF 3.9 billion of foreign currency in
+the first quarter (Andra Markets 2026-183). Then the trade turned with the Fed’s hikes. The franc
+weakened to 0.9478 at the end of September and is now 0.9277, almost exactly where it began. Against
+the dollar it fell almost without a break, from 0.7670 francs on 10 February to 0.8713 on 16 December,
+and is 9.3% weaker on the year. That has helped the exporters that the SMI is made of, since most of
+their sales are in dollars and euros: Roche’s franc sales grew faster than its constant-currency sales in
+the third quarter for the first time this year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SWISS EQUITIES IN 2026
+
+4 OF 6
+
+USD/CHF
++9.3%
+
+Exhibit 5. Francs per euro and per dollar since January 2025 (ECB reference rates; a higher line means a weaker
+franc)
+EUR/CHF
+
+USD/CHF
+
+9 Mar: decade high vs euro
+
+0.95
+
+0.93
+
+dollar line:
+high 0.8713,
+16 Dec
+
+0.90
+0.87
+
+0.85
+0.80
+
+10 Feb: dollar low
+
+0.75
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: ECB Data Portal, euro foreign exchange reference rates, 2 January 2025 to 21 December 2026; USD/CHF is the cross of the
+CHF and USD fixings. Andra Markets 2026-183 uses New York closes, which differ slightly.
+
+SNB 0%;
+next 18 Mar
+
+The SNB has let the franc do its work. It held its rate at zero on 10 December for a sixth meeting while
+every other large central bank raised rates, and for the first time spoke of ‘initial signs of broader
+inflation dynamics’, with prices up 1.4% in November from 0.1% in February (Andra Markets 2026183). Its forecast at zero, 0.9% in 2027, is inside its 0-2% range, so we expect the first hike in June.
+The federal government’s experts see 1.7% growth in each of the next two years (Exhibit E). A rate rise
+would support the franc and cost the exporters, the main macro risk for the index in 2027.
+Exhibit E. The Swiss economy and the SNB
+
+Measure
+
+Latest
+
+SNB policy rate
+
+0% (10 Dec)
+
+CPI inflation, SNB forecast at 0%
+
+1.4% (Nov)
+
+CPI inflation, federal experts
+Real GDP, federal experts
+
++0.2% q/q (Q3)
+
+Unemployment, federal experts
+
+2026
+
+2027
+
+SECO: GDP
+1.7% in 2027
+
+2028
+
+next: 18 Mar
+0.7%
+
+0.9%
+
+0.9%
+
+0.7%
+
+0.8%
+
+0.5%
+
+1.7%
+
+1.7%
+
+1.7%
+
+3.1%
+
+3.0%
+
+2.9%
+
+Sources: SNB monetary policy assessment, 10 December 2026 (conditional forecast at 0%); Federal Expert Group on Business Cycles
+(SECO), 17 December 2026 (GDP adjusted for sporting events); FSO via Andra Markets 2026-183 (CPI, Q3 GDP).
+
+6.0 Valuation and Dividends
+yield ≈3%
+vs SNB 0%
+
+Paid in francs, priced for safety
+
+Swiss shares are rarely cheap and are not now. Lombard Odier noted in July that many of the leading
+companies trade above their long-term average multiples, and expects earnings to grow about 7% a
+year in 2026 and 2027, a little below consensus. The case is income in a zero-rate currency: it expects a
+dividend yield of about 3% over the next twelve months, and the SPI’s total return this year, 14.6%
+against 11.7% for the SMI’s price, shows what payouts add. Nestlé raised its dividend to CHF 3.10,
+and Roche has promised another increase in francs. The insurers pay most: Swiss Re and Zurich yield
+4.7% and 4.4% on this year’s payouts, Swiss Life 3.8%.
+Exhibit D. Dividends paid by the largest SMI companies in 2026
+
+Company
+
+Paid, 2026
+
+Yield Company
+
+Paid, 2026
+
+Yield
+
+Swiss Re
+
+CHF 6.92
+
+4.7% Novartis
+
+CHF 3.70
+
+2.9%
+
+Zurich
+
+CHF 30.00
+
+4.4% Kuehne+Nagel*
+
+CHF 6.00
+
+2.8%
+
+Swiss Life
+
+CHF 36.50
+
+3.8% Richemont
+
+CHF 4.30
+
+2.6%
+
+Nestlé
+
+CHF 3.10
+
+3.7% UBS
+
+≈CHF 0.95
+
+2.5%
+
+Swisscom*
+
+CHF 26.00
+
+3.6% Roche
+
+CHF 9.80
+
+2.4%
+
+Sources: Yahoo Finance dividend history (ex-dates in 2026) and 21 December closes; *left the SMI on 21 September. UBS declares its
+dividend in dollars. Partners Group (CHF 46.00, 7.8% after its fall) is excluded as a special case. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SWISS EQUITIES IN 2026
+
+5 OF 6
+
+earnings
+≈+7% a year
+
+7.0 Our Reading
+
+A defensive market that did its job
+
+SMI in $:
++2.2%
+
+The SMI did in 2026 what investors own it for. It fell hard in the March panic, then climbed on
+medicines and food when growth stocks broke, and it pays about 3% in a currency that has held its
+value against the euro. The easy part is done: Roche and Novartis now trade on what the tariff deals
+saved, and Nestlé must show that 4% growth lasts. We see better odds in UBS, flat for the year while
+earning more, which would gain most from a settled capital law in March, and, for dollar investors, in
+a franc that has lost 9%.
+
+mid caps
+preferred
+
+The mid caps are the other place to look. Lombard Odier prefers them to the SMI, which it calls
+increasingly defensive, and September’s reshuffle made the blue-chip index more so: with Galderma
+and Sandoz in and Swisscom and Kuehne+Nagel out, health care, financials and luxury goods carry
+most of its weight. For a euro investor Switzerland remains what it was in 2026, a steady holding in a
+currency that has not moved. For a dollar investor it is 9% cheaper than in January, and an SNB hike in
+June, as we expect, would add to the franc’s return rather than take from it.
+
+7.5 What Would Change Our View
+
+March: the
+capital vote
+
+Three signals
+
+First, the franc: a new rush into it, if the Middle East flares again, would take EUR/CHF back toward
+0.90 and cut the exporters’ earnings in francs. Second, the capital vote: if the National Council goes
+beyond 90% in March, or a referendum delays the law, UBS’s 2027 buybacks shrink. Third,
+Washington: the 15% cap on medicines rests on a proclamation and price deals, not a treaty. A signed
+trade agreement and a settled capital law would make us more positive on Switzerland as a whole.
+Exhibit F. What to watch, December 2026 to March 2027
+
+Date
+
+Event
+
+Why it matters
+
+End-December
+
+SNB third-quarter FX transactions
+
+did it sell francs as they fell?
+
+3 Feb
+
+Novartis full-year results
+
+2027 guidance after the price deals
+
+Early February
+
+UBS, Roche, Nestlé full-year results
+
+payouts and 2027 buybacks
+
+March
+
+National Council debates the capital bill
+
+90% or more for UBS
+
+18 Mar
+
+SNB assessment
+
+the first chance to hike
+
+Sources: SNB; Novartis; UBS; Swiss Parliament; Andra Markets 2026-183. Results dates other than Novartis are indicative.
+
+reading: a defensive market that did its job, carried by roche and
+novartis. the drugmakers are fully priced; the next gain is in ubs once
+the capital law is settled, and in the franc for dollar buyers
+Methodology and Source Notes
+Method. Prices are Yahoo Finance daily closes to 21 December 2026; returns are price returns from the last 2025 session (30
+December on SIX); the SPI figure is Yahoo’s total-return series; Roche is the participation certificate. Exchange rates are ECB
+reference rates, USD/CHF as a cross. Company figures are from Roche, Novartis (SEC Form 6-K) and Nestlé releases; tariffs from
+SECO; forecasts from the SNB and the federal experts. Not checked against a primary source: UBS’s third-quarter figures, the $18
+billion estimate and the postponement (Reuters and other press), the three heavyweights’ share of the index, and Lombard Odier’s
+estimates. Data as of 22 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Yahoo Finance; SIX Swiss Exchange; ECB Data Portal; SNB; SECO; Swiss Federal Council; Swiss Parliament;
+Roche; Novartis (SEC EDGAR); Nestlé; UBS; Reuters via Börsen-Zeitung; Lombard Odier; Andra Markets 2026-168, 2026-182,
+2026-183 and 2026-265.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UBS: the
+unpriced
+option
+
+SWISS EQUITIES IN 2026
+
+6 OF 6
+
+EUR/CHF
+below 0.90?

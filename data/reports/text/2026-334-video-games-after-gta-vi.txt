@@ -1,0 +1,873 @@
+Andra Markets · Global Markets Research
+Equities · Video Games
+
+Thematic Research
+Report No. 2026-334 · Thursday, 24 December 2026
+
+Analysis · Video games in 2026, closes of Wednesday 23 December
+
+The Biggest Launch, the Dearest
+Box: Video Games After GTA VI
+Grand Theft Auto VI took $3.79 billion on its first day and lifted American spending to a
+record November, yet Take-Two’s shares are lower than a year ago. Consoles cost more
+because AI data centres took the memory, the Switch 2 is selling fewer units in its second
+year, and the money is moving to software, subscriptions and platforms. This report reads
+Take-Two, Nintendo, Sony, Roblox, Electronic Arts after its buyout, Ubisoft and Tencent:
+units, engagement, prices, AI, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Take-Two says GTA VI sold 32.5 million copies before release and $3.79
+TTWO
+−17.5%
+
+billion at retail through its first day, well above the third-party estimates of launch week (Andra
+Markets 2026-131), and Circana counted a record $7.14 billion of US game spending in November,
+31% more than a year earlier. The shares did not follow: Take-Two is down 17.5% this year at $211.30,
+Nintendo 13.0%, Roblox 5.3%, Ubisoft 32.2% and Tencent 39.8%, against a 7.8% gain for the S&P
+500; Sony, up 5.9%, is the exception. The industry sold more software and fewer machines. Switch 2
+shipments fell 37.4% in the half to September, PS5 shipments 35% in the quarter, and both consoles
+now cost $50 to $100 more than at the start of the year because memory went to AI. Games are earning
+more per player and reaching fewer new ones. Sony, at about 19 times earnings with record
+PlayStation profit, is the cleanest way to own the year; Take-Two needs GTA Online to re-rate.
+GTA VI, through day one
+
+$3.79bn
+32.5m units sold before
+release
+
+US game spending,
+November
+
+Switch 2 shipments, AprSep
+
++31%
+
+−37.4%
+
+$7.14bn, a November
+record (Circana)
+
+6.49m; lifetime 26.35m
+
+$3.79bn
+day one
+
+boxes up
+$50-100
+
+Take-Two, 2026
+
+−17.5%
+$211.30; S&P 500 +7.8%
+
+Exhibit 1. Take-Two, Nintendo, Sony, Roblox, Ubisoft, Tencent and the S&P 500 in 2026 (31 December 2025 = 100),
+with Take-Two’s gap to the S&P 500 in points
+TTWO 83
+
+NTDO 87
+
+SONY 106
+
+RBLX 95
+
+UBI 68
+
+0700 60
+
+RBLX low
+12 Aug
+
+SPX 108
+108
+106
+
+100
+
+95
+87
+83
+
+80
+
+68
+60
+60
+
+gap now
+−25.3 pts
+
+0
+
+Take-Two minus S&P 500 (pts)
+
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency (Nintendo and Sony in Tokyo from 30
+December 2025, Ubisoft in Paris, Tencent in Hong Kong), carried forward on local holidays. Lower panel: Take-Two minus the S&P 500,
+index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VIDEO GAMES IN 2026
+
+1 OF 6
+
+1.0 GTA VI: Bigger Than the Estimates
+$3.79bn vs
+$2.36bn est.
+
+What Take-Two has now said
+
+When we wrote on launch day, the only numbers were Sensor Tower’s: about 24.6 million copies and
+$2.36 billion through the first day. The next morning Take-Two filed its own. Rockstar put day-one
+retail sales at $3.79 billion, a record for entertainment in any medium, and said the game sold 32.5
+million units before release, a record on every platform. Those are retail figures, before the 30% or so
+that Sony and Microsoft keep on digital sales, but at roughly $55 of net bookings a copy, the bridge we
+used in November, the pre-release units alone are worth about $1.8 billion, inside the $1.75 billion to
+$1.9 billion that the December-quarter guide implies for GTA VI. Circana then measured the biggest
+launch in US history by dollar sales and a record November: $7.14 billion of spending, up 31%, with
+hardware up 56% and physical software up 87%. The shares rose 6.2% to $216.61 on review day, fell
+3.7% to $208.65 on launch day and closed on Wednesday at $211.30. The launch beat; the share price
+had already counted on it.
+
++6.2%, then
+−3.7% on
+launch day
+
+Exhibit A. GTA VI: the estimates of launch week against what Take-Two and Circana have since published
+
+Launch-week
+estimate
+
+Measure
+Sales through day one
+Copies
+
+Published since Source
+
+$2.36bn
+
+$3.79bn retail Take-Two, 20
+Nov
+
+24.6m through day one
+
+32.5m before release Take-Two, 20
+Nov
+
+US spending, November
+
+$7.14bn, +31% Circana, 17 Dec
+
+US hardware spending,
+November
+
+$1.08bn, +56% Circana, 17 Dec
+
+FY27 net bookings guide
+
+$8.0-8.2bn
+
+Take-Two close
+
+$216.61 (18 Nov)
+
+unchanged; next update with Take-Two, 9 Nov
+Q3
+$211.30 (23 Dec) Yahoo Finance
+
+Sources: Take-Two 8-K (exhibit 99.1) of 20 November 2026 via SEC EDGAR; Sensor Tower estimates as cited in Andra Markets 2026131; Circana November 2026 US data as reported by Bloomberg and The Next Web; Yahoo Finance closes. Retail sales are consumer
+spending, not net bookings.
+
+Exhibit 2. Take-Two net bookings by quarter, with the guide for the GTA VI quarter ($ billion)
+
+guide ≈ 2x
+a normal
+quarter
+
+4.00
+3.43
+
+3.00
+
+2.00
+
+1.76
+
+1.58
+
+1.60
+
+1.39
+
+1.00
+
+0.00
+
+Oct-Dec 25
+
+Jan-Mar 26
+
+Apr-Jun 26
+
+Jul-Sep 26
+
+Oct-Dec 26 guide
+
+Sources: Take-Two quarterly results releases via SEC EDGAR (fiscal quarters end in June, September, December and March); fiscal third
+quarter 2027 is the midpoint of the $3.35-3.50 billion guide of 9 November 2026. Earlier quarters as in Andra Markets 2026-131.
+
+2.0 Nintendo: The Second Year of the Switch 2
+6.49m units,
+−37.4%
+
+Fewer units, richer mix
+
+The Switch 2 sold 19.86 million units in its first ten months, the fastest start of any Nintendo machine.
+Its second year is slower. Nintendo shipped 6.49 million in the six months to September, 37.4% fewer
+than a year earlier, and only 2.67 million in the September quarter. Memory is the reason it gives: the
+Japanese price rose to ¥59,980 from ¥49,980 on 25 May and the American price to $499.99 from
+$449.99 on 1 September, and the president said the higher price still does not cover all the extra cost.
+Profit went the other way. Sales fell 12.1% to ¥966.0 billion but operating profit rose 49.1% to ¥216.5
+billion, as software sold 24.49 million units on the Switch 2 and 65.73 million on the old Switch,
+digital sales rose 60.5% and the Super Mario Galaxy film lifted IP income 87.9%; a refund of US
+tariffs helped. Nintendo kept its ¥370 billion profit forecast. Fewer consoles, more games per console:
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VIDEO GAMES IN 2026
+
+2 OF 6
+
+$449.99 →
+$499.99
+on 1 Sep
+
+Switch 2 owners have bought 73.21 million games, 2.8 each. In November the Switch 2 was again the
+best-selling US console.
+Exhibit 3. Nintendo Switch 2 hardware shipments by quarter since launch (million units)
+8.00
+
+Christmas
+2025 peak
+
+7.01
+5.82
+
+6.00
+
+4.54
+3.82
+
+4.00
+
+2.67
+
+2.49
+
+2.00
+
+0.00
+
+Apr-Jun 25
+
+Jul-Sep 25
+
+Oct-Dec 25
+
+Jan-Mar 26
+
+Apr-Jun 26
+
+Jul-Sep 26
+
+Source: Nintendo consolidated financial highlights of 3 February, 8 May and 5 November 2026 and dedicated video game sales units (as
+of 30 September 2026). April-June 2025 and July-September 2025 from the half-year total; other quarters derived from cumulative
+figures. Launched 5 June 2025.
+
+3.0 Sony: Record Profit From Fewer Consoles
+G&NS OI
++83%
+
+PlayStation as a store
+
+Sony’s September quarter shows where the money is. PlayStation shipped 2.6 million PS5s against 4.0
+million, after the American price rose to $649.99 from $549.99 on 2 April, yet the Game and Network
+Services segment earned ¥220.1 billion, 83% more. Part of that is a weak base, ¥49.8 billion of Bungie
+impairments and cost corrections a year earlier; without them profit rose about 29%. Network services,
+mainly PlayStation Plus, rose 19.5% to ¥218.3 billion, digital software 13.3% and hardware revenue
+barely moved because each console costs more. Monthly active users reached 127 million in
+September, a record for the month. Sony raised its forecast for the segment’s operating profit to ¥700
+billion from ¥660 billion, explicitly on third-party software, which is how it reads GTA VI: on Sensor
+Tower’s pre-launch data three in four copies were bought for PlayStation, and Sony keeps a fee on
+every digital one. Sony is paid on everyone else’s hits. Its shares are up 5.9% this year, the only
+platform owner here to rise.
+
+MAU 127m,
+PS5 units
+−35%
+
+Exhibit 4. Sony Game and Network Services sales by line, quarter to September 2025 and 2026 (¥ billion)
+Jul-Sep 2025
+
+Jul-Sep 2026
+
+services
++19.5%
+
+644
+
+600
+
+568
+
+400
+
+320
+183
+
+200
+
+0
+
+Network services
+
+Digital software and add-ons
+
+326
+
+218
+
+Hardware and others
+
+Source: Sony Group, supplemental information and segment sales by product category, second quarter of fiscal 2026 (Form 6-K of 5
+November 2026 via SEC EDGAR). External sales before intersegment eliminations; a weaker yen added ¥73.0 billion to segment sales.
+
+Exhibit B. What it costs to play in 2026: US list prices before and after this year’s increases
+
+Item
+
+Before
+
+Now
+
+PlayStation 5
+
+$549.99
+
+$649.99
+
++18.2% 2 April 2026
+
+PlayStation 5 Digital Edition
+
+$499.99
+
+$599.99
+
++20.0% 2 April 2026
+
+PlayStation 5 Pro
+
+$749.99
+
+$899.99
+
++20.0% 2 April 2026
+
+Nintendo Switch 2
+
+$449.99
+
+$499.99
+
++11.1% 1 September 2026
+
+Nintendo Switch 2 (Japan)
+
+¥49,980
+
+¥59,980
+
++20.0% 25 May 2026
+
+GTA VI, standard / Ultimate
+
+$79.99 / $99.99
+
+Change Effective
+
+19 November 2026
+
+Sources: Sony Interactive Entertainment and Nintendo price announcements as reported by PC Gamer, TechSpot, Engadget and Yahoo
+Finance; PlayStation Store (GTA VI). Both companies cite memory costs; Nintendo also cites US tariffs. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VIDEO GAMES IN 2026
+
+3 OF 6
+
+4.0 Roblox, EA and the Platforms
+DAUs 138m,
+−9% y/y
+
+Engagement is the asset
+
+Roblox is lapping a year in which its audience exploded. Third-quarter daily users were 138 million,
+12% more than in June but 9% fewer than a year earlier, hours fell 15% and bookings 11.7% to $1.70
+billion, though revenue, which is recognised over 27 months, still rose 16%. The fourth-quarter guide
+is for bookings 10% to 15% lower, which leaves 2026 at roughly $6.9 billion, about 2% above 2025,
+and for a small EBITDA loss as AI and safety spending rise. Over-18s are now 29% of age-checked
+users and spend 50% more in the US. The stock fell to $35.54 on 12 August and has since more than
+doubled to $76.75. Electronic Arts left the market on 4 August, when the consortium of Saudi Arabia’s
+Public Investment Fund, Silver Lake and Affinity Partners paid $210 a share, about $55 billion, or 6.9
+times the record $8.03 billion of net bookings EA made in the year to March. On our sum of its filings
+the buyers raised about $18 billion of new debt, including 8.75% unsecured notes. The largest buyout
+ever was a bet on live services, not launches.
+
+EA: $210,
+$55bn,
+≈ $18bn debt
+
+Exhibit 5. Roblox bookings by quarter, 2025 and 2026 ($ million)
+2025
+
+2,223
+1,945
+
+1,922
+
+2,000
+1,500
+
+lapping
+the 2025
+boom
+
+2026 (Q4 guide)
+
+2,500
+1,731
+
+1,697
+
+1,557
+
+1,438
+1,207
+
+1,000
+500
+0
+
+Q1
+
+Q2
+
+Q3
+
+Q4
+
+Source: Roblox quarterly shareholder letters (8-K exhibits 99.1) via SEC EDGAR. Q2 2025, Q4 2025 and Q2 2026 derived from ninemonth totals and from the growth rates in the fourth-quarter 2026 guide; Q4 2026 is the midpoint of the $1.89-2.00 billion guide.
+
+5.0 Ubisoft and Tencent
+low €2.96
+on 3 Dec
+
+The rescue and the rescuer
+
+Ubisoft is being held up by its largest outside shareholder. First-half net bookings fell 16.5% to €644.7
+million, the non-IFRS operating loss was €155.9 million, free cash flow was −€338.1 million and
+1,100 jobs went in six months; the guide is for bookings down by a high single-digit percentage and up
+to €500 million of cash burn this year. The shares closed at €2.96 on 3 December. On 8 December
+Tencent agreed to put in €448 million more: €175 million of new shares in Vantage Studios, the
+subsidiary that holds Assassin’s Creed, Far Cry and Rainbow Six, €175 million of Vantage convertible
+bonds and €98 million of Ubisoft convertibles, lifting its Vantage stake to 29.56% from 26.32%. That
+price values Vantage at about €3.8 billion before the money, so Ubisoft’s 70% is worth several times its
+€0.6 billion market value. Tencent itself grew domestic games 11% to RMB47.6 billion in the quarter,
+on Delta Force and Valorant Mobile, but international games fell 9% against last year’s Supercell hits,
+and its shares are down 39.8% on AI spending (Andra Markets 2026-244).
+Exhibit 7. Ubisoft’s market value and net debt against its Vantage Studios stake at Tencent’s December price (€
+billion)
+
+3.98
+
+Vantage, post-money, on Tencent’s price
+
+2.80
+
+Ubisoft’s 70.4% of Vantage
+
+Ubisoft market value
+
+0.59
+
+Ubisoft net debt (non-IFRS)
+
+0.54
+
+0.00
+
+1.00
+
+2.00
+
+3.00
+
+4.00
+
+Sources: Ubisoft first-half 2026-27 release (net debt, share count); Tencent’s €448 million agreement of 8 December 2026 as reported
+(stake from 26.32% to 29.56% for €175 million of new Vantage shares); Yahoo Finance close of 23 December. Implied values are Andra
+Markets arithmetic and ignore Vantage’s own debt and the convertibles.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VIDEO GAMES IN 2026
+
+4 OF 6
+
+Vantage
+≈ €3.8bn on
+Tencent’s price
+
+the stake ≈
+4.7x the
+equity
+
+Exhibit C. The latest quarter at Roblox, Ubisoft, Tencent’s games and Sony’s PlayStation
+
+Company
+
+Period
+
+Revenue / bookings
+
+Change Engagement
+
+Roblox
+
+Jul-Sep
+
+$1.70bn bookings
+
+−11.7% 138m DAUs, −9%
+
+Ubisoft
+
+Apr-Sep
+
+€644.7m bookings
+
+−16.5% 34m console MAUs, stable
+
+Tencent, domestic games
+
+Jul-Sep
+
+RMB47.6bn
+
++11% Delta Force, Valorant Mobile
+
+Tencent, international games
+
+Jul-Sep
+
+RMB18.9bn
+
+−9% −4% at constant currency
+
+Sony G&NS
+
+Jul-Sep
+
+¥1,208.5bn sales
+
++8.6% 127m MAUs, +7%
+
+Nintendo
+
+Apr-Sep
+
+¥966.0bn sales
+
+−12.1% Switch 2 at 26.35m
+
+Sources: Roblox 8-K of 29 October 2026 and Sony 6-K of 5 November 2026 via SEC EDGAR; Nintendo release of 5 November 2026;
+Ubisoft first-half release of 19 November 2026; Tencent third-quarter results of 18 November 2026 as reported by the press. Sony’s PS5
+units and MAUs from its supplementary data as reported.
+
+6.0 AI: Dearer Boxes, Cheaper Games
+80% of top
+100 Roblox
+games
+
+Two effects of one boom
+
+AI reaches games twice. It raised the cost of the hardware: the memory that went to data centres is the
+reason both console makers gave for this year’s increases, and Nintendo put the extra cost at about
+¥100 billion. It is also lowering the cost of making games. Roblox says more than 80% of its top 100
+games used AI tools in the past month, daily asset uploads tripled, two AI-built games reached its top
+20, and 500,000 people used Build, its prompt-to-game tool, to publish 70,000 games in a four-country
+test. The cost moves to the platform: Roblox’s infrastructure and safety bill rose 24% on AI training
+and inference. Ubisoft has put its Teammates project into a dedicated AI subsidiary, the EA buyers say
+they will invest in what AI can do for the company, and Tencent’s AI spending is why its profit fell. If
+making a game gets cheaper, distribution becomes the scarce asset, which favours Sony’s store,
+Roblox’s audience and Nintendo’s characters over studios that sell one game at a time.
+
+Roblox infra
++24%
+
+Exhibit 6. Change in 2026 to 23 December: games shares and their markets (%)
+Konami
+Capcom
+Square Enix
+Nikkei 225
+S&P 500
+Sony
+Microsoft
+Roblox
+Nexon
+Hang Seng
+Nintendo
+Take-Two
+NetEase
+Ubisoft
+Tencent
+
+Japan’s
+publishers
+led
+
++49.7%
++26.8%
++25.7%
++19.6%
++7.8%
++5.9%
+−4.8%
+−5.3%
+−10.7%
+−11.8%
+−13.0%
+−17.5%
+−19.6%
+−32.2%
+−39.8%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December in Tokyo) and 23 December 2026, in local currency. Andra
+Markets arithmetic; price only. Electronic Arts was delisted on 4 August 2026 at $210.
+
+7.0 Results Calendar and Valuation
+Sony ≈ 19x,
+Nintendo 34x
+
+Paying for the next hit
+
+The prices now say different things. Take-Two is worth $39.6 billion, about 5.0 times its fiscal 2027
+bookings guide with debt, and about 21 times the fiscal 2028 consensus of $10.09 a share; it reports in
+early February, when the guide should rise, and what moves the shares next is a date for GTA Online
+and the PC version, neither yet announced. Nintendo, at 34 times its own forecast, holds ¥1.93 trillion
+of cash and securities but needs a better 2027 for the Switch 2. Sony, at about 19 times forecast
+earnings, is paid on every platform hit. Roblox, at about 7.6 times 2026 bookings, is a bet that the AI
+wave brings it more games and older players. We would own Sony and hold Take-Two into GTA
+Online; we would avoid Ubisoft’s equity until the Tencent money closes and cash burn stops. The
+risks: dear memory through 2027 and GTA VI fading before its online mode.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VIDEO GAMES IN 2026
+
+5 OF 6
+
+TTWO 5.0x
+FY27 bookings
+
+Exhibit D. Games valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Take-Two
+
+$211.30
+
+−17.5%
+
+$39.6bn 5.0x FY27 bookings guide (EV)
+
+early Feb
+
+Nintendo
+
+¥9,222
+
+−13.0%
+
+$65.8bn 34.3x FY27 EPS forecast
+
+early Feb
+
+Sony Group
+
+¥4,262
+
++5.9%
+
+$155bn 18.8x FY26 forecast profit
+
+early Feb
+
+Roblox
+
+$76.75
+
+−5.3%
+
+$57.9bn 7.6x 2026 bookings (EV)
+
+early Feb
+
+Tencent
+
+HK$360.60
+
+−39.8%
+
+$419bn ≈ 10.6x trailing non-IFRS EPS
+
+March
+
+Ubisoft
+
+€4.37
+
+−32.2%
+
+€0.6bn net debt €541m (non-IFRS)
+
+Jan (Q3 sales)
+
+Electronic Arts
+
+$210 (delisted)
+
+Mkt value Valuation
+
+$55bn deal 6.9x FY26 net bookings
+
+Results (expected)
+
+private
+
+Sources: Yahoo Finance closes; shares from Take-Two’s 10-Q cover (187.2m), Nintendo’s release (1,152.9m ex-treasury), Sony’s secondquarter EPS (≈ 5.88bn), Roblox’s letter (755m fully diluted) and Ubisoft’s first-half release (135.0m). Take-Two net debt $0.85bn; Roblox
+net cash $5.2bn; Tencent scaled from Andra Markets 2026-244; FY28 consensus as reported; USD/JPY 161.61. Dates are typical timing.
+Andra Markets arithmetic.
+
+8.0 2027: What to Watch
+GTA Online:
+no date yet
+
+Dates, not hopes
+
+The first quarter of 2027 tests each part of the case. Take-Two’s fiscal third-quarter results in early
+February will give the first audited GTA VI bookings and, probably, a raised guide; the date for GTA
+Online, which analysts value at $2.2-2.6 billion of fiscal 2028 bookings, is the number that matters
+most. Nintendo reports in the same fortnight: the Switch 2 needs about 10 million units in the second
+half to reach the 16.5 million forecast it is reported to have kept, against 6.49 million in the first. If
+memory prices ease, console prices could follow; if they do not, 2027 is another year of fewer, dearer
+machines.
+Exhibit E. The calendar for the first half of 2027
+
+When
+
+Event
+
+What to look for
+
+January
+
+Circana December data; Ubisoft Q3 sales
+
+GTA VI at Christmas; ≈ €250m Ubisoft guide
+
+Early Feb
+
+Take-Two fiscal Q3 results
+
+GTA VI bookings; guide; GTA Online date
+
+Early Feb
+
+Nintendo, Sony, Roblox results
+
+Switch 2 units; G&NS profit; 2027 guides
+
+H1 2027
+
+Roblox Everywhere launch
+
+games published outside Roblox
+
+Sources: company releases and guidance; GTA Online estimates (Bank of America, Jefferies) as cited in Andra Markets 2026-131;
+Nintendo’s 16.5m unit forecast as reported. Typical timing; not all dates confirmed.
+
+reading: the biggest launch ever paid the platforms more than the
+publisher. own sony, hold take-two into gta online, avoid ubisoft’s equity
+Methodology and Source Notes
+Method. This report is based on company filings and releases: Take-Two’s 8-Ks of 9 and 20 November 2026, Roblox’s quarterly
+shareholder letters for 2026, Electronic Arts’ fiscal 2026 results and its 8-K of 4 August 2026 on the merger and financing, and Sony’s
+6-Ks of 5 November 2026, via SEC EDGAR; Nintendo’s consolidated financial highlights of 3 February, 8 May and 5 November
+2026 and its sales-unit data. Secondary: Circana’s November US data (via Bloomberg and The Next Web), Ubisoft’s first-half release
+(via its wire service) and Tencent’s €448 million agreement (press reports), Tencent’s games revenue, Sony’s PS5 units and MAUs,
+console prices, Nintendo’s cost estimate and the Take-Two consensus. Derived quarters, the Vantage value, the EA debt total,
+multiples and returns are Andra Markets arithmetic; share returns are Yahoo Finance closes, price only. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Take-Two Interactive, Roblox, Electronic Arts, Sony Group (8-K, 10-Q, 6-K via SEC EDGAR); Nintendo;
+Ubisoft; Tencent (via the press); Circana (via the press); Yahoo Finance; Andra Markets 2026-131, 2026-244 and 2026-245.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VIDEO GAMES IN 2026
+
+6 OF 6
+
+memory is
+the swing
+factor

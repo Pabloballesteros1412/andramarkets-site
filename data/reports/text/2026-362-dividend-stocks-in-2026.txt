@@ -1,0 +1,1060 @@
+Andra Markets · Global Markets Research
+US Equities · Income
+
+Thematic Research
+Report No. 2026-362 · Thursday, 24 December 2026
+
+Sector Review · Dividend funds, yields against Treasuries, the raises and cuts of 2026 and the sectors
+
+Dividend Stocks in 2026: The
+Funds Won, the Yield Lost to
+Bonds
+The best-known dividend fund has returned three times as much as the S&P 500 this year,
+yet its yield now sits two points below the 10-year Treasury after the Fed’s two hikes. This
+report reads the funds, the yields against bonds, the raises and cuts of the year and the
+sectors.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Schwab US Dividend Equity fund (SCHD) has returned 29.9% in 2026
+
+321 raised,
+1 cut
+
+with distributions, against 8.9% for the S&P 500 (SPY); its lead peaked at 25.9 points on 7 December.
+The win was not a reward for yield: the highest-yielding fifth of S&P 500 payers returned a median
+11.0%, close to the non-payers’ 12.0%. It came from what the funds hold, oil companies up 41%, drug
+makers and staples. Payouts kept growing: 321 of the index’s 400 payers raised and only one cut. But
+the 10-year Treasury yields 5.03%, up 85 basis points this year, and SCHD 3.06%, so
+income costs two points against bonds. Dividend stocks are now a bet on payout growth, not size. We
+prefer the growers, banks, industrials and utilities, to the highest yields.
+SCHD total return, 2026
+
+SCHD yield less 10-year
+
+S&P 500 payers that
+
+SPY dividends, 2026
+
++29.9%
+
+−1.97 pts
+
+raised
+
++8.9%
+
+S&P 500 (SPY) +8.9%;
+lead 25.9 pts on 7 Dec
+
+3.06% vs 5.03%; −0.36 at
+the end of 2025
+
+321 of 400
+one cut (LyondellBasell);
+median +5.5%
+
+HDV 128
+
+NOBL 114
+
+VIG 112
+
+S&P 500 (SPY) 109
+130
+130
+128
+
+120
+114
+112
+110
+109
+
+100
+
+SCHD minus S&P 500 (pts)
+20
+
+now 21.0 pts
+
+10
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, TOTAL RETURN, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes and distributions (reinvested on the ex-date) of SCHD, HDV, NOBL, VIG and SPY, 31 December
+2025 to 23 December 2026. Lower panel: SCHD minus SPY, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SCHD 3.06%
+vs 10-yr 5.03%
+
+$7.93 a share vs $7.28;
+yield 1.08%
+
+Exhibit 1. Total return of four dividend funds and the S&P 500 in 2026 (31 December 2025 = 100); SCHD’s lead
+over the S&P 500 below (points)
+SCHD 130
+
+SCHD +29.9%;
+S&P 500 +8.9%
+
+DIVIDEND STOCKS IN 2026
+
+1 OF 6
+
+lead 25.9 pts
+on 7 Dec
+
+1.0 The Funds Against the Market
+S&P low 30 Mar:
+SCHD +12.1%
+
+A value year in a growth market
+
+For most of 2026 the dividend funds did what their buyers hope for in a bad market and kept going in a
+good one. When the S&P 500 reached its low of the year on 30 March, 7.1% down with dividends,
+SCHD was 12.1% up; when the index made its record on 6 October, SCHD was still ahead. The fund
+closed at a high of $36.21 on 4 November, and its lead over the index peaked at 25.9 points on 7
+December, two days before the Fed’s second hike (Andra Markets 2026-154). Since then the market
+has rotated back to technology: the S&P 500 is up 2.2% in price and the Nasdaq-100 fund 5.1%, while
+SCHD has lost 2.7% and NOBL 4.1%. The funds differ more than their labels suggest. SCHD and
+HDV pick high yielders screened for balance-sheet quality and returned 28-30%; the growth funds,
+VIG and DGRO, which require years of rising payments (VIG’s largest holdings are Apple, Lilly and
+Microsoft), returned 12-16%, closer to the equal-weighted index’s 14.6%; the option-income funds,
+JEPI and DIVO, yield 6.6-8.1% and returned only about 6-7%. Every dividend fund we track beat the
+cap-weighted index except the two that sell options.
+
+since 7 Dec:
+SCHD −2.7%
+
+Exhibit 2. Total return in 2026 to 23 December: US dividend funds and benchmarks (%)
+
+0.0%
+
+the screened
+high yielders led
+
++29.9%
+
+SCHD (Schwab)
+HDV (iShares)
+SDY (S&P Dividend)
+DGRO (iShares)
+RSP equal weight
+SPYD (high dividend)
+NOBL (Aristocrats)
+VYM (Vanguard)
+VIG (Vanguard)
+DVY (iShares Select)
+QQQ Nasdaq-100
+S&P 500 (SPY)
+JEPI (option income)
+DIVO (option income)
+
++27.8%
++16.6%
++15.9%
++14.6%
++14.6%
++13.8%
++13.5%
++12.4%
++11.9%
++10.8%
++8.9%
++6.7%
++5.9%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes and distributions, 31 December 2025 to 23 December 2026, distributions reinvested on the ex-date.
+RSP is the equal-weighted S&P 500, QQQ the Nasdaq-100. Andra Markets arithmetic.
+
+Exhibit A. The main US dividend funds at the close of 23 December 2026
+
+Fund
+
+Assets
+
+Fee
+
+Yield, 12m
+
+Payout growth
+
+2026 return
+
+SPDR S&P 500 (SPY), benchmark
+
+$784bn
+
+0.09%
+
+1.08%
+
++8.9%
+
++8.9%
+
+Vanguard Dividend Appreciation (VIG)
+
+$135bn
+
+0.04%
+
+1.58%
+
++7.7%
+
++12.4%
+
+Schwab US Dividend Equity (SCHD)
+
+$123bn
+
+0.06%
+
+3.06%
+
++1.0%
+
++29.9%
+
+Vanguard High Dividend Yield (VYM)
+
+$99bn
+
+0.04%
+
+2.30%
+
++4.5%
+
++13.5%
+
+JPMorgan Equity Premium Income (JEPI)
+
+$46bn
+
+0.35%
+
+8.11%
+
+−1.9%
+
++6.7%
+
+iShares Core Dividend Growth (DGRO)
+
+$45bn
+
+0.08%
+
+2.00%
+
++8.6%
+
++15.9%
+
+iShares Core High Dividend (HDV)
+
+$17bn
+
+0.08%
+
+3.03%
+
++16.5%
+
++27.8%
+
+ProShares S&P 500 Aristocrats (NOBL)
+
+$12bn
+
+0.35%
+
+2.01%
+
++9.2%
+
++13.8%
+
+Sources: Yahoo Finance distribution history and closes (yield = distributions with ex-dates in the 12 months to 23 December ÷ price;
+payout growth = last four quarterly payments against the previous four, HDV and JEPI calendar 2026 against 2025, HDV having moved
+to monthly payments in July); assets and fees from Yahoo Finance fund profiles (secondary). Andra Markets arithmetic.
+
+2.0 It Was Not the Yield
+top fifth
+median +11.0%
+
+What the funds own
+
+A simple test shows that a high yield was not what paid this year. We sorted the 399 S&P 500 members
+that paid a dividend in 2025 and have a full year of prices by their yield at the start of 2026 and
+measured each one’s total return. The highest-yielding fifth, above 3.4%, returned a median 11.0%; the
+lowest-yielding fifth 13.3% and the 101 companies that pay nothing 12.0% (Exhibit 3). The averages
+tell the same story with more noise: 15.3% for the top fifth against 24.2% for the non-payers, which
+include the year’s biggest winners. So the dividend funds won by what they hold. SCHD’s index puts
+21% in staples, 18% in health care and 15% in energy, and its ten largest holdings include Texas
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVIDEND STOCKS IN 2026
+
+2 OF 6
+
+Instruments (+73% with dividends), Amgen (+49%), ConocoPhillips (+49%), Chevron (+42%) and
+Coca-Cola (+37%). HDV holds Exxon (+36%), AbbVie (+31%) and Altria (+40%). The energy fund
+rose 41.3% on the war with Iran, the year’s largest sector move (Andra Markets 2026-215). What the
+funds avoided mattered as much: Nvidia is down 24% this year and Microsoft 5%. A dividend screen
+was a value and energy screen in 2026; the yield came with it.
+
+XLE +41.3%
+
+Exhibit 3. Median total return in 2026 of S&P 500 members, by dividend yield at the start of the year (%)
+
+no reward for
+the yield alone
+
+16.0%
++13.3%
+
+14.0%
+12.0%
+
++13.0%
+
++12.0%
+
++11.0%
+
+10.0%
+
++8.4%
+
+8.0%
+
++7.9%
+
+6.0%
+4.0%
+2.0%
+0.0%
+
+No dividend (101)
+
+0.0-0.8%
+
+0.8-1.4%
+
+1.4-2.3%
+
+2.3-3.4%
+
+Above 3.4%
+
+Sources: Yahoo Finance closes and dividends of the 500 current S&P 500 members with prices on 31 December 2025 (constituents as
+listed on 23 December 2026); yield = dividends with ex-dates in 2025 ÷ price on 31 December 2025; quintiles of 79 or 80 payers. Current
+members only, so the results carry survivorship bias. Andra Markets arithmetic.
+
+3.0 Yields Against Treasuries
+10-yr 4.18%
+→ 5.03%
+
+Two hikes, and a 5% bond
+
+The case for dividend stocks as a bond substitute has rarely been weaker. The Fed raised its range to
+4.00-4.25% in September and December and the futures price two or three more hikes in 2027 (Andra
+Markets 2026-305). On Wednesday the Treasury curve paid 4.46% for three months, 4.86% for two
+years and 5.03% for ten, against 4.18% for ten years at the end of 2025. SCHD yields 3.06%, down
+from 3.82% in January because its price rose 25.8% while its payout grew only 1.0%; HDV yields
+3.03% and the S&P 500 1.08%. The gap between SCHD and the 10-year has widened from −0.36
+points at the end of 2025 to −1.97, close to the widest of the three years we chart, −2.18 on 16
+November (Exhibit 4); it was last positive in April 2025, after the tariff shock. On a real basis the
+comparison is closer: the 10-year inflation-protected yield was 2.86% on Tuesday, and a dividend that
+grows 5-7% a year adds that growth to a 3% starting yield. Investors who own these funds for income
+are paying for growth they must trust, and the fund with the highest yield, JEPI, cut its payout by 1.9%.
+
+bill 4.46%
+for no risk
+
+Exhibit 4. Trailing dividend yields of SCHD and the S&P 500 against the 10-year and 3-month Treasury yields (%);
+SCHD less the 10-year below (points)
+10-year Treasury
+
+3-month bill
+
+SCHD yield
+
+S&P 500 (SPY) yield
+
+6.0%
+5.0%
+4.5%
+
+5.0%
+4.0%
+
+3.1%
+
+3.0%
+2.0%
+
+1.1%
+
+1.0%
+0.0%
+0.0
+
+gap −1.97 pts;
+−2.18 on 16 Nov
+
+SCHD yield less 10-year (pts)
+
+−1.0
+−2.0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: US Treasury daily par yield curve, 2 January 2024 to 23 December 2026; Yahoo Finance closes and distributions of SCHD and
+SPY (last four quarterly distributions ÷ price). Weekly points. Andra Markets arithmetic.
+
+A fairer test adds growth to yield. The sum of today’s yield and the past five years’ payout growth is a
+rough guide to what a holder earns over time if valuations do not change. On that measure SCHD, at
+12.2%, and VIG, at 10.7%, still clear the 10-year comfortably, because both grew their payouts by
+about 9% a year from 2020 to 2025; HDV, whose payout grew 1.9% a year, offers 4.9%, less than the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVIDEND STOCKS IN 2026
+
+3 OF 6
+
+yield + growth:
+SCHD 12.2%,
+HDV 4.9%
+
+bond. The caveat is SCHD’s 2026: its payout grew only 1.0% even as the index’s other payers raised
+by a median 5.5%, so its record of growth is a less reliable guide than VIG’s.
+Exhibit E. Yield plus payout growth against the 10-year Treasury (5.03%)
+
+Fund
+
+Yield, 12m
+
+Payout growth a year, 2020-25
+
+Payout growth, 2026
+
+Yield + growth
+
+SCHD
+
+3.06%
+
++9.1%
+
++1.0%
+
+12.2%
+
+DVY
+
+3.76%
+
++7.9%
+
++11.1%
+
+11.6%
+
+VIG
+
+1.58%
+
++9.1%
+
++7.7%
+
+10.7%
+
+DGRO
+
+2.00%
+
++7.1%
+
++8.6%
+
+9.1%
+
+NOBL
+
+2.01%
+
++5.4%
+
++9.2%
+
+7.5%
+
+S&P 500 (SPY)
+
+1.08%
+
++5.1%
+
++8.9%
+
+6.1%
+
+VYM
+
+2.30%
+
++3.8%
+
++4.5%
+
+6.1%
+
+HDV
+
+3.03%
+
++1.9%
+
++16.5%
+
+4.9%
+
+Sources: Yahoo Finance distribution history (calendar-year totals 2020 and 2025, compound annual rate; 2026 as in Exhibit A); US
+Treasury par yield curve, 23 December 2026. Yield plus growth ignores changes in valuation and is not a forecast. Andra Markets
+arithmetic.
+
+4.0 The Raises and the Cuts
+median raise
++7.0%
+
+Four in five raised
+
+Companies kept raising their payouts through the hikes. We compared each S&P 500 payer’s latest
+regular dividend, annualised, with its rate a year earlier. Of the 400 that pay, 321 raised, 70 held, and
+PayPal started a dividend and Carnival restored one. The median change was +5.5% and the median
+raise +7.0%, ahead of inflation. The largest came from companies flush with cash: Nvidia lifted its
+quarterly payment from one cent to 25 cents (Andra Markets 2026-217), GE Vernova doubled its
+dividend, Goldman Sachs raised twice to $5.00 a quarter (+25%), Devon 33% and Disney 33%; the big
+banks raised 10-25%. The cuts are few but tell a story. LyondellBasell halved its dividend to $0.69
+from the first quarter as the chemicals cycle stayed weak. Skyworks stopped paying on 28 July before
+closing its merger with Qorvo. Blackstone’s fell 13% because it pays out what it earns, and
+Honeywell’s fell only because it spun off its aerospace arm. Outside the index the pain was in food and
+housing goods: Conagra halved its dividend, Campbell’s cut it by 36% (Andra Markets 2026-288) and
+Whirlpool suspended its in the second quarter. A dividend cut in 2026 meant a weak business, not tight
+credit.
+Exhibit B. Notable dividend changes in 2026 (regular quarterly payment unless stated)
+
+Company
+
+Year earlier
+
+Latest
+
+Change Note
+
+Nvidia
+
+$0.01
+
+$0.25
+
++2,400% from June; see 2026-217
+
+GE Vernova
+
+$0.25
+
+$0.50
+
++100% power equipment demand
+
+Devon Energy
+
+$0.24
+
+$0.32
+
++33% fixed dividend, from June
+
+Disney (semi-annual)
+
+$0.75
+
+$1.00
+
++33% December payment
+
+Goldman Sachs
+
+$4.00
+
+$5.00
+
++25% two raises in 2026
+
+JPMorgan
+
+$1.50
+
+$1.65
+
++10% latest against a year earlier
+
+Coca-Cola
+
+$0.51
+
+$0.53
+
++3.9% February raise
+
+Campbell’s
+
+$0.39
+
+$0.25
+
+−36% October (2026-288)
+
+LyondellBasell
+
+$1.37
+
+$0.69
+
+−50% from the first quarter
+
+Conagra
+
+$0.35
+
+$0.175
+
+−50% July (2026-288)
+
+Skyworks
+
+$0.71
+
+none
+
+Whirlpool
+
+$0.90
+
+none
+
+stopped board decision of 28 July
+suspended second quarter
+
+Sources: Yahoo Finance dividend history (ex-dates to 23 December 2026); LyondellBasell, Skyworks and Whirlpool from their Forms 10Q and 10-K (SEC EDGAR); Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVIDEND STOCKS IN 2026
+
+4 OF 6
+
+Nvidia: 1 cent
+→ 25 cents
+
+4.5 The Index Payout
+Dec payout
++17.3%
+
+A strong December
+
+The index-wide numbers confirm the company count. The SPDR S&P 500 fund, which passes on the
+index’s dividends, went ex-distribution on 18 December with $2.337 a share, 17.3% more than a year
+earlier and its largest quarterly payment. That lifts its 2026 total to $7.93, up 8.9% on 2025’s $7.28,
+against the 5.7% pace of the first three quarters that we reported a week ago (Andra Markets 2026217); Nvidia’s higher dividend, the banks’ raises and Costco’s $30 special dividend in November all
+count. Dividends per share have now grown faster than the index price, 7.7%, so the yield rose slightly
+this year, to 1.08% from 1.07%. The payout grew; it is the bond yield that moved more.
+Exhibit 5. Quarterly distributions of the SPDR S&P 500 fund (SPY), 2024 to 2026 ($ a share)
+2024
+
+2025
+
+2026: $7.93,
++8.9%
+
+2026
+
+2.50
+
+2.34
+
+2.00
+
+1.70
+
+1.59
+
+1.80
+
+1.76
+
+1.76
+
+1.90
+
+1.75
+
+1.83
+
+1.99
+
+1.97
+
+1.89
+
+1.50
+1.00
+0.50
+0.00
+
+March
+
+June
+
+September
+
+December
+
+Source: Yahoo Finance distribution history of SPY (ex-dates in March, June, September and December; the December 2026 ex-date was
+18 December). Annual totals $7.07, $7.28 and $7.93. Andra Markets arithmetic.
+
+5.0 The Sectors
+utilities: 29
+of 30 raised
+
+Energy paid most in price, utilities in raises
+
+By sector the year split into price and payout. Energy returned the most, 41.3% with dividends, but its
+median raise was a modest 4.5%: producers did not raise their base dividends as fast as the war lifted
+the oil price. Utilities rose only 4.5% as the 10-year passed 5%, yet 29 of 30 raised, with a median of
+5.3%, as data-centre demand lifted their earnings (Andra Markets 2026-189). Financials raised the
+most, a median 9.1%, while their fund returned 3.0%. Staples returned 17.1% with dividends, 1.4
+points more than on 21 December, but their median raise was 2.0%, the lowest outside real estate
+(Andra Markets 2026-288). Technology is now a dividend sector in name: only 40 of its 76 members
+pay, at a median yield of 0.99%, but those that do raised by a median 7.7%. Real estate pays the most,
+4.16% at the median, and grew it least, 1.5%. The best yields this year came with the slowest growth.
+Exhibit C. S&P 500 sectors: fund return and yield, and the dividend record of their members in 2026
+
+Sector (fund)
+
+Return
+
+Fund yield
+
+Payers
+
+Raised
+
+Cut
+
+Median raise
+
+Energy (XLE)
+
++41.3%
+
+2.52%
+
+22 of 22
+
+17
+
+0
+
++4.5%
+
+Health care (XLV)
+
++18.0%
+
+1.45%
+
+37 of 60
+
+28
+
+0
+
++4.8%
+
+Staples (XLP)
+
++17.1%
+
+2.78%
+
+31 of 33
+
+25
+
+0
+
++2.0%
+
+Technology (XLK)
+
++16.5%
+
+0.52%
+
+40 of 76
+
+30
+
+1*
+
++7.7%
+
+Real estate (XLRE)
+
++14.4%
+
+3.21%
+
+27 of 29
+
+19
+
+0
+
++1.5%
+
+Materials (XLB)
+
++11.0%
+
+2.09%
+
+23 of 23
+
+17
+
+1
+
++1.8%
+
+Industrials (XLI)
+
++9.9%
+
+1.13%
+
+74 of 83
+
+63
+
+1†
+
++7.2%
+
+Utilities (XLU)
+
++4.5%
+
+2.87%
+
+30 of 30
+
+29
+
+0
+
++5.3%
+
+Financials (XLF)
+
++3.0%
+
+1.53%
+
+69 of 77
+
+59
+
+1‡
+
++9.1%
+
+Communication (XLC)
+
++0.3%
+
+1.18%
+
+15 of 22
+
+9
+
+0
+
++2.6%
+
+Discretionary (XLY)
+
++0.0%
+
+0.82%
+
+32 of 48
+
+25
+
+0
+
++6.9%
+
+Sources: Yahoo Finance closes and dividends of the Select Sector SPDR funds and of S&P 500 members (constituents as listed on 23
+December 2026); return with distributions, 2026 to 23 December; raises compare the latest regular annualised dividend with the rate a
+year earlier. *Skyworks stopped; †Honeywell after its spin-off; ‡Blackstone, variable. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVIDEND STOCKS IN 2026
+
+5 OF 6
+
+financials:
+median +9.1%
+
+6.0 What to Watch
+
+Rates, results and reconstitutions
+
+Exhibit D. The calendar for dividend investors
+
+Date
+
+Event
+
+Why it matters
+
+late Dec
+
+VYM, NOBL fourth-quarter distributions
+
+the last payments of the year
+
+13 Jan 2027
+
+December CPI
+
+the yield bonds offer against dividends
+
+14-15 Jan
+
+bank results
+
+2027 dividends and buybacks (2026-217)
+
+27 Jan
+
+FOMC decision
+
+a third hike is mostly priced (2026-305)
+
+Feb
+
+Q4 results; raises by Coca-Cola, PepsiCo, Exxon
+
+whether staples and oil keep raising
+
+Mar 2027
+
+SCHD index reconstitution
+
+new sector weights for the largest fund
+
+Sources: Federal Reserve; US Bureau of Labor Statistics; Andra Markets 2026-217 and 2026-305. Distribution and reconstitution dates
+follow past practice and are expected, not confirmed.
+
+7.0 Our Reading
+prefer VIG,
+DGRO, banks
+
+two ways
+to be wrong
+
+Own the growth, not the yield
+
+Dividend stocks had an excellent year for reasons that will not repeat on schedule: a war that lifted oil,
+and a market that punished the largest technology names for most of the year. We would not chase
+SCHD and HDV now. Their yields of about 3% pay two points less than a 10-year Treasury, and
+SCHD’s payout barely grew, so a holder relies on prices, and oil and the value tilt have already turned
+since early December. We prefer the growth side, VIG and DGRO, and within the index the companies
+that raised by more than inflation with room to keep doing so: the large banks, industrial and powerequipment makers and the utilities whose earnings data centres are lifting. The highest yields, real
+estate and option-income funds, pay the most and grew the least, and with 5% on offer in Treasuries
+we see no reason to own them for income.
+Two things would change this. A fall in Treasury yields, if inflation cools and the Fed stops after
+January, would help the highest yielders first, as it did utilities in 2024. And a second leg of the rotation
+into technology would hurt the high-dividend funds more than the growth funds, which hold Apple and
+Microsoft. Either way, the payout record says companies can afford their dividends; the question for
+2027 is what they are worth against bonds.
+
+reading: the funds won on what they own, not on the yield. at 3%
+against a 5% treasury, own dividend growth, banks, industrials and
+utilities, not the highest yields
+Methodology and Source Notes
+Method. Returns include distributions reinvested on the ex-date, from Yahoo Finance daily closes and dividend histories to the close
+of 23 December 2026. The dividend record covers the 500 companies listed as S&P 500 members on 23 December (Wikipedia list)
+and compares each payer’s latest regular dividend, annualised from its payment frequency, with the rate a year earlier; special
+dividends, spin-off adjustments and variable payers are flagged by hand. Cuts and suspensions at LyondellBasell, Skyworks and
+Whirlpool are checked against their Forms 10-Q and 10-K on SEC EDGAR. Treasury yields are the US Treasury par curve and the
+10-year real yield FRED (DFII10). Secondary: fund assets, fees and sector weights from Yahoo Finance fund profiles; constituents
+from Wikipedia. The quintile test uses current members only and so carries survivorship bias. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; US Treasury; Federal Reserve Bank of St. Louis (FRED); SEC EDGAR (LyondellBasell,
+Skyworks, Whirlpool); Schwab, Vanguard, iShares, ProShares, State Street and JPMorgan fund data via Yahoo Finance; Andra
+Markets 2026-154, 2026-189, 2026-215, 2026-217, 2026-288 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVIDEND STOCKS IN 2026
+
+6 OF 6
+
+risk: oil
+and rotation

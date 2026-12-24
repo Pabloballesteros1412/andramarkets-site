@@ -1,0 +1,843 @@
+Andra Markets · Global Markets Research
+US Equities · Semiconductors
+
+Thematic Research
+Report No. 2026-286 · Tuesday, 22 December 2026
+
+Analysis · The 10-Q of 9 December, the 8-Ks of November and December and the year in the share price
+
+Nvidia in 2026: Record Sales,
+Half the Price, and What Is New
+Since the Crisis
+Nvidia will sell about $424 billion of chips and systems this fiscal year, almost twice last
+year, and its shares are down by a quarter. This report reads the year in the share price, the
+data-centre business, the margin and the guide, the leadership crisis and what it cost,
+China, the spending of its largest customers, the custom chips that compete with it, its
+weight in the index and its price, and sets out what is new since our earlier reports.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Nvidia closed on Monday at $141.44, down 24.2% in 2026 while the S&P 500
+
+low 15 Dec
+$119.22, −50%
+
+rose 7.4% and the semiconductor index 43.0%. On 15 December it closed at $119.22, half its 6
+October record of $239.24, after a founder’s resignation and return, an SEC inquiry, a late quarterly
+report and a halt to some China shipments; it has since risen 18.6% in four sessions on reports that
+Anthropic is borrowing to buy its chips. The business has not wavered: revenue rose 103% to $115.8
+billion in the third quarter, data-centre sales 110% to $107.6 billion, and the guide of $130 billion
+implies about $424 billion for the fiscal year. What is new since our earlier reports is in the filings:
+material weaknesses in internal control, investigations by the SEC, the Justice and Commerce
+departments and states, and a $1 salary for Jensen Huang. At about 13 times annualised earnings the
+shares price the governance risk and a margin squeeze, not the growth.
+NVDA, 2026 to 21 Dec
+
+Data Center, Q3 FY27
+
+Q4 FY27 guide
+
+Price / earnings
+
+−24.2%
+
+$107.6bn
+
+$130bn
+
+13.2x
+
+$141.44; record $239.24 on
+6 Oct; low $119.22 on 15
+Dec
+
++110% on a year; 93% of
+revenue
+
+±3%, a 14-week quarter;
+gross margin 71-72%
+
+Q3 non-GAAP EPS of
+$2.68 annualised; 16.9x
+trailing
+
+Exhibit 1. Nvidia, the semiconductor index, Broadcom and the S&P 500 in 2026 (31 December 2025 = 100), and
+Nvidia’s daily change (%)
+NVIDIA (R1) 76
+
+PHLX SEMICONDUCTOR (R1) 143
+
+BROADCOM (R1) 116
+
+150
+143
+116
+107
+
+100
+
+15 Dec low, $119.22
+
+76
+
+Nvidia, daily change (%)
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026; price returns. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA IN 2026
+
+FY27 ≈ $424bn
++96%
+
+6 Oct record
+$239.24
+
+S&P 500 (R1) 107
+200
+
+23 Nov:
++31.5% on
+Huang’s return
+
+NVDA −24.2%
+SOX +43.0%
+
+1 OF 6
+
+1.0 The Year in the Share Price
+6 Oct to 15 Dec
+−50.2%
+
+Nine months up, ten weeks down
+
+For nine months Nvidia’s year was ordinary by its own standards. The shares rose 28% from the end of
+2025 to a record $239.24 on 6 October, the day the S&P 500 also peaked; the semiconductor index had
+peaked in June. The fall came in three waves. The first was the AI sell-off of late October and early
+November, including a 9.3% drop on 5 November. The second was personal: the board opened an
+investigation of Jensen Huang on 8 November, accepted his resignation on 11 November and reinstated
+him on 22 November, and in between Reuters reported an SEC inquiry into the accounts, which cost
+the shares 14.0% on 20 November before his return added 31.5% on 23 November (Andra Markets
+2026-115, 2026-136 and 2026-211). The third was the paperwork of December: a late 10-Q, a datacentre developer that paused for lack of funding and a halt to some China shipments took the shares to
+$119.22 on 15 December, 50.2% below the record and the lowest close since May 2025. At that point
+Nvidia had lost about $2.4 trillion of market value. The rebound since has been fast: 3.4% on 16
+December, 11.8% on 17 December, when the chip index rose 8.6%, and 2.5% on Friday.
+Exhibit 2. Nvidia’s largest daily moves of the autumn, and why (%)
++31.5%
+
+23 Nov: Huang reinstated
++11.8%
+
+17 Dec: chip rally, Anthropic loan talks
++3.4%
+
+16 Dec: rebound from the low
+−3.6%
+
+15 Dec: China shipment halt
+
+two of the
+three worst
+came from
+the company
+
+−5.5%
+
+10 Dec: Nscale pauses a campus
+
+−7.8%
+
+4 Dec: 10-Q filed late
+
+−9.3%
+
+5 Nov: AI sell-off
+20 Nov: SEC inquiry reported
+
+value lost
+≈$2.4tn
+
+−14.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes; reasons from Andra Markets 2026-105, 2026-136, 2026-155 and 2026-211, Reuters (15 December)
+and press reports of 17 December.
+
+2.0 Data Center: Still Doubling
+Hyperscale
++71%
+ACIE +195%
+
+$107.6bn in a quarter
+
+The crisis has not reached the order book. Revenue in the quarter to 25 October was $115.8 billion, up
+103%, and data-centre revenue $107.6 billion, up 110% and 93% of the total, as the Rubin systems
+began shipping in what Nvidia calls its fastest ramp ever. The mix is shifting away from the four
+largest clouds: sales to hyperscalers rose 71% to $60.1 billion, while the AI clouds, industrial and
+enterprise customers, the neoclouds and sovereign buyers that depend on borrowed money, nearly
+tripled to $47.5 billion. Hopper shipments to China were $2.4 billion. With the fourth-quarter guide of
+$130 billion, fiscal 2027 adds up to about $424 billion, 96% more than the $215.9 billion of fiscal
+2026. Two caveats from our results review still hold (2026-125): the January quarter has 14 weeks, so
+the guide implies about $121 billion on a 13-week basis, and receivables have doubled in a year to
+$81.0 billion, 64 days of sales. Each quarter of 2026 has added between $13 and $20 billion of
+revenue, more than most S&P 500 companies sell in a quarter.
+
+FY27 implied
+$423.7bn
+
+Exhibit 3. Nvidia’s revenue by quarter, with the fourth-quarter guide ($ billion)
+150.0
+
++20% a
+quarter
+
+130.0
+115.8
+96.2
+
+100.0
+
+81.6
+57.0
+
+68.1
+
+50.0
+
+0.0
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27
+
+Q4 FY27 guide
+
+Sources: NVIDIA CFO commentaries and results releases (8-K exhibits 99.1 and 99.2) for fiscal 2026 and 2027 via SEC EDGAR. Fiscal
+quarters end in late January, April, July and October; Q4 FY27 has 14 weeks.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA IN 2026
+
+2 OF 6
+
+Exhibit A. Nvidia’s quarters by platform ($ billion)
+
+Quarter
+
+Revenue
+
+Data
+Hyperscale
+Center
+
+AI clouds, industrial,
+enterprise
+
+GAAP gross
+margin
+
+Q3 FY26 (Oct
+2025)
+
+57.0
+
+51.2
+
+35.1
+
+16.1
+
+73.4%
+
+Q1 FY27 (Apr
+2026)
+
+81.6
+
+75.2
+
+43.1
+
+32.2
+
+74.9%
+
+Q2 FY27 (Jul
+2026)
+
+96.2
+
+89.0
+
+48.7
+
+40.3
+
+75.0%
+
+Q3 FY27 (Oct
+2026)
+
+115.8
+
+107.6
+
+60.1
+
+47.5
+
+74.8%
+
+Q4 FY27 guide
+
+130.0
+±3%
+
+n/a
+
+n/a
+
+n/a
+
+71.0-72.0%
+
+Sources: NVIDIA CFO commentaries via SEC EDGAR. Q1 FY27 shows the split as recast in the Q2 commentary after one customer
+moved from AI clouds to Hyperscale; Q3 FY26 as shown in the Q3 FY27 commentary.
+
+3.0 The Margin and the Guide
+75% → 71.5%
+guide
+
+Memory takes its cut
+
+The one weak line in the numbers is the margin. Gross margin held at 74.8% in the third quarter, but
+the guide for the fourth is 71% to 72%, the lowest since the first quarter of fiscal 2026, and Colette
+Kress said in August that it would settle at 72% to 73% in fiscal 2028 as Nvidia’s own price increases
+catch up with the cost of memory. The commitments explain the pressure: supply agreements rose
+from $279 billion to $390 billion in one quarter, ‘primarily related to the multi-year procurement of
+memory supply’, and Micron, whose results we read last week, is the beneficiary (2026-277). Three
+points of margin on $130 billion is about $4 billion of gross profit a quarter. The operating side is still
+extraordinary: operating income was $77.5 billion, a 67% margin, and cash from operations $48.3
+billion. Nvidia returned a record $28.1 billion to shareholders in the quarter and has $227.3 billion of
+buyback authority left, which it plans to use by the end of fiscal 2028. A company buying back its
+shares at 13 times earnings is a company that thinks the market is wrong, and at this price the buyback
+could retire about 7% of the shares.
+
+supply deals
+$279bn →
+$390bn
+
+Exhibit 4. Nvidia’s GAAP gross margin by quarter, with the midpoint of the fourth-quarter guide (%)
+
+−3.3 pts
+in one
+quarter
+
+80.0
+75.0
+
+72.4
+
+73.4
+
+Q2 FY26
+
+Q3 FY26
+
+75.0
+
+74.9
+
+75.0
+
+74.8
+71.5
+
+70.0
+65.0
+
+60.5
+
+60.0
+55.0
+50.0
+
+Q1 FY26
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27
+
+Q4 guide
+
+Sources: NVIDIA CFO commentaries via SEC EDGAR. Q1 FY26 included a $4.5 billion charge for H20 inventory after the April 2025
+export rules.
+
+4.0 Eleven Days of Colette Kress, and What They Cost
+Huang: $1
+salary to
+FY2028
+
+The filings since
+
+Colette Kress, the chief financial officer since 2013, ran Nvidia as interim chief executive from 11 to
+22 November and presented the third-quarter results in that role; Harvey Jones became the board’s first
+chair. Huang’s return restored the founder but not the status quo, and the filings since our crisis reports
+show the price. The 8-K of 9 December says Huang resigned ‘due to his violations of the Company’s
+Code of Conduct and Conflict of Interest Policy’ and forfeited unvested awards worth about $189
+million; after his return he agreed to a salary of $1, no cash bonus and no new equity through fiscal
+2028. Kress received a $250,000 stipend and $20 million of stock units for her interim tenure, and she
+and three other executives, Nicholas Parker, Debora Shoquist and Timothy Teter, $15 million each in
+two-year retention awards. The 10-Q, filed late on the same day, goes further: Nvidia identified
+material weaknesses because ‘senior management failed to set an appropriate tone at the top’, judged
+its disclosure controls ineffective, and said that its own and PwC’s opinions on internal control for
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA IN 2026
+
+3 OF 6
+
+FY26 control
+opinion
+withdrawn
+
+fiscal 2026 should no longer be relied upon. It confirms that the SEC, the Justice and Commerce
+departments and several states are investigating, and that class actions, covering investors who bought
+between 19 December 2024 and 12 November 2026, and derivative suits have been filed. No figures
+have been restated. The board’s search for a chief executive, announced on 12 November, ended with
+the reinstatement; the independent investigation has not.
+Exhibit B. What is new since our earlier Nvidia reports
+
+Subject
+
+What we reported
+
+What is new
+
+Leadership
+
+resignation 11 Nov, return 22 Nov (2026115, 2026-211)
+
+$1 salary; $189m forfeited; $80m of awards to four
+executives
+
+Accounts
+
+SEC inquiry reported 20 Nov (2026-136)
+
+10-Q: material weaknesses; SEC, DOJ, Commerce,
+states investigating
+
+China
+
+racks in Shanghai, testimony (2026-149,
+2026-152)
+
+Q3 China revenue $11.1bn; four permitted chips halted
+15 Dec
+
+Financing
+
+$118bn of guarantees (2026-125)
+
+Anthropic’s $17bn chip loan, Nvidia backing a quarter
+(reported)
+
+Share
+price
+
+$125.57 on 10 Dec (2026-155)
+
+low $119.22 on 15 Dec; +18.6% in four sessions since
+
+Sources: NVIDIA Forms 8-K (11 and 22 November, 9 December 2026) and 10-Q for the quarter to 25 October 2026 via SEC EDGAR;
+Reuters via CNBC (15 December); Bloomberg and Semafor (16-17 December); Andra Markets reports as cited.
+
+5.0 China: Bigger Sales, Fewer Licences
+China + HK
+$3.0bn →
+$11.1bn
+
+$11.1bn in a quarter
+
+China has been both a revenue line and a liability this year. The 10-Q shows revenue from customers
+headquartered in China and Hong Kong of $11.05 billion in the third quarter, against $2.97 billion a
+year earlier, including $2.4 billion of Hopper data-centre chips sold under licence; the top five Chinese
+customers bought 77% of it. The guide for the fourth quarter assumes no data-centre compute revenue
+from China at all. Since our reports on the Shanghai racks and Huang’s testimony (2026-149 and 2026152), Reuters reported on 15 December that Nvidia had told Chinese customers it was suspending
+shipments of four chips it is allowed to sell there, among them the L20 and RTX Pro 6000D, without
+saying why; the shares fell to their low that day. Two days later President Trump was reported by
+China’s foreign ministry to be willing to increase chip exports to China, while the commerce secretary
+testified to the Senate on export controls. Nothing in the guide depends on China, which limits the
+damage of a full stop but also means any licence is upside the market will not pay for until it is
+shipped.
+
+6.0 The Customers’ Bill and the Custom Chips
+capex Q3
+$201.9bn
++108%
+
+$202bn a quarter
+
+Nvidia’s growth is its customers’ spending, and that spending is now borrowed. Microsoft, Alphabet,
+Amazon and Meta bought $201.9 billion of property and equipment in the third quarter, twice a year
+earlier and more than their operations generated, and none has promised less for 2027 (2026-178).
+Nvidia’s hyperscale revenue of $60.1 billion is about 30% of that bill. Beyond the four, the neoclouds
+and labs need credit, and Nvidia now supplies it: $118 billion of guarantees, $32 billion of neocloud
+commitments and, by the reports of 16 and 17 December, a quarter of Anthropic’s proposed $17 billion
+chip loan. Under the neocloud agreements Nvidia sells the systems up front and, if certain criteria are
+met, takes a share of the revenue the neoclouds earn from their own customers, a step from chip seller
+towards landlord and lender. The competition grows inside the same budgets. Broadcom’s AI revenue
+rose 245% to $22.3 billion in the quarter to 1 November, about a fifth of Nvidia’s data-centre sales, and
+it expects $125 billion of AI revenue in fiscal 2027; Anthropic is to become its largest custom-chip
+customer next year (2026-224). Alphabet now sells complete TPU systems to outside customers,
+nearly 100 of them (2026-266), and AMD’s data-centre revenue doubled to $8.5 billion (2026-225).
+Custom chips are taking share at the margin, not the market: Nvidia’s data-centre revenue grew by $56
+billion in a year, nearly twice what Broadcom’s and AMD’s AI businesses together sell in a quarter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA IN 2026
+
+guide: no
+China datacentre compute
+
+4 OF 6
+
+Broadcom AI
+= 21% of Nvidia
+data centre
+
+Exhibit C. What Nvidia has committed to its suppliers and customers, at 25 October 2026 ($ billion)
+
+Commitment
+
+Total
+
+Within FY27-28 Note
+
+Supply and capacity
+
+390
+
+272 $279bn a quarter earlier; mostly memory
+
+Cloud services and data-centre leases
+
+102
+
+10 leases of up to 20 years, from Q4 FY27
+
+Equity investments
+
+20
+
+16 frontier labs, financiers, private companies
+
+Neocloud agreements (contingent)
+
+32
+
+6 only if the neoclouds secure financing
+
+Guarantees, maximum exposure
+
+118
+
+n/a $105bn for OpenAI’s Ohio campus
+
+Source: NVIDIA CFO commentary on the third quarter of fiscal 2027 (8-K exhibit 99.2, 17 November 2026) via SEC EDGAR. ‘Within
+FY27-28’ is the rest of fiscal 2027 plus fiscal 2028; guarantees build up from fiscal 2029. No payment has been made under any
+guarantee.
+
+Exhibit 5. Capital spending of Microsoft, Alphabet, Amazon and Meta combined, by calendar quarter ($ billion)
+
+165.0
+
+150.0
+100.0
+
+x2.1 in
+a year
+
+201.9
+
+200.0
+118.6
+71.9
+
+129.8
+
+97.3
+
+88.3
+
+50.0
+0.0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: company results releases and 10-Q filings as compiled in Andra Markets 2026-178; purchases of property and equipment as
+each company reports them.
+
+7.0 Index Weight and Valuation
+5.41% of
+SPY, 2nd
+
+13 times earnings
+
+The year has shrunk Nvidia’s place in the index without removing it. On 18 December it was 5.41% of
+the SPDR S&P 500 fund, second to Apple at 7.80% and just ahead of Microsoft at 5.34%; at about
+$3.4 trillion on 24.0 billion shares it is worth $1.1 trillion less than at the end of 2025 and $2.4 trillion
+less than at its peak. The S&P 500 has risen 7.4% this year with its largest chip company falling, which
+helps explain why the equal-weighted index has led the cap-weighted one (2026-202). On earnings the
+shares are cheap by any recent standard: 13.2 times the third quarter’s non-GAAP earnings of $2.68 a
+share annualised, 16.9 times the last four quarters and 15.2 times on GAAP earnings, against about
+25.6 times annualised earnings for Broadcom and 24 to 26 times trailing earnings for Microsoft,
+Alphabet and Meta (2026-227, 2026-228 and 2026-266). Anthropic, the customer that lifted the stock
+last week, is valued at 29 times its revenue; Nvidia at 7 times. The discount is a governance discount,
+and it will not close until the investigation reports and the auditors sign off on the controls.
+Exhibit D. Nvidia against its competitors and customers at the close of 21 December 2026
+
+Company
+
+Price ($)
+
+2026 change
+
+Value ($bn) Latest quarter
+
+P/E basis
+
+Nvidia
+
+141.44
+
+−24.2%
+
+3,395 DC $107.6bn, +110%
+
+13.2x annualised
+
+Broadcom
+
+399.79
+
++15.5%
+
+1,913 AI $22.3bn, +245%
+
+25.6x annualised
+
+AMD
+
+504.94
+
++135.8%
+
+n/a DC $8.5bn, +97%
+
+n/a
+
+Microsoft
+
+458.76
+
+−5.1%
+
+3,407 Azure +48%
+
+≈24x trailing
+
+Alphabet
+
+290.16
+
+−7.3%
+
+3,567 Cloud +103%
+
+≈26x underlying
+
+Anthropic
+
+148.50
+
++78.9% on offer
+
+1,985 revenue $17.0bn
+
+29x revenue
+
+Sources: Yahoo Finance; NVIDIA and Broadcom 8-K and 10-Q via SEC EDGAR; Andra Markets 2026-224, 2026-225, 2026-227, 2026266 and 2026-285, with Microsoft’s and Alphabet’s multiples rolled forward to Monday’s prices. Annualised P/E uses the latest quarter’s
+non-GAAP EPS times four.
+
+8.0 What to Watch
+late Feb:
+Q4 FY27
+
+The investigation, then February
+
+The next two months decide whether the discount narrows. The board’s independent investigation and
+the government inquiries can end in a disclosure settlement the market absorbs or in changes to the
+accounts it would not; our scenarios are in 2026-136 and nothing in the 10-Q has changed them. The
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA IN 2026
+
+5 OF 6
+
+NVDA 13.2x
+AVGO 25.6x
+
+fourth-quarter results, usually published in late February, are the next test: revenue close to $130
+billion, a margin inside 71% to 72%, a first word on fiscal 2028 and, for the first time, a 10-K with a
+fresh opinion on the controls. Before then the Anthropic loan, the Nscale financing and the first
+quarter’s budgets at the four hyperscalers will show whether the customers can keep paying. What
+would change our view is a restatement, a second change of chief executive or an April-quarter guide
+below the roughly $121 billion the January quarter implies on 13 weeks. Short of those, we would own
+Nvidia at this price, below 15 times earnings, as the cheapest way to own the build-out, but sized for
+headlines: the shares have moved by more than 5% on 16 days this year, and most of the largest falls
+since October came from the company’s own governance, not from its customers. Disclosure: Andra
+Markets prepares its research with the assistance of Claude, developed by Anthropic, a customer of
+Nvidia named in this report.
+Exhibit E. The calendar for Nvidia shares
+
+Date
+
+Event
+
+Why it matters
+
+Open
+
+board investigation; SEC, DOJ, Commerce inquiries
+
+the governance discount
+
+Early 2027
+
+Anthropic’s $17bn chip loan; Nscale financing
+
+who funds the next racks
+
+Mid-Jan 2027
+
+comments due on the BIS remote-access rule
+
+the scope of export licences
+
+Late Jan to early Feb
+
+hyperscaler Q4 results and 2027 capex
+
+the size of the customers’ bill
+
+Late Feb 2027 (usual)
+
+Q4 FY27 results; 10-K and control opinion
+
+margin, FY28 outlook, the auditors
+
+Mar 2027
+
+executive compensation round
+
+Huang receives no new equity
+
+Q1 2027 (not set)
+
+Anthropic’s first annual results
+
+the largest new buyer’s growth
+
+Sources: NVIDIA 8-K and 10-Q; Andra Markets 2026-149 (BIS rule) and 2026-178; Bloomberg (Nscale). Results dates are expected, not
+announced.
+
+reading: the business doubled and the price halved. the discount is for
+governance, not demand; own it below 15 times earnings, sized for the
+headlines still to come
+Methodology and Source Notes
+Method. This report is based on NVIDIA’s CFO commentaries and results releases for fiscal 2026 and 2027 (8-K exhibits 99.1 and
+99.2), its Form 10-Q for the quarter to 25 October 2026 filed on 9 December, and its Forms 8-K of 11 November, 22 November and 9
+December 2026, all via SEC EDGAR; the index weight is from the State Street SPY holdings file of 18 December 2026. Share prices
+are Yahoo Finance daily closes to Monday 21 December 2026. Secondary sources, not checked against primary documents: the 15
+December China shipment halt (Reuters via CNBC and others); the reasons given for the moves of 5 November, 20 November, 16 and
+17 December and Trump’s remarks on chip exports (press reports and China’s foreign ministry as reported); the Anthropic loan talks
+and Nvidia’s share of them (Bloomberg and Semafor via ValueAdd VC); Kress’s margin remarks of August and the 13-week
+arithmetic (Andra Markets 2026-125); hyperscaler capital spending (company filings as compiled in Andra Markets 2026-178);
+Broadcom’s, AMD’s and Alphabet’s figures and the peers’ multiples (Andra Markets 2026-224, 2026-225, 2026-227 and 2026-266).
+Market values use the latest share counts on 10-Q covers (24.0 billion for Nvidia). Price-to-earnings ratios on annualised quarters are
+Andra Markets arithmetic and use Nvidia’s non-GAAP measures, which include stock-based compensation from fiscal 2027.
+Disclosure: Andra Markets prepares its research with the assistance of Claude, developed by Anthropic, which is a customer of Nvidia
+and is discussed in this report. Data as of 22 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. NVIDIA Corporation (8-K and 10-Q via SEC EDGAR); State Street SPDR holdings; Yahoo Finance; Reuters;
+CNBC; Bloomberg; Semafor; ValueAdd VC; Andra Markets 2026-105, 2026-115, 2026-125, 2026-136, 2026-149, 2026-152, 2026155, 2026-178, 2026-211, 2026-224, 2026-225, 2026-227, 2026-266, 2026-277 and 2026-285.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NVIDIA IN 2026
+
+6 OF 6
+
+$121bn on
+13 weeks

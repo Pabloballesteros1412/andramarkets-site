@@ -1,0 +1,998 @@
+Andra Markets · Global Markets Research
+Equities · US Regional Banks
+
+Thematic Research
+Report No. 2026-326 · Thursday, 24 December 2026
+
+Sector Review · Margins, deposits, property loans, mergers and the price of book value after two Fed hikes
+
+US Regional Banks in 2026:
+Paid on the Margin, Marked on
+the Book
+The regional banks earned more in the third quarter than a year earlier, their margins
+widened and their bad loans fell. Their shares are down for the year anyway, by more than
+the big banks since the Fed began to hike, because higher long yields cut the book value
+that investors pay for. This report reads margins, deposit costs, property loans, credit, the
+mergers, the capital rule for mid-size banks and what the prices now assume.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The KBW Nasdaq Regional Bank Index closed at 117.85 on Wednesday, 5.0%
+since the
+first hike
+−17.3%
+
+lower this year, while the S&P 500 rose 7.8%. It led the market by 13.5 points in February and was
+22.0% higher on 16 July; since the Fed’s first hike in September it has lost 17.3%, against 16.0% for
+the big-bank index. The income statements did not cause it. Net interest margins widened at seven of
+ten large regionals, charge-offs fell at most, and delinquent commercial property loans at all banks
+dropped to 1.48%. What fell was tangible book value: the ten-year yield rose to 5.29% at the end of
+September and marked down the banks’ bonds, cutting book per share by up to 9% in one quarter.
+Investors are paying for the margin and marking down the book. We prefer the cheapest banks with
+mid-teens returns, Truist and Zions, which a lower ten-year would rerate most.
+KBW Regional Bank
+Index, 2026
+
+−5.0%
+117.85; −22.1% from the
+16 Jul high; S&P +7.8%
+
+Since the Fed’s first hike
+
+CRE loans past due, all
+
+−17.3%
+
+banks
+
+CET1 requirement, $100700bn banks
+
+1.48%
+
+−5.2%
+
+Q3; peak 1.58% in Q4
+2025 (Fed via FRED)
+
+final rule, 10 Dec; AOCI
+counted from 2028
+
+15 Sep to 23 Dec; KBW
+Bank −16.0%; S&P −2.7%
+
+Exhibit 1. KBW Regional Bank Index, KBW Bank Index and S&P 500 in 2026 (31 December 2025 = 100); regional
+banks minus S&P 500 in points below
+KBW REGIONAL BANKS (R1) 95
+
+KBW BANK INDEX (R1) 94
+
+S&P 500 (R1) 108
+120
+110
+
+108
+
+100
+95
+94
+
+90
+
+Regional banks minus S&P 500 (pts)
+
+10
+
+5 Feb: ahead
+by 13.5 pts
+
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^KRX, ^BKX, ^GSPC), 31 December 2025 to 23 December 2026, price only. The KBW Bank Index
+holds the largest US banks. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REGIONAL BANKS IN 2026
+
+1 OF 6
+
+KRX −5.0%;
+S&P +7.8%
+
+KEY book
+−9% in Q3
+
+16 Jul: KRX
++22.0%
+
+1.0 The Shares
+12 falls in a
+row to 15 Dec:
+−15.2%
+
+A summer high, a December rout
+
+The regional banks had a better first half than the market. Their index was 13.5 points ahead of the
+S&P 500 on 5 February, gave the lead back when the Iran war began in March, and rose to a high of
+151.28 on 16 July, 22.0% above the end of 2025. It was still 14.9% higher on 15 September, the day
+before the Fed’s first hike. Since then it has lost 17.3%, a little more than the big banks’ 16.0% (Andra
+Markets 2026-186), against 2.7% for the S&P 500. The worst of it came after the failure of United
+Fidelity Bank on 27 November (Andra Markets 2026-171): the index fell for twelve sessions in a row
+to 115.17 on 15 December, 15.2% in all, its lowest close of the year. It has recovered only 2.3% since,
+while the S&P 500 has risen 7.0%. The market’s December rally has not reached the banks that lend to
+Main Street. The dispersion inside the group is wide: Valley National and East West are up for the year,
+and Western Alliance, Flagstar and Huntington are down by more than a fifth.
+
+since 11 Dec:
+KRX −1.7%,
+S&P +4.4%
+
+Exhibit 2. Change in share price in 2026 to 23 December, regional banks and benchmarks (%)
+S&P 500
+Valley National
+East West
+Fifth Third
+U.S. Bancorp
+PNC
+Zions
+KBW Regional (KRX)
+Citizens
+M&T
+KRE fund
+KBW Bank (BKX)
+Regions
+KeyCorp
+Truist
+Huntington
+Flagstar
+Western Alliance
+
++7.8%
++4.5%
++1.3%
++0.1%
+−0.7%
+−3.5%
+−4.4%
+−5.0%
+−5.3%
+−5.4%
+−5.9%
+−6.0%
+−10.2%
+−12.5%
+−13.8%
+−22.8%
+−24.7%
+−25.3%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+the property
+and deal
+lenders fell
+most
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. KRX is the KBW Nasdaq Regional Banking
+Index; KRE the SPDR S&P Regional Banking ETF. Andra Markets arithmetic.
+
+2.0 The Margin
+FDIC NIM
+3.39%, +7 bp
+
+Wider, but the deposits have turned
+
+The margin is the part of the business that went right. Of ten large regionals, seven reported a wider net
+interest margin in the third quarter than a year earlier: KeyCorp by 20 basis points to 2.95%, Citizens
+by 19 to 3.19%, PNC by 15 to 2.94%, Regions by 9 to 3.68%. Fifth Third and Huntington rose more,
+but they absorbed Comerica and Cadence. Truist was flat, and M&T and Zions narrowed slightly.
+Across all insured banks the FDIC put the margin at 3.39% in the third quarter, up 7 basis points, with
+asset yields rising 13 and funding costs 6; community banks reached 3.94%. The trouble is what comes
+next. Banks reprice deposits with the Fed and loans with the curve, and the curve has flattened: the gap
+between two- and ten-year Treasury yields was 71 basis points at the end of 2025 and 17 on
+Wednesday. Each hike now adds less to the margin than the one before, which is the point Andra
+Markets 2026-186 made for the big banks.
+
+2s10s: 71 bp
+→ 17 bp
+
+Exhibit 3. Total cost of deposits at five regional banks, third quarter of 2025 to third quarter of 2026 (%)
+U.S. Bancorp
+
+KeyCorp
+
+Citizens
+
+Zions
+
+M&T
+
+all five
+turned up
+in Q3
+
+2.00%
+1.90%
+
+1.88%
+
+1.80%
+1.70%
+
+1.66%
+
+1.60%
+
+1.59%
+1.52%
+
+1.50%
+1.40%
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: third-quarter 2026 earnings releases and presentations (Form 8-K, Exhibit 99) of U.S. Bancorp, KeyCorp, Citizens, M&T and
+Zions via SEC EDGAR. Total deposit cost, including non-interest-bearing deposits; quarterly averages.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REGIONAL BANKS IN 2026
+
+2 OF 6
+
+M&T: +10 bp,
+2 bp from
+the hike
+
+The deposits have already turned. All five banks that publish a comparable series paid more for their
+deposits in the third quarter than in the second, the first rise in two years: Zions by 11 basis points,
+M&T by 10, U.S. Bancorp by 7. M&T said only 2 basis points of its rise came from the September
+hike, which was two weeks old at the quarter’s end; time deposits and growth did the rest. The
+December hike to 4.00-4.25% and a market that prices another in January (Andra Markets 2026-305)
+will show up in full in the first half of 2027. The regionals’ cheapest funding is behind them, and what
+keeps the margin rising is fixed-rate loans and bonds rolling into higher yields, which needs a steeper
+curve.
+Exhibit A. Ten regional banks in the third quarter of 2026
+
+Bank
+
+NIM
+
+y/y
+
+Net charge-offs
+
+CET1
+
+TBV / share
+
+TBV, q/q
+
+ROTCE
+
+PNC
+
+2.94%
+
++15 bp
+
+0.28%
+
+9.8%
+
+$107.64
+
+−3.1%
+
+18.3%
+
+U.S. Bancorp
+
+2.84%
+
++9 bp
+
+0.51%
+
+10.8%
+
+$29.34
+
+−2.3%
+
+18.5%
+
+Truist
+
+3.00%
+
+−1 bp
+
+0.77%
+
+10.7%
+
+$31.90
+
+−4.5%
+
+14.6% adj.
+
+Fifth Third
+
+3.34%
+
++21 bp
+
+0.31%
+
+10.0%
+
+$22.01
+
+−5.2%
+
+16.6%
+
+Huntington
+
+3.25%
+
++12 bp
+
+0.31%
+
+10.1%
+
+$9.47
+
+−1.9%
+
+14.6%
+
+KeyCorp
+
+2.95%
+
++20 bp
+
+0.32%
+
+11.1%
+
+$12.35
+
+−9.3%
+
+15.1%
+
+Regions
+
+3.68%
+
++9 bp
+
+0.29%
+
+10.8%
+
+$12.65
+
+−8.2%
+
+21.3%
+
+Citizens
+
+3.19%
+
++19 bp
+
+0.37%
+
+10.5%
+
+$35.78
+
+−6.6%
+
+15.1%
+
+M&T
+
+3.65%
+
+−4 bp
+
+0.35%
+
+10.2%
+
+$115.88
+
+−1.3%
+
+17.3% op.
+
+Zions
+
+3.23%
+
+−5 bp
+
+0.02%
+
+11.8%
+
+$43.50
+
++13% y/y
+
+16.2%
+
+Sources: third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1), 15-22 October 2026, via SEC EDGAR. Fifth Third and
+Huntington include Comerica and Cadence from February. Truist’s charge-offs include its RAC loan sale; PNC’s ratio is Andra Markets
+arithmetic on $257m of charge-offs. M&T’s ROTCE is on net operating income.
+
+3.0 The Book
+unrealised
+losses $486bn
+(FDIC, Q3)
+
+The rate rise hurt the banks through their bond portfolios, not their income. The ten-year Treasury yield
+rose from 4.44% at the end of June to 5.29% at the end of September, and the losses on the banks’
+securities deepened: the FDIC counted $486 billion of unrealised losses across the industry, up from
+$327 billion. Those losses run through accumulated other comprehensive income and straight into
+tangible book value. PNC’s AOCI went to minus $6.5 billion from minus $4.1 billion, Fifth Third’s to
+minus $4.9 billion, and tangible book per share fell in one quarter by 9.3% at KeyCorp, 8.2% at
+Regions and 6.6% at Citizens, while earnings rose at all three. Truist took a $1.4 billion loss selling
+bonds to reinvest at higher yields. There is some relief in the fourth quarter: the ten-year closed at
+5.02% on Tuesday, 27 basis points below the September level, so books should recover part of the loss
+in January’s results. A bank priced on book value is priced on the bond market.
+
+4.0 Property and Credit
+small banks:
+CRE $2.11trn,
++3.8% in 2026
+
+Where the rate rise really landed
+
+Office mends, apartments do not
+
+Commercial property is improving at the banks while it worsens in parts of the bond market. The share
+of bank commercial real-estate loans past due fell for a third quarter to 1.48% in the third quarter, from
+a peak of 1.58% at the end of 2025, and the charge-off rate was 0.12%, the lowest since early 2023.
+Office loans are being worked down: Citizens holds a 7.6% reserve on general office, which with past
+charge-offs implies a loss of about 19% on the original book, and M&T’s office loans are $3.07 billion,
+from $3.49 billion a year earlier. The new problem is apartments, as Andra Markets 2026-171 found:
+United Fidelity failed with nearly 90% of its loans on apartment buildings, and Flagstar’s provision
+rose on its New York rent-regulated book. Smaller banks still hold $2.11 trillion of CRE loans, against
+$937 billion at the 25 largest. Other credit is benign: the FDIC’s charge-off rate eased to 0.55% and
+problem banks fell by eight to 39. Losses are rare, but where they come they are large: United Fidelity
+cost the deposit fund $1.83 billion, 31% of its assets.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+10-year: 5.29%
+30 Sep; 5.02%
+now
+
+US REGIONAL BANKS IN 2026
+
+3 OF 6
+
+UFB: 90% of
+loans on
+apartments
+
+Exhibit 4. Commercial real-estate loans at all US commercial banks: delinquency rate and net charge-off rate,
+quarterly since 2019 (%)
+Delinquency rate
+
+past due:
+three falls
+in a row
+
+Net charge-off rate
+
+1.50%
+
+1.48%
+
+1.25%
+1.00%
+0.75%
+0.50%
+0.25%
+
+0.12%
+
+0.00%
+Q1 19
+
+Q1 20
+
+Q1 21
+
+Q1 22
+
+Q1 23
+
+Q1 24
+
+Q1 25
+
+Q1 26
+
+Source: Board of Governors of the Federal Reserve System via FRED (DRCRELEXFACBS, CORCREXFACBS), seasonally adjusted, first
+quarter of 2019 to third quarter of 2026. CRE excluding farmland; charge-offs annualised.
+
+Exhibit B. Where the property risk sits, third quarter of 2026
+
+Measure
+
+Level Note
+
+Non-owner-occupied CRE past due, banks >$250bn
+
+2.78% FDIC; $10-100bn banks 0.95%
+
+Non-owner-occupied CRE past due, banks $1-10bn
+
+1.12% below $1bn: 1.38%
+
+Citizens, general office reserve
+
+7.6% ≈19% loss on the March 2023 book
+
+Regions, office loans
+
+$773m 0.8% of loans; 17.3% non-performing
+
+Flagstar, CRE concentration ratio
+
+346% 350% in June; MF/CRE −$1.1bn
+
+CMBS office delinquency (Trepp)
+
+11.87% November; apartments 8.25%
+
+Sources: FDIC Quarterly Banking Profile, third quarter 2026 (24 November), Chart 10; Citizens, Regions and Flagstar third-quarter
+2026 releases and presentations via SEC EDGAR; Trepp via Andra Markets 2026-171. Past due includes loans 30 days or more overdue
+and nonaccrual loans.
+
+5.0 The Mergers
+sign to close:
+< 4 months,
+from ≈ 10
+
+Fast approvals, fewer large deals
+
+2026 was the year bank mergers became quick to approve and slow to announce. The four large deals
+signed in 2025 all closed early in the year: Pinnacle and Synovus on 2 January, PNC’s purchase of
+FirstBank on 5 January, and Fifth Third’s of Comerica and Huntington’s of Cadence on 1 February.
+Wachtell Lipton put the median time from signing to closing for the five largest at
+just under four months, against about ten for large deals in 2021-2024. New announcements then
+slowed. Santander’s $12.3 billion purchase of Webster, agreed in February and closed on 19 August,
+was the year’s largest; American Banker says the Iran war and rate uncertainty held others back, and
+Wachtell notes that activity moved to community banks. The one large regional deal since is a reverse
+merger: EverBank will fold into WaFd for $3.9 billion, which WaFd’s shareholders approved on 16
+December. Regulators are no longer the obstacle; prices are, because an acquirer whose own shares
+have fallen 17% pays in a weaker currency.
+Exhibit C. The regional bank mergers of 2026
+
+Deal
+
+Value Signed
+
+Status
+
+Santander / Webster
+
+$12.3bn Feb 2026
+
+closed 19 Aug
+
+Fifth Third / Comerica
+
+$10.9bn Oct 2025
+
+closed 1 Feb
+
+Pinnacle / Synovus
+
+$8.6bn Jul 2025
+
+closed 2 Jan
+
+Huntington / Cadence
+
+$7.4bn Oct 2025
+
+closed 1 Feb
+
+PNC / FirstBank
+
+$4.1bn Sep 2025
+
+closed 5 Jan
+
+EverBank / WaFd (reverse merger)
+
+$3.9bn 7 Sep 2026
+
+WaFd vote 16 Dec; regulators
+
+Sources: Wachtell, Lipton, Rosen & Katz on the Harvard Law School Forum on Corporate Governance (20 October 2026) for values and
+timing; completion filings via SEC EDGAR (Pinnacle 8-K12B of 2 January, Fifth Third and Huntington 8-Ks of 2 February, PNC thirdquarter supplement); Santander Holdings USA (20 August); WaFd 8-Ks of 8 September and 16 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REGIONAL BANKS IN 2026
+
+4 OF 6
+
+Webster: the
+year’s largest,
+$12.3bn
+
+6.0 The Capital Rule
+HBAN CET1
+10.1%; 8.9%
+with AOCI
+
+Lighter weights, heavier bonds
+
+The rule finished on 10 December cuts capital for mid-size banks more than for the giants, and then
+takes part of it back through the bond book. For banks with $100 billion to $700 billion of assets,
+Categories III and IV, lower risk weights on ordinary lending reduce the common equity requirement
+by 6.7%, the stress-test reforms by 1.7%, and counting unrealised gains and losses on securities in
+capital adds back 3.2%, for a net cut of 5.2%, the Fed’s staff estimates; banks below $100 billion get
+7.9% with no AOCI change. The AOCI estimate is a long-run average. At today’s yields it bites harder:
+Huntington’s CET1 ratio of 10.1% would be 8.9% with AOCI counted, and PNC’s 9.8% carries a $6.5
+billion unrealised loss. Banks can phase it in over five years from 2028, and each fall in long yields
+shrinks it. For the regionals the capital rule is a bet on the ten-year.
+Exhibit 5. Change in aggregate CET1 capital requirements under the final rules, banks of $100-700 billion
+(Categories III and IV) and smaller banks (%)
+5.0%
+
+from 1 Jan
+2028; 5-year
+phase-in
+AOCI gives
+back 3.2 pts
+
++3.2%
+
+2.5%
+0.0%
+−1.7%
+
+−2.5%
+−5.0%
+
+−5.2%
+−6.7%
+
+−7.5%
+
+−7.9%
+
+Standardized approach
+
+AOCI in capital
+
+Stress test reforms
+
+Total, Cat. III-IV
+
+Banks < $100bn
+
+Source: Federal Reserve Board, memo on the risk-based capital and GSIB surcharge draft final rules, 10 December 2026, Table 1. AOCI
+impact is a long-run average based on 1996-2025 data. Effective 1 January 2028.
+
+7.0 Valuation
+FITB 2.13x;
+TFC 1.33x
+
+From book value to twice book
+
+The market prices the regionals on the return they earn on book, and the spread is wide. Fifth Third
+trades at 2.13 times tangible book after closing Comerica, Regions at 1.92 times for a 21% return, PNC
+at 1.87 and U.S. Bancorp at 1.81 for about 18%. At the other end, Truist trades at 1.33 times for an
+adjusted 14.6% and Zions at 1.29 times for 16.2%, with the highest capital ratio in the group, 11.8%.
+Western Alliance is at book and Flagstar at 0.56 times while it earns almost nothing. Wachtell puts
+recent deal prices for good regional franchises at 1.75 to above 2 times tangible book, so the cheapest
+names sit well below what a buyer would pay. The discount is widest where the bond book is heaviest,
+and that is the part that a lower ten-year would repair.
+Exhibit D. Valuation at the close of 23 December 2026
+
+Bank
+
+Price
+
+2026
+
+Since 15 Sep
+
+P / TBV
+
+ROTCE, Q3
+
+Dividend yield
+
+PNC
+
+$201.47
+
+−3.5%
+
+−16.3%
+
+1.87x
+
+18.3%
+
+3.7%
+
+U.S. Bancorp
+
+$52.99
+
+−0.7%
+
+−14.8%
+
+1.81x
+
+18.5%
+
+4.0%
+
+Truist
+
+$42.44
+
+−13.8%
+
+−15.9%
+
+1.33x
+
+14.6%
+
+4.9%
+
+Fifth Third
+
+$46.88
+
++0.1%
+
+−14.2%
+
+2.13x
+
+16.6%
+
+3.5%
+
+Regions
+
+$24.34
+
+−10.2%
+
+−18.0%
+
+1.92x
+
+21.3%
+
+4.6%
+
+Citizens
+
+$55.31
+
+−5.3%
+
+−21.3%
+
+1.55x
+
+15.1%
+
+3.4%
+
+Zions
+
+$55.98
+
+−4.4%
+
+−17.7%
+
+1.29x
+
+16.2%
+
+3.3%
+
+Flagstar
+
+$9.48
+
+−24.7%
+
+−26.2%
+
+0.56x
+
+≈ 0%
+
+0.4%
+
+Sources: Yahoo Finance closes and dividends paid in the past twelve months; tangible book value at 30 September and ROTCE as in
+Exhibit A (Truist adjusted; Flagstar before warrant exercise). Citizens raised its quarterly dividend 13% to $0.52 in October. Andra
+Markets arithmetic.
+
+7.5 What to Watch
+KRX vs
+115.17
+
+January marks the book again
+
+The fourth-quarter results in the second half of January will show three things at once: how far deposit
+costs rose after two hikes, how much tangible book came back as the ten-year eased from 5.29%, and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REGIONAL BANKS IN 2026
+
+5 OF 6
+
+deals priced
+at 1.5-2x+
+book
+
+whether apartment loans produced more losses after United Fidelity. The Fed meets on 26-27 January
+with a third hike largely priced. A close below the index’s 15 December low of 115.17 would make it a
+new low for the year.
+Exhibit E. The calendar for the regional banks
+
+Date
+
+Event
+
+Why it matters
+
+Fridays
+
+Fed H.8 bank balance sheets
+
+small-bank deposits and CRE after the hike
+
+early Jan
+
+Trepp December CMBS delinquency
+
+office and apartment loans outside the banks
+
+mid to late Jan
+
+Regional bank Q4 results
+
+deposit costs, book value, 2027 margin guidance
+
+26-27 Jan
+
+FOMC
+
+a third hike, and the curve’s reply
+
+late Feb
+
+FDIC Quarterly Banking Profile, Q4
+
+industry margin, unrealised losses, problem banks
+
+2027
+
+EverBank / WaFd approval
+
+the test of a faster merger process
+
+Sources: Federal Reserve (H.8 schedule; FOMC calendar); Trepp; FDIC; WaFd 8-K of 16 December. Results dates follow each bank’s
+usual schedule and are not all announced.
+
+8.0 Our Reading
+prefer TFC,
+ZION, USB
+
+what would
+change it
+
+Own the margin, not the bond book
+
+The regional banks had a good year in their accounts and a bad one in the market, and the reason is the
+bond market rather than credit. Margins are wider, charge-offs lower, property delinquencies falling at
+the banks, and a lighter capital rule is final. Against that, deposit costs have turned up, the curve is flat,
+apartments are producing failures, and every rise in long yields takes book value away. We prefer the
+banks priced at the lowest multiples of book with returns in the mid-teens, Truist and Zions, and U.S.
+Bancorp among the larger ones for its fee income, to the dearest, Fifth Third and Regions, which are
+priced for returns they already earn. Flagstar is an option on New York rent rules, not a bank to own for
+its earnings.
+Two things would change this reading. A ten-year yield back below 4.75% would restore tangible book
+across the group and help the cheapest banks most, since their discounts reflect their bond losses. A
+second failure tied to apartment loans, or fourth-quarter provisions that jump on rent-regulated and
+multifamily books, would hit the smaller lenders and the banks with the highest property
+concentrations first. The margin is paid; the book is still at the mercy of rates.
+
+reading: better margins, smaller books. the regionals are cheap where
+their bond losses are largest; prefer truist and zions, and let the tenyear decide the rest
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases, supplements and presentations of PNC, U.S. Bancorp,
+Truist, Fifth Third, Huntington, KeyCorp, Regions, Citizens, M&T, Zions, Western Alliance and Flagstar (Form 8-K, Exhibit 99, 1523 October 2026, via SEC EDGAR), read for the figures cited; merger filings of Pinnacle, Fifth Third, Huntington and WaFd; the
+Federal Reserve Board memo on the final capital rules (10 December 2026); the FDIC Quarterly Banking Profile for the third quarter
+(statement of 24 November); Federal Reserve data via FRED (CRE delinquency and charge-offs, H.8 loans and deposits, Treasury
+yields); and Yahoo Finance closes to 23 December, price only. Price to tangible book uses 30 September book values, which fell in the
+quarter and may recover in the fourth. Secondary, not checked against the original: deal values and timing (Wachtell Lipton on the
+Harvard forum), Santander’s Webster completion (company release as reported), American Banker on the 2026 slowdown, and the
+Trepp delinquency figures and United Fidelity details carried from Andra Markets 2026-171. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. PNC, U.S. Bancorp, Truist, Fifth Third, Huntington, KeyCorp, Regions, Citizens, M&T, Zions, Western Alliance,
+Flagstar, Pinnacle, WaFd (SEC EDGAR); Federal Reserve Board; FDIC; FRED; Santander; Wachtell, Lipton, Rosen & Katz;
+American Banker; Trepp; Yahoo Finance; Andra Markets 2026-171, 2026-186, 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US REGIONAL BANKS IN 2026
+
+6 OF 6
+
+risk: a 10-year
+above 5.3%

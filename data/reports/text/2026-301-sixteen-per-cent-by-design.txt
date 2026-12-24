@@ -1,0 +1,792 @@
+Andra Markets · Global Markets Research
+FX · Turkey
+
+Thematic Research
+Report No. 2026-301 · Tuesday, 22 December 2026
+
+Analysis · Turkey after the central bank’s December hold
+
+Sixteen Per Cent by Design: The
+Lira’s Managed Slide, a 36%
+Policy Rate and Turkey’s
+Markets in 2026
+The lira has lost 16% against the dollar this year, a little each day, and is stronger than it
+has been since 2020 once inflation is counted. The central bank held at 36% on 10
+December but funds banks at 39%, after a war, a fund collapse and a $56 billion fall in its
+net reserves. This report reads the policy, the carry trade, the bonds, Borsa Istanbul and
+the politics, and sets out our view into 2027.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The lira closed at 51.32 per dollar on Monday 21 December, 16.3% weaker this
+
+real lira:
++8.6%
+
+year, after 17.8% in 2025. The slide is managed: the currency has weakened on 206 of 252 trading
+days, never by more than 0.53% in a session. Prices rose faster still, so in real terms the lira has
+appreciated 8.6% this year on the BIS index. The central bank cut its policy rate twice, to 36%, but
+twice suspended its one-week funding auctions to defend the currency, first in March when war with
+Iran broke out and again since 27 November after a fund collapse; banks now borrow at 39%. Inflation
+is 30.08%, above the bank’s own forecast. A long-lira position funded in dollars has still earned 17.4%
+this year; Borsa Istanbul has lost 17.5% in dollars. Our reading: carry still pays, but the cushion is now
+reserves, not rates; we hold the lira for carry, sized for a step devaluation, and stay underweight
+Turkish banks.
+USD/TRY, 21 Dec close
+
+Policy rate / funding rate
+
+Inflation, November
+
+Lira carry, 2026
+
+51.32
+
+36% / 39%
+
+30.08%
+
++17.4%
+
++19.5% in 2026; lira
+−16.3%
+
+auctions suspended since
+27 Nov
+
+29.73% in Sep; CBRT
+target 24%
+
+spot −16.3% plus funding
+rate
+
+42.95 → 51.32
+
+carry
++17.4%
+
+Exhibit 1. USD/TRY since January 2025, and its daily change (lira per dollar; % below)
+
+a staircase,
+not a cliff
+
+USD/TRY (R1) 51.3
+51.3
+
+50.0
+
+1.1-1.9% a month in 2026
+
+45.0
+40.0
+
+17 Sep: funds frozen
+
+35.0
+
+Daily change in USD/TRY (%)
+
+19 Mar 2025:
+İmamoğlu
+detained
+
+2.0
+0.0
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-21DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (TRY=X), 2 January 2025 to 21 December 2026, with bars stamped to the London trading day. Lower
+panel: Andra Markets arithmetic; a positive bar is a weaker lira.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SIXTEEN PER CENT BY DESIGN
+
+1 OF 6
+
+1.0 A Managed Slide
+206 of 252
+days weaker
+
+Weaker every month, never in a rush
+
+The lira is not floating so much as being walked down. It ended 2025 at 42.95 per dollar and has lost
+between 1.1% and 1.9% in every month of 2026, closing at 51.32 on Monday. The typical daily move
+this year is a tenth of one per cent, and the largest single-day fall was 0.53%; the last true break was 20
+March 2025, when the detention of Istanbul’s mayor, Ekrem İmamoğlu, cost the currency 3.5% in a
+day. The central bank does not publish a target, but the pattern is a crawl: a depreciation a little slower
+than inflation, enforced by selling dollars on bad days. Against the euro the lira is down only 7.8%,
+because the dollar itself has risen 8.0% this year on the DXY (Andra Markets 2026-194). Since 15
+September, the eve of the Fed’s first hike, it has lost 5.3%; the Mexican peso lost 13.6% to 11
+December.
+
+1.5 The Real Exchange Rate
+BIS index:
+110.4, Nov
+
+daily swing:
+0.10%
+
+Cheaper in lira, dearer in goods
+
+The nominal slide hides the opposite move in real terms. With consumer prices rising about 30% a year
+and the dollar price of the lira falling about 16%, Turkish goods get dearer abroad. The BIS broad real
+effective exchange rate, which adjusts for inflation against all trading partners, was 110.4 in November
+(2020 = 100), up from 101.7 in December and 70.7 at the low of December 2021, after the unorthodox
+rate cuts of that year. That is the strongest real lira since February 2020. It is deliberate: a real
+appreciation is how the central bank holds import prices down, and the current-account deficit of $39.1
+billion in the twelve months to September, with oil near $100, shows the cost.
+
+highest since
+Feb 2020
+
+Exhibit 2. The lira in real and nominal terms since January 2021 (January 2021 = 100; monthly)
+Real effective (BIS)
+
+Nominal, against the dollar
+
+120
+
+114
+
+real: 113.6
+nominal: 14.7
+
+100
+80
+60
+
+Dec 2021: the real low
+
+40
+20
+0
+2021
+
+15
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: BIS broad real effective exchange rate for Turkey via FRED (RBTRBIS), CPI-based, monthly to November 2026; nominal: the
+dollar value of one lira, monthly averages of Yahoo Finance daily closes. Both rebased by Andra Markets. A rise is a stronger lira.
+
+2.0 The Central Bank’s Year
+37% → 36%,
+22 Oct
+
+Two cuts on paper, two tightenings in practice
+
+The Central Bank of the Republic of Türkiye began the year cutting. It lowered the one-week repo rate
+to 37% on 22 January, the fifth cut since its emergency hike of April 2025. Then war with Iran closed
+the Strait of Hormuz, and on 1 March the bank stopped its one-week auctions, so banks borrowed at
+the 40% overnight rate: a hike of three points without a vote. It held 37% for five meetings and
+restarted the auctions only on 24 August, cut again to 36% on 22 October, and on 27 November
+suspended the auctions a second time, after the fund collapse drained reserves. On 10 December it held
+at 36%, with the corridor at 34.5-39%, as all 17 economists polled by Reuters expected (Andra
+Markets 2026-173). The statement said ‘the weakening in domestic demand has become more
+pronounced’ and that policy will be tightened if the inflation outlook deteriorates ‘significantly and
+persistently’; the next decision is on 21 January.
+
+2.5 Inflation
+forecast
+29.5%; target
+still 24%
+
+Stuck at 30%
+
+Disinflation stalled this year. Annual inflation was 30.89% in December 2025, rose to 32.61% in May
+as fuel prices jumped, fell to 29.73% in September and has edged up to 30.08% in November, TurkStat
+reported on 3 December, with a 1.11% monthly rise. Core inflation (the C index) is 27.9%, services
+about 36% and rents 38.6%. The bank’s November Inflation Report raised its year-end forecast to
+29.5% but kept the 24% interim target it will now miss, and lifted the 2027 target to 21% from 15%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+funding at
+40%, then 39%
+
+SIXTEEN PER CENT BY DESIGN
+
+2 OF 6
+
+households
+expect 43%
+
+Expectations have not followed the bank down: market participants see 23.6% at the end of 2027,
+firms expect 31.7% over twelve months and households 43.2%.
+Exhibit 3. The CBRT policy rate and annual consumer-price inflation since January 2024 (%)
+Policy rate
+
+Annual CPI inflation
+
+80%
+
+75.45% in May 2024
+
+70%
+
+real rate:
+5.9%
+
+60%
+50%
+40%
+
+36%
+
+real rate: −25.5 in May 2024, +5.9 now
+
+30%
+20%
+
+30%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: CBRT one-week repo rate table (effective dates); TurkStat consumer price index via the CBRT inflation data page, monthly to
+November 2026. The real rates in the note are Andra Markets arithmetic and ignore the 40% and 39% funding rates of March-August and
+since 27 November.
+
+Exhibit A. The CBRT in 2025 and 2026: the policy rate and what banks actually paid
+
+Date
+
+Decision
+
+Policy rate Funding in practice Context
+
+Mar-Apr 2025 auctions halted; hike +350bp
+
+46.00%
+
+46% İmamoğlu detained 19 March
+
+Jul-Dec 2025
+
+four cuts
+
+38.00%
+
+38% inflation from 35% to 31%
+
+22 Jan 2026
+
+cut 100bp
+
+37.00%
+
+37% fifth cut since April 2025
+
+1 Mar 2026
+
+one-week auctions suspended
+
+37.00%
+
+40% war with Iran; oil spikes
+
+24 Aug 2026
+
+auctions resume
+
+37.00%
+
+37% reserves back to $185bn
+
+22 Oct 2026
+
+cut 100bp
+
+36.00%
+
+36% after the fund collapse
+
+27 Nov 2026
+
+auctions suspended again
+
+36.00%
+
+39% $20bn sold from 13 Nov
+
+10 Dec 2026
+
+hold
+
+36.00%
+
+39% corridor 34.5-39%
+
+Sources: CBRT one-week repo rate table, press releases 2026-53 (10 December) and 2026-55 (MPC summary, 17 December); Daily
+Sabah and Hürriyet Daily News for the dates of the auction suspensions and resumption; Turkish Minute for JPMorgan’s estimate of
+reserve sales.
+
+3.0 Reserves and the Fund Collapse
+17 Sep: 130
+funds frozen
+
+The test of the year came from inside Turkey. On 17 September the Capital Markets Board froze
+trading in the funds of seven portfolio managers, among them Pusula and Tera, which could not meet
+redemptions, and ordered about 130 funds into liquidation. Savers pulled ₺363 billion from moneymarket funds between 28 August and 5 October. Most of it went into bank deposits, but some went into
+dollars, and the bank sold reserves to hold the lira: gross reserves fell from $159 billion on 13
+November to $136.7 billion on 27 November, the lowest since May 2024, and were $140.2 billion on 4
+December. Net reserves excluding swaps turned negative, at −$112 million, for the first time since
+May 2024, after a fall of about $56 billion since early September (Türkiye Today). JPMorgan estimates
+$20 billion was sold after 13 November alone. Five-year credit default swaps rose to 284 basis points
+on 9 December, from 217 in late August.
+
+3.5 The Carry Trade
++17.4%
+in 2026
+
+The cushion that matters
+
+Still the best-paid trade in emerging markets
+
+For foreign investors the crawl is the point. A position that borrows dollars at the federal funds rate and
+lends lira at the rate the central bank actually charged has returned 17.4% this year on our arithmetic,
+as the lira’s 16.3% fall was outweighed by 37-40% interest; at the policy rate alone it is 15.5%. Savers
+at home are paid more still: lira deposit rates averaged 43.3% in early December. Even since the Fed
+began to hike in September it has earned 3.5%, while the peso trade lost money (Andra Markets 2026249). Carry positions with Turkish banks reached a record $65.3 billion in August, Türkiye Today
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+net ex-swaps:
+−$0.1bn
+
+SIXTEEN PER CENT BY DESIGN
+
+3 OF 6
+
+banks’ carry
+book: record
+in August
+
+reported, and they are what makes reserves fragile: the trade pays only as long as the bank keeps the
+slide slow, and the money can leave in days: the central bank counted $3.5 billion of portfolio outflows
+in the period to 4 December.
+Exhibit 4. A long-lira position funded in dollars in 2026: spot only and with the interest differential (31 December
+2025 = 100)
+With carry
+
+Spot only
+
+120
+
+117
+
+the interest
+pays for the
+slide, and more
+
+110
+100
+90
+84
+
+80
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance (TRY=X); CBRT policy and overnight lending rates; FRED (DFF). Andra Markets arithmetic: daily accrual of
+the CBRT’s effective funding rate (38% to 22 January, 37%, 40% from 2 March to 23 August, 37%, 36% from 23 October, 39% from 27
+November; actual/365) less the effective fed funds rate (actual/360). It ignores forward points, taxes and costs.
+
+4.0 Bonds and Credit
+10-year:
+about 34.7%
+
+Higher yields, wider spreads
+
+Local bond yields have moved up with the funding rate. The ten-year lira yield was about 34.7%
+through mid-December on Investing.com quotes, against a 52-week low of 26.9%, and two-year yields
+have traded between 38% and 42%, at or above the 39% the bank now charges. The market is thin, and
+foreigners sold a net $0.4 billion of government bonds in the period to 4 December. In dollars, Turkey
+borrows as a double-B credit: Ba3 at Moody’s since July 2025, BB- at Fitch, which moved its outlook
+back to stable in April, and BB- at S&P. The upgrade J.P. Morgan Asset Management expected this
+year has not come (Andra Markets 2026-273); five-year CDS at 284 basis points are close to the 309
+reached at the height of the war on 1 April.
+
+CDS: 217 →
+284bp
+
+Exhibit B. Turkey’s dashboard, December 2026
+
+Indicator
+
+Latest
+
+CPI inflation, y/y (Nov)
+
+30.08%
+
+Core inflation, C index, y/y (Nov)
+
+27.9%
+
+Expected inflation, end-2027
+
+23.6%
+
+Gross reserves, $bn (4 Dec)
+
+140.2
+
+162.1 (22 Oct) CBRT summary
+
+Current account, 12 months, $bn (Sep)
+
+−39.1
+
+−41.2 (Aug) CBRT summary
+
+GDP growth, y/y (Q3)
+
+3.0%
+
+Unemployment rate (Oct)
+
+8.3%
+
+8.1% (Sep) CBRT summary
+
+Five-year CDS (9 Dec)
+
+284bp
+
+217bp (late Aug) CBRT; Anadolu Agency
+
+Ten-year lira yield (18 Dec)
+
+34.7%
+
+Ratings: Moody’s / Fitch / S&P
+
+Ba3 / BB- / BB-
+
+Earlier Source
+30.89% (Dec 2025) TurkStat, 3 Dec
+28.3% (Oct) CBRT summary, 17 Dec
+23.4% (Oct survey) CBRT survey
+
+TurkStat via CBRT
+
+26.9% (52-week low) Investing.com
+all stable agencies, via press
+
+Sources: TurkStat; CBRT press release 2026-55 (MPC summary, 17 December), which also gives the October comparisons; Anadolu
+Agency for the August CDS low; Investing.com for bond yields (over-the-counter quotes; a 37.7% print on 21 December is excluded as
+unrepresentative); Türkiye Today and FXEmpire for ratings. Gross reserves on 22 October are the 4 December figure plus the $21.9
+billion fall the CBRT reports.
+
+4.5 Borsa Istanbul
+15,133.5
+on 11 May
+
+Flat in lira, down a sixth in dollars
+
+Turkish shares had a good first half and a bad autumn. The BIST 100 rose 34% to a record 15,133.5 on
+11 May, a gain of 27% in dollars, and held near 14,000-14,500 through the summer. The fund collapse
+broke it: it fell 5.5% on 16 September and 26% from 11 September to its low of 10,655.7 on 25
+November, and closed at 11,098.0 on Monday, down 1.5% this year in lira and 17.5% in dollars; the
+iShares MSCI Turkey fund is down 18.7%. The banks index is down 13.6%. The winners are exporters
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SIXTEEN PER CENT BY DESIGN
+
+4 OF 6
+
+in dollars:
+−17.5%
+
+and dollar earners: Tüpraş, the refiner, is up 90%, defence group Aselsan 55%, discounter BİM 48%
+and Turkish Airlines 26%. The losers are the banks, carmaker Ford Otosan and smaller industrial
+names: Sasa, the polyester maker, has lost 53% and Kontrolmatik, an energy and technology group,
+85%. Foreigners sold a net $3.1 billion of shares in the period to 4 December.
+Exhibit 5. BIST 100 in lira and in dollars in 2026 (31 December 2025 = 100)
+BIST 100 in lira 98
+
+In dollars 82
+140
+
+record, 11 May
+
+the fund
+collapse,
+16 Sep
+
+130
+120
+110
+100
+98
+90
+82
+
+80
+70
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (XU100.IS, TRY=X), 31 December 2025 to 21 December 2026. The dollar series divides the index by
+USD/TRY. Andra Markets arithmetic.
+
+Exhibit 6. Selected Borsa Istanbul stocks and indices in 2026 (% price change in lira, to 21 December)
+Tüpraş
+Aselsan
+BİM
+Erdemir
+Turkish Airlines
+Koç Holding
+BIST 100
+Garanti BBVA
+Pegasus
+Turkcell
+Yapı Kredi
+BIST Banks
+Akbank
+İş Bankası
+Ford Otosan
+Sasa
+
++90.4%
++54.7%
++48.3%
+
+exporters up,
+banks down
+
++27.8%
++26.4%
++7.4%
+−1.5%
+−1.9%
+−10.6%
+−10.6%
+−12.8%
+−13.6%
+−15.7%
+−19.0%
+−31.8%
+−53.2%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes in lira, 31 December 2025 to 21 December 2026. Price returns, dividends excluded. Andra Markets
+arithmetic.
+
+5.0 Politics
+18 Nov:
+İmamoğlu
+convicted
+
+Politics has added risk without moving the currency much. Mr İmamoğlu, President Recep Tayyip
+Erdoğan’s strongest rival, has been in jail since March 2025. On 18 November a court gave him and
+eight others prison terms of more than two years and political bans over the 2023 vote for the
+leadership of the Republican People’s Party (CHP), and on 18 December the chief prosecutor of the
+appeals court asked it to uphold a separate conviction that would bar him from office. His main
+corruption trial, with 436 defendants, resumes in January (Turkish Minute). The CHP itself has split:
+an appeals court reinstated Kemal Kılıçdaroğlu as leader in May, and Özgür Özel and about 90
+lawmakers left in July to form the New Party. The next elections are due in 2028.
+The 2025 arrest cost Borsa Istanbul 16% in three sessions; this year the pressure came from oil and the
+funds, not the courts.
+
+5.5 Our Reading
+USD/TRY
+54-56 by
+end-Q2
+
+The opposition in court
+
+Carry with a seat belt
+
+Turkey in 2026 shows what an orthodox central bank can do and where it stops. It has kept the lira on a
+crawl through an oil shock and a domestic financial collapse, and paid investors handsomely for
+holding it. It has done so by spending reserves and keeping real rates high, not by bringing inflation
+down, which is still 30% in a year the bank meant to end at 24%. We expect funding to stay at 39% in
+January and the auctions to resume only once reserves rebuild, with the first cut to 34-35% in the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHP split:
+the New Party
+
+SIXTEEN PER CENT BY DESIGN
+
+5 OF 6
+
+banks:
+underweight
+
+spring. We hold the lira for carry, expect USD/TRY at 54-56 by the end of the second quarter, and size
+positions for a step move of 5-10% if net reserves fall further. We stay underweight the banks, whose
+margins suffer when funding costs jump, and prefer the exporters.
+Exhibit C. USD/TRY and Turkish assets into mid-2027: desk scenarios from Monday’s close of 51.32
+
+USD/TRY, endQ2
+
+Funding
+rate
+
+Scenario
+
+Odds
+
+Trigger
+
+The crawl continues; auctions
+resume
+
+60% 54-56
+
+34-36%
+
+reserves rebuild; inflation below
+28%
+
+Reserves keep falling; a step
+devaluation
+
+25% 58-62
+
+42%+
+
+net reserves deeper below zero
+
+Faster disinflation; early cuts
+
+15% 53-55
+
+32-34%
+
+oil below $80; services slow
+
+Source: Andra Markets FX Strategy Desk. Ranges and odds are the desk’s judgement, not market pricing. At a 39% funding rate the lira
+carry breaks even if USD/TRY ends June below about 60.
+
+Exhibit D. The calendar for Turkey
+
+Date
+
+Event
+
+What to watch
+
+By 31 Dec
+
+2027 minimum wage
+
+anything above 30% feeds services inflation
+
+Early Jan
+
+TurkStat, December inflation
+
+the CBRT expects headline to fall
+
+January
+
+İmamoğlu corruption trial resumes
+
+verdicts; protests
+
+21 Jan
+
+CBRT decision
+
+whether one-week auctions resume
+
+Thursdays
+
+CBRT weekly reserves
+
+net reserves excluding swaps
+
+February
+
+CBRT Inflation Report
+
+the 2027 forecast against the 21% target
+
+Sources: CBRT; TurkStat; Hürriyet Daily News; Turkish Minute; Andra Markets 2026-173 and 2026-194.
+
+reading: the lira is a managed crawl that still pays 17% a year; the risk
+is reserves, not rates. Hold it for carry, sized for a step move;
+underweight the banks
+Methodology and Source Notes
+Method. Exchange rates and Borsa Istanbul prices are Yahoo Finance daily closes to 21 December 2026, with currency bars restamped to the London trading day. The real exchange rate is the BIS broad index via FRED to November. The policy rate path is the
+CBRT’s own table; inflation is TurkStat, as listed by the CBRT; reserves, CDS, flows, expectations and credit data are from the
+CBRT’s MPC summary of 17 December. The 2025 rate path in Exhibit A is summarised from the CBRT table. The dates of the
+auction suspensions and resumption, the fund freeze (Capital Markets Board, as reported by law firms and the press), the reserve
+figures for 27 November and net reserves excluding swaps, JPMorgan’s estimate, the carry-trade volume, the ratings, the minimum
+wage, the CDS history and the political events are secondary sources as named. Bond yields are over-the-counter quotes from
+Investing.com. The carry index is Andra Markets arithmetic. Scenarios are the desk’s judgement. Data as of 22 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Central Bank of the Republic of Türkiye; TurkStat; BIS and FRED; Yahoo Finance; Investing.com; Capital
+Markets Board; Türkiye Today; Daily Sabah; Hürriyet Daily News; Turkish Minute; bne IntelliNews; BirGün; Anadolu Agency;
+Andra Markets 2026-173, 2026-194, 2026-249 and 2026-273.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SIXTEEN PER CENT BY DESIGN
+
+6 OF 6

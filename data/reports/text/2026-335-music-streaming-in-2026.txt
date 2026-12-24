@@ -1,0 +1,969 @@
+Andra Markets · Global Markets Research
+Equities · Music and Audio
+
+Thematic Research
+Report No. 2026-335 · Thursday, 24 December 2026
+
+Analysis · Music and audio streaming in 2026, closes of Wednesday 23 December
+
+Dearer Plans, Cheaper Songs:
+Music Streaming and AI in 2026
+Streaming had its best pricing year, and subscription revenue at the majors grew in the
+teens. At the same time half the tracks uploaded to one service each day are made by
+machines. This report reads Spotify, Universal Music, Warner Music, Sony Music and
+Tencent Music: subscribers, price rises, margins, superfan tiers, AI-generated music and
+the licensing deals that answer it, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Spotify ended September with 306 million paying subscribers, 9% more than a
+
+UMG −16.8%,
+WMG +10.6%
+
+year earlier, and lifted its gross margin to 33.0% as the US price rose to $12.99. The labels were paid
+for it: Warner Music’s subscription revenue grew 14.7% at constant currency in its September quarter,
+Universal’s 9.5% before its Downtown purchase, with more than a third of that from price, and Sony’s
+recorded streaming 16.1% in yen. Spotify is up 5.5% this year and Warner 10.6%; Universal is down
+16.8% after rejecting Pershing Square’s €30.40 proposal and Tencent Music 40.7%. AI music now
+makes up more than half of Deezer’s daily uploads but 1% to 3% of its streams. Price is doing the
+work that subscriber growth used to do. Warner, at about 12 times EBITDA, and Universal, 39% below
+Pershing’s value, own the price rises; Spotify, at about 34 times free cash flow, already prices them.
+Spotify subscribers, Q3
+
+Spotify gross margin, Q3
+
+WMG subscription
+
+Universal Music, 2026
+
+306m
+
+33.0%
+
+streaming
+
+−16.8%
+
++9%; Q4 guide 316m
+
++136 bp; operating income
+€672m
+
++14.7%
+Jul-Sep, constant currency
+
+306m subs,
++9%
+
+AI: >50% of
+uploads
+
+€18.49; Pershing proposed
+€30.40
+
+Exhibit 1. Spotify, Universal, Warner, Tencent Music, Sony and the S&P 500 in 2026 (31 December 2025 = 100),
+with Spotify’s gap to Universal in points
+SPOT 106
+
+UMG 83
+
+WMG 111
+
+TME 59
+
+SONY 106
+
+TME −24.7%
+on 17 Mar
+
+SPX 108
+111
+108
+106
+
+100
+83
+
+80
+
+59
+60
+
+gap now
++22.3 pts
+
+Spotify minus Universal (pts)
+20
+0
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency (Universal in Amsterdam, Sony in Tokyo
+from 30 December 2025, the others in New York), carried forward on local holidays. Lower panel: Spotify minus Universal, index points.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MUSIC STREAMING IN 2026
+
+1 OF 6
+
+1.0 The Market: Slower Users, Faster Prices
+2025: $31.7bn,
++6.4%
+
+Where the growth comes from
+
+Recorded music took $31.7 billion worldwide in 2025, 6.4% more than in 2024 and the eleventh year
+of growth, according to the IFPI figures Warner quotes in its annual report. Streaming was $22 billion,
+70% of the total, and grew 7.7%; paid subscriptions were $16.6 billion of it. The three majors share
+about 70% of the market: Universal 32%, Sony 23% and Warner 15%. What changed in 2026 is the
+source of growth. Subscriber numbers still rise, but more slowly, and the rest is price: Spotify’s
+American increase in February, Apple Music’s in July and the ‘Streaming 2.0’ contracts in which the
+labels raised the minimum they are paid per subscriber. Universal says pricing added
+a little over 3.5 points of its 9.5% organic subscription growth in the third quarter; Warner credits ‘per
+subscriber minimum increases’ for its fastest growth in years. The industry has learned to raise prices
+without losing subscribers.
+Exhibit 2. Global recorded music revenue by source in 2025 ($ billion)
+
+subscriptions
+≈ 52% of
+all revenue
+
+16.6
+
+Paid subscription streaming
+
+5.4
+
+Ad-supported streaming
+
+9.7
+
+Physical, performance rights, sync, downloads
+
+31.7
+
+Total recorded music
+0.0
+
+price ≈ 3.5 of
+9.5 points
+at UMG
+
+5.0
+
+10.0
+
+15.0
+
+20.0
+
+25.0
+
+30.0
+
+35.0
+
+Source: IFPI Global Music Report data for 2025 as quoted in Warner Music Group’s 10-K for fiscal 2026 (via SEC EDGAR): total $31.7
+billion; streaming $22 billion, of which paid subscriptions $16.6 billion. Ad-supported streaming and the other four categories are the
+remainders, Andra Markets arithmetic.
+
+Exhibit 3. Subscription streaming growth in the latest quarter, by company (%, year on year)
++19.2%
+
+Universal, subscription (cc)
++16.1%
+
+Sony Music, recorded streaming (yen)
+Spotify, Premium revenue (cc)
+
++15.1%
+
+Warner, subscription (cc)
+
++14.7%
+
+Universal, ex-Downtown (cc)
+
++9.5%
+
+Tencent Music, membership
+
++9.2%
+
+Spotify, subscribers
+
++8.9%
+
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
+Downtown
+adds ≈ 10 pts
+at UMG
+
++10.0% +12.5% +15.0% +17.5% +20.0%
+
+Sources: Warner Music fiscal fourth-quarter release (8-K, 19 November 2026), Spotify Q3 2026 update (6-K, 22 October), Sony Group
+segment sales (6-K, 5 November) and Tencent Music Q3 release (6-K, 17 November) via SEC EDGAR; Universal Music Q3 figures (29
+October) as reported by Music Business Worldwide and Reuters. Constant currency where stated; Sony in yen, which fell about 8%
+against the dollar; Tencent Music in renminbi.
+
+2.0 Spotify: Margin, Price and a Leaner Company
+ARPU €4.95,
++7.5% cc
+
+A profitable 306 million
+
+Spotify’s third quarter met or beat every line of its guide. Revenue rose 16% to €4.97 billion, 14% at
+constant currency, Premium revenue 17% and advertising 10%. Subscribers rose by 6 million to 306
+million and monthly users to 788 million. Average revenue per subscriber was €4.95, 7.5% higher at
+constant currency, mostly from price: in the US, Premium went to $12.99 from $11.99 in February,
+Duo to $18.99 and Family to $21.99. Gross margin rose 136 basis points to 33.0% and operating
+income to €672 million, while free cash flow was €3.2 billion over twelve months. The fourth-quarter
+guide is for 316 million subscribers, €5.2 billion of revenue and €820 million of operating income,
+before the €40 million to €45 million cost of cutting about 400 jobs, 5% of staff, announced on 9
+December, with up to 250 more roles under consultation for 2027. Spotify is now run for margin. The
+shares rose 14.7% on its February results and 11.1% on October’s, and are up 5.5% this year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MUSIC STREAMING IN 2026
+
+2 OF 6
+
+400 jobs,
+≈ 5%
+
+Exhibit 4. Spotify Premium subscribers by quarter, with the fourth-quarter guide (million)
+
++10m guided
+for Q4
+
+350
+300
+
+281
+
+290
+
+293
+
+300
+
+306
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+316
+
+250
+200
+150
+100
+50
+0
+
+Q3 25
+
+Q4 26 guide
+
+Source: Spotify quarterly updates (6-K exhibits 99.1) via SEC EDGAR, third quarter 2025 to third quarter 2026; fourth quarter 2026 is
+the guide of 22 October 2026.
+
+Exhibit A. Spotify by quarter: revenue, margin and cash (€ million unless stated)
+
+Quarter
+
+Revenue
+
+Gross margin
+
+Operating income
+
+Op. margin
+
+Free cash flow
+
+MAUs
+
+Q3 2025
+
+4,272
+
+31.6%
+
+582
+
+13.6%
+
+806
+
+713m
+
+Q4 2025
+
+4,531
+
+33.1%
+
+701
+
+15.5%
+
+834
+
+751m
+
+Q1 2026
+
+4,533
+
+33.0%
+
+715
+
+15.8%
+
+824
+
+761m
+
+Q2 2026
+
+4,777
+
+33.4%
+
+655
+
+13.7%
+
+797
+
+777m
+
+Q3 2026
+
+4,969
+
+33.0%
+
+672
+
+13.5%
+
+735
+
+788m
+
+≈ 5,200
+
+33.8%
+
+820
+
+≈ 15.8%
+
+Q4 2026 guide
+
+818m
+
+Source: Spotify Q3 2026 update (6-K of 22 October 2026) via SEC EDGAR. The Q4 operating income guide excludes the €40-45 million
+restructuring charge of the 6-K of 9 December 2026. Free cash flow is a non-IFRS measure. Andra Markets arithmetic for the Q4 margin.
+
+3.0 The Labels: Paid for the Price Rises
+WMG margin
+23.8%
+
+Universal, Warner, Sony
+
+Warner had the cleanest year. Revenue for the year to September rose 11% to $7.44 billion, adjusted
+OIBDA 23% to $1.77 billion and the margin to 23.8%, ahead of its own 150 to 200 basis-point target,
+as the cost cuts landed; its fourth-quarter subscription revenue grew 14.7% at constant currency and it
+names AI licensing as a new source of growth for 2027. Universal grew third-quarter revenue 11.7% at
+constant currency to €3.39 billion and adjusted EBITDA 9.0% to €729 million; Downtown,
+consolidated from 20 February, added €195 million of revenue at a 6.7% margin, which pulled the
+group margin to 21.5%, or 22.4% without it. Its year was dominated by Pershing Square, which
+proposed on 7 April to merge Universal into a New York-listed company at a value of €30.40 a share,
+mostly in stock, 78% above the previous close. The board rejected it on 29 May and said it would sell
+half its Spotify stake to fund a larger buyback. The shares have since fallen 5%. Sony’s music segment
+grew sales 10% to ¥598.4 billion and Sony raised the segment’s profit forecast to ¥445 billion.
+Exhibit B. The three majors in their latest reported quarter
+
+Item
+
+Universal (Jul-Sep)
+
+Warner (Jul-Sep)
+
+Sony Music (Jul-Sep)
+
+Revenue
+
+€3,394m
+
+$2,001m
+
+¥598.4bn
+
+Change
+
++11.7% cc
+
++7.5% cc
+
++10% (FX +¥34.3bn)
+
+Subscription / streaming
+
+€1,422m, +19.2% cc
+
++14.7% cc
+
+¥242.2bn, +16.1%
+
+Profit measure
+
+adj. EBITDA €729m
+
+adj. OIBDA $477m
+
+operating income ¥122.8bn
+
+21.5% (22.4% ex-Downtown)
+
+23.8%
+
+20.5%
+
+≈ 32%
+
+≈ 15%
+
+≈ 23%
+
+Margin
+Global share, 2025
+
+Sources: Warner Music 8-K of 19 November 2026 and 10-K for fiscal 2026 (IFPI and Music & Copyright shares), Sony Group 6-K of 5
+November 2026, via SEC EDGAR; Universal Music third-quarter figures as reported by Music Business Worldwide and Reuters. Sony’s
+margin is Andra Markets arithmetic; Sony’s streaming line is recorded music only.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MUSIC STREAMING IN 2026
+
+3 OF 6
+
+€30.40
+rejected
+29 May
+
+4.0 Superfans and Streaming 2.0
+Platinum in
+5 markets
+
+Charging the keenest more
+
+The next step is to charge the keenest listeners more. The labels’ Streaming 2.0 agreements, signed by
+Universal with Amazon in December 2024, Spotify in January 2025 and YouTube in October 2025,
+raise the minimum paid per subscriber and pave the way for dearer tiers with early releases, better
+sound and ticket access. Spotify has so far launched only Premium Platinum, in India, Indonesia, Saudi
+Arabia, South Africa and the UAE; the ‘Music Pro’ add-on first reported in February 2025 has
+not launched in the US or Europe. Tencent Music, the furthest ahead, said its Super VIP tier passed 20
+million members in 2025 and kept growing in both members and revenue per member in the third
+quarter. Universal’s chief executive has asked for ‘supercharged’ artist-centric royalties and says the
+structure of the deals with the services ‘has to change’; it still has no Streaming 2.0 agreement with
+Apple. A superfan tier in the West is the largest price rise not yet taken, and the most likely upside for
+the labels in 2027.
+
+no Apple
+deal yet
+
+Exhibit C. Spotify’s US prices before and after the February 2026 increase, and the premium tiers
+
+Plan
+
+Before
+
+From February 2026
+
+Change
+
+Premium Individual
+
+$11.99
+
+$12.99
+
++8.3%
+
+Premium Duo
+
+$16.99
+
+$18.99
+
++11.8%
+
+Premium Family
+
+$19.99
+
+$21.99
+
++10.0%
+
+Premium Student
+
+$5.99
+
+$6.99
+
++16.7%
+
+Premium Platinum
+
+India, Indonesia, Saudi Arabia, South Africa, UAE
+
+‘Music Pro’ superfan add-on
+
+reported in 2025; not launched
+
+Sources: Spotify’s announcement of 15 January 2026 as reported by MacRumors, Music Business Worldwide and TechRadar; Premium
+Platinum launch of November 2025 and Music Pro reports (Bloomberg, Financial Times, February 2025) as reported. Andra Markets
+arithmetic.
+
+5.0 AI Music: Half the Uploads, a Sliver of the Streams
+≈ 90,000
+AI tracks
+a day
+
+License, then sue
+
+Generated music arrived at scale in 2026. Deezer, which publishes a regular count, says fully AI-made
+tracks were 39% of its daily uploads in January, 44% in April and more than half at the June peak,
+about 90,000 a day, yet only 1% to 3% of streams, and up to 70% of those streams are fraudulent. The
+labels’ answer is to license the tools and sue the holdouts. Universal settled with Udio in October 2025
+and Warner with both Udio and Suno a month later; all three majors signed with Klay. Warner’s annual
+report now lists Suno, Udio, Stability AI and Klay as licensees and calls AI ‘a central pillar’ of its
+strategy. Universal and Sony are still suing Suno. The economics are not yet visible in any income
+statement, but the direction is: the labels are turning a threat to their catalogue into a licence fee, while
+the services spend to keep AI spam and fake streams out of the royalty pool. Spotify’s own AI work is
+in personalisation, including a link to Muse’s AI agent.
+
+UMG and
+Sony still
+sue Suno
+
+Exhibit 5. Fully AI-generated tracks as a share of daily uploads to Deezer (%)
+
+only 1-3%
+of streams
+
+60%
+50%
+
+50%
+44%
+39%
+
+40%
+30%
+20%
+10%
+0%
+
+10%
+
+Jan 2025
+
+Jan 2026
+
+Apr 2026
+
+Jun 2026 (peak, >50)
+
+Source: Deezer newsroom, releases of January, April and July 2026 and earlier 2025 updates. June 2026 is a monthly peak, shown at
+50% for ‘more than half’; Deezer says AI tracks account for 1% to 3% of total streams.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MUSIC STREAMING IN 2026
+
+4 OF 6
+
+Exhibit D. The AI licensing map at the end of 2026
+
+AI company
+
+Universal
+
+Warner
+
+Sony Music
+
+Udio
+
+settled, licence (Oct 2025)
+
+settled, licence (Nov 2025)
+
+no settlement reported
+
+Suno
+
+suing
+
+settled, licence (Nov 2025)
+
+suing
+
+Klay
+
+licence (Nov 2025)
+
+licence (Nov 2025)
+
+licence (Nov 2025)
+
+Stability AI
+
+partnership
+
+licensee
+
+Sources: Warner Music 10-K for fiscal 2026 via SEC EDGAR (licensees); company announcements of October and November 2025 and
+press reports by Music Business Worldwide and Digital Music News on the Suno cases; Universal’s Stability AI partnership was
+announced in October 2025. Terms are not disclosed.
+
+6.0 Tencent Music: Competition at the Free End
+stopped
+reporting
+users
+
+China’s different market
+
+Tencent Music had the worst year of the group. In March it reported that monthly users had fallen
+about 5% and said it would stop publishing user numbers, and the shares fell 24.7% in a day;
+ByteDance’s Soda Music, which takes listeners straight from Douyin’s short videos, is winning the free
+and cheapest tiers. The paid business held: third-quarter membership revenue rose 9.2% to RMB4.99
+billion and music-related revenue 10.2% to RMB7.68 billion, helped by the first full quarter of
+Ximalaya, the audio platform it bought, and by concerts and merchandise; social entertainment
+revenue fell 15.7%. Non-IFRS profit was RMB2.45 billion, about level, and it bought back $300
+million of shares. At $10.39 it trades on about 11 times annualised earnings. The subscriber base is
+intact; the funnel that feeds it is not.
+
+$300m of
+buybacks
+
+Exhibit E. Tencent Music in the third quarter of 2026 (RMB billion)
+
+Line
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+Music-related services
+
+7.68
+
+6.97
+
++10.2%
+
+of which membership
+
+4.99
+
+4.56
+
++9.2%
+
+of which marketing and consumption
+
+2.70
+
+2.41
+
++12.1%
+
+Social entertainment and others
+
+1.26
+
+1.49
+
+−15.7%
+
+Total revenue
+
+8.94
+
+8.47
+
++5.6%
+
+Non-IFRS net profit (to equity holders)
+
+2.45
+
+2.41
+
++1.7%
+
+Source: Tencent Music Entertainment third-quarter 2026 release (6-K of 17 November 2026) via SEC EDGAR. Prior-year music-related
+and total revenue derived from the reported growth rates. Andra Markets arithmetic.
+
+Exhibit 6. Change in 2026 to 23 December: music, audio and media shares (%)
+
++55.1%
++37.5%
+
+Live Nation
++10.6%
+
+Warner Music
+S&P 500
+
++7.8%
+
+Nasdaq Composite
+
++7.7%
+
+Sony Group
+
++5.9%
+
+Spotify
+
++5.5%
+−16.8%
+
+Universal Music
+−30.9%
+
+Netflix
+Tencent Music
+
+rights and
+live up,
+China down
+
++65.8%
+
+Sirius XM
+Reservoir Media
+
+−40.7%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December in Tokyo) and 23 December 2026, in local currency. Andra
+Markets arithmetic; price only. Reservoir Media is a music-rights owner.
+
+7.0 Valuation and Our Reading
+SPOT ≈ 34x
+FCF
+
+Own the rights, not the pipe
+
+Spotify, worth $126 billion, trades at about 34 times its trailing free cash flow after its €9.9 billion of
+cash; the margin story is real but priced, and its results in early February must show the 316 million
+subscribers and a 2027 margin above this year’s. Warner, at $33.93, is valued at about 12.4 times its
+fiscal 2026 adjusted OIBDA with its $4.1 billion of net debt and yields 2.4%. Universal, at €18.49, is
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MUSIC STREAMING IN 2026
+
+5 OF 6
+
+worth about €34 billion, 39% below the value Pershing put on it in April, and its ex-Downtown
+subscription growth is accelerating. We would own Universal and Warner: their revenue rises with
+every service’s price, they are being paid by AI companies rather than replaced by them, and a Western
+superfan tier would add to both. Tencent Music needs evidence that Soda’s gains have stopped. The
+risks are a consumer who cancels after a fourth year of increases and AI tracks diluting the royalty
+pool.
+
+UMG 39%
+below the
+bid value
+
+Exhibit F. Music valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value Valuation
+
+Results (expected)
+
+Spotify
+
+$612.74
+
++5.5%
+
+$126bn ≈ 34x LTM free cash flow (EV)
+
+early Feb
+
+Universal Music
+
+€18.49
+
+−16.8%
+
+€34bn Pershing value €30.40 (Apr)
+
+late Feb or Mar
+
+Warner Music
+
+$33.93
+
++10.6%
+
+$17.8bn 12.4x FY26 adj. OIBDA (EV)
+
+early Feb
+
+Tencent Music (ADS)
+
+$10.39
+
+−40.7%
+
+$16.3bn ≈ 11x annualised Q3 EPS
+
+March
+
+Sony Group
+
+¥4,262
+
++5.9%
+
+$155bn music OI forecast ¥445bn
+
+early Feb
+
+Sources: Yahoo Finance closes; Spotify 205.8m shares (20-F), cash €9.9bn, EUR/USD 1.0703; Warner 525.8m shares (10-K), net debt
+$4.115bn; Universal ≈ 1.835bn shares implied by the €55.8bn reported value of Pershing’s proposal; Tencent Music 1.57bn ADSs; Sony ≈
+5.88bn shares, USD/JPY 161.61. Typical timing. Andra Markets arithmetic.
+
+8.0 2027: What to Watch
+SPOT: 316m
+subs guided
+
+Prices, tiers and courts
+
+Spotify reports in early February with its first 2027 guide: the test is whether 316 million subscribers
+arrived and whether the job cuts lift the margin. Warner and Sony report in the same weeks, Universal
+later with its next cost programme. Three things would change the picture: a superfan tier from Spotify
+in the US or Europe, a Streaming 2.0 deal between Universal and Apple, and a ruling or settlement in
+the Suno cases. Each would favour the labels.
+
+a Western
+superfan
+tier?
+
+Exhibit G. The first quarter of 2027
+
+When
+
+Event
+
+What to look for
+
+Early Feb
+
+Spotify Q4 2026 results
+
+316m subscribers; 2027 margin guide
+
+Early Feb
+
+Warner fiscal Q1 2027; Sony Q3
+
+subscription growth; music OI vs ¥445bn
+
+Late Feb or March
+
+Universal full-year results
+
+next cost programme; Spotify stake sale
+
+Sources: company guidance and releases. Typical timing; not all dates have been confirmed.
+
+reading: price is doing the work subscriber growth used to do. own the
+labels that collect it, universal and warner; spotify already prices its
+margin
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: Spotify’s Q3 2026 update (6-K of 22 October) and its 6-K of 9
+December 2026, Warner Music’s fiscal fourth-quarter release (8-K of 19 November) and 10-K, which also supplies the IFPI market
+data and market shares, Sony Group’s 6-K filings of 5 November 2026, and Tencent Music’s third-quarter release (6-K of 17
+November). Deezer’s AI figures are from its own newsroom. Secondary: Universal Music’s third-quarter figures, Pershing Square’s
+proposal and the board’s rejection, Spotify’s US price changes and Premium Platinum, Apple Music’s price rise, Tencent Music’s
+Super VIP count, and the AI settlements and lawsuits (press reports). Multiples, margins and returns are Andra Markets arithmetic;
+share returns are Yahoo Finance closes, price only. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Spotify Technology, Warner Music Group, Sony Group, Tencent Music Entertainment (6-K, 8-K, 10-K via SEC
+EDGAR); IFPI (via Warner Music); Deezer; Universal Music Group (via the press); Music Business Worldwide; Yahoo Finance;
+Andra Markets 2026-231, 2026-287 and 2026-244.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MUSIC STREAMING IN 2026
+
+6 OF 6

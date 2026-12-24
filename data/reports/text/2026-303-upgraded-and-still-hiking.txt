@@ -1,0 +1,807 @@
+Andra Markets · Global Markets Research
+FX · South Africa
+
+Thematic Research
+Report No. 2026-303 · Tuesday, 22 December 2026
+
+Analysis · South Africa after the S&P upgrade
+
+Upgraded and Still Hiking: The
+Rand, a 3% Target and the JSE
+After the Miners’ Year
+S&P has lifted South Africa to one notch below investment grade and bond spreads are the
+narrowest since 2007, while the Reserve Bank hikes to hold a new 3% target against a fuel
+shock. The rand is 7% weaker and the JSE is down 12% in dollars. This report reads the
+rates, the bonds, the miners, the reforms and the flows.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The rand closed at 17.76 per dollar on Monday 21 December, 6.8% weaker this
+CPI 5.4%,
+target 3%
+
+year and 10.9% off its strongest close of 15.82 on 29 January, after a 14.1% gain in 2025. War in the
+Middle East pushed petrol to almost R30 a litre and inflation to 5.4% in November, against a target the
+government cut to 3% a year ago; the South African Reserve Bank raised its rate twice, to 7.25%, and
+held on 19 November by 4 votes to 3. The public finances went the other way: a fourth primary
+surplus, debt that has peaked at 78.4% of GDP and an S&P upgrade to BB+; the ten-year spread over
+Treasuries, 3.8 points in November, is the least since 2007. The JSE All Share is down 5.5% in rand
+and 11.8% in dollars as gold and platinum miners gave back part of 2025. Our reading: the bonds are
+the better South African asset; we stay long rand bonds, neutral the rand and underweight the miners.
+USD/ZAR, 21 Dec close
+
+SARB repo rate
+
+CPI inflation, November
+
+JSE All Share in dollars
+
+17.76
+
+7.25%
+
+5.4%
+
+−11.8%
+
++7.3% in 2026; rand
+−6.8%
+
+two hikes in 2026; held 4-3
+on 19 Nov
+
+3.6% in Dec 2025; target
+3%
+
+−5.5% in rand; +55.8% in
+2025
+
+15.82 → 17.76
+
+spread: least
+since 2007
+
+Exhibit 1. USD/ZAR since January 2025, and the SARB repo rate minus the Fed’s upper bound (rand per dollar;
+percentage points below)
+
+a rising line
+is a weaker
+rand
+
+USD/ZAR (R1) 17.76
+
+19.82, 9 Apr 2025: tariffs
+
+20.00
+19.00
+18.00
+17.76
+17.00
+16.00
+
+15.82, 29 Jan 2026
+
+the gap:
+3.25 → 3.0
+points
+
+15.00
+3.0
+
+SARB repo minus Fed upper bound (pp)
+
+2.0
+1.0
+0.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED H.10, SARB, YAHOO FINANCE, DAILY, 02JAN2025-21DEC2026
+
+Andra Markets
+
+Sources: Federal Reserve H.10 noon buying rates via FRED (DEXSFUS), daily, 2 January 2025 to 18 December 2026, with the 21
+December close from Yahoo Finance (ZAR=X); SARB MPC statements (effective dates); FRED (DFEDTARU). Lower panel: Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPGRADED AND STILL HIKING
+
+1 OF 6
+
+1.0 The Rand
+2025: rand
++14.1%
+
+A strong January, a weak December
+
+The rand had a good 2025 and has given back half of it. It ended last year at 16.55 per dollar on
+Federal Reserve noon rates, 14.1% stronger than a year earlier, and touched 15.82 on 29 January, its
+strongest since June 2022, as gold and platinum prices peaked. War with Iran then lifted oil, and the
+rand fell 7% in March. It recovered to 16.25 by mid-September, but the Fed’s two hikes and a stronger
+dollar took it to 17.76 on Monday, its weakest close since September 2025. Since 15 September it has
+lost 8.5%, more than the 5.3% of the Turkish lira, which pays 36% (Andra Markets 2026-301), and its
+interest cushion over the dollar is 3 points, from 3.25 at the start of 2025. Against the euro the rand is
+up 2.9%; the move is about the dollar more than about South Africa (Andra Markets 2026-194).
+
+1.5 The SARB and the New Target
+3% ± 1,
+from Nov 2025
+
+weakest since
+Sep 2025
+
+Hiking into a supply shock
+
+A year ago the government replaced the 3-6% inflation range with a 3% point target and a band of one
+point either side, announced in the Medium-Term Budget Policy Statement of 12 November 2025. The
+Reserve Bank had cut its repo rate four times in 2025, to 6.75%, and expected inflation of 3.3% this
+year. The war changed that. The bank held in January and March, then raised the rate to 7% on 28 May
+by four votes to two, held in July with two members for a hike, and raised it again, unanimously, to
+7.25% on 23 September because the fuel shock had ‘intensified’. On 19 November it held by four
+votes to three, the other three wanting a third hike, and Governor Lesetja Kganyago called it a decision
+‘to pause for now’. The bank’s own model still shows cuts in 2027, to 6.57% by the third quarter, but it
+says it ‘will not hesitate to raise rates if needed’. The next decision is on 28 January.
+
+4-3: three
+for a hike
+
+Exhibit 2. SARB repo rate and annual CPI inflation since January 2024, with the 3% target and its band (%)
+Repo rate
+
+CPI inflation
+
+10%
+
+four cuts in 2025
+
+9%
+
+two hikes in 2026
+
+real repo
+rate: 1.85%
+
+8%
+7%
+
+7%
+6%
+
+5%
+
+5%
+4%
+3%
+
+3% target
+
+2%
+1%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: SARB MPC statements (effective dates); Statistics South Africa, P0141 Consumer Price Index, November 2026 (Table B2). The
+3% target with a 2-4% band was announced on 12 November 2025.
+
+Exhibit A. The SARB, decision by decision, 2025-2026
+
+Repo
+Vote
+rate
+
+Fed upper
+Note
+bound
+
+Decision
+
+Move
+
+Jan to Nov 2025
+
+four cuts of
+25bp
+
+6.75%
+
+4.00% 3% target from 12 Nov 2025
+
+Jan and Mar
+2026
+
+two holds
+
+6.75%
+
+3.75% war with Iran from March
+
+28 May 2026
+
+hike 25bp
+
+7.00% 4-2
+
+3.75% ‘second round effects’
+
+23 Jul 2026
+
+hold
+
+7.00% 4-2
+
+3.75% two for a hike
+
+23 Sep 2026
+
+hike 25bp
+
+7.25% unanimous
+
+4.00% fuel shock ‘intensified’
+
+19 Nov 2026
+
+hold
+
+7.25% 4-3
+
+4.00% three for a hike; ‘pause for
+now’
+
+28 Jan 2027
+
+next decision
+
+7.25%
+
+4.25% after December CPI
+
+Sources: SARB statements of the Monetary Policy Committee, 28 May, 23 July, 23 September and 19 November 2026; SARB and press for
+2025 and the January and March 2026 holds; FRED (DFEDTARU). The Fed hiked on 16 September and 9 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPGRADED AND STILL HIKING
+
+2 OF 6
+
+2.0 Inflation
+petrol: R29.87
+from R20.97
+
+Fuel, not demand
+
+Inflation has risen for four months to 5.4% in November, Statistics South Africa reported on 15
+December, the highest since February 2024 and the peak the SARB had forecast. Transport prices are
+up 15.6% and contribute 2.1 of the 5.4 points; petrol in Gauteng cost R29.87 a litre in November
+against R20.97 a year earlier. Core inflation, excluding food, fuel and energy, is 4.3% and the trimmed
+mean 3.5%. Administered prices are up 18.1%, prices outside them only 3.6%. This is a supply shock
+with second-round risk, which is why the hawks want another hike: services inflation has risen since
+mid-2025 to 5.1%, and the SARB expects 5% in December and 5.2% in the first quarter before base
+effects pull inflation to 3.3% by the end of 2027. Municipal water tariffs in December and El Niño are
+the next risks.
+
+2.5 Bonds and the Budget
+debt peak:
+78.4% of GDP
+
+trimmed
+mean: 3.5%
+
+A fiscal turn the market believes
+
+The good news is fiscal. The Medium-Term Budget Policy Statement of 21 October said gross debt
+peaked at 78.4% of GDP in 2025/26 and will edge down to 78.2% this year, with a consolidated deficit
+of 3.9% and a fourth successive primary surplus; it found room for a temporary cut in the fuel levy and
+proposed a legislated fiscal anchor. The 2048 bond rallied 18 basis points that day (News24). In late
+November S&P raised South Africa to BB+, one notch below investment grade, and its local-currency
+rating to BBB-, investment grade again; Fitch upgraded to BB in June, its first upgrade in almost 21
+years, and Moody’s has had its Ba2 on positive outlook since May. The ten-year yield averaged 8.76%
+in November, 3.8 points over Treasuries, the narrowest spread since 2007, and was about 8.6% on
+Monday. Interest still takes 21 cents of every rand of revenue.
+
+S&P: BB+,
+BBB- local
+
+Exhibit B. South Africa’s dashboard, December 2026
+
+Indicator
+
+Latest
+
+Earlier Source
+
+CPI inflation, y/y (Nov)
+
+5.4%
+
+3.6% (Dec 2025) Stats SA, 15 Dec
+
+Core CPI, y/y (Nov)
+
+4.3%
+
+SARB inflation forecast, 2027 average
+
+4.0%
+
+4.3% (2026) SARB, 19 Nov
+
+GDP growth, q/q (Q3)
+
+0.4%
+
+−0.1% (Q2) Stats SA, 1 Dec
+
+Gross debt, % of GDP (2026/27)
+
+78.2%
+
+78.4% (2025/26 peak) MTBPS, 21 Oct
+
+Consolidated deficit, % of GDP (2026/27)
+
+3.9%
+
+Ten-year yield (Nov average)
+
+8.76%
+
+8.79% (Dec 2025) OECD via FRED
+
+BB+ / BB / Ba2
+
+BB / BB- / Ba2 National Treasury
+
+Non-resident bond purchases (Q3)
+
+R54.7bn
+
+R25.1bn (Q2) SARB, via Reuters
+
+Non-resident equity sales (Q3)
+
+R18.5bn
+
+R34.2bn (Q2) SARB, via Reuters
+
+Ratings: S&P / Fitch / Moody’s
+
+Stats SA
+
+4.2% (2025/26) MTBPS, via News24
+
+Sources: Statistics South Africa, P0141 (November 2026) and GDP release of 1 December as reported by SAnews and EWN; SARB MPC
+statement, 19 November; National Treasury MTBPS (21 October) as reported by News24, and media statement on the S&P upgrade (28
+November); OECD via FRED; SARB Quarterly Bulletin (December) as reported by Reuters. Earlier ratings are at the start of 2026.
+
+Exhibit 3. South African and US ten-year government bond yields since January 2024 (%; spread in percentage points
+below)
+South Africa 10-year
+
+US 10-year
+
+12.5%
+10.0%
+
+8.8%
+
+7.5%
+5.0%
+
+5.0%
+South Africa minus US (pp)
+5
+0
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: OECD long-term interest rates for South Africa via FRED (IRLTLT01ZAM156N), monthly averages to November 2026; FRED
+(GS10). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPGRADED AND STILL HIKING
+
+3 OF 6
+
+spread:
+7.4 → 3.8
+
+3.0 The JSE in Rand and Dollars
+high: 128,456
+on 27 Feb
+
+Half of 2025’s gain kept
+
+Johannesburg was one of the best markets in the world in 2025: the All Share rose 37.7% in rand and
+55.8% in dollars, led by gold and platinum miners whose shares doubled and tripled. It peaked at
+128,456 on 27 February, 10.9% higher this year, then fell with the metals and the rand. It closed at
+109,436 on Monday, down 5.5% in rand and 11.8% in dollars; the iShares MSCI South Africa fund is
+down 12.7%. In dollars the index is 23.7% below its February high, but still 37.5% above the end of
+2024. The fall since September also reflects the global sell-off in technology shares through Naspers
+and Prosus, down 35% and 37% this year, which hold a large stake in Tencent.
+
+in dollars:
+−11.8%
+
+Exhibit 4. The JSE All Share index in rand and in dollars since the end of 2024 (31 December 2024 = 100)
+All Share in rand 130
+
+In dollars 138
+
+peak, 27 Feb 2026
+
+2025: +55.8%
+in dollars
+
+180
+160
+140
+138
+130
+120
+100
+80
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 31DEC2024-21DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^J203.JO, ZAR=X), 31 December 2024 to 21 December 2026; one erroneous print (23 July 2025)
+removed. The dollar series divides the index by USD/ZAR. Andra Markets arithmetic.
+
+3.5 The Miners Against the Rest
+gold miners
+−17.9%
+
+Gold and platinum gave back
+
+Inside the index the year split in two. An equal-weighted basket of five gold miners (Gold Fields,
+AngloGold Ashanti, Harmony, DRDGold and Pan African) tripled in 2025 and is down 17.9% this
+year; gold itself is down 16.2% in dollars and 10.3% in rand, the weaker currency cushioning local
+producers (Andra Markets 2026-268). Four platinum producers (Valterra, Impala, Northam and
+Sibanye-Stillwater) are down 29.0%, with Sibanye down 43.5% as platinum fell 35% (Andra Markets
+2026-292). Twenty large non-mining and diversified stocks are up 4.4% on average. The winners are
+domestic and defensive: Vodacom and MTN up a third, Shoprite 31%, Capitec 9%; Sasol has gained
+84% on higher oil. The losers are Naspers, iron-ore miner Kumba and Woolworths. Mining output fell
+5.9% in the third quarter on platinum, iron ore and coal.
+
+the rest:
++4.4%
+
+Exhibit 5. Gold miners, platinum miners and the rest of the JSE in 2026, with gold in rand (equal-weighted baskets;
+31 December 2025 = 100)
+Gold miners
+
+Platinum miners
+
+The rest
+
+Gold in rand
+
+140
+130
+
+platinum
+miners: 71
+
+120
+110
+104
+
+100
+90
+
+90
+
+82
+
+80
+
+71
+
+70
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes in rand. Gold miners: GFI, ANG, HAR, DRD, PAN; platinum: VAL, IMP, NPH, SSW; the rest: 20
+large JSE stocks (NPN, PRX, FSR, SBK, CPI, ABG, NED, MTN, VOD, BTI, CFR, SHP, SOL, AGL, BHG, GLN, KIO, EXX, WHL, MRP).
+Gold: COMEX front month times USD/ZAR. Andra Markets arithmetic, price returns.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPGRADED AND STILL HIKING
+
+4 OF 6
+
+Exhibit 6. Selected JSE stocks in 2026 (% price change in rand, to 21 December)
+Sasol
+Vodacom
+MTN
+Shoprite
+BHP (JSE)
+Capitec
+Anglo American
+Standard Bank
+FirstRand
+JSE All Share
+AngloGold Ashanti
+Gold Fields
+Valterra Platinum
+Harmony
+Impala Platinum
+Naspers
+Kumba Iron Ore
+Sibanye-Stillwater
+
++84.4%
++37.4%
++32.9%
++30.8%
++29.9%
+
+phones and
+shops up,
+miners down
+
++9.0%
++7.5%
+−1.5%
+−3.7%
+−5.5%
+−7.2%
+−11.4%
+−18.6%
+−24.9%
+−29.3%
+−35.5%
+−41.7%
+−43.5%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes in rand, 31 December 2025 to 21 December 2026. Price returns, dividends excluded. Andra Markets
+arithmetic.
+
+4.0 Power, Rail and Politics
+574 days
+without loadshedding
+
+Reforms that are working, slowly
+
+The structural reforms are real but slow to show in growth. Eskom had gone 574 days without national
+load-shedding by 10 December, and its plants are available about 68% of the time, the best in six years
+(IOL); the problem now is the price of power and R114 billion owed by municipalities. In rail, the
+transport department approved the first 11 private train operators in March, ending Transnet’s
+monopoly, but they start running only in 2027; Transnet’s freight volumes rose 4.9% to 167.9 million
+tonnes, short of its 180 million target. Growth returned in the third quarter, at 0.4%, after a contraction
+in the second, and the SARB sees about 2% a year ahead. Politics is steadier than the coalition
+arithmetic suggests: in the local elections of 4 November the ANC fell to about 31% and the DA took
+24.6% (Institute for Security Studies), leaving most metros hung, but the national unity government
+holds.
+
+4.5 Foreign Flows
+bonds:
++R54.7bn, Q3
+
+USD/ZAR
+17.0-18.5
+
+Bonds in, shares out
+
+Foreign money has followed the ratings into bonds and out of shares. Non-residents bought a net
+R54.7 billion of South African debt in the third quarter, up from R25.1 billion in the second, and sold
+R18.5 billion of shares, after R34.2 billion, according to the SARB’s Quarterly Bulletin as reported by
+Reuters. Direct investment turned to an outflow of $1.24 billion as foreign parents sold stakes in
+banking and healthcare subsidiaries. The local-currency investment-grade rating from S&P widens the
+pool of buyers for rand bonds; for shares, foreigners have been sellers for years, and the miners’ fall
+has not brought them back.
+
+5.0 Our Reading
+
+South Africa ends 2026 with better public finances and worse inflation than it started with. We prefer
+the bonds: a ten-year yield 3.2 points above current inflation and more than 5 above the SARB’s 3.3%
+forecast for late 2027, a spread to Treasuries still narrowing, and an investment-grade local rating; we
+see the ten-year toward 8% if inflation turns in the first quarter as the SARB expects. We expect a hold
+on 28 January, with a hike only if December inflation surprises. We are neutral the rand at 17.0-18.5
+into the second quarter: its carry over the dollar is thin, at 3 points, and it moves with the Fed and with
+metal prices more than with local news. We stay underweight the miners until gold and platinum
+stabilise, and prefer the domestic telecoms and retailers.
+
+10-year
+toward 8%
+
+Three signals
+
+Three things would make us rethink. First, core inflation: it is 4.3% and rising, and a move above 4.5%
+in the first quarter would tell us the fuel shock has reached wages and prices that the SARB cannot
+wait out; the three members who voted for a hike would then become a majority, and the bonds would
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FDI: −$1.24bn
+
+Own the bonds, not the miners
+
+5.5 What Would Change Our View
+core above
+4.5%
+
+ANC ~31%
+in the cities’
+vote
+
+UPGRADED AND STILL HIKING
+
+5 OF 6
+
+Moody’s:
+Ba2 → Ba1?
+
+lose their case before the rand did. Second, oil: the SARB’s own scenario of $130 a barrel brings two
+more hikes, inflation of 5.4% next year and growth of about 1%. Third, and on the other side, a
+Moody’s upgrade to Ba1, which its positive outlook since May allows within 12 to 18 months, together
+with a Fed pause, would make the rand a buy below 17 and put investment grade from two agencies
+within reach in 2027.
+Exhibit C. South African assets into the second quarter of 2027: desk scenarios from Monday’s close of 17.76
+
+Scenario
+
+Odds USD/ZAR
+
+10-year yield
+
+Trigger
+
+Inflation turns; SARB holds
+
+55% 17.0-17.8
+
+8.0-8.5%
+
+fuel base effects from March
+
+Oil rises again; SARB hikes twice
+
+25% 18.3-19.0
+
+9.0-9.5%
+
+the SARB’s $130 oil scenario
+
+Moody’s upgrades; the Fed pauses
+
+20% 16.3-17.0
+
+7.6-8.0%
+
+a Ba1 rating; dollar weakness
+
+Source: Andra Markets FX Strategy Desk. Ranges and odds are the desk’s judgement, not market pricing. The SARB’s own oil scenario
+has the repo peaking at 7.73%.
+
+Exhibit D. The calendar for South Africa
+
+Date
+
+Event
+
+What to watch
+
+Mid-Jan
+
+Stats SA, December CPI
+
+the SARB expects 5.0%
+
+28 Jan
+
+SARB decision
+
+hold, or the hike three members wanted
+
+Feb
+
+Budget 2027
+
+the fiscal anchor; the fuel levy
+
+Mar
+
+Stats SA, fourth-quarter GDP
+
+a second quarter of growth
+
+18 Mar
+
+SARB decision
+
+the first chance to cut if fuel inflation turns
+
+1 Apr
+
+Private freight trains
+
+the first operators on Transnet’s network
+
+Sources: SARB 2027 MPC dates (statement of 19 November); Statistics South Africa; National Treasury; Department of Transport via the
+press.
+
+reading: a fiscal upgrade meeting a fuel shock. Own rand bonds, neutral
+the rand at 17.0–18.5, underweight the gold and platinum miners
+Methodology and Source Notes
+Method. Exchange rates are Federal Reserve H.10 noon buying rates via FRED to 18 December, with the 21 December close from
+Yahoo Finance; JSE prices are Yahoo Finance daily closes in rand. Policy decisions and forecasts are from the SARB’s MPC
+statements, inflation from Statistics South Africa’s P0141 release, and bond yields from the OECD series via FRED (monthly
+averages); the 21 December yield of about 8.6% is a Trading Economics quote. The miner baskets in Exhibit 5 are equal-weighted
+Andra Markets constructions. The 2025 SARB decisions, the MTBPS figures, GDP, ratings other than S&P, foreign flows, Eskom and
+Transnet data, fuel price changes and the local election results are from secondary sources as named; the S&P action is from National
+Treasury’s statement. Scenarios are the desk’s judgement. Data as of 22 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. South African Reserve Bank; Statistics South Africa; National Treasury; Federal Reserve H.10 and FRED; OECD;
+Yahoo Finance; Trading Economics; News24; SAnews; EWN; IOL; Reuters; Institute for Security Studies; Andra Markets 2026-194,
+2026-268, 2026-273, 2026-292 and 2026-301.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPGRADED AND STILL HIKING
+
+6 OF 6

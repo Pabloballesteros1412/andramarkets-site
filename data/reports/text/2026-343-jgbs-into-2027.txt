@@ -1,0 +1,974 @@
+Andra Markets · Global Markets Research
+Rates · Japan
+
+Thematic Research
+Report No. 2026-343 · Thursday, 24 December 2026
+
+Analysis · JGB yields, the Bank of Japan, the taper, the Ministry of Finance, insurers, foreigners and the yen
+
+JGBs into 2027: The Bank Steps
+Back, the Long End Steps Up
+The ten-year JGB yields 2.77% and the thirty-year is back above 4% the week after the
+Bank of Japan raised its rate to 1.5%. The Bank is buying less every quarter, the Ministry
+of Finance has cut super-long issuance by a third in two years, and the 2027 budget is
+expected to need about ¥40 trillion of new bonds. This report reads the curve, the rate path,
+the taper, the issuance plan, the holders and the yen, and sets out what we expect into
+2027.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On the Ministry of Finance’s curve the ten-year JGB closed Wednesday at
+
+super-long
+¥27.0tn →
+¥17.4tn
+
+2.774%, the thirty-year at 4.014% and the forty-year at 4.069%, each a few basis points higher than on
+the day of the hike to 1.5% (Andra Markets 2026-274) and 71, 66 and 59 above the end of 2025. The
+ten-year peaked at 3.111% on 7 October, the highest since 1996. Three things changed the market this
+year. The Bank of Japan cut its monthly bond buying from ¥2.9 trillion to ¥2.3 trillion and will stop
+cutting at ¥2 trillion from April. The Ministry cut super-long calendar issuance to ¥17.4 trillion this
+fiscal year from ¥27.0 trillion two years earlier, as life insurers bought less. And higher long yields
+came with a weaker yen, not a stronger one. The curve now prices a cycle ending near 2%; the long
+end prices the budget.
+10-year JGB, 23 Dec
+
+30-year JGB, 23 Dec
+
+BoJ policy rate
+
+BoJ JGB buying, a month
+
+2.774%
+
+4.014%
+
+1.50%
+
+¥2.3tn
+
+2.066% end-2025; 3.111%
+on 7 Oct
+
+3.354% end-2025; 4.168%
+on 6 Oct
+
+raised 18 Dec, 7-2; next
+meeting 21-22 Jan
+
+¥5.7tn in July 2024; ¥2tn
+from April 2027
+
+Exhibit 1. JGB yields at ten, thirty and forty years and the Bank of Japan’s policy rate since January 2022 (%),
+with the thirty-year minus the ten-year below (bp)
+40-YEAR (R1) 4.07
+
+30-YEAR (R1) 4.01
+
+10-YEAR (R1) 2.77
+
+POLICY RATE (R1) 1.50
+
+six hikes since March 2024
+
+4.07
+4.01
+4.00
+
+3.00
+2.77
+2.00
+1.50
+
+1.00
+0.00
+
+30-year minus 10-year (bp)
+
+30y − 10y:
+158bp, Sep 2025
+124bp now
+
+100
+
+0
+2023
+
+2024
+
+2025
+
+2026
+
+MOF JAPAN, BOJ, DAILY, 04JAN2022-23DEC2026
+
+Andra Markets
+
+Sources: Ministry of Finance, Japan, constant-maturity JGB yields (jgbcme, jgbcme_all), daily, 4 January 2022 to 23 December 2026,
+every second business day; Bank of Japan decisions for the policy rate (−0.1% to March 2024), plotted from each decision date. Lower
+panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JGBS INTO 2027
+
+1 OF 6
+
+10y 2.774%
+30y 4.014%
+
+BoJ buys
+¥2tn/month
+from April
+
+6–7 Oct:
+10y 3.111%
+30y 4.168%
+
+1.0 The Curve at the End of 2026
+10y: highest
+since Aug 1996
+
+Every maturity higher
+
+Every point on the JGB curve ends the year higher. The ten-year rose from 2.066% at the end of 2025
+to 3.111% on 7 October, the highest on the Ministry’s series since August 1996, when the Middle East
+war, the energy bill and the government’s spending plans met a central bank that was hiking and
+buying less. It fell back to 2.586% on 11 December, the low since the peak, and has risen every day
+since the hike, to 2.774% on Wednesday. The long end did the same with less retracement: the thirtyyear reached 4.168% and the forty-year 4.196% on 6 October, and they closed Wednesday at 4.014%
+and 4.069%, the thirty-year above 4% for the first time since 7 December. The short end has done most
+of the climbing: the two-year is 72 basis points higher this year at 1.883%, the thirty-year 66, so the
+curve from two to thirty years has flattened slightly, while the gap between thirty and ten years is 124
+basis points, from 158 in September 2025.
+
+30y back
+above 4%
+
+Exhibit A. JGB yields through 2026 (%, Ministry of Finance constant maturity)
+
+Tenor
+
+30 Dec 2025
+
+6 Oct
+
+11 Dec
+
+18 Dec
+
+23 Dec
+
+In 2026
+
+2-year
+
+1.167
+
+1.930
+
+1.796
+
+1.870
+
+1.883
+
++72bp
+
+10-year
+
+2.066
+
+3.103
+
+2.586
+
+2.733
+
+2.774
+
++71bp
+
+20-year
+
+2.952
+
+3.946
+
+3.536
+
+3.628
+
+3.686
+
++73bp
+
+30-year
+
+3.354
+
+4.168
+
+3.895
+
+3.953
+
+4.014
+
++66bp
+
+40-year
+
+3.475
+
+4.196
+
+3.969
+
+4.004
+
+4.069
+
++59bp
+
+1-year rate one year ahead
+
+1.428
+
+2.208
+
+1.911
+
+1.978
+
+2.002
+
++57bp
+
+Source: Ministry of Finance, Japan (jgbcme, jgbcme_all). The forward is 2 × 2-year − 1-year, an approximation that ignores term premia
+(Andra Markets 2026-274). Andra Markets arithmetic.
+
+Exhibit 2. The JGB curve at the end of 2025, at the October peak and on 23 December 2026 (%, by maturity)
+30 Dec 2025
+
+6 Oct 2026
+
+40y above
+30y again
+
+23 Dec 2026
+4.2%
+4.1%
+
+4.0%
+
+3.5%
+
+3.0%
+
+2.0%
+
+1.0%
+1y
+
+2y
+
+3y
+
+5y
+
+7y
+
+10y
+
+15y
+
+20y
+
+25y
+
+30y
+
+40y
+
+Source: Ministry of Finance, Japan, constant-maturity yields for 30 December 2025, 6 October 2026 and 23 December 2026.
+
+Exhibit B. The long end in three markets: ten- and thirty-year yields (%)
+
+Market
+
+10y, end-2025
+
+10y, 22 Dec
+
+Change
+
+30y, end-2025
+
+30y, 22 Dec
+
+Change
+
+Japanese government bonds
+
+2.07
+
+2.75
+
++69bp
+
+3.35
+
+4.00
+
++64bp
+
+US Treasuries
+
+4.18
+
+5.02
+
++84bp
+
+4.84
+
+5.41
+
++57bp
+
+UK gilts
+
+4.57
+
+5.04
+
++47bp
+
+5.31
+
+5.57
+
++26bp
+
+Sources: Ministry of Finance, Japan, constant-maturity yields (30 December 2025 and 22 December 2026); FRED (DGS10, DGS30);
+Bank of England spot curve (end-2025) and Investing.com benchmark closes (22 December), a secondary source. Andra Markets
+arithmetic.
+
+JP 30y +64bp
+UK +26bp
+
+Japan’s long end has risen more than the gilt and almost as much as Treasuries this year, from a much
+lower base. The thirty-year JGB now yields 141 basis points less than the thirty-year Treasury, against
+149 at the end of 2025, and the ten-year 227 less, against 211. The gap at the long end is closing faster
+than at ten years, which is the market pricing Japan’s fiscal path rather than the Bank’s rate.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JGBS INTO 2027
+
+2 OF 6
+
+2.0 The Bank of Japan’s Path
+1y in 1y
+2.00%
+
+1.5%, and about 2% priced
+
+The Bank raised its rate to 1.5% on 18 December by seven votes to two, the third hike of 2026 after
+June and September and the highest rate since 1995; Toichiro Asada and Ayano Sato wanted to wait,
+and Governor Ueda gave no timetable (Andra Markets 2026-274). Core inflation was 2.6% in
+November, lifted by the end of energy subsidies, with the measure that excludes energy at 2.2%. What
+the curve prices has barely moved since: the one-year yield of 1.764% is 26 basis points above the new
+rate, about one more hike within a year, and the one-year rate one year ahead is 2.00%, up from 1.98%
+on the day of the hike but below the 2.21% of early October. The market sees the cycle ending near
+2%, and the Bank’s next chance is 21–22 January, with a new Outlook Report. A hike there would
+surprise; March or April is the consensus.
+
+2.5 The Taper
+Tamura: keep
+cutting to
+Mar 2028
+
+21–22 Jan,
+with Outlook
+
+From ¥5.7 trillion to ¥2 trillion
+
+The bigger change for the long end is the buyer the Bank is ceasing to be. In July 2024 it bought about
+¥5.7 trillion of JGBs a month; it cut by ¥400 billion a quarter to about ¥2.9 trillion in the first quarter
+of 2026, then by ¥200 billion a quarter, to ¥2.3 trillion now and ¥2.1 trillion from January. On 16 June
+the board decided to stop there: from April 2027 it will buy about ¥2 trillion a month, and it will hold
+no more interim reviews. Naoki Tamura dissented, wanting cuts to continue to March 2028. The Bank
+expects its holdings, by face value, to fall to about ¥480 trillion by March 2027 and ¥350 to 370 trillion
+by March 2030, a cut of more than a third from mid-2024. A flat ¥2 trillion still shrinks the portfolio by
+about ¥45 trillion a year, because maturing bonds are not fully replaced, and the Bank keeps the right
+to buy more ‘in the case of a rapid rise in long-term interest rates’.
+
+holdings
+¥480tn by
+Mar 2027
+
+Exhibit 3. The Bank of Japan’s planned monthly purchases of JGBs, by quarter (¥ trillion a month)
+6.0
+
+5.7
+
+5.3
+
+5.0
+
+4.9
+
+4.5
+
+4.1
+
+4.0
+
+3.7
+
+3.3
+
+3.0
+
+2.9
+
+2.7
+
+the floor:
+¥2tn
+2.5
+
+2.3
+
+2.1
+
+2.0
+
+Q4 26
+
+Q1 27
+
+Apr 27–
+
+2.0
+1.0
+0.0
+
+Jul 24
+
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Bank of Japan, ‘Plan for the Reduction of the Purchase Amount of JGBs’, 31 July 2024, and ‘Plan for the Outright Purchases of
+Japanese Government Bonds’, 16 June 2026 (Attachment). July 2024 is the amount purchased.
+
+3.0 The Ministry Shortens the Debt
+40y ¥4.2tn
+→ ¥1.8tn
+
+Super-long down a third
+
+The Ministry of Finance has met the loss of the Bank, and of the insurers, by selling less long debt.
+Calendar issuance of twenty-, thirty- and forty-year bonds was ¥27.0 trillion in fiscal 2024; the fiscal
+2025 plan cut it to ¥24.6 trillion, a mid-year revision in June 2025 to ¥21.4 trillion, and the fiscal 2026
+plan to ¥17.4 trillion, while two- and five-year issuance rose and the ten-year stayed at ¥31.2 trillion. A
+thirty-year auction is now ¥600 billion, a forty-year ¥300 billion. The Ministry is also launching
+floating-rate bonds tied to short-term rates, planned for January 2027 or later. At its meeting with
+primary dealers on 14 December, opinion on fiscal 2027 was split between keeping super-long
+issuance where it is ‘for the sake of maintaining market size and liquidity’ and cutting it further, while
+many wanted two-year issuance moved into T-bills. The fiscal 2027 plan, due with the budget by the
+end of the month, is the next catalyst.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JGBS INTO 2027
+
+3 OF 6
+
+T-bills and
+floaters next
+
+Exhibit 4. Calendar issuance of super-long JGBs by fiscal year (¥ trillion)
+20-year
+12.5
+
+30-year
+
+40-year
+
+12.0
+
+10.2
+
+9.6
+
+10.0
+
+8.7
+
+8.4
+7.2
+
+7.5
+4.2
+
+5.0
+
+3.0
+
+2.5
+0.0
+
+¥27.0tn →
+¥17.4tn
+
+12.0
+10.8
+
+FY2024
+
+FY2025 plan
+
+2.5
+
+FY2025 revised
+
+1.8
+
+FY2026
+
+Sources: Ministry of Finance, Japan, JGB issuance plans: fiscal 2024 and fiscal 2025 initial (highlights of 5 March 2025), fiscal 2025
+after the June 2025 revision (23 June 2025), fiscal 2026 initial (26 December 2025). Fiscal years start in April.
+
+new bonds
+¥32.7tn →
+~¥40tn
+
+Supply in total is going the other way. The fiscal 2026 budget, a record ¥122.3 trillion, needed ¥29.6
+trillion of new bonds, ¥32.7 trillion after the supplementary budget. For fiscal 2027 Kyodo reports a
+general account above ¥140 trillion and Bloomberg reported on 17 December that officials expect
+about ¥40 trillion of new bonds, the first budget of what the government calls ‘responsible and
+aggressive’ fiscal policy. The cabinet is expected to approve it before the year ends. More debt sold at
+shorter maturities keeps the long end supported and the refinancing bill rising: the ministries asked for
+a record ¥36.6 trillion of debt service, assuming a 3.8% rate.
+Exhibit C. Recent super-long JGB auctions
+
+Auction
+
+Date
+
+Offered
+
+Yield
+
+Bid-to-cover
+
+40-year
+
+29 Sep
+
+¥300bn
+
+4.125%
+
+3.10
+
+30-year
+
+8 Oct
+
+¥600bn
+
+4.109%
+
+3.88
+
+20-year
+
+20 Oct
+
+¥700bn
+
+3.723%
+
+5.84
+
+20-year
+
+17 Dec
+
+¥700bn
+
+3.506%
+
+3.73
+
+Sources: Ministry of Finance, Japan, auction results for JGBs (to October); 17 December from Andra Markets 2026-274. Yields are at the
+average price, except the forty-year, which is sold by yield auction (highest accepted yield). Bid-to-cover is bids over the amount accepted
+in the competitive auction.
+
+Exhibit 5. Thirty-year JGB auctions since January 2024: yield at the average price (%, left) and bid-to-cover
+(right)
+Yield at average price, % (left)
+
+¥900bn an
+auction →
+¥600bn
+
+Bid-to-cover (right)
+4.1
+4.5x
+
+4.0
+3.5
+
+4.0x
+3.9
+
+3.0
+
+3.5x
+
+2.5
+2.0
+
+3.0x
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: Ministry of Finance, Japan, auction results for JGBs, January 2024 to October 2026, the latest in the Ministry’s file. Bid-to-cover
+is competitive bids over the amount accepted. Andra Markets arithmetic.
+
+cover 3.29 →
+3.40 → 3.61
+
+The smaller auctions have cleared better. The Ministry sold ¥900 billion of thirty-year bonds at each
+auction in early 2024 and ¥600 billion since April, and the average bid-to-cover has risen from 3.29 in
+2024 to 3.40 in 2025 and 3.61 in 2026 to October, even as the yield at auction climbed from 1.6% to
+4.1%. The demand problem was solved by supply, not by price: buyers have not come back in size,
+there is simply less for them to take.
+
+4.0 Who Holds JGBs Now
+BoJ 49.0%
+→ 45.2%
+
+The Bank below half
+
+The Bank of Japan’s flow of funds, published on 17 December, shows the shift. At the end of
+September the Bank held ¥448.8 trillion of JGBs, 45.2% of the market by market value, from 49.0% at
+the end of 2025. Banks took up most of the slack, to 17.2% from 15.2%, as higher yields made bonds a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JGBS INTO 2027
+
+4 OF 6
+
+better use of deposits; insurers fell to 14.9% from 15.8%, and foreign investors rose to 7.5% from 6.8%
+of bonds, excluding bills. The life insurers are the missing buyer. Their liabilities are matched, the new
+solvency rules that pushed them into super-long bonds took effect in fiscal 2025, and at a 4% thirtyyear they are as likely to sell old low-coupon bonds as to buy. Foreigners trade the market more than
+they own it: they were 47.2% of spot and 72.7% of futures trading in 2025, which is why auctions and
+the long end swing on their positioning.
+
+insurers
+15.8% → 14.9%
+
+Exhibit D. Holders of JGBs, excluding T-bills (¥ trillion and share of the total)
+
+Holder
+
+Dec 2025
+
+Share
+
+Sep 2026
+
+Share
+
+Bank of Japan
+
+503.0
+
+49.0%
+
+448.8
+
+45.2%
+
+Banks and other deposit-takers
+
+156.0
+
+15.2%
+
+171.0
+
+17.2%
+
+Insurance companies
+
+161.9
+
+15.8%
+
+148.0
+
+14.9%
+
+Public pensions
+
+71.2
+
+6.9%
+
+78.5
+
+7.9%
+
+Foreigners
+
+69.6
+
+6.8%
+
+74.8
+
+7.5%
+
+Pension funds and households
+
+49.2
+
+4.8%
+
+55.8
+
+5.6%
+
+Sources: Ministry of Finance, Japan, Debt Management Report 2026 (Fig. 2-21) and ‘Breakdown by JGB and T-Bill Holders (Sep. 2026,
+Preliminary Figures)’, from the Bank of Japan’s flow of funds of 17 December 2026. Banks include Japan Post Bank, investment trusts
+and securities firms. Market values.
+
+4.5 The Yen Link
+corr +0.70
+since 2025
+
+Higher yields, weaker yen
+
+Higher Japanese yields were supposed to bring money home and lift the yen. They have not. The dollar
+ended Wednesday at about 161.6 yen, 3.3% above the last close of 2025, after a high of 163.86 on 29
+July and the three-day joint intervention with the US Treasury that followed (Andra Markets 2026232). Since January 2025 the correlation between USD/JPY and the thirty-year JGB yield has been
++0.70: the yen weakened as long yields rose, the pattern of a market that reads higher yields as a fiscal
+risk rather than as a reward. The gap with Treasuries explains part of it, as the Fed out-hiked the Bank,
+but not all: at ten years the US premium widened only from 2.07 to 2.27 points this year. A bond selloff in Tokyo is now a yen sell-off too, which ties the Ministry’s issuance, the Bank’s taper and the
+currency into one problem.
+
+line: 163–164
+
+Exhibit 6. USD/JPY and the thirty-year JGB yield since January 2025 (yen per dollar, left; %, right)
+USD/JPY (left)
+
+163.86,
+29 Jul
+
+30-year JGB, % (right)
+
+165.0
+161.7
+4.0%
+
+160.0
+3.5%
+
+155.0
+150.0
+
+3.0%
+
+145.0
+140.0
+
+2.5%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes (JPY=X), to 23 December 2026; Ministry of Finance, Japan, thirty-year constant-maturity yield.
+Correlation of daily levels, Andra Markets arithmetic.
+
+5.0 Our Reading for 2027
+10y 2.5–3.2%
+30y 3.8–4.5%
+
+Prefer the 10-year to the 30-year
+
+The Bank will hike once or twice more and stop near 2%, which the curve already prices; it is no
+longer the swing factor for long JGBs. Supply is. A ¥40 trillion deficit sold through a shorter calendar,
+a Bank that buys ¥2 trillion a month and insurers that no longer need super-long bonds leave the thirtyand forty-year to foreign and domestic traders who want a premium. We expect the ten-year between
+2.5% and 3.2% in the first half of 2027 and the thirty-year between 3.8% and 4.5%, with new highs
+more likely than a return to 3.5%. We prefer the ten-year, which carries the Bank, to the thirty-year,
+which carries the budget; a further cut to super-long issuance in the fiscal 2027 plan would narrow that
+gap, a yen through 164 would widen it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JGBS INTO 2027
+
+5 OF 6
+
+watch:
+FY27 plan
+
+watch: plan,
+auctions, yen
+
+Three things would move us. The fiscal 2027 issuance plan: a super-long total below this year’s ¥17.4
+trillion, with the extra deficit put into T-bills and floaters, would cap the thirty-year, while an
+unchanged or larger total would test 4.5%. The auctions: a thirty-year bid-to-cover below 3, which
+happened four times in 2024 and 2025 and once in 2026, would say the buyers have gone even at the
+smaller size. And the yen: a break above 164 would bring the Ministry back into the market and, if the
+pattern of 2026 holds, a weaker yen and higher long yields together, the combination of this autumn.
+Exhibit E. Three paths for JGBs into mid-2027
+
+Path
+
+10-year
+
+30-year Trigger
+
+Our odds
+
+Range-bound
+
+2.5–3.2%
+
+3.8–4.5% 1.75% by April, FY27 plan trims super-longs
+
+55%
+
+Long-end sell-off
+
+3.2–3.6%
+
+4.5–5.0% ¥40tn deficit, weak auctions, yen past 164
+
+25%
+
+Rally
+
+2.2–2.5%
+
+3.4–3.8% global slowdown, Bank pauses at 1.5%
+
+20%
+
+Source: Andra Markets judgement, set against the Ministry of Finance curve (Exhibits 1 and 2) and Andra Markets 2026-274.
+
+Exhibit F. The calendar for JGBs into the spring
+
+Date
+
+Event
+
+What to watch
+
+By endDecember
+
+Cabinet approves the fiscal 2027 budget and JGB
+issuance plan
+
+new bonds near ¥40tn; super-long
+size
+
+Early each
+month
+
+Thirty-year auction, ¥600bn
+
+bid-to-cover above 3
+
+21–22 Jan
+
+Bank of Japan meeting and Outlook Report
+
+1.75%? inflation forecasts
+
+Late Jan and Mar Forty-year auctions, ¥300bn
+
+highest yield against 4.125%
+
+January onward
+
+First floating-rate JGBs, if launched
+
+demand from banks
+
+17–18 Mar
+
+Bank of Japan meeting
+
+the consensus date for 1.75%
+
+April
+
+Purchases settle at ¥2tn a month
+
+life insurers’ new-year plans
+
+Sources: Bank of Japan meeting schedule for 2027; Ministry of Finance, FY2026 debt management highlights; press reports on the fiscal
+2027 budget.
+
+reading: the bank has stepped back and the ministry has shortened the
+debt, but a bigger deficit keeps the long end paying. 10y 2.5-3.2%, 30y
+3.8-4.5%; prefer the 10-year
+Methodology and Source Notes
+Method. JGB yields are the Ministry of Finance’s constant-maturity series to 23 December, which differ by a few basis points from
+benchmark issues quoted in the press. The policy rate and the purchase plan are from the Bank of Japan’s statements of 31 July 2024,
+16 June 2026 and 18 December 2026; the 2027 meeting dates from its schedule. Issuance is from the Ministry’s JGB issuance plans
+and highlights for fiscal 2025 and 2026 and its auction results; the primary dealers’ views from the Ministry’s summary of the meeting
+of 14 December; holdings from the Ministry’s breakdowns of the Bank of Japan’s flow of funds. USD/JPY is Yahoo Finance daily
+closes; the ten-year Treasury is FRED (DGS10, DGS30). Secondary and not checked against a primary source: the 22 December gilt
+yields in Exhibit B (Investing.com), the fiscal 2027 budget size (Kyodo) and new bond issuance (Bloomberg, 17 December), the debtservice request, and the 17 December twenty-year auction (Andra Markets 2026-274). The fiscal 2027 budget and issuance plan had
+not been approved at publication; this report previews them. Ranges and odds are the desk’s judgement. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Ministry of Finance, Japan; Bank of Japan; FRED; Yahoo Finance; Kyodo; Bloomberg; Andra Markets 2026-141,
+2026-161, 2026-232, 2026-245 and 2026-274.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JGBS INTO 2027
+
+6 OF 6

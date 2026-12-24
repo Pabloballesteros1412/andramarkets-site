@@ -1,0 +1,854 @@
+Andra Markets · Global Markets Research
+Macro · United States
+
+Thematic Research
+Report No. 2026-304 · Thursday, 24 December 2026
+
+Macro · US Economy
+
+A 4.3% Quarter, a 0.8%
+Nowcast: The US Economy in
+2026 and What Forecasters
+Expect for 2027
+The third estimate confirmed on Wednesday that the US economy grew at a 4.3% annual
+rate in the third quarter, its fastest in two years, carried by consumers and by machines for
+artificial intelligence. The same morning the Atlanta Fed’s tracker cut its estimate for the
+fourth quarter to 0.8%. This report puts the year together engine by engine and sets the
+forecasts for 2027 side by side.
+Global Markets Research · Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Real GDP grew 4.3% at an annual rate in the third quarter, BEA confirmed on
+
+AI: ~47% of
+Q1-Q3 growth
+
+23 December, after 2.5% and 2.2% in the first two; consumer spending was revised down to 3.9% and
+business investment rose 15.4%. Computers and software alone added 1.7 points, and over three
+quarters they account for almost half of the growth the economy has reported. The fourth quarter looks
+very different: the Atlanta Fed’s GDPNow model fell to 0.8% on Wednesday, from 3.2% in late
+October, as imports subtract 2.4 points. The jobs market adds about 70,000 a month with a shrinking
+workforce, core PCE inflation rose to 3.4% in November and the deficit is running at $2.1 trillion a
+year as tariff revenue falls. Forecasters see 2.0-2.5% growth in 2027; we stay at 1.5%. The economy is
+fast where it imports and builds, and slow everywhere else.
+GDP, Q3, annual rate
+
+GDPNow, Q4, 23 Dec
+
+Core PCE, November, y/y
+
+Deficit, 12 months to Nov
+
+4.3%
+
+0.8%
+
+3.4%
+
+$2.12tn
+
+third estimate, 23 Dec; Q2
+2.2%
+
+3.2% on 29 Oct; net
+exports −2.4 pts
+
+headline 3.8%; core
++0.2% m/m
+
+FY2026 $1.99tn; customs
+−25% from peak
+
+Q3 4.3%
+Q4 now 0.8%
+
+core PCE
+3.4% in Nov
+
+Exhibit 1. US real GDP and real private domestic final sales, 2022 to Q3 2026 (% y/y; lower panel: GDP, % annual
+rate)
+Real GDP 2.3%
+
+private demand
+3.4% y/y
+
+Final sales to private domestic purchasers 3.4%
+5.0%
+4.0%
+3.4%
+
+3.0%
+2.3%
+
+2.0%
+
+Real GDP, q/q annualised, %
+2%
+
+Q4 2025:
+shutdown, 0.2%
+
+0%
+2022
+
+BEA · quarterly · to Q3 2026
+
+2023
+
+2024
+
+2025
+
+2026
+
+Andra Markets
+
+Source: BEA via FRED (GDPC1, LB0000031Q020SBEA, A191RL1Q225SBEA), third estimate of 23 December 2026. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A 4.3% QUARTER, A 0.8% NOWCAST
+
+1 OF 6
+
+1.0 The Year in Four Quarters
+advance 3.4%
+second 4.3%
+third 4.3%
+
+Fast, then faster, then slow
+
+The year began from a low base. The federal shutdown held growth to 0.2% at an annual rate in the
+last quarter of 2025, and the economy then grew 2.5% in the first quarter and 2.2% in the second while
+oil jumped on the war with Iran. The third quarter was the surprise. The advance estimate of 3.4% was
+raised to 4.3% in November, and the third estimate published on Wednesday left it at 4.3%: consumer
+spending was revised down to 3.9% from 4.2%, investment and exports up. Gross domestic income,
+the same economy measured from the income side, grew 4.6%, so the strength is not a statistical
+accident, and real final sales to private domestic purchasers, the cleanest gauge of private demand, rose
+5.5%. Over the year to the third quarter the economy grew 2.3%, and current-dollar GDP 6.3% at an
+annual rate in the quarter, a pace that explains why tax receipts outside tariffs have held up. This is the
+economy the Fed described as expanding ‘at a strong pace’ when it raised rates on 9 December (Andra
+Markets 2026-154).
+
+GDI 4.6%
+
+Exhibit A. US real GDP in 2026 by quarter, and what drove it (annual rates, %; contributions in percentage points)
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Q4 GDPNow
+
+Real GDP
+
++0.2
+
++2.5
+
++2.2
+
++4.3
+
++0.8
+
+Consumer spending (growth)
+
++1.9
+
++0.7
+
++3.8
+
++3.9
+
+—
+
+Business investment (growth)
+
++2.1
+
++9.9
+
++9.0
+
++15.4
+
+—
+
+contribution: consumers
+
++1.28
+
++0.49
+
++2.51
+
++2.64
+
++1.24
+
+contribution: business investment
+
++0.30
+
++1.36
+
++1.25
+
++2.14
+
++1.86
+
+of which computers and software
+
++0.42
+
++1.42
+
++1.07
+
++1.71
+
+—
+
+contribution: inventories
+
+−0.04
+
++0.18
+
+−0.53
+
++1.82
+
++0.13
+
+contribution: net exports
+
+−0.25
+
+−0.04
+
+−1.10
+
+−3.14
+
+−2.38
+
+contribution: government
+
+−1.01
+
++0.80
+
+−0.01
+
++0.95
+
++0.37
+
+Sources: BEA NIPA Tables 1.1.1 and 1.1.2 via FRED, third estimate of 23 December 2026; computers and software are information
+processing equipment plus software; Federal Reserve Bank of Atlanta, GDPNow, 23 December 2026 (GDPNow shows business
+investment as a whole; housing, −0.44 in Q4, is not shown).
+
+1.5 The Fourth Quarter
+
+A nowcast in free fall
+
+Exhibit 2. GDPNow estimate of fourth-quarter 2026 real GDP growth, 29 October to 23 December 2026 (%
+annual rate)
+GDPNow, Q4 2026
+
+3.0%
+≈2.6%: what the Fed’s 2.9% for 2026 needs
+
+2.0%
+
+1.0%
+
+0.0%
+
+0.8%
+
+2 Nov
+
+9 Nov
+
+16 Nov
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+0.8% after
+the GDP and
+PCE data
+
+21 Dec
+
+Source: Federal Reserve Bank of Atlanta, GDPNow, model estimates on each update date (atlantafed.org), to 23 December 2026.
+
+nowcast
+3.2% → 0.8%
+
+The tracker the market watches tells a different story about the quarter now ending. The Atlanta Fed’s
+GDPNow model started the fourth quarter at 3.2% on 29 October, peaked at 3.7% in early November
+and has fallen almost without a break since: to 1.5% on 17 December and to 0.8% on 23 December,
+after the GDP revision and November’s spending data. The model still has consumers adding 1.2
+points and business investment 1.9, but it expects net exports to subtract 2.4 and inventories to add
+almost nothing. The weakness is mostly trade arithmetic: imports of equipment are running far ahead
+of exports, and every imported server is a subtraction from GDP even as it is counted in investment. A
+fourth quarter at 0.8% would leave growth for 2026 at 2.4% on the Fed’s fourth-quarter basis, against
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A 4.3% QUARTER, A 0.8% NOWCAST
+
+2 OF 6
+
+Fed needs
+~2.6% in Q4
+for its 2.9%
+
+the 2.9% in its December projections, which needs about 2.6% in the quarter. The first estimate is due
+on 28 January, the day after the Fed’s first meeting of 2027.
+
+2.0 The Machines
+
+Half the growth
+
+Exhibit 3. Contributions to third-quarter 2026 real GDP growth of 4.3% (percentage points, annual rate)
++2.64
+
+Consumer spending
++1.22
+
+Information processing equipment
+Software
+
++0.49
+
+Other business investment
+
++0.43
++1.82
+
+Inventories
+−0.16
+
+Housing
+
+imports take
+back most of it
+
++0.95
+
+Government
+−3.14
+
+Net exports
+−4.00
+
+−3.00
+
+−2.00
+
+−1.00
+
+0.00
+
++1.00
+
++2.00
+
++3.00
+
+Source: BEA NIPA Table 1.1.2 via FRED, third estimate of 23 December 2026. Other business investment is nonresidential fixed
+investment less information processing equipment and software. Andra Markets arithmetic.
+
+1.71 of 4.3
+in Q3
+
+Business investment grew 15.4% at an annual rate in the third quarter, its fastest since 2023, and the
+core of it is the AI build-out. Information processing equipment, which includes the servers and
+networking gear in data centres, added 1.22 points to growth and software 0.49, together 1.71 of the
+4.3 points. Over the first three quarters of 2026 the two added 4.2 points out of a combined 9.0 points
+of annualised growth, about 47%, against 41% in 2025. In real terms spending on information
+processing equipment is up 14% on a year earlier and on software 16%. The hyperscalers’ own
+accounts say the same: the four largest spent $201.9 billion on capital projects in the third quarter alone
+(Andra Markets 2026-178). Two caveats keep us from reading this as a boom in the whole economy.
+Much of the hardware is imported: real imports rose 19% at an annual rate in the quarter and net
+exports subtracted 3.1 points, which offsets a large part of the investment contribution. And the
+investment is concentrated in a few companies that are now borrowing to pay for it (Andra Markets
+2026-222).
+
+4.2 of 9.0
+points, Q1-Q3
+
+Exhibit 4. Real GDP growth and the contribution of information processing equipment and software, Q1 2024 to Q3
+2026 (% annual rate; percentage points)
+
+Q1 2025:
+AI was all
+the growth
+
+Real GDP growth, % annual rate
+
+Computers and software, contribution in points
++4.3
+
++4.0
+
++4.0
+
++3.9
+
++3.6
++3.2
+
++3.0
++2.0
+
++2.5
+
++2.4
++1.4
+
++1.4
+
++2.2
+
++1.1
+
++1.0
+
++1.0
++0.2
+
++0.4
+
++0.6
+
++0.6
+
++0.4
++0.2
+
+Q3 25
+
+Q4 25
+
++0.1
+
++0.0
+
++1.7
+
++1.4
+
+−0.0
+
+Q1 24
+
+Q2 24
+
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: BEA NIPA Tables 1.1.1 and 1.1.2 via FRED (A191RL1Q225SBEA, Y033RY2Q224SBEA, B985RY2Q224SBEA), third estimate of
+23 December 2026. Andra Markets arithmetic.
+
+2.5 The Consumer
+real income
++1.7% y/y
+spending +2.5%
+
+Spending more than earning
+
+Households carried 2.6 points of the third-quarter growth, and November’s report, published with the
+GDP revision, shows they are still spending: real consumer spending rose 0.3% in the month after a
+0.1% fall in October, and is 2.5% higher than a year earlier. Their income is growing more slowly. Real
+disposable income is up 1.7% on the year, because pay rises of 3.0% trail inflation of 3.7% (Andra
+Markets 2026-218), and the gap has been filled by saving less: the saving rate was 4.2% in November,
+near its lowest since 2022. Retail sales were flat in November. Cyber Monday set a record and
+sentiment has recovered from its spring low, but late payments on household debt are the highest since
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A 4.3% QUARTER, A 0.8% NOWCAST
+
+3 OF 6
+
+saving 4.2%
+
+2016 (Andra Markets 2026-192 and 2026-272). Spending that runs ahead of income can last a year; it
+cannot last three, which is why we expect consumers to add closer to one point to growth in 2027 than
+the two and a half of the third quarter.
+
+3.0 Jobs and Workers
+
+Fewer of both
+
+Exhibit 5. US labour force and household employment, January 2024 to November 2026 (millions), with the monthly
+change in nonfarm payrolls (lower panel, thousands)
+Labour force, millions
+
+Household employment, millions
+170.5
+
+170.0
+167.5
+165.0
+
+163.6
+
+162.5
+Nonfarm payrolls, monthly change, thousands
+
+200
+0
+
+Feb −156k
+Nov −6k
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: BLS via FRED (CLF16OV, CE16OV, PAYEMS), seasonally adjusted, to November 2026; no household survey was collected for
+October 2025. Andra Markets arithmetic.
+
++777k in 2026
+≈ 71k a month
+
+An economy growing at 4% would normally be hiring briskly. This one is not. Payrolls rose by
+777,000 between December 2025 and November 2026, about 71,000 a month, with three months of
+falls: February, July and November’s −6,000 (Andra Markets 2026-156). Unemployment nevertheless
+fell from 4.5% a year ago to 4.0%, because the workforce is shrinking. The household survey counts
+170.5 million people in the labour force, no more than in January and a million below the peak of
+November 2025, most of that removed in January with the annual population revision, as baby
+boomers retire and net immigration slows; participation is down to 61.8%. Weekly jobless claims were
+181,000 in the week to 19 December, matching the lowest of the year, so there is no sign of layoffs.
+Output is rising faster than employment, which is another way of saying productivity is strong, the
+point Chair Warsh made on 9 December. It also means the economy can grow at 2% with almost no
+new jobs, and that a payroll print near zero on 8 January need not signal a downturn.
+
+3.5 Prices
+
+labour force
+flat since
+January
+
+Core PCE moves the wrong way
+
+Exhibit 6. Consumer price inflation, January 2023 to November 2026: CPI, core CPI, PCE and core PCE (% y/y)
+CPI
+
+Core CPI
+
+PCE
+
+PCE 3.8%
+core PCE 3.4%
+
+Core PCE
+
+6.0%
+5.0%
+4.0%
+
+3.8%
+3.7%
+3.4%
+
+3.0%
+2.0%
+
+Fed target 2%
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BLS and BEA via FRED (CPIAUCSL, CPILFESL, PCEPI, PCEPILFE), seasonally adjusted; no CPI was collected for October
+2025, so October 2026 has no CPI year-on-year figure. Andra Markets arithmetic.
+
+core PCE
+3.3% → 3.4%
+
+Inflation is the part of the year that has not improved. Consumer prices rose 3.7% in the year to
+November and core prices 2.9% (Andra Markets 2026-219). The PCE index, the Fed’s measure, rose
+0.1% in November and 3.8% on the year; the core index rose 0.2% and 3.4%, up from 3.3% in
+October, so the gauge the Fed targets moved away from it in the first month after the hike. The
+quarterly figures look better: core PCE prices rose 2.6% at an annual rate in the third quarter, revised
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A 4.3% QUARTER, A 0.8% NOWCAST
+
+4 OF 6
+
+up 0.1 point on Wednesday, which shows how much of the annual rate was made in the first half, when
+energy fed through to airfares and transport. The year-on-year rates will fall in the spring as the war’s
+price spike drops out, but the Fed has said it is looking at breadth and at services, where the pressure is.
+
+4.0 The Deficit and the Tariffs
+
+Q3 core PCE
+2.6% annualised
+
+Less revenue, more interest
+
+Exhibit 7. Federal deficit, rolling 12-month total, January 2023 to November 2026 ($ trillion), and customs duties
+in the national accounts, quarterly ($ billion, annual rate)
+Deficit, 12 months, $tn (left)
+
+Customs duties, $bn annual rate (right)
+
+2.20
+
+350
+
+2.10
+
+300
+
+2.00
+
+250
+
+1.90
+
+tariffs fell
+after 20 Feb
+
+200
+
+1.80
+150
+
+1.70
+
+100
+
+1.60
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: US Treasury, Monthly Treasury Statement, via FRED (MTSDS133FMS), twelve-month sums by Andra Markets; BEA NIPA Table
+3.2 via FRED (B235RC1Q027SBEA), shown as a step for each quarter, to Q3 2026.
+
+FY26 $1.99tn
+≈ 6.2% of GDP
+
+The government ran a deficit of $1.99 trillion in fiscal 2026, about 6.2% of GDP on our arithmetic, and
+the twelve-month total reached $2.12 trillion in November, after a deficit of $586.6 billion in the first
+two months of fiscal 2027, 28% more than a year earlier (Andra Markets 2026-220). Tariffs, which
+were meant to close part of the gap, are bringing in less. Customs duties in the national accounts
+peaked at an annual rate of $367 billion at the end of 2025 and were $275 billion in the third quarter,
+25% lower, after the Supreme Court struck down the emergency tariffs on 20 February and about $145
+billion was refunded; duties now equal about 7% of imports, from 12.7% (Andra Markets 2026-177).
+Net interest and defence do the rest: in October and November net interest rose 17.6% to $210.2
+billion, more than the $205.6 billion spent on defence, itself up 24% with the war, and interest is the
+line that will not reverse while the average rate on the debt keeps rising. New duties of up to 35% on
+14 economies, proposed by the trade representative, could restore some revenue in 2027. The deficit is
+set to stay near 6% of GDP, financed so far with bills.
+
+5.0 2027: What Forecasters Expect
+range
+1.5% to 2.5%
+
+watch net
+exports and
+claims
+
+Two per cent, give or take
+
+The forecasts for 2027 cluster around 2%. The Fed’s December projections put growth at 2.5% on a
+fourth-quarter basis, with unemployment at 4.2% and core PCE inflation at 2.7%. The OECD sees
+2.4%. The Philadelphia Fed’s Survey of Professional Forecasters of 16 November expects 2.3% on an
+annual-average basis, quarterly rates of 2.1-2.2%, unemployment of 4.3% and job gains of only 63,000
+a month; its Livingston Survey of 11 December sees 2.0% in both halves of the year, consumer prices
+up 2.8% and a ten-year yield of 5.0% at the end of 2027. Our own base case, set out in our outlook
+(Andra Markets 2026-165), is 1.5%, the lowest of the group, because we expect consumers to slow as
+real incomes lag, net exports to keep subtracting while the build-out is imported, and two more Fed
+hikes to bite on housing and credit. All the forecasts share one assumption we think is fragile: that
+investment in AI keeps growing at double-digit rates in a year when its financing has become dearer.
+The data in the next five weeks will test the forecasts before the year has begun. December payrolls on
+8 January will show whether the workforce is still shrinking; December CPI on 13 January and the Fed
+on 27 January decide whether rates rise a third time; and the first estimate of fourth-quarter GDP on 28
+January will show whether the trade drag is as large as the nowcast says. If it is, the year ends with
+growth of about 2.4%, a respectable number built on an uneven base. Two things would make us raise
+our 2027 forecast toward the consensus: real incomes growing again as energy prices fall out of the
+inflation rate in the spring, and a narrower trade gap as the first wave of data-centre equipment is
+installed. Two would make us cut it: a first quarter of falling payrolls with rising jobless claims, which
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+customs
+$367bn →
+$275bn
+annual rate
+
+A 4.3% QUARTER, A 0.8% NOWCAST
+
+5 OF 6
+
+SPF: 63k jobs
+a month
+
+would show that the slowdown has reached employers, and a cut in capital budgets by any of the
+largest spenders when they report in late January.
+Exhibit 8. Forecasts of US real GDP growth in 2027 (%)
++2.5%
+
+Fed, December SEP
+
++2.4%
+
+OECD
+
++2.3%
+
+Survey of Professional Forecasters
+
++1.5%
+
+Andra Markets base case
+0.0%
+
+ours: lowest
+
++2.0%
+
+Livingston Survey
+
++0.5%
+
++1.0%
+
++1.5%
+
++2.0%
+
++2.5%
+
+Sources: Federal Reserve SEP, 9 December 2026 (Q4/Q4 median); OECD Economic Outlook, 4 December 2026, as reported in Andra
+Markets 2026-165; Federal Reserve Bank of Philadelphia, Survey of Professional Forecasters, 16 November 2026 (annual average,
+median) and Livingston Survey, 11 December 2026 (average of the two half-year rates); Andra Markets 2026-165.
+
+Exhibit B. The 2027 forecasts side by side
+
+Forecaster
+Fed SEP (9 Dec)
+
+Real GDP Unemployment Inflation
+2.5% Q4/Q4
+
+4.2% core PCE 2.7%
+— —
+
+Rates
+funds 4.6% end-2027
+
+OECD (4 Dec)
+
+2.4%
+
+—
+
+SPF (16 Nov)
+
+2.3% annual
+
+4.3% core PCE 2.5%
+Q4/Q4
+
+Livingston (11 Dec)
+
+2.0% each
+half
+
+4.2% Dec CPI 2.8% annual
+
+3m bill 4.30%, 10y 5.00%
+
+Andra Markets (11
+Dec)
+
+1.5%
+
+— core PCE 2.6%
+
+upper bound 4.75%, 10y
+4.8%
+
+—
+
+Sources: Federal Reserve SEP, 9 December 2026 (medians); OECD Economic Outlook, 4 December 2026, as reported in Andra Markets
+2026-165; Federal Reserve Bank of Philadelphia, Survey of Professional Forecasters, 16 November 2026, and Livingston Survey, 11
+December 2026 (medians); Andra Markets 2026-165 (base case, 55% probability). Definitions differ: the Fed and our base case are
+fourth quarter on fourth quarter, the SPF is annual average and the Livingston figures are half-year annual rates.
+
+reading: 2026 was a 2.4% year built on imported machines and
+spending ahead of income. forecasters see 2% in 2027; we see 1.5%,
+and the trade gap decides the first quarter
+Methodology and Source Notes
+Method. This report is based on BEA’s third estimate of third-quarter 2026 GDP and its Personal Income and Outlays for November,
+both released on 23 December 2026, with the underlying series taken from FRED (and the previous vintage from ALFRED); the
+Federal Reserve Bank of Atlanta’s GDPNow estimates to 23 December; BLS employment and price data via FRED to November; the
+Monthly Treasury Statement via FRED; and the Philadelphia Fed’s Survey of Professional Forecasters (16 November) and Livingston
+Survey (11 December). Year-on-year rates, twelve-month deficit sums, the share of growth from computers and software (a sum of
+annualised quarterly contributions), the 2026 total implied by GDPNow and the Q4 growth the Fed’s projection needs are Andra
+Markets arithmetic. We use information processing equipment plus software as a proxy for AI investment; it includes spending
+unrelated to AI and excludes data-centre buildings, and the role of imported hardware in the trade drag is the desk’s reading, not a
+BEA breakdown. Secondary and not checked against a primary source here: the OECD forecast, the hyperscalers’ capital spending, the
+$145 billion of tariff refunds, the ratio of duties to imports, the USTR proposal and the Supreme Court date, all as reported in Andra
+Markets 2026-165, 2026-177 and 2026-178. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. US Bureau of Economic Analysis; US Bureau of Labor Statistics; US Treasury, Bureau of the Fiscal Service;
+Federal Reserve Bank of Atlanta (GDPNow); Federal Reserve Bank of Philadelphia (SPF, Livingston Survey); Federal Reserve Board
+(SEP); Federal Reserve Bank of St. Louis (FRED, ALFRED); Andra Markets 2026-154, 2026-156, 2026-165, 2026-177, 2026-178,
+2026-192, 2026-218, 2026-219, 2026-220, 2026-222 and 2026-272.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+A 4.3% QUARTER, A 0.8% NOWCAST
+
+6 OF 6

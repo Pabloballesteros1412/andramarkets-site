@@ -1,0 +1,806 @@
+Andra Markets · Global Markets Research
+Global Equities · Semiconductor Equipment
+
+Thematic Research
+Report No. 2026-296 · Tuesday, 22 December 2026
+
+Sector Analysis · Applied Materials, Lam Research, KLA, Tokyo Electron and ASML after the House vote of 21
+December
+
+Chip Equipment in 2026:
+Record Orders, Half the June
+Price, and a Bill on the
+President’s Desk
+The makers of chipmaking tools are having their best year: wafer fab equipment spending
+is forecast to rise by a third in 2026 and again in 2027, and every one of the big four
+reported record sales this autumn. Their shares have still lost about half their value since
+June and lag the chip index by 23 points. On Monday Congress sent the President a bill
+that would curb their sales and service in China. This report reads the spending, memory,
+the results, China, the rules, ASML’s place and the price.
+Global Markets Research · Semiconductors Desk · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of Applied Materials, Lam Research, KLA and Tokyo
+from June highs
+−46% to −56%
+
+Electron is up 20.2% in 2026 to Monday’s close, against 43.0% for the Philadelphia semiconductor
+index, and each of the four is 46% to 56% below its closing high of late June or early July. The
+business has gone the other way. SEMI raised its forecast for wafer fab equipment to $156.7 billion
+this year, up 34.1%, and another 32% in 2027; Applied reported record sales of $10.41 billion, up 53%,
+Lam a first 40% operating margin and Tokyo Electron a forecast of 51% sales growth for its year to
+March. The shares trade on Washington and on AI spending, not on orders. On 21 December the House
+passed the Export Controls Modernization Act, 331 to 0, a day after the Senate, and with it the
+MATCH Act, which would restrict tools and their servicing in China, where these companies made
+25% to 36% of their latest quarter’s sales. Applied, Lam and KLA fell 3.1% to 3.8% that day while the
+chip index lost 0.7%. The orders are real; the discount is the price of China, and it is wider than the
+risk.
+Equipment four, 2026
+
+Wafer fab equipment, 2026
+
+China, latest quarter
+
+House vote, 21 Dec
+
++20.2%
+
+$156.7bn
+
+25-36%
+
+331-0
+
+equal-weighted, local
+currency; SOX +43.0%
+
++34.1% (SEMI, 9 Dec);
+2027 +32.0%
+
+of sales: Applied 25%,
+KLA 34%, Lam 35%
+
+Export Controls
+Modernization Act, with
+MATCH
+
+1.0 A Year of Two Halves
+AMAT high
+$723.00, 30 Jun
+
+House 331-0
+on 21 Dec
+
+Up 150% to June, down half since
+
+The four rose together into the summer on bigger AI and memory budgets: the basket was 152% higher
+on 30 June, when Applied closed at its record of $723.00. The second half took most of it back. The
+worst days were 5 November, when the chip index lost more than 10% in a day (Andra Markets 202692) and Applied 13.6%, and 20 November, when a report of an SEC inquiry into Nvidia’s accounting
+took about 10% off each US name; the best was 23 November, after Nvidia reinstated Jensen Huang,
+when they rose 14.5% to 15.0% (Andra Markets 2026-286). Lam fell 11.8% on 22 October after record
+results, because its guide for the December quarter implied growth of only 5%. KLA split its shares ten
+for one in June and Tokyo Electron five for one on 1 October, so prices before then are adjusted. The
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+basket +20.2%
+SOX +43.0%
+
+CHIP EQUIPMENT IN 2026
+
+1 OF 6
+
+splits: KLA 10:1,
+TEL 5:1
+
+chip index has recovered faster: it gained 15.2% on 16 and 17 December, its best two days since
+November 2002, while the equipment basket lagged.
+Exhibit 1. The equipment four against the Philadelphia semiconductor index in 2026 (31 December 2025 = 100), with
+the gap in points
+
+EQUIPMENT FOUR (R1) 120.2
+
+PHLX SEMIS (R1) 142.9
+
+basket peak
+251.9, 30 Jun
+
+S&P 500 (R1) 107.4
+
+5 Nov: chip index −10%+
+
+250.0
+200.0
+150.0
+142.9
+120.2
+107.4
+
+100.0
+
+gap −22.8 pts:
+widest of 2026
+
+50
+
+Basket minus chip index (pts)
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026. The basket is the equal-weighted average of Applied
+Materials, Lam Research, KLA (dollars) and Tokyo Electron (yen, carried forward on US trading days), each rebased. Lower panel:
+basket minus the index, points. Andra Markets arithmetic.
+
+Exhibit 2. Change in 2026 to 21 December: the equipment makers, the chip index and the S&P 500 (%, local
+currency)
+
+every one
+below the index
+
++11.7%
+
+Lam Research
+
++21.0%
+
+KLA
+Applied Materials
+
++23.6%
+
+ASM International
+
++24.0%
+
+Tokyo Electron
+
++24.5%
++31.7%
+
+ASML (Nasdaq, $)
+
++40.6%
+
+ASML (Amsterdam, €)
+
++43.0%
+
+PHLX semiconductor index
+S&P 500
+0.0%
+
++7.4%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026 (Tokyo Electron from 30 December, its last session of
+2025). ASML in Amsterdam (euros) and on Nasdaq (dollars); ASM International in Amsterdam. Andra Markets arithmetic.
+
+2.0 Spending: A Third More, Twice
+WFE 2026
+$156.7bn
+
+SEMI, 9 December
+
+The industry’s customers are spending more than anyone planned in January. SEMI’s year-end
+forecast, published at SEMICON Japan on 9 December, puts wafer fab equipment at $156.7 billion in
+2026, up 34.1% from a record $116.9 billion in 2025, followed by growth of 32.0% in 2027 and 15.8%
+in 2028, to $239.6 billion. Total equipment sales, including test and packaging tools, are forecast at
+$182 billion this year. The companies say the same. KLA raised its estimate for the market to about the
+mid-$150 billion range in October and expects more than $200 billion in 2027; Applied expects its
+chip equipment business to grow more than 40% in calendar 2026. The limit is no longer budgets but
+fab space and the toolmakers’ own supply chains: KLA ties its second-half growth to capacity coming
+on line at its long-lead-time suppliers, and ASML says its 2027 and 2028 capacity is short of demand
+(Andra Markets 2026-237). The largest single buyer points the same way. TSMC kept its 2026 capital
+budget at $60 billion to $64 billion, said spending from 2026 to 2028 would be ‘significantly higher’
+than in the previous three years, and its board approved another $40.9 billion of capital appropriations
+on 10 November; capacity for its 2nm family is to more than double in 2027 (Andra Markets 2026184). Foundry and logic were still 58% of Applied’s chip equipment sales in its fourth quarter and
+about 72% of KLA’s process control systems in September. The companies are growing faster than the
+market they sell into: in their latest quarters Applied’s revenue was 53% higher than a year earlier,
+Lam’s 54% and ASML’s 55%, against SEMI’s 34% for the market, with KLA at 29% and Tokyo
+Electron’s first half at 41%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP EQUIPMENT IN 2026
+
+2 OF 6
+
+KLA: 2027
+> $200bn
+
+Exhibit 3. Wafer fab equipment spending, 2025 to 2028 ($ billion)
+239.6
+
+250.0
+
++34%, +32%,
++16%
+
+206.8
+
+200.0
+156.7
+
+150.0
+
+116.9
+
+100.0
+50.0
+0.0
+
+2025
+
+2026 forecast
+
+2027 forecast
+
+2028 forecast
+
+Source: SEMI year-end total equipment forecast, 9 December 2026, as reported by VLSI Korea and others (the SEMI release itself was
+not accessible to us). 2027 is $156.7 billion grown by SEMI’s 32.0%, Andra Markets arithmetic. 2026 to 2028 are forecasts (grey).
+
+3.0 Memory and HBM Lead the Mix
+DRAM tools
+$46.1bn, +65%
+
+DRAM tools +65%
+
+The fastest-growing part of the market is memory. SEMI expects equipment for DRAM to rise 65% to
+$46.1 billion this year and for NAND to reach $16.6 billion, against $80.4 billion for foundry and
+logic, still the largest part but the slowest-growing. The reason is high-bandwidth memory: each HBM
+stack needs more wafers, more etch and deposition steps and more inspection than standard DRAM,
+and the memory makers are sold out for 2027 (Andra Markets 2026-277). The mix shows in the
+results. DRAM was 33% of Applied’s chip equipment sales in its fourth quarter, from 28% a year
+earlier; KLA expects memory to be about 40% of its process control systems in the December quarter,
+84% of it DRAM; ASML expects its memory system sales to rise about 75% this year. Micron plans
+about $24 billion of net capital spending in the first half of its fiscal 2027, and Samsung’s and SK
+hynix’s new fabs take tools into 2027. Memory is also where the cycle turns fastest: in past downturns
+it was the first to cut spending, and Micron’s guide of 7% growth for the quarter to February is the first
+sign that growth is flattening at the top.
+
+Applied: DRAM
+33% of systems
+
+Exhibit A. Latest quarter and guidance
+
+Company (quarter)
+
+Revenue
+
+Y/Y
+
+Gross margin*
+
+EPS* Next-quarter guide
+
+Applied Materials (to 25 Oct)
+
+$10.41bn
+
++53%
+
+50.6%
+
+$4.16 $11.1bn ± 0.5; EPS $4.35
+
+Lam Research (to 27 Sep)
+
+$8.22bn
+
++54%
+
+52.4%
+
+$2.20 $8.60bn ± 0.4; EPS $2.33
+
+KLA (to 30 Sep)
+
+$4.14bn
+
++29%
+
+62.7%
+
+$1.22 $4.7bn ± 0.2; EPS $1.44
+
+Tokyo Electron (half to 30 Sep)
+
+¥1,667bn
+
++41%
+
+n/a
+
+¥166.13 year to Mar: ¥3.70tn, +51%
+
+ASML (to 28 Sep)
+
+€11.66bn
+
++55%
+
+57.5%
+
+€12.95 €14.2-15.2bn; GM ≈ 57%
+
+Sources: Applied Materials, Lam Research and KLA results 8-Ks (12 November, 21 October, 28 October 2026) and KLA’s letter to
+shareholders; Tokyo Electron consolidated results of 30 October 2026 (first half, Japanese GAAP, operating margin 30.4%); ASML thirdquarter release as in Andra Markets 2026-237. *Non-GAAP for the US companies; ASML and Tokyo Electron as reported. Per-share
+figures after the KLA and Tokyo Electron splits.
+
+4.0 Results: Records Everywhere
+Lam op. margin
+40.0%, a first
+
+And guides that only met hopes
+
+Every company beat its own guide. Applied’s fiscal fourth quarter brought record revenue of $10.41
+billion, non-GAAP earnings of $4.16 a share, up 92%, and $2.0 billion of buybacks; for the year it
+made $34.45 billion and $12.89 a share. Lam’s revenue rose 22% in a quarter to $8.22 billion and its
+operating margin reached 40.0% for the first time. KLA’s revenue rose 29% to $4.14 billion on a
+62.7% gross margin, and it expects second-half sales about 25% above the first. Tokyo Electron raised
+its forecast for the year to March to ¥3.70 trillion of sales and ¥1.17 trillion of operating profit, up 51%
+and 87%, after a first half 41% higher. The guides were the problem for the shares: each points to
+growth of 5% to 14% in the next quarter, steady rather than accelerating, and KLA’s includes a lower
+share from China. The market wanted acceleration and got records. Cash returns rose with profits:
+Applied paid out $4.75 billion in its fiscal year, $3.18 billion of it in buybacks. Costs are the other
+pressure: KLA guided to a non-GAAP gross margin of 62.5% for the December quarter and said the
+high price of memory chips used in its own systems is offsetting gains elsewhere. Lam held operating
+expenses to $1.02 billion, about 12% of revenue, which is how its operating margin reached 40%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP EQUIPMENT IN 2026
+
+3 OF 6
+
+TEL FY op. profit
+> ¥1tn
+
+5.0 China and the New Law
+Senate 20 Dec;
+House 21 Dec
+
+331 to 0, a day after the Senate
+
+China is still the largest single market for these companies, and the share went up again in the autumn.
+It was 35% of Lam’s sales in the September quarter, from 26% in June, 34.5% of KLA’s, 36.4% of
+Tokyo Electron’s according to its call, and 25% of Applied’s, down from 29% a year earlier; ASML’s
+China share of system sales rose to 23%. On 10 December the House blocked debate on the defence
+bill that carried the MATCH Act (Andra Markets 2026-237). Congress then moved the export rules on
+their own: on 20 December the Senate passed the Export Controls Modernization Act by unanimous
+consent, and on 21 December the House passed it 331 to 0. It folds in the MATCH Act, which would
+restrict exports of chipmaking tools that Chinese suppliers cannot replace in sufficient quantity, using a
+test of whether domestic tools can meet 75% of China’s demand, and would extend the limits to
+repairs, software updates and remote support for tools already installed, and would push allied
+producers to match the controls. It also carries the AI Overwatch and Chip Security Acts on AI chips.
+The White House has not said whether the President will sign it. The Netherlands and the European
+Union objected to rules that reach their companies’ sales, and China objected to the bill, TheElec
+reported.
+
+75% test: can
+China replace it?
+
+Exhibit 4. China’s share of each company’s sales in its latest quarter (%)
+40.0%
+
+36.4%
+
+35.0%
+
+outlooks:
+all lower
+
+34.5%
+
+30.0%
+
+25.4%
+
+23.0%
+
+20.0%
+10.0%
+0.0%
+
+Tokyo Electron
+
+Lam Research
+
+KLA
+
+Applied Materials
+
+ASML (systems)
+
+Sources: Lam Research 8-K (quarter to 27 September); KLA 10-Q (34.5%); Applied Materials 8-K (quarter to 25 October); Tokyo
+Electron, July-September, from its results call as reported by VLSI Korea (secondary); ASML, share of system sales in the third quarter,
+from press reports of its results (Andra Markets 2026-237).
+
+servicing:
+the new risk
+
+Every company already expects China to shrink. KLA sees it in the high 20s percent of sales for
+calendar 2026 and lower in the December quarter; ASML expects about 20% this year; and Applied’s
+share has fallen to 25% from 29% a year earlier. What the new law adds is service. Support for an
+installed base is the steadiest income these companies have, and Lam’s customer support revenue alone
+was $2.49 billion in the September quarter, though the company does not say how much of it is
+Chinese. The bill leaves the list of covered tools to the Commerce Department, so the details would be
+known only months after it becomes law.
+Exhibit 5. The day of the House vote: change on Monday 21 December (%)
+KLA
+
+tools fell,
+chips held
+
+−3.8%
+
+Tokyo Electron (22 Dec)
+
+−3.2%
+
+Applied Materials
+
+−3.2%
+
+Lam Research
+
+−3.1%
+−1.8%
+
+ASML (Nasdaq)
+
+−0.7%
+
+PHLX semiconductor index
+
++0.7%
+
+S&P 500
+−4.0%
+
+−3.0%
+
+−2.0%
+
+−1.0%
+
+0.0%
+
++1.0%
+
+Source: Yahoo Finance closes. Tokyo Electron is shown for Tuesday 22 December, its first session after the vote (it fell 0.7% on Monday,
+before the vote). Andra Markets arithmetic.
+
+6.0 ASML Among Them
+ASML €1,295.40
++40.6% in 2026
+
+The best of a weak group
+
+ASML has held up best of the five. Its Amsterdam shares closed on Monday at €1,295.40, up 40.6%
+this year and 24.7% below their June record, and its US shares are up 31.7% as the euro fell. It sells the
+one tool no one else makes, its 2026 sales guide rose three times to €44 billion to €45 billion, and it
+says it cannot build enough machines for 2027 and 2028 (Andra Markets 2026-237). Its China
+exposure is lower than its peers’ and already limited: it cannot sell EUV there and expects about 20%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP EQUIPMENT IN 2026
+
+4 OF 6
+
+of sales from China this year. The MATCH Act reaches ASML through immersion DUV and servicing,
+which Bernstein put at up to 16% of revenue in the worst case. The American companies carry more
+China revenue and more competition from Chinese toolmakers such as AMEC, Naura and Piotech,
+which a ban would help.
+
+7.0 Valuation
+AMAT 18.3x
+run-rate
+
+18 to 31 times earnings
+
+On each company’s guide for its next quarter, multiplied by four, Applied trades at 18.3 times earnings,
+Lam at 20.5 times and KLA at 25.5 times; Tokyo Electron is on 22.4 times its forecast for the year to
+March and ASML on about 31 times our estimate of its 2026 earnings (Andra Markets 2026-237).
+Those are lower multiples than in June, when the same companies were valued at roughly twice
+today’s prices on lower earnings, and close to those of Nvidia (13 times, Andra Markets 2026-286) at
+the bottom and the chip index at the top. KLA and ASML earn their premiums with the highest
+margins and, in ASML’s case, the only EUV machines. The run-rate method flatters a peak: if 2027
+spending grows the 32% SEMI expects, earnings rise with it; if it grows half that, these multiples are
+fair rather than cheap. Applied is the cheapest, with the lowest China share of the three US companies.
+
+KLA premium:
+process control
+
+Exhibit B. The equipment makers at the close of 21 December 2026
+
+Company
+
+Close
+
+2026
+
+From high
+
+Market value
+
+EPS used
+
+P/E
+
+Applied Materials
+
+$317.75
+
++23.6%
+
+−56.1%
+
+$254bn
+
+$17.40
+
+18.3x
+
+Lam Research
+
+$191.13
+
++11.7%
+
+−55.9%
+
+$240bn
+
+$9.32
+
+20.5x
+
+KLA
+
+$147.04
+
++21.0%
+
+−51.3%
+
+$192bn
+
+$5.76
+
+25.5x
+
+Tokyo Electron
+
+¥8,545
+
++24.5%
+
+−45.8%
+
+≈ $120bn
+
+¥381.69 (FY)
+
+22.4x
+
+ASML (Amsterdam)
+
+€1,295.40
+
++40.6%
+
+−24.7%
+
+≈ €496bn
+
+≈ €42 (2026)
+
+≈ 31x
+
+PHLX semiconductor index
+
+10,125.62
+
++43.0%
+
+−30.8%
+
+Sources: Yahoo Finance closes (split-adjusted); next-quarter non-GAAP EPS guides times four for Applied, Lam and KLA; Tokyo
+Electron’s forecast for the year to March 2027; ASML’s 2026 EPS of about €42, the estimate in Andra Markets 2026-237, on about 383
+million shares. Market values use diluted shares from the releases; Tokyo Electron at ¥161.69 per dollar. Andra Markets arithmetic.
+
+7.5 Three Ways 2027 Can Go
+SEMI case:
+$207bn
+
+What the price already assumes
+
+The price matters more than the forecast. If wafer fab equipment grows the 32% SEMI expects, to
+about $207 billion, the companies’ sales grow broadly with it and, if earnings only keep pace with
+sales, today’s multiples fall by a quarter, to roughly 14 to 24 times 2027 earnings. If growth halves, to
+about 16%, the market still reaches a record $182 billion and the shares are fairly valued at today’s
+prices. Only a flat year, with spending held at 2026’s $157 billion while China falls, would justify the
+fall since June, and none of the four companies or SEMI is forecasting that. The memory makers are
+the swing: DRAM tools were the largest part of the 2026 increase, and memory is the part of the
+market that has cut fastest in past downturns.
+Exhibit D. Three cases for wafer fab equipment in 2027
+
+Case
+
+WFE 2027
+
+Change What it takes
+
+Our read for the shares
+
+SEMI forecast
+
+$206.8bn
+
++32% AI and HBM budgets hold; China steady
+
+cheap: 14-24x 2027 earnings
+
+Half the growth
+
+$181.8bn
+
++16% memory slows; China falls a fifth
+
+fair at today’s prices
+
+Flat year
+
+$156.7bn
+
+0% AI budgets cut; MATCH list wide
+
+the June fall was right
+
+Sources: SEMI forecast of 9 December 2026 as reported (secondary); other cases are Andra Markets assumptions and arithmetic, not
+forecasts by SEMI or the companies.
+
+8.0 What to Watch, and Our Reading
+prefer KLA,
+ASML
+
+A signature, then January
+
+Three things decide the next three months: whether the President signs the bill, what the list of covered
+tools contains, and the 2027 guides in late January, when Lam, KLA and ASML report and TSMC sets
+its budget. We are buyers of the group on weakness, led by KLA and ASML, whose order books are
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP EQUIPMENT IN 2026
+
+5 OF 6
+
+flat 2027:
+still a record
+
+the deepest and whose China exposure is the most defensible, and would add Lam, the most exposed to
+China and to memory, once the list shows how much of its service business is at risk. Applied sits
+between them and is the cheapest. The case is simple: spending is forecast to rise by a third next year,
+the shares have halved, and the worst version of the China rules is close to priced at a 23-point
+discount to the chip index. It breaks if the hyperscalers cut 2027 budgets or if memory makers pause
+after a year of record prices.
+
+risks: budgets,
+memory, the list
+
+The risks run in both directions. A cut to 2027 AI budgets by the largest cloud companies would reach
+the toolmakers within two quarters, and a pause by the memory makers after a year of record prices
+would hit Lam and Tokyo Electron first. A wide list of covered tools, reaching servicing and maturenode equipment, would cut Chinese revenue faster than the companies now plan and help AMEC,
+Naura and Piotech at home. A slower ramp at TSMC’s 2nm fabs or a delay to the new memory fabs in
+Korea would shift orders into 2028 rather than cancel them, but the shares would not wait. The upside
+is a narrow list, or a veto: with the shares this far below June, the first sign that China revenue is safer
+than feared would be worth more than another record quarter.
+Exhibit C. The calendar for chip equipment
+
+Date
+
+Event
+
+Why it matters
+
+Pending
+
+President’s decision on the bill
+
+MATCH Act: tools and servicing in China
+
+After signature
+
+Commerce list of covered tools
+
+which products and services are restricted
+
+Mid-Jan 2027
+
+TSMC Q4 results and 2027 capex
+
+the largest buyer’s budget
+
+Late Jan 2027
+
+Lam, KLA and ASML results
+
+first 2027 market views
+
+Late Jan 2027
+
+SK hynix and Samsung Q4 results
+
+2027 memory capex and HBM plans
+
+Early Feb 2027
+
+Tokyo Electron Q3 results
+
+China share; forecast for the year
+
+Mid-Feb 2027
+
+Applied Materials Q1 FY2027 results
+
+$11.1bn guide; China share
+
+Sources: ABC News and TheElec (citing Reuters) on the bill; company releases; Andra Markets 2026-147 and 2026-184. Results dates
+follow each company’s usual timetable and are not yet confirmed.
+
+reading: record orders, half the June price. wafer fab equipment +34%
+this year and +32% next, but a bill on the President’s desk reaches
+China sales and service. buy on weakness: KLA and ASML first, Lam
+after the list
+Methodology and Source Notes
+Method. This report is based on the results 8-Ks of Applied Materials (12 November 2026), Lam Research (21 October 2026) and
+KLA (28 October 2026), KLA’s letter to shareholders and 10-Q, Tokyo Electron’s consolidated results of 30 October 2026, and
+ASML’s third-quarter release as covered in Andra Markets 2026-237. SEMI’s forecast of 9 December is as reported by VLSI Korea,
+Securities.io and others; Tokyo Electron’s China share is from its results call as reported by VLSI Korea; The bill’s votes and
+provisions are from ABC News and TheElec, citing Reuters; these are secondary sources, and we have not read the enrolled text. The
+chip index’s two-day gain is as reported by Longbridge and HK MoneyClub. Share prices are Yahoo Finance closes to 21 December
+2026 (Tokyo Electron also 22 December). Run-rate multiples (next-quarter guidance times four, a simple measure that ignores
+seasonality), market values and the three 2027 cases are Andra Markets arithmetic, not forecasts by the companies. Data as of 22
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Applied Materials, Lam Research, KLA (SEC EDGAR: 8-K, 10-Q); KLA letter to shareholders; Tokyo Electron;
+SEMI; Yahoo Finance; ABC News; TheElec; Reuters; VLSI Korea; Andra Markets 2026-92, 2026-147, 2026-170, 2026-184, 2026237, 2026-277 and 2026-286.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP EQUIPMENT IN 2026
+
+6 OF 6
+
+add Lam on
+the list

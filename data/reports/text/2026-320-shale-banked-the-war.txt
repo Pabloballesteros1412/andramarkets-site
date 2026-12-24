@@ -1,0 +1,1083 @@
+Andra Markets · Global Markets Research
+Equities · Oil and Gas
+
+Thematic Research
+Report No. 2026-320 · Thursday, 24 December 2026
+
+Equities · US shale producers, closes of Wednesday 23 December
+
+Shale Banked the War: US
+Producers Enter 2027 Cheaper
+Than the Majors
+West Texas crude averaged $87 this year, a third more than in 2025, and US output reached
+a record 14.2 million barrels a day. The producers spent the windfall on debt, mergers and
+buybacks rather than on a drilling boom, and their shares rose less than oil or the majors.
+This report covers prices, output and rigs, EOG, Diamondback, Occidental,
+ConocoPhillips, Devon and EQT, consolidation and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. WTI’s front month closed at $81.29 on 23 December, up 41.6% this year and
+US output
+14.19 mb/d,
++2.7% y/y
+
+28% below its early-April high, after attacks on tankers and Saudi terminals lifted Brent about $10 in a
+week. Spot WTI averaged $86.98 in 2026 against $65.39 in 2025. US crude output was
+14.19 million barrels a day in the week to 18 December, 2.7% more than a year earlier, and the oil rig
+count rose to 476, its highest since April 2025. The five oil producers we follow rose 28.4% on
+average, against 34.5% for Exxon and Chevron, and trade on free cash flow yields of 8-14% against
+the majors’ 8-9%. The money went to the balance sheet and to deals: Devon bought Coterra, EQT is
+buying Range, Occidental repaid $10.4 billion. At $70-85 in 2027 shale stays the cheaper way to own
+oil; we prefer EOG and ConocoPhillips.
+WTI front month, 23 Dec
+
+$81.29
++41.6% in 2026; 2026
+average spot $86.98
+
+US crude output, week to
+18 Dec
+
+14.19 mb/d
++2.7% on a year (EIA)
+
+US oil rigs, 18 Dec
+
+Five shale producers v
+
+476
+
+majors
+
++70 on a year (Baker
+Hughes)
+
+WTI $81.29
++41.6% in 2026
+
+shale +28.4%
+majors +34.5%
+
++28.4%
+against +34.5% for Exxon
+and Chevron
+
+Exhibit 1. WTI and Brent crude, front-month futures since July 2025 ($ per barrel), with Henry Hub natural gas
+below ($ per MMBtu)
+BRENT FRONT MONTH (R1) 91
+
+war in late
+February;
+peak in April
+
+WTI FRONT MONTH (R1) 81
+
+WTI $112.95, early April
+
+120
+100
+91
+81
+80
+
+WTI $81.29, 23 Dec
+
+$69.50, end of June
+
+60
+
+Henry Hub natural gas, front month ($ per MMBtu)
+5.0
+
+gas −3.9%
+in 2026
+
+0.0
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+NYMEX AND ICE VIA YAHOO FINANCE, DAILY, 01JUL2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (CL=F, BZ=F, NG=F), NYMEX and ICE front-month futures, daily closes, 1 July 2025 to 23 December 2026.
+Continuous front-month series jump at each roll.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SHALE IN 2026
+
+1 OF 6
+
+1.0 Prices: The War Paid for the Year
+spot WTI
+2026 avg $86.98
+2025: $65.39
+
+WTI $87 on average
+
+For US producers 2026 was the best price year since 2022. Spot WTI averaged $86.98 a barrel to 22
+December, 33% more than in 2025, by the Energy Information Administration’s daily series on FRED.
+The war with Iran that began in late February lifted the front month from $67 at the end of February to
+$112.95 in early April; a June memorandum that reopened shipping took it back to $69.50 by the end
+of June (Andra Markets 2026-146); a second surge carried it to $104.12 on 30 October. Then the
+agencies started to count a surplus, the US House voted to curb the war and Israel changed
+government, and WTI fell to $77.20 on 11 December (2026-163 and 2026-187). Last week brought it
+back: tankers were struck in Iraqi waters and the Houthis hit Saudi product terminals, and Brent gained
+about $10 in the week to Tuesday, Oilprice.com reported. WTI closed at $84.34 on Tuesday and fell
+3.6% to $81.29 on Wednesday. Gas did not join in: Henry Hub’s front month is 3.9% lower this year at
+$3.54, and Permian producers were paid less than nothing for gas at the Waha hub in the second
+quarter.
+
+Q2 $95.65
+Q3 $87.11
+Q4 $92.53
+
+Exhibit A. Oil and gas in 2026: the levels that matter
+
+Benchmark
+
+31 Dec
+2025
+
+23 Dec
+Change
+2026
+
+WTI, front month ($/bbl)
+
+57.42
+
+81.29
+
++41.6%
+
+112.95, early
+Apr
+
+86.98
+
+Brent, front month ($/bbl)
+
+60.85
+
+90.65
+
++49.0%
+
+118.35, late
+Mar
+
+96.07
+
+Henry Hub, front month ($/MMBtu)
+
+3.69
+
+3.54
+
+−3.9%
+
+7.46, late Jan
+
+3.38
+
+2026 high
+
+2026 average,
+spot
+
+Diamondback realised gas, Q2
+($/Mcf)
+
+−2.15
+
+Occidental realised US gas, Q2
+($/Mcf)
+
+−1.48
+
+Sources: Yahoo Finance front-month futures; FRED (EIA spot WTI Cushing, Brent and Henry Hub, DCOILWTICO, DCOILBRENTEU,
+DHHNGSP), averages from 2 January to 22 December 2026; Diamondback and Occidental third-quarter 2026 results (Form 8-K),
+second-quarter realisations before hedges.
+
+2.0 Output and Rigs: A Record Without a Boom
+oil rigs 476,
+highest since
+April 2025
+
+More oil, careful budgets
+
+The industry grew, but not like 2014 or 2018. Domestic crude production was 14.19 million barrels a
+day in the week to 18 December, against 13.83 million a year earlier, the EIA’s weekly report shows;
+crude exports were 3.96 million barrels a day and the Strategic Petroleum Reserve held 259.4 million
+barrels, 153.5 million fewer than a year ago, as Washington drew on it during the war. Baker Hughes
+counted 476 oil rigs on 18 December, up from 406 a year earlier. The Dallas Fed’s fourth-quarter
+survey of Texas, Louisiana and New Mexico producers, published on 16 December, shows why the
+response was measured: firms set their 2027 budgets on $73 WTI on average, against $59 for 2026,
+expect $79 at the end of 2027, and 72% of producers would not change activity if oil stayed above
+their budget price. The survey’s business activity index fell to 20.1 from 38.8. In March they said a
+new well needs $66 on average and $59 for large firms; existing wells cover their costs at about $43.
+
+2027 budget
+WTI $73,
+up from $59
+
+Exhibit 2. The prices shale plans on and the prices it gets: Dallas Fed survey answers against WTI ($ per barrel)
+100
+80
+59
+
+60
+
+79
+
+73
+
+66
+
+81
+
+87
+
+budget $73
+spot $81
+
+59
+
+43
+
+40
+20
+0
+
+Old wells
+
+New, large
+
+New, all
+
+Budget 26
+
+Budget 27
+
+End-27 view WTI 23 Dec
+
+WTI avg 26
+
+Sources: Federal Reserve Bank of Dallas Energy Survey, first quarter 2026 (25 March; breakevens) and fourth quarter 2026 (16
+December; budget and expected prices); Yahoo Finance (CL=F); FRED (DCOILWTICO). Survey figures are averages across responding
+firms.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SHALE IN 2026
+
+2 OF 6
+
+Exhibit B. US supply and the producers’ mood
+
+Measure
+
+Latest
+
+A year earlier
+
+Change Source
+
+Crude output, week to 18 Dec (kb/d)
+
+14,194
+
+13,825
+
++2.7% EIA WPSR
+
+Crude exports (kb/d)
+
+3,961
+
+3,616
+
++9.5% EIA WPSR
+
+Commercial crude stocks (mb)
+
+423.3
+
+424.8
+
+−0.4% EIA WPSR
+
+Strategic reserve (mb)
+
+259.4
+
+413.0
+
+−37.2% EIA WPSR
+
+Oil rigs, 18 Dec
+
+476
+
+406
+
++17.2% Baker Hughes
+
+Dallas Fed business activity
+
+20.1
+
+38.8 (Q3)
+
+Dallas Fed Q4
+
+Dallas Fed oil output index
+
+32.1
+
+20.7 (Q3)
+
+Dallas Fed Q4
+
+Sources: EIA Weekly Petroleum Status Report for the week ending 18 December 2026; Baker Hughes rig count of 18 December as
+reported by Reuters (secondary); Federal Reserve Bank of Dallas Energy Survey, fourth quarter 2026. Survey indexes are diffusion
+indexes; above zero means expansion.
+
+3.0 The Six Producers: Volumes Up, Payouts Mixed
+EOG oil
+$86.72/bbl
+in Q3
+
+Q3 2026 results
+
+The third-quarter results, filed in late October and early November, show companies that sold oil near
+$87 and kept their spending close to plan. EOG produced 1.43 million barrels of oil equivalent a day,
+550,000 of them oil, at a realised $86.72 a barrel, and its nine-month free cash flow of $6.5 billion, by
+its own measure, was 75% higher than a year earlier. Diamondback raised its oil guidance to about
+524,000 barrels a day and its capital budget only to $3.95-4.00 billion; it plans five electric frac fleets
+in 2027. ConocoPhillips raised its dividend 11% and returned $3.4 billion in the quarter, on track for
+45% of operating cash flow. Occidental cut its debt to $10.0 billion. Devon, in its first full quarter with
+Coterra, produced 1.67 million barrels equivalent a day and gave the only 2027 outlook so far:
+oil growth of 1-3% to about 525,000 barrels a day for $5.3 billion of capital after the Eagle Ford sale.
+EQT sold 583 billion cubic feet equivalent, 8% less than a year earlier, after curtailing output when gas
+was cheap.
+
+Devon 2027:
+oil +1-3%,
+capex $5.3bn
+
+Exhibit C. The six producers in the third quarter of 2026
+
+EOG Diamondback Occidental ConocoPhillips
+
+Devon
+
+EQT
+
+Output (kboe/d)
+
+1,433
+
+1,034
+
+1,427
+
+2,302
+
+1,668
+
+6.3 Bcfe/d
+
+of which oil (kb/d)
+
+550
+
+525
+
+n.d.
+
+L48: 1,517*
+
+553
+
+gas
+
+$86.72/bbl
+
+$87.30/bbl
+
+$85.91/bbl
+
+9M cash flow (CFO,
+$bn)
+
+11.45
+
+8.02
+
+9.22
+
+18.92
+
+8.14
+
+5.19
+
+9M capex ($bn)
+
+4.61
+
+2.96
+
+4.47
+
+9.11
+
+3.62
+
+1.90
+
+9M dividends +
+buybacks ($bn)
+
+4.41
+
+1.86
+
+1.01
+
+8.47
+
+1.57
+
+0.31
+
+Quarterly dividend
+
+$1.02
+
+$1.18
+
+$0.28
+
+$0.93
+
+$0.32
+
+$0.17
+
+Dividend change
+
+flat
+
++7.3%
+
++7.7%
+
++11%
+
+flat
+
++3%
+
+Realised price
+
+$61.40/boe $79.54/bbl† $2.72/Mcfe
+
+Sources: company third-quarter 2026 results (Form 8-K) and Form 10-Q cash flow statements via SEC EDGAR XBRL. *ConocoPhillips’
+Lower 48 output in kboe/d. †Devon’s realised oil price includes hedges. Capex is cash paid for oil and gas property; Diamondback’s
+buybacks include $509 million bought from a related party. Occidental’s dividend change compares the third and second quarters.
+
+4.0 Where the Money Went: Debt and Deals
+Oxy repaid
+$10.4bn
+in 2026
+
+Consolidation, again
+
+The windfall went first to balance sheets. Occidental retired $10.4 billion of debt in nine months,
+helped by the sale of OxyChem, and tendered for $2.0 billion more in December. Devon repaid $1.25
+billion after closing its all-stock merger with Coterra on 7 May and plans to cut gross debt to $9 billion
+early next year with the $4.2 billion it gets for its Eagle Ford assets from Crescent Energy. The second
+use was consolidation, because the best Permian and Marcellus acreage is finite:
+49% of Dallas Fed respondents say inventory is the main motive for deals in 2027. EQT agreed on 26
+October to buy Range Resources in an all-stock deal worth more than $50 billion including debt,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SHALE IN 2026
+
+3 OF 6
+
+49% of M&A
+is for
+inventory
+
+which it says lowers its free cash flow breakeven to under $2 per MMBtu. Diamondback is buying out
+its Double Eagle partners in the Midland Basin for 15.56 million shares and $2.15 billion of cash.
+Buybacks came third, and at three of the six they were small.
+Exhibit D. Shale’s 2026 deals
+
+Announced
+
+Deal
+
+Terms
+
+Status
+
+2026, closed 7
+May
+
+Devon merges with Coterra
+
+all stock, 0.70 DVN per
+CTRA
+
+closed; $1bn synergies by
+end-2027
+
+8 Oct
+
+Devon sells Eagle Ford to Crescent
+
+$4.2bn cash, ≈ 4% of
+output
+
+closing early 2027
+
+26 Oct
+
+EQT buys Range Resources
+
+all stock, 0.987 EQT per
+RRC
+
+closing Q1 2027; S-4 filed
+14 Dec
+
+2 Nov
+
+Diamondback buys 7.5% of Solitude
+gas pipe
+
+Permian to Katy
+
+done; Devon took 25%
+
+16 Nov
+
+Diamondback buys Double Eagle
+stake
+
+15.56m shares +
+$2.15bn cash
+
+term loan signed 10 Dec
+
+18 Nov
+
+Occidental debt tender
+
+pools raised to $2.0bn
+
+early results 3 Dec
+
+Sources: Devon (8-K, 8 October and 5 November 2026), EQT and Range joint release (8-K, 26 October), EQT Form S-4 (14 December),
+Diamondback (8-K, 2 and 16 November and 14 December), Occidental (8-K, 18 November and 4 December), all on SEC EDGAR.
+Devon–Coterra terms and closing date from Devon’s merger filings.
+
+5.0 Shares and Valuation: Behind Oil, Behind the Majors
+shale five
+peaked 30 Oct
+at +52.3%
+
+A 6-point gap
+
+The shares followed oil up and down, but with less amplitude than oil, and less than the majors. An
+equal-weighted basket of EOG, Diamondback, Occidental, ConocoPhillips and Devon is up 28.4% this
+year, against 34.5% for Exxon and Chevron and 41.6% for WTI; at its peak on 30 October it was up
+52.3%. ConocoPhillips (+44.6%) and EOG (+39.4%), the two with the biggest buybacks, did best;
+Diamondback (+14.5%) and Devon (+17.0%), the two that spent most on deals, did worst of the five.
+Smaller Permian names did better still: APA is up 70.0% and Permian Resources 45.5%. The gas
+producers lost: EQT is down 10.0% and Expand Energy 22.8% as Henry Hub fell. The market is
+paying less for shale cash than for the majors’: on nine months of cash flow, annualised, the shale
+names yield 8-14% in free cash flow against 7.7% for Exxon and 9.3% for Chevron, but the majors
+hand more of it back.
+
+EQT −10.0%
+Expand −22.8%
+
+Exhibit 3. Five shale producers, Exxon and Chevron, and the S&P 500 in 2026 (31 December 2025 = 100), with
+WTI’s change below (%)
+SHALE FIVE, EQUAL WEIGHT (R1) 128
+
+EXXON AND CHEVRON (R1) 134
+
+S&P 500 (R1) 108
+
+shale peak +52.3%, 30 Oct
+
+shale fell
+further after
+30 October
+
+140
+
+134
+128
+
+120
+108
+
+100
+100%
+
+WTI front month, % change since 31 December 2025
+
+50%
+0%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (EOG, FANG, OXY, COP, DVN, XOM, CVX, ^GSPC, CL=F), 31 December 2025 to 23 December
+2026; equal-weighted averages, Andra Markets arithmetic. Price returns, dividends excluded.
+
+Devon shares
+621m → 1,140m
+
+Three things explain the discount. Shale reinvests more of its cash: capital spending took 37-48% of
+operating cash flow at the six in nine months, against 35% at Exxon and 31% at Chevron, because a
+shale well declines fast and must be replaced. The deals were paid in shares: Devon’s share count rose
+from 621 million in April to 1,140 million in October, Diamondback is issuing 15.56 million and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SHALE IN 2026
+
+4 OF 6
+
+reinvests
+37-48% of
+cash flow
+
+Range’s holders will own 27% of the new EQT. And part of the output is gas that the Permian could
+not sell at a profit for much of the year. None of this is a reason to avoid the group, but it is why the
+market wants a higher yield from it.
+Exhibit 4. Price return of US oil and gas producers, the majors and the benchmarks in 2026, to 23 December (%)
++70.0%
+
+APA
+Ovintiv
+Permian Resources
+ConocoPhillips
+WTI crude, front month
+EOG Resources
+Energy Select SPDR (XLE)
+Chevron
+ExxonMobil
+S&P Oil & Gas E&P ETF (XOP)
+Occidental
+Devon
+Diamondback
+S&P 500
+Henry Hub gas, front month
+EQT
+Expand Energy
+
++47.2%
++45.5%
++44.6%
++41.6%
++39.4%
++37.6%
++36.8%
++32.3%
++29.6%
++26.3%
++17.0%
++14.5%
++7.8%
+
+oil names
+up, gas
+names down
+
+−3.9%
+−10.0%
+−22.8%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Price returns, dividends excluded. Futures are continuous
+front-month series.
+
+Exhibit 5. Free cash flow yield and cash returned to shareholders, first nine months of 2026 annualised (% of
+market value on 23 December)
+Free cash flow yield
+
+Dividends and buybacks
+
+8.2
+
+7.7
+
+9.3
+7.7
+
+7.1
+
+5.2
+
+5.0
+0.0
+
+12.3
+
+12.2
+
+12.0
+
+10.0
+
+5.8
+
+4.3
+2.6
+
+EOG
+
+shale earns
+more, pays
+out less
+
+14.5
+
+14.0
+
+15.0
+
+Diamondback
+
+6.0
+
+1.4
+
+Occidental ConocoPhillips
+
+Devon
+
+EQT
+
+ExxonMobil
+
+Chevron
+
+Sources: SEC EDGAR XBRL (Form 10-Q): operating cash flow less cash capital spending, and dividends plus buybacks, January to
+September 2026, multiplied by 4/3; shares outstanding from the latest 10-Q cover; Yahoo Finance closes of 23 December. Devon includes
+Coterra only from May. Andra Markets arithmetic.
+
+Exhibit E. Valuation against the majors, 23 December
+
+Price
+
+Market value
+
+FCF yield*
+
+Cash returned*
+
+Payout of FCF
+
+Dividend yield
+
+EOG
+
+$146.37
+
+$75.9bn
+
+12.0%
+
+7.7%
+
+64%
+
+2.8%
+
+Diamondback
+
+$172.18
+
+$48.1bn
+
+14.0%
+
+5.2%
+
+37%
+
+2.7%
+
+Occidental
+
+$51.93
+
+$51.9bn
+
+12.2%
+
+2.6%
+
+21%
+
+2.2%
+
+ConocoPhillips
+
+$135.37
+
+$160.1bn
+
+8.2%
+
+7.1%
+
+86%
+
+2.7%
+
+Devon
+
+$42.86
+
+$48.8bn
+
+12.3%
+
+4.3%
+
+35%
+
+3.0%
+
+EQT
+
+$48.24
+
+$30.2bn
+
+14.5%
+
+1.4%
+
+9%
+
+1.4%
+
+ExxonMobil
+
+$159.18
+
+$649.3bn
+
+7.7%
+
+5.8%
+
+74%
+
+2.7%
+
+Chevron
+
+$208.50
+
+$409.8bn
+
+9.3%
+
+6.0%
+
+65%
+
+3.4%
+
+Sources: as Exhibit 5. *Nine months annualised. Dividend yield is the latest declared quarterly dividend times four over the 23 December
+close (Exxon $1.07 for the fourth quarter). Operating cash flow includes working-capital swings, which were large at Chevron in the first
+quarter.
+
+6.0 Our Reading: 2027
+budget $73;
+futures
+$81
+
+Cheaper oil, same discipline
+
+Next year’s oil price will be lower than this year’s and shale has budgeted for it. The Dallas Fed’s
+producers plan on $73, the IEA still sees a surplus of 2.5 million barrels a day (2026-163), OPEC+ has
+put off its quotas until June (2026-150), and the EIA expects US crude output of 14.3 million barrels a
+day in 2027, barely more than now (2026-146). Chevron has cut its 2027 shale budget by 15% to about
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SHALE IN 2026
+
+5 OF 6
+
+EIA: US crude
+14.3 mb/d
+in 2027
+
+$5.0 billion (2026-187). At $75 WTI the free cash flow of EOG, Diamondback and Devon would
+shrink by a fifth to a quarter or more, by our rough estimate, leaving yields of about 9-10%, still above
+the majors’ today. We prefer EOG and ConocoPhillips, which return most of their cash and have the
+deepest inventory, and Devon once the Eagle Ford money arrives; Diamondback is cheaper but must
+digest Double Eagle. Gas is a separate trade: the EIA sees Henry Hub at $2.91 in 2027 (2026-251), so
+EQT’s case rests on Range’s synergies. The risk is a peace deal that reopens Iran’s exports and pushes
+WTI below $65, where shale stops growing.
+Exhibit F. Three cases for 2027 (WTI, average, $ per barrel)
+
+Case
+
+Range
+
+Odds What it takes
+
+For shale
+
+Weak
+
+60-70
+
+30% peace, Iran’s barrels back, OPEC+ adds
+
+flat output, buybacks cut
+
+Central
+
+70-85
+
+50% a slow surplus, attacks at sea
+
+output +1-3%, payouts held
+
+Strong
+
+85-100
+
+20% the war widens to the Gulf’s terminals
+
+FCF yields above 15%
+
+Source: Andra Markets estimates; the ranges are for the year’s average, not single days. Reference points from the Dallas Fed survey
+(budget $73, expected $79 at end-2027) and the IEA (Andra Markets 2026-163).
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly
+
+EIA output and Baker Hughes rigs
+
+whether $80 brings more drilling
+
+Early 2027
+
+Devon’s Eagle Ford sale closes
+
+buybacks above $1bn a quarter
+
+Q1 2027
+
+EQT–Range shareholder votes and close
+
+the largest US gas producer
+
+Feb 2027
+
+Q4 results and 2027 budgets
+
+EOG, Diamondback, Oxy, Conoco guidance
+
+31 Mar 2027
+
+Dallas Fed Energy Survey, Q1
+
+breakevens and budgets
+
+June 2027
+
+OPEC+ ministerial meeting
+
+quotas for 2027
+
+Sources: Devon and EQT filings (SEC EDGAR); Federal Reserve Bank of Dallas; Andra Markets 2026-150 and 2026-163. Companies
+have not yet announced their fourth-quarter dates.
+
+reading: shale banked $87 oil and spent it on debt and deals, not a
+drilling boom. at $70-85 in 2027 its free cash yields stay near the
+majors’ today; own the producers that pay out, EOG and Conoco
+Methodology and Source Notes
+Method. Daily oil and gas prices are front-month futures from Yahoo Finance and EIA spot prices from FRED; averages run to 22
+December. US output, exports and stocks are from the EIA’s Weekly Petroleum Status Report for the week to 18 December. Company
+figures are from third-quarter 2026 releases and Form 10-Q filings on SEC EDGAR, read through XBRL; free cash flow is operating
+cash flow less cash capital spending, which differs from each company’s own measure, and nine months are annualised. Rig counts
+(Baker Hughes, via Reuters), the cause of the pre-Christmas rally (Oilprice.com) and the EIA’s 2027 forecasts as cited in earlier Andra
+Markets reports are secondary. The Dallas Fed survey is primary but reflects a sample of firms. The fall in free cash flow at $75 is our
+rough estimate from third-quarter oil volumes and realised prices after an assumed 21% tax, not company guidance. Share returns are
+price returns. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED (EIA); EIA Weekly Petroleum Status Report; Federal Reserve Bank of Dallas; EOG,
+Diamondback, Occidental, ConocoPhillips, Devon, EQT, ExxonMobil and Chevron (SEC EDGAR); Baker Hughes via Reuters;
+Oilprice.com; Andra Markets 2026-146, 2026-150, 2026-163, 2026-187 and 2026-251.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SHALE IN 2026
+
+6 OF 6
