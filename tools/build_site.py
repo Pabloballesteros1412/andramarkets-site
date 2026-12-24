@@ -55,6 +55,7 @@ import page_chart_of_the_day  # noqa: E402
 import page_central_banks  # noqa: E402
 import live_page_data  # noqa: E402
 import page_live_markets  # noqa: E402
+import page_split_screen  # noqa: E402
 import page_recession_watch  # noqa: E402
 import page_market_history  # noqa: E402
 import page_crypto  # noqa: E402
@@ -1136,11 +1137,13 @@ THEME_BOOT = (
     "var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();"
     # a signed-in reader (assets/account.js keeps the session): the header says Account, not Sign in
     "try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}"
+    # inside a pane of Split screen (split-screen/): no header, footer or sky (assets/gear.css). Another site's frame throws.
+    "try{if(self!==top&&/\\/split-screen\\/$/.test(top.location.pathname))document.documentElement.classList.add('in-pane')}catch(e){}"
 )
 
 # The space in three depths (assets/space.js) under the same conditions as that script: motion allowed.
-SPACE_BOOT = ("try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches)"
-              "document.documentElement.classList.add('has-space')}catch(e){}")
+SPACE_BOOT = ("try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches"
+              "&&!document.documentElement.classList.contains('in-pane'))document.documentElement.classList.add('has-space')}catch(e){}")
 SPACE_HTML = ('<div class="space" aria-hidden="true"><i class="space__cloud"></i>'
               '<i class="space__far"></i><i class="space__near"></i></div>\n')
 
@@ -1260,7 +1263,7 @@ def page(notes, cal):
         desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav>{lang_menu()}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a></nav>{gear_menu("")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#forum" aria-label="Forum"></a><a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
@@ -1574,7 +1577,11 @@ def nav_menu(base):
     for key, name, intro, links in NAV_GROUPS:
         if key in GROUP_MAPS:
             # These groups have no panel: their sections are all on their map (owner, 15 and 19 Nov 2026).
-            groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{GROUP_MAPS[key][0]}">{name}</a></div>')
+            # In the phone menu the name opens the group's sections where it stands (owner, 24 Dec 2026).
+            secs = "".join(f'<a href="{base}{href}">{label}</a>' for label, href, _ in links)
+            groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{GROUP_MAPS[key][0]}">{name}</a>'
+                          f'<button class="nav__fold" type="button" aria-expanded="false" aria-controls="nav-{key}">{name}{icon("caret-down")}</button>'
+                          f'<div class="nav__sec" id="nav-{key}"><div>{secs}<a class="nav__all" href="{base}{GROUP_MAPS[key][0]}">All of {name}</a></div></div></div>')
             continue
         items = "".join(
             f'<li style="--k:{k}"><a href="{base}{href}">{nav_chart(href)}<span class="nav__name"><span class="nav__label">{label}</span>{icon("arrow-right")}</span>'
@@ -1590,6 +1597,8 @@ def nav_menu(base):
       </div>""")
     for name, href in NAV_LINKS:
         groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{href}">{name}</a></div>')
+    # phones only: the bar has no room for these two words
+    groups.append(f'<div class="nav__acct"><a href="{base}account/">{ACCOUNT_WORDS}</a><a href="{base}contact/">Contact us</a></div>')
     groups.append(lang_row("langs nav__langs"))
     sep = "\n      "
     return f'<nav class="nav" id="site-nav" aria-label="Primary">{sep}{sep.join(groups)}\n    </nav>'
@@ -1602,10 +1611,6 @@ def nav_menu(base):
 # Beside the date of what stays in English in every language (a close note, an FX analysis, the
 # week's block of Interview Prep): hidden in English, translated in the others (theme.css).
 IN_ENGLISH = '<span class="in-en">In English</span>'
-LANG_CARET = ('<svg class="lang__caret" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0'
-              'l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg>')
-
-
 def lang_row(cls="langs"):
     """The five languages in a row, each named in its own language: the footer, the foot of the
     phone menu, the homepage's closing screen."""
@@ -1614,13 +1619,25 @@ def lang_row(cls="langs"):
     return f'<nav class="{cls}" aria-label="Language" translate="no">{links}</nav>'
 
 
-def lang_menu():
-    """The language's code in the bar, which opens the list (assets/site.js, assets/home.js)."""
-    items = "".join(f'<li><a href="{{{{lang:{c}}}}}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == "en" else ""}>{n}</a></li>'
+# The gear at the right end of every bar (owner-approved mock, 24 Dec 2026: docs/proposals/split-screen-gear.html):
+# Settings, with no word. It holds the account, Contact, the five languages and Split screen (assets/gear.css, assets/lang.js).
+GEAR = ('<svg class="gear__i" viewBox="0 0 256 256" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A112.1,112.1,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.62a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.08,8.08,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8.08,8.08,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z"/></svg>')
+SPLIT_ICONS = {1: '<path d="M.5.5h19v13H.5z"/>', 2: '<path d="M.5.5h19v13H.5zM10 .5v13"/>',
+               3: '<path d="M.5.5h19v13H.5zM10 .5v13M10 7h9.5"/>', 4: '<path d="M.5.5h19v13H.5zM10 .5v13M.5 7h19"/>'}
+
+
+def gear_menu(base, here=""):
+    """here: the address of the page itself when it is one of the menu's own ("account/", "contact/")."""
+    langs = "".join(f'<a href="{{{{lang:{c}}}}}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == "en" else ""}>{n}</a>'
                     for c, n, *_ in i18n.LANGS)
-    return (f'<div class="lang" translate="no"><button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" '
-            f'aria-label="Language"><span data-lang-code>EN</span>{LANG_CARET}</button>'
-            f'<ul class="lang__list" id="lang-list">{items}</ul></div>')
+    page = lambda path, words: f'<a href="{base}{path}"{" aria-current=\"page\"" if here == path else ""}>{words}</a>'
+    split = "".join(f'<a href="{base}split-screen/?n={n}" data-split="{n}"{" aria-current=\"true\"" if n == 1 else ""}>'
+                    f'<svg viewBox="0 0 20 14" aria-hidden="true">{SPLIT_ICONS[n]}</svg><span>{word}</span></a>'
+                    for n, word in ((1, "Off"), (2, "Two"), (3, "Three"), (4, "Four")))
+    return (f'<div class="gear"><button class="gear__btn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="gear-menu">{GEAR}</button>'
+            f'<div class="gear__menu" id="gear-menu">{page("account/", ACCOUNT_WORDS)}{page("contact/", "Contact")}'
+            f'<div class="gear__part"><p>Language</p><nav class="gear__langs" aria-label="Language" translate="no">{langs}</nav></div>'
+            f'<div class="gear__part gear__part--split"><p>Split screen</p><nav class="gear__split" aria-label="Split screen">{split}</nav></div></div></div>')
 
 
 def site_header(home, base, nav=True):
@@ -1636,12 +1653,9 @@ def site_header(home, base, nav=True):
     legal = "" if nav else (f'<p class="site-header__legal"><a href="{base}legal/"><span>For information only.</span> '
                             f'<span>Not investment advice.</span></a>'
                             f'<a href="{base}privacy/">Privacy and cookies</a></p>')
-    # Contact us (owner, 8 Nov 2026): at the right end of the bar, after the search or the legal
-    # line, as plain words: no line beside it, and no shortcut hint beside the search (owner,
-    # 11 Nov 2026). Phones (520px and below) hide it with every header button: there it sits
-    # at the foot instead: in the footer and, on the homepage, on the closing screen.
+    # Contact us, the account and the languages are in the gear (owner, 24 Dec 2026). Phones (520px and below) have
+    # no gear: there they sit at the foot, in the footer and the menu.
     # The forum is a group of the menu (NAV_LINKS), not a word here.
-    contact = f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>'
     # The mark beside the name; the name is the link home. (The mark was the theme switch
     # until the site became one dark theme, 11 Nov 2026.)
     return f"""<header class="site-header{'' if nav else ' site-header--home'}">
@@ -1653,9 +1667,7 @@ def site_header(home, base, nav=True):
     {menu}
     {search}
     {legal}
-    {lang_menu()}
-    {contact}
-    <a class="btn btn--sm btn--ghost contact-btn" href="{base}account/">{ACCOUNT_WORDS}</a>
+    {gear_menu(base)}
     {menu_btn}
   </div>
 </header>"""
@@ -1809,7 +1821,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 <meta property="og:image:alt" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="{base}assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-{"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")))}{head}
+{"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")) + ("gear.css",))}{head}
 {SPECULATION}
 </head>
 <body data-base="{base}"{' data-daily' if daily else ""}{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
@@ -4211,6 +4223,8 @@ def library_page(docs):
         f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
+    topics = '<button type="button" data-topic="" aria-pressed="true">All</button>' + "".join(
+        f'<button type="button" data-topic="{k}" aria-pressed="false">{name}</button>' for k, name, _ in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
   <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
@@ -4220,6 +4234,12 @@ def library_page(docs):
     <h1 class="page__title">Research Library</h1>
   </section></div>
   <div class="uni__find" role="search"><label for="uni-q">Search the documents</label><input id="uni-q" type="search" placeholder="Search {len(docs)} documents" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="uni-found" aria-expanded="false"><ol id="uni-found" role="listbox" aria-label="Documents found" hidden></ol></div>
+  <div class="uni__view" role="group" aria-label="View"><button type="button" data-view="galaxy" aria-pressed="true">Galaxy</button><button type="button" data-view="list" aria-pressed="false">List</button></div>
+  <section class="uni__flat" aria-label="Documents">
+    <div class="uni__topics" role="group" aria-label="Topic">{topics}</div>
+    <div class="uni__meta"><span class="uni__n" role="status"></span><select aria-label="Date" data-i18n-run><option value="0">Any date</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 3 months</option></select></div>
+    <div class="uni__rows"></div>
+  </section>
   <p class="uni__hint">Drag to move · Scroll to zoom · Right-drag to turn</p>
   <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{esc(MCP_URL)}</span><button type="button" class="uni__copy">Copy</button></p>
   <p class="uni__foot"><span class="uni__soon" data-uni-soon>Your mind <em>Coming soon</em></span><button type="button" data-uni-note hidden>New note</button><button type="button" data-uni-mind aria-pressed="false" hidden>Your mind</button><button type="button" data-uni-home hidden>See the whole galaxy</button></p>
@@ -4790,7 +4810,7 @@ def account_page():
         desc="Sign in to your Andra Markets account, or create one.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav>{lang_menu()}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a></nav>{gear_menu("../", "account/")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <main id="main">
 <section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
@@ -8297,7 +8317,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
 
 
 def main():
@@ -8469,7 +8489,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "split-screen",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

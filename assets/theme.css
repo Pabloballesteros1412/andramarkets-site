@@ -42,8 +42,6 @@ h1,h2,.page__title,.report__title,.section-title,.sim-title,.nav__title,.cn__nam
 .btn,.btn--ghost,.btn--sm{height:auto;min-height:44px;padding:0;border:0!important;background:none!important;color:var(--ink)!important;font-size:.8125rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;box-shadow:none}
 .btn::after{content:"";flex:none;width:44px;height:9px;margin-left:16px;background:linear-gradient(currentColor,currentColor) left center/100% 1px no-repeat;-webkit-mask:none;clip-path:polygon(0 0,calc(100% - 5px) 0,100% 50%,calc(100% - 5px) 100%,0 100%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .btn:hover::after{transform:translateX(8px)}
-.site-header .contact-btn::after{display:none}
-.site-header .contact-btn{padding-right:0}
 .btn .icon,.btn svg{display:none}
 /* numbers */
 .kpi__level,.mv{font-weight:400}
@@ -540,18 +538,25 @@ a.nav__btn{display:inline-flex}
 .tools-map--teal.is-live ol ol a:hover,.tools-map--teal.is-live ol ol a:focus-visible,.tools-map--teal.has-pick ol ol a.is-on{color:#c4f6f1}
 .tools-map--violet.is-live ol ol a:hover,.tools-map--violet.is-live ol ol a:focus-visible,.tools-map--violet.has-pick ol ol a.is-on{color:#ddd0ff}
 
-/* The phone menu now that every group is a link to its map (owner, 19 Nov 2026): the four names
-   in large type, one under another, each with a line of its map's colour. */
+/* The phone menu (owner-approved, 24 Dec 2026: docs/proposals/movil-facil.html): each group's name opens its sections
+   under it, one group at a time; the last line of each opens the group's map. Without JavaScript the names are links. */
+.nav__fold,.nav__sec,.nav__acct{display:none}
 @media (max-width:960px){
-  html.js .nav{display:flex;flex-direction:column;justify-content:center;gap:6px;padding-bottom:14vh}
-  html.js a.nav__btn{display:flex;align-items:center;justify-content:space-between;min-height:84px;font-size:2.25rem;font-weight:300;letter-spacing:-.02em;color:var(--ink);border-bottom:1px solid var(--rule)!important;text-decoration:none}
-  html.js a.nav__btn::after{content:"";width:34px;height:1px;background:currentColor;opacity:.7}
-  html.js .nav__group:nth-child(1) a.nav__btn::after{background:#ac90ff;opacity:1}
-  html.js .nav__group:nth-child(3) a.nav__btn::after{background:#ffbe6e;opacity:1}
-  html.js .nav__group:nth-child(4) a.nav__btn::after{background:#3c8cff;opacity:1}
-  html.js .nav__group:nth-child(5) a.nav__btn::after{background:#ffb048;opacity:1}
-  html.js a.nav__btn{min-height:min(84px,11.5vh)}
+  html.js .nav{display:block;overflow-y:auto;overscroll-behavior:contain}
+  html.js a.nav__btn{display:none}
+  html.js .nav__group{display:block;border-bottom:1px solid var(--rule)}
+  html.js .nav__fold,html.js .nav__group>a.nav__btn:only-child{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:60px;margin:0;padding:0;border:0!important;background:none;font:inherit;font-size:1.75rem;font-weight:300;letter-spacing:-.02em;line-height:1.2;text-align:left;color:var(--ink);cursor:pointer;text-decoration:none}
+  .nav__fold .icon{width:16px;height:16px;margin-right:4px;color:var(--ink-2);transition:transform .25s}
+  .is-unfolded .nav__fold .icon{transform:rotate(180deg)}
+  .nav__fold:focus{outline:0}.nav__fold:focus-visible,.nav__sec a:focus-visible,.nav__acct a:focus-visible{outline:1px solid var(--ink);outline-offset:-2px}
+  html.js .nav__sec{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .28s cubic-bezier(.22,1,.36,1),visibility .28s}
+  html.js .is-open .is-unfolded .nav__sec{grid-template-rows:1fr;visibility:visible}
+  .nav__sec>div{min-height:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+  .nav__sec a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;line-height:1.25;color:var(--ink-2);text-decoration:none}
+  .nav__sec a:hover,.nav__sec a.nav__all{color:var(--ink)}.nav__sec a.nav__all{grid-column:1/-1;margin-bottom:10px}
 }
+@media (max-width:520px){.nav__acct{display:flex;gap:28px;font-size:.9375rem}.nav__acct a{display:flex;align-items:center;min-height:52px;color:var(--ink);text-decoration:none}}
+@media (prefers-reduced-motion:reduce){html.js .nav__sec,.nav__fold .icon{transition:none}}
 
 /* Lab and Simulators: one figure of fine lines that turns into each tool's own curve (assets/tools-figure.js),
    the tools' names at its left, over the list it reads them from. */
@@ -827,6 +832,8 @@ a.nav__btn{display:inline-flex}
 .ch__list{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:min(50vw,700px);row-gap:30px}
 .ch__list a{pointer-events:auto;width:fit-content}.ch__list li:nth-child(-n+5) a{margin-left:auto;text-align:right}}
 @media (max-width:899px){.cg.ch__globe{margin-top:0}.ch__list{text-align:center;margin-top:8px}.ch__list a{font-size:1.375rem;padding:11px 0;opacity:.9}}
+/* phones: a smaller globe, so the first sections show without scrolling (owner-approved, 24 Dec 2026) */
+@media (max-width:699px){.ch{margin-top:-44px}.cg.ch__globe{padding-bottom:0}.cg.ch__globe>canvas,.ch__globe .cg__names{height:min(70vw,280px)}.ch__list{margin-top:4px}.ch__list a{padding:0;line-height:48px}}
 .btc-vs{margin-top:clamp(40px,7vh,72px)}
 .cs-more{margin:clamp(40px,7vh,72px) 0 0;padding-top:18px;border-top:1px solid var(--rule);font-size:.9375rem;color:var(--ink-2)}
 .cs-more a{color:var(--ink)}.cs-more [aria-current]{color:var(--ink-3)}.cs-more__k{color:var(--ink-3);margin-right:8px}
@@ -1116,42 +1123,23 @@ td.cs-cmp,th.cs-cmp{margin:0;text-align:right}
 }
 @media (prefers-reduced-motion:reduce){.cw__day,.cw__num,.cw__f,.cw__nexttitle{transition:none}}
 
-/* Languages (owner-approved, 11 Dec 2026: docs/proposals/languages.html). In the bar the language's
-   code, which opens the five languages in a list with no box, on the bar's own black; in the footer
+/* Languages (owner-approved, 11 Dec 2026: docs/proposals/languages.html). In the bar they are in
+   the gear (assets/gear.css); in the footer
    and at the foot of the phone menu the five in a row, each named in its own language, the current
    one in ink and underlined like a chosen filter. No flags, no globe. */
-.lang{position:relative;flex:none}
-.lang__btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;font:inherit;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
-.lang__btn:hover,.lang__btn[aria-expanded="true"]{color:var(--ink)}
-.lang__caret{width:.75em;height:.75em;fill:currentColor;transition:transform 200ms var(--ease-out)}
-.lang__btn[aria-expanded="true"] .lang__caret{transform:rotate(180deg)}
-.lang__list{position:absolute;right:-24px;top:calc(100% + 10px);z-index:5;margin:0;padding:18px 24px 14px;list-style:none;min-width:180px;background:linear-gradient(#000 0%,#000 80%,transparent);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),visibility 0s linear 200ms}
-.lang.is-open .lang__list,html:not(.js) .lang:hover .lang__list,html:not(.js) .lang:focus-within .lang__list{opacity:1;visibility:visible;transform:none;transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),visibility 0s}
-.lang__list a{display:flex;align-items:center;min-height:40px;color:var(--ink-2);font-size:.9375rem;letter-spacing:normal;text-transform:none;text-decoration:none}
-.lang__list a:hover{color:var(--ink)}
-.lang__list a[aria-current]{color:var(--ink);text-decoration:underline 1px;text-underline-offset:.5em}
-.langs{display:flex;flex-wrap:wrap;gap:0 22px}
-.langs a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink-3);text-decoration:none}
-.langs a:hover{color:var(--ink)}
-.langs a[aria-current]{color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) left calc(100% - 9px)/100% 1px no-repeat}
 .foot__legal{align-items:center}
 .foot__langs{margin-left:auto}
 .nav__langs{display:none}
-@media(prefers-reduced-motion:reduce){.lang__list,.lang__caret{transition:none!important}}
 /* 960px and below the bar keeps the mark and Menu: the languages are at the foot of the menu */
 @media(max-width:960px){
-  .site-header .lang{display:none}
   .nav__langs{display:flex;gap:0 18px;margin-top:18px;border-top:1px solid var(--rule-strong);padding-top:8px;font-size:.875rem}
   /* the language row closes the sheet at its foot, in place of the room the sheet kept under its groups */
-  html.js .nav{grid-template-rows:auto minmax(0,1fr) auto;padding-bottom:0}
-  html.js .nav__langs{grid-column:1 / -1;grid-row:3;margin-top:0;padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
+  html.js .nav{padding-bottom:0}
+  html.js .nav__langs{margin-top:0;border-top:0;padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:960px){.foot__langs{margin-left:0;width:100%}}
 /* "In English" beside the date of what stays in English in the other languages (build_site.IN_ENGLISH) */
 html[lang="en"] .in-en{display:none}
-/* the header's language code only where the bar has room for it (English needs 1261px with it);
-   below, the language row in the footer and the phone menu offers the change */
-@media(max-width:1280px){.site-header .lang{display:none}}
 /* French: Search keeps only its glass at 1300px and below, so the full bar fits (English does so at 1100px) */
 @media(max-width:1300px){html[lang="fr"] .site-header .search-btn span{display:none}}
 
@@ -1242,4 +1230,23 @@ html.uni-on{overflow:hidden}
   .uni__name b{font-size:.8125rem}.uni__name small{font-size:.6875rem}
   .uni__list li{grid-template-columns:1fr auto}.uni__list li a{grid-column:1/-1;grid-row:1}
 }
-@media (prefers-reduced-motion:reduce){.uni__find,.uni__front,.uni__foot,.uni__name,.uni__ring,.uni__tip,.uni.is-live:not(.is-list) .uni__panel{transition:none}}
+/* phones: Galaxy or List beside the title (owner-approved, 24 Dec 2026: docs/proposals/movil-facil.html) */
+.uni__view,.uni__flat{display:none}
+@media (max-width:899px){
+  .uni.is-live:not(.is-list) .uni__view{display:flex;gap:18px;position:fixed;right:24px;top:68px;z-index:3;transition:opacity .4s}.uni.has-sel .uni__view{opacity:0;pointer-events:none}
+  .uni__view button,.uni__topics button{font:inherit;font-size:.9375rem;min-height:44px;padding:0;border:0;background:none;color:var(--ink-3);white-space:nowrap;cursor:pointer;text-shadow:0 0 8px #000}
+  .uni__view [aria-pressed=true],.uni__topics [aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+  .uni__view button:focus-visible,.uni__topics button:focus-visible,.uni__meta select:focus-visible,.uni__rows a:focus-visible{outline:1px solid var(--ink);outline-offset:-1px}
+  .uni.is-live:not(.is-list) .uni__find{width:calc(100% - 48px)}
+  html:not(:lang(en)) .uni.is-live:not(.is-list) .uni__front .page__title{font-size:1.125rem;line-height:1.5}html:lang(fr) .uni.is-live:not(.is-list) .uni__front .page__title{font-size:1rem}   /* longer names beside Galaxy and List */
+  .uni.is-live.is-flat .uni__sky,.uni.is-live.is-flat .uni__names,.uni.is-live.is-flat .uni__conn,.uni.is-live.is-flat .uni__foot,.uni.is-live.is-flat .uni__ring,.uni.is-live.is-flat .uni__tip,.uni.is-flat .uni__find ol,.uni.is-flat .uni__find::before{display:none!important}
+  .uni.is-live.is-flat .uni__flat{display:flex;flex-direction:column;position:fixed;inset:156px 0 0;z-index:2}
+  .uni__topics{flex:none;display:flex;gap:20px;overflow-x:auto;padding:0 24px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}.uni__topics::-webkit-scrollbar{display:none}.uni__topics::after{content:"";flex:0 0 32px}
+  .uni__meta{flex:none;display:flex;justify-content:space-between;align-items:center;margin:0 24px;border-bottom:1px solid var(--rule-strong);font-size:.8125rem;color:var(--ink-2)}
+  .uni__meta select{font:inherit;font-size:1rem;min-height:44px;color:var(--ink);background:none;border:0!important;border-radius:0}.uni__meta option{background:#0c0d0e}
+  .uni__rows{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 24px max(24px,env(safe-area-inset-bottom,0px))}
+  .uni.is-live .uni__rows h2{font-size:.8125rem;font-weight:400!important;letter-spacing:0;color:var(--ink-3)!important;margin:18px 0 2px}
+  .uni__rows a{display:block;padding:12px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none}.uni__rows b{display:block;font-size:.9375rem;font-weight:500;line-height:1.35}
+  .uni__rows span{display:block;margin-top:2px;font-size:.8125rem;color:var(--ink-3)}.uni__rows i{font-style:normal}.uni__rows i+i::before{content:" · "}.uni__rows p{color:var(--ink-2);padding:20px 0}
+}
+@media (prefers-reduced-motion:reduce){.uni__view,.uni__find,.uni__front,.uni__foot,.uni__name,.uni__ring,.uni__tip,.uni.is-live:not(.is-list) .uni__panel{transition:none}}

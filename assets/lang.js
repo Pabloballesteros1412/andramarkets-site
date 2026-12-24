@@ -1,6 +1,6 @@
 /* The language switcher (owner-approved, 11 Dec 2026: docs/proposals/languages.html), on every page:
-   the code in the bar opens the list of the five languages and closes it on a choice, a click
-   elsewhere or Escape. A choice is remembered in this browser (localStorage "andra-lang", no cookie),
+   the five languages are in the gear of the bar (owner, 24 Dec 2026), which this script opens and closes,
+   in the footer and in the phone menu. A choice is remembered in this browser (localStorage "andra-lang", no cookie),
    only so that the English homepage can offer, once a visit, one line back to that language:
    nobody is ever sent to another language without asking (owner, 11 Dec 2026). */
 (function () {
@@ -9,14 +9,24 @@
   function store(k, v, s) { try { (s || localStorage).setItem(k, v); } catch (e) { /* storage off */ } }
   function read(k, s) { try { return (s || localStorage).getItem(k); } catch (e) { return null; } }
 
-  document.querySelectorAll(".lang").forEach(function (box) {
-    var btn = box.querySelector(".lang__btn");
-    if (!btn) return;
+  // The gear: opens on a click, closes on a choice, a click elsewhere or Escape.
+  document.querySelectorAll(".gear").forEach(function (box) {
+    var btn = box.querySelector(".gear__btn");
+    box.classList.add("on");
     function set(open) { box.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", String(open)); }
-    btn.addEventListener("click", function (e) { e.stopPropagation(); set(btn.getAttribute("aria-expanded") !== "true"); });
-    document.addEventListener("click", function (e) { if (!box.contains(e.target)) set(false); });
+    btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
+    document.addEventListener("click", function (e) { if (!box.contains(e.target) || e.target.closest(".gear__menu a")) set(false); });
+    box.addEventListener("focusout", function (e) { if (e.relatedTarget && !box.contains(e.relatedTarget)) set(false); });
+    window.addEventListener("blur", function () { set(false); });  // a click inside a pane of Split screen
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { set(false); btn.focus(); }
+    });
+    // Split screen: Off there comes back to this page (assets/split.js). On any other page Off is where the reader already is.
+    if (!document.querySelector(".sp")) box.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-split]");
+      if (!a) return;
+      if (a.getAttribute("data-split") === "1") e.preventDefault();
+      else store("andra-split-back", location.pathname + location.search, sessionStorage);
     });
   });
   document.addEventListener("click", function (e) {

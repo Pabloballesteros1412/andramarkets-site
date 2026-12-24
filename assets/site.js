@@ -404,6 +404,32 @@
     });
     return best;
   }
+  // A group's name in the sheet opens its sections under it, one group at a time (owner-approved, 24 Dec 2026:
+  // docs/proposals/movil-facil.html). The sheet opens on the group of this page, if it is in one.
+  var folds = document.querySelectorAll(".nav__fold");
+  function fold(btn) {
+    folds.forEach(function (b) {
+      b.setAttribute("aria-expanded", String(b === btn));
+      b.parentNode.classList.toggle("is-unfolded", b === btn);
+    });
+  }
+  function pageFold() {
+    var home = new URL(document.body.getAttribute("data-base") || "./", location.href).pathname, lg = document.documentElement.lang;
+    if (lg && lg !== "en") home += lg + "/";
+    var best = null, len = 0;
+    folds.forEach(function (b) {
+      b.parentNode.querySelectorAll(".nav__sec a").forEach(function (a) {
+        var p = a.pathname, rest = p.indexOf(home) === 0 ? p.slice(home.length) : "";
+        if (rest.indexOf("/") > 0) p = home + rest.slice(0, rest.indexOf("/") + 1);
+        if (p.length > len && location.pathname.indexOf(p) === 0) { best = b; len = p.length; }
+      });
+    });
+    // the tools' own pages: the menu's Tools sections are places on the Tools map, not folders
+    return best || (/^(lab|simulators|leagues)\//.test(location.pathname.slice(home.length)) ? document.querySelector('.nav__fold[aria-controls="nav-tools"]') : null);
+  }
+  folds.forEach(function (b) {
+    b.addEventListener("click", function () { fold(b.getAttribute("aria-expanded") === "true" ? null : b); });
+  });
   function setMenu(open) {
     header.classList.toggle("is-open", open);
     menuBtn.setAttribute("aria-expanded", String(open));
@@ -412,7 +438,8 @@
     clearTimeout(menuShut);
     if (open) {
       if (groupBtns.length) closeGroups(pageGroup());
-      (nav.querySelector(".nav__group.is-open .nav__panel a") || nav.querySelector("a")).focus();
+      if (folds.length) { fold(pageFold()); nav.scrollTop = 0; }
+      (nav.querySelector(".nav__group.is-open .nav__panel a") || folds[0] || nav.querySelector("a")).focus({ preventScroll: true });
     } else if (groupBtns.length) {
       menuShut = setTimeout(function () { if (!menuBtnOpen()) closeGroups(null); }, 220);
     }
@@ -431,7 +458,8 @@
     nav.addEventListener("click", function (e) {
       var a = e.target.closest("a");
       if (!a || menuBtn.getAttribute("aria-expanded") !== "true") return;
-      if (plainClick(e, a)) chosen = a;   // the sheet stays open: its name flies into the next page
+      if (a.hash && a.pathname === location.pathname) setMenu(false);   // a place on this same page
+      else if (plainClick(e, a)) chosen = a;   // the sheet stays open: its name flies into the next page
       else setMenu(false);
     });
     document.addEventListener("keydown", function (e) {
