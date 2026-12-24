@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal: Your account, terminal</title>
+<meta name="description" content="Your own portfolio beside Andra Markets' data. For information only, not investment advice.">
+<meta name="theme-color" content="#000000">
+<script>(function(){var t='dark';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('has-space')}catch(e){}</script>
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andra Markets">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Portfolio monitor">
+<meta property="og:description" content="Your own portfolio beside Andra Markets' data. For information only, not investment advice.">
+<meta property="og:image" content="../../assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Andra Markets engraved horse beside the line Markets, on the record.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=27db64540e"><link rel="stylesheet" href="../../assets/theme.css?v=924c403d66">
+<link rel="stylesheet" href="../../assets/monitor.css?v=e47d44ac15">
+
+<style>.pm .app{grid-template-columns:minmax(0,1fr) 392px}
+.pm .bar{flex-wrap:nowrap}.pm .cmd{flex:1;max-width:520px;display:flex;align-items:center;gap:12px;height:32px;padding:0 10px 0 12px;border:1px solid var(--line-2);color:var(--ink-3);background:var(--panel)}.pm .cmd:hover{border-color:var(--ink-3)}.pm .cmd span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pm .cmd kbd{font:500 11px var(--font);color:var(--ink-2);border:1px solid var(--line-2);padding:1px 6px}
+.pm .kpi{grid-template-columns:1.3fr 1.1fr 1.1fr repeat(4,1fr)}
+.pm .kpi button{display:block;width:100%;background:var(--panel);padding:13px 16px 14px;position:relative}.pm .kpi button:first-child{padding-left:24px}.pm .kpi button:hover{background:var(--panel-2)}
+.pm .kpi button[aria-pressed=true]{background:#15181b;box-shadow:inset 0 2px var(--ink)}
+.pm .kpi span{display:block;color:var(--ink-3);font-size:12px}.pm .kpi b{display:block;font-size:22px;font-weight:400;letter-spacing:-.025em;line-height:1.3;margin-top:3px;white-space:nowrap}
+.pm #plot{height:372px;position:relative}.pm #plot canvas{width:100%;height:100%;display:block}
+.pm .lg0{display:flex;width:52px;height:18px;align-items:center;flex:none}.pm .lg0 i{display:block;background-image:url(../../assets/logos/us-0.webp);filter:brightness(0) invert(1)}
+.pm td canvas{width:92px;height:22px;display:block;margin-left:auto}
+.pm .do li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 14px;align-items:center;padding:9px 16px;border-top:1px solid var(--line)}.pm .do b{font-weight:500}.pm .do p span{display:block;color:var(--ink-3);font-size:12px}
+.pm .do button{height:28px;padding:0 12px;border:1px solid var(--line-2)}.pm .do button:hover{border-color:var(--ink);background:var(--panel-2)}.pm .do li:first-child button{background:var(--ink);border-color:var(--ink);color:#000;font-weight:600}
+.pm .ev{padding-bottom:8px}
+.pm .rt{grid-template-rows:auto auto auto 1fr}
+.pm .trk{position:relative;height:62px;margin:0 16px;border-bottom:1px solid var(--line-2)}.pm .trk i{position:absolute;bottom:-3px;width:6px;height:6px;border-radius:50%;background:#666d72;transform:translateX(-50%)}.pm .trk i.y{width:12px;height:12px;bottom:-6px;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.14)}.pm .trk em{position:absolute;bottom:14px;transform:translateX(-50%);font-style:normal;font-weight:500}
+.pm .trk::before,.pm .trk::after{content:"";position:absolute;bottom:0;height:40px;width:22%}.pm .trk::before{left:0;background:linear-gradient(90deg,rgba(255,75,82,.2),transparent)}.pm .trk::after{right:0;background:linear-gradient(270deg,rgba(31,210,122,.2),transparent)}
+.pm .ends{display:flex;justify-content:space-between;padding:10px 16px 14px!important;color:var(--ink-3);font-size:12px}
+.pm .low{grid-column:1/-1;display:grid;gap:1px;background:var(--line);grid-template-columns:1.25fr 1fr 1.6fr}.pm .low>*{background:var(--panel);min-width:0}.pm .low>:first-child .ph,.pm .low>:first-child .pp{padding-left:24px}
+.pm .pp{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:2px 16px 16px}.pm .low .pp{padding:2px 16px 16px}.pm .low>:first-child .pp{padding-left:24px}.pm .pp li{padding:0 10px 0 0}.pm .pp b{display:block;font-size:22px;font-weight:400;letter-spacing:-.025em}.pm .pp i{display:block;height:4px;background:var(--line);margin:8px 0}.pm .pp i::before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}.pm .pp small{display:block;font-size:12px;color:var(--ink-3);line-height:1.5}
+.pm .low .bars li{grid-template-columns:104px 1fr 30px}.pm .low .bars .wk{color:var(--ink)}
+.pm #days{width:calc(100% - 40px);height:112px;margin:2px 24px 14px 16px;display:block}
+@media (max-width:1180px){.pm .app{grid-template-columns:minmax(0,1fr)}.pm .kpi{grid-template-columns:repeat(4,1fr)}.pm .kpi button:first-child{grid-column:span 2}.pm .low{grid-template-columns:1fr 1fr}.pm .low>:last-child{grid-column:1/-1}.pm .rt{grid-template-rows:none}}
+@media (max-width:760px){.pm .low>:first-child .pp{padding-left:16px}.pm .bar{flex-wrap:wrap;gap:10px 18px}.pm .bar h1{flex:1 0 60%!important}.pm .bar .m{margin-left:auto}.pm .cmd{order:9;flex:1 0 100%;max-width:none;height:42px;font-size:15px}.pm .cmd kbd{display:none}.pm .bar h1{flex:1}.pm .kpi{grid-template-columns:1fr 1fr}.pm .kpi button,.pm .kpi button:first-child{padding:11px 16px}.pm .kpi button:first-child{grid-column:1/-1}.pm .kpi button:first-child b{font-size:32px}.pm #plot{height:290px}.pm .low{grid-template-columns:minmax(0,1fr)}.pm .low>:first-child .ph,.pm .low>:first-child .pp{padding-left:16px}.pm td:last-child,.pm th:last-child{padding-right:16px}.pm .c-w,.pm .c-t{display:none}.pm td canvas{width:58px}.pm .do button{height:38px}.pm .do b,.pm .ev p{font-size:14px}.pm .app .rt{order:0}}
+@media (max-width:359px){.pm .c-n2,.pm td:last-child,.pm th:last-child{display:none}.pm .nm .lg0{display:none}}
+</style></head>
+<body data-base="../../" data-ga="G-WCE2TNGWQR">
+<div class="space" aria-hidden="true"><i class="space__cloud"></i><i class="space__far"></i><i class="space__near"></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-warning-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></symbol><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-link" viewBox="0 0 256 256"><path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,16,.45A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z"/></symbol><symbol id="i-pause" viewBox="0 0 256 256"><path d="M72,40h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H72a8,8,0,0,1-8-8V48A8,8,0,0,1,72,40Zm80,0h32a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H152a8,8,0,0,1-8-8V48A8,8,0,0,1,152,40Z"/></symbol><symbol id="i-play" viewBox="0 0 256 256"><path d="M72,39.9V216.1a8,8,0,0,0,12.2,6.8l141-88.1a8,8,0,0,0,0-13.6l-141-88.1A8,8,0,0,0,72,39.9Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol><symbol id="i-tiktok-logo" viewBox="0 0 256 256"><path d="M224,72a48.05,48.05,0,0,1-48-48,8,8,0,0,0-8-8H128a8,8,0,0,0-8,8V156a20,20,0,1,1-28.57-18.08A8,8,0,0,0,96,130.69V88a8,8,0,0,0-9.4-7.88C50.91,86.48,24,119.1,24,156a76,76,0,0,0,152,0V116.29A103.25,103.25,0,0,0,224,128a8,8,0,0,0,8-8V80A8,8,0,0,0,224,72Zm-8,39.64a87.19,87.19,0,0,1-43.33-16.15A8,8,0,0,0,160,102v54a60,60,0,0,1-120,0c0-25.9,16.64-49.13,40-57.6v27.67A36,36,0,1,0,136,156V32h24.5A64.14,64.14,0,0,0,216,87.5Z"/></symbol></svg>
+<a class="skip" href="#">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand__mark"><img class="brand__mark--light" src="../../assets/andra-mark-light.png" alt="" width="140" height="160" loading="lazy"><img class="brand__mark--dark" src="../../assets/andra-mark-dark.png" alt="" width="140" height="160"></span>
+      <a class="brand__name" href="#" aria-label="Andra Markets, home">Andra Markets</a>
+    </div>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <div class="nav__group"><a class="nav__btn" href="#">Markets</a></div>
+      <div class="nav__group"><a class="nav__btn" href="#">Research</a></div>
+      <div class="nav__group"><a class="nav__btn" href="#">Hedge Fund Data</a></div>
+      <div class="nav__group"><a class="nav__btn" href="#">Tools</a></div>
+      <div class="nav__group"><a class="nav__btn" href="#">Crypto</a></div>
+      <div class="nav__group"><a class="nav__btn" href="#">Careers</a></div>
+      <div class="nav__group"><a class="nav__btn" href="#">Forum</a></div>
+      <nav class="langs nav__langs" aria-label="Language" translate="no"><a href="#" hreflang="en" lang="en" aria-current="true">English</a><a href="#" hreflang="es" lang="es">Español</a><a href="#" hreflang="pt" lang="pt">Português</a><a href="#" hreflang="fr" lang="fr">Français</a><a href="#" hreflang="de" lang="de">Deutsch</a></nav>
+    </nav>
+    <button class="search-btn" type="button" aria-haspopup="dialog" aria-label="Search Andra Markets" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg><span>Search</span>
+    </button>
+    
+    <div class="lang" translate="no"><button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="Language"><span data-lang-code>EN</span><svg class="lang__caret" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></button><ul class="lang__list" id="lang-list"><li><a href="#" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="#" hreflang="es" lang="es">Español</a></li><li><a href="#" hreflang="pt" lang="pt">Português</a></li><li><a href="#" hreflang="fr" lang="fr">Français</a></li><li><a href="#" hreflang="de" lang="de">Deutsch</a></li></ul></div>
+    <a class="btn btn--sm btn--ghost contact-btn" href="#">Contact us</a>
+    <a class="btn btn--sm btn--ghost contact-btn" href="#">Your account</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="pm-page"><div class="pm"><div class="app">
+<div class="bar"><h1>Your account</h1><span class="m">yourname</span><button class="cmd" type="button"><span>Find a company, a page or something to do</span><kbd>/</kbd></button><span class="g"></span><button class="lnk">Arrange</button><button class="lnk">Hide amounts</button><button class="lnk">Settings</button><button class="lnk">Sign out</button></div>
+<div class="kpi" id="kpi"></div>
+<div class="l"><section><div class="ph"><h2 id="ct">Your fund</h2><span class="lgd" id="key"></span><span class="g"></span><button class="lnk" id="open">Open</button><div class="seg" id="rg"><button data-n="22">1M</button><button data-n="66">3M</button><button data-n="126">6M</button><button data-n="252" aria-pressed="true">1Y</button></div></div><div id="plot"><canvas></canvas></div></section>
+<section class="hold"><div class="ph"><h2>Following</h2><span class="g"></span><button class="lnk">Follow a company</button></div><table><thead><tr><th>Company</th><th>Last</th><th>Today</th><th class="c-t">1 month</th><th class="c-w">In your fund</th><th>Next report</th></tr></thead><tbody id="tb"></tbody></table></section></div>
+<div class="rt"><section><div class="ph"><h2>Today</h2><span class="g"></span><span class="m">3 to do</span></div><ul class="do">
+<li><p><b>Play your league session</b><span>Closes at 23:59. 0.4 points from promotion</span></p><button>Play</button></li>
+<li><p><b>Goldman Sachs closes in 2 days</b><span>Summer analyst, still in To apply</span></p><button>Open</button></li>
+<li><p><b>Practise accounting</b><span>Your weakest subject, 54 of 100</span></p><button>Start</button></li></ul></section>
+<section><div class="ph"><h2>Next</h2><span class="g"></span><button class="lnk">Calendar</button></div><ul class="ev">
+<li><span>29 Dec</span><p>Goldman Sachs closes</p><span class="m">Application</span></li><li><span>31 Dec</span><p>Nvidia results</p><span class="m">8.2% of fund</span></li><li><span>2 Jan</span><p>The league week ends</p><span class="m">League</span></li><li><span>6 Jan</span><p>Interview, Morgan Stanley</p><span class="m">16:30</span></li><li><span>9 Jan</span><p>US jobs report</p><span class="m">14:30</span></li></ul></section>
+<section><div class="ph"><h2>League: Canter</h2><span class="g"></span><span class="m">6th of 20, up 3 places</span></div><div class="trk" id="trk"></div><p class="ends"><span>Down to Trot</span><span>Up to Gallop</span></p></section>
+<section><div class="ph"><h2>Published for you</h2></div><ul class="ev"><li><span>23 Dec</span><p>Nvidia's books under the microscope</p><span class="m">NVDA</span></li><li><span>22 Dec</span><p>What Eli Lilly's price asks for</p><span class="m">LLY</span></li><li><span>19 Dec</span><p>Visa and the new card rules</p><span class="m">V</span></li></ul></section></div>
+<div class="low"><section><div class="ph"><h2>Applications</h2><span class="g"></span><button class="lnk">Add</button></div><ul class="pp"><li><b>4</b>To apply<i style="--w:57%"></i><small>Goldman Sachs<br>Rothschild, 2 more</small></li><li><b>7</b>Applied<i style="--w:100%"></i><small>JPMorgan<br>BlackRock, 5 more</small></li><li><b>2</b>Interview<i style="--w:29%"></i><small>Morgan Stanley<br>Evercore</small></li><li><b>1</b>Offer<i style="--w:14%"></i><small>Houlihan Lokey</small></li></ul></section>
+<section><div class="ph"><h2>Interviews</h2><span class="g"></span><span class="m">Last one, 78 of 100</span></div><ul class="bars" id="iv"></ul></section>
+<section><div class="ph"><h2>Your year</h2><span class="g"></span><span class="m">164 days here, 12 in a row</span></div><canvas id="days"></canvas></section></div>
+</div><p class="note">Proposal. Every figure on this page is invented.</p></div>
+</main><script>(function(){var LG={"NVDA": "<i class=\"lg0\"><i style=\"width:50.0px;height:9.2px;background-size:633.3px 160.4px;background-position:-333.3px -113.3px\"></i></i>", "AAPL": "<i class=\"lg0\"><i style=\"width:13.9px;height:17.0px;background-size:358.9px 90.9px;background-position:-0.0px -0.0px\"></i></i>", "MSFT": "<i class=\"lg0\"><i style=\"width:50.0px;height:10.8px;background-size:633.3px 160.4px;background-position:-97.5px -101.2px\"></i></i>", "LLY": "<i class=\"lg0\"><i style=\"width:31.4px;height:17.0px;background-size:397.5px 100.7px;background-position:-242.2px -0.0px\"></i></i>", "V": "<i class=\"lg0\"><i style=\"width:50.0px;height:16.2px;background-size:633.3px 160.4px;background-position:-433.8px -52.1px\"></i></i>", "AMZN": "<i class=\"lg0\"><i style=\"width:50.0px;height:16.7px;background-size:633.3px 160.4px;background-position:-285.4px -52.1px\"></i></i>", "JPM": "<i class=\"lg0\"><i style=\"width:50.0px;height:7.1px;background-size:633.3px 160.4px;background-position:-264.2px -134.2px\"></i></i>"};
+var $=function(i){return document.getElementById(i)},M="\u2212";
+function rnd(s){return function(){s=Math.imul(s^s>>>15,2246822519)+1831565813|0;return((s^s>>>14)>>>0)/4294967296}}
+function fit(c){var r=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight,g;c.width=w*r;c.height=h*r;g=c.getContext("2d");g.setTransform(r,0,0,r,0,0);return[g,w,h]}
+function walk(seed,n,vol,end,k){var r=rnd(seed),a=[1],i,v=0;for(i=1;i<n;i++){v=v*(k||.86)+(r()-.5)*vol;a.push(a[i-1]*(1+v))}var q=Math.log(end/a[n-1])/(n-1);return a.map(function(x,i){return x*Math.exp(q*i)})}
+var N=252,IX=walk(41,N,.0135,1.13,.35),S=[["Your fund","$1,284,310",walk(9,N,.021,1.284,.5),"+0.62%","today"],["Portfolio monitor","$48,217",walk(77,N,.017,1.09,.45),M+"0.31%","today"],["Trading account","$117,042",walk(135,N,.024,1.17,.4),"+1.08%","last session"],["League","6th","","Canter, up 3 places",""],["Applications","14","","1 offer, 2 interviews",""],["Interviews","78","","+21 since the first",""],["Days in a row","12","","Longest run, 31",""]];
+var k=0,n=N,cur=null,cv=$("plot").firstChild,G;
+var pc=function(x,d){return'<span class="'+(x<0?"dn":"up")+'">'+(x<0?M:"+")+Math.abs(x).toFixed(d==null?1:d)+"%</span>"};
+$("kpi").innerHTML=S.map(function(s,i){var c=s[3].replace(/^([+\u2212][\d.]+%?)/,function(m){return'<em style="font-style:normal" class="'+(m[0]=="+"?"up":"dn")+'">'+m+"</em>"});return'<button data-i="'+i+'"'+(i<3?' aria-pressed="'+(i==0)+'"':"")+"><span>"+s[0]+"</span><b>"+s[1]+"</b><span>"+c+" "+s[4]+"</span></button>"}).join("");
+function draw(){var o=fit(cv),g=o[0],w=o[1],h=o[2],ph=w<700,a=S[k][2].slice(-n),b=IX.slice(-n);a=a.map(function(x){return(x/a[0]-1)*100});b=b.map(function(x){return(x/b[0]-1)*100});
+var hi0=-1e9,dr=a.map(function(v){hi0=Math.max(hi0,v);return((100+v)/(100+hi0)-1)*100}),xl=ph?16:24,xr=w-56,y0=16,y1=h-96,z0=h-74,z1=h-28,al=a.concat(b),lo=Math.min.apply(0,al),hi=Math.max.apply(0,al),p=(hi-lo)*.06;lo-=p;hi+=p;
+var X=function(i){return xl+(xr-xl)*i/(n-1)},Y=function(v){return y1-(y1-y0)*(v-lo)/(hi-lo)},dl=Math.min.apply(0,dr),Z=function(v){return z0+(z1-z0)*v/dl};G={xl:xl,xr:xr};
+var gap=[.5,1,2,5,10,20].filter(function(x){return(hi-lo)/x<=6})[0]||50;g.font="400 11px Inter,sans-serif";g.lineWidth=1;
+for(var v=Math.ceil(lo/gap)*gap;v<=hi;v+=gap){g.strokeStyle=Math.abs(v)<.01?"#3a3f43":"#15181a";g.beginPath();g.moveTo(xl,Y(v));g.lineTo(xr,Y(v));g.stroke();g.fillStyle="#8a9093";g.fillText((v>0?"+":v<0?M:"")+Math.abs(v)+"%",xr+9,Y(v)+4)}
+var D=function(i){return new Date(Date.UTC(2026,11,24)-(n-1-i)*864e5*1.448)},MO="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "),was=-1,lx=-99,near=n<=66;g.textAlign="center";
+for(var i=0;i<n;i++){var d=D(i),q=near?Math.floor(d/6048e5):d.getUTCMonth();if(q!==was&&was!==-1&&X(i)-lx>(ph?58:64)&&X(i)<xr-20){g.strokeStyle="#101214";g.beginPath();g.moveTo(X(i),y0);g.lineTo(X(i),z1);g.stroke();g.fillStyle="#8a9093";g.fillText(near?d.getUTCDate()+" "+MO[d.getUTCMonth()]:MO[d.getUTCMonth()],X(i),h-8);lx=X(i)}was=q}g.textAlign="left";
+function path(f){g.beginPath();for(var i=0;i<n;i++)g[i?"lineTo":"moveTo"](X(i),f(i))}
+g.globalCompositeOperation="lighter";path(function(i){return Y(a[i])});for(i=n-1;i>=0;i--)g.lineTo(X(i),Y(b[i]));g.closePath();g.fillStyle="rgba(77,130,255,.09)";g.fill();
+var L=ph?12:26;for(var j=1;j<L;j++){path(function(i){return Y(b[i]+(a[i]-b[i])*j/L)});g.strokeStyle="rgba(160,188,255,"+(.05+.26*Math.pow(j/L,2.4))+")";g.lineWidth=.7;g.stroke()}
+path(function(i){return Y(b[i])});g.strokeStyle="#4da3ff";g.lineWidth=1.4;g.stroke();
+path(function(i){return Y(a[i])});[[11,.06],[5,.14],[1.8,1]].forEach(function(z){g.strokeStyle=z[0]>2?"rgba(170,195,255,"+z[1]+")":"#fff";g.lineWidth=z[0];g.lineJoin="round";g.stroke()});
+g.globalCompositeOperation="source-over";path(function(i){return Z(dr[i])});g.strokeStyle="#ff4b52";g.lineWidth=1;g.stroke();g.lineTo(X(n-1),z0);g.lineTo(xl,z0);g.fillStyle="rgba(255,75,82,.2)";g.fill();g.strokeStyle="#2f3438";g.beginPath();g.moveTo(xl,z0);g.lineTo(xr,z0);g.stroke();g.fillStyle="#8a9093";g.fillText(M+Math.abs(dl).toFixed(0)+"%",xr+9,z1+2);
+var c=cur==null?n-1:cur;if(cur!=null){g.strokeStyle="#5a6064";g.beginPath();g.moveTo(X(c),y0);g.lineTo(X(c),z1);g.stroke()}g.fillStyle="rgba(190,208,255,.22)";g.beginPath();g.arc(X(c),Y(a[c]),9,0,7);g.fill();g.fillStyle="#fff";g.beginPath();g.arc(X(c),Y(a[c]),3.5,0,7);g.fill();
+var e=D(c);$("ct").textContent=S[k][0];$("key").innerHTML="<span>"+e.getUTCDate()+" "+MO[e.getUTCMonth()]+" "+e.getUTCFullYear()+"</span><span><i></i>"+pc(a[c])+'</span><span><i class="b"></i>MSCI World '+pc(b[c])+"</span><span>Ahead by "+pc(a[c]-b[c])+"</span>".replace("Ahead by","Ahead by")}
+$("kpi").onclick=function(e){var b=e.target.closest("button");if(!b||b.dataset.i>2)return;k=+b.dataset.i;[].forEach.call(this.children,function(x,i){if(i<3)x.setAttribute("aria-pressed",x===b)});draw()};
+$("rg").onclick=function(e){var b=e.target.closest("button");if(!b)return;n=+b.dataset.n;cur=null;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b)});draw()};
+$("plot").onpointermove=function(e){var r=this.getBoundingClientRect();cur=Math.max(0,Math.min(n-1,Math.round((e.clientX-r.left-G.xl)/(G.xr-G.xl)*(n-1))));draw()};$("plot").onpointerleave=function(){cur=null;draw()};
+$("tb").innerHTML=[["NVDA","Nvidia","188.24",1.42,"8.2%","31 Dec"],["AAPL","Apple","271.86",-.38,"6.4%","28 Jan"],["MSFT","Microsoft","512.40",.21,"7.1%","27 Jan"],["LLY","Eli Lilly","1,041.10",2.05,"","4 Feb"],["V","Visa","348.95",-.74,"3.9%","29 Jan"],["JPM","JPMorgan","318.02",.56,"","14 Jan"]].map(function(c){return'<tr data-i><td><span class="nm">'+LG[c[0]]+"<span>"+c[1]+" <em>"+c[0]+"</em></span></span></td><td>"+c[2]+"</td><td>"+pc(c[3],2)+'</td><td class="c-t"><canvas data-c="'+c[3]+'"></canvas></td><td class="c-w">'+(c[4]||'<span class="m">No</span>')+"</td><td>"+c[5]+"</td></tr>"}).join("");
+(function(){var r=rnd(5),s="";for(var i=0;i<19;i++)s+='<i style="left:'+(5+90*Math.pow(r(),.9))+'%"></i>';$("trk").innerHTML=s+'<i class="y" style="left:71%"></i><em style="left:71%">You</em>'})();
+$("iv").innerHTML=[["Accounting",54],["Valuation",71],["Markets",83],["Fit",88]].map(function(x){return"<li><span"+(x[1]<60?' class="wk"':"")+">"+x[0]+'</span><i><b style="width:'+x[1]+'%"></b></i><span class="r">'+x[1]+"</span></li>"}).join("");
+function rest(){[].forEach.call(document.querySelectorAll("#tb canvas"),function(c,i){if(!c.clientWidth)return;var o=fit(c),g=o[0],a=walk(300+i*7,30,.02,1+c.dataset.c*.02,.3),lo=Math.min.apply(0,a),hi=Math.max.apply(0,a);g.beginPath();a.forEach(function(v,j){g.lineTo(j/29*(o[1]-4)+2,o[2]-3-(v-lo)/(hi-lo)*(o[2]-6))});g.strokeStyle="#c9cfd3";g.lineWidth=1.2;g.stroke()});
+var o=fit($("days")),g=o[0],w=o[1],r=rnd(88),st=Math.min(w/52.2,13.4),sz=st-Math.max(2,st*.22);g.font="400 11px Inter,sans-serif";for(var d=0;d<358;d++){var c=Math.floor((d+3)/7),y=(d+3)%7,a=r()<.55-d/900?0:Math.pow(r(),1.4);if(d>345)a=.35+r()*.6;g.fillStyle=a?"rgba(242,243,243,"+(.16+a*.84)+")":"#15181b";g.fillRect(c*st,18+y*st*.98,sz,sz)}g.fillStyle="#8a9093";"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ").forEach(function(m,i){if(w>440||i%2==0)g.fillText(m,i*4.345*st,9)})}
+function all(){draw();rest()}document.fonts.ready.then(all);addEventListener("resize",all)})();
+</script></body></html>

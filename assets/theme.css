@@ -1152,6 +1152,10 @@ html[lang="en"] .in-en{display:none}
 /* the header's language code only where the bar has room for it (English needs 1261px with it);
    below, the language row in the footer and the phone menu offers the change */
 @media(max-width:1280px){.site-header .lang{display:none}}
+/* "Your account" is longer than "Sign in" (24 Dec 2026): with a reader signed in the bar closes up a little sooner */
+@media(min-width:961px) and (max-width:1300px){html.signed .site-header .nav{gap:clamp(11px,1.35vw,18px)}html.signed .site-header .nav__btn{font-size:.875rem}html.signed .site-header .search-btn span{display:none}}
+@media(min-width:961px) and (max-width:1199px){html.signed .site-header .contact-btn[href$="contact/"]{display:none}}
+@media(max-width:1380px){html.signed .site-header .lang{display:none}}
 /* French: Search keeps only its glass at 1300px and below, so the full bar fits (English does so at 1100px) */
 @media(max-width:1300px){html[lang="fr"] .site-header .search-btn span{display:none}}
 
