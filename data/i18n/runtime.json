@@ -10513,12 +10513,14 @@
   "Jun",
   "Mar",
   "May",
+  "No document matches",
   "Nov",
   "Oct",
   "Open in the Filing Analyzer",
   "Open the PDF",
   "Read the note",
   "Research",
+  "Search {0} documents",
   "Sep",
   "Weekly market review",
   "attribute vec2 a; uniform vec3 uR, uU; uniform mat4 uVP; uniform float uSize; varying vec3 vW; void main(){ vW = (uR * a.x + uU * a.y) * uSize; gl_Position = uVP * vec4(vW, {0}.); }",
@@ -10560,7 +10562,12 @@
   "vec3 p = ro + rd * (-b - sqrt(disc0)), v = rd; vec3 h = cross(p, v); float h2 = dot(h, h);",
   "vec3 ro = uTilt * (uCam / uS), rd = uTilt * normalize(vW - uCam);",
   "void main(){",
-  "void main(){ vec4 mv = uV * vec4(aPos, {0}.); float tw = .9 + .1 * sin(uTime * {1} + aPhase) * sin(uTime * .53 + aPhase * {2});"
+  "void main(){ vec4 mv = uV * vec4(aPos, {0}.); float tw = .9 + .1 * sin(uTime * {1} + aPhase) * sin(uTime * .53 + aPhase * {2});",
+  "{0} document",
+  "{0} documents",
+  "{0} findings · {1} pages read",
+  "{0} min read",
+  "{0} pages · PDF"
  ],
  "wall-street-path.js": [
   "(prefers-reduced-motion: reduce)",

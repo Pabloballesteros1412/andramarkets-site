@@ -1574,7 +1574,11 @@ def nav_menu(base):
     for key, name, intro, links in NAV_GROUPS:
         if key in GROUP_MAPS:
             # These groups have no panel: their sections are all on their map (owner, 15 and 19 Nov 2026).
-            groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{GROUP_MAPS[key][0]}">{name}</a></div>')
+            # In the phone menu the name opens the group's sections where it stands (owner, 24 Dec 2026).
+            secs = "".join(f'<a href="{base}{href}">{label}</a>' for label, href, _ in links)
+            groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{GROUP_MAPS[key][0]}">{name}</a>'
+                          f'<button class="nav__fold" type="button" aria-expanded="false" aria-controls="nav-{key}">{name}{icon("caret-down")}</button>'
+                          f'<div class="nav__sec" id="nav-{key}"><div>{secs}<a class="nav__all" href="{base}{GROUP_MAPS[key][0]}">All of {name}</a></div></div></div>')
             continue
         items = "".join(
             f'<li style="--k:{k}"><a href="{base}{href}">{nav_chart(href)}<span class="nav__name"><span class="nav__label">{label}</span>{icon("arrow-right")}</span>'
@@ -1590,6 +1594,8 @@ def nav_menu(base):
       </div>""")
     for name, href in NAV_LINKS:
         groups.append(f'<div class="nav__group"><a class="nav__btn" href="{base}{href}">{name}</a></div>')
+    # phones only: the bar has no room for these two words
+    groups.append(f'<div class="nav__acct"><a href="{base}account/">{ACCOUNT_WORDS}</a><a href="{base}contact/">Contact us</a></div>')
     groups.append(lang_row("langs nav__langs"))
     sep = "\n      "
     return f'<nav class="nav" id="site-nav" aria-label="Primary">{sep}{sep.join(groups)}\n    </nav>'
@@ -4211,6 +4217,8 @@ def library_page(docs):
         f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
+    topics = '<button type="button" data-topic="" aria-pressed="true">All</button>' + "".join(
+        f'<button type="button" data-topic="{k}" aria-pressed="false">{name}</button>' for k, name, _ in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
   <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
@@ -4220,6 +4228,12 @@ def library_page(docs):
     <h1 class="page__title">Research Library</h1>
   </section></div>
   <div class="uni__find" role="search"><label for="uni-q">Search the documents</label><input id="uni-q" type="search" placeholder="Search {len(docs)} documents" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="uni-found" aria-expanded="false"><ol id="uni-found" role="listbox" aria-label="Documents found" hidden></ol></div>
+  <div class="uni__view" role="group" aria-label="View"><button type="button" data-view="galaxy" aria-pressed="true">Galaxy</button><button type="button" data-view="list" aria-pressed="false">List</button></div>
+  <section class="uni__flat" aria-label="Documents">
+    <div class="uni__topics" role="group" aria-label="Topic">{topics}</div>
+    <div class="uni__meta"><span class="uni__n" role="status"></span><select aria-label="Date" data-i18n-run><option value="0">Any date</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 3 months</option></select></div>
+    <div class="uni__rows"></div>
+  </section>
   <p class="uni__hint">Drag to move · Scroll to zoom · Right-drag to turn</p>
   <p class="uni__conn"><span class="uni__cta">Connect your AI</span><span class="uni__url" translate="no">{esc(MCP_URL)}</span><button type="button" class="uni__copy">Copy</button></p>
   <p class="uni__foot"><span class="uni__soon" data-uni-soon>Your mind <em>Coming soon</em></span><button type="button" data-uni-note hidden>New note</button><button type="button" data-uni-mind aria-pressed="false" hidden>Your mind</button><button type="button" data-uni-home hidden>See the whole galaxy</button></p>
