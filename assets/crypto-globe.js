@@ -1,5 +1,5 @@
 /* Crypto: where the coins trade (owner-approved sketch and build, 27 Nov 2026: "sober, like the maps, and
-   realistic"). The real Earth in WebGL, lit as it was at the time of the data: its day surface, clouds and city
+   realistic"). The real Earth in WebGL, lit as it was at the time of the data (on crypto/, as it is now): its day surface, clouds and city
    lights from NASA imagery (Solar System Scope, CC BY 4.0, credited on the page), a thin atmosphere at the limb and
    the site's own sky behind. A fragment shader casts each pixel's ray at the sphere. Over it, on a 2D canvas, a column of
    amber light rises from each country where exchanges declare their seat, as tall as that country's share of the
@@ -32,7 +32,9 @@
   function sunAt(t) { var n = (t - Date.UTC(2000, 0, 1, 12)) / 864e5, L = (280.46 + 0.9856474 * n) * RAD, g = (357.528 + 0.9856003 * n) * RAD;
     var lam = L + (1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * RAD, eps = 23.439 * RAD, dec = Math.asin(Math.sin(eps) * Math.sin(lam));
     var ra = Math.atan2(Math.cos(eps) * Math.sin(lam), Math.cos(lam)), gmst = (280.46061837 + 360.98564736629 * n) * RAD; return vec((ra - gmst) / RAD, dec / RAD); }
-  var when = Date.parse(DATA.asof); var SUN = sunAt(isNaN(when) ? Date.now() : when);
+  var when = Date.parse(DATA.asof); var SUN = sunAt(LAYERS || isNaN(when) ? Date.now() : when);
+  // On the group's landing the Sun stands where it is now, and moves on each minute (owner, 24 Dec 2026)
+  if (LAYERS) setInterval(function () { SUN = sunAt(Date.now()); if (still) draw(); }, 60000);
 
   // ---- the Earth -------------------------------------------------------------------------------------------
   var FS = ["precision highp float;uniform vec2 res;uniform float oy,tn,t;uniform vec3 cam,fw,rt,up,sun;uniform sampler2D day,night,cloud;",

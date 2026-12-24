@@ -285,6 +285,7 @@
         found = true;
       }
       showHits(); setDim(); place();
+      if (flat) rows(); else if (words.length && W < 900 && !linking && !mind.on) setFlat(true);
     }
     function choose(p) { qEl.value = ""; search(); qEl.blur(); mx = my = -99; if (linking) { var from = linking; linkEnd(); mindLink(from, p); } else select(p, true); }
     if (find) {
@@ -293,6 +294,7 @@
         var n = Math.min(7, hits.length);
         if (e.key === "ArrowDown" && n) { act = (act + 1) % n; showHits(); e.preventDefault(); }
         else if (e.key === "ArrowUp" && n) { act = (act + n - 1) % n; showHits(); e.preventDefault(); }
+        else if (e.key === "Enter" && flat) { e.preventDefault(); qEl.blur(); }
         else if (e.key === "Enter" && hits[act]) { e.preventDefault(); choose(hits[act]); }
         else if (e.key === "Escape") { e.stopPropagation(); if (qEl.value) { qEl.value = ""; search(); } else { qEl.blur(); if (linking) linkEnd(); } }
       });
@@ -561,6 +563,39 @@
     }
     [].forEach.call(root.querySelectorAll("[data-uni-list]"), function (b) { b.addEventListener("click", function () { setList(!listed); }); });
 
+    // Phones (owner, 24 Dec 2026): the same documents by name, by topic and date, one press from the galaxy. Writing in
+    // the search goes to it. The address keeps #list, so coming back from a document finds the list again.
+    var flat = false, flatEl = $(".uni__flat"), rowsEl = $(".uni__rows"), dateEl = $(".uni__meta select"), flatTopic = "";
+    var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    function rows() {
+      var days = +dateEl.value, t = new Date(), from = "", month = "", n = 0, box = document.createDocumentFragment();
+      if (days) { t.setDate(t.getDate() - days); from = t.getFullYear() + "-" + ("0" + (t.getMonth() + 1)).slice(-2) + "-" + ("0" + t.getDate()).slice(-2); }
+      R.filter(function (p) { return !p.note && (!found || p.fd) && (!flatTopic || p.g.indexOf(flatTopic) >= 0) && p.r.d >= from; })
+        .sort(function (a, b) { return a.r.d < b.r.d ? 1 : a.r.d > b.r.d ? -1 : a.i - b.i; }).forEach(function (p) {
+          var d = p.r.d.split("-"), m = MONTH[+d[1] - 1] + " " + d[0], file = /\.pdf$/.test(p.r.u), h, a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span");
+          if (m !== month) { month = m; h = document.createElement("h2"); h.textContent = m; box.appendChild(h); }
+          a.href = file ? site + p.r.u : "../" + p.r.u; if (file) { a.target = "_blank"; a.rel = "noopener"; a.type = "application/pdf"; }
+          b.textContent = p.r.t; b.setAttribute("translate", "no"); a.appendChild(b);
+          [fmt(p.r.d, true), kind(p), p.r.m].filter(Boolean).forEach(function (x) { var i = document.createElement("i"); i.textContent = x; s.appendChild(i); });
+          a.appendChild(s); box.appendChild(a); n++;
+        });
+      if (!n) { var no = document.createElement("p"); no.textContent = "No document matches"; box.appendChild(no); }
+      rowsEl.textContent = ""; rowsEl.appendChild(box); rowsEl.scrollTop = 0; $(".uni__n").textContent = n + (n === 1 ? " document" : " documents");
+    }
+    function setFlat(on) {
+      if (on === flat || !flatEl) return; flat = listed = on; root.classList.toggle("is-flat", on);
+      [].forEach.call(root.querySelectorAll("[data-view]"), function (b) { b.setAttribute("aria-pressed", (b.getAttribute("data-view") === "list") === on ? "true" : "false"); });
+      try { history.replaceState(history.state, "", on ? "#list" : location.pathname + location.search); } catch (e) { /* no history */ }
+      if (on) { select(null); rows(); } else { if (qEl.value) { qEl.value = ""; search(); } last = performance.now(); requestAnimationFrame(frame); }
+    }
+    if (flatEl) {
+      [].forEach.call(root.querySelectorAll("[data-view]"), function (b) { b.addEventListener("click", function () { setFlat(b.getAttribute("data-view") === "list"); }); });
+      [].forEach.call(root.querySelectorAll("[data-topic]"), function (b) { b.addEventListener("click", function () { flatTopic = b.getAttribute("data-topic");
+        [].forEach.call(root.querySelectorAll("[data-topic]"), function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); }); rows(); }); });
+      dateEl.addEventListener("change", rows);
+      window.addEventListener("resize", function () { if (flat && W >= 900) setFlat(false); });
+    }
+
     // ---- each frame
     var Vm = new Float32Array(16), Pm = new Float32Array(16), VPm = new Float32Array(16), eye = [0, 0, 1], rt = [1, 0, 0], upv = [0, 1, 0];
     function camera() {
@@ -668,6 +703,7 @@
     root.classList.add("is-live"); document.documentElement.classList.add("uni-on"); window.scrollTo(0, 0);
     setDim();
     requestAnimationFrame(frame);
+    if (location.hash === "#list" && W < 900) setFlat(true);
   }
   }
   })();
