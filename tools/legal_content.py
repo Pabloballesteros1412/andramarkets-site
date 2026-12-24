@@ -8,7 +8,7 @@ Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
 LEGAL_UPDATED = "2026-12-22"
-PRIVACY_UPDATED = "2026-12-22"
+PRIVACY_UPDATED = "2026-12-24"
 
 LEGAL = [
     ("publisher", "Who publishes this site",
@@ -251,6 +251,9 @@ PRIVACY = [
      "is never sent: Export PDF prints it in your browser. Delete it on the builder's page or in your browser.</li>"
      "<li><b>andra-consent</b> (local storage): your answer to the cookie notice and its date, so you are "
      "not asked again on every page. The answer lasts twelve months; then the notice asks again.</li>"
+     "<li><b>andra-split</b> (local storage): how many panes you chose in Split screen, their sizes and the page in "
+     "each, so it opens as you left it. <b>andra-split-back</b> (session storage) notes the page you came from, so Off "
+     "takes you back to it.</li>"
      "<li><b>andra-lang</b> (local storage): the language you chose in the site's language menu, so the "
      "English homepage can offer you that language again. <b>andra-lang-hint</b> (session storage) notes that "
      "it has already offered, so it does so once per visit. The site never moves you to a language on its own.</li>"

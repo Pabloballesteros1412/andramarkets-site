@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Proposal: Split screen</title>
+<!-- Design proposal, 24 Dec 2026. Mock only, not linked from any page. The panes are the site's own pages, so build the site first
+     (python3 tools/build_site.py) and serve the repository's root: python3 -m http.server. ?app shows it in the window of the desktop app. -->
+<link rel="icon" href="../../assets/favicon-32.png">
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--ink:#f2f3f3;--ink-2:#a3a8aa;--ink-3:#8a9093;--rule:rgba(242,243,243,.16)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:#000;color:var(--ink);font:400 13px/1.4 "Inter","Helvetica Neue",Arial,sans-serif}
+body{display:flex;flex-direction:column;overflow:hidden}
+button{font:inherit;color:var(--ink-2);background:none;border:0;padding:0;cursor:pointer}
+button:hover,button[aria-pressed="true"]{color:var(--ink)}
+button:focus-visible,.menu button:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+/* the window of the desktop app */
+.win{display:none;height:34px;flex:none;align-items:center;justify-content:center;position:relative;border-bottom:1px solid var(--rule);color:var(--ink-3);font-size:12px}
+.app .win{display:flex}
+.win i{position:absolute;left:14px;display:flex;gap:8px}.win i b{width:11px;height:11px;border-radius:50%;background:#3a3e41}
+.top{height:56px;flex:none;display:flex;align-items:center;gap:32px;padding:0 20px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.3em;text-transform:uppercase}
+.brand img{height:26px}
+/* the panes: hairlines, no boxes */
+.desk{flex:1;min-height:0;position:relative;display:grid;--x:50%;--y:50%}
+.desk[data-n="4"]{grid-template:minmax(0,var(--y)) minmax(0,1fr)/minmax(0,var(--x)) minmax(0,1fr)}
+.desk[data-n="3"]{grid-template:minmax(0,var(--y)) minmax(0,1fr)/minmax(0,var(--x)) minmax(0,1fr)}
+.desk[data-n="3"] .pane:nth-of-type(1){grid-row:1/3}
+.desk[data-n="2"]{grid-template:minmax(0,1fr)/minmax(0,var(--x)) minmax(0,1fr)}
+.desk.full{grid-template:minmax(0,1fr)/minmax(0,1fr)}.desk.full .pane:not(.is-full),.desk.full .bar{display:none}
+.desk[data-n="3"] .pane:nth-of-type(4),.desk[data-n="2"] .pane:nth-of-type(n+3){display:none}
+.pane{display:flex;flex-direction:column;min-width:0;min-height:0;position:relative}
+.pane header{height:38px;flex:none;display:flex;align-items:center;gap:18px;padding:0 16px 0 20px}
+.pane .name{color:var(--ink);font-weight:600;display:flex;align-items:center;gap:8px;min-height:36px;white-space:nowrap;overflow:hidden}
+.pane .name svg{width:9px;height:6px;fill:none;stroke:var(--ink-3)}
+.pane .act{margin-left:auto;display:flex;gap:18px;font-size:12px}.pane .act button{min-height:36px}
+.pane iframe{flex:1;width:100%;min-height:0;border:0;background:#000}
+.drag iframe{pointer-events:none}
+.bar{position:absolute;z-index:3;touch-action:none}
+.bar::before{content:"";position:absolute;background:var(--rule)}
+.bar:hover::before,.bar:focus-visible::before{background:var(--ink)}.bar:focus-visible{outline:0}
+.bx{left:calc(var(--x) - 5px);top:0;bottom:0;width:11px;cursor:col-resize}.bx::before{left:5px;top:0;bottom:0;width:1px}
+.by{top:calc(var(--y) - 5px);left:0;right:0;height:11px;cursor:row-resize}.by::before{top:5px;left:0;right:0;height:1px}
+.desk[data-n="3"] .by{left:var(--x)}.desk[data-n="2"] .by{display:none}
+.menu{position:absolute;z-index:5;top:38px;left:0;right:0;max-height:calc(100% - 38px);overflow:auto;background:#000;border-block:1px solid var(--rule);padding:16px 20px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px 24px}
+.menu[hidden]{display:none}
+.menu h3{margin:0 0 6px;font-size:12px;font-weight:400;color:var(--ink-3)}
+.menu button{display:block;min-height:28px;text-align:left}
+.small{display:none;padding:32px 20px;color:var(--ink-2)}
+@media(max-width:899px){.desk{display:none}.small{display:block}}
+
+html{font-size:16px}#gear .gear-m{right:0}
+</style></head><body>
+<div class="win" aria-hidden="true"><i><b></b><b></b><b></b></i>Andra Desktop</div>
+<div class="top"><a class="brand" href="../../"><img src="../../assets/andra-mark-dark.png" alt="">Andra Markets</a><div id="gear" style="margin-left:auto"></div></div>
+<main class="desk" id="desk"></main><p class="small">Split screen needs a wider window: open it on a computer or a tablet held sideways.</p>
+<script src="gear.js"></script><script>
+var GROUPS={Markets:[["Live Markets","live-markets/"],["Dashboards","dashboards/"],["Fed & Rates","fed-rates/"],["Calendar","calendar/"],["World","world/"],["FX","fx/"],["Companies","companies/"]],
+Research:[["Daily note","reports/"],["Chart of the day","chart-of-the-day/"],["Central banks","central-banks/"],["Recession watch","recession-watch/"],["Market history","market-history/"]],
+Crypto:[["Bitcoin","crypto/bitcoin/"],["Prices","crypto/prices/"],["Compare","crypto/compare/"]],
+Tools:[["Your fund","simulators/your-fund/"],["Trading Simulator","simulators/trading-simulator/"],["Lab","lab/"],["Forum","forum/"]]};
+var ALL=[].concat.apply([],Object.values(GROUPS)),q=new URLSearchParams(location.search),desk=document.getElementById("desk");
+if(q.has("app"))document.body.classList.add("app");
+var KEY="andra-split-mock",S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+S=S||{n:4,x:50,y:50,p:["live-markets/","calendar/","fed-rates/","reports/"]};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function nm(p){var h=ALL.filter(function(a){return a[1]===p})[0];return h?h[0]:p}
+function shape(){desk.dataset.n=S.n;desk.style.setProperty("--x",S.x+"%");desk.style.setProperty("--y",S.y+"%");lay.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.n===S.n)});
+ desk.querySelectorAll(".pane").forEach(function(p,i){var f=p.querySelector("iframe");if(i<S.n&&!f.getAttribute("src"))f.src="../../"+S.p[i]})}
+var box=document.getElementById("gear");box.appendChild(gearMenu(document,S.n,function(n){if(n===1){location.href="split-screen-gear.html";return}S.n=n;unfull();shape();save()}));
+var lay=box.querySelector(".gear-n");
+function unfull(){desk.classList.remove("full");desk.querySelectorAll(".pane").forEach(function(p){p.classList.remove("is-full");p.querySelector(".max").textContent="Enlarge"})}
+S.p.forEach(function(path,i){
+ var p=document.createElement("section");p.className="pane";p.setAttribute("aria-label","Pane "+(i+1));
+ p.innerHTML='<header><button type="button" class="name" aria-expanded="false"><span></span><svg viewBox="0 0 9 6" aria-hidden="true"><path d="M.5.5l4 4 4-4"/></svg></button><div class="act"><button type="button" class="max">Enlarge</button></div></header><div class="menu" hidden></div><iframe title="Pane '+(i+1)+'"></iframe>';
+ var n=p.querySelector(".name"),m=p.querySelector(".menu"),f=p.querySelector("iframe");n.firstChild.textContent=nm(path);
+ m.innerHTML=Object.keys(GROUPS).map(function(g){return "<div><h3>"+g+"</h3>"+GROUPS[g].map(function(a){return '<button type="button" data-p="'+a[1]+'">'+a[0].replace("&","&amp;")+"</button>"}).join("")+"</div>"}).join("");
+ function open(o){m.hidden=!o;n.setAttribute("aria-expanded",o)}
+ n.onclick=function(){open(m.hidden)};p.onkeydown=function(e){if(e.key==="Escape"){open(false);n.focus()}};
+ m.onclick=function(e){var b=e.target.closest("button");if(!b)return;S.p[i]=b.dataset.p;n.firstChild.textContent=nm(S.p[i]);f.src="../../"+S.p[i];open(false);save()};
+ p.querySelector(".max").onclick=function(){var on=!p.classList.contains("is-full");unfull();if(on){desk.classList.add("full");p.classList.add("is-full");this.textContent="Back to panes"}};
+ // the page without its own header, footer and sky; a link followed inside stays in the pane
+ f.onload=function(){try{var d=f.contentDocument,s=d.createElement("style");s.textContent=".site-header,.site-footer,.space,body::before,.crumbs,.skip-link,.ck,.cks,.page__title{display:none!important}main.page{padding-top:12px!important}.wrap{padding-inline:20px!important}.nr{margin-inline:-20px!important;width:auto!important}";d.head.appendChild(s);
+  var r=new URL("../../",location.href).pathname,w=f.contentWindow.location.pathname.replace(r,""),h=ALL.filter(function(a){return a[1]===w})[0];n.firstChild.textContent=h?h[0]:d.title.replace(/[:|] Andra Markets.*/,"")}catch(e){}};
+ desk.appendChild(p)});
+[["x","bx","vertical","Width"],["y","by","horizontal","Height"]].forEach(function(a){var b=document.createElement("div"),k=a[0];b.className="bar "+a[1];b.tabIndex=0;b.setAttribute("role","separator");b.setAttribute("aria-orientation",a[2]);b.setAttribute("aria-label",a[3]+" of the panes");
+ function set(v){S[k]=Math.max(25,Math.min(75,v));b.setAttribute("aria-valuenow",Math.round(S[k]));shape()}
+ b.onpointerdown=function(e){b.setPointerCapture(e.pointerId);desk.classList.add("drag");b.onpointermove=function(e){var r=desk.getBoundingClientRect();set(k==="x"?(e.clientX-r.left)/r.width*100:(e.clientY-r.top)/r.height*100)}};
+ b.onpointerup=b.onpointercancel=function(){b.onpointermove=null;desk.classList.remove("drag");save()};
+ b.ondblclick=function(){set(50);save()};b.onkeydown=function(e){var d={ArrowLeft:-2,ArrowUp:-2,ArrowRight:2,ArrowDown:2}[e.key];if(d){e.preventDefault();set(S[k]+d);save()}};
+ b.setAttribute("aria-valuenow",S[k]);desk.appendChild(b)});
+shape();
+</script></body></html>

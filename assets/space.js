@@ -4,7 +4,7 @@
    keep the still picture. Loaded by every page, the homepage included. */
 (function () {
   if (!window.matchMedia || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if (!document.body || !window.requestAnimationFrame) return;
+  if (!document.body || !window.requestAnimationFrame || document.documentElement.classList.contains("in-pane")) return;
   // the build writes the layers into the page and the head marks them on (SPACE_HTML, SPACE_BOOT in
   // tools/build_site.py), so the still picture under them is never fetched; made here if missing
   var box = document.querySelector("body > .space");

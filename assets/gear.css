@@ -1,0 +1,39 @@
+/* The gear at the right end of every bar (owner-approved mock, 24 Dec 2026: docs/proposals/split-screen-gear.html): Settings with
+   no word. Its menu is the cookie notice's pane of frosted glass (assets/consent.js), the second and last place it is used. On every
+   page, after site.css and theme.css or home.css (tools/build_site.py, shell). The colours are written out: split.css has no tokens. */
+.gear{position:relative;flex:none;margin-right:-12px;font:400 .9375rem/1.4 "Inter","Helvetica Neue",Arial,sans-serif;letter-spacing:0;text-transform:none}
+.gear__btn{display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:0;background:none;color:#a3a8aa;cursor:pointer}
+.gear__btn:hover,.gear__btn[aria-expanded="true"]{color:#f2f3f3}
+.gear__i{width:20px;height:20px;fill:currentColor}
+.gear__menu{position:absolute;z-index:40;right:-12px;top:calc(100% + 10px);box-sizing:border-box;width:352px;max-height:calc(100vh - 90px);padding:16px 28px 22px;overflow:auto;isolation:isolate;
+ border:1px solid rgba(255,255,255,.26);border-radius:28px;background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.06) 46%,rgba(255,255,255,.10));
+ -webkit-backdrop-filter:blur(30px) saturate(1.6) brightness(1.4);backdrop-filter:blur(30px) saturate(1.6) brightness(1.4);
+ box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.38);opacity:0;visibility:hidden;transition:opacity .2s ease,visibility 0s .2s}
+.gear__menu::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 90% at 0% 0%,rgba(255,255,255,.16),rgba(255,255,255,0) 55%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gear__menu{background:rgba(24,26,28,.94)}}
+/* .on: assets/lang.js runs it; without JavaScript it opens while the focus is in it */
+.gear.is-open .gear__menu,.gear:not(.on):focus-within .gear__menu{opacity:1;visibility:visible;transition-delay:0s}
+.gear__menu a{display:flex;align-items:center;min-height:44px;color:rgba(242,243,243,.88);text-decoration:none}
+.gear__menu a .acct-in,html.signed .gear__menu a .acct-out{display:none}html.signed .gear__menu a .acct-in{display:inline}
+.gear__menu a:hover,.gear__menu a[aria-current]{color:#fff}
+.gear__menu a[aria-current],.gear__split a[aria-current] span{text-decoration:underline 1px;text-underline-offset:.5em}
+.gear__part{margin-top:12px;border-top:1px solid rgba(242,243,243,.2)}
+.gear__part p{margin:0 0 6px;padding-top:18px;font-size:.8125rem;color:rgba(242,243,243,.7)}
+.gear__langs{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}.gear__langs a{min-height:40px}
+.gear__split{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:12px}
+.gear__menu .gear__split a{display:grid;gap:8px;justify-items:start;padding:8px 0;font-size:.8125rem;text-decoration:none}
+.gear__split svg{width:30px;height:21px;fill:none;stroke:currentColor}
+.gear__btn:focus-visible,.gear__menu a:focus-visible{outline:1px solid #f2f3f3;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.gear__menu{transition:none}}
+/* Phones keep their menu, which carries all of this but Split screen; that needs a wider window. */
+@media(max-width:899px){.gear__part--split{display:none}}
+@media(max-width:960px){.site-header .gear{margin-right:0}}
+@media(max-width:860px){.bar .gear{display:none}}
+@media(max-width:520px){.site-header .gear{display:none}}
+
+/* A page inside a pane of Split screen (html.in-pane, set in the head before the first paint): without its header, footer, sky and
+   title, which the pane's own bar gives. --nav-h is the room every page leaves for the header. */
+html.in-pane{--nav-h:0px}
+html.in-pane .site-header,html.in-pane .site-footer,html.in-pane header.bar,html.in-pane .rail,html.in-pane .space,html.in-pane body::before,html.in-pane .skip{display:none!important}
+html.in-pane .page{padding-top:20px;background:none}
+html.in-pane .page__title{position:absolute!important;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

@@ -198,6 +198,8 @@
   });
 
   window.AndraConsent = { has: has, open: open };
+  // a pane of Split screen neither asks nor counts: the page around it does, once
+  if (root.classList.contains("in-pane")) return;
   analytics();
   if (!choice) ask();
 })();
