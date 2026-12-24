@@ -2,7 +2,7 @@
    address is confirmed with a link sent by email), sign in, reset a forgotten password, the
    account screen, sign out and delete. The accounts are kept by Supabase Auth; this file talks
    to its API directly (no library). The session stays in this browser (localStorage,
-   andra-session): the page's head reads it before the first paint to say "Account" in the header. */
+   andra-session): the page's head reads it before the first paint to say "Your account" in the header. */
 (function () {
   // the phone menu, as on the homepage (assets/home.js)
   var mb = document.getElementById("menu-btn"), sheet = document.getElementById("sheet");
@@ -33,10 +33,12 @@
   var html = document.documentElement, title = root.querySelector("h1"), del = document.getElementById("acct-del");
   var BACK = "?redirect_to=" + encodeURIComponent(location.origin + location.pathname), pending = null;
   var TITLES = { signin: "Sign in.", create: "Create your account.", forgot: "Reset your password.", sent: "Check your email.",
-    newpw: "Choose a new password.", account: "Your account.", settings: "Settings.", setup: "Set up your profile.", "delete": "Delete your account?" };
+    newpw: "Choose a new password.", account: "Your account", settings: "Settings.", setup: "Set up your profile.", "delete": "Delete your account?" };
   // the line under each form, until a message takes its place
   var HELP = { signin: "", create: "At least 8 characters.", forgot: "We email you a link to choose a new one.", sent: "", newpw: "At least 8 characters.", "delete": "" };
   var WHY = { signup: "Open it to confirm your address.", recovery: "Open it to choose a new password." };
+
+  var WIDE = matchMedia("(min-width:900px) and (min-height:600px)");
 
   function load() { try { return JSON.parse(localStorage.getItem(STORE)); } catch (e) { return null; } }
   function save(s) {
@@ -67,12 +69,16 @@
     title.textContent = TITLES[view]; document.title = TITLES[view].replace(/[.?]$/, "") + ": Andra Markets";
     del.hidden = true; html.classList.add("acct-ready");  // Delete my account is a row of Settings, Sign-in
     // Settings has the most on it: its horizon sits lower, at the foot of the page (assets/horizon.js)
-    var low = view === "settings" || view === "setup";
+    // (so does "Your account" where its names are one column, account.css)
+    html.classList.toggle("acct-hub", view === "account");
+    if (view === "account" && window.AndraRibbon && load()) window.AndraRibbon(load().access_token);
+    var low = view === "settings" || view === "setup" || (view === "account" && !WIDE.matches);
     if (low !== html.classList.contains("acct-low")) { html.classList.toggle("acct-low", low); scrollTo(0, 0); if (window.AndraHorizon) window.AndraHorizon.draw(); }
     if (focus) { var f = root.querySelector('[data-view="' + view + '"] input'); (f || title).focus(); }
   }
+  if (WIDE.addEventListener) WIDE.addEventListener("change", function () { if (html.classList.contains("acct-hub")) show("account"); });
   function go(view) { if (view in HELP) note(view, HELP[view]); if (view === "settings") return settings(); show(view, true); }
-  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.name || s.email; show("account", false); if (focus) title.focus(); division(s); name(s); }
+  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.name || s.email; show("account", false); if (focus) title.focus(); name(s); monitor(s); }
   // The reader's public name (the one of the leagues and the Forum) stands under the headline; the
   // email address only until one is chosen. Kept with the session so it is there at the first paint.
   function name(s) {
@@ -84,15 +90,15 @@
       root.querySelector('[data-view="account"] [data-email]').textContent = n || s.email;
     });
   }
-  // The division test's result, kept in the account's own user data (assets/division-test.js).
-  function division(s) {
-    var el = root.querySelector("[data-division]"); if (!el) return;
-    ask("/auth/v1/user", undefined, s.access_token).then(function (a) {
-      var r = a.ok && a.j.user_metadata && a.j.user_metadata.division_test;
-      if (!r || typeof r.name !== "string") { el.hidden = true; return; }
-      el.querySelector("a").textContent = r.name;
-      el.querySelector("[data-division-pct]").textContent = typeof r.pct === "number" ? r.pct + "% match" : "";
-      el.hidden = false;
+  // The Portfolio monitor is a closed preview (docs/monitor.sql): its name shows only to the accounts its function
+  // answers. The answer is kept with the session, so the name is there at the first paint.
+  function monitor(s) {
+    var el = root.querySelector("[data-monitor]"); el.hidden = !s.monitor;
+    ask("/functions/v1/monitor", { action: "state" }, s.access_token).then(function (a) {
+      if (!a.ok && a.status !== 403) return;
+      var cur = load(); if (!cur || cur.access_token !== s.access_token) return;
+      el.hidden = !a.ok;
+      if (!!cur.monitor !== a.ok) { cur.monitor = a.ok; save(cur); }
     });
   }
   // ---------------------------------------------------------------- "Settings."

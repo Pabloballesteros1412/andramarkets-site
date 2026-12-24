@@ -27,6 +27,8 @@ main{position:relative}
 .brand{display:flex;align-items:center;gap:12px;font-weight:400;font-size:.8125rem;letter-spacing:.3em;text-transform:uppercase}
 .brand img{height:26px;width:auto}
 .nav{display:flex;gap:clamp(20px,3vw,44px);font-size:.8125rem;font-weight:400;letter-spacing:.02em;color:var(--ink-2)}
+/* narrow windows: the words of the bar stay on one line and inside it */
+@media (min-width:861px) and (max-width:1180px){.bar{gap:18px}.nav{gap:clamp(11px,1.55vw,20px);font-size:.75rem;letter-spacing:0;white-space:nowrap}.brand{letter-spacing:.14em;font-size:.75rem;gap:9px;white-space:nowrap}}
 .nav a{padding:10px 0;transition:color .3s}.nav a:hover{color:var(--ink)}
 .nav a:focus-visible,.links a:focus-visible,.go:focus-visible,.rail a:focus-visible,.brand:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
 .sec{position:relative;min-height:100svh;display:flex;align-items:center;padding-block:120px;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px));--on:1}

@@ -17,13 +17,32 @@ html.signed:not(.acct-ready) .acct{visibility:hidden}
 .acct-note{margin:18px auto 0;max-width:36em;font-size:.8125rem;font-weight:300;letter-spacing:.02em;color:var(--ink-3)}
 /* what the address is for, where it is asked (the create screen) */
 .acct-note--law{margin-top:6px}.acct-note--law a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule-strong);text-decoration-thickness:1px;text-underline-offset:.22em}.acct-note--law a:hover{color:var(--ink)}
-.acct-division{margin:14px auto 0;font-size:clamp(1rem,1.3vw,1.1875rem);font-weight:300;color:var(--ink-3)}
-.acct-division a{color:var(--ink);font-weight:500;text-decoration:underline 1px rgba(120,185,255,.6);text-underline-offset:.22em;transition:text-decoration-color .3s}
-.acct-division a:hover{text-decoration-color:rgb(120,185,255)}
-.acct-links{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px clamp(28px,4vw,56px)}
-.acct-links a{font-size:1.0625rem;font-weight:300;color:var(--ink-2);transition:color .3s}
-.acct-links a:hover{color:var(--ink)}
-.acct-row--top{margin-top:4px}.acct-row--top .acct-quiet{padding:6px 0;text-decoration:underline 1px rgba(242,243,243,.26);text-underline-offset:.3em}
+/* "Your account" (owner-approved mock, 24 Dec 2026: docs/proposals/your-account-ribbon.html): what the site keeps for
+   the reader as names alone, as on the Markets, Research and Careers fronts. On a wide screen, two columns level, a
+   ribbon of light between them over the horizon (assets/account-ribbon.js) and the Portfolio monitor under it; on a
+   phone, no ribbon (owner), one column, Settings last, and the horizon at the foot of the page (html.acct-low). */
+.ya__who{width:fit-content;max-width:100%;margin:12px auto 0;font-size:1rem;font-weight:400;color:var(--ink-2);overflow-wrap:anywhere}
+.ya__who button{margin-left:18px;padding:4px 0;border:0;background:none;color:var(--ink-3);font:inherit;cursor:pointer;text-decoration:underline 1px rgba(242,243,243,.26);text-underline-offset:.3em;transition:color .3s}
+.ya__who button:hover{color:var(--ink)}
+.ya__ribbon{display:none}
+.ya{display:grid;gap:26px;margin:44px 0 max(24px,calc(270px - 27svh))}
+.ya__col{display:contents;list-style:none}.ya__last{order:1}
+.ya__name{padding:0;border:0;background:none;color:var(--ink-head);font:700 2rem/1.1 var(--display);letter-spacing:-.03em;cursor:pointer;transition:color .15s}
+.ya__name:hover,.ya__name:focus-visible{color:var(--ink)}.ya__name:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
+@media (min-width:900px) and (min-height:600px){
+html.acct-hub .sec--hero{align-items:flex-start;padding-top:clamp(92px,17svh,168px);padding-bottom:0}
+html.acct-hub .sec--hero .acct{position:static;width:100%;transform:none;will-change:auto}
+html.acct-hub .sec--hero .acct h1{font-size:clamp(3rem,5vw,4.5rem)}
+/* placed by the window's height, as the horizon is: its line stands at 65% */
+.ya__ribbon{display:block;position:absolute;left:50%;top:max(32svh,230px);bottom:auto;width:min(660px,44vw);height:calc(64svh - max(32svh,230px));transform:translateX(-50%);pointer-events:none}
+.ya{display:block;margin:0}
+.ya__col{position:absolute;top:30svh;display:grid;gap:clamp(14px,3.6svh,34px);margin:0;padding:0;width:calc(50% - min(380px,25vw) - var(--gut))}
+.ya__col--l{right:calc(50% + min(358px,24.5vw));text-align:right}.ya__col--r{left:calc(50% + min(358px,24.5vw));text-align:left}
+.ya__col--c{top:73svh;left:0;right:0;width:auto;text-align:center}
+.ya__last{order:0}
+.ya__name{font-size:clamp(1.5rem,2.5vw,2rem)}
+}
+@media (prefers-reduced-motion:reduce){.ya__name{transition:none}}
 /* "Settings." (owner-approved mock, 9 Dec 2026: docs/proposals/account-settings.html): four parts chosen by words
    under the headline (Profile, Sign-in, Privacy, Your data). The one screen set from the left and the one that may
    be taller than the window: its horizon is drawn low and lies at the foot of the page, under what the screen
@@ -116,9 +135,8 @@ select.acct-f option{background:#000;color:var(--ink)}
 .acct-quiet:hover{color:var(--ink)}
 .foot button{padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer}
 .foot button:hover{color:var(--ink)}
-.acct-field:focus-visible,.acct .go:focus-visible,.acct-quiet:focus-visible,.acct-links a:focus-visible,.foot a:focus-visible,.foot button:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
+.acct-field:focus-visible,.acct .go:focus-visible,.acct-quiet:focus-visible,.foot a:focus-visible,.foot button:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
 .acct-field:focus-visible{outline:0}
-@media(max-width:860px){.acct-links{flex-direction:column;gap:12px;margin-top:28px}}
 /* phones: the screen with the most on it (create an account) still ends above the horizon */
 @media(max-width:860px){.sec--hero:has(.acct){padding-block:88px 44svh}.acct-form{margin-top:26px}.acct .go{margin-top:24px}}
 /* arriving (ACCOUNT_BOOT in tools/build_site.py, owner-approved 7 Dec 2026): the horizon comes up out of the dark and

@@ -122,8 +122,8 @@ SUPABASE_URL = (os.environ.get("SUPABASE_URL", "").strip()
                 or "https://dykflnzntjqfrkiickfl.supabase.co").rstrip("/")
 SUPABASE_KEY = (os.environ.get("SUPABASE_KEY", "").strip()
                 or "sb_publishable_kztY8CEl3PeBheWcl-69Gw_AqJYFYvk")
-# The header's link to account/: "Sign in", or "Account" once THEME_BOOT has found a session.
-ACCOUNT_WORDS = '<span class="acct-out">Sign in</span><span class="acct-in">Account</span>'
+# The header's link to account/: "Sign in", or "Your account" once THEME_BOOT has found a session.
+ACCOUNT_WORDS = '<span class="acct-out">Sign in</span><span class="acct-in">Your account</span>'
 
 # Cloudflare Web Analytics (owner's choice, 9 Nov 2026): a count of visits that sets no
 # cookies and keeps nothing in the visitor's browser, so it needs no consent and the cookie
@@ -4773,10 +4773,14 @@ def account_page():
     email, the account, and the question before deleting it. Kept out of search engines."""
     # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
     menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
-    things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
-        ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
-        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
-        ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
+    # "Your account" (owner-approved mock, 24 Dec 2026: docs/proposals/your-account-ribbon.html): everything the site
+    # keeps for a reader, in two columns around a ribbon of light (assets/account-ribbon.js). The Portfolio monitor is a
+    # closed preview: account.js shows its name only to the accounts its function answers.
+    def side(key, items):
+        return f'<ul class="ya__col ya__col--{key}">' + "".join(f'<li><a class="ya__name" href="../{href}">{name}</a></li>' for name, href in items)
+    things = (side("l", (("Your fund", "simulators/your-fund/"), ("Trading account", "simulators/trading-simulator/"), ("Leagues", "leagues/")))
+              + '<li class="ya__last"><button class="ya__name" type="button" data-go="settings">Settings</button></li></ul>'
+              + side("r", (("Interviews", "account/interviews/"), ("Applications", "application-tracker/"), ("CV", "cv-builder/"), ("Division", "division-test/"))) + "</ul>")
     year = dt.datetime.now(dt.timezone.utc).year
     # "Settings." (owner-approved mock, 9 Dec 2026: docs/proposals/account-settings.html): Profile, Sign-in, Privacy
     # and Your data, reached from "Settings" under the address; a reader who signs in with no public name yet is
@@ -4818,11 +4822,9 @@ def account_page():
 <input class="acct-field" type="password" name="password" placeholder="New password" aria-label="New password" autocomplete="new-password" minlength="8" required>
 <button class="go" type="submit">Save it{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p></div>
-<div data-view="account" hidden><p class="acct-copy" data-email></p>
-<p class="acct-row acct-row--top"><button class="acct-quiet" type="button" data-go="settings">Settings</button></p>
-<p class="acct-division" data-division hidden><span>Your division</span> <a href="../division-test/"></a> <span data-division-pct></span></p>
-<ul class="acct-links">{things}</ul>
-<button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
+<div data-view="account" hidden><p class="ya__who"><span data-email translate="no"></span><button type="button" data-act="out">Sign out</button></p>
+<canvas class="ya__ribbon" id="ya-ribbon" aria-hidden="true"></canvas>
+<nav class="ya" aria-label="Your account"><ul class="ya__col ya__col--c" data-monitor hidden><li><a class="ya__name" href="../portfolio-monitor/">Portfolio monitor</a></li></ul>{things}</nav></div>
 <div data-view="settings" hidden>
 <div class="acct-parts" role="group" aria-label="Settings" data-parts><button type="button" data-part="profile" aria-pressed="true">Profile</button><button type="button" data-part="signin" aria-pressed="false">Sign-in</button><button type="button" data-part="privacy" aria-pressed="false">Privacy</button><button type="button" data-part="data" aria-pressed="false">Your data</button></div>
 <section class="acct-pc" data-part-view="profile"><form data-form="profile" novalidate>
@@ -4903,7 +4905,7 @@ def account_page():
 </div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span>{lang_row("langs foot__langs")}</footer></section>
 </main>""",
-        home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
+        home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account-ribbon.js", "account.js"),
         nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"),
         head=f'\n<script>{ACCOUNT_BOOT}</script>\n<style>{HOME_VT}</style>')
 
