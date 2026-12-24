@@ -1,0 +1,984 @@
+Andra Markets · Global Markets Research
+Equities · Retail Investors
+
+Thematic Research
+Report No. 2026-360 · Thursday, 24 December 2026
+
+Thematic Review · Robinhood, Schwab, margin debt, same-day options and leveraged single-stock ETFs
+
+The Retail Investor in 2026:
+Record Leverage, Then a
+November Margin Call
+Individual investors traded more shares and options than ever this year, borrowed a record
+$1.5 trillion against their portfolios and were freed from the $25,000 day-trading minimum
+in June. November tested all of it: the VIX hit 35.9, margin debt fell 6.1% in a month and
+Robinhood’s shares halved from their September peak. This report reads the brokers’
+monthly data, the margin figures, same-day options, the leveraged funds and what the
+shares now assume.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Retail activity set records in 2026. Robinhood’s customers traded $348 billion
+
+June record:
+$1,502bn
+
+of shares in November, 73% more than a year earlier, and Schwab’s clients made 11.6 million trades a
+day. Margin debt at FINRA member firms reached a record $1,502 billion in June, 60% above the 2021
+peak. Then the market turned. Between 6 October and 15 December the S&P 500 fell 11.8%, and in
+November margin debt fell 6.1%, twice the index’s 3.1% loss, while Robinhood’s margin book shrank
+15%. Leveraged single-stock funds showed the cost of daily resets: Strategy fell 59.6% this year, its 2x
+fund 94.0%. Robinhood is down 33.0% and Schwab 4.6%, against 7.8% for the S&P 500. Retail
+money kept arriving; it was the borrowed money that left. We prefer Schwab at 15 times earnings,
+which earns on balances, to Robinhood at 37 times, which earns on turnover.
+FINRA margin debt,
+November
+
+Robinhood equity volume,
+Nov
+
+$1,361bn
+
+$348bn
+
+−6.1% on October; record
+$1,502bn in June
+
++73% y/y; options 271m
+contracts, +40%
+
+Schwab daily trades, Nov
+
+Robinhood (HOOD), 2026
+
+11.6m
+
+−33.0%
+
++37% y/y; core net new
+assets $74.6bn
+
+$75.76; −50.2% peak to 20
+Nov low; S&P +7.8%
+
+margin debt
+−6.1% in Nov;
+S&P −3.1%
+
+prefer Schwab
+
+Exhibit 1. Robinhood, Charles Schwab, Interactive Brokers and the S&P 500 in 2026 (31 December 2025 = 100); the
+VIX index below
+IBKR (R1) 128
+
+SCHW (R1) 95
+
+HOOD (R1) 67
+
+S&P 500 (R1) 108
+
+3 Sep: HOOD
+peaks at
+$124.72
+
+140
+128
+
+120
+
+108
+100
+95
+
+80
+67
+
+60
+
+VIX index
+
+20 Nov: VIX
+35.9;
+HOOD low $62.17
+
+20
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (HOOD, SCHW, IBKR, ^GSPC, ^VIX), 31 December 2025 to 23 December 2026, price only. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RETAIL INVESTORS IN 2026
+
+1 OF 6
+
+1.0 The Year in Brief
+
+More trading, more borrowing
+
+Exhibit A. Share prices of the retail brokers at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+2026 high
+
+2026 low Note
+
+Interactive Brokers
+
+$82.13
+
++27.7%
+
+$98.19, 25 Aug
+
+$63.69, 30 Mar accounts +35%
+
+Charles Schwab
+
+$95.33
+
+−4.6%
+
+$113.65, 24 Aug
+
+$85.35, 28 May record Q3
+
+Robinhood
+
+$75.76
+
+−33.0%
+
+$124.72, 3 Sep
+
+$62.17, 20 Nov crypto down
+
+Webull
+
+$3.97
+
+−48.9%
+
+$10.00, 3 Sep
+
+$3.59, 15 Dec
+
+eToro
+
+$17.83
+
+−49.2%
+
+$41.98, 29 May
+
+$16.89, 15 Dec
+
+S&P 500
+
+7,378
+
++7.8%
+
+7,819, 6 Oct
+
+6,344, 30 Mar benchmark
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. Andra Markets arithmetic.
+
+PDT rule
+gone from
+4 June
+
+Three things changed the retail investor’s year. The first was a rule. On 4 June FINRA’s new intraday
+margin standard took effect, replacing the ‘pattern day trader’ designation and its $25,000 minimum
+equity, which had barred small accounts from trading in and out of a stock on the same day more than
+three times a week. The second was credit: customers borrowed more against their portfolios than ever,
+and Robinhood, Schwab and Interactive Brokers all reported record margin books in the third quarter.
+The third was a long rally that ended in the autumn. The S&P 500 set its record on 6 October; the Fed
+raised rates in September and December (Andra Markets 2026-305), the index fell 11.8% to 15
+December and the VIX closed at 35.9 on 20 November. The brokers’ shares had priced the boom, not
+the bust: Robinhood fell 50.2% from 3 September to 20 November, and has since recovered 21.9%.
+
+2.0 Robinhood
+
+Records in shares and options
+
+Exhibit 2. Robinhood: equity notional volume ($ billion) and options contracts traded (million), by quarter, and
+October-November 2026
+Equity notional ($bn)
+
+Options contracts (m)
+992
+
+956
+
+1000
+800
+
+710
+
+905
+
+774
+659
+
+638
+
+600
+
+674
+
+586
+
+560
+
+400
+200
+0
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Oct-Nov 2026
+
+Sources: Robinhood quarterly results (Forms 8-K, 10 February, 28 April, 29 July and 27 October 2026, via SEC EDGAR); October and
+November 2026 from Robinhood’s monthly operating data (GlobeNewswire, 10 December). Oct-Nov is two months, not a quarter.
+
+Exhibit B. Robinhood’s operating data
+
+Measure
+
+HOOD +21.9%
+since 20 Nov
+
+Q4 2025
+
+Q3 2026
+
+Oct 2026
+
+Nov 2026
+
+Nov y/y
+
+Funded customers (m)
+
+27.0
+
+28.7
+
+28.9
+
+28.8
+
++7%
+
+Total platform assets ($bn)
+
+324
+
+396
+
+383.2
+
+362.9
+
++12%
+
+Net deposits ($bn)
+
+15.9
+
+15.7
+
+15.1
+
+9.0
+
+$7.1bn a year ago
+
+Margin book ($bn, end)
+
+16.8
+
+22.1
+
+22.9
+
+19.5
+
++16%
+
+Equity notional volume ($bn)
+
+710
+
+992
+
+325.5
+
+348.0
+
++73%
+
+Options contracts (m)
+
+659
+
+905
+
+288.6
+
+271.2
+
++40%
+
+Event contracts (bn)
+
+8.5
+
+16.4
+
+5.9
+
+6.5
+
++117%
+
+Crypto notional volume ($bn)
+
+82
+
+50
+
+17.0
+
+14.9
+
+−48%
+
+Sources: Robinhood Forms 8-K (10 February and 27 October 2026) via SEC EDGAR; monthly operating data for November 2026
+(GlobeNewswire, 10 December), which is preliminary. Monthly figures in the last two columns; quarterly in the first two.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RETAIL INVESTORS IN 2026
+
+2 OF 6
+
+two months
+already 68%
+of Q3 shares
+
+Q3 options rev.
+$399m, +31%
+
+Robinhood shows both halves of the year. Its customers traded a record $992 billion of shares and 905
+million options contracts in the third quarter, and revenue rose 12% to a record $1.42 billion, with
+options bringing in $399 million and event contracts $173 million while crypto fell 55% (Andra
+Markets 2026-297). The November data, published on 10 December, show the turn in leverage rather
+than in trading: equity volume was $348 billion, 7% more than in October, but the margin book fell
+15% to $19.5 billion from a record $22.9 billion, and platform assets fell 5% to $362.9 billion. Money
+kept coming: net deposits were $9.0 billion in November and $82.4 billion over twelve months, a
+quarter of assets a year earlier, helped since July by Trump Accounts for children. Customers sold
+down their borrowing, not their accounts.
+
+3.0 Schwab and Interactive Brokers
+Schwab core
+NNA Q3
+$190.4bn
+
+Nov net deposits
+$9.0bn
+
+The older brokers grew faster in assets
+
+Schwab had its best year. Third-quarter revenue rose 17% to a record $7.2 billion and adjusted
+earnings per share 29% to $1.69, on record core net new assets of $190.4 billion. Its clients made 10.7
+million trades a day in the quarter, 44% more than a year earlier, with a peak of 13.6 million in June; in
+November they made 11.6 million, 37% more than a year earlier, and brought in $74.6 billion, a record
+for a November. Margin balances rose 63% in a year to $179.3 billion, including $62.0 billion tied to
+advisers’ long-short strategies, but fell 9% in November. Interactive Brokers, the broker of the most
+active traders, grew accounts 35% to 5.58 million and margin loans 36% to $105.2 billion in the third
+quarter; trade press reports that its margin loans fell about 14% in November to $91.8 billion while
+daily trades rose. The pattern was the same at every broker: more trades, less borrowing.
+
+IBKR margin
+−14% in Nov
+
+Exhibit 3. Change in margin balances from end-October to end-November 2026, by broker, and the S&P 500 in
+November (%)
+Robinhood
+
+borrowing fell
+faster than
+prices
+
+−14.8%
+−14.0%
+
+Interactive Brokers
+
+−8.8%
+
+Schwab
+
+−6.1%
+
+FINRA, all firms
+
+−3.1%
+
+S&P 500
+−16.0%
+
+−14.0%
+
+−12.0%
+
+−10.0%
+
+−8.0%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
+Sources: FINRA margin statistics (debit balances in customers’ securities margin accounts); Robinhood and Schwab monthly releases (10
+and 14 December); Interactive Brokers via Finance Magnates (secondary); Yahoo Finance for the S&P 500, 30 October to 30 November.
+Andra Markets arithmetic.
+
+Exhibit 4. Charles Schwab: clients’ daily average trades (million) and margin balances at month-end ($ billion),
+November 2025 to November 2026
+Daily average trades (m)
+
+Margin balances ($bn, right)
+200
+
+Oct: $196.7bn
+margin, a peak
+
+179 180
+
+12
+
+12
+
+160
+10
+
+140
+120
+
+8
+Nov 25
+
+Dec
+
+Jan 26
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov 26
+
+Sources: Charles Schwab monthly activity reports (Form 8-K, 15 October 2026, via SEC EDGAR; November report, 14 December, via
+Business Wire). Margin balances include loans tied to advisers’ long-short strategies ($62.0bn in November).
+
+4.0 Margin Debt
+June:
+$1,502bn,
++60% vs 2021
+
+A record, then the first real cut
+
+FINRA’s figures cover every member broker. Customers’ debit balances in margin accounts rose from
+$1,226 billion at the end of 2025 to a record $1,502 billion in June, 60% above the previous peak of
+$936 billion in October 2021, and stayed between $1.42 and $1.48 trillion from July to October.
+November’s $1,361 billion is 6.1% below October and 9.4% below June, the largest monthly fall of the
+year and twice the 3.1% fall in the S&P 500 that month, so investors repaid loans rather than merely
+losing value. Debt is still 12.1% higher than a year ago. Against it, customers hold $427 billion of free
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RETAIL INVESTORS IN 2026
+
+3 OF 6
+
+June: 13.6m
+trades a day
+
+credit balances, a cushion that has grown more slowly than the debt. Leverage has come down from
+the top, not back to where the year started, and a second leg of selling would meet it at about $1.36
+trillion.
+
+Nov 2026:
+$1,361bn
+
+free credits
+$427bn
+
+Exhibit 5. FINRA margin debt: debit balances in customers’ securities margin accounts, December 2019 to November
+2026 ($ billion)
+Margin debt ($bn)
+1,400
+
+1,361
+
+1,200
+
+Oct 2021:
+$936bn
+
+1,000 2021 peak
+800
+600
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: FINRA margin statistics, monthly, member firms, published to 17 December 2026 (November 2026 latest). Andra Markets
+arithmetic.
+
+5.0 Same-Day Options
+
+Over a quarter of all options
+
+Exhibit C. Options milestones of 2026
+
+Measure
+
+Figure When
+
+Source
+
+Listed options, average daily volume
+
+72.8m Q2, +19% y/y
+
+Cboe
+
+Same-day (0DTE) options, all US
+
+> 20m a day H1, +46.2%
+
+Cboe
+
+SPX 0DTE, monthly average
+
+3.58m a day October, record
+
+Cboe
+
+0DTE share of SPX volume
+
+66.2% July, record
+
+Cboe
+
+OCC options, year-to-date ADV
+
+71.5m to November, +17.7%
+
+OCC
+
+Robinhood options contracts
+
+905m Q3, +48%, record
+
+Robinhood
+
+Sources: Cboe ‘State of the Options Industry’ (Q2 2026) and monthly ‘Market Metrics’ posts (June, July, September, October 2026); OCC
+November 2026 volume report as indexed on its newsroom (secondary); Robinhood Form 8-K (27 October) via SEC EDGAR. November
+2025 SPX 0DTE figure via Cboe’s November 2025 release (secondary).
+
+SPX 0DTE
+3.58m a day
+in October
+
+Options that expire on the day they are bought became the retail investor’s instrument of choice. Cboe
+reports that same-day contracts across all US options rose 46.2% in the first half to more than 20
+million a day, and that in July they were a record 66.2% of all S&P 500 index options. Its S&P 500
+same-day options set monthly records of 3.3 million contracts a day in June, 3.4 million in September
+and 3.58 million in October, against 2.8 million in November 2025. Industry-wide, OCC cleared 71.5
+million options contracts a day in the year to November, 17.7% more than in 2025. Cboe ties part of
+the rise to the end of the day-trading rule, which let accounts under $25,000 trade more often. Sameday options are cheap lottery tickets with a short draw, and they made November’s volatility more
+violent for those who sold them.
+
+6.0 Leveraged Single-Stock Funds
+MSTR −59.6%;
+MSTU −94.0%
+
+Daily resets in a volatile year
+
+Funds that deliver twice the daily move of a single share were the year’s fastest-growing and most
+punishing retail product. Because they reset every day, their losses compound when the stock swings,
+and 2026 swung. Strategy fell 59.6% this year; the 2x fund on it fell 94.0%. Tesla fell 12.4% and its 2x
+fund 46.6%; Nvidia fell 24.2% and its 2x fund 60.7%. Even winners lost: Palantir rose 16.9% while its
+2x fund fell 13.2%, and AMD rose 127.7% while its 2x fund rose only 143.0%. The semiconductor 3x
+fund has lost 75.6% since 6 October against 27.2% for its index. S&P Global counts 869 leveraged and
+inverse ETFs with $151.7 billion of assets in mid-November, most of them on a single asset;
+Morningstar counts 63 closures of single-stock funds this year, against three in 2025. The industry
+launched the products faster than investors could survive them.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+66.2% of SPX
+in July
+
+RETAIL INVESTORS IN 2026
+
+4 OF 6
+
+63 closures
+in 2026
+
+Exhibit 6. Total return in 2026 to 23 December: the share or index and its leveraged fund (%)
+AMD
+AMD 2x (AMDL)
+Semis (SOXX)
+Semis 3x (SOXL)
+Palantir
+Palantir 2x (PLTU)
+Tesla
+Tesla 2x (TSLL)
+Nvidia
+Nvidia 2x (NVDL)
+Coinbase
+Coinbase 2x (CONL)
+Strategy
+Strategy 2x (MSTU)
+
++127.7%
++143.0%
++43.0%
+−4.7%
+
+2x the move,
+not 2x the
+return
+
++16.9%
+−13.2%
+−12.4%
+−46.6%
+−24.2%
+−60.7%
+−56.6%
+−90.9%
+−59.6%
+−94.0%
+
+−100.0%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes with distributions reinvested, 31 December 2025 to 23 December 2026. Funds: MSTU (T-Rex 2x
+MSTR), CONL and NVDL (GraniteShares 2x), TSLL and PLTU (Direxion 2x), SOXL (Direxion 3x semiconductors), AMDL
+(GraniteShares 2x). Andra Markets arithmetic.
+
+6.5 Where the Money Went
+ETFs +$362.6bn;
+funds −$94.1bn
+
+Funds bought, funds sold
+
+The flows show that retail money did not leave the market in the autumn; it changed wrapper.
+Schwab’s clients bought a net $362.6 billion of exchange-traded funds in the first eleven months and
+sold $94.1 billion of mutual funds, with the selling heaviest in October and November. Robinhood’s
+retirement accounts held a record $36.6 billion in September, 51% more than a year earlier. The big
+listings drew the same crowd: CNBC reported retail orders approaching $100 billion for Anthropic’s
+offering in November (Andra Markets 2026-128). Individuals kept buying; they bought funds and new
+issues more than they borrowed.
+Exhibit D. Schwab clients’ net buying of ETFs and mutual funds in 2026 ($ billion)
+
+Period
+
+ETFs
+
+Mutual funds
+
+Core net new assets
+
+January-March
+
+97.5
+
+−11.8
+
+140.0
+
+April-June
+
+93.6
+
+−23.5
+
+119.8
+
+July-September
+
+98.3
+
+−25.7
+
+190.4
+
+October-November
+
+73.2
+
+−33.1
+
+141.1
+
+January-November
+
+362.6
+
+−94.1
+
+591.3
+
+Source: Charles Schwab monthly activity reports (Form 8-K, 15 October, via SEC EDGAR; November report, 14 December, via Business
+Wire). Net buy (sell) activity as defined by Schwab. Andra Markets arithmetic.
+
+7.0 Valuation
+
+Turnover is dearer than balances
+
+Exhibit E. Valuation and leverage at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+P/E, 9M ann.
+
+Margin book
+
+Margin y/y
+
+Robinhood
+
+$75.76
+
+−33.0%
+
+37.6x
+
+$19.5bn (Nov)
+
++16%
+
+Interactive Brokers
+
+$82.13
+
++27.7%
+
+31.4x adj.
+
+$105.2bn (Sep)
+
++36%
+
+Charles Schwab
+
+$95.33
+
+−4.6%
+
+15.1x adj.
+
+$179.3bn (Nov)
+
++63%
+
+$1,361bn (Nov)
+
++12.1%
+
+FINRA, all firms
+
+Sources: Yahoo Finance closes; nine-month 2026 diluted EPS ($1.51, Robinhood) and adjusted EPS (Interactive Brokers $1.96, Schwab
+$4.73) multiplied by 4/3, from third-quarter Forms 8-K via SEC EDGAR; margin from company releases and FINRA. Schwab’s balance
+includes $62.0bn tied to long-short strategies.
+
+HOOD 37.6x;
+SCHW 15.1x
+
+On nine months of earnings annualised, Robinhood trades at 37.6 times, Interactive Brokers at 31.4
+and Schwab at 15.1. The gap reflects what each earns on. Schwab and Interactive Brokers are paid
+mainly on client cash and margin loans, which rose all year; Robinhood’s growth rests more on trading
+revenue, which in November depended on volumes staying at records while customers borrowed less.
+On 17 December Robinhood’s board granted its chief executive 20.75 million performance units that
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RETAIL INVESTORS IN 2026
+
+5 OF 6
+
+vest only if the shares reach between $278 and $834, 3.7 to 11 times Wednesday’s close, alongside
+revenue goals of $12-38 billion; it raised $2.2 billion of zero-coupon convertible notes in June. The
+award sets a long horizon; the shares trade on the next month’s data.
+
+7.5 What to Watch
+
+Tenev award:
+$278-$834
+
+December data, January results
+
+Exhibit F. The calendar for the retail brokers
+
+Date
+
+Event
+
+Why it matters
+
+mid-January
+
+Robinhood, Schwab and FINRA December data
+
+whether the margin cut went on
+
+26-27 January
+
+FOMC
+
+a third hike would test leverage again
+
+January-February
+
+Schwab, IBKR and Robinhood Q4 results
+
+trading revenue against lower margin
+
+20 October 2027
+
+end of FINRA’s phase-in for the intraday margin rule
+
+all brokers on the new standard
+
+Sources: FINRA Regulatory Notice 26-10 and margin statistics page; Federal Reserve; company releases. Result dates follow each
+company’s usual schedule and are not yet announced.
+
+8.0 Our Reading
+prefer Schwab
+
+what would
+change it
+
+Own the balance sheet, not the bet
+
+The retail investor of 2026 was more active, more leveraged and freer to trade than in any year before.
+That made money for the brokers on the way up, and November showed what happens on the way
+down: trading stayed high, but borrowing fell fast. We prefer Schwab, whose earnings rest on $13
+trillion of client assets and growing cash and lending, and which trades at 15 times. Interactive Brokers
+is the better-run growth story but is priced for it at 31 times. Robinhood has replaced crypto with
+options and prediction markets, and its deposits keep coming, but at 37.6 times it needs records every
+month, and the November margin data say the most leveraged customers have started to pull back.
+Two things would change this reading. A calm January with the VIX back near 15, where it closed on
+Wednesday, and margin debt rising again would show November as a pause, and Robinhood would
+gain most. A third Fed hike or a second fall in the market would meet margin debt still 11% above
+where the year began, and the leveraged single-stock funds would again lose far more than their shares.
+The retail investor is still borrowing near record levels; the brokers that earn on balances can live with
+that better than those that earn on bets.
+
+reading: retail money stayed, borrowed money left. prefer schwab at
+15x; robinhood at 37.6x needs records every month
+Methodology and Source Notes
+Method. Based on Robinhood’s quarterly results (Forms 8-K, February to October 2026, and the revised release of 28 October) and
+its 8-Ks of 25 June and 23 December; Schwab’s and Interactive Brokers’ third-quarter Forms 8-K, all via SEC EDGAR; FINRA’s
+margin statistics and Regulatory Notice 26-10; and Cboe’s volume posts, all read for the figures cited. Prices are Yahoo Finance closes
+to 23 December, price only except Exhibit 6; P/E annualises nine-month EPS. Robinhood’s and Schwab’s November data are
+preliminary company releases (GlobeNewswire, Business Wire). Secondary, not checked against the original: Interactive Brokers’
+November metrics (Finance Magnates), OCC’s November volumes (newsroom as indexed), S&P Global’s and Morningstar’s
+leveraged-fund counts (via Finimize and Reuters), SPX 0DTE in November 2025, and figures carried from Andra Markets 2026-128,
+2026-297 and 2026-305. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Robinhood Markets, Charles Schwab, Interactive Brokers (SEC EDGAR); FINRA; Cboe Global Markets; OCC;
+S&P Global Market Intelligence; Morningstar; Finance Magnates; GlobeNewswire; Business Wire; Yahoo Finance; Andra Markets
+2026-128, 2026-297 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RETAIL INVESTORS IN 2026
+
+6 OF 6
+
+risk: a second
+leg in margin

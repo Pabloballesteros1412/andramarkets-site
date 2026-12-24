@@ -1,0 +1,915 @@
+Andra Markets · Global Markets Research
+US Equities · Health Care Services
+
+Thematic Research
+Report No. 2026-369 · Thursday, 24 December 2026
+
+Sector Review · The end of the enhanced credits, enrolment, Medicaid, hospitals, insurers’ cost ratios and multiples
+
+Hospitals and Health Insurers
+After the ACA Subsidy Cliff
+The enhanced premium tax credits expired on 31 December 2025, and nearly one in five
+people with individual cover had lost it by June. The cliff hit where it was expected:
+hospital payer mix, and the exchange books of Centene and Molina. Yet hospitals end the
+year at a high and insurers are up more than the market. This report reads enrolment, the
+Medicaid changes now arriving, the results of HCA, Tenet, Humana, CVS, Centene,
+Elevance and Molina, and what each costs.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The subsidy cliff was real but smaller than feared, and the companies priced for
+HCA: ~$400m
+a quarter
+
+it. Plan selections fell only 5% in open enrolment, but people stopped paying: effectuated enrolment
+fell 12% by February and the individual market 18% by June. HCA lost about $400 million of pre-tax
+profit a quarter to the shift from exchange plans to uninsured patients and cut its guide in July;
+Centene’s exchange book shrank 42% and Molina’s 63%. Insurers repriced, shed members and raised
+their guides, and the midterms on 3 November, which gave Democrats both chambers, lifted hospitals
+10% in a day. Tenet is up 57%, Humana 70%, Centene 55%. The next leg is Medicaid: work
+requirements start by 1 January and enrolment is already 6% lower. We prefer HCA and Elevance, at
+17 and 13 times, to the Medicaid specialists, whose 2026 earnings are a trough but whose 2027 is not
+yet visible.
+Individual market,
+June 2026
+
+Medicaid and CHIP,
+August 2026
+
+20.5m
+
+72.8m
+
+−18% from 25.2m a
+year earlier (KFF)
+
+−4.9m on the year
+(KFF)
+
+Hospitals / managed care, 2026
+
+XLV 116
+
++18.5% / +23.3% 17.2x / 13.2x
+equal-weighted baskets; S&P 500
++7.8%
+
+HOSPITALS 118
+
+HCA / Elevance; Molina
+42.4x
+
+MANAGED CARE 123
+140
+123
+120
+118
+116
+108
+
+100
+80
+
+4 Nov:
+the midterms
+
+Hospitals minus managed care (points)
+0
+
+−50
+Jan 2026
+
+Apr 2026
+
+4 Nov: HCA
++10.3%
+
+Price / 2026 EPS guide
+
+Exhibit 1. Hospitals, managed care, health care and the S&P 500 in 2026 (31 December 2025 = 100); hospitals minus
+managed care below (points)
+S&P 500 108
+
+individual
+market −18%
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. Hospitals: HCA, Tenet and Universal Health
+Services, equal-weighted. Managed care: Humana, CVS Health, Centene, Elevance, Molina, UnitedHealth and Cigna, equal-weighted.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AFTER THE SUBSIDY CLIFF
+
+1 OF 6
+
+hospitals at
+a year high
+
+1.0 The Cliff: Fewer Paid Than Signed Up
+23.1m chose
+a plan
+
+Selections held, payments did not
+
+The enhanced premium tax credits of 2021 and 2022 lapsed at the end of 2025 after Congress failed to
+extend them, and with them the zero-premium plans that had driven marketplace enrolment to a record
+24.3 million. The first count looked mild: 23.1 million people chose a plan for 2026, only 1.2 million
+fewer, according to CMS. The damage showed when the bills came. Average premium payments
+roughly doubled, according to KFF, and effectuated enrolment, people who actually paid, was 19.2
+million in February against 21.8 million a year earlier; the share who paid fell to 83% from 90%. By
+June the whole individual market was 20.5 million, down 18%, on Mark Farrah data compiled by KFF.
+The CDC’s early survey puts the uninsured rate at 8.8% in the first half of 2026 against 8.3% in 2025,
+as reported. For 2027, benchmark premiums rise 13% and open enrolment runs to 15 January; the
+Congressional Budget Office projected marketplace enrolment falling to 13.1 million in 2027.
+
+19.2m paid
+in February
+
+Exhibit 2. Individual health insurance in the US: 2025 against 2026 on three measures (millions of people)
+2025
+
+2026
+24.3
+
+25.0
+
+the gap is
+unpaid premiums
+
+25.2
+23.1
+
+21.8
+
+20.5
+
+19.2
+
+20.0
+15.0
+10.0
+5.0
+0.0
+
+Plan selections, open enrolment
+
+Effectuated, February
+
+Individual market, June
+
+Sources: CMS open enrolment reports (2025 and 2026, plan selections); CMS effectuated enrolment snapshots as compiled by KFF
+(February); KFF analysis of Mark Farrah Associates data (individual market, on and off exchange, June). Secondary compilations, not
+checked against the raw files.
+
+Exhibit A. The policy calendar: what changed in 2026 and what arrives next
+
+Date
+
+Change
+
+Who feels it
+
+31 Dec 2025
+
+enhanced ACA premium credits expire
+
+exchange insurers; hospitals’ payer mix
+
+26 Jan / 6
+Apr
+
+2027 Medicare Advantage rates: +0.09% proposed,
++2.48% final
+
+Humana, CVS, UnitedHealth
+
+1 Jun 2026
+
+CMS interim rule on Medicaid work requirements
+
+Medicaid insurers and hospitals
+
+3 Nov 2026
+
+midterms: Democrats win both chambers
+
+subsidy and Medicaid politics from
+January
+
+16 Nov 2026
+
+CMS ‘CRUSH’ proposal on risk-adjustment audits
+
+Medicare Advantage insurers
+
+1 Jan 2027
+
+work requirements due in all expansion states
+
+Centene, Molina, Elevance; hospitals
+
+FY2028
+
+limits on provider taxes and state-directed payments
+begin
+
+hospitals’ supplemental income
+
+Sources: CMS notices and fact sheets; Federal Register; the One Big Beautiful Bill Act (Public Law 119-21); Andra Markets 2026-241
+and 2026-304. Dates of the provider-tax phase-down as legislated, not checked against each state.
+
+2.0 Medicaid: The Second Cliff Is Starting
+72.8m,
+−6% y/y
+
+Work rules from January
+
+Medicaid and CHIP covered 72.8 million people in August, 4.9 million or 6% fewer than a year earlier,
+according to KFF; MACPAC counts a 6.5% fall to July. That is still the tail of the post-pandemic
+unwinding, and the policy changes of the 2025 budget law are only beginning. CMS issued its interim
+rule on work requirements for expansion adults on 1 June, and states must apply them by 1 January
+2027; Nebraska started in May, Montana in July and Iowa in December, while Arkansas enforces from
+January. The law also requires six-monthly eligibility checks for expansion adults and, from fiscal
+2028, phases down the provider taxes and state-directed payments that fund much of hospitals’
+Medicaid income. For the insurers, membership is already falling: Centene’s Medicaid book is 6.4%
+smaller than a year ago, Molina’s 5.8% and Elevance’s 4.9%. Those who leave are the healthiest, so
+the remaining members cost more, which is why Medicaid cost ratios rose this year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AFTER THE SUBSIDY CLIFF
+
+2 OF 6
+
+Nebraska,
+Montana, Iowa
+first
+
+Exhibit 3. Membership at 30 September 2026 against a year earlier: exchange and Medicaid books, with the national
+totals (%)
+
+−4.9%
+
+Elevance, Medicaid
+Molina, Medicaid
+
+−5.8%
+
+Medicaid and CHIP, US
+
+−6.3%
+−6.4%
+
+Centene, Medicaid
+−11.9%
+
+Marketplace effectuated, US
+−41.6%
+
+Centene, Marketplace
+Molina, Marketplace
+
+Molina’s exchange
+book −63%
+
+−0.4%
+
+Elevance, Individual
+
+−62.6%
+
+−70.0%
+
+−60.0%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Sources: third-quarter 2026 results of Centene (27 October), Molina and Elevance (21 October), Forms 8-K, SEC EDGAR; Elevance’s
+line is all Individual members. National: CMS effectuated enrolment (February) and KFF Medicaid and CHIP tracker (August), as
+compiled by KFF. Andra Markets arithmetic.
+
+3.0 Hospitals: A Payer-Mix Hit, Then a Rally
+HCA guide
+cut 14 Jul
+
+HCA cut, Tenet raised
+
+For hospitals the cliff is a mix problem, not a volume one. HCA’s same-facility admissions rose 2.7%
+in the third quarter and emergency visits 5.1%, but more of those patients arrived uninsured or on
+cheaper cover. HCA put the cost of lost exchange coverage at about $400 million of pre-tax profit in
+the second quarter and again in the third, and on 14 July it cut its 2026 guide: EPS of $28.70 to $30.50
+from $29.10 to $31.50, with the exchange hit now $1.0 to $1.2 billion, partly offset by $300 to $500
+million of new Medicaid supplemental payments. It now expects the upper half. The shares fell 6.9%
+that day and bottomed in June, 34% below their March high, after a weak first quarter. Tenet had the
+better year: its surgical-centre arm and a one-off $147 million billing-services gain lifted third-quarter
+adjusted EBITDA 23%, and its adjusted EPS guide is now $22.05 to $23.01, against $16.19 to $18.47
+in February. Both bought back shares heavily: HCA $3.0 billion in the third quarter alone, Tenet $1.6
+billion in nine months.
+
+Tenet EPS
+guide +30%
+
+Exhibit B. Hospitals: third quarter of 2026 and the 2026 guide
+
+HCA
+
+Tenet
+
+Revenue, Q3 2026
+
+$19.85bn, +3.6%
+
+$5.63bn
+
+Adjusted EBITDA, Q3
+2026
+
+$3.92bn, +1.2%
+
+$1.36bn, +23.3% (incl. $147m oneoff)
+
+EPS, Q3 2026
+
+$7.27 diluted; $7.22 adjusted
+
+$6.64 adjusted (Q3 2025: $3.70)
+
+Exchange payer-mix cost
+
+≈ $400m pre-tax a quarter; $1.0–1.2bn in
+2026
+
+lower exchange admissions
+
+2026 EPS guide, first
+
+$29.10–31.50
+
+$16.19–18.47 adjusted
+
+2026 EPS guide, now
+
+$28.70–30.50, upper half
+
+$22.05–23.01 adjusted
+
+2025 EPS
+
+$28.33
+
+$16.78 adjusted
+
+Sources: HCA Healthcare 8-Ks of 27 January (2025 results and 2026 guide), 14 July and 27 October 2026; Tenet Healthcare 8-Ks of
+February and 29 October 2026 (SEC EDGAR). HCA reports diluted EPS; Tenet’s figures are adjusted.
+
+4.0 Insurers: Cost Ratios Turn
+Humana
+93.7%
+
+Repricing worked, mostly
+
+After 2025’s cost shock, insurers spent 2026 repricing and shrinking. The medical cost ratio, the share
+of premiums paid out in claims, improved at UnitedHealth, Elevance and CVS’s Aetna, held at
+Centene and rose at Molina and Humana. Humana’s is the special case: at 93.7% in the third quarter
+against 91.1%, it reflects a deliberate grab for Medicare Advantage members, up to 6.46 million from
+5.24 million, after rivals cut plans, and a lower star-ratings bonus for 2026; its adjusted EPS guide of at
+least $9.50 is little more than half 2025’s $17.14. The exchange books improved most where they
+shrank most: Molina’s marketplace ratio fell to 92.5% from 95.6% as the book fell by almost two
+thirds, and Centene’s commercial ratio to 89.0% from 89.9%. Medicaid moved the other way, to 93.6%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AFTER THE SUBSIDY CLIFF
+
+3 OF 6
+
+Molina exchange
+95.6% → 92.5%
+
+at Centene and 93.0% at Molina, as the healthier members left. Molina’s chief executive calls it ‘the
+beginning of the turn in Medicaid margins’.
+Exhibit 4. Medical cost ratios, third quarter of 2025 and 2026 (% of premiums)
+Q3 2025
+
+Humana and
+Molina up,
+the rest not
+
+Q3 2026
+93.7
+
+94.0
+92.8
+
+92.0
+
+91.3
+
+92.7
+
+92.7
+
+92.6
+
+92.9
+
+91.3
+
+91.1
+
+90.6
+
+90.0
+
+89.9
+
+88.4
+
+88.0
+
+86.0
+
+UnitedHealth
+
+Elevance
+
+CVS (Aetna)
+
+Centene
+
+Molina
+
+Humana
+
+Sources: third-quarter 2026 results, Forms 8-K (SEC EDGAR). Humana: insurance segment benefit ratio; CVS: Health Care Benefits
+medical benefit ratio; Centene: health benefits ratio; Elevance: benefit expense ratio; Molina and UnitedHealth: medical care ratio.
+Definitions differ; compare each company with itself.
+
+Exhibit C. Managed care: third quarter of 2026
+
+Adj. EPS Q3 Cost ratio Q3 (2025)
+
+Members
+
+Note
+
+Humana
+
+−$0.70 93.7% (91.1%)
+
+MA 6.46m (5.24m)
+
+2027 Stars: top quartile
+
+CVS Health
+
+$2.09 91.3% (92.8%)
+
+Aetna off the exchanges
+
+split into two by H1 2028
+
+Centene
+
+$0.58 92.7% (92.7%)
+
+Marketplace 3.40m (5.83m)
+
+debt cut $1.1bn
+
+Elevance
+
+$6.99 90.6% (91.3%)
+
+Medicaid 8.22m (8.65m)
+
+2027: ≥ 12% EPS growth
+
+Molina
+
+$0.89 92.9% (92.6%)
+
+Marketplace 267k (713k)
+
+leaves MAPD in 2027
+
+Sources: Humana 8-K of 6 November; CVS Health 8-Ks of 4 November; Centene 8-K of 27 October; Elevance and Molina 8-Ks of 21
+October 2026 (SEC EDGAR). Aetna left the individual exchanges for 2026, as announced in 2025.
+
+5.0 Washington Moved the Shares
+27 Jan:
+Humana −21.1%
+
+Three days in the year
+
+Results mattered less than three days set in Washington. On 27 January, the morning after CMS
+proposed a 0.09% Medicare Advantage rate rise for 2027, Humana fell 21.1%, CVS 14.2% and
+Elevance 14.3%; the final notice in April raised it to 2.48% and they recovered (2026-241). On 4
+November, the day after the midterms gave Democrats both chambers of Congress (2026-304),
+investors bought the companies most exposed to the uninsured: HCA rose 10.3%, Universal Health
+10.9%, Tenet 9.6%, Centene 12.6% and Molina 8.9%. A Democratic Congress cannot pass a subsidy
+revival without a presidential signature, but it can block further cuts. CVS fell 12.5% the same day on
+its plan to split into two companies. Then on 18 November, two days after CMS proposed its ‘CRUSH’
+rule to extrapolate risk-adjustment audit findings, Humana fell 13.0% and hospitals fell with the
+insurers.
+Exhibit D. Three days that moved the group (change on the previous close, %)
+
+HCA
+
+Tenet
+
+Humana
+
+CVS
+
+Centene
+
+Elevance
+
+Molina
+
+27 Jan: MA rate proposal
+
++7.1
+
+−0.4
+
+−21.1
+
+−14.2
+
+−10.3
+
+−14.3
+
+−8.4
+
+4 Nov: after the midterms
+
++10.3
+
++9.6
+
+−0.1
+
+−12.5
+
++12.6
+
++4.9
+
++8.9
+
+18 Nov: CRUSH proposal
+
+−5.0
+
+−3.8
+
+−13.0
+
+−5.2
+
+−7.0
+
+−7.6
+
+−6.6
+
+Source: Yahoo Finance daily closes, change on the previous close. Causes as reported at the time: CMS notices, company releases and
+press coverage; HCA also reported its 2025 results on 27 January. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AFTER THE SUBSIDY CLIFF
+
+4 OF 6
+
+18 Nov:
+CRUSH
+
+6.0 Guides: Up for Insurers, Down for HCA
+Centene
+> $3.00 → >
+$5.20
+
+A low base for 2027
+
+Over the year every insurer raised its 2026 EPS guide, most of all the ones that started lowest. Centene
+went from more than $3.00 to more than $5.20, CVS from $7.00–7.20 to at least $8.20 and Elevance
+from at least $25.50 to at least $29.00, while Molina’s rose only to $5.25, half its 2025 earnings, after a
+new Florida Medicaid contract and its Medicare drug plans cost it $2.50 a share. Elevance is the only
+one to give 2027 a number: at least 12% growth from a $26.75 base, or about $30. The rest give 2027
+guides in January and February, against an industry rate rise of 2.48% for Medicare Advantage,
+Medicaid rates that states are still setting and a smaller, sicker exchange pool priced 13% higher.
+Exhibit 5. Change in the 2026 EPS guide from the first one of the year to the latest (%, midpoint or floor)
++73.3%
+
+Centene
+
++15.5%
+
+CVS Health
+
++13.7%
+
+Elevance
+Humana
+
++5.6%
+
+Molina
+
++5.0%
+
+HCA
+
+only HCA
+cut
+
++30.0%
+
+Tenet
+
+−2.3%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Sources: company releases, Forms 8-K (SEC EDGAR): first guides of December 2025 to February 2026, latest of October to December
+2026. Midpoint where a range is given, floor where ‘at least’. HCA diluted EPS; others adjusted. Andra Markets arithmetic.
+
+7.0 Valuation
+HCA 17.2x
+Tenet 13.8x
+
+UHS −10.3%
+CHS −54.2%
+
+Paying for a trough
+
+The multiples are distorted by the trough. Humana at 45.8 times and Molina at 42.4 times this year’s
+guide are priced on the recovery, not on 2026: Humana’s shares assume most of the $17 of 2025
+earnings comes back once its top-quartile star ratings lift bonuses from 2028, and Molina’s that
+Medicaid margins mend. Centene, at 12.3 times a guide that has grown 73%, is the cheaper version of
+the same bet. Elevance, at 13.2 times 2026 and 12.8 times its 2027 floor, is the most visible earnings
+stream. CVS, at 9.7 times, is cheap for a reason: the split will take until 2028. Among hospitals, HCA
+at 17.2 times trades above Tenet at 13.8 times, a premium for its size and balance sheet.
+Not every hospital share has rallied. Universal Health Services, which leans more on behavioural
+health, is down 10.3% this year, and Community Health Systems, a heavily indebted chain with many
+rural hospitals, has lost 54.2% to $1.43. The spread says the market expects the cliff and the Medicaid
+cuts to fall hardest on smaller, weaker hospitals, and treats the two largest chains as winners of share.
+That is also where the next political fight sits: rural hospitals are the case for restoring part of the
+credits.
+Exhibit E. Valuation at the close of 23 December 2026
+
+Price
+
+2026
+
+2026 EPS guide
+
+P/E
+
+2025 EPS
+
+HCA Healthcare
+
+$509.41
+
++9.1%
+
+$29.60 (mid)
+
+17.2x
+
+$28.33
+
+Tenet Healthcare
+
+$311.39
+
++56.7%
+
+$22.53 (mid)
+
+13.8x
+
+$16.78
+
+Humana
+
+$434.76
+
++69.7%
+
+≥ $9.50
+
+45.8x
+
+$17.14
+
+CVS Health
+
+$79.34
+
+−0.0%
+
+≥ $8.20
+
+9.7x
+
+$6.75
+
+Centene
+
+$63.93
+
++55.4%
+
+> $5.20
+
+12.3x
+
+$2.08
+
+Elevance Health
+
+$383.40
+
++9.4%
+
+≥ $29.00
+
+13.2x
+
+$30.29
+
+Molina Healthcare
+
+$222.44
+
++28.2%
+
+≥ $5.25
+
+42.4x
+
+$11.03
+
+UnitedHealth (2026-241)
+
+$346.31
+
++4.9%
+
+≥ $20.50
+
+16.9x
+
+$16.35
+
+Sources: Yahoo Finance closes; company guidance in Forms 8-K (SEC EDGAR). HCA diluted EPS, others adjusted. P/E on the midpoint
+or floor of the latest guide, Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AFTER THE SUBSIDY CLIFF
+
+5 OF 6
+
+Humana 45.8x
+on trough EPS
+
+7.5 What to Watch
+
+January decides 2027
+
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Medicaid work requirements in force
+
+pace of Medicaid disenrolment
+
+3 Jan 2027
+
+new Congress sits
+
+any subsidy bill; limits on further cuts
+
+15 Jan 2027
+
+open enrolment for 2027 ends
+
+first count after a 13% premium rise
+
+19 Jan 2027
+
+CRUSH comment period closes
+
+audit risk for MA insurers
+
+Late Jan to Feb
+
+Q4 results and 2027 guides
+
+whether 2026 is the trough
+
+Late Jan to Feb
+
+2028 MA Advance Notice
+
+the next rate book
+
+Sources: CMS; Federal Register; companies’ usual reporting schedules, not confirmed. Andra Markets 2026-241.
+
+8.0 Our Reading
+prefer HCA,
+Elevance
+
+what would
+change it
+
+Buy visibility, not the trough
+
+The subsidy cliff turned out to be a manageable hit, absorbed by repricing at the insurers and by
+volume and buybacks at the hospitals. The market has rewarded both, and the hospital basket ends the
+year at its high. Our reading is that the easy part is priced. We prefer HCA and Elevance: HCA because
+its payer-mix loss is now in the base and the political risk to hospital funding has fallen with the new
+Congress; Elevance because it is the only insurer with a 2027 number and trades at 13 times it. We
+would wait for the January and February guides before buying the Medicaid specialists, Centene and
+Molina, whose 2026 is a trough but whose members are about to face work checks and eligibility
+reviews every six months.
+Two things would change this. A bipartisan deal in the new Congress to restore part of the credits
+would help hospitals and exchange insurers at once, Centene and Tenet most. A faster fall in Medicaid
+than the 6% of this year, as work requirements bite in 2027, would hurt the Medicaid insurers and
+hospitals in expansion states, and is the risk we weight most. A final CRUSH rule close to the proposal
+would weigh on Humana and CVS more than on the Medicaid names.
+
+reading: the cliff was absorbed, and priced. prefer hca and elevance for
+visibility; wait for the 2027 guides before buying centene or molina into
+the medicaid checks
+Methodology and Source Notes
+Method. Company figures come from results and guidance filed as Forms 8-K on SEC EDGAR: HCA (27 January, 14 July, 27
+October 2026), Tenet (February and 29 October), Humana (11 February, 6 November, 1 December), CVS Health (10 February, 4
+November), Centene (6 February, 27 October), Elevance (28 January, 21 October) and Molina (5 February, 21 October, 6 November).
+Prices are Yahoo Finance closes to 23 December. Baskets are equal-weighted price indices. Multiples apply the midpoint or floor of
+the latest guide and are Andra Markets arithmetic, not consensus. Secondary: enrolment and coverage aggregates (CMS openenrolment and effectuated counts as compiled by KFF; KFF’s Medicaid tracker and Mark Farrah individual-market data; MACPAC;
+the CDC’s uninsured estimate as reported in the press; CBO’s projection), the 2027 benchmark premium rise, state work-requirement
+start dates, the Medicare Advantage rate figures and the causes of daily moves. UnitedHealth’s 2025 EPS and guide are taken from
+Andra Markets 2026-241. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. HCA Healthcare, Tenet Healthcare, Humana, CVS Health, Centene, Elevance Health, Molina Healthcare (SEC
+EDGAR); CMS; KFF; MACPAC; CDC; CBO; Federal Register; Yahoo Finance; Andra Markets 2026-241, 2026-304, 2026-307 and
+2026-321.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AFTER THE SUBSIDY CLIFF
+
+6 OF 6
+
+Medicaid: wait
+for guides

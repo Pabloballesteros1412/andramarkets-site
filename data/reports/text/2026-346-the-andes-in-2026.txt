@@ -1,0 +1,916 @@
+Andra Markets · Global Markets Research
+Emerging Markets · Chile, Peru, Colombia
+
+Thematic Research
+Report No. 2026-346 · Thursday, 24 December 2026
+
+Country Review · Elections, copper, the currencies, the central banks, local and dollar bonds, equities
+
+The Andes in 2026: Three Turns
+Right, Three Central Banks
+Hiking
+Chile, Peru and Colombia each chose a right-of-centre president in the past year, and each
+central bank has ended 2026 raising rates. The reasons differ: a copper output slump and
+dearer fuel in Chile, drought and El Niño in Peru, a fiscal hole in Colombia. This report
+reads the politics, the currencies, the central banks, the local and dollar bonds and the
+shares, and says what is new since our copper and emerging-market reviews.
+Global Markets Research · Emerging Markets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The year’s elections went the way markets hoped. José Antonio Kast took office
+
+Peru CPI
+6.3% vs 1-3%
+
+COP: +23%
+to 22 Aug
+
+in Chile in March, Keiko Fujimori won Peru’s run-off by 49,641 votes and Abelardo de la Espriella
+won Colombia’s by less than a point. The economics went the other way. Chile’s copper output fell
+about 8% and its economy will shrink 0.5% this year, the central bank says; it raised its rate to 4.75%
+on 15 December, the first rise in four years, with inflation at 4.8%. Peru’s inflation reached 6.3%, twice
+the top of its range, and the BCRP raised to 4.5%. Colombia’s BanRep has added 325 basis points this
+year, to 12.5%, and Congress passed a Rescue Law worth 2.2% of GDP on 21 December. The
+Colombian peso is 8.2% stronger this year, the Chilean 9.9% weaker. The region is paying for an oil
+shock and its own supply problems with higher rates. We prefer Colombian local bonds and Credicorp;
+we would wait on the Chilean peso until copper output turns.
+
+three hikes,
+three new
+governments
+
+COP +8.2%
+CLP −9.9%
+
+BanRep policy rate
+
+Chilean peso, 2026
+
+Peru inflation, November
+
+Copper, LME cash
+
+12.50%
+
+−9.9%
+
+6.3%
+
+$5.38/lb
+
++325bp in 2026; inflation
+6.6%
+
+1,010.87 per $; 911.18 at
+end-2025
+
+target 1-3%; rate 4.50%
+
+22 Dec; −5.2% in 2026;
+$6.74 peak
+
+Exhibit 1. The Chilean peso, the Colombian peso and the Peruvian sol against the dollar (value in dollars, 31
+December 2025 = 100); LME copper below ($ per pound)
+COLOMBIAN PESO (R1) 108
+
+PERUVIAN SOL (R1) 96
+
+CHILEAN PESO (R1) 90
+120
+110
+108
+100
+
+96
+
+90
+90
+
+CLP past
+1,000 on
+16 Nov
+
+LME copper, cash ($/lb)
+5.0
+2.5
+0.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BCCH, SFC TRM, BCRP, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Banco Central de Chile dólar observado (via mindicador.cl), Superintendencia Financiera de Colombia TRM (datos.gov.co),
+SBS selling rate via BCRP series PD04640PD, and BCRP series PD04701XD for LME copper, daily, 2 January 2025 to 23 December
+2026. Official rates as dated by each authority. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ANDES IN 2026
+
+1 OF 6
+
+1.0 Three Elections
+Peru: 50.135%
+to 49.865%
+
+Each country turned right, by very different margins
+
+Kast won Chile’s run-off in December 2025 and took office on 11 March with a promise to cut $6
+billion of spending in eighteen months; his finance minister, Jorge Quiroz, ordered a uniform 3% cut in
+every ministry’s budget as the government took office. Peru’s vote was the closest. Fujimori led the
+first round with 17.2% and beat Roberto Sánchez of the left on 7 June by 49,641 votes, 50.135% to
+49.865%, and the electoral board proclaimed her on 3 July. Her choice of finance minister, the
+economist Elmer Cuba, was read as a signal of orthodoxy. Colombia elected the outsider De la
+Espriella on 21 June over Iván Cepeda, Gustavo Petro’s candidate, by 49.65% to 48.85% on the
+preliminary count; he took office on 7 August, three days before a magnitude 7.4 earthquake in Chocó.
+Investors got the governments they wanted; what they did not get was easy macro.
+
+Colombia:
+49.65 vs 48.85
+
+Exhibit A. The three new governments
+
+Chile
+
+Peru
+
+Colombia
+
+President
+
+José Antonio Kast
+
+Keiko Fujimori
+
+Abelardo de la Espriella
+
+Took office
+
+11 Mar 2026
+
+28 Jul 2026
+
+7 Aug 2026
+
+Run-off share
+
+about 58% (Dec 2025)
+
+50.135%
+
+49.65% (preliminary)
+
+Finance minister
+
+Jorge Quiroz
+
+Elmer Cuba
+
+Miguel Gómez
+
+Fiscal plan
+
+$6bn of cuts in 18 months
+
+lower inflation, fiscal solvency
+
+Rescue Law, 2.2% of GDP
+
+Policy rate, 23 Dec
+
+4.75%
+
+4.50%
+
+12.50%
+
+Sources: Servel, JNE (Resolución 1625-2026-JNE), Registraduría and CNE as reported by El Peruano, El Tiempo and Bloomberg Línea;
+Ministry of Finance statements as reported by Ex-Ante, Infobae and Portafolio; central banks. Chile’s run-off share is approximate.
+
+2.0 Chile: Copper Down, Rates Up
+mining
+−7.5%
+
+structural
+2.6% → 1.5%
+
+Chile had the year of a copper producer that could not produce. Output fell 7.5% in the first eight
+months, Codelco by 7.0% and Escondida by 11.4%, and Cochilco’s November estimate of 4.9 million
+tonnes would be the lowest since 2003. The central bank’s December report expects mining to shrink
+about 7.5% and GDP 0.5% this year, before growth of 1.75% to 2.75% in 2027. Prices did not help for
+long: LME copper peaked at $6.74 a pound on 17 August and is $5.38 now (Andra Markets 2026-271).
+Meanwhile the oil shock that began in late February pushed petrol up 29% this year, and consumer
+prices rose 4.8% in the year to November. On 15 December the Council raised the rate to 4.75% by
+four votes to none, against its own staff’s advice to hold, and pushed the return to 3% to mid-2028. The
+peso is the casualty: 1,010.87 per dollar, 9.9% weaker this year and 15% weaker than at its February
+high.
+Fiscal policy is the part of Kast’s programme that is moving. The government’s fiscal decree sets a
+structural deficit of 2.6% of GDP this year falling to 1.5% in 2030, and Quiroz says 2025 ended at
+3.7%, worse than the previous government reported. The 2027 budget raises spending 1.5% with a
+borrowing ceiling of $25 billion. It is a gradual consolidation rather than a shock, and it gives the
+central bank no reason to ease. The market has noticed: the ten-year peso bond yields 6.05%, 65 basis
+points more than a year ago, and the cost of Chile’s debt is now set in Washington more than in
+Santiago, since the rise matches most of the move in Treasuries.
+
+3.0 Peru: Inflation Without Warning
+March:
++2.38% m/m
+
+A mining recession and dearer fuel
+
+10y peso
+5.40 → 6.05
+
+Drought, El Niño and a late hike
+
+Peru has long been the region’s low-inflation, low-drama economy; 2026 broke the first half of that.
+Lima consumer prices rose 1.5% in 2025, then 2.4% in March alone as fuel jumped, and an
+extraordinary coastal El Niño and drought did the rest: annual inflation reached 5.3% in October and
+6.3% in November, more than double the 1% to 3% range. The BCRP held at 4.25% for fourteen
+months, raised to 4.5% on 13 November, its first rise since 2023, and surprised most economists by
+holding on 11 December. Its December report sees 6.8% at year-end and a return to the range only by
+mid-2027, and cut growth to 3.0%, with primary sectors down 3.1%. A real policy rate near −2% is not
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+first hike
+in 4 years
+
+THE ANDES IN 2026
+
+2 OF 6
+
+real rate
+≈ −1.8%
+
+a tightening; the ten-year sol bond yield rose 98 basis points to 6.85%. The sol barely moved, 3.7%
+weaker at 3.497, the steadiest currency in the region.
+Exhibit 2. Peru: consumer prices in Lima, twelve-month change, and the BCRP reference rate (%, monthly, January
+2025 to November 2026)
+CPI, 12 months
+
+BCRP reference rate
+6.3
+
+6.0
+
+13 Nov:
+4.25 → 4.50
+
+5.0
+4.5
+
+4.0
+3.0
+
+top of range, 3%
+
+2.0
+1.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: BCRP series PN01273PM (Lima CPI, 12-month change) and PD12301MD (reference rate, month-end). The target range is 1% to
+3%.
+
+4.0 Colombia: The Fiscal Hole
+S&P BB−,
+8 Apr
+
+325 basis points and a Rescue Law
+
+Colombia entered 2026 with its fiscal rule suspended until 2027 and lost its BB at S&P on 8 April, the
+lowest rating since 1993. BanRep answered inflation, not the deficit: it raised its rate from 9.25% to
+11.25% in January and March, to 12% by July and to 12.5% on 18 December, by four votes to two for
+a hold and one for a cut, with inflation at 6.6% and core at 5.9%. The new government’s answer to the
+deficit is the Rescue Law, passed in conciliation on 21 December: 1.6% of GDP in taxes and 0.6% in
+spending cuts in 2027, rising to 2.4% by 2030, but less than half the five points the fiscal council says
+are needed. The original target was 4.3%. The economy grew only 0.5% in the third quarter, hit by the
+August earthquake and the weather.
+
+GDP Q3
++0.5% y/y
+
+Exhibit B. Colombia’s Rescue Law as passed on 21 December 2026
+
+Item
+
+Size Note
+
+Taxes and tax administration, 2027
+
+1.6% of GDP corporate surcharge of 5 points to 2030
+
+Spending cuts, 2027
+
+0.6% of GDP cuts to operating spending
+
+Total by 2030
+
+2.4% of GDP ≈ COP 60 trillion; original target 4.3%
+
+Net debt, 2030
+
+71% of GDP 82% without the law
+
+Primary deficit, 2030
+
+1.8% of GDP with the law
+
+Financing need, 2027
+
+$25bn press estimate
+
+Other
+
+wealth tax dropped; six months of special powers
+
+Sources: the text agreed in conciliation by Congress on 21 December 2026, as reported by Portafolio, Construnoticias and La República,
+21-24 December. The law awaits presidential sanction and may be reviewed by the Constitutional Court; the wealth tax was dropped.
+
+5.0 The Currencies
+3,798 → 3,048
+→ 3,631
+
+Colombia up, Chile down, Peru flat
+
+The Colombian peso was the region’s best currency and its most volatile. It was weakest at 3,798 per
+dollar on 4 March, before the legislative elections, rallied 25% to 3,048 by 22 August on the result of
+the run-off and BanRep’s rates, gave back 16% to 3,631 by 27 November as the Fed hiked and the
+Rescue Law was cut back, and stands at 3,472.70, 8.2% stronger this year. BanRep itself noted the
+‘partial reversal’. The Chilean peso followed copper and the dollar: its strongest level was 854 in
+February, and it crossed 1,000 on 16 November for the first time since April 2025. The sol is the
+anchor: its range for the year was 3.345 to 3.529, and the BCRP intervenes to keep it that way. Against
+the Mexican peso’s 9.7% fall (Andra Markets 2026-249) and the real’s, the Andes held up.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ANDES IN 2026
+
+3 OF 6
+
+BanRep: ‘partial
+reversal’
+
+8 Mar: Congress;
+21 Jun: run-off
+
+Exhibit 3. The Colombian peso in 2026: the official TRM rate (pesos per dollar) and the peso’s change since the end
+of 2025 below (%)
+USD/COP TRM (R1) 3,473
+3,800
+3,600
+3,473
+
+3,400
+3,200
+
+Peso since 31 Dec 2025 (%)
+
+Fed hikes,
+law cut back
+
+20
+10
+0
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+SFC TRM, DAILY, 02JAN2026-23DEC2026
+
+Andra Markets
+
+Source: Superintendencia Financiera de Colombia, Tasa Representativa del Mercado, via datos.gov.co, 2 January to 23 December 2026,
+as dated. Lower panel: change in the value of the peso in dollars, Andra Markets arithmetic.
+
+Exhibit C. Currencies, policy rates and inflation at 23 December 2026
+
+Per $
+
+End-2025
+
+Currency
+
+Policy rate
+
+2026 move
+
+CPI (Nov)
+
+Real rate
+
+Chile
+
+1,010.87
+
+911.18
+
+−9.9%
+
+4.75%
+
++25bp
+
+4.8%
+
+−0.1%
+
+Peru
+
+3.497
+
+3.368
+
+−3.7%
+
+4.50%
+
++25bp
+
+6.3%
+
+−1.8%
+
+3,472.70
+
+3,757.08
+
++8.2%
+
+12.50%
+
++325bp
+
+6.6%
+
++5.9%
+
+19.94
+
+18.01
+
+−9.7%
+
+6.25%
+
+−75bp
+
+3.9%
+
++2.4%
+
+Colombia
+Mexico, for comparison
+
+Sources: BCCh, SFC, SBS via BCRP, Andra Markets 2026-249 (Mexico, end-2025) and Yahoo Finance (Mexico, 23 December); INE
+Chile, BCRP (Lima CPI), DANE via BanRep, INEGI; central bank statements. Currency change is the value of the currency in dollars.
+Real rate: policy rate minus latest annual CPI, Andra Markets arithmetic.
+
+6.0 Local Bonds and Dollar Bonds
+UST 10y
+4.17 → 5.02
+
+Higher yields everywhere but Colombia
+
+Local yields followed the US curve up. The ten-year Treasury rose from 4.17% to 5.02% this year, and
+Chile’s ten-year peso bond from 5.40% to 6.05%; Peru’s ten-year sol bond, at 6.85%, has risen 98 basis
+points and touched 7.05% on 2 December. Colombia is the exception: its ten-year TES began the year
+near 13.2% and closed at 12.86% on Wednesday, after peaking near 13.9% in the short end in May,
+because the election and the hikes lowered the inflation risk the curve had priced. In dollars, the JP
+Morgan EMBIG spreads compiled by the BCRP tightened through the summer: Colombia from 275 to
+198 basis points and Peru from 135 to 107 between the end of 2025 and 3 September, the last day the
+BCRP published them. Spreads that tight left no cushion for the fourth quarter, when the dollar index
+rose to 106 and the EMB fund made its low of the year on 21 December (Andra Markets 2026-273).
+
+TES 10y
+≈13.2 → 12.86
+
+Exhibit 5. Ten-year local-currency government bond yields at the end of 2025 and on 23 December 2026 (%)
+End-2025 or early January
+
+only Colombia
+lower
+
+23 December 2026
+13.20
+
+14.00
+
+12.86
+
+12.00
+10.00
+
+8.95
+
+8.00
+6.00
+
+5.40
+
+6.05
+
+9.30
+
+6.85
+
+5.87
+
+4.17
+
+5.02
+
+4.00
+2.00
+0.00
+
+Chile
+
+Peru
+
+Colombia
+
+Mexico
+
+United States
+
+Sources: Banco Central de Chile, Informativo Diario (bonds in pesos, 10 years; 26 December 2025 and 21 December 2026); BCRP series
+PD31893DD; Colombia: La República for early January 2026 and Investing.com for 23 December (10-year TES); Mexico: Expansión
+for the start of 2026 and Investing.com for 23 December; US Treasury 10-year via BCRP series PD04719XD (22 December).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ANDES IN 2026
+
+4 OF 6
+
+Exhibit 4. Peru: the ten-year sol government bond yield, the BCRP reference rate and the ten-year US Treasury
+yield (%, daily)
+Peru 10-year (soles)
+
+BCRP reference rate
+
+US Treasury 10-year
+
+7.0
+
+6.8
+
+spread to UST
+1.70 → 1.83
+
+6.0
+5.0
+
+5.0
+
+4.5
+
+4.0
+Apr 2025
+
+Oct 2025
+
+Jul 2025
+
+Jan 2026
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Source: BCRP series PD31893DD (10-year sovereign bond in soles), PD12301MD (reference rate) and PD04719XD (US Treasury 10year), 2 January 2025 to 23 December 2026 (US to 22 December).
+
+Exhibit D. JP Morgan EMBIG sovereign spreads (basis points)
+
+Country
+
+End-2024
+
+End-2025
+
+2026 low
+
+2026 high
+
+3 Sep 2026
+
+Change in 2026
+
+Peru
+
+157
+
+135
+
+103
+
+145
+
+107
+
+−28
+
+Colombia
+
+330
+
+275
+
+179
+
+303
+
+198
+
+−77
+
+Mexico
+
+319
+
+222
+
+190
+
+243
+
+199
+
+−23
+
+Brazil
+
+246
+
+196
+
+168
+
+202
+
+172
+
+−24
+
+Latin America
+
+461
+
+330
+
+260
+
+330
+
+268
+
+−62
+
+Source: JP Morgan EMBIG spreads as published daily by the BCRP (series PD04708XD to PD04715XD), 1 January 2025 to 3
+September 2026, the last observation. Chile is not in the BCRP’s series. End-2024 is the 1 January 2025 value. Andra Markets arithmetic.
+
+7.0 Equities
+BVL +14.6%,
+−18% from Oct
+
+Banks up, Chile and the miners down
+
+In dollars the Andean markets split along the same lines as the currencies. The Global X MSCI
+Colombia fund rose 20.5% this year, carried by Grupo Cibest, Bancolombia’s parent, up 28.4%, and
+Ecopetrol, up 23.8% on the oil price and a friendlier government; Credicorp gained 21.1%. The iShares
+MSCI Chile fund lost 14.6%: SQM fell 28% with lithium, Banco de Chile and Santander Chile were
+flat and LATAM fell 5%. Peru’s fund rose 1.9% as Buenaventura lost 24.5% with gold; Lima’s general
+index rose 14.6% in soles but is 18% below its October high. The banks were the winners in every
+country, because high rates pay them and the new governments are friendly; the commodity producers
+were the losers, with the exception of oil.
+Exhibit 6. Change in dollar price in 2026 to 23 December, Andean shares and funds and benchmarks (%)
+Grupo Cibest (CIB)
+Ecopetrol (EC)
+Credicorp (BAP)
+MSCI Colombia (COLO)
+Intercorp (IFS)
+S&P 500
+Southern Copper (SCCO)
+MSCI EM (EEM)
+MSCI Peru (EPU)
+Santander Chile (BSAC)
+Banco de Chile (BCH)
+LATAM Airlines (LTM)
+EM dollar bonds (EMB)
+MSCI Chile (ECH)
+Buenaventura (BVN)
+SQM
+
++28.4%
++23.8%
++21.1%
++20.5%
+
+banks top,
+miners bottom
+
++11.4%
++7.8%
++4.2%
++4.1%
++1.9%
+−0.2%
+−1.8%
+−5.0%
+−6.6%
+−14.6%
+−24.5%
+−28.3%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only; US-listed shares and ETFs. S&P 500 is the
+index.
+
+8.0 Our Reading
+TES: 12.9%
+vs CPI 6.6%
+
+Colombia’s carry, Peru’s banks, Chile later
+
+2026 was a good year for Andean politics and a bad one for Andean supply. The three new
+governments are friendlier to investors than the ones they replaced, but each central bank is fighting
+inflation the governments did not cause. Our preference is Colombian local bonds: a ten-year yield
+near 12.9% against inflation of 6.6% and a policy rate of 12.5% pays for a fiscal adjustment that is real
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ANDES IN 2026
+
+SQM −28%
+BVN −25%
+
+5 OF 6
+
+but half-sized, and BanRep is closer to its last hike than its first. We prefer Credicorp to the Peruvian
+miners, since inflation of 6% and a central bank behind the curve favour lenders over gold producers.
+In Chile we would wait: the peso is cheap, but until copper output stops falling the currency trades the
+copper price and the US curve, not value.
+
+what would
+change it
+
+Three things would change this view. A ruling by Colombia’s Constitutional Court that strikes the
+Rescue Law’s tax articles would put the fiscal hole, and the TES, back where they were in March. In
+Peru, a third month of inflation above 6% with no January hike would make the sol, not the bonds, the
+place where the risk shows. And in Chile, a recovery in Codelco and Escondida output toward 2025
+levels would make the peso at 1,000 a buy; the central bank’s own 2027 forecast of 1.75% to 2.75%
+growth assumes it.
+Exhibit E. What has changed since our earlier reports
+
+Report
+
+What we said then
+
+What is new
+
+2026-194
+
+EM is not one trade against the dollar
+
+the split runs through the Andes
+
+2026-249
+
+Mexico’s peso without carry
+
+Colombia is now the region’s carry, at 12.5%
+
+2026-271
+
+copper 22.5% off its August record
+
+Chile’s output near a 23-year low
+
+2026-273
+
+EM spreads widened from September
+
+local yields rose more than spreads
+
+Source: Andra Markets Research Library. Readers should consult the original reports for the full argument.
+
+Exhibit F. The calendar for Andean assets
+
+Date
+
+Event
+
+Why it matters
+
+Jan 2027
+
+Sanction of Colombia’s Rescue Law
+
+then Constitutional Court review
+
+Jan 2027
+
+BCRP and BanRep decisions
+
+a second Peruvian hike is possible
+
+25-26 Jan 2027
+
+Banco Central de Chile meeting
+
+whether 4.75% was one and done
+
+7 Feb 2027
+
+Colombia’s Development Plan due
+
+spending to match the law
+
+Mar-Jul 2027
+
+Peru’s inflation peak and fall
+
+BCRP sees the range by mid-2027
+
+Sources: Banco Central de Chile; BCRP Reporte de Inflación, December 2026 (as reported by Forbes Perú); Portafolio; BBVA Research.
+The dates of the BCRP and BanRep January meetings are not yet confirmed.
+
+reading: good politics, bad supply. own colombian TES and credicorp;
+wait on the chilean peso until copper output turns
+Methodology and Source Notes
+Method. This report is based on official exchange rates (Banco Central de Chile dólar observado, the Colombian TRM published by
+the Superintendencia Financiera, and the SBS selling rate published by the BCRP), all as dated by each authority, so the rate for 23
+December reflects trading on 22 December; on BCRP daily series for LME copper, the Peruvian ten-year yield, the Lima general
+index, the reference rate, US Treasury yields and JP Morgan EMBIG spreads (published only to 3 September 2026); on the Banco
+Central de Chile’s Informativo Diario for Chilean bond yields and its December statement; on INE Chile’s November CPI bulletin; on
+BCRP CPI data; and on BanRep’s statement of 18 December. Share and fund prices are Yahoo Finance closes, price only. Secondary,
+not checked against the original: the election results (El Peruano, El Tiempo, Bloomberg Línea), Chile’s run-off share, Chilean copper
+output (Cochilco via CNN Chile and Reporte Minero), the December IPoM and BCRP Reporte de Inflación projections (Emol, Pauta,
+Forbes Perú), the BCRP’s 11 December hold (BBVA Research), BanRep’s 2026 decisions before December (Portafolio, BanRep
+pages), the Rescue Law figures (Portafolio, Construnoticias, La República), S&P’s rating action (Bloomberg Línea), Chile’s fiscal
+targets and budget (Ex-Ante, Infobae), the earthquake, and the Colombian and Mexican ten-year yields (La República, Expansión,
+Investing.com). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Banco Central de Chile; INE Chile; Cochilco; BCRP; Banco de la República; Superintendencia Financiera de
+Colombia; JNE; Yahoo Finance; JP Morgan; Portafolio; Bloomberg Línea; El Peruano; Forbes Perú; BBVA Research; Investing.com;
+Andra Markets 2026-194, 2026-249, 2026-271 and 2026-273.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ANDES IN 2026
+
+6 OF 6
+
+BAP over
+SQM

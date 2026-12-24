@@ -1,0 +1,934 @@
+Andra Markets · Global Markets Research
+US Equities · Data and Observability Software
+
+Thematic Research
+Report No. 2026-331 · Thursday, 24 December 2026
+
+Equity Research · Snowflake, Datadog, MongoDB, Elastic, Confluent and Databricks, to the closes of 23
+December
+
+Data Software in 2026: The
+Agents Pay by the Query, and
+One Customer Can Stop
+Companies that charge for data stored, queried and watched grew faster in 2026 than in
+2025, and an equal-weighted basket of four is up 12% while application software is down
+41%. This report reads growth, net retention, margins and guidance, a private mark of
+$236 billion, and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Snowflake, Datadog, MongoDB and Elastic, equal-weighted, closed on 23
+Snowflake
+product +45%
+
+December 11.7% higher in 2026, against a fall of 40.6% in the eight application companies we
+tracked in Andra Markets 2026-185. AI workloads did what the bulls said: Snowflake’s product
+revenue growth rose from 30% to 45% in three quarters, Datadog’s from 29% to 35%, and both raised
+their annual guides by about 12 points. The same workloads brought a new risk. Datadog’s largest
+customer, an AI company, cut its usage, and the fourth-quarter guide is flat on the third; MongoDB
+guided 17% to 18%. All four fell after their latest reports, and the basket is 26% below its 9 October
+high. Privately, Databricks raised money at $236 billion, more than the four combined. Consumption
+pricing is winning the argument against the seat, but it is lumpier. At 15 times run-rate sales,
+Snowflake and Datadog price in more acceleration; MongoDB at 7 times prices in less.
+Data basket, 2026 to date
+
++11.7%
+
+Snowflake product
+revenue, Q3
+
++45%
+
+SNOW, DDOG, MDB,
+ESTC; apps −40.6%
+
+Datadog Q4 revenue guide
+
+Databricks / run-rate
+
+≈ +25%
+
+revenue
+
+$1.19-1.20bn; Q3 +35%
+
+$1.68bn; NRR 129%
+
+$236bn on > $8bn, 16 Dec
+
+APPLICATION BASKET (R1) 59.4
+
+SOFTWARE ETF IGV (R1) 98.0
+140.0
+120.0
+
+111.7
+
+100.0
+98.0
+80.0
+
+gap now
++52.4 pts
+
+59.4
+60.0
+
+Data minus applications (pts)
+
+60
+40
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+Databricks
+$236bn
+
+29.5x
+
+Exhibit 1. Data and observability software against application software and the software ETF in 2026 (31 December
+2025 = 100), with the gap between the two baskets in points
+DATA BASKET (R1) 111.7
+
+data +11.7%
+apps −40.6%
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Data: SNOW, DDOG, MDB, ESTC. Applications: CRM,
+ADBE, NOW, WDAY, INTU, HUBS, TEAM, ADSK, as in Andra Markets 2026-185. Equal weights. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DATA SOFTWARE IN 2026
+
+1 OF 6
+
+9 Oct high
+151.5
+
+1.0 The Other Half of Software
+10 Apr:
+−39% and −45%
+
+Sold together, rebought apart
+
+Andra Markets 2026-185 argued that software’s lost year was a split between companies that charge by
+the seat and companies that sell data, security and compute to the agents replacing those seats. This
+report looks at the data half. In the first-quarter sell-off nothing was spared: by 10 April our four data
+names were down 39.0% and the applications 44.6%. Then the data basket rose 148% to a high on 9
+October, 51.5% up on the year, while the applications stayed 19.5% down. Since then the data basket
+has lost 26.3%, in the November AI sell-off and three disappointing reports, and the gap between the
+two has narrowed from 71 points to 52. The market still prefers the meter to the seat, but it no longer
+pays any price for it. Table A shows that the averages hide a wide spread: Datadog is up 43.5% and
+MongoDB down 32.8%.
+
+since 9 Oct
+−26.3%
+
+Exhibit A. The listed data companies at 23 December 2026
+
+Company
+
+Close
+
+Snowflake
+
+$292.95
+
+Datadog
+
+2026 2026 high
+
+From high
+
+Market value Latest quarter
+
++33.5% 9 Oct
+
+−20.6%
+
+$104.4bn Oct: +43%
+
+$195.20
+
++43.5% 9 Oct
+
+−33.4%
+
+$70.5bn Sep: +35%
+
+MongoDB
+
+$282.17
+
+−32.8% 13 Aug
+
+−40.3%
+
+$22.7bn Oct: +24%
+
+Elastic
+
+$77.41
+
++2.6% 28 Oct
+
+−27.4%
+
+$8.2bn Oct: +17%
+
+Confluent
+
+$31.00
+
+taken private —
+
+—
+
+$11bn EV Dec 2025: +21%
+
+Databricks
+
+private
+
+— —
+
+—
+
+$236bn Q3: > 70%
+
+Sources: Yahoo Finance closes; share counts from 10-Q cover pages via SEC EDGAR (Datadog classes A and B added); revenue growth
+from results releases (8-K exhibits 99.1). Confluent at IBM’s cash price; Databricks as reported on 16 December (secondary). Andra
+Markets arithmetic.
+
+2.0 Consumption Accelerates
+four straight
+accelerations
+
+AI workloads reach the bill
+
+These companies bill for use: credits consumed in Snowflake, hosts and logs watched by Datadog,
+database capacity in MongoDB’s Atlas cloud. When customers run AI agents, use goes up, and in 2026
+it showed. Snowflake’s product revenue grew 30% in the quarter to January, then 34%, 37% and 45%
+in the quarter to October, ‘the fourth straight quarter’ of acceleration; its own AI agents, CoWork and
+the coding tool CoCo, ran in more than 8,500 accounts, and it signed a multi-billion-dollar, five-year
+Azure commitment with Microsoft. Datadog grew 32%, 36% and 35%, selling GPU monitoring and AI
+agents of its own. MongoDB’s Atlas grew 29% for a sixth quarter, helped by ‘AI-native’ accounts.
+Elastic, which sells more by contract, grew 15% to 17%. The faster a company is paid by use, the more
+of the AI boom reached its revenue, which is the mirror of the $201.9 billion a quarter the hyperscalers
+now spend (Andra Markets 2026-178).
+
+CoWork in
+8,500 accounts
+
+Exhibit 2. Revenue growth by quarter, year on year (%), quarters aligned to the nearest calendar quarter
+Snowflake
+45%
+
+Datadog
+
+MongoDB
+
+Snowflake
++43% total
+
+Elastic
+
+all four faster than a year earlier
+
+43%
+
+40%
+35%
+
+35%
+30%
+25%
+
+24%
+
+20%
+17%
+
+15%
+10%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: company Forms 10-Q and 10-K via SEC EDGAR (XBRL); fourth quarters derived as the fiscal year less nine months. Snowflake,
+MongoDB and Elastic quarters end in January, April, July and October and are shown one month later than they end; Datadog’s are
+calendar quarters. Total revenue. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DATA SOFTWARE IN 2026
+
+2 OF 6
+
+Exhibit B. The latest quarter at the four listed companies ($ million unless stated)
+
+Measure
+
+Snowflake
+
+Datadog
+
+MongoDB
+
+Elastic
+
+31 Oct
+
+30 Sep
+
+31 Oct
+
+31 Oct
+
+1,735 (+43%)
+
+1,197 (+35%)
+
+782 (+24%)
+
+496 (+17%)
+
+129%
+
+n.d.
+
+121% (ARR)
+
+≈ 111%
+
+9,570 (+21%)
+
+n.d.
+
+1,539 (+55%)
+
+1,858 (+23%)
+
+Operating margin, non-GAAP
+
+16.6%
+
+28%
+
+21%
+
+22.2%
+
+Operating margin, GAAP
+
+−12.9%
+
+6%
+
+4%
+
+4.4%
+
+166
+
+251
+
+169
+
+44
+
++40-41%*
+
+≈ +25%
+
++17-18%
+
+≈ +13%
+
+Quarter ended
+Revenue (growth)
+Net retention or expansion
+RPO (growth)
+
+Free cash flow
+Next-quarter revenue guide
+
+Sources: results releases (8-K exhibits 99.1) of Snowflake (2 December), Datadog (4 November), MongoDB (1 December, with its
+management overview) and Elastic (19 November). *Snowflake guides product revenue. n.d. = not disclosed in the release.
+
+3.0 Net Retention and the Customer Who Cut Back
+DDOG Q4 guide
+flat q/q
+
+The risk inside the meter
+
+Net revenue retention, what existing customers spend this year against last, is the clearest read on
+consumption, and it rose where AI arrived. Snowflake’s went from 125% in January to 129% in
+October, and 78 customers crossed $1 million of annual spending in the quarter, a record. Its remaining
+performance obligations, contracted spending not yet used, grew only 21% to $9.57 billion, slower
+than revenue: customers are burning credits faster than they sign new commitments. MongoDB’s net
+ARR expansion was 121%, up a point on the year. Elastic’s is about 111%, and Datadog’s count of
+customers paying more than $100,000 a year rose 20% to about 4,860. The other side of paying by use
+is that customers can stop. On 4 November Datadog reported 35% growth but guided fourth-quarter
+revenue of $1.19 to $1.20 billion, no more than the third: its largest customer, an unnamed AI
+company, had cut usage and is assumed to pay only its contractual minimum. According to reports of
+the call, growth without it is in the low to mid 30s. The shares fell 14.4% that day, after 19.0% in
+August, when the guide added only about $20 million in a quarter. An AI lab is the best customer a
+meter can have until it builds its own tools.
+
+4.0 The Guidance Ladder
+SNOW 27% →
+39%
+DDOG 19% →
+32%
+
+Raised every quarter
+
+Each company raised its annual guide through the year, but by very different amounts. Snowflake
+began fiscal 2027 guiding product revenue of $5.66 billion, 27% growth, and now expects $6.23
+billion, 39%. Datadog began 2026 at $4.06 to $4.10 billion, about 19%, and ends at $4.52 billion,
+about 32%, even after the November cut to its quarterly path. MongoDB rose from about 17% to 24%,
+but the fourth quarter implied by its guide slows to 17% to 18%, with Atlas at about 26%. Elastic
+barely moved, from 14.6% to 15.2%, and absorbed $9.5 million of currency headwind in November.
+Profit guides rose too: Datadog’s operating-income guide went from $840 to $880 million in February
+to $1.095 to $1.105 billion, and Snowflake’s operating-margin guide from 12.5% to 15.0%.
+Snowflake’s adjusted free cash flow margin guide, by contrast, stayed at 23% all year, so the extra
+revenue has not yet become extra cash. The size of the raise tracks how much of each company is
+billed by use.
+Exhibit C. Full-year revenue guidance, midpoints, as each was given
+
+Company (fiscal year)
+
+First guide
+
+Second
+
+Third
+
+Latest
+
+Growth, first → latest
+
+Snowflake product (Jan 2027)
+
+$5.66bn
+
+$5.84bn
+
+$6.07bn
+
+$6.23bn
+
++27% → +39%
+
+Datadog (Dec 2026)
+
+$4.08bn
+
+$4.32bn
+
+$4.46bn
+
+$4.52bn
+
++19.0% → +31.9%
+
+MongoDB (Jan 2027)
+
+$2.88bn
+
+$2.94bn
+
+$3.01bn
+
+$3.06bn
+
++16.9% → +24.1%
+
+Elastic (Apr 2027)
+
+$1.99bn
+
+$2.00bn
+
+$2.00bn
+
+—
+
++14.6% → +15.2%
+
+Sources: results releases (8-K exhibits 99.1): Snowflake 25 Feb, 27 May, 2 Sep, 2 Dec; Datadog 10 Feb, 7 May, 6 Aug, 4 Nov; MongoDB
+2 Mar, 28 May, 1 Sep, 1 Dec; Elastic 28 May, 27 Aug, 19 Nov 2026. Growth on the prior fiscal year, Andra Markets arithmetic where not
+given.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DATA SOFTWARE IN 2026
+
+3 OF 6
+
+4 Nov −14.4%
+6 Aug −19.0%
+
+Exhibit 3. Change in guided full-year revenue growth from the first guide to the latest (percentage points)
+15.0 pts
+12.5 pts
+
+Elastic: sold
+by contract
+
++12.9 pts
+
++12.0 pts
+
+10.0 pts
++7.2 pts
+
+7.5 pts
+5.0 pts
+2.5 pts
+0.0 pts
+
++0.6 pts
+
+MongoDB
+
+Datadog
+
+Snowflake
+
+Elastic
+
+Source: Exhibit C. Snowflake measured on product revenue. Andra Markets arithmetic.
+
+5.0 Margins: Two Sets of Books
+SNOW GAAP
+−12.9%
+
+Stock pay and AI costs
+
+On their own adjusted measures these are profitable companies: non-GAAP operating margins run
+from 16.6% at Snowflake to 28% at Datadog. Under GAAP, which counts stock compensation as a
+cost, only Datadog, MongoDB and Elastic make a profit, and that of 4% to 6%; Snowflake lost 12.9%
+of revenue in the quarter. AI also costs money to serve: Snowflake’s non-GAAP product gross margin
+was 72.6% and is guided to 73.5% for the year, against 75% in the quarter to January, and MongoDB’s
+subscription margin fell a point as Atlas grew. The companies have started to use their shares as a
+currency in both directions: Snowflake sold $4.3 billion of zero-coupon convertible notes in October;
+MongoDB doubled its buyback authority to $2 billion and Elastic renewed its programme at $500
+million. For investors, the dilution from stock pay is the real cost of the acceleration.
+
+$4.3bn of
+convertibles
+
+Exhibit 4. Change in 2026 to 23 December, data, infrastructure and application software (%)
+
++119.4%
+
+CrowdStrike
++43.5%
+
+Datadog
+
++40.6%
+
+GitLab
+
++33.5%
+
+Snowflake
+
++20.9%
+
+Dynatrace
+
++16.9%
+
+Palantir
++2.6%
+
+Elastic
+−2.0%
+
+Software ETF (IGV)
+
+−4.8%
+
+Microsoft
+−27.1%
+
+Autodesk
+
+−32.8%
+
+MongoDB
+
+−39.6%
+
+Oracle
+Adobe
+
+−41.4%
+
+Salesforce
+
+−41.9%
+
+ServiceNow
+
+−49.0%
+
+Intuit
+
+−57.9%
+
+HubSpot
+
+−60.9%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026 (split-adjusted). Andra Markets arithmetic.
+
+6.0 Results Days: The Last Round Fell
+latest round:
+all four lower
+
+Beats were not enough
+
+The share prices moved on the guides, not the quarters. In the spring, the reports of May took
+Snowflake up 36.5% and Datadog up 31.3% in a session, as AI demand first showed in the numbers.
+By the autumn the same beats were not enough. MongoDB fell 22.2% in March on its first guide,
+18.5% on 28 September when its chief executive, CJ Desai, left for Meta, and 19.4% on 2 December.
+Elastic rose 19.3% in August on a beat and a raise, and Datadog 13.7% in February on its first guide. In
+the latest round all four fell, Snowflake by 5.1% despite raising its guide; the average move went from
++20.8% in May to −10.2% in the latest round. When growth is priced at 15 times sales, a quarter that
+only meets expectations is a miss.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DATA SOFTWARE IN 2026
+
+4 OF 6
+
+sold by use
+above, by
+seat below
+
+Exhibit D. First full session after each 2026 results release (%)
+
+Company
+
+Feb-Mar
+
+May
+
+Aug-Sep
+
+Nov-Dec
+
+Snowflake
+
++2.3%
+
++36.5%
+
++16.6%
+
+−5.1%
+
+Datadog
+
++13.7%
+
++31.3%
+
+−19.0%
+
+−14.4%
+
+MongoDB
+
+−22.2%
+
++3.0%
+
+−13.5%
+
+−19.4%
+
+Elastic
+
+−15.4%
+
++12.3%
+
++19.3%
+
+−2.0%
+
+Average
+
+−5.4%
+
++20.8%
+
++0.9%
+
+−10.2%
+
+Sources: Yahoo Finance daily closes; release dates from 8-K filings via SEC EDGAR. Datadog reports before the open, so its move is the
+same day; the others report after the close. Andra Markets arithmetic.
+
+7.0 Confluent and Databricks: The Private Marks
+Confluent
+$31 a share
+
+IBM paid 9x; TPG paid 29.5x
+
+Two of the six companies in this group are no longer listed, and they bracket the valuations. IBM
+bought Confluent, the data-streaming company, for $31.00 a share in cash, an enterprise value of about
+$11 billion; the deal closed on 17 March. That was about 9.4 times Confluent’s 2025 revenue of $1.17
+billion, which grew 21%, with its cloud business up 27%. Inside IBM, the Data line it joined has
+grown 19% in each quarter since. Databricks, which competes with Snowflake, went the other way. It
+raised money at $134 billion in December 2025, at $190 billion in August, when it reported a run-rate
+above $7 billion growing more than 80%, and at $236 billion on 16 December, with a run-rate above
+$8 billion growing more than 70%. Its August release added that its data-warehousing business, the
+part that competes most directly with Snowflake, had passed a $1.5 billion run-rate growing more than
+100%, and that more than 1,000 customers spend over $1 million a year. At 29.5 times run-rate sales
+Databricks is worth more than Snowflake, Datadog, MongoDB and Elastic together, and the private
+price sets the bar for any listing.
+
+$134bn →
+$236bn
+
+Exhibit 5. Market value, or the latest transaction value, of the data companies ($ billion)
+250.0
+
+four listed:
+$205.7bn
+
+236.0
+
+200.0
+150.0
+104.4
+
+100.0
+
+70.5
+
+50.0
+0.0
+
+22.7
+
+Databricks (Dec)
+
+Snowflake
+
+Datadog
+
+MongoDB
+
+11.0
+
+8.2
+
+Confluent (IBM)
+
+Elastic
+
+Sources: Yahoo Finance closes of 23 December 2026 and 10-Q cover share counts via SEC EDGAR; Databricks round of 16 December
+2026 as reported (secondary); Confluent at IBM’s $31.00 a share, enterprise value as announced on 8 December 2025. Andra Markets
+arithmetic.
+
+8.0 Valuation and Our Reading
+SNOW, DDOG
+≈ 15x sales
+
+Paying for the meter
+
+On a simple measure, market value over the latest quarter’s revenue times four, the split in software is
+stark. Snowflake trades at 15.0 times and Datadog at 14.7, MongoDB at 7.3 and Elastic at 4.1;
+Salesforce, Adobe and HubSpot trade at 2 to 3 times and ServiceNow at 4.9. The applications are
+cheap because they are expected to sell fewer seats, the data companies dear because they are expected
+to sell more queries, and 2026 bore out the second expectation better than the first. Growth explains
+most of it: the two at 15 times grow 35% to 45%, the applications about 10% to 20%. Is AI a threat or
+a tailwind here? For companies paid by the query, the numbers say a tailwind, with two caveats the
+year exposed: a few AI customers can swing a quarter, and the guide, not the beat, moves the shares.
+Elastic, at 4.1 times, is priced like an application company although it grows 17%. We prefer
+MongoDB on valuation and Snowflake on momentum, and would wait on Datadog until its February
+guide shows how much of 2027 depends on one customer.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DATA SOFTWARE IN 2026
+
+5 OF 6
+
+apps
+2x to 5x
+
+Exhibit 6. Market value over annualised latest-quarter revenue, data against application software (times)
+
+29.5x
+
+Databricks (private)
+Snowflake
+
+15.0x
+
+Datadog
+
+14.7x
+7.3x
+
+MongoDB
+Autodesk
+
+5.2x
+
+ServiceNow
+
+4.9x
+
+Intuit
+
+4.2x
+
+Elastic
+
+4.1x
+
+Adobe
+
+3.0x
+
+Salesforce
+
+2.6x
+
+HubSpot
+0.0x
+
+Databricks
+29.5x
+
+2.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+30.0x
+
+Sources: Yahoo Finance closes of 23 December 2026; share counts from 10-Q cover pages and revenue from the latest 10-Q (XBRL) via
+SEC EDGAR; Databricks is $236bn over its > $8bn run-rate (secondary). Market value, not enterprise value. Andra Markets arithmetic.
+
+Exhibit E. The calendar for data software
+
+Date
+
+Event
+
+Why it matters
+
+27 Jan 2027
+
+Federal Reserve decision
+
+rates behind 15x sales
+
+Feb 2027
+
+Datadog Q4, 2027 guide
+
+growth without its largest customer
+
+Late Feb 2027
+
+Snowflake Q4, FY28 guide
+
+a fifth acceleration, or a peak
+
+Early Mar 2027
+
+MongoDB and Elastic results
+
+Atlas at 26%; Elastic’s currency drag
+
+2027
+
+Databricks financing or listing
+
+a $236bn mark tested in public
+
+Sources: company releases via SEC EDGAR; Andra Markets 2026-185. Results dates are expected from each company’s usual timetable,
+not yet announced; a Databricks listing has not been announced.
+
+reading: the meter beats the seat. growth accelerated where AI is billed
+by use, but one AI customer can stop. own mongodb on price, snowflake
+on momentum; wait on datadog
+Methodology and Source Notes
+Method. This report is based on the results releases (8-K exhibits 99.1) of Snowflake, Datadog, MongoDB (with its management
+overview, exhibit 99.2) and Elastic for each quarter of 2026, Confluent’s fourth-quarter 2025 release and its 8-K of 17 March 2026,
+IBM’s Form 10-Q for the third quarter of 2026 for the Confluent purchase, Snowflake’s 8-Ks of 28 September and 2 December, and
+MongoDB’s 8-Ks of 28 September and 1 December, via SEC EDGAR; quarterly revenue growth uses XBRL data, with fourth
+quarters derived. The baskets are equal-weighted price returns. Databricks’ August round is from its own press release; the December
+round, the December 2025 round and run-rates are as reported by The Next Web, CXO Today and others; Datadog’s largest-customer
+detail and growth excluding it are from reports of the call (Finimize, TIKR, Business News Today); the causes of share moves are
+from those reports and The Motley Fool. These are secondary sources. Valuation multiples use market value, not enterprise value, and
+annualise one quarter; they flatter companies with cash and penalise seasonal ones. Datadog’s share count adds its two classes from
+the 10-Q cover. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Snowflake, Datadog, MongoDB, Elastic, Confluent and IBM (8-K, 10-Q, 10-K via SEC EDGAR); Databricks;
+Yahoo Finance; The Next Web; CXO Today; Finimize; TIKR; The Motley Fool; Andra Markets 2026-178 and 2026-185.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DATA SOFTWARE IN 2026
+
+6 OF 6

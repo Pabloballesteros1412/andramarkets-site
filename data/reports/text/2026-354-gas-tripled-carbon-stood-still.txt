@@ -1,0 +1,835 @@
+Andra Markets · Global Markets Research
+Commodities · Carbon
+
+Thematic Research
+Report No. 2026-354 · Thursday, 24 December 2026
+
+Commodities · The EU carbon market, closes of Wednesday 23 December
+
+Gas Tripled, Carbon Stood Still:
+The EU Carbon Market After
+CBAM’s First Year
+European gas ends 2026 more than twice as dear as it began it, and the carbon price is
+where it started, after a fall to €60 in March and a climb back to €90 in November. This
+report reads the allowance price, the first definitive year of the carbon border adjustment,
+free allocation, the market stability reserve, the reform that ministers failed to agree on 12
+December, the ETS2 and who pays the bill.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The benchmark EU allowance, now the December 2027 contract, closed at
+MSR takes
+190.5m
+
+about €87 a tonne on 23 December, close to where 2026 began, while Dutch gas rose 136%. The
+physical allowance tracker in London is up 0.6% on the year after falling 31% from its January high to
+a low on 19 March and recovering 38%. Supply did the work: the reserve absorbs
+190.5 million allowances between September and August, the REPowerEU sales ended in July and the
+cap falls 4.3% a year. Demand helped too, as dear gas pushed generators towards coal. Politics held it
+back. The Commission’s July reform would slow the cap after 2030 and keep free permits to 2038, and
+ministers failed to agree a position in the early hours of 12 December. The carbon border adjustment
+completed its first definitive year, with certificates priced at €75.36, €75.28 and €82.32 for the first
+three quarters; importers pay from February. We expect €80-95 in the first half of 2027, with the
+reform, not the cap, setting the range.
+EU allowance, Dec-27, 23
+Dec
+
+≈ €87
+per tonne; H1 2026
+auctions €62-91
+
+Dutch TTF gas, 23 Dec
+
+€66.51
+per MWh; +136.2% in
+2026
+
+1.0 The Price: A Round Trip
+ETC −30.8%
+Jan → Mar
+
+CBAM certificate, Q3
+2026
+
+Into the reserve, Sep 26Aug 27
+
+€82.32
+
+190.5m
+
+Q1 €75.36, Q2 €75.28;
+sales from Feb 2027
+
+allowances; surplus
+1,023m in 2025
+
+Council:
+no deal,
+12 Dec
+
+Down on politics, up on supply
+
+Carbon had two years in one. Allowances began 2026 at a two-year high, near €90 in January, after a
+2025 in which auctions averaged €73.43, and then fell for two months as the politics turned. Ten
+governments led by Italy and Poland called the system an ‘existential risk’ for industry in March, the
+war with Iran from 28 February threatened Europe’s factories, and on 1 April the Commission
+proposed to stop cancelling allowances held in the reserve. The London tracker fell
+30.8% to €59.97 on 19 March. Then supply took over. The intake to the reserve was confirmed at
+190.5 million allowances from September, the sales that funded REPowerEU ended in July once €20
+billion had been raised, and gas above €100 in October made coal cheaper to burn than gas, which
+needs more allowances per megawatt-hour. The benchmark passed €90 in early November. The
+ministers’ failure on 12 December took it back to about €84 and the tracker to its July level, and the
+holiday pause in auctions, which removes primary supply until 7 January, has lifted both since.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUA ≈ €87,
+flat on 2026
+
+EU CARBON IN 2026
+
+1 OF 6
+
+2025 auction
+average
+€73.43
+
+Exhibit 1. EU emission allowances: the SparkChange physical EUA ETC since January 2024 (€ per allowance), with
+Dutch TTF front-month gas below (€ per MWh)
+EUA PHYSICAL ETC (R1) 83
+
+€86.63, 14 Jan 2026
+
+83
+
+80
+
+19 Mar:
+€59.97,
+the low
+
+70
+60
+
+war and politics: €59.97
+
+50
+
+Dutch TTF gas, front month (€ per MWh)
+
+100
+
+gas ×2.4,
+carbon flat
+
+50
+
+0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+LSE AND ICE ENDEX VIA YAHOO FINANCE, DAILY, 02JAN2024-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 2 January 2024 to 23 December 2026 (CO2.L, London, in euros; TTF=F). The ETC holds spot
+allowances and trades about 5% below the futures benchmark after fees and carry; it is a proxy for the price, not the benchmark contract
+itself.
+
+Exhibit A. The carbon year in eight dates
+
+Date
+
+Event
+
+Price signal
+
+14 Jan
+
+two-year high; auctions clear up to €91.34 in the first half
+
+ETC €86.63
+
+Mar
+
+ten governments call the ETS an ‘existential risk’
+
+7 Apr
+
+first CBAM certificate price published (Q1)
+
+29 May
+
+2025 surplus 1,023m; reserve to take 190.5m from September
+
+ETC €76.14
+
+17 Jul
+
+Commission proposes the post-2030 reform
+
+ETC €75.25
+
+5 Oct
+
+Q3 CBAM price, the year’s highest
+
+Early Nov
+
+benchmark above €90 on coal switching and cold
+
+12 Dec
+
+Council fails to agree its reform position
+
+ETC €59.97 (19 Mar)
+€75.36
+
+€82.32
+ETC €86.14 (2 Nov)
+Dec-27 €83.7 (15 Dec)
+
+Sources: European Commission (COM(2026) 596; C/2026/2957; CBAM price page); Yahoo Finance (ETC closes); GMK Center (17
+December, citing ICE) and ABN AMRO (5 November) for benchmark levels; Carbon Brief for the March letter. Benchmark levels are
+secondary.
+
+2.0 Supply: The Reserve and the Cap
+TNAC
+1,148m →
+1,023m
+
+The surplus is shrinking
+
+The market stability reserve is why the price recovered. Each year the Commission counts the
+allowances in circulation, the stock of permits issued but not yet used, and withdraws part of it from
+future auctions. The count for 2025, published on 29 May, was 1,023 million, down from 1,148
+million, and for the first time it fell inside the band between 833 million and 1,096 million where the
+reserve takes only the excess over 833 million rather than 24% of the total. That still removes 190.5
+million allowances from auctions between September 2026 and August 2027, about a third of a year’s
+auction volume of 589 million. The cap itself falls by 4.3% of its reference level a year, to 1,185
+million allowances for stationary installations and shipping in 2026 and 1,099 million in 2027, against
+verified emissions of 1,163 million in 2025 across all sectors, 2% less than in 2024. The Commission
+has also proposed to stop invalidating allowances in the reserve above 400 million, which would keep
+400 million in it as a buffer for later. The reserve held exactly that on 1 January, after 270.5 million
+were cancelled at the start of 2025. Germany has also notified cancellations tied to 14 coal plants
+closed in 2024, to run from 2026 to 2032, though none falls in 2026 because the reserve had already
+absorbed the surplus they created.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EU CARBON IN 2026
+
+2 OF 6
+
+cap 2027:
+1,099m
+
+Exhibit 2. Allowances in circulation and allowances placed in the market stability reserve, by year of the surplus
+count (million)
+Allowances in circulation (TNAC)
+1,750
+
+1,655
+
+Placed in the reserve
+
+1,500
+
+1,449
+
+1,386
+
+intake
+halved since
+2018
+
+833m threshold
+
+1,579
+
+1,250
+
+1,135
+
+1,148
+
+1,111
+
+1,024
+
+1,000
+750
+500
+
+397
+
+332
+
+379
+
+348
+
+272
+
+250
+0
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+276
+
+267
+
+2023
+
+2024
+
+190
+
+2025
+
+Source: European Commission, annual communications on the total number of allowances in circulation (TNAC), 2019 to 2026; the latest
+is C/2026/2957 of 1 June 2026. The intake applies over the twelve months from the following September.
+
+3.0 CBAM: The First Definitive Year
+50-tonne
+threshold:
+99% of
+emissions
+
+A small bill, issued in 2027
+
+The carbon border adjustment mechanism moved from reporting to paying on 1 January. Importers of
+more than 50 tonnes a year of cement, iron and steel, aluminium, fertilisers, hydrogen or electricity
+must be authorised declarants and will surrender one certificate for each tonne of carbon embedded in
+their 2026 imports, priced at the average auction price of the quarter of import:
+€75.36, €75.28 and €82.32 for the first three quarters, with the fourth due on 4 January. The threshold
+exempts about 90% of importers but keeps 99% of the emissions. Nothing has been paid yet:
+certificates go on sale in February 2027 and the first declaration is due by 30 September. The bill is
+small this year because importers deduct the free allocation EU plants still receive, 97.5% of the
+benchmark in 2026, so they pay mostly on emissions above the EU’s cleanest plants. That makes
+default values decisive: Fastmarkets calculates that coil made in a blast furnace in India carried €254 a
+tonne in the first quarter, two and a half times Turkey’s. CBAM now extends to Norway and Iceland;
+the UK’s goods should be exempt once the linking deal of 20 November applies, expected from 2028.
+
+pay from
+Feb 2027
+
+Exhibit B. What CBAM costs an importer per tonne, using EU default values (€ per tonne of product)
+
+Origin and product
+
+Q1 2026 (€75.36)
+
+At Q3 price (€82.32)
+
+HRC in 2030, same price
+
+Hot-rolled coil, India (BF-BOF)
+
+254.13
+
+277.6
+
+329.5
+
+Hot-rolled coil, Algeria
+
+148.03
+
+161.7
+
+213.6
+
+Hot-rolled coil, Turkey (BF-BOF)
+
+100.55
+
+109.8
+
+161.7
+
+Hot-rolled coil, Vietnam
+
+94.14
+
+102.8
+
+154.7
+
+Aluminium, unwrought, China
+
+144.13
+
+157.4
+
+n.a.
+
+Aluminium, unwrought, Russia
+
+74.50
+
+81.4
+
+n.a.
+
+Aluminium, unwrought, Turkey
+
+36.37
+
+39.7
+
+n.a.
+
+Sources: Fastmarkets (default values, Q1 2026 certificate price); European Commission. Later columns are Andra Markets arithmetic:
+scaled to the Q3 price and, for coil, adding the free allocation withdrawn by 2030 (the CBAM factor falls from 97.5% to 51.5% of the
+1.370 t benchmark). Verified plant data can lower these costs.
+
+4.0 Free Allocation: Where CBAM Bites
+2026: 465.7m
+free, ≈ €38bn
+
+Small now, a quarter by 2030
+
+CBAM exists to replace free allocation, and the schedule is now fixed in the allocation tables for 20262030. Industry receives 465.7 million free allowances in 2026, worth about €38 billion at the thirdquarter price, against 471.7 million before the CBAM phase-in, so the border mechanism removes only
+6.0 million this year. The cut grows fast: 23.8 million in 2028, 53.6 million in 2029 and 115.6 million
+in 2030, when sectors covered by CBAM will receive half their benchmark. The 211 million
+allowances withheld over five years go to the Innovation Fund. Free allocation has already shrunk with
+output: it was 480.6 million in 2025 against an initial 556.8 million, after adjustments for lower
+production in chemicals, steel and cement. Conditions now bite too, since plants that ignore their
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EU CARBON IN 2026
+
+3 OF 6
+
+−115.6m
+in 2030
+
+energy audits or climate-neutrality plans lose 20%, about 7.3 million allowances in 2026. The reform
+would slow the phase-out to 2038 from 2034 and reintroduce 15% of the withdrawn allocation from
+2028.
+Exhibit 3. Free allocation to industry under the 2026-2030 tables, before and after the CBAM phase-in (million
+allowances)
+Before CBAM
+500
+
+472
+
+CBAM
+sectors at
+51.5% in 2030
+
+After CBAM
+471
+
+466
+
+469
+
+459
+
+468
+
+445
+
+467
+414
+
+400
+
+351
+
+300
+
+200
+
+100
+
+0
+
+2026
+
+2027
+
+2028
+
+2029
+
+2030
+
+Source: European Commission, report on the functioning of the European carbon market in 2025 (COM(2026) 596, 9 November 2026),
+final allocation excluding Articles 27 and 27a. The difference, 211.0 million over five years, goes to the Innovation Fund.
+
+5.0 Who Pays
+€43.2bn
+raised in
+2025
+
+Power now, importers next, households in 2028
+
+The auction is the bill, and it is paid first by generators. Auctions raised €43.2 billion in 2025, 11%
+more than in 2024, and €18.4 billion in the first half of 2026; €24.1 billion of the 2025 total went to
+national budgets. At €87 a tonne carbon adds about €32 a megawatt-hour to the cost of power from a
+modern gas plant and about €78 from coal, on standard emission factors, and because gas sets the price
+in most hours the cost passes straight into wholesale power: German baseload for 2027 traded near
+€139 on EEX on 18 December. Industry pays little directly while free allocation lasts; its cost is the
+gap between its emissions and its benchmark, and the power bill. Importers start paying in February.
+Households pay through electricity now and from 2028 through fuel and heating, when the ETS2
+begins after its one-year delay. Transport pays already: shipping surrendered 60.8 million allowances
+for 70% of its 2025 emissions and owes them on all of 2026, and airlines received half as many free
+allowances in 2025 as in 2023, which ETS rules end in 2026. Its cap will be set by June 2027, early
+auctions may start next year, and leaders asked in October for its impact to be assessed again. A price
+of €45, the level in 2020 money above which extra allowances are released, would add roughly 10
+cents to a litre of petrol, a sum that has made it the most contested part of the system.
+
+gas: +€32
+per MWh
+
+Exhibit 4. EU ETS auction revenues by recipient, 2021 to the first half of 2026 (€ billion)
+Member States
+
+EU funds
+
+35.0
+30.1
+
+30.0
+25.0
+
+≈ €214bn
+since 2021
+
+33.3
+
+25.1
+
+24.6
+
+24.1
+19.2
+
+20.0
+14.2
+
+15.0
+10.2
+
+8.6
+
+10.0
+
+8.3
+
+10.0
+
+6.0
+
+5.0
+0.0
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+H1 2026
+
+Source: European Commission, COM(2026) 596, Table 3. Other funds: Innovation Fund, Modernisation Fund, Recovery and Resilience
+Facility (REPowerEU) and, from 2025, the Social Climate Fund.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EU CARBON IN 2026
+
+4 OF 6
+
+Exhibit C. Who pays for carbon in Europe, and how much
+
+Payer
+
+Mechanism
+
+2026 measure What changes
+
+Power generators
+
+buy all allowances at auction
+
+≈ €32/MWh for gas passed into wholesale power
+
+Heavy industry
+
+free allocation to benchmark
+
+465.7m free −115.6m by 2030 (CBAM)
+
+Importers
+
+CBAM certificates
+
+€75-82 a tonne first payment Feb-Sep 2027
+
+Shipping
+
+allowances for emissions
+
+100% of 2026 up from 70% for 2025
+
+Airlines
+
+intra-EEA flights
+
+Households
+
+ETS2 on fuels
+
+free permits phased out long-haul extension under debate
+none yet from 2028; cap set by June 2027
+
+Sources: European Commission, COM(2026) 596; CBAM pages of DG TAXUD. Gas cost at 0.37 tonnes per MWh and €87, Andra
+Markets arithmetic.
+
+6.0 The Reform and the Markets
+130 hours
+of talks
+
+Deadlock in the Council
+
+The Commission’s proposal of 17 July aligns the system with the 2040 target but softens it: the cap
+would fall by 3.7% a year in 2031-35 and 1.7% in 2036-40, free allocation would run to 2038 on
+condition of investment plans, high-quality international credits would be allowed from 2036 and the
+reserve’s intake rate would halve to 12% from 2028. WWF reckons this permits about 2 billion tonnes
+more emissions. Parliament’s environment committee backed a compromise on 7 December, but the
+plenary vote slipped to January or February. Ministers failed after more than 130 hours of meetings
+under the Irish presidency, as Poland, Italy and the Czech Republic sought delays or exemptions for the
+ETS2 and Denmark and the Netherlands refused to weaken it; Lithuania takes over on 1 January.
+Markets read the year as a contest between scarcity and politics. Steel did well, ArcelorMittal rose
+45.9%, while Heidelberg Materials, which has staked its strategy on carbon capture, lost 23.1%.
+
+cap −3.7%/yr
+2031-35,
+−1.7% after
+
+Exhibit 5. Carbon, gas and the companies most exposed to them: price change in 2026 to 23 December (%)
++136.2%
+
+Dutch TTF gas, front month
++45.9%
+
+ArcelorMittal
+
++33.7%
+
+RWE
+
++20.7%
+
+STOXX Europe 600 Utilities (ETF)
+
++10.8%
+
+STOXX Europe 600
+
++0.6%
+
+EU allowances, physical ETC
+Euro against the dollar
+Global carbon ETF (KRBN, $)
+Heidelberg Materials
+
+gas +136%,
+carbon +0.6%
+
+−8.9%
+−17.6%
+−23.1%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0% +100.0% +125.0% +150.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (Frankfurt and Amsterdam from 30 December 2025), in
+euros except KRBN (KraneShares Global Carbon Strategy, dollars). The utilities fund is the iShares STOXX Europe 600 Utilities (EXH9).
+Price returns.
+
+7.0 Our Reading: 2027
+ING: €88
+in 2027
+
+Scarcity versus the reform
+
+The fundamentals point up. Auction supply falls in 2027 as the reserve keeps absorbing and the cap
+drops to 1,099 million, and the REPowerEU volumes will not return. ING expects an average of €88,
+against just over €80 this year, and ABN AMRO above €80 in early 2027. A cold, windless January
+with gas at €65-70 keeps coal burning and allowance demand high. The risk is policy. A Council
+mandate that adds 225 million free allowances for industry in 2031-40, slows the post-2030 cap and
+loosens the reserve would lower the long-term price, and elections in France, Italy and Poland make
+the mandate harder to reach. We expect €80-95 in the first half, with the low end if ministers agree a
+weak text before Easter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EU CARBON IN 2026
+
+5 OF 6
+
+watch the
+Council and
+the winter
+
+funds
+neutral
+
+Investment funds are roughly neutral, ING notes, so a reform deal that ends the uncertainty could bring
+buyers as well as sellers. For power producers carbon is a pass-through: German baseload for 2027 at
+about €139 a megawatt-hour carries about €32 of carbon for a gas plant, recovered from customers.
+For cement and steel the cost is the gap to the benchmark today and the whole price after 2034, which
+is why their shares respond to the reform more than to the price. For importers the bill is still small, but
+it grows every year to 2034, and verified plant data, not the price, is the cheapest hedge.
+Exhibit D. Three cases for the benchmark allowance in the first half of 2027
+
+Case
+
+€ per tonne
+
+Odds What it takes
+
+Softened
+
+65-80
+
+25% Council text with more free allowances; mild winter
+
+Central
+
+80-95
+
+55% reserve intake and a cold Q1 outweigh the politics
+
+Scarce
+
+95-110
+
+20% cold, windless winter; gas above €90; reform stalls
+
+Source: Andra Markets estimates; ranges are averages over the half for the benchmark December contract.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Lithuanian presidency; UK CBAM starts
+
+who restarts the Council talks
+
+4 Jan
+
+Q4 2026 CBAM certificate price
+
+the last quarterly price
+
+7 Jan
+
+EU auctions resume
+
+primary supply returns
+
+Jan-Feb
+
+Parliament plenary vote on the reform
+
+Parliament’s mandate
+
+Feb 2027
+
+CBAM certificate sales begin; weekly prices
+
+importers start paying
+
+End-Q1
+
+target for a reform agreement
+
+post-2030 cap and free allocation
+
+Jun 2027
+
+2026 surplus count; ETS2 cap for 2028
+
+next reserve intake
+
+30 Sep 2027
+
+surrender deadline; first CBAM declaration
+
+compliance demand
+
+1 Jan 2028
+
+ETS2 starts; UK-EU link due to apply
+
+a carbon price on fuel
+
+Sources: European Commission; Council of the EU; GMK Center (auction calendar). Exact plenary and Council dates had not been set
+when this report went to press.
+
+reading: scarcity is real, the politics are louder. the reserve and the cap
+support €80-95; a weak council text is the risk. cbam’s bill is small in
+2026 and quadruples by the 2030s
+Methodology and Source Notes
+Method. Allowance prices are the SparkChange physical EUA ETC (CO2.L) from Yahoo Finance, a proxy for the spot allowance that
+trades about 5% below the futures benchmark; benchmark futures levels (about €84 on 15 December, about €87 on 23 December,
+above €90 in early November) are from GMK Center citing ICE, ABN AMRO and the Trading Economics CFD, and are secondary.
+Gas and equity prices are Yahoo Finance closes to 23 December 2026. The surplus count, reserve intake, cap, emissions, revenues,
+auction prices and free allocation tables are from the European Commission’s communication C/2026/2957 and its report COM(2026)
+596; CBAM prices are from DG TAXUD. The default-value CBAM costs are Fastmarkets’ (secondary); the 2030 and Q3 columns, the
+value of free allocation, the gas and coal cost per MWh (0.37 and about 0.9 tonnes per MWh) and the petrol figure (about 2.3 kg of
+CO2 a litre) are Andra Markets arithmetic. The Council outcome is from EUobserver, Bloomberg via Energy Connects and the
+Council’s summary; the reform contents from Carbon Brief; forecasts from ING (via GMK Center) and ABN AMRO. Ranges and
+odds are the desk’s. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note
+is analysis, not investment advice.
+Principal sources. European Commission (DG CLIMA, DG TAXUD); Council of the EU; Yahoo Finance; GMK Center; ABN
+AMRO; ING; Trading Economics; Fastmarkets; Carbon Brief; EUobserver; Bloomberg via Energy Connects; Clean Energy Wire; UK
+government; Andra Markets 2026-68, 2026-172, 2026-251 and 2026-276.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EU CARBON IN 2026
+
+6 OF 6
+
+importers:
+verify

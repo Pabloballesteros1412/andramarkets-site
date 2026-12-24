@@ -1,0 +1,804 @@
+Andra Markets · Global Markets Research
+Equities · South Korea
+
+Thematic Research
+Report No. 2026-344 · Thursday, 24 December 2026
+
+Strategy · The Kospi, the Kosdaq, the chipmakers, the reforms and the won, closes of Wednesday 23 December
+
+Korea Into 2027: Two Times
+Earnings, New Rules and Still
+Selling
+Nine days after our last look at Korea the Kospi is a little higher, foreigners have sold for
+thirteen sessions running and the government has written next year’s capital-market rules.
+Micron’s record quarter left the chipmakers flat, robots lifted Hyundai 15% in a day and
+the won gave back some of its gain. This report reads what has changed, and what the
+market now prices for 2027.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Kospi closed at 5,223.44 on Wednesday 23 December, 23.9% above the end
+
+13 days of
+foreign selling
+
+of 2025, 42.7% below its 22 June record and 1.8% above the close of 14 December, when we last
+wrote on Korea (Andra Markets 2026-246). The Kosdaq is down 20.0% for the year. Samsung
+Electronics is up 50.8% and SK hynix 80.8%, both half their June value. Foreign investors sold on
+each of the thirteen sessions from 4 to 22 December, ₩13.7 trillion in all, taking the year to a record
+₩232.9 trillion. On 22 December the government’s 2027 policy plan added treasury-share cancellation
+to the dividend tax break and promised a sharper law against companies that keep their prices low.
+Brokers expect Samsung’s chip division and SK hynix to earn ₩629 trillion and ₩461 trillion of
+operating profit in 2027, and the Kospi trades below book value. The market prices a bust that neither
+exports nor Micron’s guidance show. We stay with the chipmakers into their January results, add the
+banks for the new dividend rules and would not chase the robot rally.
+Kospi, 23 Dec close
+
+Foreign net selling, 2026
+
+Won per dollar, 23 Dec
+
+5,223.44
+
+₩232.9trn
+
+1,336
+
++23.9% in 2026; −42.7%
+from 9,114.55
+
+record; ₩13.7trn from 4 to
+22 Dec
+
+won +8.1% in 2026; 1,313
+on 7 Dec
+
+Kospi +1.8%
+since 14 Dec
+
+fwd P/B 0.96
+
+SK hynix, 2027 op. profit
+est.
+
+₩461trn
+about 1.9x its market value
+of ₩857trn
+
+Exhibit 1. The Kospi since January 2025, and its distance from the highest close to date below (%)
+
+22 Jun:
+9,114.55
+
+KOSPI (R1) 5,223
+8,000
+6,000
+
+5,223
+
+4,000
+2,000
+0
+
+Below the record close (%)
+
+−20
+−40
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE ^KS11, DAILY, 02JAN2025-23DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the Korea Composite Stock Price Index (^KS11), 2 January 2025 to 23 December 2026. Lower
+panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+KOREA INTO 2027
+
+1 OF 6
+
+25 Nov low
+4,697.51;
++11% since
+
+1.0 Nine Days Since Our Last Look
+15 Dec: −2.36%
+21 Dec: +2.72%
+22 Dec: −2.21%
+
+21 Dec:
+Hyundai
++15.23%
+
+Flat index, busy underneath
+
+The index has gone nowhere in a noisy way. From 5,131.24 on 14 December the Kospi fell 2.36% on
+the 15th, rose 2.26% on the 17th as Micron reported, gained 2.72% on the 21st and lost 2.21% on the
+22nd, to close on Wednesday at 5,223.44. Micron’s quarter to November was a record: revenue of
+$63.61 billion, a gross margin of 87% and a guide of $68.0 billion for the next quarter, with 2027 highbandwidth memory sold out (Andra Markets 2026-277). Its shares fell 6.2% the day after, and Korea
+barely moved either way: SK hynix is 1.2% lower than on 14 December and Samsung 3.0% higher.
+Two things weighed on the chipmakers on 22 December, when hynix fell 5.2%. The US ten-year yield
+went back above 5%, to 5.02%, for the first time since 8 December, and Congress passed the Export
+Controls Modernization Act, which would push allies to match US limits on chipmaking tools for
+China (Andra Markets 2026-296). Samsung and SK hynix run memory plants in China that depend on
+those tools and their servicing.
+Exhibit 2. What moved between our two reports: Korean indices and large stocks, 14 to 23 December 2026 (%
+change)
+Hyundai Motor
+Doosan Enerbility
+Kia
+Samsung Life
+Samsung C&T
+Hanwha Aerospace
+HD Hyundai Heavy
+Samsung Elec. (pref.)
+Samsung Electronics
+Kospi
+Kosdaq
+KB Financial
+SK hynix
+Naver
+Celltrion
+Samsung Biologics
+
+Micron FQ1
+$63.6bn
+
+robots, not
+chips
+
++16.8%
++15.0%
++10.6%
++9.1%
++8.5%
++6.3%
++5.6%
++3.5%
++3.0%
++1.8%
++0.9%
+−1.1%
+−1.2%
+−1.8%
+−4.6%
+−5.3%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes (Korea Exchange), 14 and 23 December 2026, local currency. Andra Markets arithmetic.
+
+1.5 The Rotation Inside the Index
+CES:
+6-9 Jan
+
+The gains since 14 December came from outside memory. Hyundai Motor rose 15.23% on 21
+December after Boston Dynamics described a week-long test of its Atlas humanoid robot at the group’s
+Georgia plant and Kia announced a robotics presentation at CES in Las Vegas on 6 to 9 January; Kia
+rose 10.6% over the nine days and Doosan Enerbility, the nuclear and turbine maker, 15.0%. Samsung
+Life and Samsung C&T, the holding companies that own Samsung Electronics shares, gained 8.5% to
+9.1%. Where foreigners did buy, they bought what is not memory: over the selling streak Newsis
+counted net purchases of pharmaceutical, insurance and defence shares, led by Celltrion, against sales
+of about ₩6.2 trillion of Samsung common and preferred shares and ₩4.9 trillion of SK hynix. The
+year’s laggards are recovering, not its leaders. Hyundai is still 58% below its June high, Hanwha
+Aerospace 52% and HD Hyundai Heavy 62%.
+
+2.0 The Flows and the Year-End
+₩232.9trn
+sold in 2026
+
+Robots, reactors and insurers
+
+A record exit, and a fund taking its dividend
+
+Foreign investors sold a net ₩1.14 trillion of Kospi shares on 22 December, the thirteenth session in a
+row, for ₩13.7 trillion since 4 December and a record ₩232.9 trillion for the year, Money Today
+reported from Korea Exchange data; at the 2026 average exchange rate that is about $160 billion. Part
+of December’s selling was mechanical. The iShares MSCI Korea fund paid out about $2.35 billion on
+18 December and sold Korean shares to fund it, Kiwoom Securities said; its price fell 14.4% on 15
+December, mostly the distribution, against a 2.4% fall in the Kospi. Individuals and institutions bought
+what foreigners sold. Behind them stands the state: the government readied its ₩10 trillion stock
+market stabilisation fund in late November, for the first time in 18 years, contributions began and
+Kyunghyang reported that it could grow beyond ₩20 trillion. The fund has not been seen buying, but
+its existence put a floor under the 25 November low.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Celltrion: top
+foreign buy
+
+KOREA INTO 2027
+
+2 OF 6
+
+EWY paid
+≈ $2.35bn
+
+Exhibit A. The Korean scoreboard at the end of 2026
+
+Asset
+
+30 Dec 2025
+
+14 Dec 2026
+
+23 Dec 2026
+
+2026
+
+From 2026 high
+
+Kospi
+
+4,214.17
+
+5,131.24
+
+5,223.44
+
++23.9%
+
+−42.7%
+
+Kosdaq
+
+925.47
+
+734.17
+
+740.53
+
+−20.0%
+
+−39.6%
+
+Samsung Electronics (₩)
+
+119,900
+
+175,500
+
+180,800
+
++50.8%
+
+−50.1%
+
+Samsung Electronics, pref. (₩)
+
+89,200
+
+149,600
+
+154,800
+
++73.5%
+
+−34.1%
+
+SK hynix (₩)
+
+651,000
+
+1,191,000
+
+1,177,000
+
++80.8%
+
+−59.7%
+
+97.22
+
+139.47
+
+127.34
+
++31.0%
+
+−41.9%
+
+1,444.55
+
+1,324.03
+
+1,336.33
+
+won +8.1%
+
+won −2.0%*
+
+iShares MSCI Korea ($, price)
+Won per dollar
+
+Sources: Yahoo Finance closes (Korea Exchange; EWY, price only, before its December distribution is added back); Federal Reserve
+H.10 noon rates via FRED for the won on 30 December 2025 and 14 December 2026, Yahoo Finance for 23 December. *Against the
+won’s strongest close of 2026, 1,313.32 on 7 December. Andra Markets arithmetic.
+
+3.0 The Chipmakers: Prices Up, Multiples Down
+
+A record quarter, priced as the
+last
+
+Dec 1-20:
+chips +237%
+
+Nothing in the December data says the memory cycle has turned. Exports in the first twenty days of
+the month reached $78.86 billion, up 83.5% on a year earlier and the most for any twenty-day period,
+and chips were $39.27 billion of it, up 237.3% and 49.8% of the total, the Korea Customs Service said
+on 21 December. That follows a record November, when chips first passed half of all exports (Andra
+Markets 2026-246). Brokers expect the fourth quarter to be another record: a consensus of ₩132.9
+trillion of operating profit for Samsung’s chip division, against ₩106.5 trillion in the third quarter, and
+₩102.6 trillion for SK hynix, against ₩83.3 trillion, CEO Score Daily reported on 7 December.
+Samsung gives its preliminary figures in the first week of January and hynix reports in late January.
+The risk to the shares is not the quarter but the guide: Micron’s 7% growth for the quarter to February
+showed how the market treats a slowing rate of increase.
+
+49.8% of
+exports
+
+Exhibit 3. Operating profit of Samsung’s chip division and of SK hynix, third quarter of 2026 and the consensus for
+the fourth (₩ trillion)
+Q3 2026, reported
+150.0
+125.0
+
++25% and
++23% q/q
+
+Q4 2026, consensus
+132.9
+
+106.5
+
+100.0
+
+102.6
+83.3
+
+75.0
+50.0
+25.0
+0.0
+
+Samsung Device Solutions
+
+SK hynix
+
+Sources: Samsung Electronics and SK hynix third-quarter 2026 results; securities-firm consensus for the fourth quarter as reported by
+CEO Score Daily (7 December 2026). Samsung’s company-wide operating profit was ₩107.4 trillion in the third quarter.
+
+hynix ≈ 1.9x
+2027 op. profit
+
+The arithmetic of the valuation is stark. The same consensus puts 2027 operating profit at ₩628.9
+trillion for Samsung’s chip division and ₩460.9 trillion for SK hynix. At ₩1,177,000 a share and
+about 728 million issued shares, SK hynix is valued at roughly ₩857 trillion, 1.9 times the operating
+profit brokers expect next year. Samsung, at about ₩1,200 trillion for its common and preferred shares
+together, trades at less than twice the expected profit of its chip division alone, with its phones, screens
+and appliances thrown in. Either the forecasts are far too high or the shares are far too low, and the
+market has chosen the first answer. Goldman Sachs said in October that memory shares priced a 65%
+fall in 2027 earnings (Andra Markets 2026-246); nothing since has made that fall more likely.
+
+4.0 Value-Up: The 2027 Rules
+22 Dec: 2027
+policy plan
+
+From cancelling shares to delisting
+
+The reforms moved again on 22 December, when the government published its Economic Policy
+Direction for 2027. After the Commercial Act amendments of 2025 and February 2026, which oblige
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+KOREA INTO 2027
+
+3 OF 6
+
+companies to cancel treasury shares within a year (Andra Markets 2026-246), the plan goes after the
+incentives. From January the separate, lower tax on dividends from high-paying companies gains a
+shareholder-return category that counts treasury-share cancellation as well as cash dividends. The law
+against ‘share-price suppression’, which applies to companies trading below 0.8 times book value, is to
+get quantified exemptions, such as higher dividends and cancelled shares, and less room for discretion.
+The Kosdaq is to be split into segments in the first half of 2027, with benchmark indices and funds for
+each, and delisting is to depend on earnings as well as market value. A mandatory tender offer for
+minority holders when control changes is planned, though the new private Capital Market
+Transformation Committee opposes the 50%-plus-one-share threshold the parties agreed.
+
+P/B < 0.8:
+explain it
+
+Exhibit B. The capital-market measures in the 2027 Economic Policy Direction of 22 December 2026
+
+Measure
+
+Timing
+
+What it changes
+
+Shareholder-return category in dividend tax
+
+Jan 2027
+
+treasury-share cancellation counts
+
+Share-price suppression law: exemptions
+
+enforcement decree
+
+for firms below 0.8x book
+
+Kosdaq segments, indices and ETFs
+
+H1 2027
+
+promotion and relegation
+
+Delisting test
+
+2027
+
+market value and earnings
+
+Mandatory tender offer
+
+bill pending
+
+50% plus one share, disputed
+
+Global investor consultative body
+
+2027
+
+custodians and brokers added
+
+Business development company dividends
+
+2027
+
+taxed separately
+
+Source: Asia Economy (Asiae) report of the government’s 2027 Economic Policy Direction, 22 December 2026; Herald Corporation on
+the dividend tax. We have not read the Ministry of Economy and Finance document itself.
+
+Exhibit 4. Discount of Samsung Electronics’ preferred shares to its common shares, since January 2025 (%)
+Preferred-share discount
+40%
+35%
+
+narrowest
+in two years
+
+30%
+25%
+20%
+15%
+10%
+
+14%
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for 005930.KS and 005935.KS, 2 January 2025 to 23 December 2026. Discount = 1 − preferred price
+/ common price. Andra Markets arithmetic.
+
+pref yield
+≈ 2.94%
+
+The clearest sign that investors now buy Korean companies for their payouts is in Samsung’s preferred
+shares, which carry the same dividend as the common plus a little and no vote. Their discount to the
+common was 37.5% at its widest this year, in May, when foreign buyers chased the voting shares, and
+21% at the end of November. It closed to 13.0% on 21 December, the narrowest in two years, after
+three sessions of narrowing as investors positioned for the year-end dividend, it stands at 14.4%.
+Edaily put the expected dividend yield on the preferred at 2.94%. A market that pays for income is a
+different market from the one that paid for chips in June, and the new dividend rules are written for it.
+
+5.0 The Won and the Bank of Korea
+1,313 → 1,357
+in nine days
+
+3.25%, and the first meeting on 14 January
+
+The won has given back a little of its year. On the Federal Reserve’s noon rates it went from 1,313.32
+per dollar on 7 December, its strongest of the year, to 1,356.94 on 16 December, and it closed on
+Wednesday at 1,336, so it is still 8.1% stronger than at the end of 2025. The pressure came from US
+yields and the equity outflow; the support is the same chip dollars that carried it all year. The Bank of
+Korea raised its base rate three times in the second half, to 3.25% on 26 November. On 15 December it
+kept its 2% inflation target until a review in June and, under Governor Shin Hyun-song, said it expects
+inflation to stay above target for an extended period: 2.9% in the second half of 2026 and 2.8% in the
+first half of 2027, with electronics prices up 12.3% on dearer chips. Its first decision of 2027 is on 14
+January, two weeks before the Fed’s.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+KOREA INTO 2027
+
+4 OF 6
+
+BoK 3.25%
+Fed 4.00-4.25%
+
+Exhibit 5. The Kospi and the Kosdaq since January 2025 (2 January 2025 = 100)
+Kospi
+
+Kosdaq: −40%
+from April
+
+Kosdaq
+
+350
+300
+250
+218
+
+200
+150
+
+108
+
+100
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Source: Yahoo Finance daily closes for ^KS11 and ^KQ11, 2 January 2025 to 23 December 2026; rebased by Andra Markets.
+
+The Kosdaq is the reform’s test. It is down 20.0% this year and 39.6% from its April high, and since
+January 2025 it has gained 8% while the Kospi has more than doubled. The segment plan is meant to
+give investors a reason to own its better companies, and the earnings test to remove the worst. MSCI is
+the other test. It left Korea off its watch list for developed status in June, citing limits on offshore won
+trading and onshore liquidity, even after the won began trading around the clock on 6 July. The next
+chance is the review of June 2027, and a listing then would mean inclusion no earlier than 2028; the
+2027 plan promises to widen the investor body that advises on market access.
+
+6.0 Valuation
+
+watch list:
+June 2027
+
+Below book, on record profits
+
+Exhibit C. How cheap: published valuation measures for Korean equities, autumn 2026
+
+Measure
+
+Value Date
+
+Source
+
+Kospi, 12-month forward P/E
+
+4.41x 20 Oct
+
+FnGuide
+
+Kospi excluding chips, forward P/E
+
+10.3x 20 Oct
+
+FnGuide
+
+Kospi, 12-month forward P/E
+
+3.75x 16 Nov
+
+Herald Corp.
+
+Kospi, forward P/E and P/B
+
+3.1x; 0.84 23 Nov
+
+Daishin Securities
+
+MSCI Korea, forward P/E (5-yr avg 14.4x)
+
+6.9x 17 Dec
+
+Korea Investment & Securities
+
+Kospi, 12-month forward P/B
+
+0.96 21 Dec
+
+NH Investment & Securities
+
+Sources: Money Today (FnGuide), Herald Corporation, Andra Markets 2026-246 (Daishin), Korea Investment & Securities as reported
+by the press, The Korea Times (NH). Measures differ in index, earnings basis and date and are not directly comparable.
+
+ex-chips:
+10.3x
+
+The Kospi trades at three to four and a half times forward earnings and a little below book value,
+cheaper than in the 2008 crisis on book value, and the multiple is low because chip earnings are
+expected to be enormous for a short time. Without the chipmakers the market trades near ten times,
+which is cheap for Korea but not extraordinary. The gap between the two numbers is the whole
+question: if memory profits fall by half in 2028, a multiple of four on 2027 earnings is about right; if
+they plateau, it is the cheapest large market in the world.
+
+7.0 Our Reading
+own: hynix,
+Samsung, banks
+
+Unchanged on chips, added on income
+
+Nine days have not changed our view (Andra Markets 2026-246): the Kospi prices a memory bust that
+the export data, the contract prices and Micron’s guidance do not show, and foreign ownership of the
+two chipmakers is the lowest in years. We would stay with SK hynix and Samsung into their January
+results, accepting that a slower guide can cost 5% in a day. The 2027 rules add a second reason to own
+the banks, whose payout ratios already qualify for the lower dividend tax and whose buybacks will
+now count as well; KB Financial is 23% below its July high. We would not chase Hyundai’s robot rally
+into CES, or the Samsung preferred shares now that their discount has halved. The won should hold
+between 1,300 and 1,360 while chip dollars keep coming, and we expect the Bank of Korea to hold on
+14 January and to keep the option of one more increase.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+KOREA INTO 2027
+
+5 OF 6
+
+don’t chase
+the robots
+
+For a dollar investor the year has been better than the index suggests. The Kospi’s 23.9% gain and the
+won’s 8.1% make about 34% in dollars, more than four times the S&P 500’s 7.8%, and the Korea
+fund’s 31.0% price gain understates its return because of the December distribution. That is the case
+for staying: the currency has paid for owning Korea even in the half of the year when the shares fell,
+and a won backed by a trade surplus of $48.6 billion in November alone is a hedge, not a risk, for now.
+
+in dollars
+≈ +34%
+
+Exhibit D. The calendar for Korean assets
+
+Date
+
+Event
+
+Why it matters
+
+29 Dec
+
+SK hynix dividend paid
+
+₩14.1trn back to holders
+
+1 Jan 2027
+
+December exports
+
+chips after $39.3bn in 20 days
+
+6-9 Jan
+
+CES, Las Vegas
+
+Hyundai group robotics
+
+Early Jan
+
+Samsung Q4 preliminary results
+
+chip division ≈ ₩133trn expected
+
+14 Jan
+
+Bank of Korea decision
+
+hold or a fourth increase
+
+27 Jan
+
+FOMC
+
+US yields above 5%
+
+Late Jan
+
+SK hynix Q4 results
+
+≈ ₩103trn expected; 2027 HBM
+
+25 Feb
+
+Bank of Korea decision and forecasts
+
+growth and inflation for 2027
+
+Jun 2027
+
+MSCI market classification review
+
+the developed-market watch list
+
+Sources: Andra Markets 2026-246 (SK hynix dividend); Korea Customs Service; CES; CEO Score Daily (consensus); Bank of Korea 2027
+meeting schedule as reported by SBS Biz; Federal Reserve; MSCI. Dates marked early or late are estimates.
+
+Three things would change our mind. A cut to 2027 operating-profit forecasts for the chipmakers after
+their January results, rather than the rise the price data imply, would mean the market was right to sell.
+Korea tightening its own tool exports to match a US law would put the Chinese plants of both
+companies at risk. And a won weaker than 1,400 with the Kospi falling would say that foreign selling
+has become a run rather than a rebalancing. None is our base case, and the first is the one to watch.
+
+reading: two times next year’s profit is a bust priced, not a bust seen.
+stay with hynix and samsung into january, add the banks for the new
+dividend rules, leave the robots
+Methodology and Source Notes
+Method. Index, share, fund and currency prices are Yahoo Finance closes to Wednesday 23 December 2026, in local currency and
+price only; the won on 30 December 2025, 7, 14 and 16 December 2026 is the Federal Reserve’s H.10 noon rate via FRED, as in
+Andra Markets 2026-246, so the won’s 8.1% gain uses H.10 at the start and Yahoo at the end. SK hynix’s market value uses about 728
+million issued shares and Samsung’s its common and preferred shares at Wednesday’s prices; these are Andra Markets
+approximations. The Federal Register, FRED and the companies’ results were read at source. Secondary, not checked against the
+original: foreign flows and the streak (Money Today, Newsis, Korea Times, from Korea Exchange data), the EWY distribution
+(Kiwoom via The Korea Times), the stabilisation fund (Kyunghyang, Segye), Hyundai’s robotics news (Money Today, Journal Arta),
+export data (Korea Customs Service via The Star and The Korea Herald), broker consensus (CEO Score Daily), the 2027 policy plan
+(Asiae, Herald Corp.), the Bank of Korea’s 15 December statement (Korea JoongAng Daily), the 2027 meeting dates (SBS Biz), the
+preferred-share dividend yield (Edaily via Etoday), valuation measures (as listed in Exhibit C) and MSCI’s June decision (The Korea
+Times). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Yahoo Finance; FRED (Federal Reserve H.10, DGS10); Korea Exchange; Korea Customs Service; Bank of Korea;
+Ministry of Economy and Finance; Samsung Electronics; SK hynix; Micron Technology; MSCI; Money Today; Newsis; The Korea
+Times; The Korea Herald; Korea JoongAng Daily; Asiae; Herald Corporation; CEO Score Daily; Kyunghyang Shinmun; Edaily; SBS
+Biz; Andra Markets 2026-170, 2026-246, 2026-277 and 2026-296.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+KOREA INTO 2027
+
+6 OF 6
+
+what would
+change it

@@ -1,0 +1,966 @@
+Andra Markets · Global Markets Research
+Equities · Parcel Delivery
+
+Thematic Research
+Report No. 2026-383 · Thursday, 24 December 2026
+
+Sector Review · UPS, FedEx, the US Postal Service and Amazon’s own network, closes of Wednesday 23 December
+
+UPS and Parcels in 2026: Half of
+Amazon Gone, 140 Buildings
+Shut and a Margin Still to Prove
+UPS finished cutting its Amazon business in June, after closing 140 buildings and shedding
+tens of thousands of jobs since the start of 2025. It now carries fewer parcels for more
+money each, while FedEx takes volume, the Postal Service loses it and Amazon sells its
+own network to everyone. This report covers the glide-down, the cuts, FedEx after the
+Freight spin, the Postal Service, Amazon’s logistics, volumes, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. UPS says it completed the planned reduction of its Amazon volume in the
+
+140 buildings
+closed
+
+second quarter, more than 50% below 2024. To get there it closed daily operations at 93 buildings in
+2025 and 47 in the first nine months of 2026, cut about 48,000 operational positions and 14,000 mostly
+management jobs in 2025, and spent $1.2 billion on driver buyouts this year. Its US parcels per day fell
+3.3% in the third quarter to 15.6 million, but revenue per piece rose 6.1%, and it raised its 2026
+guidance to $7.28 of adjusted earnings a share. The market is unconvinced: UPS is still 9.6% below its
+end-2024 price while FedEx is 36.5% above it. The Postal Service lost 5.3% of its parcel volume and
+Amazon’s shipping bill rose 11.9%. At 15.7 times guided earnings and a 5.8% yield, UPS is cheap if
+the fourth quarter delivers the 12.8% margin it has promised.
+UPS v end-2024, 23 Dec
+
+UPS US parcels a day, Q3
+
+Buildings closed
+
+UPS P/E on 2026 guide
+
+−9.6%
+
+15.6m
+
+140
+
+15.7x
+
+$113.98; +14.9% in 2026
+
+−3.3%; revenue per piece
++6.1%
+
+93 in 2025, 47 in nine
+months of 2026
+
+$7.28 adj. EPS; yield 5.8%
+
+Amazon
+−50%+ v 2024
+
+UPS −9.6%
+FDX +36.5%
+since 2024
+
+Exhibit 1. UPS, FedEx, Amazon, the transport ETF and the S&P 500 since the end of 2024 (31 December 2024 =
+100), with UPS’s dividend yield below (%)
+FEDEX (R1) 136
+
+S&P 500 (R1) 125
+
+AMAZON (R1) 124
+
+IYT (R1) 119
+
+UPS low
+25 Sep 2025:
+$82.58
+
+UPS (R1) 90
+140
+136
+125
+124
+120
+119
+
+100
+90
+
+4 May: Amazon opens its network
+UPS dividend yield (%)
+
+80
+
+7.5%
+5.0%
+
+yield 7.9% at
+the 2025 low;
+5.8% now
+
+2.5%
+0.0%
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (UPS, FDX spin-adjusted, AMZN, IYT, ^GSPC), 31 December 2024 to 23 December 2026. Lower
+panel: $6.56 a year, four times the current $1.64 quarterly dividend, over the share price. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPS AND PARCEL DELIVERY IN 2026
+
+1 OF 6
+
+1.0 The Glide-Down Is Done
+decision of
+Jan 2025
+
+Amazon cut by half
+
+UPS chose to shrink. In January 2025 it agreed with Amazon, its largest customer, to cut the volume it
+carried for it by more than half by the second half of 2026, on the view that the business paid too little
+for the network it needed. The cut is now complete: the third-quarter Form 10-Q records the ‘second
+quarter completion of the planned reduction of volume from our largest customer, in which we reduced
+their volume by more than 50% from 2024 levels’, and Carol Tomé said in July that the glide-down
+and the network reconfiguration had been ‘completed as designed’. UPS also pushed out other lowyield e-commerce parcels and handed the last mile of part of its Ground Saver product to the Postal
+Service. The result is a smaller, richer book: US daily volume fell from 18.4 million in the third quarter
+of 2024 to 15.6 million, while revenue per piece rose from $12.27 to $14.29. On 1 September UPS
+reorganised into a single global operating model, and Kate Gutmann, who ran international and supply
+chain, retired.
+
+‘completed
+as designed’
+
+Exhibit 2. UPS US domestic packages per day and revenue per piece, change on a year earlier by quarter (%)
+Packages per day
+9.8
+
+10.0
+
+volume falls
+less; price
+holds
+
+Revenue per piece
+9.3
+
+8.3
+6.5
+
+6.1
+
+5.0
+0.0
+−3.3
+
+−5.0
+−8.0
+
+−10.0
+−10.8
+
+−12.3
+
+−15.0
+
+−3.3
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: UPS results releases and financial schedules (Form 8-K) and Form 10-Q for the third quarter of 2026, SEC EDGAR. US
+Domestic segment; average daily package volume and average revenue per piece.
+
+Exhibit A. UPS US Domestic package business by quarter
+
+Quarter
+
+Packages a day
+
+Change
+
+Revenue per piece
+
+Change
+
+Q3 2024
+
+18.41m
+
+Q3 2025
+
+16.15m
+
+−12.3%
+
+$13.47
+
++9.8%
+
+$14.2bn
+
+Q4 2025
+
+19.97m
+
+−10.8%
+
+$13.27
+
++8.3%
+
+$16.8bn
+
+Q1 2026
+
+16.04m
+
+−8.0%
+
+$13.91
+
++6.5%
+
+$14.1bn
+
+Q2 2026
+
+16.00m
+
+−3.3%
+
+$14.24
+
++9.3%
+
+$14.9bn
+
+Q3 2026
+
+15.62m
+
+−3.3%
+
+$14.29
+
++6.1%
+
+$14.9bn
+
+$12.27
+
+Revenue
+$14.6bn
+
+Sources: UPS financial schedules furnished with Forms 8-K of 28 October 2025, 27 January, 28 April and 28 July 2026, and Form 10-Q
+for the third quarter of 2026 (SEC EDGAR).
+
+2.0 The Network Cuts and the Jobs
+48,000 +
+14,000 jobs
+in 2025
+
+140 buildings
+
+Taking out Amazon’s parcels meant taking out the network that carried them. UPS closed daily
+operations at 93 leased and owned buildings in 2025 and at 47 more in the first nine months of 2026,
+46 of them for good, and grounded its MD-11 freighters. It cut about 48,000 operational positions in
+2025, including 15,000 fewer seasonal ones, on top of about 14,000 mostly management roles under its
+‘Fit to Serve’ plan; the company now describes itself as having about 460,000 employees. In 2026 the
+cuts reached the union drivers. The Driver Choice Program offered voluntary buyouts to all full-time
+US drivers in the first quarter; after a dispute with the Teamsters it was capped at 7,500 drivers, press
+reports say, and it has cost $1.2 billion in separation charges. Management told investors in January it
+planned up to 30,000 fewer operational positions this year. The savings are real: about $1.8 billion of
+programme benefits in nine months and nearly $3 billion expected for 2026, against $1.9 billion of
+costs to date. The programme, ‘Efficiency Reimagined’, runs to the end of 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPS AND PARCEL DELIVERY IN 2026
+
+2 OF 6
+
+buyouts capped
+at 7,500
+
+Exhibit B. What UPS has cut since the start of 2025
+
+Measure
+
+2025
+
+2026 to date Source
+
+93
+
+47 (nine months) 8-K, 10-Q
+
+Buildings with daily operations closed
+Operational positions removed
+
+~48,000
+
+up to 30,000 planned 8-K; press (2026)
+
+Management positions (Fit to Serve)
+
+~14,000
+
+completed 8-K
+
+Driver buyouts
+
+~3,000 accepted
+
+Separation and programme costs
+
+capped at 7,500 press reports
+
+$0.5bn to end-2025
+
+$1.4bn (nine months) 8-K
+
+n.d.
+
+$1.8bn; ~$3bn for the year 8-K
+
+Programme benefits
+
+Sources: UPS results releases of 28 October 2025, 27 January and 27 October 2026 and Form 10-Q for the third quarter of 2026 (SEC
+EDGAR); 2025 costs are total costs to date ($1.9bn) less 2026 ($1.4bn). Planned 2026 positions, the buyout cap and 2025 acceptances
+are from FreightWaves, Supply Chain Dive and WABE reports, not company filings.
+
+contract to
+July 2028
+
+The cuts have limits. Most US employees are covered by the Teamsters national master agreement,
+which runs to 31 July 2028 and sets wages that rise each August, so UPS can shrink its workforce but
+not its hourly cost. It must also fund pensions, $1.3 billion this year, and it still guides capital spending
+of about $3.0 billion, much of it on automation: Tomé says the network is ‘the most automated and
+efficient’ in its history. The next round of savings has to come from machines rather than buildings.
+
+3.0 Results: Price Over Parcels
+Q4 guide
+12.8% margin
+
+Guidance raised twice
+
+The earnings have not yet caught up with the cuts. Adjusted earnings per share were $1.07 in the first
+quarter, when buyouts and outsourcing raised labour costs, $1.76 in the second and $1.69 in the third,
+below the $1.74 of a year earlier, which included a $0.30 sale-leaseback gain. Revenue rose 6.7% in
+the third quarter to $22.9 billion, helped by fuel surcharges and the Andlauer healthcare purchase, and
+the adjusted margin was 9.0%. International remains the best business, at a 14.9% margin with revenue
+per piece up 15.0%, while Supply Chain Solutions took a $182 million goodwill charge. UPS has
+raised its 2026 guidance twice, to revenue of $92.6 billion and adjusted earnings of $7.28 a share,
+which leaves about $2.76 for the fourth quarter against $2.38 a year ago, on a guided $3.3 billion of
+operating profit and $25.7 billion of revenue. That is a 12.8% margin in the peak, a point above the
+11.8% of a year ago.
+
+SCS goodwill
+−$182m
+
+Exhibit C. UPS consolidated results by quarter and the fourth-quarter guide
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Q4 2026 guide
+
+Revenue
+
+$21.4bn
+
+$24.5bn
+
+$21.2bn
+
+$22.8bn
+
+$22.9bn
+
+~$25.7bn
+
+Adj. operating margin
+
+10.0%
+
+11.8%
+
+6.2%
+
+9.2%
+
+9.0%
+
+~12.8%
+
+Adj. diluted EPS
+
+$1.74
+
+$2.38
+
+$1.07
+
+$1.76
+
+$1.69
+
+~$2.76
+
+GAAP diluted EPS
+
+$1.55
+
+$2.10
+
+$1.02
+
+$0.71
+
+$1.37
+
+margin ~9.6%
+
+reaffirmed
+
+~$7.22
+
+~$7.28
+
+2026 EPS guide at the time
+
+Sources: UPS results releases (Form 8-K) of 28 October 2025, 27 January, 28 April, 28 July and 27 October 2026. Fourth-quarter EPS is
+the full-year guide less the first three quarters, and the margin $3.3bn over $25.7bn: Andra Markets arithmetic.
+
+4.0 FedEx After the Freight Spin
+FedEx US
+volume +2.0%
+
+The share-taker
+
+FedEx has had the better year, as our report of 21 December set out (2026-278). It spun off FedEx
+Freight on 1 June, keeping 19.9%, used the $4.1 billion dividend to cut debt and has beaten forecasts
+since. Its third-quarter revenue rose 11.9% and adjusted earnings per share 27.6% to $3.74, and its US
+parcels per day rose 2.0% to 14.37 million while UPS’s fell. Added together the two carriers moved
+0.8% fewer US parcels a day than a year earlier, so FedEx is taking share in a flat market, much of it
+from the volume UPS let go. Nothing new has been reported since that report: FedEx’s peak quarter,
+the first under its new calendar year, will be published early in 2027, and guidance of $18.00-18.60 for
+2026 asks for $6.03-6.63 in it. The shares have risen 2.7% since 18 December to $309.44, 16.9 times
+the midpoint, while Freight has fallen 16.9% since its first regular day.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPS AND PARCEL DELIVERY IN 2026
+
+3 OF 6
+
+Freight
+−16.9% since
+1 June
+
+Exhibit D. UPS and FedEx, third quarter of 2026
+
+UPS
+
+FedEx
+
+Revenue growth
+
++6.7%
+
++11.9%
+
+Adjusted operating margin
+
+9.0%
+
+5.3%
+
+15.62m, −3.3%
+
+14.37m, +2.0%
+
++6.1%
+
++7.3%
+
+$1.69, −2.9%
+
+$3.74, +27.6%
+
+2026 adjusted EPS guide
+
+~$7.28
+
+$18.00-18.60
+
+P/E on the guide, 23 Dec
+
+15.7x
+
+16.9x
+
+Share price, 2026 to 23 Dec
+
++14.9%
+
++32.9%
+
+Share price since end-2024
+
+−9.6%
+
++36.5%
+
+US packages a day
+US revenue per package
+Adjusted EPS
+
+Sources: UPS and FedEx results releases of 27 and 28 October 2026 (Form 8-K, SEC EDGAR), as compiled in Andra Markets 2026-278;
+Yahoo Finance closes of 23 December. FedEx counts a five-day week; UPS uses operating days.
+
+5.0 The Postal Service and Amazon’s Own Network
+USPS parcels
+−5.3%
+
+Two other carriers
+
+The Postal Service is the largest parcel carrier by pieces and the weakest by balance sheet. In the year
+to September it handled 6.45 billion shipping and package pieces, 5.3% fewer than a year earlier, but
+raised that revenue 5.1% to $34.1 billion through price and its Ground Advantage product. Its net loss
+narrowed to $6.5 billion from $9.0 billion, it deferred about $2.6 billion of pension contributions, and
+its $15 billion borrowing limit has not moved since 1992. Its largest customer is Amazon, which after
+months of tension signed a new agreement on 6 April that keeps about 80%, more than a billion
+packages a year, Bloomberg reported. Amazon meanwhile keeps building: its shipping costs rose
+11.9% to $28.3 billion in the third quarter while online store sales grew 1.6%, it is investing $4 billion
+in rural delivery, and on 4 May it opened its freight, fulfilment and parcel network to all businesses as
+Amazon Supply Chain Services. UPS fell 10.5% and FedEx 9.1% that day.
+Amazon is the competitor that matters most for UPS, because it was the customer that left. It says it
+will have about 200 rural delivery stations by the end of this year, and its new logistics business sells
+freight, storage and delivery to companies in health care, cars, manufacturing and retail, the markets
+UPS has chosen for growth. Amazon does not publish how many parcels it carries for others, so the
+threat is visible mainly in prices: UPS’s Ground revenue per piece rose only 5.0% in the third quarter,
+against 12.7% for Next Day Air, where competition is thinner.
+
+Amazon kept
+~80% of its
+USPS volume
+200 rural
+stations
+
+Exhibit 3. US Postal Service volume by category, fiscal 2026 against fiscal 2025 (%)
+
+−3.3%
+
+Total mail and parcels
+
+First-Class Mail
+
+−5.1%
+
+Shipping and packages
+
+−5.3%
+
+−13.5%
+
+Periodicals
+
+International
+
+parcels fall
+faster than
+letters
+
+−1.1%
+
+Marketing Mail
+
+−25.6%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Source: US Postal Service, fiscal 2026 results release of 10 November 2026 (years to 30 September). Andra Markets arithmetic from
+reported pieces.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPS AND PARCEL DELIVERY IN 2026
+
+4 OF 6
+
+Exhibit E. The other two carriers in numbers
+
+Measure
+
+Latest
+
+Earlier Note
+
+USPS shipping and packages revenue
+
+$34.1bn
+
+$32.4bn FY2026 v FY2025, +5.1%
+
+USPS shipping and packages pieces
+
+6.45bn
+
+6.81bn −5.3%
+
+USPS net loss
+
+$6.5bn
+
+$9.0bn controllable loss $2.4bn
+
+Amazon shipping costs, Q3
+
+$28.3bn
+
+$25.3bn +11.9%; $81.9bn in nine months
+
+Amazon online store sales, Q3
+
+$68.5bn
+
+$67.4bn +1.6%
+
+Amazon volume kept at USPS
+
+~80%
+
+agreement of 6 April (press)
+
+Sources: US Postal Service fiscal 2026 results (10 November 2026); Amazon Form 10-Q for the third quarter of 2026 (SEC EDGAR);
+Bloomberg via Transport Topics (6 April 2026) for the USPS agreement, secondary.
+
+6.0 Shares, Valuation and Our Reading
+
+Cheap, if the peak delivers
+
+Exhibit 4. Price return of the parcel carriers, Amazon and the benchmarks in 2026, to 23 December (%)
++32.9%
+
+FedEx (spin-adjusted)
++25.3%
+
+DHL Group (Frankfurt, €)
++18.4%
+
+Amazon
+
++14.9%
+
+UPS
+S&P 500
+
++7.8%
+
+iShares Transportation (IYT)
+
++7.5%
++0.7%
+
+ZTO Express (ADR)
+FedEx Freight (since 1 Jun)
+
+UPS beat the
+market, but
+not FedEx
+
+−16.9%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (FedEx Freight from its first regular session on 1 June).
+Price returns in local currency.
+
+dividend
+$5.4bn v FCF
+$6.1bn
+
+UPS has risen 14.9% this year, ahead of the S&P 500, but it has not recovered 2025: it trades 9.6%
+below the end of 2024, while FedEx is 36.5% above. At $113.98 it is valued at about $97 billion,
+15.7 times its 2026 guide, against 16.9 for FedEx, and it yields 5.8%. The dividend, about $5.4 billion
+this year, takes 89% of the $6.1 billion of adjusted free cash flow guided, so there is no room for
+buybacks. Our reading is that the hard part is done: Amazon is out, the buildings are shut and price is
+holding. What is not yet proved is the margin. If the fourth quarter delivers about 12.8% and 2027
+guidance implies growth, the shares are cheap against FedEx; if volume keeps falling 3% a year while
+Amazon and the Postal Service compete for the same parcels, the dividend becomes the whole return.
+We would hold UPS for the yield and buy more on a clean peak.
+Exhibit F. Valuation, 23 December
+
+Price
+
+Market value
+
+P/E on 2026 guide
+
+Yield
+
+2026
+
+Since 18 Dec
+
+UPS
+
+$113.98
+
+$97bn
+
+15.7x
+
+5.8%
+
++14.9%
+
++3.7%
+
+FedEx
+
+$309.44
+
+$74bn
+
+16.9x
+
+n.d.
+
++32.9%
+
++2.7%
+
+FedEx Freight
+
+$124.21
+
+−16.9%*
+
++2.6%
+
+Amazon
+
+$273.24
+
++18.4%
+
++3.4%
+
+DHL Group
+
+€58.56
+
++25.3%
+
++2.8%
+
+ZTO Express (ADR)
+
+$21.03
+
++0.7%
+
++3.6%
+
+S&P 500
+
+7,378
+
++7.8%
+
++1.1%
+
+Sources: Yahoo Finance closes; UPS diluted shares (852m) from its third-quarter Form 10-Q; FedEx about 239m diluted shares and
+guidance from Andra Markets 2026-278. Yield is four times the $1.64 quarterly dividend. *Since 1 June. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPS AND PARCEL DELIVERY IN 2026
+
+5 OF 6
+
+watch
+late January
+
+Exhibit G. Three outcomes for 2027
+
+Outcome
+
+Odds What it takes
+
+Share price at
+
+Margin proved
+
+35% Q4 near 12.8%; 2027 EPS growth guided
+
+Yield stock
+
+45% volume −2-3%, price +5%, flat EPS
+
+Squeezed
+
+20% Amazon and USPS take ground parcels
+
+$124 (17x, FedEx’s multiple)
+$114 (15.7x)
+$95 (13x)
+
+Source: Andra Markets judgments, not market-implied; prices are the multiple shown on the $7.28 guided 2026 EPS. The 2026 low close
+was $92.05 on 24 September.
+
+new since
+2026-278
+
+Since our FedEx report (2026-278) nothing has been published by either carrier; the shares have
+simply risen with the market, UPS by 3.7% and FedEx by 2.7%. What this report adds is the other side
+of the market. Our Amazon report (2026-229) treated logistics as a cost line inside a cloud story; the
+third-quarter filing shows that cost rising 11.9% while online sales rose 1.6%, which means Amazon is
+carrying more of its own parcels, faster, and has every reason to sell the spare capacity. The Postal
+Service, for its part, is losing parcels and must raise prices to survive, which helps UPS at the low end.
+Fuel is the swing factor: the fall in oil since early December (2026-190) will trim surcharge revenue,
+and so revenue per piece, in the first quarter.
+Exhibit H. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Late Jan
+
+UPS fourth-quarter results and 2027 guidance
+
+the 12.8% peak margin
+
+Early 2027
+
+FedEx peak quarter, first calendar-year guide
+
+share gains and pricing
+
+4 Jan
+
+FedEx 5.9% general rate increase
+
+pricing for both carriers
+
+2027
+
+Amazon Supply Chain Services take-up
+
+a third national carrier
+
+2027
+
+USPS borrowing limit and pension relief
+
+the price floor for ground parcels
+
+Weekly
+
+Fuel prices and surcharge tables
+
+revenue per piece in the first quarter
+
+Jul 2028
+
+Teamsters contract expires
+
+the next labour round
+
+Sources: UPS Form 10-Q (Teamsters agreement to 31 July 2028); Andra Markets 2026-278 (FedEx calendar and rate increase); US
+Postal Service. Results dates are not yet confirmed by the companies.
+
+reading: the amazon glide-down is finished and price is holding, but the
+margin is not yet proved. ups is cheap at 15.7 times with a 5.8% yield if
+the peak delivers 12.8%; hold for the yield, add after late january
+Methodology and Source Notes
+Method. UPS figures are from its results releases and financial schedules (Forms 8-K, October 2025 to October 2026), its Form 10-Q
+for the third quarter of 2026 and its Forms 8-K of 31 August and 5 November 2026, on SEC EDGAR. FedEx figures are carried from
+Andra Markets 2026-278, which used FedEx’s filings. Amazon figures are from its third-quarter Form 10-Q. Postal Service figures are
+from its fiscal 2026 results release. Share prices are Yahoo Finance closes to 23 December 2026; returns are price returns; FedEx is
+Yahoo’s spin-adjusted series. Secondary: the 2026 plan for up to 30,000 fewer positions, the 7,500 buyout cap and 2025 buyout takeup (FreightWaves, Supply Chain Dive, WABE), the Amazon–USPS agreement and Amazon’s rural investment (Bloomberg via
+Transport Topics) and the January 2025 Amazon agreement as widely reported. Fourth-quarter EPS and margin, the free-cash-flow
+payout and market values are Andra Markets arithmetic. The UPS fourth quarter has not been reported; this report previews it from
+guidance. Handwritten notes are informal desk commentary. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. UPS, FedEx and Amazon (SEC EDGAR); US Postal Service; Yahoo Finance; FreightWaves; Supply Chain Dive;
+WABE; Transport Topics (Bloomberg); Reuters via The Star; Andra Markets 2026-190, 2026-229 and 2026-278.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+UPS AND PARCEL DELIVERY IN 2026
+
+6 OF 6
+
+Amazon:
+shipping +11.9%

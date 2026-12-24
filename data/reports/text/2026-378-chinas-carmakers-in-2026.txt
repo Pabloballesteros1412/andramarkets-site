@@ -1,0 +1,974 @@
+Andra Markets · Global Markets Research
+Equities · China autos and consumer tech
+
+Thematic Research
+Report No. 2026-378 · Thursday, 24 December 2026
+
+Sector · BYD, Xiaomi, Geely, Leapmotor, Li Auto, NIO and XPeng, closes of Wednesday 23 December
+
+China’s Carmakers in 2026:
+Selling Abroad What Home No
+Longer Buys
+China’s car market shrank by a fifth this year and its exports of electric cars more than
+doubled. BYD and Geely made money by shipping abroad, Leapmotor sold the most cars of
+the start-ups and earned almost nothing on them, and Xiaomi’s car business lost money as
+memory prices squeezed its phones. We read the deliveries, the price war, the exports, the
+rules, the results and the valuations of seven companies.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. China’s passenger-car retail sales fell 22.3% in the first eleven months of 2026,
+
+seven makers:
+−37.5% avg
+
+to 16.7 million, the China Passenger Car Association reports, while exports of new-energy cars rose
+133.6% to 5.02 million. The companies that could ship abroad did well in the accounts: BYD’s thirdquarter profit rose 28% with exports up 137%, and Geely’s 28% with exports nearly tripled. The shares
+did not follow. Seven Hong Kong-listed makers have lost an average 37.5% this year against 11.8% for
+the Hang Seng; BYD is down 40.5%, Xiaomi 37.0% and XPeng 51.4%, and only Geely has held
+within a fifth of where it started. Since our last look at the sector (Andra Markets 2026-181) Beijing
+has moved the consumption tax to the showroom from January, Geely has bought a plant in Belgium
+and XPeng is reported to be spinning off its chip unit. Exports carry the profits and politics carries the
+risk. We prefer Geely and BYD, which earn money abroad at modest multiples, to the start-ups, and
+would wait for Xiaomi’s memory costs to ease.
+China car retail, Jan-Nov
+
+NEV exports, Jan-Nov
+
+BYD, 23 Dec close
+
+BYD sales, Jan-Nov
+
+16.7m
+
+5.02m
+
+HK$56.55
+
+4.12m
+
+−22.3% y/y; NEV share
+72.6% in Nov (CPCA)
+
++133.6% y/y; 550,000 in
+Nov (CPCA)
+
+−40.5% in 2026; −50.0%
+from 16 Apr high
+
+−1.4% y/y; overseas
+1.69m, +84.7%
+
+home −22%,
+exports ×2
+
+Geely, BYD
+over start-ups
+
+Exhibit 1. BYD, Xiaomi and Geely against the Hang Seng in 2026 (31 December 2025 = 100), with the average of
+seven Chinese carmakers less the Hang Seng below (points)
+
+April: the
+last high
+
+HANG SENG (R1) 88
+
+GEELY (R1) 81
+
+XIAOMI (R1) 63
+
+BYD (R1) 60
+140
+120
+100
+88
+81
+80
+63
+60
+60
+
+Seven carmakers less the Hang Seng (points)
+
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, HKEX, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in Hong Kong (1211, 1810, 0175, 9863, 2015, 9866, 9868 and ^HSI), 31 December 2025 to 23
+December 2026. Lower panel: equal-weighted average of the seven rebased Hong Kong lines less the rebased Hang Seng; Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CARMAKERS IN 2026
+
+1 OF 6
+
+26 points
+behind the
+index
+
+1.0 The Year in the Share Prices
+BYD A −23.3%
+BYD H −40.5%
+
+Up to April, down since
+
+The carmakers rose with the market into the spring and fell without it afterwards. BYD’s Hong Kong
+shares made their high of HK$113.20 on 16 April and closed on Wednesday at HK$56.55, half that
+level and 40.5% lower on the year; its Shenzhen shares are down only 23.3%, so the A shares now
+trade about 55% above the H shares once converted. Leapmotor and NIO also peaked in mid-April, Li
+Auto in May, and Xiaomi and XPeng in January. Six of the seven set their lows for the year between
+24 November and 9 December, when BYD closed at HK$53.45, and have bounced a little since:
+XPeng rose 13% on 21 December on a report that it will spin off its Turing chip unit and raise outside
+money for it, as NIO and Li Auto have done. Geely is the exception, down 19.3% and up 22% from its
+4 December low. The averages hide how much the sector has lagged: since the end of 2025 the seven
+have trailed the Hang Seng by 26 points, and CATL, the battery maker, is down 42.9% with them.
+Exhibit 2. Chinese carmakers, CATL, Tesla and the Hang Seng in 2026 (% change, 31 December 2025 to 23
+December 2026, local currency)
+
+−12.4%
+
+Tesla (Nasdaq)
+−19.3%
+
+Geely
+
+−23.3%
+
+BYD (Shenzhen A share)
+
+−25.3%
+
+Li Auto
+−34.7%
+
+Hang Seng Tech ETF
+
+−37.0%
+
+Xiaomi
+BYD
+
+−40.5%
+
+Leapmotor
+
+−41.4%
+−42.9%
+
+CATL (Shenzhen)
+−47.7%
+
+NIO
+XPeng
+
+only Geely
+near the index
+
+−11.8%
+
+Hang Seng Index
+
+XPeng −51.4%
+NIO −47.7%
+
+−51.4%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes; Hong Kong listings unless stated. Price returns, dividends excluded. Andra Markets arithmetic.
+
+2.0 Deliveries: A Shrinking Market at Home
+ICE retail
+−48% in Nov
+
+Retail −22%, BYD China −25%
+
+The domestic market fell in every month of the year. Retail sales of passenger cars were 16.7 million in
+the first eleven months, 22.3% fewer than a year earlier, and 1.72 million in November, down 22.9%,
+the China Passenger Car Association reports. Two policy changes explain much of the fall: the full
+exemption from purchase tax on new-energy cars ended in December 2025, so buyers now pay half the
+10% rate and many bought in late 2025, and the trade-in subsidy was rationed. Petrol cars took most of
+the fall, with retail down 48% in November, while new-energy cars fell 12.0% in eleven months and
+reached a record 72.6% of sales. The first thirteen days of December were the first period of the year
+with new-energy retail above a year earlier, by 1%, but the association expects the whole month at 1.24
+million, still lower than December 2025’s 1.34 million, when buyers were beating the tax.
+
+purchase tax
+5% in 2026
+
+Exhibit 3. China’s passenger-car retail sales by month, 2025 and 2026 (thousand units)
+2025
+
+2026
+
+2,500
+2,000
+
+1,795
+1,545
+
+1,500
+
+1,937
+1,646
+1,385
+
+1,762
+
+1,938
+1,510
+
+1,378
+
+2,247
+
+2,086
+1,847
+1,604
+
+2,252
+
+every month
+lower
+
+2,227
+
+2,017
+1,542
+
+1,619
+
+1,647
+
+1,718
+
+1,461
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+1,032
+
+1,000
+500
+0
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Source: China Passenger Car Association monthly retail data as compiled by CnEVPost (8 December 2026). Retail sales to buyers in
+China; exports excluded.
+
+Xiaomi: 550k
+target missed
+
+Within the shrinking market the winners were the cheapest and the best-connected. Leapmotor
+delivered 111,823 cars in November and 884,489 in eleven months, up 65%, the most of any start-up
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CARMAKERS IN 2026
+
+2 OF 6
+
+for the ninth month running; it needs 115,511 in December to reach its target of one million. XPeng
+passed 60,000 a month for the first time. Geely sold 2.86 million cars, 2.5% more than a year earlier,
+but only 82.8% of its target. Xiaomi delivered more than 50,000 cars in November and at least 386,658
+in the year, so its target of 550,000 is out of reach. Huawei’s HIMA alliance, which sells the Aito
+brand, fell 53% in November. BYD sold 4.12 million vehicles, 1.4% fewer than in 2025, and needs
+480,522 in December to match last year.
+Exhibit A. Deliveries in November and in the first eleven months of 2026
+
+Company
+
+November
+
+y/y
+
+Jan-Nov
+
+BYD (all NEVs)
+
+500,170
+
++4.2%
+
+4,121,914
+
+−1.4% no number given
+
+Geely Auto (all)
+
+312,237
+
++0.6%
+
+2,857,901
+
++2.5% 82.8% reached
+
+Leapmotor
+
+111,823
+
++59.0%
+
+884,489
+
++65.0% 1m; 88.5% reached
+
+XPeng
+
+60,041
+
++63.5%
+
+394,645
+
++0.7% Q4: 169,000-174,000
+
+Xiaomi
+
+>50,000
+
+≥ +8.1%
+
+≥ 386,658
+
+≥ +6.9% 550,000; ≈ 70% reached
+
+Li Auto
+
+45,250
+
++36.4%
+
+367,711
+
++1.6% Q4: 110,000-115,000
+
+NIO Inc.
+
+34,323
+
+−5.4%
+
+368,870
+
++32.7% Q4: 101,000-104,000
+
+Leapmotor needs
+115,511 in Dec
+
+y/y Target or Q4 guide
+
+Sources: company delivery announcements of 1 December 2026 as compiled by CnEVPost; quarterly guidance from the companies’ thirdquarter results. Xiaomi gives only a lower bound. BYD includes commercial vehicles and exports.
+
+3.0 Exports: Where the Profit Is
+NEV exports
++93.5% in Nov
+
+BYD abroad +85%, and a rebate cut
+
+Exports did what the home market could not. China shipped 882,000 passenger cars abroad in
+November, 46.8% more than a year earlier, of which 550,000 were new-energy cars, up 93.5%; over
+eleven months new-energy exports were 5.02 million, up 133.6%, the passenger-car association says,
+and the manufacturers’ association counts 10.92 million vehicles of all kinds, up 49%. BYD is the
+clearest case. It sold 1.69 million cars abroad in eleven months, up 84.7% and 40.9% of its total, while
+its sales in China fell 25.5% to 2.44 million. Geely raised its export target to 920,000 from 640,000
+after shipping 343,700 in the third quarter, and Leapmotor, which sells in Europe through Stellantis,
+passed 200,000 exports. In the EU, BYD’s registrations rose 150.8% in ten months and Leapmotor’s
+375% (Andra Markets 2026-181).
+
+BYD: 41%
+abroad
+
+Exhibit 4. BYD’s sales in China and abroad, January to November of 2025 and 2026 (thousand vehicles)
+
+China −834k,
+abroad +773k
+
+Jan-Nov 2025
+
+Jan-Nov 2026
+
+3,269
+
+3,000
+2,436
+
+2,000
+
+1,686
+913
+
+1,000
+0
+
+China
+
+Overseas
+
+Source: BYD monthly production and sales announcements as compiled by CnEVPost (1 December 2026). 2025 values are derived from
+the reported 2026 totals and growth rates; Andra Markets arithmetic.
+
+rebate 13% →
+9%
+from April
+
+The export route is getting dearer and more political. Beijing will cut the value-added tax rebate on
+new-energy car exports to 9% from 13% in April 2027, partly to cool accusations of dumping, and the
+EU has taxed hybrid imports above a quota since 1 December, with 191,780 units allowed from China
+until 18 June (Andra Markets 2026-181). Brussels also lets exporters of electric cars offer minimum
+prices in place of its 2024 duties, though it has accepted only one such offer, for a Volkswagen model.
+The answer is to build in Europe. BYD said on 3 December that its Hungarian plant will start in 2027
+with capacity for 300,000 cars a year, later than the end-2026 start it gave in June, and brokers report a
+2027 export goal above 2.5 million. Geely took 75% of Volvo’s plant in Ghent on 21 December, which
+could put its cars inside both the hybrid quota and the tariff wall.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CARMAKERS IN 2026
+
+3 OF 6
+
+Ghent: 75%
+to Geely
+
+4.0 The Price War and the Rules
+SAMR pricing
+rules: 12 Feb
+
+Anti-involution, by tax and decree
+
+Beijing’s campaign against ‘involution’, the cut-throat competition it blames for falling prices, reached
+the car industry early in the year. The State Administration for Market Regulation issued pricing
+guidelines on 12 February, after a draft in December 2025, that treat sales below cost through discounts
+and subsidies as a legal risk and require prices to be traceable from parts to finance. The rules have
+slowed the open price cuts more than the competition, which has moved into cheaper models such as
+BYD’s new Seagull, under $10,000, and into stock. BYD’s inventories rose 60% in nine months to
+¥221.6 billion, about as much as its third-quarter revenue, and its bills payable tripled, so the strain sits
+on dealers and suppliers. From 1 January the consumption tax on cars will be collected at the
+showroom rather than the factory, on the full price including add-ons, which removes a reason to
+inflate wholesale numbers.
+
+inventory
+¥221.6bn
+
+Exhibit B. The rules that shape 2027 for China’s carmakers
+
+Measure
+
+Effective
+
+What it does
+
+NEV purchase tax at half rate (5%)
+
+2026-2027
+
+cap ¥15,000 a car; full rate in 2028
+
+SAMR pricing guidelines
+
+12 Feb 2026
+
+below-cost discounts a legal risk
+
+Consumption tax collected at retail
+
+1 Jan 2027
+
+on the full price; exports exempt
+
+Annual vehicle tax break narrowed
+
+1 Jan 2027
+
+battery-electric cars still exempt
+
+Export VAT rebate cut to 9% from 13%
+
+Apr 2027
+
+raises the cost of shipping abroad
+
+EU hybrid quota (China 191,780 units)
+
+to 18 Jun 2027
+
+extra duty above the quota
+
+EU minimum-price undertakings
+
+since Jan 2026
+
+in place of 2024 duties; one accepted
+
+Sources: Ministry of Finance, General Administration of Customs and State Taxation Administration joint announcement of 14 December
+2026 via CnEVPost; SAMR guidelines via Reuters (12 February 2026); export rebate via Just Auto (15 October 2026); European
+Commission (10 February 2026); Andra Markets 2026-181. Official texts not read in the original except the Commission’s.
+
+5.0 Results: Profits Abroad, Losses at Home
+BYD Q3
++28%, below
+forecasts
+
+Third quarter, and the guides
+
+The third-quarter accounts sort the companies by how much they sell abroad. BYD earned ¥10.02
+billion, 28% more than a year earlier, on revenue up 13.6%, with a gross margin of about 18.0%;
+brokers had expected ¥11.4 billion to ¥13.0 billion, and nine-month profit is still down 4.2%. Geely
+earned ¥4.84 billion, also up 28%, and a record ¥5.21 billion of core profit as exports nearly tripled and
+its China sales fell by a quarter. Leapmotor’s revenue rose 63% to a record ¥31.7 billion and its profit
+fell to ¥40 million, from ¥600 million in the second quarter, as its gross margin dropped to 10.9% on
+dearer materials and freight. Among the start-ups that sell mostly at home, Li Auto lost ¥310 million
+but turned free cash flow positive, NIO came close to break-even with the help of investment income,
+and XPeng lost ¥870 million on record revenue.
+Exhibit 5. Net profit attributable to shareholders in the third quarter of 2026 (¥ billion; Xiaomi: operating result
+of its cars and new initiatives segment)
+12.00
+10.00
+
+10.02
+
+8.00
+6.00
+
+4.84
+
+4.00
+2.00
+0.04
+
+0.00
+
+−0.03
+
+−0.31
+
+−2.00
+
+−0.87
+
+−4.00
+
+−3.40
+
+BYD
+
+Geely
+
+Leapmotor
+
+NIO
+
+Li Auto
+
+XPeng
+
+Xiaomi cars
+
+Sources: company results (BYD 29 October, Geely 29 October, XPeng 16 November, Leapmotor 20 November, Xiaomi 24 November, Li
+Auto 25 November, NIO 1 December 2026) as reported by the companies and the press. NIO is the GAAP net loss before preferred items.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CARMAKERS IN 2026
+
+4 OF 6
+
+Leapmotor:
+¥40m profit
+exporters
+in profit
+
+Exhibit C. Third-quarter 2026 results and guidance
+
+Company
+
+Revenue
+
+y/y
+
+Net result Margin
+
+Q4 guide
+
+BYD
+
+¥221.5bn
+
++13.6%
+
+¥10.02bn gross ≈ 18.0%
+
+none
+
+Geely Auto
+
+¥99.0bn
+
++10%
+
+¥4.84bn core ¥5.21bn
+
+exports > 920k
+
+Leapmotor
+
+¥31.7bn
+
++63%
+
+¥0.04bn gross 10.9%
+
+1m units
+
+Xiaomi (group)
+
+¥107.2bn
+
+−5.2%
+
+¥3.9bn cars: −¥3.4bn op.
+
+none
+
+Li Auto
+
+¥28.8bn
+
++5.4%
+
+−¥0.31bn gross 16.7%
+
+¥31.7-33.1bn
+
+NIO
+
+¥34.0bn
+
++55.8%
+
+−¥0.03bn vehicle 17.2%
+
+≈ 17.2% margin
+
+XPeng
+
+¥24.3bn
+
++19.1%
+
+−¥0.87bn gross 18.9%
+
+¥30.4-31.8bn
+
+Sources: company releases and filings (Li Auto, NIO and XPeng 6-Ks on SEC EDGAR; BYD, Geely, Leapmotor and Xiaomi HKEX
+announcements), as reported by Electrek, The Standard, CnEVPost, Gasgoo, The Next Web and Dow Jones. Xiaomi’s car loss is the
+operating loss of its NEV, AI and new initiatives segment.
+
+phones: 30.7m,
+−29%
+
+Xiaomi shows how consumer technology and cars now share one problem. Its revenue fell 5.2% in the
+third quarter and net profit 68% to ¥3.9 billion, as the memory shortage that is making Korea’s
+chipmakers rich (Andra Markets 2026-246) raised the cost of its phones: it shipped 30.7 million, 29%
+fewer, at a record average price, and the phone gross margin fell to 9.2%. President Lu Weibing
+expects high memory prices through the first half of 2027. Car revenue fell 19.9% to ¥22.7 billion on
+100,975 deliveries, and the segment lost ¥3.4 billion, against a first operating profit a year earlier,
+though its new SkyNomad range-extender SUVs took 70,000 orders in a month. Xiaomi has bought
+back about HK$13.1 billion of shares this year and plans to sell cars in Germany from the third quarter
+of 2027.
+
+6.0 Valuation
+
+Germany:
+Q3 2027
+
+Cheap where the cash is
+
+Exhibit D. Market value and published multiples, closes of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+Price/sales
+
+Fwd P/E
+
+BYD (H)
+
+HK$56.55
+
+−40.5%
+
+$86bn
+
+0.73x
+
+11.3x
+
+Xiaomi
+
+HK$24.70
+
+−37.0%
+
+$81bn
+
+1.29x
+
+22.8x
+
+Geely Auto
+
+HK$14.47
+
+−19.3%
+
+$20bn
+
+0.36x
+
+4.5x
+
+Li Auto (ADS)
+
+$12.21
+
+−27.9%
+
+$12bn
+
+0.77x
+
+49x
+
+XPeng (ADS)
+
+$9.47
+
+−53.3%
+
+$9bn
+
+0.78x
+
+n/a
+
+NIO (ADS)
+
+$2.63
+
+−48.4%
+
+$7bn
+
+0.35x
+
+n/m
+
+Leapmotor
+
+HK$28.54
+
+−41.4%
+
+$5bn
+
+0.45x
+
+11.6x
+
+Sources: Yahoo Finance closes; share counts, trailing price/sales and forward P/E from StockAnalysis (24 December 2026), not checked
+against the filings. Market value is price times shares at HK$7.83 per dollar; BYD’s value uses StockAnalysis’s total for all its shares.
+Andra Markets arithmetic.
+
+Geely: 4.5x
+forward
+
+The market pays least for the companies with the cash. Geely trades at 4.5 times forward earnings and
+0.36 times sales, with more cash than debt, and BYD at about eleven times forward earnings and 0.7
+times sales after a 40% fall, while Xiaomi still carries a technology multiple of about 23 times. The
+start-ups trade at less than one times sales because the market doubts they will earn on those sales: NIO
+and XPeng have not made an annual profit, and Li Auto’s forward multiple of 49 reflects a profit that
+barely exists. Together the seven are worth about $220 billion, while Tesla, whose shares are down
+12.4% this year, is still valued as a technology company. The discount of BYD’s Hong Kong shares to
+its Shenzhen shares, about a third, is the plainest sign of how little foreign money wants the sector.
+
+7.0 Our Reading
+Geely, BYD:
+own
+
+Own the exporters, wait on the rest
+
+2027 will not bring the home market back on its own. The purchase tax stays at half rate, the
+consumption tax moves to the showroom and the trade-in money is thinner, so we expect China’s retail
+sales to be flat at best, and the price war to continue in cheaper models and longer credit rather than in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CARMAKERS IN 2026
+
+5 OF 6
+
+seven ≈ $220bn
+
+list prices. The growth is abroad, and the companies that can build there will keep the margin the
+rebate cut and the EU quota take away. We prefer Geely, which is profitable, net cash and now owns a
+European plant, and BYD, whose exports and Hungarian plant should offset a third year of lower sales
+at home, though its inventory and payables need watching. We would wait on Xiaomi until memory
+prices ease, and avoid the start-ups, whose results depend more on chip-unit financings and investment
+income than on the cars: NIO guides to 17% to 19% fewer deliveries in the fourth quarter, Li Auto to at
+most 5% more.
+
+start-ups:
+avoid
+
+Exhibit E. The calendar for China’s carmakers
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+December and full-year deliveries
+
+BYD needs 480,522 to match 2025
+
+1 Jan
+
+Consumption tax at retail
+
+showroom prices and stock
+
+8-12 Jan
+
+CPCA December data
+
+December 1.24m NEV forecast
+
+10 Jan
+
+US-China truce deadline
+
+extension promised, not written
+
+Q1 2027
+
+BYD Hungary start
+
+300,000 a year in the EU
+
+Mar 2027
+
+Full-year results; NPC
+
+dividends, 2027 targets, consumption support
+
+Apr 2027
+
+Export VAT rebate cut to 9%
+
+margin on every export
+
+18 Jun 2027
+
+EU hybrid quota expires
+
+what replaces it
+
+Sources: CnEVPost; CPCA; Ministry of Finance; Just Auto; Andra Markets 2026-181 and 2026-290. Dates by month are expected, not
+announced.
+
+Three things would change our view. A consumption package at the National People’s Congress in
+March that revived the home market would help the start-ups most, and we would buy them on it. A
+breakdown of the US-China truce in January, or EU duties on hybrids after June, would hit the
+exporters we prefer. And if BYD’s stock of unsold cars kept rising into its full-year results, the price
+war would be coming back to the list price, and its margin with it. The first test comes on 1 January,
+when the December deliveries show whether the year-end push came from buyers or from dealers’
+forecourts, and the second in March, when the full-year accounts show the inventory, the payables and
+the cash that paid for this year’s exports.
+
+reading: the home market shrank a fifth and the exporters still made
+money. own geely and byd, wait on xiaomi’s memory bill, leave the startups until they earn on what they sell
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to Wednesday 23 December 2026, Hong Kong lines unless stated, price returns in
+local currency; the seven-maker average is equal-weighted. Market values combine those prices with StockAnalysis share counts at
+HK$7.83 per dollar, and the multiples are StockAnalysis’s; both are secondary. Car-market data are the China Passenger Car
+Association’s as compiled by CnEVPost and ChinaEVHome, and total vehicle exports are the manufacturers’ association’s via
+Longbridge. Company deliveries and results are the companies’ announcements; the Li Auto and XPeng figures were read in their 6-K
+filings on SEC EDGAR, while NIO, BYD, Geely, Leapmotor and Xiaomi figures are taken from press reports of their Hong Kong
+announcements and were not checked against the originals. Secondary, not checked against the original: the brokers’ BYD forecasts
+(Reuters via Electrek), BYD’s 2027 export goal (brokerage notes), the Hungary and Ghent plans (CnEVPost, Belga), the XPeng chipunit report (CnEVPost), the tax and rebate changes (CnEVPost, Just Auto, SCMP) and the SAMR guidelines (Reuters). The view in
+section 7.0 is the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; China Passenger Car Association; China Association of Automobile Manufacturers; BYD; Geely
+Automobile; Leapmotor; Xiaomi; Li Auto and XPeng (SEC EDGAR); NIO; European Commission; Ministry of Finance; State
+Administration for Market Regulation; StockAnalysis; CnEVPost; ChinaEVHome; CarNewsChina; Electrek; The Standard; Gasgoo;
+The Next Web; Dow Jones; Just Auto; Longbridge; Belga; Andra Markets 2026-181, 2026-244, 2026-246 and 2026-290.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CARMAKERS IN 2026
+
+6 OF 6
+
+what would
+change it

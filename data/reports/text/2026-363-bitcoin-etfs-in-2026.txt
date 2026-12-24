@@ -1,0 +1,977 @@
+Andra Markets · Global Markets Research
+Crypto · Bitcoin
+
+Thematic Research
+Report No. 2026-363 · Thursday, 24 December 2026
+
+Thematic Research · Spot ETF holdings and flows, 13F holders, corporate treasuries and options on the funds
+
+Bitcoin ETFs in 2026: The Coins
+Left in the Fourth Quarter, the
+Wealth Desks Had Just Arrived
+The US spot bitcoin funds ended the third quarter holding almost as many coins as they
+started the year with. Since then they have given back 136,000, more than a tenth, and
+their assets have fallen to $54 billion. This report reads the funds’ own filings, the 13F
+holders, the companies that hold bitcoin and the options market built on the largest fund.
+Global Markets Research · Digital Assets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bitcoin closed Wednesday at $46,999, down 46.3% in 2026. The five largest US
+
+IBIT avg cost
+$81,840
+
+spot funds held 1,212,201 bitcoin on 30 September, only 1% fewer than at the start of the year, because
+a third-quarter rally brought $5.1 billion into BlackRock’s IBIT alone. The fourth quarter undid that:
+the same five funds now hold 1,075,718, 136,483 fewer, and IBIT has lost 102,391 coins, about $5.8
+billion on our estimate. The 13F filings, which stop at 30 September, show the holder base was
+changing before the sale: Wells Fargo, Bank of America and Morgan Stanley the banks with large
+wealth arms, added shares fastest, while hedge funds traded in and out. Options on IBIT now cover
+72% of its shares. The ETF is no longer a one-way buyer; it is the market’s main exit. A floor needs a
+turn in IBIT’s share count, which we do not yet see.
+Bitcoin, 2026 to 23 Dec
+
+US spot ETFs’ bitcoin
+
+IBIT bitcoin, 2026
+
+13F share of IBIT, 30 Sep
+
+−46.3%
+
+1.15m
+
+−72,150
+
+29.1%
+
+$46,999; −62.3% from the
+Oct 2025 record
+
+5.46% of 21m coins;
+$53.9bn at Wednesday’s
+price
+
+698,642 on 23 Dec;
+801,033 on 30 Sep
+
+412.0m shares, 1,672
+filers; 28.0% a year end
+
+Q4: −136,483
+BTC
+from five funds
+
+IBIT options
+= 72% of shares
+
+Exhibit 1. Bitcoin since January 2025 ($), with IBIT’s book cost per coin ($81,840, upper dashed line) and Strategy’s
+average cost ($75,340, lower); drawdown from the October 2025 record below (%)
+BITCOIN, USD 46,999
+120,000
+100,000
+80,000
+60,000
+46,999
+
+40,000
+0
+
+From the record close (%)
+
+−20
+
+−62.3% from
+the record
+
+−40
+−60
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 01JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (BTC-USD, UTC days), 1 January 2025 to 23 December 2026; iShares Bitcoin Trust Form 10-Q for
+30 September 2026 (cost of bitcoin held $65.56bn ÷ 801,033 coins); Strategy Inc Form 8-K of 21 December 2026. Lower panel: Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN ETFS IN 2026
+
+1 OF 6
+
+below IBIT’s cost
+since 22 Oct
+
+1.0 Nine Quiet Months, Then the Exit
+9 months:
+−12,609 BTC
+
+What the funds’ filings show
+
+Andra Markets has tracked the daily flows as bitcoin fell (2026-120 and 2026-162). The funds’
+quarterly filings give a cleaner count, in coins rather than dollars. The five largest US spot funds, IBIT,
+Fidelity’s FBTC, Grayscale’s GBTC and its Mini Trust, and Bitwise’s BITB, held 1,224,810 bitcoin at
+the end of 2025 and 1,212,201 on 30 September, a fall of only 1% while the price swung from $87,509
+to $58,559 at the end of June and back to $83,554. Buyers used the spring fall to add and the summer
+rally to sell, but the totals barely moved. Then the floor gave way. Since 30 September the five have
+lost 136,483 coins, 11% of their holdings, in a quarter when bitcoin fell 44%; IBIT alone shed 102,391.
+All US spot funds together now hold 1,146,315 bitcoin, worth $53.9 billion at Wednesday’s price,
+against $86.2 billion of assets on 14 November (Andra Markets 2026-120). The fourth quarter
+produced nearly all of the year’s selling.
+Exhibit 2. Bitcoin held by the five largest US spot funds at the end of 2025, on 30 September and on 23 December
+2026 (thousand coins)
+31 Dec 2025
+800
+
+771
+
+30 Sep 2026
+
+23 Dec 2026
+
+801
+
+since 30 Sep:
+−136,483
+
+only the cheap
+mini fund grew
+
+699
+
+600
+400
+202
+
+200
+
+183
+
+166
+
+166
+
+127
+
+116
+48
+
+0
+
+IBIT
+
+FBTC
+
+GBTC
+
+63
+
+62
+
+38
+
+BTC (mini)
+
+38
+
+33
+
+BITB
+
+Sources: Forms 10-K and 10-Q of each trust (31 December 2025 and 30 September 2026, via SEC EDGAR); iShares website for IBIT on
+23 December; bitbo.io (BitcoinTreasuries.com) for the other funds on 23 December (secondary).
+
+Exhibit A. US spot bitcoin funds on 23 December 2026
+
+Fund
+
+Fee
+
+Bitcoin held
+
+Value
+
+Share
+
+Change in 2026
+
+iShares Bitcoin Trust (IBIT)
+
+0.25%
+
+698,642
+
+$32.8bn
+
+60.9%
+
+−72,150
+
+Fidelity Wise Origin (FBTC)
+
+0.25%
+
+166,514
+
+$7.8bn
+
+14.5%
+
+−35,170
+
+Grayscale Bitcoin Trust (GBTC)
+
+1.50%
+
+115,952
+
+$5.4bn
+
+10.1%
+
+−49,639
+
+Grayscale Bitcoin Mini (BTC)
+
+0.15%
+
+62,014
+
+$2.9bn
+
+5.4%
+
++13,539
+
+Bitwise Bitcoin (BITB)
+
+0.20%
+
+32,596
+
+$1.5bn
+
+2.8%
+
+−5,872
+
+ARK 21Shares (ARKB)
+
+0.21%
+
+25,904
+
+$1.2bn
+
+2.3%
+
+n/a
+
+Morgan Stanley Bitcoin (MSBT)*
+
+0.14%
+
+11,864
+
+$0.6bn
+
+1.0%
+
+new
+
+1,146,315
+
+$53.9bn
+
+100%
+
+All US spot funds (14)
+
+Sources: trusts’ Forms 10-K and 10-Q via SEC EDGAR (changes in 2026; IBIT and FBTC fees); iShares (IBIT holdings); bitbo.io for
+other holdings on 23 December and Yahoo Finance for the other fees (secondary). Values at bitcoin’s close of $46,999. *Listed in April
+2026. Andra Markets arithmetic.
+
+2.0 IBIT in Dollars
+2025: +$24.9bn
+2026: ≈ −$2.5bn
+
+A $5 billion summer, a $6 billion autumn
+
+BlackRock’s fund holds three-fifths of the coins and its statements show the year’s rhythm in dollars.
+After net creations of $37.3 billion in 2024 and $24.9 billion in 2025, IBIT took in a net $1.1 billion in
+the first quarter of 2026, lost $3.0 billion in the second as bitcoin fell below $60,000, and gained
+$5.1 billion in the third, when it rallied 43%. Its share count, 1,434 million at the end of October, is
+now 1,235 million. Valuing the 199 million shares redeemed since then at the fund’s average price in
+November and December gives an outflow of about $6.7 billion, and about $5.8 billion for the quarter
+after October’s inflow; on that estimate 2026 ends near $2.5 billion of net outflows, the fund’s first
+year of net redemptions. Investors who stayed are under water: the trust’s book cost was $81,840 a
+coin on 30 September, 74% above Wednesday’s price, and IBIT’s net asset value has fallen 46.2% this
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN ETFS IN 2026
+
+2 OF 6
+
+shares −199m
+since 31 Oct
+
+year. The redemptions came after the price broke, not before, which marks them as selling by holders,
+not by forecasters.
+Exhibit 3. Bitcoin held by IBIT at each quarter end since December 2024, and on 23 December 2026 (thousand coins)
+
+600
+
+801
+
+784
+
+771
+
+770
+
+800
+
+734
+
+697
+552
+
+576
+
+Dec 24
+
+Mar 25
+
+back to
+June 2025
+
+699
+
+400
+200
+0
+
+Jun 25
+
+Sep 25
+
+Dec 25
+
+Mar 26
+
+Jun 26
+
+Sep 26
+
+23 Dec 26
+
+Sources: iShares Bitcoin Trust Forms 10-K and 10-Q via SEC EDGAR (quarter ends); iShares website, 23 December 2026 (basket of
+22.63 bitcoin per 40,000 shares × 1,234.8 million shares). Andra Markets arithmetic.
+
+Exhibit 4. IBIT net share creations by quarter ($ billion); fourth quarter of 2026 to 23 December, estimated
+15.0
+
++12.5
+
+5.0
+
+Q4 2026 est.
+−$5.8bn
+
++8.6
+
+10.0
+
++5.1
++2.7
+
++1.1
+
++1.1
+
+0.0
+−3.0
+
+−5.0
+
+−5.8
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Q4 26 est.
+
+Sources: iShares Bitcoin Trust Forms 10-K (2025) and 10-Q (2026), statements of changes in net assets; Q4 2025 is the year less the first
+three quarters. Q4 2026 estimate: change in shares outstanding (Form 10-Q cover, 31 October; iShares, 23 December) at the average
+closing price of October and of 1 November to 23 December. Andra Markets arithmetic.
+
+2.5 The Cheap Funds Kept Their Coins
+GBTC 1.50%:
+−30.0%
+
+Fees decided who sold
+
+Within the total, the fee decided who sold. Grayscale’s original trust, which still charges 1.50% a year,
+lost 30.0% of its coins in 2026, and its 115,952 bitcoin are now fewer than a fifth of IBIT’s.
+Grayscale’s own Mini Trust, at 0.15%, gained 27.9% and is the only one of the five that grew, and
+Morgan Stanley’s fund, listed in April at 0.14%, has gathered 11,864 coins. FBTC and BITB, at 0.25%
+and 0.20%, lost 17.4% and 15.3%; IBIT lost 9.4%. Selling came first from the holders paying most,
+which suggests some of it was switching between funds. The pattern runs through the crypto funds: the
+spot ether ETFs had returned $3.4 billion since October by 14 December (Andra Markets 2026-257),
+and the supply of stablecoins, the cash of the crypto market, is set to end the year about 7% smaller
+(2026-256). Every part of crypto that grew on inflows in 2025 shrank on outflows in the fourth quarter
+of 2026.
+
+mini 0.15%:
++27.9%
+
+Exhibit 5. Change in bitcoin held in 2026 to 23 December, five largest US spot funds (%), with each fund’s annual
+fee
+
++27.9
+
+Grayscale Bitcoin Mini (0.15%)
+
+−9.4
+
+iShares IBIT (0.25%)
+
+−15.3
+
+Bitwise BITB (0.20%)
+
+−17.4
+
+Fidelity FBTC (0.25%)
+
+Grayscale GBTC (1.50%)
+
+the higher the fee,
+the more it lost
+
+−30.0
+
+−30.0
+
+−20.0
+
+−10.0
+
+0.0
+
++10.0
+
++20.0
+
++30.0
+
+Sources: Forms 10-K for 2025 via SEC EDGAR; iShares (IBIT) and bitbo.io (others, secondary) for 23 December; fees from the funds’
+filings and Yahoo Finance. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN ETFS IN 2026
+
+3 OF 6
+
+3.0 Who Owned the Funds
+Wells Fargo
+6.6m → 49.6m
+
+The 13F filings to 30 September
+
+Quarterly 13F filings, made by managers with more than $100 million of US-listed equities, cover long
+positions only, and the latest are for 30 September, before the fourth-quarter sale. They still show who
+holds the funds. Filers reported 412.0 million IBIT shares, 29.1% of the fund, up from 28.0% at the
+end of 2025, held by 1,672 filers against 1,599; across all bitcoin funds they held $29.1 billion. The
+mix changed more than the total. The wealth platforms arrived: Wells Fargo’s IBIT holding rose from
+6.6 million shares at the end of 2025 to 49.6 million, the largest of any filer, Bank of America’s from
+0.7 million to 14.5 million and JPMorgan’s from 3.0 million to 11.4 million; the filings do not split
+client from house positions. Hedge funds traded: Millennium cut from 34.3 million to 9.7 million in
+the second quarter and rebought to 20.8 million, and Brevan Howard went from 5.6 million to 22.4
+million. Sovereign funds held or added, Mubadala to 14.7 million and the Abu Dhabi Investment
+Council at 8.2 million; Harvard cut from 5.4 million to 3.0 million. The wealth desks’ money is likely
+the stickiest, but it arrived near the top.
+
+Millennium
+34.3m → 20.8m
+
+Exhibit B. The largest 13F holders of IBIT (million shares)
+
+Filer
+
+31 Dec 2025
+
+30 Jun 2026
+
+30 Sep 2026 Type
+
+Wells Fargo
+
+6.6
+
+24.4
+
+49.6 bank, wealth
+
+Brevan Howard
+
+5.6
+
+7.2
+
+22.4 hedge fund
+
+Millennium Management
+
+34.3
+
+9.7
+
+20.8 hedge fund
+
+Jane Street
+
+20.3
+
+24.9
+
+20.2 market maker
+
+Morgan Stanley
+
+13.4
+
+16.5
+
+19.5 bank, wealth
+
+Mubadala
+
+12.7
+
+14.7
+
+14.7 sovereign fund
+
+Bank of America
+
+0.7
+
+1.7
+
+14.5 bank, wealth
+
+JPMorgan
+
+3.0
+
+10.4
+
+11.4 bank, wealth
+
+All 13F filers
+
+380.1
+
+346.5
+
+412.0 28.0% → 29.1%
+
+Source: SEC Form 13F data sets (filings of 1 December 2025 to 30 November 2026; original 13F-HR reports, latest per filer), CUSIP
+46438F101, long positions only. Shares outstanding from IBIT’s 10-K and 10-Q. For 2025 the Abu Dhabi Investment Council’s holding
+was filed by Al Warda Investments. Andra Markets arithmetic.
+
+The filers’ share also differs by fund, and it mirrors the fees. Measured by value, 13F filers held 35%
+of Grayscale’s cheap Mini Trust at 30 September, 29% of IBIT and 28% of BITB, but only 12% of the
+expensive GBTC, which is still held mostly by the individuals who bought the old trust before it
+became an ETF. The total 13F holding swung with the price, from $27.8 billion at the end of 2025 to
+$17.2 billion at the end of June and $29.1 billion at the end of September. Institutions picked the cheap
+funds; the old trust’s owners are the ones still leaving.
+Exhibit 6. Share of each spot fund held by 13F filers on 30 September 2026 (% of the fund’s bitcoin, by value)
+35.3
+
+Grayscale Bitcoin Mini (BTC)
+28.8
+
+iShares (IBIT)
+
+28.1
+
+Bitwise (BITB)
+
+fee 1.50%
+
+22.0
+
+Fidelity (FBTC)
+Grayscale (GBTC)
+
+12.3
+
+0.0
+5.0
+10.0
+15.0
+20.0
+25.0
+30.0
+35.0
+40.0
+Sources: SEC Form 13F data sets (value of long positions reported for 30 September 2026); funds’ bitcoin from their Forms 10-Q, valued
+at bitcoin’s close of $83,554 on 30 September. IBIT is 29.1% by shares. Andra Markets arithmetic.
+
+4.0 The Options on the Funds
+8.88m contracts
+= 887m shares
+
+A hedging market bigger than the fund
+
+Options on IBIT, listed since November 2024, have become the main way institutions hedge and lever
+bitcoin in a regulated account. Open interest at Wednesday’s close was 4.59 million calls and 4.28
+million puts, 8.88 million contracts on 887.5 million shares, 72% of the fund’s 1,234.8 million shares
+and $23.7 billion at Wednesday’s price, against $32.9 billion of fund assets. For comparison, the gold
+fund GLD has 4.31 million contracts open, and FBTC only 81,874. The positioning is defensive. The
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN ETFS IN 2026
+
+4 OF 6
+
+GBTC: 12%
+institutional
+
+largest single strike is the $25 put, with 579,004 contracts, just below the $26.67 close, and 2.62
+million puts sit below the price; 70% of the open calls are struck at $40 or higher, set when bitcoin was
+far higher and now well out of the money. In the 13F data, filers reported $9.0 billion of IBIT calls and
+$8.3 billion of puts at 30 September. January’s monthly expiry on 15 January carries 2.18 million
+contracts. Hedges this large can steady a fall, as dealers buy back, or speed one up, as they sell to stay
+hedged.
+
+largest put
+strike $25
+
+Exhibit 7. IBIT options open interest by expiry, calls and puts (thousand contracts)
+Calls
+
+Puts
+1217
+
+January holds
+2.36m
+
+1140
+
+1000
+630
+
+500
+
+611
+
+506
+
+870
+
+778
+
+686
+
+506
+
+498
+344
+
+196
+
+0
+
+697
+
+Dec 2026
+
+Jan 2027
+
+197
+
+Feb 2027
+
+Mar 2027
+
+Apr-Sep 2027
+
+Dec 2027
+
+2028-29
+
+Source: Yahoo Finance option chains for IBIT, open interest reported on 24 December 2026 for positions at the close of 23 December
+(OCC). December 2026 includes the expiries of 24 to 31 December. Andra Markets arithmetic.
+
+5.0 The Companies That Hold Bitcoin
+Strategy = 69%
+of company coins
+
+One buyer, and some sellers
+
+Listed companies hold about 1.24 million bitcoin, more than the US funds, but one company holds
+most of it. Strategy owns 855,000, bought at an average of $75,340, after adding 1,500 in the week to
+20 December; at Wednesday’s prices its 450.7 million shares are worth $27.7 billion, 0.69 times its
+coins, from 0.68 on Monday (Andra Markets 2026-297). The next three, Strive, Twenty One Capital
+and Metaplanet, hold about 44,000 each and trade below the value of their coins, so none can raise
+equity to buy more on good terms. The others are selling. GameStop, which bought in 2025, held no
+bitcoin on 31 October after selling coins and settling covered calls, its 10-Q shows. MARA held
+34,012 on 30 September and has since sold coins to help fund its purchase of a gas plant (Andra
+Markets 2026-297); trackers put it near 20,400. CleanSpark has sold 7,442, according to
+BitcoinTreasuries.net. The corporate bid of 2025 has shrunk to one company buying 1,500 coins a
+week, against funds that redeemed more than 1,500 coins a day on average since 30 September.
+Exhibit C. The largest listed holders of bitcoin
+
+Company
+
+Bitcoin
+
+Value
+
+Strategy
+
+855,000
+
+$40.2bn
+
+0.69x 8-K, 21 Dec
+
+Strive
+
+44,350
+
+$2.1bn
+
+0.95x tracker
+
+Twenty One Capital
+
+44,035
+
+$2.1bn
+
+0.88x tracker
+
+Metaplanet
+
+44,000
+
+$2.1bn
+
+0.86x tracker
+
+Bullish
+
+22,000
+
+$1.0bn
+
+n/a tracker
+
+≈ 20,400
+
+$1.0bn
+
+n/a 34,012 at 30 Sep (10-Q)
+
+Coinbase
+
+18,000
+
+$0.8bn
+
+n/a tracker
+
+Trump Media
+
+15,649
+
+$0.7bn
+
+n/a tracker
+
+Tesla
+
+11,509
+
+$0.5bn
+
+n/a tracker
+
+0
+
+$0
+
+MARA Holdings
+
+GameStop
+
+Market value ÷ coins Source
+
+n/a 10-Q, 31 Oct
+
+Sources: Strategy Inc Form 8-K of 21 December 2026 and Andra Markets arithmetic (450.7m shares at $61.41); GameStop and MARA
+Forms 10-Q (SEC EDGAR); other holdings and mNAV ratios from BitcoinTreasuries.net on 24 December (secondary). Values at $46,999.
+
+new since
+2026-162
+
+What is new since our last reports. On 11 December we counted six weeks of outflows to 4 December,
+$7.8 billion in all (Andra Markets 2026-162); the funds’ holdings show the selling went on after
+bitcoin’s 5 December low, with about $1.4 billion more leaving the US funds from 9 to 22 December,
+most of it from FBTC and IBIT, while the Mini Trust took in money. Their assets, $86.2 billion on 14
+November (2026-120), are now $53.9 billion, most of the fall is the price and the rest redemptions.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN ETFS IN 2026
+
+5 OF 6
+
+GameStop: zero
+at 31 Oct
+
+6.0 What to Watch
+
+Share counts, rates and the next filings
+
+Exhibit D. The calendar for bitcoin funds and holders
+
+Date
+
+Event
+
+Why it matters
+
+Daily
+
+IBIT shares outstanding
+
+the first sign that redemptions stop
+
+Every Monday
+
+Strategy’s 8-K
+
+the last regular corporate buyer
+
+13 Jan 2027
+
+December CPI
+
+the hikes bitcoin trades on (2026-305)
+
+15 Jan
+
+IBIT monthly options expiry
+
+2.18m contracts open
+
+27 Jan
+
+FOMC decision
+
+a hike is mostly priced
+
+16 Feb
+
+13F filings for 31 December
+
+whether the wealth desks sold in Q4
+
+late Feb
+
+funds’ 10-K filings
+
+the audited year-end count
+
+Sources: Federal Reserve; SEC (13F due 45 days after the quarter, moved to the next business day); OCC expiry calendar; Andra
+Markets 2026-297 and 2026-305. Filing dates follow past practice.
+
+7.0 Our Reading
+floor = IBIT
+shares rising
+
+two ways
+to be wrong
+
+Watch the share count
+
+The spot funds did their job in 2026: they gave investors a cheap, liquid way in, and in the fourth
+quarter an equally easy way out. The coins they released, 136,000 since September, equal to 16% of
+everything Strategy owns, and the companies that once added to demand are now holding or selling.
+We read the 13F data as a warning more than a comfort: the wealth desks that bought in the summer
+did so at prices far above today’s, and a model portfolio that rebalances in January can sell. We would
+want to see IBIT’s share count rise for several weeks before calling a floor; options open interest heavy
+in puts near $25 says that the funds’ holders expect more downside, or at least are paying to protect
+against it.
+Two things would change this view. A pause by the Fed after January would lower the cost of holding
+an asset with no yield and could bring the summer buyers back, as the third quarter showed when IBIT
+took in $5.1 billion in three months. And the holders are still there: 13F filers kept 29% of IBIT
+through the spring fall. If they did not sell in the fourth quarter, the February filings will show a
+stronger base than the flows suggest.
+
+reading: the funds were a quiet holder for nine months and the main
+exit for three. wait for ibit’s share count to turn before calling a floor
+Methodology and Source Notes
+Method. Fund holdings are from each trust’s Form 10-K for 2025 and Form 10-Q for 30 September 2026 on SEC EDGAR, IBIT’s
+current holdings from its basket and share count on the iShares website (22.63 bitcoin per 40,000 shares, 1,234.8 million shares), and
+other funds’ current holdings from bitbo.io (secondary). IBIT dollar flows are from its statements of changes in net assets; the fourthquarter figure is our estimate from share counts and average prices. 13F figures are from the SEC Form 13F data sets, original reports
+only, latest per filer. Options open interest is from Yahoo Finance option chains (OCC data). Corporate holdings are from company
+filings where cited and otherwise from BitcoinTreasuries.net (secondary). Prices are Yahoo Finance closes; bitcoin is the UTC daily
+close, $46,998.79 on 23 December, three dollars above the $46,996 used in earlier reports. Crypto-assets are highly volatile and can
+lose all their value. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. SEC EDGAR (iShares Bitcoin Trust, Fidelity Wise Origin Bitcoin Fund, Grayscale Bitcoin Trust and Mini Trust,
+Bitwise Bitcoin ETF, Strategy, MARA, GameStop); SEC Form 13F data sets; iShares; Yahoo Finance; bitbo.io and
+BitcoinTreasuries.net; Andra Markets 2026-120, 2026-162, 2026-297 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BITCOIN ETFS IN 2026
+
+6 OF 6
+
+risk: advisers
+rebalance out

@@ -1,0 +1,932 @@
+Andra Markets · Global Markets Research
+Credit · Mortgage Finance
+
+Thematic Research
+Report No. 2026-382 · Thursday, 24 December 2026
+
+Thematic Research · Fannie Mae and Freddie Mac, the conservatorship, the shares and the mortgage rate, closes of
+Wednesday 23 December
+
+Fannie and Freddie in 2026: No
+Offering, a $388 Billion Claim
+and Shares Down Two-Thirds
+A year ago the market expected Fannie Mae and Freddie Mac to be listed and partly sold
+by now. Neither happened. The companies earned more and kept every dollar, but the
+Treasury’s claim on them grew with each quarter, and the common shares have lost twothirds of their value. This report covers the plans for release and an offering, the shares,
+capital, the Treasury’s senior preferred stock, mortgage spreads and what each path would
+mean for the mortgage rate.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Fannie Mae’s common shares closed on Wednesday at $3.68 and Freddie Mac’s
+
+Treasury claim
+$388bn
+
+at $3.54, down 65.7% and 65.1% this year, after the administration announced no offering, no listing
+and no exit from conservatorship. The businesses did well: they earned $22.5 billion in nine months
+and their combined net worth rose to $200.6 billion. But under the Treasury agreements every dollar of
+it raises the Treasury’s liquidation preference, now $388.4 billion, so the common owns nothing until
+that claim is settled. On 20 October the Treasury Secretary said ownership would be dealt with ‘next
+year, the year after’ and that the mortgage spread is the ‘North Star’. The spread over Treasuries is 217
+basis points, below the 224 of our last report (2026-250). We read the shares as an option on a political
+decision, and the mortgage rate as protected whichever way it goes.
+Fannie Mae common, 2026
+
+Treasury liquidation
+
+−65.7%
+
+preference
+
+Combined net worth, 30
+Sep
+
+$388bn
+
+$200.6bn
+
+Fannie $238.0bn, Freddie
+$150.4bn (30 Sep)
+
++$21.2bn in nine months
+
+$3.68; $10.73 at end-2025
+
+30-year rate over 10-year
+
+7.20% v 5.03%, 23 Dec;
+224 on 11 Dec
+
+FREDDIE MAC (R1) 3.54
+
+30 Mar: +51% in a day
+
+15.00
+
+10.00
+
+5.00
+
+3.68
+3.54
+
+Fannie Mae Series S preferred, % of par
+50%
+
+preferred at
+31% of par
+
+0%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of FNMA, FMCC and FNMAS (over-the-counter), 2 January 2025 to 23 December 2026. Lower
+panel: FNMAS close divided by $25 par. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+spread
+224 → 217 bp
+
+217 bp
+
+Exhibit 1. Fannie Mae and Freddie Mac common shares since January 2025 ($), with Fannie Mae’s Series S preferred
+as a share of its $25 par below (%)
+FANNIE MAE (R1) 3.68
+
+FNMA −65.7%
+FMCC −65.1%
+
+FANNIE MAE AND FREDDIE MAC IN 2026
+
+1 OF 6
+
+peak 11 Sep
+2025: $15.31
+
+1.0 The Release That Did Not Come
+$200bn MBS
+order, Jan
+
+Down two-thirds
+
+The shares entered 2026 priced for a deal. After the 2024 election they had risen about eightfold,
+Commerce Secretary Howard Lutnick had said in September 2025 that a relisting ‘could well be a thisyear thing’, and Pershing Square had published a three-step plan in November 2025. The year went the
+other way. In January the President had the two companies buy up to $200 billion of mortgage bonds
+to push down mortgage rates, which investors read as their capital being spent on policy rather than
+saved for an exit; the shares fell 12% on 16 January alone. In June the regulator, Bill Pulte, was named
+acting Director of National Intelligence while keeping his housing job. By 14 October Fannie had
+fallen to $3.15. Bill Ackman’s post on 30 March calling the shares ‘stupidly cheap’ produced a 51%
+day, and Michael Burry’s two-word ‘good news’ a 9% one on 20 October, but neither lasted. Fannie’s
+common has moved 10% or more on 14 days this year and its volatility is 93% a year, against 16% for
+the S&P 500. This is a policy trade, not a mortgage trade.
+
+14 days of
+±10% or more
+
+Exhibit A. What moved the shares in 2026
+
+Date
+
+Event
+
+FNMA that day
+
+Close
+
+8-9 Jan
+
+Order to buy up to $200bn of MBS
+
++1.5%
+
+$11.01
+
+16 Jan
+
+Sell-off as exit doubts grow
+
+−12.3%
+
+$8.51
+
+30 Mar
+
+Ackman: ‘stupidly cheap’; Burry letter of 27 Mar
+
++51.2%
+
+$7.35
+
+14 Oct
+
+Year’s low close
+
+−9.2%
+
+$3.15
+
+20 Oct
+
+Bessent: ‘next year, the year after’
+
++9.1%
+
+$3.73
+
+22 Oct
+
+Executive order on housing costs
+
++12.6%
+
+$4.21
+
+17 Dec
+
+Ackman: 18m more shares, 200m+ held
+
+−0.8%
+
+$3.54
+
+Sources: Yahoo Finance closes; Fannie Mae Form 10-Q for the third quarter (executive order); The MortgagePoint and 24/7 Wall St.
+(Bessent, 20 October; Ackman, 17 December); Bloomberg via press reports (16 January); Scotsman Guide and Benzinga (30 March);
+Briefs/CNN (June). Press accounts are secondary.
+
+2.0 Capital and the Treasury’s Claim
+every dollar
+of profit goes
+to Treasury’s
+claim
+
+$388bn ahead
+
+The reason the shares can fall while the companies prosper is the senior preferred stock the Treasury
+received in 2008. Under the 2021 amendments the companies pay it no cash dividend, but each
+quarter’s increase in net worth is added to its liquidation preference. Fannie Mae earned $11.9 billion
+in nine months and its preference rose from $227.0 billion to $238.0 billion; Freddie Mac’s rose to
+$150.4 billion, against a net worth of $81.0 billion. Of Fannie’s $4.2 billion of third-quarter profit, $3.1
+billion was attributed to the senior preferred. The Treasury also holds warrants for 79.9% of each
+company’s common. And neither company has the capital its own regulator requires: against the
+framework’s requirement including buffers, Fannie is $205 billion short and Freddie $158 billion,
+together $363 billion, because the senior preferred does not count as capital. The shortfall fell by only
+$10 billion at Fannie this year.
+
+shortfall
+$363bn
+
+Exhibit 2. Net worth, the Treasury’s liquidation preference and the capital requirement including buffers, 30
+September 2026 ($ billion)
+Net worth
+
+Treasury liquidation preference
+
+250.0
+
+194.0
+
+200.0
+150.0
+
+claim is twice
+the net worth
+
+Capital requirement with buffers
+
+238.0
+
+150.4
+
+162.0
+
+119.6
+
+100.0
+
+81.0
+
+50.0
+0.0
+
+Fannie Mae
+
+Freddie Mac
+
+Sources: Fannie Mae and Freddie Mac Forms 10-Q for the third quarter of 2026 (SEC EDGAR). Requirement is adjusted total capital
+including buffers under the enterprise regulatory capital framework, not in force during conservatorship.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FANNIE MAE AND FREDDIE MAC IN 2026
+
+2 OF 6
+
+Exhibit B. The capital stack at 30 September 2026 ($ billion unless stated)
+
+Fannie Mae
+
+Freddie Mac
+
+Together
+
+Net worth (total equity)
+
+119.6
+
+81.0
+
+200.6
+
+Senior preferred, liquidation preference
+
+238.0
+
+150.4
+
+388.4
+
+Junior preferred, stated value
+
+19.1
+
+14.1
+
+33.2
+
+Common equity tier 1 capital
+
+−30.0
+
+−10.0
+
+−40.0
+
+205
+
+158
+
+363
+
+113.9
+
+140.2
+
+254.1
+
+1,158 / 5,893
+
+650 / 3,234
+
+Shortfall to adjusted total capital with buffers
+Treasury funding commitment left
+Common shares out / with warrant (m)
+
+Sources: Fannie Mae and Freddie Mac third-quarter 2026 Forms 10-Q and results releases (SEC EDGAR). Diluted share counts include
+the 79.9% warrant. Totals are Andra Markets arithmetic.
+
+price ≈ 1/5 of
+book if the claim
+is cancelled
+
+The arithmetic of the common is therefore binary. If the Treasury’s preference stays, Fannie’s common
+equity is minus $137 billion and Freddie’s minus $84 billion. If it were declared repaid, the step
+Ackman proposes, citing the $301 billion the companies have paid the Treasury since 2008, the
+common would own net worth less the junior preferred: $17.06 a share at Fannie and $20.68 at Freddie
+after the warrant, against prices of $3.68 and $3.54. Even then they would be about $107 billion short
+of the tier 1 common requirement with buffers, roughly three and a half years of combined profit.
+Burry’s version, conversion of the claim into common, would dilute today’s holders by 90% or more
+on his estimate. At 22% and 17% of the cancelled-claim book, the prices imply a low chance of the
+shareholder-friendly outcome.
+
+3.0 The Businesses: More Profit, More Provisions
+Fannie +8%
+Freddie +17%
+q3 profit
+
+Fannie book
+$4.1trn;
+Freddie $3.7trn
+
+$22.5bn in nine months
+
+Operationally 2026 was a good year. Fannie Mae earned $4.2 billion in the third quarter, 8% more than
+a year earlier, on net revenues of $7.7 billion, most of it guarantee fees on a $4.1 trillion book; Freddie
+Mac earned $3.2 billion, 17% more, and its nine-month profit is up 34%. Fees are rising slowly:
+Fannie charged 53.8 basis points on new single-family loans and 49.1 on the book. Credit is the soft
+spot. Fannie’s provision rose to $1.1 billion from $338 million a year earlier, on ‘higher actual and
+projected interest rates’ and weaker multifamily credit, and Freddie’s to $0.8 billion; single-family
+serious delinquencies rose to 0.62% and 0.61%. These are low numbers on books with average current
+loan-to-value ratios of 51% and 54%. Fannie is run by an acting chief executive, Peter Akwaboah, and
+on 20 November agreed retention awards of $0.75-1.5 million with four senior executives.
+Policy has also reached the product. Both companies now accept VantageScore 4.0 from every lender,
+Fannie since September with loan-level prices aligned to FICO from 1 October, and the executive
+order of 22 October directs the regulator to have them cancel mortgage insurance on current home
+values, accept automated title checks on refinancings and consider cutting fees on loans that lower a
+borrower’s payment. With 0.2% of agency loans refinanceable (2026-250), the last will matter only
+when rates fall. None of it touches the capital question.
+Exhibit C. Third quarter of 2026 side by side
+
+Fannie Mae
+
+Compared with
+
+Freddie Mac
+
+Compared with
+
+Net revenues
+
+$7.7bn
+
++5% y/y
+
+$6.8bn
+
++19% y/y
+
+Provision for credit losses
+
+$1.1bn
+
+$0.3bn a year ago
+
+$0.8bn
+
+$0.2bn a year ago
+
+Net income
+
+$4.2bn
+
++8% y/y
+
+$3.2bn
+
++17% y/y
+
+Net income, nine months
+
+$11.9bn
+
++10% y/y
+
+$10.6bn
+
++34% y/y
+
+Single-family serious delinquency
+
+0.62%
+
+0.58% in June
+
+0.61%
+
+0.57% a year ago
+
+Guarantee fee on new loans
+
+53.8 bp
+
+56.3 bp a year ago
+
+53 bp
+
+54 bp a year ago
+
+Single-family purchases (UPB)
+
+$88.3bn
+
+$111.2bn in Q2
+
+$98bn
+
+$99bn a year ago
+
+Sources: Fannie Mae results release of 28 October 2026 and Freddie Mac release of 29 October 2026 (Form 8-K, SEC EDGAR).
+Freddie’s purchase figure is single-family new business activity.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FANNIE MAE AND FREDDIE MAC IN 2026
+
+3 OF 6
+
+provisions
+$1.1bn and
+$0.8bn
+
+4.0 Mortgage Spreads and the Rate
+
+217 basis points
+
+Exhibit 3. Daily 30-year conforming mortgage rate and the 10-year Treasury yield since January 2025 (%), with the
+gap between them below (bp)
+30Y CONFORMING (R1) 7.20
+
+US 10Y YIELD (R1) 5.03
+
+Jan order:
+195 → 181 bp
+in two days
+
+7.20
+
+7.00
+6.00
+
+low 5.90% on 27 Feb
+
+5.03
+5.00
+
+4.00
+
+Mortgage rate minus 10-year yield (bp)
+
+200
+100
+
+217 bp now;
+2025 average
+228
+Fannie +$38bn
+of MBS
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Optimal Blue 30-year conforming index (OBMMIC30YF) and 10-year Treasury yield (DGS10) via FRED, 2 January 2025 to 22
+December 2026; 23 December from the Treasury par yield curve (5.03%). Lower panel: Andra Markets arithmetic.
+
+The companies have done one thing the administration asked of them this year: they bought mortgage
+bonds. Fannie’s holdings of agency securities rose from $70.4 billion to $108.8 billion in nine months,
+and Freddie’s single-family securities by $13.7 billion, so about $52 billion of the $200 billion has
+been used. It worked briefly: the gap between the daily 30-year rate and the ten-year yield fell from
+195 to 181 basis points in the two sessions after the order. It did not survive the Fed’s turn to hikes, and
+the gap reached 224 on 11 December (2026-250). Since then it has narrowed to 217, the mortgage rate
+is 7.20% against 5.03% for the ten-year, and Freddie Mac’s survey of 17 December had the 30-year at
+7.15%, a point above a year ago. Ten basis points of spread is worth about $27 a month on a $400,000
+loan, which is why the Treasury treats the spread, not the share price, as the test of any release.
+
+10 bp ≈ $27
+a month
+
+Exhibit D. Mortgage rates, the spread and the companies’ bond buying
+
+Measure
+
+Latest
+
+Earlier Note
+
+Optimal Blue 30-year, daily
+
+7.20% (23 Dec)
+
+6.16% (31 Dec 25) low 5.90% on 27 Feb
+
+Freddie Mac 30-year survey
+
+7.15% (17 Dec)
+
+6.21% a year ago 7.23% on 10 Dec
+
+Ten-year Treasury
+
+5.03%
+
+4.18% par yield, 23 Dec
+
+Daily rate minus ten-year
+
+217 bp
+
+198 bp 224 on 11 Dec; 2025 average 228
+
+Fannie agency securities held
+
+$108.8bn
+
+$70.4bn 30 Sep v 31 Dec
+
+Freddie single-family securities
+
+$53.9bn
+
+$40.2bn 30 Sep v 31 Dec
+
+Fed MBS holdings
+
+$1.869trn
+
+$2.04trn 16 Dec v end-2025 (2026-250)
+
+Sources: FRED (OBMMIC30YF, MORTGAGE30US, DGS10, WSHOMCB); U.S. Treasury par yield curve; Fannie Mae and Freddie Mac
+Forms 10-Q for the third quarter; Andra Markets 2026-250. Spread figures are Andra Markets arithmetic.
+
+5.0 The Paths From Here, and the Mortgage Rate
+guarantee is
+the price of
+the spread
+
+Bessent’s North Star
+
+Four routes are on the table, and they differ for shareholders far more than for borrowers. The status
+quo costs borrowers nothing. A listing and partial sale inside conservatorship, which Pulte described in
+2025 as up to 5% of the shares, would keep the Treasury’s backing and so the spread, but needs the
+claim resolved first to give buyers a security worth owning. Ackman’s route, an executive order to
+deem the claim repaid, exercise the warrants and relist on the New York Stock Exchange, needs no
+vote in Congress and would hand the Treasury 79.9% of companies with $200 billion of net worth.
+Only a full release without an explicit guarantee threatens the mortgage rate: investors would price
+credit risk they now ignore, and the requirement to hold $356 billion of capital, on which Fannie’s own
+illustration earns about 11%, would push guarantee fees up. Bessent has ruled out anything that widens
+the spread, which in practice rules out the last route before 2029.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FANNIE MAE AND FREDDIE MAC IN 2026
+
+4 OF 6
+
+no vote in
+Congress needed
+
+Exhibit E. Four paths for 2027 and 2028
+
+Path
+
+Odds Common shares
+
+Mortgage spread
+
+Status quo through 2027
+
+50% drift; claim grows ~$7bn a quarter unchanged
+
+Claim settled, warrants used, relisted
+
+25% re-rate toward $10-17
+
+unchanged if guarantee kept
+
+Claim converted to common, then a sale
+
+20% most value to Treasury
+
+unchanged
+
+Release without explicit backstop
+
+5% volatile
+
+wider; fees up
+
+Source: Andra Markets judgments, not market-implied. Claim growth is the 2026 average quarterly rise in the two liquidation
+preferences. Per-share range from section 2.0.
+
+6.0 The Market and Our Reading
+
+An option, not a stock
+
+Exhibit 4. Price return in 2026 to 23 December: the GSE shares against mortgage bonds, lenders, builders and the
+market (%)
+
++7.8%
+
+S&P 500
+−4.6%
+
+iShares MBS (MBB)
+−12.6%
+
+Homebuilders (ITB)
+Annaly (NLY)
+
+−19.5%
+
+Rocket Companies
+
+−20.7%
+
+juniors fell
+less than
+the common
+
+−24.3%
+
+AGNC Investment
+Freddie Mac pref. Z (FMCKJ)
+
+−48.9%
+
+Fannie Mae pref. S (FNMAS)
+
+−49.0%
+
+Freddie Mac common (FMCC)
+
+−65.1%
+
+Fannie Mae common (FNMA)
+
+−65.7%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; price returns, dividends excluded. The Series S and Z
+preferreds have $25 par.
+
+full value
+$33bn v $136bn
+at the peak
+
+At Wednesday’s prices the two companies are valued at $33.1 billion including the Treasury’s
+warrants, against $96 billion at the end of 2025 and $136 billion at the September 2025 peak; the
+publicly held common is worth only $6.6 billion. The junior preferreds have done better because they
+rank ahead of the common in any recapitalisation: Fannie’s Series S trades at 31% of par and jumped
+22% in the two sessions after Ackman’s post, on no official news. The mortgage complex had a poor
+year for a different reason, the rate: AGNC fell 24.3% and the iShares MBS fund 4.6% on price. Our
+reading is that the mortgage rate is protected under every likely path and that the common is an option
+on a decision the Treasury says it is in no hurry to make. We prefer the junior preferreds to the
+common for anyone who wants the exposure, and would not own either as a mortgage-credit position.
+Exhibit F. Valuation, 23 December
+
+Price
+
+2026
+
+Since 15 Dec
+
+Value with warrant
+
+Public float
+
+Fannie Mae common
+
+$3.68
+
+−65.7%
+
++4.8%
+
+$21.7bn
+
+$4.3bn
+
+Freddie Mac common
+
+$3.54
+
+−65.1%
+
++6.6%
+
+$11.4bn
+
+$2.3bn
+
+Fannie Series S pref.
+
+$7.76
+
+−49.0%
+
++17.6%
+
+31% of par
+
+Freddie Series Z pref.
+
+$7.36
+
+−48.9%
+
++14.5%
+
+29% of par
+
+Sources: Yahoo Finance closes; share counts from the Forms 10-Q (diluted counts include the warrant). ‘Since 15 Dec’ is from the close
+of 14 December, the data date of 2026-250. Andra Markets arithmetic.
+
+new since
+2026-250
+
+Against our earlier reports, three things are new. The Treasury has now said in public that a change of
+ownership must not raise the spread and that it can wait until 2027 or 2028, which removes the nearterm catalyst the shares needed. The third-quarter filings put a number on the gap the companies would
+have to close even after a settlement, about $107 billion of tier 1 common capital. And the spread has
+narrowed to 217 basis points from the 230 we used for the weekly survey on 10 December (2026-250)
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FANNIE MAE AND FREDDIE MAC IN 2026
+
+5 OF 6
+
+juniors +22%
+in two days
+
+and 216 on 17 December (2026-283), so the autumn widening has stopped, though the rate is still
+above 7%.
+Exhibit G. What has changed since our earlier reports
+
+Item
+
+Then
+
+Now Report
+
+Freddie Mac 30-year survey
+
+7.23% (10 Dec)
+
+7.15% (17 Dec) 2026-157, 2026-250
+
+Survey rate minus ten-year
+
+230 bp (10 Dec)
+
+216 bp (17 Dec) 2026-250, 2026-283
+
+Daily rate minus ten-year
+
+224 bp (11 Dec)
+
+217 bp (23 Dec) 2026-250
+
+Fannie Mae common
+
+$3.51 (14 Dec)
+
+Fed path priced for 2027
+
+two more hikes
+
+$3.68 new
+about 2.5 hikes 2026-154, 2026-305
+
+Sources: Andra Markets 2026-154, 2026-157, 2026-250, 2026-283 and 2026-305; FRED; U.S. Treasury; Yahoo Finance.
+
+Three things would change our view. An order converting the Treasury’s claim into common would
+settle the question against today’s shareholders and probably send the common below $1, while the
+junior preferreds would hold more of their value. A sale that weakened the Treasury’s backing would
+widen the spread, which the Secretary has said he will not allow. And credit could become the story:
+multifamily delinquencies are rising at both companies and Fannie’s provision trebled in a year, though
+at 0.6% of loans the losses are small against $200 billion of net worth.
+Exhibit H. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly
+
+Freddie Mac rate survey; daily spread
+
+whether the gap holds near 215 bp
+
+Jan-Feb
+
+Fed meetings (2026-305)
+
+hikes keep the spread wide
+
+Early 2027
+
+Any order on the senior preferred
+
+the decision the shares wait for
+
+Feb 2027
+
+Fourth-quarter and 2026 results, 10-Ks
+
+capital, provisions, claim size
+
+2027
+
+FHFA action on the housing-cost order
+
+refinancing fees and title rules
+
+Sources: Andra Markets 2026-250 and 2026-305; Fannie Mae and Freddie Mac Forms 10-Q; 24/7 Wall St. (Ackman’s ‘early next year’).
+Results dates are not yet confirmed by the companies.
+
+reading: the companies are sound and the mortgage rate is safe; the
+common is an option on a political decision that may not come before
+2028. prefer the junior preferreds; watch the spread, not the share
+price
+Methodology and Source Notes
+Method. Financial figures are from the third-quarter 2026 Forms 10-Q and results releases of Fannie Mae (28 October) and Freddie
+Mac (29 October) and Fannie Mae’s Forms 8-K of 30 October to 11 December, on SEC EDGAR. Capital figures follow the enterprise
+regulatory capital framework as the companies report it; it is not binding during conservatorship. Market prices are Yahoo Finance
+closes to 23 December 2026 for over-the-counter listings; returns are price returns. Mortgage rates and yields are FRED series
+(Optimal Blue, Freddie Mac, Board of Governors) and the Treasury par yield curve. Secondary: statements by Scott Bessent (The
+MortgagePoint, 24/7 Wall St.), Bill Ackman’s holdings, proposal and the $301 billion of payments (TradingView/Stocktwits, Yahoo
+Finance, 24/7 Wall St.), Michael Burry’s views, the 16 January and 30 March accounts, Pulte’s June appointment and Lutnick’s 2025
+remark, all from press reports. Per-share values, the $107 billion and $52 billion figures and the payment estimate are Andra Markets
+arithmetic; the odds in Exhibit F are judgments. Handwritten notes are informal desk commentary. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Fannie Mae and Freddie Mac (SEC EDGAR); FRED (Optimal Blue, Freddie Mac, Board of Governors); U.S.
+Treasury; Yahoo Finance; The MortgagePoint; 24/7 Wall St.; TradingView/Stocktwits; Yahoo Finance; Credit and Collection News;
+Scotsman Guide; Benzinga; Briefs/CNN; Andra Markets 2026-157, 2026-250, 2026-283 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+FANNIE MAE AND FREDDIE MAC IN 2026
+
+6 OF 6
+
+risks: a
+conversion, or
+multifamily

@@ -1,0 +1,951 @@
+Andra Markets · Global Markets Research
+Equities · European Utilities
+
+Thematic Research
+Report No. 2026-355 · Thursday, 24 December 2026
+
+Equities · European utilities and renewables, closes of Wednesday 23 December
+
+Dear Power, Bigger Grids:
+Europe’s Utilities Beat the
+Market in a Year of Rising Rates
+European utilities rose twice as much as the market in 2026, although Bund yields rose and
+the ECB raised rates three times. Gas at three times last year’s price lifted power prices,
+the grid businesses grew their asset bases by double digits, and offshore wind found buyers
+again on two-sided contracts. This report covers Iberdrola, Enel, RWE, Ørsted, EDP and
+EDP Renováveis, E.ON and Engie: power prices, offshore wind, grid spending, rates and
+valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The STOXX Europe 600 utilities fund closed 20.7% higher on the year on 23
+
+Cal-27
+€138.74
+
+December, against 10.8% for the market, a lead of 9.9 points, while American utilities have fallen
+(Andra Markets 2026-189). RWE rose 33.7%, Iberdrola 29.3%, EDP and Ørsted 28.2% each, and Enel,
+held back by Italian retail margins, 13.5%. Three things did it. German baseload for 2027 trades at
+€138.74 a megawatt-hour, 67% more than a year ago, because gas sets the price; the networks, paid on
+regulated returns, grew fastest, and Iberdrola and Enel put 62% and 67% of record spending into grids;
+and offshore wind recovered, with Britain’s largest auction and Denmark’s first successful contract-fordifference round. The ten-year Bund rose about 30 basis points to 3.25% and the sector still re-rated.
+We prefer RWE and Iberdrola, would add E.ON on weakness and avoid the pure renewables until the
+US settles.
+Europe 600 Utilities fund,
+2026
+
+German baseload, Cal-27,
+18 Dec
+
++20.7%
+
+€138.74
+
+STOXX Europe 600
++10.8%
+
+per MWh; Cal-28 €107.74
+(EEX)
+
+Iberdrola, 9M investment
+
+10-year Bund, 18 Dec
+
+€10.1bn
+
+3.25%
+
++13%; 62% in networks
+
+≈ +30bp in 2026; ECB
+deposit 2.75%
+
+1.0 The Year: Utilities as Growth Stocks
+US: XLU
+−2.1%
+to 11 Dec
+
+Bund 10y
+2.94% → 3.25%
+
+Up with rates, not against them
+
+In most years utilities trade against bond yields. In 2026 the European sector rose with them. The tenyear Bund ended 2025 at about 2.94% and reached 3.25% after the ECB’s third hike of the year on 17
+December (Andra Markets 2026-267, 2026-276), yet the iShares STOXX Europe 600 Utilities fund
+gained 20.7%, its lead over the market peaking at 17 points on 7 April, when the war with Iran had
+pushed the wider market down and power prices up. American utilities did the opposite, falling as the
+Treasury yield passed 5% and voters turned against data centres (Andra Markets 2026-189). The
+difference is what European investors were paid for. Gas at €66.51 a megawatt-hour, still 136% above
+the end of 2025 even after falling 36% from its October high (Andra Markets 2026-172, 2026-251),
+raised the price of every megawatt-hour from wind, sun, water and atoms; regulators raised the returns
+on grids in Spain and Portugal; and the companies that had cut back in 2024 and 2025 returned to
+growth with fresh equity.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+utilities
++20.7%,
+market +10.8%
+
+EUROPEAN UTILITIES IN 2026
+
+1 OF 6
+
+lead peaked
++17 pts,
+7 Apr
+
+Exhibit 1. Iberdrola, RWE, Ørsted, Enel, Engie and the STOXX Europe 600 in 2026 (31 December 2025 = 100,
+local currency), with the utilities fund’s lead over the market below (percentage points)
+RWE (R1) 134
+
+IBE (R1) 129
+
+ØRSTED (R1) 128
+
+ENGIE (R1) 118
+
+ENEL (R1) 114
+
+STOXX 600 (R1) 111
+140
+
+Ørsted:
+−26.7% to
+19 Oct
+
+134
+130
+129
+128
+
+120
+118
+114
+111
+110
+
+100
+
+Utilities fund minus STOXX Europe 600 (points)
+
+15
+
+lead
++9.9 pts
+
+10
+5
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (IBE.MC, RWE.DE, ORSTED.CO, ENEL.MI, ENGI.PA, ^STOXX, EXH9.DE), 31 December 2025 to
+23 December 2026; Frankfurt and Milan from 30 December 2025. Price returns. Lower panel: iShares STOXX Europe 600 Utilities fund
+minus the STOXX Europe 600, Andra Markets arithmetic.
+
+2.0 Power Prices: Gas Still Sets Them
+3 Dec spot:
+€558/MWh
+
+Generators keep the margin
+
+Europe’s power prices follow gas because gas plants set the price in most hours. German baseload for
+delivery in 2027 traded at €145.25 a megawatt-hour on 4 December and €138.74 on 18 December,
+against €83.22 a year earlier, while 2028 trades at €107.74, so the market expects the squeeze to ease
+as new LNG arrives. Spot is wilder: in a windless spell on 3 December the German day-ahead price
+averaged €558.05, its highest since 2022. Spain, long the cheap market because of its solar, averaged
+€167.89 in November on OMIE, its highest month since late 2022 and 186% more than a year earlier.
+France, with its nuclear fleet, trades at €113.67 for 2027. Every generator with output that does not
+burn gas earns the gap. RWE’s flexible generation earned 25% more in nine months, and its trading
+arm €543 million, against €150 million; but power sold forward in 2024 and 2025 captured less of the
+rise: RWE’s offshore wind earned lower margins on forward sales, and EDP named lower European
+prices among its headwinds. Governments notice: Italy’s ‘Decreto Bollette’ of February cost Enel
+about €100 million in extra tax in nine months, and a winter of bills like these is the kind that invites a
+windfall levy elsewhere.
+
+Spain Nov:
+€167.89,
++186% y/y
+
+Exhibit 2. Power and gas prices at the end of 2026 (€ per megawatt-hour)
+
+150.0
+
+138.7
+
+125.0
+100.0
+
++67% on
+a year
+
+167.9
+
+175.0
+
+107.7
+
+113.7
+
+83.2
+66.5
+
+75.0
+50.0
+25.0
+0.0
+
+DE Cal-27
+(Dec 2025)
+
+DE Cal-27
+(18 Dec)
+
+DE Cal-28
+(18 Dec)
+
+FR Cal-27
+(18 Dec)
+
+Spain spot
+(Nov avg)
+
+TTF gas
+(23 Dec)
+
+Sources: EEX via energy-charts and Tacto (German and French year-ahead, 4 December 2025 and 18 December 2026); OMIE via EFE
+(Spain, November average); Yahoo Finance (TTF front month, 23 December). Secondary for the power prices.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN UTILITIES IN 2026
+
+2 OF 6
+
+Exhibit A. Nine-month results and 2026 guidance
+
+EBITDA,
+Change
+9M
+
+Net income,
+9M
+
+Investment,
+2026 guidance
+9M
+
+Iberdrola (adj.)
+
+€11.89bn
+
++7.5%
+
+€5.14bn
+
+€10.09bn adj. NI ≥ +10%
+
+Enel (ordinary)
+
+€17.95bn
+
++4.0%
+
+€6.02bn
+
+€8.14bn EBITDA €23.1-23.6bn
+
+RWE (adj.)
+
+€4.6bn
+
++35%
+
+€1.8bn
+
+€10.7bn net adj. NI €1.95-2.45bn,
+top
+
+E.ON (adj.)
+
+€7.11bn
+
+0%
+
+€2.2bn
+
+€5.2bn EBITDA €9.4-9.6bn
+
+Engie (EBIT ex nucl.)
+
+€7.0bn
+
++9.7%
+
+n.a.
+
+n.a. NRI €4.9-5.5bn, top
+
+EDP (recurring)
+
+€4.17bn
+
++11%
+
+€1.19bn
+
+EDP Renováveis
+(rec.)
+
+€1.73bn
+
++23%
+
+€0.44bn
+
+DKK 20.2bn
+
++19%
+
+DKK 2.6bn
+
+Ørsted (excl. part.)
+
+€2.12bn net EBITDA €5.4bn
+€1.36bn asset gains €333m
+DKK 28.5bn EBITDA > DKK 28bn
+
+Sources: company releases of 21 October to 12 November 2026 (RWE, Ørsted, Engie direct; Iberdrola, Enel, E.ON, EDP and EDPR as
+reported by Vozpópuli, Teleborsa, Reuters via Euronext and Oilprice). Engie’s figure is EBIT excluding nuclear, including UK Power
+Networks from May; EDP’s guidance is as reported. Net income is each company’s adjusted, ordinary or recurring measure.
+
+3.0 Grids: The Regulated Growth Engine
+IBE RAB
+€56bn,
++14%
+
+Asset bases up by a seventh
+
+The networks are where the earnings growth is. Iberdrola invested a record €10.09 billion in nine
+months, 13% more than a year earlier, and €6.28 billion of it, 62%, in networks, lifting its regulated
+asset base 14% to €56 billion with transmission up 31%; it targets more than €90 billion by 2030 and
+10% annual profit growth to 2031, with details at a capital markets day in March. Enel’s grids earned
+€7.30 billion, up 11.7%, on Spain’s new regulatory framework and Latin American tariffs, and took
+67% of its €8.14 billion of investment, which more than offset lower margins in Italian retail and
+hydro. EDP’s Iberian networks earned 16% more under the new regulatory periods that began in
+January. Engie bought UK Power Networks, consolidated from May, and E.ON, Europe’s largest
+distribution operator, put about 80% of €5.2 billion into its grids. The cost is balance sheets: Enel’s net
+debt rose €9 billion to €66.2 billion in nine months, and RWE and Iberdrola have both issued equity
+since mid-2025 to fund the programmes.
+
+Enel Grids
+EBITDA
++11.7%
+
+Exhibit 3. Investment in the first nine months of 2026 (€ billion), with the share spent on networks where reported
+12.0
+
+10.7
+
+10.0
+
+grids: 62%,
+67%, ≈ 80%
+
+10.1
+8.1
+
+8.0
+6.0
+
+5.2
+3.8
+
+4.0
+
+2.1
+
+2.0
+0.0
+
+1.4
+
+RWE
+
+Iberdrola
+
+Enel
+
+E.ON
+
+Ørsted
+
+EDP
+
+EDPR
+
+Sources: company nine-month releases as in Exhibit A. RWE and EDP are net of disposals; Ørsted converted at DKK 7.47 per euro.
+Network shares: Iberdrola 62%, Enel 67% (Enel Grids), E.ON about 80%; RWE’s total includes its larger stake in Amprion.
+
+4.0 Offshore Wind: Back From the Brink
+AR7: 8.4 GW,
+£91.20/MWh
+
+CfDs work; Washington does not
+
+Offshore wind had its best year since 2021 in Europe and another bad one in America. Britain’s
+seventh contract-for-difference round in January awarded 8.4 gigawatts at an average of £91.20 a
+megawatt-hour in England and Wales, the largest offshore auction in Europe, and RWE won 6.9 GW of
+it; it has since sold half of the 2.8 GW Vanguard projects to KKR and closed £11.1 billion of bank
+debt. Denmark’s re-run tender awarded 1.8 GW in August after its uncapped negative-bidding round
+drew no bids, and a 2 GW Dutch tender drew several bids in December once support was reintroduced.
+Ørsted, rescued by its DKK 60 billion rights issue in 2025, reached full operation at Borkum Riffgrund
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN UTILITIES IN 2026
+
+3 OF 6
+
+3 and at Revolution Wind, finished Sunrise Wind’s foundations and kept its 7.2 GW building
+programme on schedule and budget. Washington remains the risk: in October the US government
+asked a court to send Revolution Wind’s approval back for review, Ørsted booked non-cash
+impairments on US projects because of higher rates, and its shares fell 26.7% from April to 19 October
+before recovering a quarter.
+
+Ørsted
+19.5 GW,
+7.2 GW
+building
+
+Exhibit B. Offshore wind in 2026: auctions and milestones
+
+When
+
+Market
+
+Outcome
+
+Who gained
+
+Jan
+
+UK, CfD round 7
+
+8.4 GW; £91.20/MWh England and Wales
+
+RWE 6.9 GW
+
+Aug
+
+Denmark
+
+1.8 GW awarded on two-sided CfDs
+
+after a round with no bids
+
+Q3
+
+Germany
+
+Borkum Riffgrund 3 fully operating
+
+Ørsted
+
+Q3-Oct
+
+UK
+
+Vanguard JV with KKR; £11.1bn financing
+
+RWE
+
+Oct
+
+US
+
+Revolution Wind operating; approval remanded
+
+Ørsted (risk)
+
+Dec
+
+Netherlands
+
+2 GW tender draws multiple bids
+
+support restored
+
+Sources: Carbon Brief and Enerdata (AR7); WindEurope (Denmark); Upstream (Netherlands, 14 December); RWE nine-month release
+(11 November); Ørsted interim report (5 November) and Energy News (US remand). Prices are in 2024 money.
+
+EDPR exgains: EBITDA
+≈ +4%
+
+The pure renewable companies rose less than the integrated groups, and much of what they reported
+came from selling assets. EDP Renováveis’ recurring profit rose 133% to €439 million in nine months,
+but €333 million of rotation gains did most of the work; without them its EBITDA grew about 4%. Its
+large North American fleet ties the shares to US permits and tax credits, and in October it sold its 1.7
+GW Brazilian business to its parent for €990 million. Ørsted pays no dividend while it builds, and its
+guidance of more than DKK 28 billion of EBITDA needs a strong fourth quarter after DKK 20.2
+billion in nine months. Vestas, which makes the turbines, has not shared the gains: its shares are down
+2.7% on the year and 23% below their September high, a reminder that better auction prices reach the
+developers before the suppliers.
+
+Vestas −23%
+from Sep
+
+Exhibit 5. Renewables in 2026: Ørsted, EDP Renováveis, SSE, Vestas and the utilities fund (31 December 2025 =
+100, local currency), with TTF gas below (31 December 2025 = 100)
+ØRSTED (R1) 128
+
+SSE (R1) 123
+
+UTILITIES FUND (R1) 121
+
+EDPR (R1) 116
+
+VESTAS (R1) 97
+140
+130
+128
+123
+121
+120
+116
+
+Vestas
+low 8 Dec
+
+110
+100
+
+97
+
+90
+
+TTF gas, front month (31 December 2025 = 100)
+200
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (ORSTED.CO, EDPR.LS, SSE.L, VWS.CO, EXH9.DE, TTF=F), 31 December 2025 to 23 December
+2026; Copenhagen and Frankfurt from 30 December 2025. Price returns.
+
+5.0 Rates, Politics and Valuations
+29 Nov:
+PP + Vox
+majority
+
+The re-rating is mostly earned
+
+Higher rates have not hurt because earnings rose faster. RWE’s adjusted earnings per share rose 42% in
+nine months and it has already earned about 85% of its full-year target; Enel’s ordinary EPS is heading
+for about €0.74, the top of its range; Iberdrola expects record profit near €6.9 billion and alone added
+about 3.8 points to the IBEX 35’s gain (Andra Markets 2026-284). The price is higher too. On
+guidance Iberdrola trades at about 23 times 2026 earnings and yields 2.9%, a premium the market pays
+for its networks in Britain and the US; Enel at 13.6 times yields 4.9% and Engie at about 12 times
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN UTILITIES IN 2026
+
+4 OF 6
+
+yields 5.1%. Politics now matters more than rates in Iberia. Spain’s election on 29 November gave the
+Popular Party and Vox a majority, and the new majority is expected to slow the nuclear closure
+schedule after Almaraz’s licence was extended to 2030, which helps Iberdrola and Endesa, the main
+owners, though the operators want lower nuclear taxes in return. In Germany the year-ahead power
+price and the gas plant tenders, where RWE won 2.5 GW of new turbines, matter more than the Bund.
+
+IBE 23x,
+Enel 13.6x
+
+Exhibit 4. European utilities, renewables and their supplier in 2026: price change to 23 December (%)
+
++29.3%
++28.2%
+
+EDP
+
++28.2%
+
+Ørsted
++23.1%
+
+SSE
+
++20.7%
+
+STOXX Europe 600 Utilities (ETF)
+E.ON
+
++19.1%
+
+Engie
+
++18.4%
++16.4%
+
+EDP Renováveis
+
++13.5%
+
+Enel
+National Grid
+
++10.9%
+
+STOXX Europe 600
+
++10.8%
+
+Vestas
+
+generators
+and grids
+led
+
++33.7%
+
+RWE
+Iberdrola
+
+−2.7%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (Frankfurt, Milan and Copenhagen from 30 December
+2025), local currency, price only. SSE and National Grid in pence; the utilities fund is the iShares STOXX Europe 600 Utilities (EXH9).
+
+Exhibit C. Valuation at the closes of 23 December
+
+Price
+
+2026
+
+Mkt cap
+
+P/E, 2026 guide
+
+Yield
+
+Net debt, Sep
+
+Iberdrola
+
+€23.88
+
++29.3%
+
+€159bn
+
+≈ 23x
+
+2.9%
+
+€54.6bn
+
+Enel
+
+€10.08
+
++13.5%
+
+€100bn
+
+13.6x
+
+4.9%
+
+€66.2bn
+
+RWE
+
+€60.50
+
++33.7%
+
+€47bn
+
+≈ 19x
+
+2.2%
+
+€17.0bn
+
+E.ON
+
+€19.21
+
++19.1%
+
+€50bn
+
+≈ 18x
+
+3.0%
+
+n.a.
+
+Engie
+
+€26.54
+
++18.4%
+
+€67bn
+
+≈ 12x
+
+5.1%
+
+€62.5bn
+
+EDP
+
+€5.02
+
++28.2%
+
+€21bn
+
+≈ 14x
+
+4.1%
+
+€16.8bn
+
+EDP Renováveis
+
+€14.02
+
++16.4%
+
+€15bn
+
+≈ 25x*
+
+0.9%
+
+€8.35bn
+
+DKK 156.85
+
++28.2%
+
+€28bn
+
+n.m.
+
+none
+
+n.a.
+
+Ørsted
+
+Sources: Yahoo Finance prices, dividends (ex-dates in the past twelve months; RWE its €1.32 target) and share counts; company guidance
+as in Exhibit A, at the upper end where companies point there. *Nine-month recurring profit annualised. Engie and Iberdrola net debt are
+economic and adjusted measures. Andra Markets arithmetic.
+
+6.0 Our Reading: 2027
+Cal-28
+€31 below
+Cal-27
+
+Bund 3.25%:
+Engie +1.9,
+IBE −0.4
+
+Own the grids and the flexible plants
+
+The power windfall peaks in 2027. Generators have sold much of next year’s output forward at prices
+set this autumn, so 2027 earnings are largely locked in, but the forward curve falls €31 from 2027 to
+2028 as LNG supply grows, and that is the market’s warning. The grids are the durable part: regulated
+asset bases growing 10-14% a year with returns reset in 2026 do not depend on gas. We prefer RWE,
+whose contracted offshore pipeline, gas-plant contracts and trading earnings make 19 times reasonable,
+and Iberdrola, whose networks deserve a premium though 23 times leaves little room. We would add
+E.ON on weakness as a pure grid compounder. Enel and Engie are cheap for reasons: Italian retail
+margins and Belgian nuclear. Ørsted and EDP Renováveis need a calmer Washington and lower US
+rates. The risk to the sector is a fall in gas that takes German power below €100 and a Bund at 3.5%,
+which together would end the re-rating.
+Rates are the second test. Our economists expect a fourth ECB hike, to 3.00%, in March (Andra
+Markets 2026-276), and a ten-year Bund at 3.25% already pays more than Iberdrola’s 2.9% dividend
+yield, while Engie at 5.1% and Enel at 4.9% still offer 1.6 to 1.9 points more. That spread, not the level
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN UTILITIES IN 2026
+
+5 OF 6
+
+prefer
+RWE, IBE
+
+of the Bund, is what income buyers watch, and it favours the cheaper integrated groups if power prices
+hold. The grid owners can absorb higher rates better than the developers, because regulators in Spain,
+Portugal, Britain and Germany index allowed returns to the cost of debt with a lag, whereas a
+developer selling power under a fixed contract carries the whole rise in its financing cost, as Ørsted’s
+US impairments showed.
+Exhibit D. Three cases for the sector in the first half of 2027
+
+Case
+
+German Cal-28 (€/MWh)
+
+Utilities v market
+
+Gas relief
+
+80-95
+
+−5 to −10 pts
+
+Central
+
+95-120
+
+0 to +5 pts
+
+Tight winter
+
+120-150
+
++5 to +10 pts
+
+Odds What it takes
+25% mild winter; LNG glut; Bund above 3.5%
+50% grids carry; power flat
+25% cold, low wind, storage near empty
+
+Source: Andra Markets estimates. Relative performance is the utilities fund against the STOXX Europe 600 over the half.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+2027 power delivery begins; Russian LNG ban
+
+hedged prices start to earn
+
+Jan 2027
+
+Spain’s new government expected
+
+nuclear lives and taxes
+
+Jan-Feb
+
+Parliament vote on the EU ETS reform
+
+carbon in the power price
+
+18 Jan
+
+Enel interim dividend ex-date (€0.245)
+
+income
+
+Jan-Mar
+
+gas storage draw; German day-ahead spikes
+
+2027 power prices
+
+4 Feb
+
+ECB decision
+
+a fourth hike and the Bund
+
+Feb-Mar
+
+full-year results and 2027 guidance
+
+how much 2027 is hedged
+
+Mar 2027
+
+Iberdrola capital markets day
+
+the plan to 2030
+
+Mid-2027
+
+next UK CfD round; German offshore tenders
+
+offshore pipeline
+
+2027
+
+Revolution Wind review in the US
+
+Ørsted’s US exposure
+
+Sources: company releases and calendars; ECB; Teleborsa (Enel dividend dates). Exact results dates for most companies had not been
+confirmed when this report went to press.
+
+reading: dear power pays for 2027, the grids pay for the decade. prefer
+rwe and iberdrola, add e.on on weakness; wait on ørsted and edpr until
+washington and rates calm
+Methodology and Source Notes
+Method. Share prices, dividends and share counts are Yahoo Finance closes to 23 December 2026, price only; the sector is the iShares
+STOXX Europe 600 Utilities fund (EXH9). Company figures are from nine-month releases: RWE, Ørsted and Engie read on their
+websites; Iberdrola (Vozpópuli), Enel (Teleborsa, Oilprice), E.ON (Reuters via Euronext), EDP and EDP Renováveis (Oilprice) as
+reported, and secondary. Power prices are EEX year-ahead settlements as reported by Tacto from energy-charts, the German spot
+record from SMARD via Tacto, and OMIE’s November average via EFE, all secondary; gas is the ICE Endex TTF front month on
+Yahoo Finance. Bund yields and the ECB rate are from Andra Markets 2026-267 and 2026-276. Auction results are from Carbon
+Brief, Enerdata, WindEurope and Upstream; the Spanish election and nuclear facts from Euronews, Demócrata and ARA. P/E ratios
+divide the price by guided 2026 earnings per share (upper end where the company points there; EDP’s guidance as reported; EDPR
+annualised), Andra Markets arithmetic. Cases and odds are the desk’s. Data as of 24 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; RWE; Ørsted; Engie; Iberdrola, Enel, E.ON, EDP and EDP Renováveis as reported by Vozpópuli,
+Teleborsa, Reuters and Oilprice; EEX via Tacto; OMIE via EFE; Carbon Brief; Enerdata; WindEurope; Upstream; Euronews; Andra
+Markets 2026-172, 2026-189, 2026-251, 2026-267, 2026-276 and 2026-284.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN UTILITIES IN 2026
+
+6 OF 6

@@ -1,0 +1,875 @@
+Andra Markets · Global Markets Research
+UK Equities · Pharmaceuticals
+
+Thematic Research
+Report No. 2026-368 · Thursday, 24 December 2026
+
+Company Review · Pipelines, Washington’s terms, the New York listing, a new chief executive, results and multiples
+
+AstraZeneca and GSK in 2026:
+The Growth Stock and the
+Cheap One
+Britain’s two drugmakers end the year close to where they began: AstraZeneca is up 0.5%
+in London and GSK 5.3%, against 9.8% for the FTSE 100. Both peaked in February and
+both delivered on their guidance. This report reads the pipelines, the price of tariff relief in
+Washington, AstraZeneca’s move to New York, GSK’s first year under Luke Miels, the
+results and what the market pays for each.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Two companies that met their numbers have gone nowhere. AstraZeneca grew
+
+3 Aug:
+AZ −9.0%
+
+core EPS 14% in nine months and GSK 6%, both at constant currencies, and both reaffirmed their
+2026 guides in October. The shares were set by other things: a merger story, a failed heart trial and a
+weaker pound for AstraZeneca, which fell 9.0% on 3 August when the Financial Times reported talks
+with Bristol Myers Squibb; and for GSK, a slowing vaccine business and an HIV franchise that loses
+dolutegravir’s patents from 2028. The result is a wide gap in price: GSK trades at about 10 times this
+year’s core earnings and AstraZeneca at about 17. Both deals with Washington are signed, so the gap is
+now about pipelines, not tariffs. We prefer AstraZeneca for growth and hold GSK for its 3.6% yield
+until the 2027 guide shows the HIV bridge.
+AstraZeneca, 2026 to 23
+Dec
+
++0.5%
+13,858p in London;
+−10.8% from the 27 Feb
+high
+
+GSK, 2026 to 23 Dec
+
++5.3%
+
+Core EPS growth, nine
+months (CER)
+
++14% / +6%
+
+1,921.5p; FTSE 100
++9.8%
+
+AstraZeneca / GSK; both
+2026 guides reaffirmed
+
+core EPS 9M:
+AZ +14%, GSK
++6%
+
+10x vs 17x
+
+Price / 2026 core EPS
+
+16.6x / 10.4x
+AZ on 9M annualized;
+GSK on its guide
+
+Exhibit 1. AstraZeneca, GSK and the FTSE 100 in 2026, London listings in pence (31 December 2025 = 100);
+AstraZeneca relative to GSK below (%)
+FTSE 100 110
+
+ASTRAZENECA 100
+
+both peaked
+in February
+
+GSK 105
+120
+110
+110
+105
+100
+100
+
+90
+
+AstraZeneca relative to GSK (%)
+
+0
+
+AZ behind GSK
+by 4.6% now
+
+−10
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; price returns in sterling. Lower panel: AstraZeneca over
+GSK, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASTRAZENECA AND GSK IN 2026
+
+1 OF 6
+
+1.0 A Year of Two Peaks and Two Shocks
+AZ 27 Feb
+15,542p
+
+Flat, but not quiet
+
+Both shares made their highs within ten days of each other: GSK at 2,268p on 18 February, two weeks
+after Luke Miels’s first results as chief executive lifted it 6.9% in a day, and AstraZeneca at 15,542p on
+27 February. Then came two shocks for AstraZeneca. On 9 July its heart drug Wainua failed the
+CARDIO-TTRansform trial in transthyretin cardiomyopathy and the shares fell 6.2%; on 3 August
+they fell 9.0%, their worst day since 2020, after the Financial Times reported early talks on a
+combination with Bristol Myers Squibb worth about $400 billion. Reuters said on 5 August that no
+talks were active, and Semafor reported on 13 August that they had ended after pressure from Downing
+Street and shareholders; neither company has commented. The low came on 14 August at 11,460p.
+Third-quarter results on 30 October added 7.0%, and since 11 December, when Andra Markets 2026182 counted AstraZeneca up 4.3% and GSK 8.0%, both have given back about three points as health
+care lagged in a rising market.
+
+9 Jul −6.2%
+3 Aug −9.0%
+
+Exhibit 2. Change in share price in 2026 to 23 December: AstraZeneca and GSK in London and New York, peers and
+indices (%)
++31.0%
+
+Merck
+Eli Lilly
+XLV health care
+Sanofi (ADR)
+FTSE 100
+Novartis (ADR)
+S&P 500
+Pfizer
+GSK (London)
+AstraZeneca (London)
+GSK (ADR, $)
+AstraZeneca (NYSE, $)
+Novo Nordisk (ADR)
+
++23.7%
++16.1%
++11.0%
++9.8%
++9.7%
++7.8%
++6.2%
++5.3%
+
+sterling −5.0%
+costs the US lines
+
++0.5%
+−0.2%
+−3.9%
+−22.8%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. London lines in pence; New York lines in
+dollars (AstraZeneca ordinary shares since 2 February; GSK, Novartis, Sanofi and Novo Nordisk ADRs). Andra Markets arithmetic.
+
+2.0 AstraZeneca: More Wins than Losses
+12 positive
+Phase IIIs
+
+Oncology carries the year
+
+AstraZeneca’s pipeline had its busiest year. By October it counted 12 positive Phase III readouts and
+first approvals for four new medicines: Baxfendy (baxdrostat) for hypertension, Etcamah
+(camizestrant) in breast cancer, Klygefa in myasthenia gravis and Amlypave in amyloidosis;
+tozorakimab succeeded in COPD in March and Imfinzi with enfortumab vedotin was approved in
+bladder cancer in November. The misses were costly but narrower: Wainua in cardiomyopathy,
+camizestrant in first-line SERENA-4, and on 22 December the company dropped volrustomig, its PD1/CTLA-4 bispecific, after a futility analysis; the same day Saphnelo met its endpoint in cutaneous
+lupus. The commercial engine is oncology, 47% of product revenue: Enhertu grew 33% at constant
+currencies in nine months, Imfinzi 27% and Tezspire 44%. The drag is the cliff that has already
+arrived: Farxiga lost US exclusivity and its US sales fell 36%, Brilinta 62% worldwide. Management
+says 2027 readouts carry more than $20 billion of peak-sales potential and keeps its $80 billion
+revenue goal for 2030, against $58.7 billion in 2025.
+
+Farxiga US
+−36%
+
+Exhibit 3. AstraZeneca: sales growth of the largest medicines, first nine months of 2026 at constant exchange rates
+(%)
+Tezspire
+Enhertu
+Imfinzi
+Saphnelo
+Lokelma
+Calquence
+Fasenra
+Tagrisso
+Lynparza
+Symbicort
+Farxiga
+Brilinta
+
+new drugs up,
+old ones down
+
++44%
++33%
++27%
++27%
++23%
++16%
++13%
++8%
+−2%
+−7%
+−15%
+−62%
+
+−60%
+
+−40%
+
+−20%
+
+0%
+
++20%
+
++40%
+
+Source: AstraZeneca nine-month and third-quarter 2026 results (Form 6-K, 30 October 2026), product revenue table. Enhertu and
+Tezspire include alliance revenue.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASTRAZENECA AND GSK IN 2026
+
+2 OF 6
+
+Exhibit A. AstraZeneca’s pipeline in 2026: the readouts and decisions that moved the story
+
+Date
+
+Medicine
+
+Event
+
+Result
+
+27 Mar
+
+tozorakimab (COPD)
+
+OBERON/TITANIA Phase III
+
+met primary endpoints
+
+18 May
+
+Baxfendy (baxdrostat)
+
+US approval, hypertension
+
+approved
+
+9 Jul
+
+Wainua (ATTR cardiomyopathy)
+
+CARDIO-TTRansform Phase III
+
+failed; shares −6.2%
+
+14 Sep
+
+Etcamah (camizestrant)
+
+SERENA-4, first-line breast
+
+missed primary endpoint
+
+16 Nov
+
+Klygefa; Imfinzi + EV
+
+US approvals
+
+approved
+
+15 Dec
+
+Rhythm Pharmaceuticals
+
+$10.1bn cash + $1.1bn CVR
+
+rare obesity; H1 2027 close
+
+22 Dec
+
+volrustomig; Saphnelo
+
+programme stopped; CLE Phase III
+
+discontinued; met endpoint
+
+Sources: AstraZeneca announcements filed as Forms 6-K on the dates shown (SEC EDGAR); share moves from Yahoo Finance closes in
+London.
+
+3.0 GSK: Luke Miels’s First Year
+Miels CEO
+from 1 Jan
+
+Buy, cut, accelerate
+
+Luke Miels, GSK’s commercial chief, succeeded Emma Walmsley on 1 January, and his first year has
+had a clear pattern: buy late-stage assets, cut costs and run more trials. GSK bought RAPT
+Therapeutics ($2.2 billion, food allergy), 35Pharma ($950 million) and, in June, Nuvalent for
+$10.6 billion, which brought two lung-cancer drugs already approved this year as Jideytro and
+Nelkarmi. The ‘Accelerate Growth’ programme targets £1.9 billion of annual savings by 2029 for £2.4
+billion of costs, and GSK now expects 22 Phase III starts in 2026 against 10 planned in February. The
+pipeline delivered Hibsago (bepirovirsen) for chronic hepatitis B, which GSK says can bring a
+functional cure in some patients, approved in the US in October, Jemperli in rectal cancer and the oral
+antibiotic tebipenem. The miss was camlipixant for chronic cough, written down by £1.3 billion in
+July. The challenge is the mix: Specialty Medicines grew 15% in the third quarter, but vaccines fell
+2%, with Shingrix down 5% and Arexvy 24%.
+
+£1.3bn write-off
+camlipixant
+
+Exhibit 4. GSK: sales growth by business, quarter by quarter in 2026, at constant exchange rates (%)
+Specialty Medicines
+15%
+
+Vaccines
+
+14%
+
+General Medicines
+
+15%
+
+14%
+
+10%
+
+specialty +14–
+15%
+every quarter
+
+Total
+
+8%
+5%
+
+4%
+
+5%
+
+5%
+
+5%
+0%
+
+0%
+−2%
+
+−5%
+−6%
+
+−10%
+
+−9%
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: GSK first-, second- and third-quarter 2026 results (Forms 6-K of 29 April, 28 July and 28 October 2026).
+
+Exhibit B. GSK under Luke Miels: the deals and decisions of 2026
+
+Date
+
+Event
+
+Value Area
+
+20 Jan
+
+RAPT Therapeutics, acquisition
+
+$2.2bn food allergy
+
+25 Feb
+
+35Pharma, acquisition (HS235)
+
+$950m pulmonary hypertension
+
+9 Jun
+
+Nuvalent, acquisition ($124 a share)
+
+$10.6bn lung cancer (ROS1, ALK)
+
+28 Jul
+
+Accelerate Growth programme
+
+28 Jul
+
+camlipixant impairment
+
+£1.3bn chronic cough
+
+15 Sep
+
+Chimagen T-cell engager
+
+up to $750m multiple myeloma
+
+21 Oct
+
+Hibsago US approval
+
+£1.9bn a year by 2029 costs of £2.4bn
+
+approval chronic hepatitis B
+
+Sources: GSK announcements and results filed as Forms 6-K on the dates shown (SEC EDGAR). The Chimagen value is upfront plus
+milestones as disclosed.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASTRAZENECA AND GSK IN 2026
+
+3 OF 6
+
+4.0 Washington: Prices for a Zero Tariff
+US: 42% of AZ,
+52% of GSK
+
+Signed, sealed, priced
+
+Both companies are more American than British by sales. The US was 42% of AstraZeneca’s product
+revenue in the nine months and 52% of GSK’s turnover, against 12% from China for AstraZeneca.
+Both have bought out of the 100% Section 232 duty on branded medicines that Andra Markets 2026182 and 2026-299 describe: AstraZeneca signed its most-favoured-nation agreement in October 2025
+and GSK on 19 December 2025, turned into a definitive agreement on 9 April 2026 that exempts GSK
+and ViiV from the tariff until 20 January 2029. The price is lower Medicaid prices, new launches
+priced against other rich countries, cash sales on a direct platform at discounts of up to 66% for GSK’s
+inhalers, and participation in CMS’s GENEROUS Medicaid model from 15 June. Neither company has
+put a number on the cost; GSK’s US sales still grew 10% in the third quarter. Both also promised US
+factories: $50 billion by 2030 from AstraZeneca and $30 billion over five years from GSK.
+Exhibit C. US exposure and the terms of tariff relief
+
+AstraZeneca
+
+GSK
+
+US share of sales, 9M 2026
+
+42% ($19.8bn of $46.8bn)
+
+52% (£13.0bn of £24.9bn)
+
+US sales growth, Q3 (CER)
+
++5%
+
++10%
+
+Agreement with the Administration
+
+October 2025
+
+19 Dec 2025; definitive 9 Apr 2026
+
+Section 232 tariff
+
+0% to 20 Jan 2029
+
+0% to 20 Jan 2029 (incl. ViiV)
+
+US investment pledge
+
+$50bn by 2030
+
+$30bn over five years
+
+Sources: AstraZeneca 6-K of 30 October 2026 (Table: revenue by region); GSK 6-Ks of 23 December 2025 and 28 October 2026;
+Proclamation 11020 and Andra Markets 2026-182; investment pledges from the companies’ 2025 announcements.
+
+5.0 AstraZeneca in New York: What the Listing Changed
+NYSE −6.2%
+LSE −1.3%
+
+Buyers, not value
+
+On 2 February AstraZeneca’s ordinary shares began trading on the New York Stock Exchange,
+replacing American depositary shares that had traded on Nasdaq at two per share; it kept its listings in
+London and Stockholm. The move cost it a place in the Nasdaq-100, where Walmart replaced it from
+20 January (2026-235), and it does not qualify for the S&P 500, which admits only US-domiciled
+companies. Since its first New York session the NYSE line is down 6.2% and the London line down
+1.3%: the difference is sterling, which has fallen from $1.37 to $1.28. What changed is who can buy,
+and AstraZeneca gained a US share currency for deals, which made the Bristol Myers talk plausible. It
+has not changed the multiple: AstraZeneca still trades at a discount to the large US names of similar
+growth (2026-299).
+
+pound $1.37
+→ $1.28
+
+Exhibit 6. AstraZeneca since its first New York session: the NYSE line in dollars and the London line in pence (2
+February 2026 = 100), and the pound in dollars on the same base
+NYSE ($) 94
+
+LONDON (p) 99
+
+GBP/USD 94
+110
+
+the gap is
+the pound
+
+100
+99
+94
+
+90
+
+New York minus London (points)
+
+2
+0
+−2
+−5
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02FEB2026-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 2 February to 23 December 2026 (AZN on the NYSE, AZN.L, GBP/USD). Lower panel: NYSE index
+minus London index, points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASTRAZENECA AND GSK IN 2026
+
+4 OF 6
+
+6.0 Results and Guidance
+AZ Q3: core
+EPS +19%
+
+Both on track
+
+AstraZeneca’s third quarter was its best: total revenue up 7% at constant currencies to $16.2 billion and
+core EPS up 19% to $2.79, which lifted the shares 7.0%, and it reaffirmed its 2026 guide. GSK grew
+turnover 5% to £8.9 billion but core EPS only 1%, as higher interest after Nuvalent and a heavier R&D
+bill bit, and the shares fell 4.8%. It now expects core EPS growth in the lower half of 7–9%, while
+sales and operating profit land in the upper half. The market rewarded AstraZeneca’s beats and
+punished GSK’s results in April and October.
+
+GSK: EPS lower
+half of 7–9%
+
+Exhibit D. Results for the first nine months of 2026 and guidance
+
+AstraZeneca ($)
+
+GSK (£)
+
+Revenue, 9M 2026
+
+$46.9bn, +7% CER
+
+£24.9bn, +5% CER
+
+Core EPS, 9M 2026
+
+$8.00, +14% CER
+
+151.6p, +6% CER
+
+Revenue guide 2026 (CER)
+
++mid-to-high single digit
+
++3–5%, upper half
+
+Core EPS guide 2026 (CER)
+
++low double digit
+
++7–9%, lower half
+
+2025 base
+
+core EPS $9.16; revenue $58.7bn
+
+core EPS 172.0p; turnover £32.7bn
+
+Long-term goal
+
+$80bn revenue by 2030
+
+> £40bn sales by 2031
+
+Net debt, 30 Sep 2026
+
+$25.8bn (+ Rhythm $10.1bn)
+
+£20.7bn (£14.5bn a year earlier)
+
+Sources: AstraZeneca 6-Ks of 10 February and 30 October 2026; GSK 6-Ks of 4 February and 28 October 2026. CER: constant
+exchange rates. Core results are the companies’ non-IFRS measures.
+
+Exhibit 5. Share-price reaction on results days and on the year’s other big news, 2026 (%, London)
+AZ Q3 results (30 Oct)
+GSK FY 2025, Miels’s first (4 Feb)
+GSK Q2 results (28 Jul)
+AZ FY 2025 results (10 Feb)
+AZ Rhythm deal (15 Dec)
+AZ Q1 results (29 Apr)
+GSK Q3 results (28 Oct)
+GSK Q1 results (29 Apr)
+AZ Wainua trial fails (9 Jul)
+AZ–Bristol Myers report (3 Aug)
+
++7.0%
++6.9%
++3.5%
+
+news moved AZ,
+results moved GSK
+
++2.0%
+−1.7%
+−1.5%
+−4.8%
+−5.4%
+−6.2%
+−9.0%
+
+−10.0%
+
+−7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
+Source: Yahoo Finance closes in London, change on the previous close. Dates from the companies’ filings and press reports (Bristol
+Myers: Financial Times, 2 August).
+
+7.0 Valuation
+GSK yield
+3.6%
+
+A growth multiple and a yield
+
+The market prices AstraZeneca as a grower and GSK as an income stock. At $176.67, AstraZeneca
+trades at 16.6 times its nine-month core EPS annualized, or 17.4 times 2025’s $9.16 grown 11%, and is
+worth about $274 billion; it yields 1.8% on dividends declared. GSK, at 1,921.5p, trades at about 10.4
+times 2025’s 172.0p grown 7%, the bottom of its guide, is worth £77 billion ($99 billion) and yields
+3.6% on its 70p dividend. The discount has a reason: dolutegravir, the base of GSK’s HIV franchise
+and £4.2 billion or a sixth of its sales in nine months, loses exclusivity between 2028 and 2030, and
+GSK only promises a stable to improving margin through it. The cheaper share needs proof, the dearer
+one needs no more accidents.
+Exhibit E. Valuation at the close of 23 December 2026
+
+Price
+
+2026
+
+AstraZeneca (London)
+
+13,858p
+
++0.5%
+
+£215bn 16.6x (9M core, annualized)
+
+1.8%
+
+AstraZeneca (NYSE)
+
+$176.67
+
+−3.9%
+
+$274bn 17.4x (2025 core +11%)
+
+1.8%
+
+GSK (London)
+
+1,921.5p
+
++5.3%
+
+£77bn 10.4x (2025 core +7%)
+
+3.6%
+
+$48.95
+
+−0.2%
+
+$99bn 10.4x
+
+3.6%
+
+GSK (ADR, two shares)
+
+Market value P/E (basis)
+
+Yield
+
+Sources: Yahoo Finance closes; AstraZeneca 1,551m shares (6-K of 1 December 2026); GSK 4,009m weighted average shares (Q3 2026
+release); dividends declared for 2026 (AstraZeneca $1.06 interim plus $2.17 second interim for 2025; GSK 70p expected). EPS growth at
+the guidance floor or midpoint. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASTRAZENECA AND GSK IN 2026
+
+5 OF 6
+
+AZ $274bn
+GSK $99bn
+
+7.5 What to Watch
+
+February sets 2027
+
+Exhibit F. The calendar for AstraZeneca and GSK
+
+Date
+
+Event
+
+Why it matters
+
+Early Feb 2027
+
+GSK FY 2026 results and 2027 guide
+
+first guide to show the HIV bridge
+
+Mid-Feb 2027
+
+AstraZeneca FY 2026 and 2027 guide
+
+growth after Farxiga’s US loss
+
+H1 2027
+
+Rhythm deal closes
+
+AZ’s debt and rare-disease growth
+
+2027
+
+AZ readouts worth > $20bn peak sales
+
+the case for the 2030 goal
+
+2028–2030
+
+dolutegravir loses exclusivity
+
+a sixth of GSK’s sales
+
+20 Jan 2029
+
+tariff exemptions end
+
+zero rate lapses unless renewed
+
+Sources: company releases and 6-Ks; Proclamation 11020. Results months follow each company’s usual schedule and are not confirmed.
+
+8.0 Our Reading
+prefer AZ
+
+what would
+change it
+
+Pay for breadth, wait for the bridge
+
+Nothing in 2026 broke either thesis. AstraZeneca is a broad growth company that had an unlucky year
+in the share price: its failures were in add-on indications, its approvals were new medicines, and its
+core EPS grew in the teens. At 17 times it is cheaper than the US growers and dearer than the European
+average, and we would buy it at this level; the Bristol Myers episode is the risk to watch, because a
+large share-funded deal would dilute exactly the growth investors pay for. GSK is doing the right
+things under Luke Miels, buying approved or near-approved assets and cutting costs, but its growth
+depends on specialty medicines outrunning a vaccine slowdown and, from 2028, the loss of
+dolutegravir. At 10 times with a 3.6% yield we would hold it.
+Two things would change this. For GSK, a 2027 guide in February that keeps core EPS growth near
+the top of 7–9% while R&D rises would show that the HIV bridge is funded, and would justify a
+higher multiple. For AstraZeneca, more failures among the 2027 readouts, or a return of merger talk,
+would undercut the premium. The pound matters too: both earn most of their profit abroad, so
+sterling’s 5% fall against the dollar this year has propped up the London prices. Washington is no
+longer the swing factor for either until 2029.
+
+reading: both delivered, neither was paid. buy astrazeneca for breadth
+of growth; hold gsk for the yield until the 2027 guide shows how it
+crosses dolutegravir
+Methodology and Source Notes
+Method. This report is based on AstraZeneca’s and GSK’s results and announcements filed as Forms 6-K on SEC EDGAR:
+AstraZeneca’s full-year 2025 (10 February), first-quarter, half-year and nine-month 2026 results (29 April, 27 July, 30 October), its
+NYSE listing notices (20 January, 2 February) and its pipeline and Rhythm announcements; GSK’s full-year 2025 (4 February) and
+quarterly 2026 results (29 April, 28 July, 28 October), its US agreement (19 December 2025), its CEO appointment (29 September
+2025) and its deal announcements. Prices are Yahoo Finance closes. Multiples apply the guidance floor or midpoint to 2025 core EPS,
+or annualize nine-month core EPS, and are Andra Markets arithmetic, not consensus. Secondary: the Bristol Myers talks and their end
+(Financial Times, Reuters, Semafor, as reported), AstraZeneca’s October 2025 pricing agreement and both companies’ US investment
+pledges (2025 company statements as reported), dolutegravir’s share of GSK sales (approximate, from the HIV sales table) and the
+S&P 500 domicile rule. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. AstraZeneca, GSK (SEC EDGAR); The White House; Federal Register; Financial Times; Reuters; Semafor; Yahoo
+Finance; Andra Markets 2026-182, 2026-235, 2026-254, 2026-260 and 2026-299.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ASTRAZENECA AND GSK IN 2026
+
+6 OF 6
+
+GSK: hold
+for yield

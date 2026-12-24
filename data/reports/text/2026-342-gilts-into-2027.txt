@@ -1,0 +1,894 @@
+Andra Markets · Global Markets Research
+Rates · United Kingdom
+
+Thematic Research
+Report No. 2026-342 · Thursday, 24 December 2026
+
+Analysis · Gilt yields, Bank Rate, inflation, the Budget, the DMO, QT and the pension funds
+
+Gilts into 2027: Fewer Long
+Gilts, Fewer Long Buyers
+The ten-year gilt ends 2026 near 5.06% and the thirty-year near 5.59%, half a point and
+30 basis points above a year ago, after peaks of 5.48% and 6.05% in October. The Bank of
+England has hiked once and paused, inflation is 3.6%, and the Treasury is answering the
+long end by selling less of it. This report reads the yields, Bank Rate, inflation, the Budget
+arithmetic, the Debt Management Office’s remit, the new plan for quantitative tightening
+and the pension funds that used to buy long gilts.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ten-year gilt closed Wednesday at 5.06% and the thirty-year at 5.59% on
+
+long gilts:
+31% → 6.2%
+of issuance
+
+benchmark closes, unchanged since the Bank of England held Bank Rate at 4% by five votes to four on
+17 December (Andra Markets 2026-275). They are 49 and 28 basis points above the end of 2025 and
+well below the highs of 8 October, when the thirty-year spot yield reached 6.05%, the highest on the
+Bank’s curve since at least 2005. The forces behind the long end have shifted. The Budget of 28
+October left £15 billion of headroom and a 56% chance of meeting the fiscal rule; the DMO answered
+by cutting planned long conventional sales to £15.5 billion, 6.2% of the 2026-27 programme against
+31% in 2021-22; and in September the Bank took its longest gilts out of quantitative tightening.
+Demand has shifted too: insurers and pension funds hold 21.1% of gilts, from 32.7% in 2020. Supply
+has adjusted to the buyers; the price of the long end now rests on inflation and the Bank.
+10-year gilt, 23 Dec
+
+30-year gilt, 23 Dec
+
+Bank Rate
+
+Long gilts in 2026-27
+
+5.06%
+
+5.59%
+
+4.00%
+
+remit
+
+4.57% end-2025; 5.48%
+high, 8 Oct
+
+5.31% end-2025; 6.05%
+high, 8 Oct
+
+held 5-4 on 17 Dec; next
+vote 4 Feb
+
+10y 5.06%
+30y 5.59%
+
+headroom
+£15bn, 56%
+
+6.2%
+£15.5bn of £250.6bn; 9.1%
+in March
+
+Exhibit 1. Gilt yields at ten and thirty years and Bank Rate since January 2021 (%), with the thirty-year minus the
+ten-year below (bp)
+30-YEAR (R1) 5.65
+
+10-YEAR (R1) 5.04
+
+8 Oct:
+30y 6.05%
+
+BANK RATE (R1) 4.00
+
+5.25% in 2023-24; 4% now
+
+6.00
+
+5.65
+5.04
+
+4.00
+4.00
+
+2.00
+
+0.00
+100
+
+30-year minus 10-year (bp)
+
+Sep 2022:
+LDI, −44bp
+
+0
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+BANK OF ENGLAND, DAILY, 04JAN2021-17DEC2026
+
+Andra Markets
+
+Sources: Bank of England nominal zero-coupon spot curve (GLC daily data), 4 January 2021 to 17 December 2026, the latest published,
+plotted every second business day; Bank Rate (IUDBEDR). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GILTS INTO 2027
+
+1 OF 6
+
+1.0 Where Gilts End the Year
+27 Feb lows:
+4.35% / 5.18%
+
+Higher, but off the October highs
+
+Gilts had two years in one. Into February they rallied with the rest of the world: on the Bank of
+England’s spot curve the ten-year fell to 4.35% and the thirty-year to 5.18% on 27 February, as Bank
+Rate sat at 3.75% and markets expected more cuts. Then the war in the Middle East lifted energy
+prices, inflation turned up, the Federal Reserve hiked and the Budget approached. By 8 October the
+ten-year was at 5.48% and the thirty-year at 6.05%, the highest on the Bank’s curve since at least 2005.
+The Bank hiked to 4% on 5 November and held on 17 December, and the long end has eased since. On
+Wednesday’s benchmark closes the ten-year was 5.06% and the thirty-year 5.59%, almost exactly
+where they closed on the day of the hold. The year’s rise is half a point at ten years and 28 basis points
+at thirty; the October spike has been given back, the March rally has not.
+
+8 Oct highs:
+5.48% / 6.05%
+
+Exhibit A. Gilt yields through 2026 (%)
+
+Date
+
+2-year
+
+10-year
+
+30-year
+
+30y minus 10y
+
+Bank Rate
+
+31 Dec 2025
+
+3.63
+
+4.57
+
+5.31
+
+74bp
+
+3.75
+
+27 Feb 2026, the low
+
+3.42
+
+4.35
+
+5.18
+
+83bp
+
+3.75
+
+8 Oct, the high
+
+4.70
+
+5.48
+
+6.05
+
+57bp
+
+3.75
+
+17 Dec, the hold
+
+4.48
+
+5.04
+
+5.65
+
+61bp
+
+4.00
+
+5.06
+
+5.59
+
+53bp
+
+4.00
+
++47bp
+
++33bp
+
+−13bp
+
++25bp
+
+23 Dec, benchmark close
+Change in 2026 to 17 Dec
+
++85bp
+
+Sources: Bank of England nominal zero-coupon spot curve (GLC), to 17 December; 23 December from Investing.com benchmark closes,
+a secondary source (5.06% and 5.59% on 17 December against the Bank’s 5.04% and 5.65%). Andra Markets arithmetic.
+
+gilt − UST 10y
+29bp → 2bp
+
+Two comparisons put the level in context. Against Treasuries the premium has almost gone: the tenyear gilt yielded 29 basis points more than the ten-year Treasury at the end of 2025 (Andra Markets
+2026-233) and about 2 more on Tuesday, 5.04% against 5.02%, because the Fed has out-hiked the
+Bank. Against Germany it has widened, from 153 basis points to about 180, as the Bank moved earlier
+than the ECB on the energy shock (Andra Markets 2026-267). The curve has flattened this year: the
+thirty-year yields about 60 basis points more than the ten-year, against more than 100 in September
+2025, when long gilts were the market’s chief worry. A flatter curve says the market now fears Bank
+Rate more than the Treasury, the reverse of a year ago.
+
+gilt − Bund
+153 → 180bp
+
+Exhibit 2. Ten-year gilt minus ten-year Treasury yield since January 2021 (basis points; above zero, gilts pay more)
+Gilt minus Treasury, 10-year
+
+1bp on
+17 Dec
+
++53bp, Sep 2025
+
+50
+
+1
+
+0
+−50
+−100
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: Bank of England ten-year nominal par yield (IUDMNPY), to 17 December 2026; FRED (DGS10). Andra Markets arithmetic,
+every second business day. Par yields sit a few basis points below the spot yields in Exhibit 1.
+
+Exhibit B. The long end in three markets: ten- and thirty-year yields (%)
+
+Market
+
+10y, end-2025
+
+10y, 22 Dec
+
+Change
+
+30y, end-2025
+
+30y, 22 Dec
+
+Change
+
+UK gilts
+
+4.57
+
+5.04
+
++47bp
+
+5.31
+
+5.57
+
++26bp
+
+US Treasuries
+
+4.18
+
+5.02
+
++84bp
+
+4.84
+
+5.41
+
++57bp
+
+Japanese government bonds
+
+2.07
+
+2.75
+
++69bp
+
+3.35
+
+4.00
+
++64bp
+
+Sources: Bank of England spot curve (end-2025) and Investing.com benchmark closes (22 December), a secondary source; FRED
+(DGS10, DGS30); Ministry of Finance, Japan, constant-maturity yields (30 December 2025 and 22 December 2026). Andra Markets
+arithmetic.
+
+UK 30y +26bp
+US +57, JP +64
+
+Set against the other big long ends, the gilt has had a quiet year. Thirty-year Treasuries rose 57 basis
+points and thirty-year JGBs 64 between the end of 2025 and Tuesday, the gilt only about 26, even
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GILTS INTO 2027
+
+2 OF 6
+
+though the UK had a Budget, an inflation rebound and a rate hike. The long gilt is no longer the outlier
+it was in 2022 and 2025; it now trades with the world’s long ends rather than ahead of them. Section
+3.5 argues that part of the reason is supply.
+
+2.0 Bank Rate and the Vote
+4 Feb:
+~60% priced
+
+Five to four for waiting
+
+Nothing has been said or published by the Bank since the hold, so the policy picture is the one we drew
+on Monday (Andra Markets 2026-275). The committee kept Bank Rate at 4% by five votes to four,
+with Andrew Bailey among the five, because Brent and gas had fallen 23% and 18% below the prices
+behind the November forecast and the inflation peak now looks like about 4% rather than 5%. The
+guidance keeps February open: a further increase ‘as soon as February is possible’. SONIA swaps
+priced a hike on 4 February at about 60% after the vote, a full one by March, and Bank Rate near
+4.65% at the end of 2027. The two-year spot yield of 4.48% on 17 December sits in between. We keep
+our call of 4.25% in February and a 4.5% peak by mid-2027, below swaps; the long end is no longer
+pricing a cutting cycle at all, which is the change from a year ago, when Bank Rate was being cut to
+3.75%.
+
+2.5 Inflation
+CPI 3.6%
+core 2.8%
+services 3.7%
+
+3.6%, and the energy cap to come
+
+Inflation is the reason gilts yield 5%. Consumer prices rose 3.6% on the year in November, the same as
+October and up from 2.6% in June, with core at 2.8% and services at 3.7%, both steady. The path from
+here runs through energy: Ofgem’s cap rises 25.7% on 1 January, and the Bank’s December minutes
+have inflation at about 3¾% in the first quarter and a peak near 4% in mid-2027. The OBR assumed
+CPI of 3.5% for 2027 as a whole. None of that is new, and the market has priced it. What would move
+the long end is the second round: services above 3.5% into the spring would keep the Bank hiking
+while pay settlements of 3.2% to 3.6% would let it stop. Index-linked gilts make the same inflation a
+fiscal cost, which is where section 3.0 begins.
+Exhibit 3. UK consumer price inflation: headline, core and services, January 2021 to November 2026 (% change on a
+year earlier)
+CPI
+
+end-2027
+~4.65%
+
+Core
+
+Services
+
+10%
+
+cap +25.7%,
+1 Jan
+11.1% in
+Oct 2022
+
+turned up again in 2026
+
+8%
+6%
+4%
+2%
+0%
+
+4%
+3%
+
+2% target
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Office for National Statistics, series D7G7 (CPI), DKO8 (core: excluding energy, food, alcohol and tobacco) and D7NN
+(services), released 16 December 2026.
+
+3.0 The Budget and the Headroom
+£50bn for a
+70% chance
+
+£15 billion, 56% odds
+
+John Healey’s first Budget, on 28 October, met the fiscal mandate by £15 billion in 2029-30, £7 billion
+less than when the rules were last assessed, and the OBR put the chance of meeting it at 56%; a 70%
+chance would need about £50 billion. Borrowing is higher than the March plan in every year, by about
+£18 billion this year, mostly because of debt interest: the OBR assumed a ten-year gilt averaging 5.0%
+in 2026 and 2027, against 4.6% in March, and index-linked gilts cost more as RPI rises. Debt interest
+was £109 billion in 2025-26, 3.5% of GDP, and is forecast at £160 billion by 2031-32. A one-point
+move in gilt yields changes borrowing by £16 billion, so the headroom is worth about one point. The
+only fresh evidence since the Budget is kinder: borrowing in the first eight months of 2026-27 was
+£117.1 billion, £8.5 billion below the OBR’s profile, on figures published on Tuesday, and net debt was
+95.8% of GDP. The test comes with the Spring Statement, when the OBR rescores the forecast on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GILTS INTO 2027
+
+3 OF 6
+
+1pt on yields
+= £16bn
+
+whatever gilt yields and energy prices then are; at today’s ten-year yield, close to its 5.0% assumption,
+the headroom is intact.
+Exhibit C. The fiscal numbers that matter for gilts, October 2026 Budget
+
+Measure
+
+2025-26
+
+2026-27
+
+2027-28
+
+2029-30
+
+134.3
+
+133.2
+
+112.0
+
+73.8
+
+Borrowing, pre-measures (% of GDP)
+
+4.4
+
+4.0
+
+3.2
+
+2.2
+
+Debt interest net of APF (% of GDP)
+
+3.5
+
+3.9
+
+4.1
+
+4.2
+
+Current budget balance (£bn)
+
+−47
+
+−41
+
+DMO net financing requirement (£bn)
+
+304.6
+
+258.6
+
+Public sector net borrowing (£bn)
+
+Borrowing to November vs OBR profile
+
++15
+
+−£8.5bn
+
+Sources: Office for Budget Responsibility, Economic and fiscal outlook, October 2026 (Tables 6.6 and A, paragraphs 1.23 and 1.24);
+DMO remit revisions of 23 April and 28 October 2026; OBR commentary on the public sector finances, 22 December 2026. 2025-26 is
+outturn.
+
+3.5 The DMO Steps Back from the Long End
+£23.0bn →
+£15.5bn
+
+From 31% to 6.2%
+
+The Treasury’s answer to the long end has been to sell less of it. Long conventional gilts, those over
+fifteen years, were 31.0% of cash sales in 2021-22 and 21.0% in 2024-25. The 2025-26 programme cut
+that to 10.8%, and the 2026-27 remit published in March planned 9.1%, citing ‘declining demand for
+long-dated conventional gilts over the medium term, in particular from the domestic pension fund
+sector’. The Budget revision of 28 October went further: three long auctions were cancelled and
+planned long sales fell by £7.7 billion to £15.5 billion, 6.2% of a £250.6 billion programme, while
+short sales rose to £107.6 billion and medium sales to £89.3 billion. The government is swapping the
+long end’s premium for more refinancing: shorter debt is cheaper today and costlier if Bank Rate stays
+high, and its average life will keep falling.
+
+three long
+auctions cut
+
+Exhibit 4. Long conventional gilts as a share of gross gilt sales, by financial year (%)
+
+30.0%
+
+27.0%
+
+29.2%
+
+29.5%
+
+29.4%
+
+31.0%
+
+30.3%
+26.5%
+
+27.6%
+24.2%
+
+22.4%
+
+21.0%
+
+planned
+2026-27
+
+20.0%
+10.8%
+
+10.0%
+0.0%
+
+6.2%
+
+2014-15 2015-16 2016-17 2017-18 2018-19 2019-20 2020-21 2021-22 2022-23 2023-24 2024-25 2025-26 2026-27*
+
+Sources: DMO, cash sales of gilts by type and maturity (to 2024-25); DMO remit revision of 23 April 2026 (2025-26 outturn, £32.7bn of
+£303.9bn); DMO remit revision of 28 October 2026 (*2026-27 plan, £15.5bn of £250.6bn including the unallocated portion). Long is over
+fifteen years.
+
+Exhibit D. The 2026-27 gilt remit as it was revised (£ billion; share of gilt sales)
+
+Gilt sales
+
+March (DMR)
+
+April revision
+
+October (Budget)
+
+Short conventional (0–7 years)
+
+97.3 (38.6%)
+
+95.0 (38.6%)
+
+107.6 (42.9%)
+
+Medium conventional (7–15 years)
+
+77.8 (30.9%)
+
+76.0 (30.9%)
+
+89.3 (35.6%)
+
+Long conventional (over 15 years)
+
+23.0 (9.1%)
+
+22.4 (9.1%)
+
+15.5 (6.2%)
+
+Index-linked
+
+23.5 (9.3%)
+
+23.0 (9.3%)
+
+23.4 (9.3%)
+
+Unallocated
+
+30.5 (12.1%)
+
+29.8 (12.1%)
+
+14.9 (5.9%)
+
+252.1
+
+246.2
+
+250.6
+
+Total gilt sales
+
+Sources: HM Treasury, Debt Management Report 2026-27 (Table 3.B); DMO remit revisions of 23 April and 28 October 2026 (Annex A).
+The October total includes £12.6bn already sold by gilt tender; T-bills add a net £8.0bn.
+
+2056 sold at
+5.817%
+
+What long paper the DMO does sell, it sells by syndication, where it can size to demand. The 2056 gilt
+was syndicated on 8 September at 5.817%, only £4.25 billion, against £15 billion of the ten-year 2036
+in April. The January to March calendar keeps that pattern: auctions of the 2041 on 7 January and the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GILTS INTO 2027
+
+4 OF 6
+
+2056 on 26 January, a new ten-year gilt by syndication in the week of 18 January and a new long gilt
+‘in the 15-year area’ in late February or March, at the short end of what counts as long. The thirty- and
+fifty-year sector is being left to the secondary market, and the 2027-28 remit, due with the Spring
+Statement, is the next test of how far the DMO goes.
+
+4.0 Quantitative Tightening, Rewritten
+£488bn left
+of £895bn
+
+new 10y,
+wk of 18 Jan
+
+Long gilts out of the sales
+
+The Bank changed quantitative tightening in September more than the market noticed at the time. On
+17 September the committee replaced its annual vote with a multi-year plan: the £488 billion still in
+the Asset Purchase Facility, from a peak of £895 billion, is to be unwound at an average £46 billion a
+year to 2034 through sales of £20 billion a year alongside maturities, against £87.5 billion a year and
+£32 billion of sales over the previous four years. The Bank will hold its £222 billion of gilts maturing
+before 2035 to maturity, and it will keep £120 billion of the longest, from part of the 2049 to the 2071,
+to back banknotes. Only the £146.5 billion maturing between 2035 and 2049 is for sale, and the Bank
+is considering selling it to the DMO rather than to the market. Its auctions are paused until it
+announces the method, by April 2027. For now QT adds no long gilts to the market at all.
+
+auctions
+paused
+
+Exhibit E. What happens to the gilts left in the Asset Purchase Facility
+
+Bucket
+
+Gilts
+
+£bn Treatment
+
+Held to maturity
+
+2026 to 2034
+
+221.7 no sales; runs off as gilts mature
+
+Sold at £20bn a year
+
+2035 to 2049
+
+146.5 possibly to the DMO; method by April 2027
+
+Held to back banknotes
+
+2049 to 2071
+
+120.0 kept by the Bank to maturity
+
+Total
+
+488.2 purchase proceeds terms
+
+Sources: Bank of England, ‘Asset Purchase Facility: Gilt Sales’ market notice and Governor’s letter to the Chancellor, 17 September 2026
+(Table 1).
+
+4.5 The Pension Funds
+ICPF 32.7%
+→ 21.1%
+
+In surplus, and buying less
+
+The long gilt was built for defined-benefit pensions, and they need fewer of them. Most schemes are
+closed and in surplus: the Pension Protection Fund’s 7800 index showed a surplus of £204.3 billion
+and a funding ratio of 124.0% at the end of November. A scheme that is fully hedged buys only to
+replace what it pays out, and many are transferring to insurers, which back annuities with credit as well
+as gilts. Insurance companies and pension funds held 21.1% of gilts by market value in the second
+quarter, from 32.7% in early 2020 and 25.8% at the end of 2015. Overseas investors, at 33.4%, and
+other financial institutions, a group that includes hedge funds, at 17.9% from 7.1% in 2021, filled the
+gap left by the Bank. The marginal buyer of gilts is now price-sensitive, which is why the long end
+swings more than it did.
+Exhibit 5. Who holds gilts: share of the market value held by sector, quarterly, 2010 to mid-2026 (%)
+Overseas
+
+Insurers and pension funds
+
+Bank of England
+
+Other financial institutions
+33%
+
+30%
+21%
+18%
+16%
+
+20%
+
+10%
+2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Sources: Office for National Statistics sector accounts as compiled by the DMO (gilt holdings data, updated 4 December 2026), to the
+second quarter of 2026. Andra Markets arithmetic.
+
+5.0 Our Reading for 2027
+10y 4.7–5.4%
+30y 5.3–6.0%
+
+A range, with the risk above
+
+Supply is no longer the long end’s problem: the DMO is selling little of it and the Bank none. What
+remains is the price of money. If the Bank hikes once more and inflation peaks near 4% as the Bank
+expects, the ten-year should hold between 4.7% and 5.4% in the first half of 2027 and the thirty-year
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GILTS INTO 2027
+
+5 OF 6
+
+PPF surplus
+£204bn, 124%
+
+overseas
+33.4%
+
+between 5.3% and 6.0%, with the curve near today’s 50 to 70 basis points. The rally case needs energy
+to keep falling and pay settlements below 3.2%; the sell-off case needs an oil rebound, a Spring
+Statement that eats the £15 billion, or another lurch in Treasuries, which gilts now track closely. We
+prefer ten-year gilts to thirty-year ones: the ten-year carries the Bank, which we expect to stop at 4.5%,
+while the thirty-year still has to find buyers who no longer have to own it.
+
+watch: oil,
+pay, Treasuries
+
+Three things would move us. A rebound in Brent toward the $110 behind the Bank’s November
+forecast would make February certain and put the thirty-year back above 6%. January’s pay data, and
+the Agents’ final survey, matter more than any gilt auction: settlements below 3.2% would let the five
+who held in December stay put. And the Treasury market, which has driven the gilt more than any
+British news this year: the ten-year gap between them was 1 basis point at the Bank’s last reading, so a
+sell-off in New York is now a sell-off in London.
+Exhibit F. Three paths for gilts into mid-2027
+
+Path
+
+10-year
+
+30-year Trigger
+
+Our odds
+
+Range-bound
+
+4.7–5.4%
+
+5.3–6.0% 4.25% in Feb, peak 4.5%, CPI near 4%
+
+55%
+
+Rally
+
+4.3–4.7%
+
+4.9–5.3% energy lower, pay below 3.2%, one hike only
+
+25%
+
+Sell-off
+
+5.4–5.8%
+
+above 6.05% oil rebound, headroom gone, Treasuries higher
+
+20%
+
+Source: Andra Markets judgement, set against the Bank of England curve (Exhibits 1 and 2), the OBR’s October forecast and Andra
+Markets 2026-275.
+
+Exhibit G. The calendar for gilts in the first quarter of 2027
+
+Date
+
+Event
+
+What to watch
+
+7 and 26 Jan
+
+Auctions of the 2041 and 2056 gilts
+
+demand for the only long auctions
+
+Week of 18 Jan
+
+New 10-year gilt by syndication
+
+size and order book
+
+4 Feb
+
+Bank of England decision and Report
+
+4.25%? the new inflation peak
+
+Late Feb or Mar
+
+New long gilt in the 15-year area
+
+how long ‘long’ now is
+
+By April
+
+Bank sets out how it will sell APF gilts
+
+sales to the DMO or to the market
+
+Sources: DMO press notice of 30 November 2026 and consultation agenda of 9 November 2026; Bank of England (minutes of 17
+December; market notice of 17 September 2026).
+
+reading: the treasury has stopped selling the long end and the bank has
+stopped dumping it. what is left is inflation and bank rate: 10y 4.75.4%, and we prefer it to the 30-year
+Methodology and Source Notes
+Method. Gilt yields are the Bank of England’s nominal zero-coupon spot curve, which ends on 17 December; levels for 23 December
+are Investing.com benchmark closes, a secondary source, which differ by a few basis points from the Bank’s curve. Bank Rate and the
+December decision are from the Bank’s statements and minutes; SONIA pricing is from Andra Markets 2026-275, read from the
+Bank’s OIS curve. Inflation is from the ONS. Fiscal figures are from the OBR’s October 2026 Economic and fiscal outlook and its
+commentary of 22 December; issuance from HM Treasury’s Debt Management Report, the DMO’s remit revisions, cash-sales data
+and press notices; the APF plan from the Bank’s market notice and the Governor’s letter of 17 September; holdings by sector from the
+ONS series published by the DMO; the pension surplus from the Pension Protection Fund’s 7800 index (December update). The tenyear Treasury yield is from FRED (DGS10) and the Bund level from Andra Markets 2026-306. The share of long gilts in 2026-27 is a
+plan, not an outturn. Ranges and odds are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Bank of England; Office for National Statistics; Office for Budget Responsibility; HM Treasury; UK Debt
+Management Office; Pension Protection Fund; FRED; Investing.com; Andra Markets 2026-233, 2026-267, 2026-275 and 2026-306.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GILTS INTO 2027
+
+6 OF 6
+
+prefer 10y
+over 30y

@@ -1,0 +1,943 @@
+Andra Markets · Global Markets Research
+US Equities · Nuclear Power
+
+Thematic Research
+Report No. 2026-367 · Thursday, 24 December 2026
+
+Equities · Nuclear power stocks, closes of Wednesday 23 December
+
+Nuclear Stocks in 2026:
+Contracts for the Old Reactors,
+Doubts About the New Ones
+The owners of America’s reactors signed more 20-year contracts with data-centre buyers
+this year than ever, and PJM’s auction on Monday came up 16,313 megawatts short. Their
+shares are still down, but less than the small-reactor developers, which lost 70-80%. This
+report covers the contracts, the small modular reactors, the policy and what each of seven
+stocks now costs.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Two nuclear trades split in 2026. The operators of existing reactors kept signing:
+rally from
+11 Dec:
++18% to +25%
+
+Constellation added 690 megawatts for Amazon at Calvert Cliffs and 890 megawatts of uprates for
+Google, and on Monday 21 December Vistra sold Amazon the output of Beaver Valley,
+1,872 megawatts for 20 years, and agreed to study a 960-megawatt X-energy plant on the site. A day
+later PJM’s capacity auction cleared at its cap of $337.83 a megawatt-day and fell 16,313 megawatts
+short, more than twice the gap of the past two auctions. The shares rallied 18% to 25% from 11
+December, yet Constellation is still down 20.3% this year and Vistra 8.3%; only Talen, up 16.7%, is
+near a record. The developers of small reactors had no such buyers to point to: Oklo is down 71.5%
+and NuScale 79.8%, and NuScale is now worth less than its cash. Our reading: buy the contracted
+fleet, Constellation first and Vistra now that it has a PJM contract; hold Oklo as a funded option; avoid
+NuScale until a customer signs.
+Constellation (CEG),
+2026
+
+PJM capacity, 2029/30
+
+$337.83
+
+−20.3%
+$281.66; +24.7% since its
+11 Dec low
+
+per MW-day, the cap;
+16,313 MW short (PJM, 22
+Dec)
+
+Vistra-Amazon, Beaver
+Valley
+
+1,872 MW
+20 years from 2027; plus a
+960 MW SMR study
+
+PJM: 16,313 MW
+short, at the cap
+
+SMR: $1.2bn
+value, $1.9bn
+cash
+
+NuScale: value less cash
+
+−$0.6bn
+market value $1.23bn;
+cash and investments
+$1.86bn
+
+Exhibit 1. Three reactor owners and two reactor developers in 2026 (31 December 2025 = 100; lower panel: Oklo
+and NuScale, average, % below its 2026 high)
+TALEN (R1) 117
+
+VISTRA (R1) 92
+
+CONSTELLATION (R1) 80
+
+OKLO (R1) 29
+
+Talen: near
+its record
+
+NUSCALE (R1) 20
+
+rally from 11 Dec
+
+150
+117
+
+100
+92
+80
+50
+29
+20
+
+0
+0
+
+Developers, % below 2026 high
+
+developers:
+−83% from
+the high
+
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of Constellation (CEG), Vistra (VST), Talen (TLN), Oklo (OKLO) and NuScale (SMR), 31 December
+2025 to 23 December 2026, price only. Lower panel: equal-weighted average of OKLO and SMR rebased; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NUCLEAR POWER STOCKS
+
+1 OF 6
+
+1.0 The Year in Prices
+Oklo peak
+$105.31, 9 Jan
+
+Owners held up, developers broke
+
+Nuclear stocks entered 2026 after a year in which almost anything with a reactor in its story doubled,
+and they left it divided by one question: who has a buyer? The developers peaked first. Oklo closed at
+$105.31 on 9 January and NuScale at $20.64 on 22 January; both then fell through the metals crash of
+late January, the summer and the de-grossing of November (Andra Markets 2026-252), and are down
+71.5% and 79.8% on the year. The owners fell less. Constellation hit its 2026 low of $225.93 on 11
+December, 36% down on the year, after the 3 November vote against data centres and a ten-year
+Treasury yield above 5% (Andra Markets 2026-189). Talen, the only one whose output was already
+sold to a hyperscaler, is up 16.7%. Since 11 December the trade has turned: Constellation is up 24.7%,
+Talen 21.3% and Vistra 17.9%, as the chip rally of 17 December lifted every AI-linked stock and the
+week brought Vistra’s contract and PJM’s auction. None of it reached NuScale, up only 4.4%.
+
+since 2026-252:
+CEG +19.5%,
+OKLO +11.2%
+
+Exhibit 2. Nuclear, power and uranium stocks in 2026: change from 31 December 2025 to 23 December 2026 (%)
++24.7%
+
+GE Vernova
+
++16.7%
+
+Talen
++1.5%
+−8.3%
+
+Vistra
+−18.2%
+
+BWX Technologies
+
+−20.3%
+
+Constellation
+
+−26.0%
+
+Cameco
+NRG Energy
+
+−31.7%
+
+Uranium and nuclear ETF (NLR)
+
+−32.0%
+
+Centrus Energy
+
+−67.3%
+
+NANO Nuclear
+
+−67.8%
+
+Oklo
+NuScale
+
+owners −8%
+to −20%;
+developers
+−68% to −80%
+
++7.8%
+
+S&P 500
+Utilities (XLU)
+
+−71.5%
+−79.8%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes; NLR is the VanEck Uranium and Nuclear ETF, XLU the Utilities Select Sector SPDR. Price returns,
+dividends excluded. Andra Markets arithmetic.
+
+Exhibit 3. The December rebound: change from the close of 11 December to 23 December 2026 (%)
+
+25.0%
+
+owners beat
+the market
+by 4-5x
+
++24.7%
++21.3%
++19.0%
+
+20.0%
+
++17.9%
+
+15.0%
+
++13.0%
+
++12.3%
+
+10.0%
+
++6.6%
+
+5.0%
+0.0%
+
+Constellation
+
+Talen
+
+GE Vernova
+
+Vistra
+
+Oklo
+
+BWXT
+
+Cameco
+
++4.4%
+
++4.4%
+
+NuScale
+
+S&P 500
+
+Source: Yahoo Finance daily closes; price returns. Andra Markets arithmetic.
+
+2.0 Data-Centre Contracts
+CEG: ~4,560 MW
+contracted
+in Q3 alone
+
+Twenty years, at a premium
+
+The contracts are the reason to own the owners. A 20-year power purchase agreement with a
+hyperscaler turns a merchant reactor, paid whatever the market pays, into something closer to an
+annuity, and the buyers have kept signing despite the political backlash. Constellation agreed a 20-year,
+690-megawatt contract with Amazon in September that pays for more than $3 billion of work at
+Calvert Cliffs, including a 190-megawatt expansion, and in October a 20-year contract with Google
+that funds $4.3 billion of uprates adding about 890 megawatts at 11 reactors; it says it contracted about
+4,560 megawatts with three customers in the third quarter. On Monday Vistra signed Amazon for
+nearly all of Beaver Valley in Pennsylvania from January 2027, fully by 2029, and the two companies
+and X-energy will study a 12-unit, 960-megawatt Xe-100 plant on the site, which Amazon would fund
+through development and buy from. For Vistra this is the first big nuclear contract outside Texas
+politics: the plant sits in PJM, not ERCOT, where a moratorium is still on the table. Vistra rose 6.5%
+that day.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NUCLEAR POWER STOCKS
+
+2 OF 6
+
+Beaver Valley:
+PJM, not
+Texas
+
+Exhibit A. The large data-centre nuclear contracts with the listed operators and developers
+
+Announced
+
+Buyer and seller
+
+Plant or project
+
+Size Terms
+
+Jun 2025
+
+Amazon, Talen
+
+Susquehanna (PA)
+
+1,920 MW ramping supply to Amazon
+
+Jan 2026
+
+Meta, Vistra
+
+three Vistra nuclear plants
+
+part of 6.6 20 years
+GW
+
+Jan 2026
+
+Meta, Oklo
+
+Pike County (OH) campus
+
+1,200 MW prepayment framework
+
+Sep 2026
+
+Amazon, Constellation
+
+Calvert Cliffs (MD)
+
+690 MW 20 years; +190 MW by
+2030-32
+
+Oct 2026
+
+Google, Constellation
+
+uprates at 11 reactors
+
+~890 MW 20 years; $4.3bn of work
+
+Q3 2026
+
+undisclosed,
+Constellation
+
+existing fleet (Peak+)
+
+270 MW 20 years from 2028
+
+21 Dec
+2026
+
+Amazon, Vistra
+
+Beaver Valley (PA)
+
+1,872 MW 20 years from Jan 2027
+
+21 Dec
+2026
+
+Amazon, Vistra, Xenergy
+
+Xe-100 SMRs at Beaver
+Valley
+
+960 MW feasibility; Amazon funds
+
+Sources: Constellation third-quarter 2026 release (8-K, 9 November); Vistra 8-K and release of 21 December; Oklo Form 10-Q for the
+third quarter; Andra Markets 2026-189 (Meta, Talen and the 6.6 GW total of Meta’s nuclear deals with Vistra, Oklo and TerraPower).
+
+3.0 The Auction: Short and Capped
+reserve margin
+7.1% vs 20.4%
+target
+
+16,313 MW missing
+
+PJM’s auction for the year from June 2029 confirmed the shortage that the contracts are paying to
+solve. It procured 131,466 megawatts, 16,313 megawatts short of the reliability requirement, against
+shortfalls of about 6,800 and 6,500 megawatts in the previous two auctions, and cleared at the federally
+agreed cap of $337.83 a megawatt-day for the fourth time in a row. Offered supply fell by 6,061
+megawatts and the peak-load forecast rose by about 6,000, which PJM puts down mainly to data
+centres. Its chief operating officer said the market keeps losing existing plants to bilateral contracts
+with large new customers, on more lucrative terms, which is the Vistra and Constellation business
+model described from the other side. For the owners the result fixes a high floor: every Constellation
+plant in PJM cleared, 18,625 megawatts at about $338, and Vistra cleared about 12,529 megawatts. For
+the politics it is a warning. PJM will propose a backstop procurement in March and a non-firm service
+that would cut data centres off before households.
+
+CEG cleared
+18,625 MW;
+VST 12,529 MW
+
+Exhibit B. PJM’s last two capacity auctions
+
+Delivery year
+
+2028/29
+
+2029/30
+
+Change
+
+Clearing price ($ per MW-day)
+
+325 (cap)
+
+337.83 (cap)
+
++3.9%
+
+about 6,800
+
+16,313
+
+more than double
+
+139,595
+
+133,534
+
+−6,061
+
+Peak-load forecast (MW)
+
+about 166,000
+
+171,916
+
+about +6,000
+
+Total cleared value ($bn)
+
+16.4
+
+16.2
+
+−0.2
+
+Nuclear share of cleared supply
+
+n.a.
+
+21.0%
+
+Shortfall to reliability requirement (MW)
+Supply offered (MW, UCAP)
+
+Sources: PJM news release and 2029/2030 Base Residual Auction report (22 December 2026); Andra Markets 2026-189 for the 2028/29
+price; Constellation and Vistra 8-Ks of 22 December for cleared volumes. The 2028/29 peak-load figure is derived from PJM’s statement
+that the new forecast is about 6,000 MW higher.
+
+4.0 Small Modular Reactors
+Oklo: first
+criticality
+5 Aug
+
+Criticality, but no customers yet
+
+The small-reactor story made technical progress and commercial none. Under the Department of
+Energy’s reactor pilot programme, set up by executive order in May 2025 with a goal of three reactors
+reaching criticality by 4 July 2026, four reactors got there under it and a related DOE scheme, from
+Antares, Valar Atomics, Aalo and Deployable Energy, and Oklo’s Groves isotope test reactor followed
+on 5 August. Oklo holds $3.13 billion of cash and securities, received DOE approval of the preliminary
+safety analysis for its first commercial Aurora plant in Idaho in June, signed a $35 million HALEU fuel
+prepayment with Centrus in November and targets a first powerhouse in 2028-29. NuScale has the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NUCLEAR POWER STOCKS
+
+3 OF 6
+
+NuScale burned
+$401m in
+nine months
+
+only small reactor design approved by the Nuclear Regulatory Commission, a Doosan fabrication
+contract and $1.86 billion of cash, but its partner ENTRA1 is still in ‘dialogue’ with the Tennessee
+Valley Authority about the six-gigawatt programme announced in 2025. Neither has a binding order for
+a power plant, and NuScale has an at-the-market programme for up to $750 million of new shares.
+Exhibit 4. The two listed small-reactor developers: market value against cash at 30 September ($ billion)
+Market value, 23 Dec
+
+Cash and investments, 30 Sep
+
+NuScale below
+cash; Oklo at
+1.3x cash
+
+5.00
+4.00
+
+4.00
+3.13
+
+3.00
+1.86
+
+2.00
+1.23
+
+1.00
+0.00
+
+Oklo
+
+NuScale
+
+Sources: Oklo and NuScale Forms 10-Q and NuScale’s third-quarter release; cash includes short- and long-term investments. Market
+value is the 23 December close times shares outstanding (Oklo 195.3 million at 4 November; NuScale 429.9 million Class A and B at 30
+September). Andra Markets arithmetic.
+
+Exhibit C. The developers and the suppliers: what each has and needs
+
+2026
+
+Cash, 30
+Sep
+
+9M net
+Milestone of 2026
+loss
+
+What it needs
+
+Oklo
+
+−71.5%
+
+$3.13bn
+
+$123m Groves test reactor critical, 5
+Aug
+
+a binding power
+contract
+
+NuScale
+
+−79.8%
+
+$1.86bn
+
+$142m Doosan module fabrication
+deal
+
+a TVA or ENTRA1
+order
+
+Centrus
+
+−67.3%
+
+n.a.
+
+n.a. Oklo HALEU prepayment,
+Nov
+
+Piketon capacity built
+
+BWX
+Technologies
+
+−18.2%
+
+n.a.
+
+profit $375m new buyback, 22 Dec
+
+naval and reactor
+orders
+
+Cameco
+
+−26.0%
+
+n.a.
+
+profit Westinghouse listing filed
+(49%)
+
+contracts at the term
+price
+
+Company
+
+Sources: Oklo and NuScale Forms 10-Q (third quarter 2026); Oklo 8-K of 11 November (Centrus agreement); BWX Technologies 8-Ks of
+2 November and 22 December; Andra Markets 2026-252 (Cameco, Centrus); Yahoo Finance closes.
+
+BWXT Q3:
+revenue +10%,
+commercial +25%
+
+The suppliers sit between the two camps. BWX Technologies makes the reactors for the Navy’s
+submarines and carriers and a growing line of commercial components and fuel; its third-quarter
+revenue rose 10% to $953 million, commercial revenue 25%, and its own small reactor design was
+chosen for the Army’s Janus programme at Fort Campbell. It tightened its 2026 guide to $4.72-4.77 a
+share, expects high-single-digit growth in 2027 and on 22 December replaced a completed $500
+million buyback, $347.6 million of it spent in November and December, with a new $375 million
+programme. Cameco, the uranium miner that owns 49% of Westinghouse, is up 6.5% since our
+uranium report of 15 December (Andra Markets 2026-252) and still 26.0% down on the year; the fuel
+cycle is paid on contracts, like the reactor owners, not on hopes.
+
+5.0 Policy
+DOE loan:
+up to $5bn
+for CEG uprates
+
+Washington pushes, the states push back
+
+Federal policy has rarely been more supportive. The executive orders of May 2025 set a goal of
+quadrupling nuclear capacity by 2050 and fixed deadlines for the regulator; the NRC has since
+finalised its technology-neutral Part 53 rules and, in a rule effective on 25 November, allowed
+applicants to use data from reactors the DOE has authorised. The DOE has signed a conditional
+commitment to guarantee up to $5 billion of 30-year loans for Constellation’s uprates at 0.375 points
+over Treasuries, lent $1 billion for the Crane restart and up to $1.9 billion for Duane Arnold (Andra
+Markets 2026-252). The 2025 tax law kept the credits for existing and new nuclear while cutting those
+for wind and solar. The pushback is local and about bills, not reactors: 38 of 39 local ballots in
+November restricted data centres, Texas’s governor-elect wants a moratorium on new large loads, and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Cameco +6.5%
+since 2026-252
+
+NUCLEAR POWER STOCKS
+
+4 OF 6
+
+Texas: 12 Jan
+legislature,
+19 Jan governor
+
+PJM now wants new data centres to bring their own supply or accept being cut off first. That favours
+owners who sell existing plants under contract over anyone who must build first and find a buyer later.
+
+6.0 Valuation
+CEG 22x
+2026 earnings
+
+Cheaper than in October, dearer than the market
+
+After the year’s fall and the December rally, the owners trade on ordinary multiples for businesses with
+20-year contracts. Constellation, at $281.66, is on 22.3 times the middle of its raised 2026 earnings
+guide of $12.50-12.80, has bought back about $3 billion of stock this year and is still 30% below its
+October 2025 high. Vistra’s 2027 guide implies free cash flow before growth of $4.3-5.1 billion, a
+yield of about 9.4% on its $50 billion market value, and it has $1.5 billion of new buybacks to use by
+2028. Talen is the richest by its own measure, 8.5% on 2027 free cash flow, but has bought back more
+than a third of its shares since emerging from bankruptcy and sold its capacity revenue for 2027-29 to
+fund it. BWX Technologies, the naval reactor and fuel supplier, is on 30 times 2026 earnings. Oklo’s
+enterprise value is about $0.9 billion after its cash, NuScale’s is negative.
+
+Talen: 1/3 of
+shares bought
+back since 2023
+
+Exhibit D. Seven nuclear stocks on the close of 23 December
+
+Company
+
+Close
+($)
+
+2026
+
+From 2026
+high
+
+Market
+Valuation
+value
+
+Constellation (CEG)
+
+281.66 −20.3%
+
+−23.1%
+
+$100bn 22.3x 2026 EPS guide ($12.65
+mid)
+
+Vistra (VST)
+
+147.92
+
+−8.3%
+
+−17.9%
+
+$50bn 9.4% 2027 FCFbG yield (guide
+mid)
+
+Talen (TLN)
+
+437.54 +16.7%
+
+−0.1%
+
+$19bn 8.5% 2027 FCF yield (guide
+mid)
+
+BWX Technologies
+(BWXT)
+
+141.30 −18.2%
+
+−40.7%
+
+$13bn 29.8x 2026 non-GAAP EPS
+guide
+
+Cameco (CCJ)
+
+67.70 −26.0%
+
+−49.5%
+
+about $29bn a bet on term prices (2026-252)
+
+Oklo (OKLO)
+
+20.48 −71.5%
+
+−80.6%
+
+$4.0bn EV ~$0.9bn after cash
+
+NuScale (SMR)
+
+2.86 −79.8%
+
+−86.1%
+
+$1.2bn EV negative: −$0.6bn
+
+Sources: Yahoo Finance closes; company guidance from third-quarter releases (Constellation 9 Nov, Vistra 6 Nov, Talen 3 Nov, BWXT 2
+Nov); share counts from the latest 10-Q covers. Cameco’s share count is approximate. FCFbG is Vistra’s free cash flow before growth.
+Andra Markets arithmetic.
+
+7.0 Our Reading
+buy CEG,
+VST; hold
+OKLO
+
+test: CEG’s
+2027 guide in
+February
+
+Own the contracts, rent the options
+
+The nuclear trade of 2025 paid for everything with a reactor in it. The trade of 2026 has paid only for
+megawatts that exist and are sold, and we think that distinction lasts into 2027. Constellation remains
+our first choice: the largest fleet in PJM, contracts with Amazon, Google, Meta and Microsoft, a
+federal loan for its uprates and a valuation that is lower than a year ago. We upgrade our view of Vistra
+from avoid, as Beaver Valley gives it a large contract in PJM, away from the Texas rules we warned
+about in 2026-189. Talen has done the most and costs the most; we would hold it. Among the
+developers, Oklo has the cash to reach a first power plant and a market value close to that cash, which
+makes it a reasonable option; NuScale needs a customer before its cash is worth more than its burn.
+The risks are a Texas moratorium, a ten-year yield back above 5%, and a federal or state move to make
+data centres pay more of the grid’s costs.
+The next test is in February. Vistra and Talen have already set 2027 guides, with EBITDA up about
+11% and 26% at the midpoints, helped by acquisitions (Cogentrix for Vistra, Cornerstone for Talen);
+Constellation has not, and its first 2027 numbers will show how much the Calvert Cliffs, Google and
+Peak+ contracts add before the uprates are built. For the developers the test is slower: a binding order
+for a power plant from a utility or a hyperscaler, which none of the listed names has. Until then their
+shares trade on cash and sentiment, and the cash is the better guide. Oklo’s $3.13 billion would cover
+more than 20 years of its current operating cash burn; NuScale’s $1.86 billion is less than five years of
+this year’s.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NUCLEAR POWER STOCKS
+
+5 OF 6
+
+risk: Texas,
+rates, a PJM
+price rule
+
+Exhibit E. Our view by stock, and what would change it
+
+Company
+
+View
+
+Why
+
+What would change it
+
+Constellation
+
+buy
+
+contracted PJM fleet; federal loan;
+22x
+
+a PJM price rule for co-located
+load
+
+Vistra
+
+buy (from
+avoid)
+
+Amazon at Beaver Valley; 9% FCF
+yield
+
+a Texas moratorium on new loads
+
+Talen
+
+hold
+
+contracted, but at a record price
+
+a second hyperscaler contract
+
+BWX
+Technologies
+
+hold
+
+steady growth; 30x earnings
+
+a lower multiple or large SMR
+orders
+
+Cameco
+
+buy (2026-252)
+
+term price at a record; Westinghouse
+
+utilities delaying tenders
+
+Oklo
+
+hold
+
+funded to a first plant; EV near
+$0.9bn
+
+a binding power contract (upside)
+
+NuScale
+
+avoid
+
+no order; ATM programme; cash burn
+
+a firm TVA or ENTRA1 order
+
+Source: Andra Markets Equity Research Desk. Views are the desk’s judgement on a twelve-month horizon, not recommendations to any
+individual investor.
+
+Exhibit F. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+12 Jan 2027 Texas Legislature convenes
+
+large-load rules; a data-centre moratorium
+
+19 Jan 2027 Gina Hinojosa sworn in as governor of Texas
+
+her pledged moratorium and rate freeze
+
+27 Jan 2027 FOMC decision
+
+the ten-year yield and utility multiples
+
+February
+
+Fourth-quarter results; 2027 guidance updates
+
+contracts signed; buybacks
+
+March
+
+PJM reliability backstop procurement, if FERC approves who pays for the shortfall
+
+2027
+
+Crane restart; Westinghouse listing; first SMR orders
+
+new supply and a test of demand
+
+Sources: PJM (22 December); Andra Markets 2026-189 and 2026-252; Federal Reserve calendar. Results dates follow the companies’
+usual timetable and had not been announced at the time of writing.
+
+reading: the contracts went to the old reactors and the market followed
+them. buy constellation and vistra, hold talen and oklo, avoid nuscale
+until it has a customer
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only. Contracts, guidance, buybacks, cash, losses
+and cleared capacity are from the companies’ filings on SEC EDGAR (Constellation 8-Ks of 9 November and 22 December; Vistra 8Ks of 6 November, 21 and 22 December; Talen 8-Ks of 3 and 9 November; Oklo and NuScale Forms 10-Q and 8-Ks; BWX
+Technologies 8-Ks of 2 November and 22 December). PJM figures are from its news release and auction report of 22 December. The
+reactor pilot programme results are as reported by the DOE and trade press, the 2028/29 capacity price and the Meta and Talen
+contracts are from Andra Markets 2026-189, and the Crane and Duane Arnold loans and Cameco’s figures from 2026-252; these are
+secondary. The reasons given for the 17 December rally are as reported, with no company news found. Market values use the latest
+share counts on 10-Q covers; Cameco’s is approximate. Valuation multiples are desk arithmetic on company guidance midpoints. Data
+as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Yahoo Finance; PJM Interconnection; Constellation Energy, Vistra, Talen Energy, Oklo, NuScale Power and BWX
+Technologies (SEC EDGAR); US Department of Energy; Andra Markets 2026-91, 2026-109, 2026-178, 2026-189, 2026-252 and
+2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NUCLEAR POWER STOCKS
+
+6 OF 6

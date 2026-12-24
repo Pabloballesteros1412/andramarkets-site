@@ -1,0 +1,1051 @@
+Andra Markets · Global Markets Research
+Equities · Railroads
+
+Thematic Research
+Report No. 2026-337 · Thursday, 24 December 2026
+
+Sector Review · Union Pacific, Norfolk Southern, CSX, BNSF, CPKC and CN, closes of Wednesday 23 December
+
+North American Rail in 2026:
+More Freight, a Price Edge and
+a Merger Still in the Dock
+The railroads end the year with traffic up 4.3%, intermodal up 5.4% and their shares 1435% higher, well ahead of the market. The Union Pacific–Norfolk Southern case has added
+a rebuke from the regulator since our last report, and the spread to the offer has narrowed
+anyway. This report covers the docket, volumes, pricing and operating ratios, the Mexico
+border, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. US rail traffic rose 4.3% in the first 50 weeks of 2026, intermodal 5.4% and
+
+spread
+17.1% → 14.5%
+
+carloads 2.9%, the Association of American Railroads reports, and the latest week was up 11.3%
+against a weak 2025. Truck rates rose 16.8% in a year and rail rates 1.4%, so rail is winning freight on
+price. The five listed railroads rose 14-35% this year against 7.8% for the S&P 500, led by
+CSX at +35.4%. Since our report of 11 December (2026-203) the Surface Transportation Board has
+told Union Pacific, in Decision No. 55, that it did not fully answer questions on threatened retaliation
+against shippers, and support letters have been withdrawn from the record. Even so Norfolk Southern’s
+discount to the offer narrowed to 14.5% from 17.1%. We still prefer CSX, and see Union Pacific as
+fairly priced at 22.5 times trailing earnings.
+NSC discount to offer, 23
+Dec
+
+14.5%
+$47.94 a share; 17.1% on
+11 Dec
+
+US rail traffic, 50 weeks
+
+Truck v rail prices, Nov
+
+Five railroads in 2026
+
++4.3%
+
++16.8%
+
++14-35%
+
+intermodal +5.4%,
+carloads +2.9% (AAR)
+
+truckload PPI y/y; rail
++1.4%
+
+S&P 500 +7.8%; transport
+ETF +7.5%
+
+traffic +4.3%
+intermodal
++5.4%
+
+CSX +35.4%
+
+Exhibit 1. Union Pacific, CSX, CPKC, CN, Norfolk Southern and the transport ETF in 2026 (31 December 2025 =
+100), with Norfolk Southern’s discount to the offer below (%)
+CSX (R1) 135
+
+CPKC (R1) 126
+
+UNION PACIFIC (R1) 125
+
+NORFOLK SOUTHERN (R1) 114
+
+rails peaked
+in late July
+and August
+
+IYT (R1) 108
+
+CSX +46.8% at its 24 Jul high
+
+140
+
+135
+
+130
+
+126
+125
+
+120
+114
+
+110
+108
+100
+20%
+
+Norfolk Southern discount to the offer (%)
+
+20.9% on
+20 Nov;
+14.5% now
+
+10%
+0%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (UNP, CSX, CP and CNI New York listings, NSC, IYT), 31 December 2025 to 23 December 2026.
+Lower panel: value of one Union Pacific share plus $88.82 over Norfolk Southern’s price, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN RAILROADS IN 2026
+
+1 OF 6
+
+1.0 The Docket: A Rebuke, Not a Ruling
+UP to file
+by 8 Jan
+
+Decision No. 55
+
+Nothing in the past two weeks has touched the merits of the deal, which we set out in 2026-203, but
+the process has become less comfortable for Union Pacific. On 18 December the Board served
+Decision No. 55, which found that Union Pacific ‘did not fully adhere’ to its November order to
+produce documents and sworn answers on ‘potential or threatened retaliation against stakeholders’, an
+inquiry into its efforts to influence who took part in the case. Union Pacific had filed a narrative, 32
+verified statements and 260 documents on 4 December; BNSF objected on 11 December and served
+deposition notices. The Board ordered amended statements covering the full scope of its questions and
+a description of the search, by 8 January. Separately, the railroads withdrew three support statements
+gathered by a subcontractor after two people said letters in their names were not theirs, FreightWaves
+reported on 18 December. Union Pacific says it found no evidence of retaliation. None of this is a
+ruling on the merger, but it gives the 54 responsive applicants material for their rebuttals.
+Exhibit A. The Union Pacific–Norfolk Southern case since 11 December, and what comes next
+
+Date
+
+Step
+
+What it means
+
+11 Dec
+
+54 responsive applications accepted; BNSF letter on UP’s
+production
+
+rivals’ conditions formally in the case
+
+16 Dec
+
+UP replies that it searched the designated custodians
+
+disputes BNSF’s role
+
+18 Dec
+
+Decision No. 55: UP must complete production
+
+amended statements due 8 Jan
+
+18 Dec
+
+Three support statements withdrawn
+
+record of support under review
+
+8 Jan
+
+UP’s supplemental filing on retaliation
+
+first test of compliance
+
+~15 Jan
+
+Justice Department comments
+
+the government’s view on competition
+
+16 Feb / 28
+May
+
+Applicants’ responses / final briefs
+
+decision up to 90 days after the record
+closes
+
+Sources: STB Decision No. 55, FD 36873, decided and served 18 December 2026; STB press release 26-28 and decisions of 18 August
+and 11 December 2026; FreightWaves (18 December) on the withdrawn statements, secondary; Andra Markets 2026-203.
+
+gap $54.85
+→ $47.94
+
+The market has read the fortnight more kindly than the Board’s tone. Norfolk Southern rose 2.9% to
+$329.78 and Union Pacific 0.8% to $288.90, so the cash-and-stock offer is now worth $377.72 and the
+gap is $47.94 a share, against $54.85 on 11 December. Most of the narrowing came in the last three
+sessions, with the broad market: the S&P 500 is up 4.4% since 11 December after the sell-off that
+followed the Fed’s hike on 9 December (2026-154).
+Exhibit B. The merger spread and what it implies, 11 and 23 December
+
+11 Dec
+
+23 Dec
+
+Change
+
+Norfolk Southern
+
+$320.57
+
+$329.78
+
++2.9%
+
+Offer value (1 UNP + $88.82)
+
+$375.42
+
+$377.72
+
++0.6%
+
+Gap per share
+
+$54.85
+
+$47.94
+
+−$6.91
+
+Discount to offer
+
+17.1%
+
+14.5%
+
+−2.6 pts
+
+Implied odds if NSC falls to $270
+
+48%
+
+55%
+
++7 pts
+
+Implied odds if NSC falls to $306
+
+21%
+
+33%
+
++12 pts
+
+Sources: Yahoo Finance closes; offer terms from Union Pacific’s Form 10-Q; 11 December figures and fallback prices from Andra
+Markets 2026-203. Odds = (NSC − fallback) ÷ (offer − fallback), ignoring dividends and the time value of money.
+
+2.0 Volumes: Intermodal Leads
+week 50:
++11.3%
+coal +16.5%
+
+Up 4.3% in 50 weeks
+
+Traffic kept rising into the holidays. In the week to 19 December US railroads moved 542,076 carloads
+and intermodal units, 11.3% more than a year earlier, with carloads up 13.3% and intermodal 9.8%;
+nine of the ten carload groups rose and coal gained 16.5%. The AAR notes that the comparison week
+in 2025 was unusually weak. Over 50 weeks traffic is up 4.3% to 25.8 million units, intermodal 5.4%
+and carloads 2.9%, and coal is the only group lower on the year, by 1.3%. The monthly figures show
+where the growth came from: intermodal, seasonally adjusted, rose 8.4% in May and 10.7% in June on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN RAILROADS IN 2026
+
+2 OF 6
+
+32 statements,
+260 documents
+on 4 Dec
+
+a year earlier and was still 6.4% higher in September, while carloads grew in every month, by 0.65.9%. Canadian traffic rose 2.1% in the year to date and Mexican 5.4%. The weakness is elsewhere in
+freight: the transport ETF is up only 7.5% this year.
+
+Canada +2.1%
+Mexico +5.4%
+year to date
+
+Exhibit 2. US rail carloads and intermodal units by month in 2026, seasonally adjusted, change on a year earlier (%)
+Carloads
+
+Intermodal units
+
+intermodal
+peaked in
+June
+
+10.7
+
+10.0
+
+8.4
+6.4
+
+6.1
+
+5.9
+
+5.0
+
+4.9
+
+4.2
+1.2
+
+1.7 1.6
+
+2.2 2.2
+
+Mar
+
+Apr
+
+2.7
+
+2.3
+
+2.0
+
+2.3
+
+0.6
+
+0.0
+−2.6
+
+Jan
+
+Feb
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Source: Bureau of Transportation Statistics via FRED (RAILFRTCARLOADSD11, RAILFRTINTERMODALD11), January to September
+2026, the latest available. Andra Markets arithmetic.
+
+Exhibit C. North American rail traffic, week to 19 December and year to date
+
+Week
+
+Change
+
+50 weeks
+
+Change
+
+US carloads
+
+234,088
+
++13.3%
+
+11,448,810
+
++2.9%
+
+US intermodal units
+
+307,988
+
++9.8%
+
+14,364,786
+
++5.4%
+
+US total
+
+542,076
+
++11.3%
+
+25,813,596
+
++4.3%
+
+Canada
+
+172,645
+
++10.5%
+
+8,293,042
+
++2.1%
+
+Mexico
+
+27,949
+
++18.5%
+
+1,253,588
+
++5.4%
+
+North America
+
+742,670
+
++11.4%
+
+35,360,226
+
++3.8%
+
+Source: Association of American Railroads, weekly rail traffic for the week ending 19 December 2026 (released 23 December), as
+reproduced by American-Rails.com and Railway Age; not checked against the AAR’s own release. Year-to-date figures cover the first 50
+weeks.
+
+3.0 Pricing and Margins: Rail Is the Cheap Option
+diesel $4.79,
++35% y/y
+
+Truck rates +16.8%
+
+The volume is following price. Producer prices for long-distance truckload freight rose 16.8% in the
+year to November and 22.0% since December, the Bureau of Labor Statistics reports, as diesel
+averaged $5.91 a gallon in November; the price index for line-haul railroads rose only 1.4%. That gap
+is why Norfolk Southern spoke of ‘a tighter trucking market’ and why containers moved to rail. The
+railroads still raised revenue faster than volume, mostly through fuel surcharges: Union Pacific’s
+average revenue per car rose 8% in the third quarter on 6% more carloads, and its revenue 15%.
+Margins split. Union Pacific held its operating ratio at 59.1% and CSX cut its own to 60.9% from
+69.7%, while fuel cost CPKC 1.7 points and Norfolk Southern’s rose 2.8 points to 67.4%. CN’s
+adjusted ratio improved to 61.0%, though its reported ratio rose to 63.7%. Diesel has since fallen 19%
+from its November average, which will help fourth-quarter ratios more than revenue.
+
+UNP revenue
+per car +8%
+
+Exhibit 3. Producer prices of rail and truckload freight and the price of diesel, monthly (January 2024 = 100)
+Diesel
+
+Truckload freight
+
+Line-haul rail
+
+160
+153
+
+140
+124
+
+120
+
+103
+
+100
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: Bureau of Labor Statistics producer price indexes for line-haul railroads (PCU482111482111) and long-distance general freight
+truckload (PCU484121484121); EIA US retail diesel (GASDESW), monthly averages of weekly prices; all via FRED, January 2024 to
+November 2026. Andra Markets rebasing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN RAILROADS IN 2026
+
+3 OF 6
+
+trucks reprice,
+rail does not
+
+Exhibit D. The six railroads in the third quarter of 2026
+
+Railroad
+
+Revenue
+
+Change
+
+Volume
+
+Operating ratio
+
+A year earlier
+
+EPS change
+
+Union Pacific
+
+$7,197m
+
++15%
+
+carloads +6%
+
+59.1%
+
+59.2%
+
++16%
+
+Norfolk Southern
+
+$3,526m
+
++14%
+
+units +3%
+
+67.4%
+
+64.6%
+
++7%
+
+CSX
+
+$4,017m
+
++12%
+
+units +5%
+
+60.9%
+
+69.7%
+
++54%
+
+BNSF
+
+$6,917m
+
++14.5%
+
+n.d.
+
+n.d.
+
+n.d.
+
+pre-tax +18.5%
+
+CPKC
+
+C$4.2bn
+
++15%
+
+RTMs +6%
+
+64.8%
+
+63.5%
+
++3% (core +16%)
+
+CN
+
+C$4,771m
+
++15%
+
+RTMs +4%
+
+63.7%
+
+61.4%
+
++9% (adj. +18%)
+
+Sources: third-quarter 2026 results of Union Pacific, Norfolk Southern and CSX (Form 8-K, 21-22 October), CPKC (Form 8-K, 28
+October) and CN (Form 6-K, 30 October); BNSF from Berkshire Hathaway’s Form 10-Q as in Andra Markets 2026-203. EPS changes
+are reported diluted EPS; CSX’s 2025 quarter included a goodwill impairment.
+
+Exhibit 4. Operating ratios in the third quarter, 2026 against 2025 (%; lower is better)
+Q3 2025
+
+69.7
+
+70.0
+
+67.4
+
+67.5
+65.0
+
+63.7
+
+62.5
+60.0
+
+CSX the big
+improver;
+NSC worse
+
+Q3 2026
+
+60.9
+59.2
+
+64.8
+63.5
+
+64.6
+
+61.4
+
+59.1
+
+57.5
+55.0
+52.5
+50.0
+
+Union Pacific
+
+CSX
+
+CN
+
+CPKC
+
+Norfolk Southern
+
+Sources: as the table of third-quarter results. Reported operating ratios; CSX is Andra Markets arithmetic from reported revenue and
+operating income. BNSF does not report one.
+
+4.0 The Mexico Border: Growth With a Question Mark
+Mexico +18.5%
+in week 50
+
+USMCA on notice
+
+Cross-border traffic is growing faster than domestic. Mexican railroads’ traffic rose 5.4% in the first 50
+weeks and 18.5% in the latest week, with intermodal up 31.5%. Two railroads own the access: CPKC,
+the only single-line network from Canada through the US to Mexico, controls the Laredo crossing,
+while Union Pacific and BNSF reach Mexico through the other main gateways. The trade rules are less
+settled than the traffic. At the first six-year review of the USMCA on 1 July, the United States declined
+to extend the agreement, which now runs to 2036 with annual reviews, the first from 1 July 2027.
+Goods that qualify under it stay exempt from the 10% Section 301 duty (2026-177), and since 26
+October US Customs has required export data before every loaded rail car crosses into Mexico or
+Canada. The peso has weakened 9.7% this year to 19.94 per dollar, which helps Mexican exports to the
+US. A tariff on Mexican goods outside the USMCA would hit CPKC first, and it is a risk for 2027, not
+today.
+Exhibit E. The Mexico link in numbers
+
+Measure
+Mexican rail traffic, 50 weeks
+
+Latest Note
+1,253,588 +5.4% (AAR)
+
+Mexican traffic, week to 19 Dec
+
+27,949 +18.5%; intermodal +31.5%
+
+Peso per dollar, 23 Dec
+
+19.94 17.98 at end-2025
+
+USMCA status
+Section 301 duty on Mexico
+CBP rail export data rule
+
+in force to 2036 annual reviews from 1 Jul 2027
+10% USMCA-qualifying goods exempt
+26 Oct 2026 set-outs and inspection if missing
+
+Sources: AAR weekly traffic (as Exhibit C, secondary); Yahoo Finance (MXN=X); Congressional Research Service, ‘USMCA Joint
+Review’ (R48787, September 2026); Andra Markets 2026-177; Union Pacific customer notice CN2026-25 (10 September 2026).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN RAILROADS IN 2026
+
+4 OF 6
+
+peso 19.94
+per dollar
+
+5.0 Shares and Valuation
+
+Rail beat the market
+
+Exhibit 5. Price return of the railroads, a trucker and the benchmarks in 2026, to 23 December (%)
+
++35.4%
+
+CSX
+
++24.9%
+
+Union Pacific
+
++24.1%
+
+CN (NYSE)
++16.5%
+
+Berkshire Hathaway B (BNSF)
+
++15.6%
+
+J.B. Hunt
+
++14.2%
+
+Norfolk Southern
+S&P 500
+
++7.8%
+
+iShares Transportation (IYT)
+
++7.5%
+
+0.0%
+
+every railroad
+beat the
+S&P 500
+
++26.0%
+
+CPKC (NYSE)
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
++35.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; New York listings in dollars for CPKC and CN (Toronto, in
+Canadian dollars: CP +31.8%, CNR +29.7%). Price returns.
+
+NSC at 55%
+odds if it
+falls to $270
+
+The railroads were among 2026’s quieter winners and remain so: every one beat the S&P 500, and
+since 11 December CPKC and Norfolk Southern have added 2.9%. On trailing earnings Union Pacific
+and CN trade at about 22 times, CSX at 25.6, Norfolk Southern at 27.6 and CPKC at 30.8 on reported
+earnings, which include the amortisation of its Kansas City Southern purchase. Norfolk Southern’s
+price now implies a 55% chance of completion if it would fall to $270 without the deal, against 48%
+on 11 December, and 33% if it would trade at $306, against 21%, on the method of 2026-203. The
+market has grown more confident even as the Board has grown sharper with Union Pacific. CSX is no
+longer cheap at 25.6 times, but it is the one railroad that gains from conditions on the merger whatever
+the Board decides.
+
+UNP 22.5x
+CN 22.1x
+
+Exhibit F. Valuation, 23 December
+
+Price
+
+Market value
+
+Trailing EPS
+
+P/E
+
+2026
+
+Since 11 Dec
+
+Union Pacific
+
+$288.90
+
+$172bn
+
+$12.82
+
+22.5x
+
++24.9%
+
++0.8%
+
+Norfolk Southern
+
+$329.78
+
+$74bn
+
+$11.93
+
+27.6x
+
++14.2%
+
++2.9%
+
+CSX
+
+$49.09
+
+$90bn
+
+$1.92
+
+25.6x
+
++35.4%
+
++1.5%
+
+CPKC (TSX)
+
+C$133.18
+
+US$81bn
+
+C$4.33
+
+30.8x
+
++31.8%
+
++2.9%
+
+CN (TSX)
+
+C$176.08
+
+US$74bn
+
+C$7.96
+
+22.1x
+
++29.7%
+
++0.4%
+
+Berkshire B
+
+$585.42
+
++16.5%
+
++4.4%
+
+Sources: Yahoo Finance closes of 23 December 2026; SEC EDGAR XBRL diluted EPS for the four quarters to September 2026 and coverpage share counts; CN from its quarterly releases (Form 6-K), its share count derived from dividends paid. Market values in US dollars at
+New York prices. Andra Markets arithmetic.
+
+6.0 Our Reading: 2027
+watch
+8 Jan, 15 Jan
+
+Conditions decide
+
+The freight cycle gives the railroads a good start to 2027: truck rates are high, diesel is falling from its
+peak and intermodal has momentum. The merger is the larger variable. We still think approval with
+conditions heavier than the railroads have offered is the likeliest result (2026-203), and Decision No.
+55 makes it harder for Union Pacific to argue that shippers who oppose it have nothing to fear. At a
+14.5% spread, Norfolk Southern pays less for that risk than two weeks ago. We prefer CSX, which
+benefits from almost any condition and from the cycle, hold Union Pacific for its operating ratio, and
+would leave the Norfolk Southern spread to arbitrage desks until the Justice Department speaks in
+January. The risk is a recession in goods that takes the 2026 volume gains back, or a USMCA dispute
+that closes the border trade CPKC depends on.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN RAILROADS IN 2026
+
+5 OF 6
+
+prefer CSX;
+hold UNP
+
+Exhibit G. What the railroads have told investors
+
+Railroad
+
+Guidance for 2026 and beyond
+
+Capex 2026
+
+Union Pacific
+
+EPS growth high single digit; OR ‘challenged by high fuel prices’
+
+$3.5bn
+
+CN
+
+adj. EPS growth mid-to-high single digit, at the upper end
+
+C$2.8bn
+
+CPKC
+
+‘on track to meet our commitments for the year’
+
+n.d.
+
+CSX
+
+‘progress toward best-in-class performance in 2027’
+
+n.d.
+
+Norfolk Southern
+
+no figures in its third-quarter release
+
+n.d.
+
+Sources: third-quarter 2026 releases of Union Pacific, CN, CPKC, CSX and Norfolk Southern (SEC EDGAR). CSX’s operating chief
+retired on 12 October; Union Pacific’s finance chief retires in early 2027.
+
+Exhibit H. Three outcomes for the merger
+
+Outcome
+
+Odds What it takes
+
+For the shares
+
+Approved, light conditions
+
+25% DOJ sees little harm
+
+spread closes; UNP rises
+
+Approved, heavy conditions
+
+50% BNSF and CSX routes granted
+
+spread narrows; CSX gains
+
+Rejected or abandoned
+
+25% DOJ opposes the deal
+
+NSC toward $270-306
+
+Source: Andra Markets estimates; the odds are judgments, not market-implied. Fallback prices from Andra Markets 2026-203.
+
+Exhibit I. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly
+
+AAR traffic
+
+whether intermodal keeps above +5%
+
+8 Jan
+
+UP’s filing under Decision No. 55
+
+the retaliation inquiry
+
+~15 Jan
+
+Justice Department comments
+
+the first official view on competition
+
+Late Jan
+
+Fourth-quarter results of the six
+
+2027 guidance, fuel and pricing
+
+16 Feb
+
+Applicants’ responses
+
+the railroads’ answer to 54 requests
+
+1 Jul 2027
+
+First annual USMCA review
+
+cross-border trade
+
+Sources: STB decisions in FD 36873; Congressional Research Service; Andra Markets 2026-203. The railroads have not yet confirmed
+fourth-quarter dates.
+
+reading: traffic and pricing favour rail into 2027; the merger is a
+matter of conditions, and the board is in no hurry. prefer csx, hold
+union pacific, watch the 8 and 15 january filings
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026; returns are price returns. The merger spread is one Union
+Pacific share plus $88.82 over Norfolk Southern’s price, minus one, and implied probabilities ignore dividends and the time value of
+money, as in Andra Markets 2026-203. The account of the docket is based on STB Decision No. 55 and earlier STB decisions; the
+withdrawal of support statements is as reported by FreightWaves and not checked against the filing (Supply Chain Dive counts twelve
+statements removed in all). Weekly traffic is the AAR release for the week ending 19 December as reproduced by American-Rails.com
+and Railway Age, secondary; monthly traffic is BTS data via FRED. Producer prices and diesel are BLS and EIA series via FRED.
+Company figures are from third-quarter releases and filings on SEC EDGAR; BNSF’s figures are carried from 2026-203. Trailing EPS
+is GAAP diluted EPS for the four quarters to September; CN’s share count is derived. The USMCA outcome follows the
+Congressional Research Service. Odds in Exhibit H are Andra Markets judgments. Data as of 24 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Surface Transportation Board; Union Pacific, Norfolk Southern, CSX, CPKC, CN and Berkshire Hathaway (SEC
+EDGAR); Association of American Railroads via American-Rails.com and Railway Age; FRED (BTS, BLS, EIA); Congressional
+Research Service; FreightWaves; Supply Chain Dive; Yahoo Finance; Andra Markets 2026-177 and 2026-203.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN RAILROADS IN 2026
+
+6 OF 6

@@ -1,0 +1,862 @@
+Andra Markets · Global Markets Research
+FX · US Dollar
+
+Thematic Research
+Report No. 2026-364 · Thursday, 24 December 2026
+
+Outlook · The dollar into 2027
+
+Carried by Rates, Owed by
+Deficits: The Dollar Into 2027
+The dollar index ends 2026 up 8.2%, at its highest since March 2025, after the Fed outhiked a world that was hiking too. Two weeks on from our note on the 52-week high, the
+yen, the euro and the pound have all had their central banks’ answer and none of it helped.
+This report reads the indices, the rate gaps, positioning, the trade and budget deficits that
+have to be financed, and sets out our view for 2027.
+Global Markets Research · FX Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ICE dollar index closed at 106.37 on Wednesday 23 December, 8.2% above
+8 weeks up
+in a row to
+18 Dec
+
+the end of 2025 and 10.5% above its low of 96.22 on 27 January; it touched 106.62 on 16 December,
+its best close since March 2025. The Federal Reserve’s broad index, which covers 26 currencies, is up
+5.1%. The engine is the two-year rate gap: Treasuries now yield 179 basis points more than Bunds and
+298 more than JGBs, against 136 and 230 a year ago. Since 10 December the Bank of Japan, the ECB
+and the Bank of England have all met, and the dollar has gained on all three currencies anyway.
+Speculators hold a net $33.6 billion long against eight currencies, from a short a year ago, and the
+goods and services deficit widened to $120.3 billion in October. Our reading: the dollar peaks in the
+first half of 2027, when the Fed stops and others do not; the deficits and a crowded long decide how far
+it falls after that.
+ICE dollar index, 23 Dec
+close
+
+Fed broad dollar index,
+18 Dec
+
+US 2-year minus Bund /
+JGB
+
+Speculative net dollar
+long, 21 Dec
+
+106.37
+
+125.88
+
+179 / 298bp
+
+$33.6bn
+
++8.2% in 2026; low 96.22
+on 27 Jan
+
++5.1% in 2026; advanced
++7.2%, EM +3.2%
+
+136 / 230bp at end-2025
+
+−$10.6bn at end-2025;
+peak $49.2bn, 28 Jul
+
+Exhibit 1. ICE US dollar index since January 2025 (index), with the speculative net dollar position against eight
+currencies below ($ billion)
+US DOLLAR INDEX (R1) 106.37
+
+27 Jan 2026:
+low 96.22
+
+106.62 on 16 Dec: the high since March 2025
+
+110.00
+106.37
+
+105.00
+100.00
+95.00
+
+the war, then the Fed
+Speculative net dollar position, $bn (weekly)
+
+40
+20
+0
+−20
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, CFTC, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (DX-Y.NYB), daily closes, 2 January 2025 to 23 December 2026; CFTC Commitments of Traders, legacy futures,
+non-commercial net positions in euro, yen, pound, Canadian, Swiss, Australian and New Zealand dollar and peso futures, weekly to 21
+December, valued at each week’s spot rate. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+1 OF 6
+
++8.2% in 2026
+high 106.62
+16 Dec
+
+IMM long
+$33.6bn
+
+a ninth
+weekly gain
+under way
+
+1.0 The Year in Two Halves
++10.5%
+from the
+January low
+
+Down to January, up from September
+
+The dollar began 2026 where 2025 left it, weak. The index fell to 96.22 on 27 January, its low of the
+year, and was still below 100 at the end of March after the war with Iran began. It went sideways
+through the summer, between 98 and 102, while the Fed held at 3.50-3.75%. The second half of the
+year belongs to the Fed: it raised rates on 16 September and 9 December, to 4.00-4.25% (Andra
+Markets 2026-154), and the index has risen in eight straight weeks since 23 October, from 101.81. Our
+note of 11 December caught it at 105.67, a 52-week high (Andra Markets 2026-158). It has gained
+another 0.7% since, through three foreign rate decisions, and on Wednesday it closed 0.2% below the
+16 December high.
+
+1.5 Broad, Not Just Against the Euro
+AFE +7.2%
+EME +3.2%
+
+since 10 Dec:
+105.67 →
+106.37
+
+The Fed’s indices agree
+
+The ICE index is 58% euro, so it overstates a move that is mostly about Europe. The Federal Reserve’s
+trade-weighted indices are the better test, and they agree. The broad index closed at 125.88 on 18
+December, 5.1% higher on the year; it reached 126.13 on 16 December, the highest since April 2025.
+Against the advanced economies the dollar is up 7.2%, against emerging markets 3.2%, so the move is
+strongest where interest rates are closest to America’s and the rate gap has moved most. Emerging
+markets were in fact stronger than the dollar until September: the EME index made its low for the year
+on 9 September, before the Fed’s first hike, and has gained 6.6% since (Andra Markets 2026-194).
+
+broad: high
+since Apr 2025
+
+Exhibit 2. The Federal Reserve’s nominal dollar indices in 2026: broad, advanced foreign economies and emerging
+markets (31 December 2025 = 100)
+Advanced economies
+
+Broad
+
+Emerging markets
+
+110
+107
+105
+
+105
+
+103
+
+EM low on
+9 Sep, then
++6.6%
+
+100
+
+95
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve H.10 nominal dollar indices via FRED (DTWEXBGS, DTWEXAFEGS, DTWEXEMEGS), daily, 31 December
+2025 to 18 December 2026, the latest published. Rebasing is Andra Markets arithmetic.
+
+2.0 Rate Gaps After the Fed’s Hikes
+US 2y
+3.47 → 4.86%
+
+Everyone hiked; the Fed hiked from higher
+
+2026 was not a year in which the Fed tightened alone. The ECB raised its deposit rate three times, to
+2.75%; the Bank of Japan three times, to 1.5%, the highest since 1995; the Bank of England once, to
+4%. The Fed raised twice. But the market priced the Fed’s path harder than anyone’s, and the two-year
+Treasury yield rose 139 basis points, to 4.86%, against 96 for the two-year Bund and 72 for the twoyear JGB. That widened the gap over Germany from 136 to 179 basis points and over Japan from 230
+to 298. The gap to Bunds is not at a record: it was 229 in February 2025 and fell to 111 on 23 March,
+when the war made the ECB look like the hawk. Its recovery since the spring tracks the dollar’s almost
+point for point.
+
+4 banks hiked;
+the gaps
+still widened
+
+Exhibit 3. Two-year yield gaps: US Treasury minus German Bund and minus Japanese government bond, daily since
+January 2025 (percentage points)
+US minus Japan
+
+US minus Germany
+
+4.0
+3.0
+
+3.0
+2.0
+
+1.8
+
+1.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: US Treasury daily par yield curve and FRED (DGS2); Deutsche Bundesbank, listed Federal securities, Svensson method; Japan
+Ministry of Finance, JGB interest rates; to 23 December 2026. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+2 OF 6
+
+Bund gap:
+1.11 on 23 Mar,
+1.79 now
+
+Exhibit A. Policy rates and two-year yields: end-2025 and now
+
+Policy rate,
+Moves in 2026
+end-2025
+
+Policy rate
+now
+
+2-year, end2025
+
+2-year, 23
+Dec
+
+Gap to US
+2-year
+
+United States
+
+3.50-3.75% +25bp: 16 Sep,
+9 Dec
+
+4.00-4.25%
+
+3.47%
+
+4.86%
+
+n/a
+
+Euro area
+(deposit rate)
+
+2.00% +25bp: Jun,
+Sep, Dec
+
+2.75%
+
+2.11%
+
+3.07%
+
+179bp
+
+Japan
+
+0.75% +25bp: Jun,
+Sep, Dec
+
+1.50%
+
+1.17%
+
+1.88%
+
+298bp
+
+United Kingdom
+
+3.75% +25bp: 5 Nov
+
+4.00%
+
+3.63%
+
+4.48%*
+
+33bp*
+
+Sources: Federal Reserve and ECB via FRED (DFEDTARU, ECBDFR); Bank of England (IUDBEDR); Bank of Japan as reported in
+Andra Markets 2026-274; US Treasury par yield curve; Deutsche Bundesbank (Svensson curve); Japan Ministry of Finance JGB curve.
+*UK two-year gilt on 17 December, from Andra Markets 2026-275, against the US two-year that day. Gaps are Andra Markets arithmetic.
+
+2.5 Three Decisions That Did Not Help
+yen 161.61
+¥27trn spent
+
+BoJ, ECB and BoE in one week
+
+The week after our 11 December note was a test of the dollar’s story. The Bank of Japan hiked to 1.5%
+on 18 December with two dissents and no timetable, and the dollar ended the day above 161.7 yen
+(Andra Markets 2026-274); it closed on Wednesday at 161.61, 3.3% higher this year despite ¥27
+trillion of intervention. The ECB raised to 2.75% on 17 December and refused to promise a fourth, and
+the euro fixed at its lowest since March 2025 (Andra Markets 2026-276). The Bank of England held at
+4% by five votes to four, and sterling fell to a 20-month low (Andra Markets 2026-275). Meanwhile
+Fed funds futures moved past the dots: on 23 December they priced a January hike at about 86% and a
+peak near 4.77% in September (Andra Markets 2026-305). When the other banks hike and the gap still
+widens, the market is pricing the Fed, not them.
+
+futures: a Jan
+Fed hike 86%
+
+Exhibit 4. Change in the dollar’s value against 16 currencies in 2026 (%, 31 December 2025 to 23 December 2026)
++19.9%
+
+Turkish lira
+Swedish krona
+Mexican peso
+Euro
+Swiss franc
+New Zealand dollar
+South African rand
+Pound
+Canadian dollar
+Yen
+Indian rupee
+Brazilian real
+Australian dollar
+Norwegian krone
+Chinese yuan
+Korean won
+
++14.3%
++10.9%
++9.8%
++9.2%
++7.5%
++7.3%
+
+only three
+currencies beat
+the dollar
+
++5.2%
++4.7%
++3.3%
++3.3%
++3.3%
++3.0%
+−1.3%
+−4.2%
+−7.1%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. A positive figure means the dollar has gained against that
+currency. Andra Markets arithmetic.
+
+3.0 Positioning
+euro: +157k
+→ −83k
+contracts
+
+From short to long in a year
+
+Speculators were short the dollar a year ago and are long now. Adding up the non-commercial
+positions in Chicago futures on eight currencies, valued at spot, the net dollar position was
+$33.6 billion long on 21 December, against a short of $10.6 billion at the end of 2025. It peaked at
+$49.2 billion on 28 July, the day before the joint US-Japan intervention, the largest in our series since
+2021. The euro did most of the swing: a net long of 157,465 contracts at the end of 2025 became a
+short of 157,791 on 3 November, the largest since January 2016, and is 83,079 short now. The peso
+long of 106,366 contracts, the carry trade of 2025, has become a small short (Andra Markets 2026158). The dollar long is large but no longer growing: it was bigger in every week from 6 October to 3
+November, and the euro short has almost halved since then. In the ICE dollar index contract itself
+speculators are net long 18,371 contracts out of 50,343 open, against a short of 3,960 a year ago.
+Futures are a small slice of a market that trades trillions a day, but they are the best weekly read of who
+has already placed the bet.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+3 OF 6
+
+peso long
+gone
+
+Exhibit B. Speculative positions in currency futures: end-2025 and 21 December 2026
+
+Future
+
+Net, 30 Dec
+2025
+(contracts)
+
+Net, 21 Dec
+2026
+(contracts)
+
+$bn
+equivalent,
+end-2025
+
+Euro
+
++157,465
+
+−83,079
+
++23.2
+
+−11.1 short since July;
+almost halved since
+November
+
+Japanese yen
+
++14,068
+
++17,512
+
++1.1
+
++1.4 long cut from
+139,718 on 24 Nov
+
+Canadian dollar
+
+−40,511
+
+−138,684
+
+−3.0
+
+−9.6 the largest short now
+
+Australian dollar
+
+−21,216
+
+−99,527
+
+−1.4
+
+−6.4 shorts built since
+September
+
+Mexican peso
+
++106,366
+
+−25,755
+
++3.0
+
+−0.6 the carry long is
+gone
+
+Pound, Swiss
+franc, NZ dollar
+
+−120,659
+
+−87,537
+
+−12.3
+
+−7.2 shorts smaller than a
+year ago
+
+−10.6
+
++33.6 ICE dollar index
+futures: −3,960 →
++18,371
+
+Net dollar
+position (sum,
+sign reversed)
+
+$bn
+equivalent, Reading
+now
+
+Source: CFTC Commitments of Traders, legacy futures-only report, non-commercial positions; positions as of 30 December 2025 and 21
+December 2026. Dollar equivalents use contract sizes and the spot rate of each report date (Yahoo Finance); Andra Markets arithmetic.
+
+3.5 The Trade Gap Is Back
+Oct: −$120.3bn
+widest since
+Mar 2025
+
+Imports of servers, not of oil
+
+A strong dollar is usually paid for by a wider trade deficit, and this one is arriving fast. The deficit on
+goods and services was $120.3 billion in October, the widest since March 2025, when importers rushed
+ahead of tariffs; it was $52.7 billion in January. The cause is mostly the AI build-out: computers and
+servers are imported, and net exports subtracted more than three points from third-quarter growth
+(Andra Markets 2026-304). For January to October the deficit is still $10 billion smaller than in 2025,
+but the run rate has more than doubled. The current account deficit reached $361 billion in the third
+quarter, about 4.4% of GDP at an annual rate, the widest since the first quarter of 2025. That is money
+the rest of the world has to lend to America each quarter, at today’s exchange rate.
+Exhibit 5. US trade balance in goods and services, monthly since January 2023 ($ billion), and the federal deficit
+over twelve months ($ trillion, right)
+Trade balance, $bn (left)
+
+Federal deficit, 12 months, $tn (right)
+
+−20
+2.2tn
+
+−40
+−60
+
+CA −4.4%
+of GDP
+
+deficit
+$2.12tn,
+12 months
+
+2.0tn
+
+−80
+1.8tn
+
+−100
+−120
+
+1.6tn
+−140
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: US Census Bureau and BEA via FRED (BOPGSTB), seasonally adjusted, to October 2026; US Treasury Monthly Treasury
+Statement via FRED (MTSDS133FMS), twelve-month sums to November 2026. Andra Markets arithmetic.
+
+4.0 The Budget, and Who Buys the Bonds
+FY2026
+$1.99tn
+
+Official holders are selling
+
+The budget points the same way. The federal deficit was $1.99 trillion in the fiscal year to September
+and $2.12 trillion in the twelve months to November, about 6% of GDP, as tariff revenue fell after the
+Supreme Court’s ruling in February; federal debt passed $40 trillion in the third quarter. So far the
+money has come easily, at a price: the ten-year yield closed at 5.03% on Wednesday. Foreign central
+banks are not the buyers. Treasuries held in custody at the New York Fed for official accounts fell to
+$2.55 trillion on 16 December, $173 billion less than at the end of 2025 and $240 billion below their
+February peak, about the size of Japan’s intervention this year. Private investors, drawn by yields near
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+4 OF 6
+
+custody
+−$173bn
+this year
+
+5% and US equities, have filled the gap. That works while the dollar pays; it is a weakness when the
+rate gap starts to narrow.
+Exhibit 6. Treasury securities held in custody at the Federal Reserve Bank of New York for foreign official and
+international accounts, weekly since January 2025 ($ trillion)
+Official custody holdings of Treasuries, $tn
+
+Feb peak
+$2.79tn;
+$2.55tn now
+
+3.00
+
+Japan intervenes: Apr-May, Jul-Aug
+2.80
+
+2.60
+
+2.55
+
+2.40
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve H.4.1 via FRED (WMTSECL1), Wednesday levels, 1 January 2025 to 16 December 2026. Custody holdings
+cover only part of official reserves; changes include valuation. Andra Markets arithmetic.
+
+4.5 Valuation
+117.4 in Nov;
+record 122.4
+Jan 2025
+
+Dear, but not at the 2025 peak
+
+After inflation the dollar is expensive, though less than it was. The Fed’s real broad index was 117.4 in
+November, 15% above its average since 2006 and 4% below its record of January 2025. Between the
+monthly averages of December 2025 and November 2026 the real index rose 2.6%, a little more than
+the nominal one’s 2.2%, because American inflation, at 3.7%, ran slightly above its partners’ average:
+the price level is doing part of the work. Valuation does not turn a currency on its own, but it sets how
+far it can fall once the rates turn: a return to the 2015-2024 average of 108.5 would be a real fall of
+about 8%.
+Exhibit 7. The real broad dollar since 2006, deflated by consumer prices (index, January 2006 = 100, monthly), with
+its 2006-2026 average
+Real broad dollar
+130
+120
+
+117
+
+15% above
+the 20-year
+average
+
+110
+100
+
+average 101.9
+
+90
+80
+2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Source: Federal Reserve real broad dollar index via FRED (RTWEXBGS), monthly, January 2006 to November 2026. The average is
+Andra Markets arithmetic.
+
+5.0 Our 2027 View
+DXY 104-108
+to June;
+100-104 by Dec
+
+Our base case follows our Fed view: hikes on 27 January and 17 March to 4.50-4.75%, then a long
+hold (Andra Markets 2026-165 and 2026-305). The ECB is likely to go once more, to 3.00% in March
+(Andra Markets 2026-276), and the Bank of Japan and Bank of England are expected to keep raising.
+That leaves the gaps near today’s levels until spring and narrowing after it, when the Fed holds and the
+others do not. We see the index at 104-108 through the first half, with a test of 108 if the January data
+are hot, and at 100-104 by the end of 2027. Three things make the descent likely: a current account
+deficit near 4.5% of GDP to finance, a budget deficit of $2 trillion, and a speculative long that has
+nobody left to buy. The yen and the euro are where the turn should show first; the yuan and the won,
+which rose all year, have the least to gain.
+
+5.5 What Would Change Our View
+yen: 163-164
+is the line
+
+A peak in the first half
+
+Three tests in the first quarter
+
+Three things would move us. First, the US data: core PCE below 0.2% a month in December and
+January would take the March hike away, and with it the first-half peak; the index would be likelier to
+sit near 102 by the spring than 106. Second, Tokyo: the dollar is 1.4% below the 163.86 yen at which
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+5 OF 6
+
+watch: the
+January data
+
+Japan and the United States intervened together in July, and 163-164 is where we expect them to act
+again (Andra Markets 2026-232). An intervention would not change the trend, but it takes a point or
+more off the index in a day. Third, positioning: a speculative long back above $45 billion, near the July
+peak, would make us sell rallies earlier. What would make us more bullish is an ECB that stops in
+February or a Bank of Japan that pauses, either of which would widen the gaps again. Emerging
+markets are a separate call. The Fed’s EM index has risen 6.6% since September, and in a world where
+the Fed stops first, currencies that still pay a high real rate should recover faster than the euro; those
+that do not, like the lira, will keep falling whatever the dollar does (Andra Markets 2026-194).
+Exhibit C. The dollar in 2027: desk scenarios from Wednesday’s closes
+
+DXY, endQ2
+
+DXY, end2027
+
+55% 4.50-4.75%
+
+104-108
+
+100-104
+
+gaps narrow from spring;
+yen leads
+
+AI credit bust: Fed cuts from
+summer
+
+25% 3.50-3.75%
+
+100-104
+
+95-99
+
+risk-off helps at first, then
+cuts hurt
+
+Productivity boom: US keeps
+outgrowing
+
+20% 4.25-4.50%
+
+106-110
+
+105-110
+
+deficits financed by equity
+inflows
+
+Scenario
+
+Odds
+
+Tight landing: Fed stops in
+March
+
+Fed, end2027
+
+What it looks like
+
+Source: Andra Markets FX Strategy Desk. Scenario odds and Fed paths are those of Andra Markets 2026-165 and 2026-305; the dollar
+ranges are the desk’s judgement, not market pricing.
+
+Exhibit D. The calendar into the first Fed meeting of 2027
+
+Date
+
+Event
+
+What to watch
+
+~30 Dec
+
+Minutes of the December FOMC
+
+how many wanted to say more about 2027
+
+Early Jan
+
+December payrolls
+
+a rebound adds June to the hikes
+
+13 Jan
+
+US December consumer prices
+
+core above 0.3% a month keeps the long
+safe
+
+26-27
+Jan
+
+FOMC
+
+the hike priced at about 86%
+
+4 Feb
+
+ECB, Lagarde’s last meeting; Bank of England in
+February
+
+a fourth ECB hike signalled for March
+
+Sources: Federal Reserve and ECB calendars; Andra Markets 2026-158, 2026-275, 2026-276 and 2026-305.
+
+reading: the dollar is high because the Fed hikes hardest, and it stays
+high until the Fed stops; after that the deficits and a crowded long take
+it lower, first against the yen and the euro
+Methodology and Source Notes
+Method. The ICE dollar index and exchange rates are Yahoo Finance daily closes to 23 December 2026, measured from 31 December
+2025 and dated in each market’s own time zone. The Federal Reserve’s nominal and real dollar indices, the trade balance, the current
+account, the Monthly Treasury Statement, federal debt, custody holdings, consumer prices and core PCE are from FRED; policy rates
+from FRED and the Bank of England; two-year yields from the US Treasury, the Deutsche Bundesbank and Japan’s Ministry of
+Finance; positions from the CFTC’s legacy Commitments of Traders report. The Bank of Japan’s decision, the UK two-year gilt of 17
+December, the futures pricing, the role of AI imports and the tariff ruling are from earlier Andra Markets reports, which cite their own
+sources; they are not checked again here. Dollar equivalents of futures, gaps, ratios to GDP and averages are Andra Markets
+arithmetic. Scenarios are the desk’s judgement. Data as of 24 December 2026. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve Board; FRED; US Treasury; US Census Bureau and BEA; CFTC; Deutsche Bundesbank; Japan
+Ministry of Finance; Bank of England; Yahoo Finance; Andra Markets 2026-154, 2026-158, 2026-165, 2026-194, 2026-274, 2026275, 2026-276, 2026-304 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+6 OF 6
+
+IMM long
+above $45bn
+= stretched

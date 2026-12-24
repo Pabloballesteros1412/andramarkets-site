@@ -1,0 +1,932 @@
+Andra Markets · Global Markets Research
+Equities · Electrical Equipment
+
+Thematic Research
+Report No. 2026-374 · Thursday, 24 December 2026
+
+Sector Review · GE Vernova, Vertiv, Eaton, Schneider Electric, Siemens Energy and Hubbell, closes of Wednesday
+23 December
+
+Electrical Equipment for Data
+Centres in 2026: Sold Out to
+2032, a Third Off the Highs
+The makers of turbines, transformers, switchgear and cooling for data centres have never
+had more orders, and their shares are 20% to 50% below their highs. This report covers
+orders and backlogs, turbines and transformers, results, valuation and what is new since
+our earlier reports.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of the six is up 9.9% in 2026, against 7.8% for the
+GEV backlog
+$197bn
+
+S&P 500, and 28.1% below its peak of 22 June. Every company raised its guidance this autumn. GE
+Vernova’s backlog reached $197 billion, with 122 gigawatts of gas turbines ordered or reserved, and on
+3 December its chief executive said it will be ‘sold out through ’32’ by the end of 2027; Siemens
+Energy’s backlog is €164 billion and Vertiv’s orders more than doubled. The shares fell for reasons
+outside the order books: the AI trade broke, the 3 November vote went against data centres and
+customers’ financing came into question. The orders are firm and paid for in advance; the multiple is
+priced on the customers’ customers.
+Six-stock basket, 2026
+
+GE Vernova backlog, 30
+Sep
+
++9.9%
+
+$197bn
+
+equal-weighted; −28.1%
+from 22 June peak
+
+≥$200bn in Q4; ‘at least
+$250bn’ end-2027
+
+basket +9.9%
+S&P +7.8%
+
+from highs
+−20% to −50%
+
+Gas turbines, GE Vernova
+
+Transformer prices
+
+122 GW
+
++88.9%
+
+64 GW orders + 58 GW
+reserved; ≥150 GW end2027
+
+US producer prices, Nov
+2026 v Jan 2020
+
+Exhibit 1. GE Vernova, Vertiv and Eaton against the S&P 500 in 2026 (31 December 2025 = 100), with the six-stock
+basket’s distance from its high
+GE VERNOVA (R1) 125
+
+VERTIV (R1) 115
+
+EATON (R1) 105
+
+Vertiv +132%
+by 14 May
+
+S&P 500 (R1) 108
+
+GEV high $1,174.86, 30 Jun
+200
+
+150
+125
+115
+108
+105
+
+4 Nov: the vote
+
+100
+0
+
+Six-stock basket from its 2026 high (%)
+
+basket low
+−35.3%, 20 Nov
+
+−10
+−20
+−30
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. The basket is the equal-weighted average of the six
+companies in this report, each rebased. Lower panel: basket against its running 2026 high (%). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTRICAL EQUIPMENT IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+VRT high
+$376.23, 14 May
+
+Up half by June, a third off since
+
+The group rose into the summer on the chips’ story: more data centres need more power. Vertiv peaked
+at $376.23 on 14 May, 132% up on the year; GE Vernova at $1,174.86 on 30 June; Eaton and
+Schneider on 12 August. The second half undid most of it. Chips fell 11.4% in the week to 16 October
+(Andra Markets 2026-206), Intel broke their rally on 30 October (2026-208), and on 4 November, after
+voters backed curbs on data centres in 38 of 39 local ballots, Vertiv fell 12.9%, Eaton 9.9% and GE
+Vernova 9.3% (2026-189). The basket bottomed on 20 November, 35.3% below June. December added
+a leg on financing: Vertiv and GE Vernova lost about 6.7% each on 4 December, on a report that
+OpenAI’s growth had stalled, and again on 10 December, the day of the Fed’s hike and Nscale’s
+paused campus (2026-155). They have recovered since: GE Vernova rose 8.6% on 16 December and
+19.0% since 11 December.
+
+4 Nov:
+VRT −12.9%
+GEV −9.3%
+
+Exhibit 2. Change in 2026 to 23 December: the six, other grid and power-equipment makers, and the market (%,
+local currency)
+Quanta Services
+GE Vernova
+nVent
+ABB
+Hitachi
+Vertiv
+Siemens Energy
+Siemens
+Industrial SPDR (XLI)
+S&P 500
+Eaton
+Schneider Electric
+Hubbell
+
++57.5%
++24.7%
++19.1%
++18.4%
++18.1%
++15.4%
++13.7%
++10.2%
++8.7%
++7.8%
++5.5%
+
+grid builders
+beat the
+data-hall names
+
++0.4%
+−0.2%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December for Xetra, Zurich and Tokyo) to 23 December 2026. Quanta
+Services builds grids; nVent makes enclosures and liquid cooling; ABB, Siemens and Hitachi (owner of Hitachi Energy) in Zurich,
+Frankfurt and Tokyo. Andra Markets arithmetic.
+
+2.0 Orders and Backlogs
+GEV orders
+$29.3bn, +96%
+
+Every order book a record
+
+The order books have not slowed. GE Vernova booked $29.3 billion of orders in the third quarter, up
+96% organically, $21.8 billion of them in Power, and its backlog rose $20 billion to $197 billion; it
+expects more than $200 billion by December and ‘at least $250 billion’ by the end of 2027. Siemens
+Energy took €68.1 billion of orders in its year to September, 1.54 times its revenue, and its backlog
+reached €164 billion. Eaton’s Electrical backlog rose 46% on a year and Schneider reported another
+record. Vertiv is the exception in disclosure, not in demand: its orders more than doubled, and it then
+said it will stop publishing them.
+Exhibit A. Orders and backlogs: the latest readings
+
+Company (period)
+
+Orders
+
+Change
+
+Backlog
+
+Year earlier
+
+GE Vernova (Q3)
+
+$29.3bn
+
++96% org.
+
+$197bn
+
+≈ $136bn
+
+GE Vernova Electrification (Q3)
+
+$5.4bn
+
+−9% org.
+
+$42.2bn eq.
+
+≈ $26bn
+
+Siemens Energy (FY to Sep)
+
+€68.1bn
+
++18.8% comp.
+
+€164bn
+
+€138bn
+
+Eaton (Q3)
+
+Electrical B/B 1.2
+
++39% / +51%*
+
+$26.2bn
+
+Electrical +46%
+
+Vertiv (Q3)
+
+not disclosed
+
+> +100% org.
+
+not disclosed
+
+Sources: GE Vernova releases (8-K, 28 October 2026 and earlier quarters); Siemens Energy earnings release Q4 FY2026 (11 November);
+Eaton release and Form 10-Q (3 November); Vertiv release (28 October) and call (The Singju Post). *Eaton: twelve-month rolling
+organic orders, Electrical Americas / Global. GE Vernova’s year-earlier backlog is Andra Markets arithmetic from its reported sequential
+increases.
+
+3.0 Turbines: Sold Out Into the 2030s
+Q4: 15-20 GW
+new contracts
+
+And paid for before they ship
+
+Gas turbines are the tightest market in the chain. GE Vernova’s gas backlog and slot reservations, paid
+deposits that hold a place in the factory queue, doubled in a year to 122 gigawatts at the end of
+September: 64 of firm orders and 58 of reservations. On 3 December Scott Strazik told Goldman
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTRICAL EQUIPMENT IN 2026
+
+2 OF 6
+
+Siemens Energy
+book-to-bill 1.54
+
+Sachs’s conference that the fourth quarter would bring 15 to 20 gigawatts of new contracts, against the
+13 he had promised, that it is selling slots for 2030 to 2032, and that with at least 150 gigawatts on
+contract by the end of 2027 ‘we’ll be sold out through ’32’. Siemens Energy’s Gas Services took €32.8
+billion of orders, up 45.9%, at a 16.4% margin. Price rises with the queue: Siemens Energy expects
+Gas Services revenue to grow 24% to 26% next year.
+
+slots sold
+for ’30-’32
+
+Exhibit 3. GE Vernova gas turbines: firm backlog and slot reservations by quarter (gigawatts)
+Firm backlog
+
+Slot reservations
+64
+
+63
+56
+
+60
+40
+
+40
+33
+
+53
+
+target: ≥130 GW
+by end-2026
+
+58
+
+44
+
+43
+
+29
+
+20
+0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: GE Vernova quarterly earnings releases (8-K exhibits, October 2025 to October 2026); the end-2026 and end-2027 figures are
+company targets (‘at least 130 GW’ and ‘at least 150 GW’, of which at least 90 GW in backlog), not shown as bars.
+
+SoftBank Ohio:
+< 8 GW, >50%
+paid
+
+The risk sits with the buyers. SoftBank wrote off $3.7 billion of power equipment it had prepaid for
+after its plans for OpenAI changed (Andra Markets 2026-243); GE Vernova’s contract for its Ohio site
+is just under 8 gigawatts. Strazik says more than half of its cash is already collected and shipments
+ramp only in 2028. Siemens Energy, too, says advance payments, including reservation fees, lifted its
+cash flow again. Deposits that size make the backlog safe for the seller, not every data centre behind it.
+
+4.0 Transformers and the Grid
+switchgear PPI
++13.9% y/y
+
+Prices up nine-tenths since 2020
+
+The grid is the second bottleneck. US producer prices for transformers were 88.9% higher in
+November than in January 2020 and 5.9% up on a year, and switchgear 91.0% and 13.9%. GE Vernova
+says its Electrification order prices rose by high single digits in 2026, more than it expected; that
+equipment backlog rose 60% to $42.2 billion, helped by Prolec GE, the transformer maker it bought
+out for $5.2 billion in February, and in October it agreed to buy Trench Group, which makes
+transformer bushings, for $9.0 billion. Siemens Energy’s Grid Technologies grew 26.2% with an
+18.9% margin and has €52 billion of backlog; Eaton is buying COL Group, an Italian switchgear
+maker, for €810 million.
+
+Trench: $9.0bn
+close late 2027
+
+Exhibit 4. US producer prices for transformers and for switchgear, January 2020 to November 2026 (January 2020 =
+100)
+Transformers
+
+Switchgear
+191
+189
+
+180
+160
+140
+120
+100
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: US Bureau of Labor Statistics producer price indexes via FRED (PCU335311335311, power, distribution and specialty
+transformers; PCU335313335313, switchgear and switchboard apparatus), monthly, not seasonally adjusted. Rebased by Andra Markets.
+
+December added two supports. On 3 December the President signed the Bipartisan American
+PJM 22 Dec:
+16,313 MW short Affordability and Jobs Act, which sets deadlines for environmental reviews, widens federal power to
+site transmission and makes data-centre developers plan and pay for their power; Strazik called it a
+catalyst for wind. On 22 December PJM said its 2029/30 auction cleared at the cap of $337.83 a
+megawatt-day and fell 16,313 megawatts short of its reliability requirement, more than twice the
+previous shortfalls; it blamed load growth ‘driven primarily but not entirely by data center
+development’ and proposes a backstop procurement from March. A shortage of supply is an order book
+for those who build it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTRICAL EQUIPMENT IN 2026
+
+3 OF 6
+
++32% in 2021,
++20% in 2022
+
+5.0 Inside the Data Hall
+VRT +16.5%
+on 28 Oct
+
+Vertiv, Eaton, Schneider
+
+The makers of power and cooling for the building itself grew fastest. Vertiv’s third-quarter sales rose
+61% to $4.31 billion, 55% organically, at a 25.2% adjusted operating margin; it raised its 2026 guide to
+$14.65 billion and $7.15 a share, and the shares rose 16.5% that day. In October it closed the $1.45
+billion purchase of UtilityInnovation Group, which designs microgrids for sites that cannot wait for the
+grid. Eaton’s Electrical Americas margin reached 29.8%, and Boyd Thermal, its $9.55 billion liquidcooling purchase, added 31 points to Electrical Global’s growth. Schneider’s revenue rose 16.9%
+organically to €11.46 billion and it raised its 2026 target to 12% to 14%, but its $22.6 billion cash offer
+for the software maker PTC cost it 10.0% on 5 October (Andra Markets 2026-313).
+
+6.0 Results and Guidance
+
+SU −10.0%
+on PTC, 5 Oct
+
+Guidance up across the group
+
+Exhibit B. Latest quarter and guidance
+
+Company (period)
+
+Sales
+
+Change
+
+Margin
+
+EPS* 2026 guide
+
+GE Vernova (Q3)
+
+$12.64bn
+
++27%
+
+15.4%
+EBITDA*
+
+$4.81 sales $46.5-47.5bn; FCF $16GAAP 17bn
+
+Vertiv (Q3)
+
+$4.31bn
+
++61%
+
+25.2% op.*
+
+$2.21 sales $14.65bn; EPS $7.15
+
+Eaton (Q3)
+
+$8.9bn
+
++28%
+
+25.3% seg.
+
+$3.68 org. +13-15%; EPS $13.7013.80
+
+Schneider Electric
+(Q3)
+
+€11.46bn
+
++16.9% org.
+
+n/a
+
+n/a org. +12-14%; EBITA margin
+↑100-120bp
+
+Siemens Energy (FY
+to Sep)
+
+€44.2bn
+
++15.5%
+comp.
+
+12.4%*
+
+€4.1bn NI FY27: +14-16%; margin 1416%
+
+Hubbell (Q3)
+
+$1.87bn
+
++25%
+
+25.5% op.*
+
+$5.91 EPS $20.40-20.60
+
+Sources: company releases: GE Vernova (28 October; diluted GAAP EPS), Vertiv (28 October), Eaton (3 November), Hubbell (27
+October), all 8-K exhibits via SEC EDGAR; Schneider Electric Q3 revenue release (16 October; revenue only); Siemens Energy earnings
+release Q4 FY2026 (11 November; profit margin before special items, net income just over €4.1bn). *Adjusted, as each company defines
+it, unless stated.
+
+Exhibit 5. Organic or comparable sales growth in the latest reported quarter (%)
+60.0%
+
+Vertiv: three
+times the rest
+
++55.0%
+
+40.0%
++21.5%
+
+20.0%
+0.0%
+
+Vertiv
+
+Siemens Energy
+
++19.0%
+
+Eaton
+
++18.0%
+
+GE Vernova
+
++16.9%
+
++11.0%
+
+Schneider
+
+Hubbell
+
+Sources: as Exhibit B. Siemens Energy is its fourth fiscal quarter (July to September), comparable basis; Hubbell, Eaton, Vertiv and GE
+Vernova organic; Schneider organic. Andra Markets compilation.
+
+SE: FCF
+€8.8bn
+
+Cash runs ahead of profit because customers pay up front. GE Vernova raised its 2026 free cash flow
+guide to $16 to $17 billion, about two and a half times its adjusted EBITDA, and doubled its buyback
+authorisation to $20 billion. Siemens Energy’s pre-tax free cash flow nearly doubled to €8.8 billion; it
+proposes a €2.30 dividend and up to €9 billion of buybacks by 2030, and its shares rose 10.8% on the
+results. Since 1 December it trades as Omterra, though the listed company is still Siemens Energy AG.
+Hubbell lagged: its utility business grew 5% organically and the shares fell 5.5% on the day.
+
+7.0 Valuation
+GEV 13x
+FCF guide
+
+21 to 31 times earnings
+
+On each company’s own guidance the group trades at 21 to 26 times 2026 earnings: Hubbell at 21.6
+times, Eaton 24.4 and Vertiv 26.1; Siemens Energy is at 23.0 times the net income of about €5 billion it
+expects for the year to September 2027. GE Vernova gives no earnings guide; it trades at about 13
+times its 2026 free cash flow guide, flattered by deposits, and 30.8 times analysts’ 2027 earnings.
+Guidance has outrun the shares: GE Vernova’s 2026 revenue guide rose from $41 to $42 billion last
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HUBB −5.5%
+on results
+
+ELECTRICAL EQUIPMENT IN 2026
+
+4 OF 6
+
+VRT 26x
+2026 guide
+
+December to $46.5 to $47.5 billion. On 2027 consensus Vertiv is the cheapest growth name, at about
+19 times, a sign of doubt about how long growth lasts without published orders.
+Exhibit C. The six at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+From high
+
+Market value
+
+P/E, company basis
+
+P/E, 2027 cons.
+
+GE Vernova
+
+$814.77
+
++24.7%
+
+−30.6%
+
+$216bn
+
+13.1x FCF guide
+
+30.8x
+
+Vertiv
+
+$186.97
+
++15.4%
+
+−50.3%
+
+$72bn
+
+26.1x
+
+18.9x
+
+Eaton
+
+$335.89
+
++5.5%
+
+−27.0%
+
+$130bn
+
+24.4x
+
+20.5x
+
+Schneider Electric
+
+€235.85
+
++0.4%
+
+−24.2%
+
+€139bn
+
+22.7x (2026 cons.)
+
+18.7x
+
+Siemens Energy
+
+€136.84
+
++13.7%
+
+−27.1%
+
+€115bn
+
+23.0x (FY27 NI)
+
+n/a
+
+Hubbell
+
+$443.03
+
+−0.2%
+
+−20.6%
+
+$23bn
+
+21.6x
+
+19.2x
+
+Sources: Yahoo Finance closes; ‘from high’ is from the highest close of 2026. Company basis: midpoint of 2026 adjusted EPS guidance
+(Vertiv, Eaton, Hubbell), GE Vernova’s 2026 free cash flow guide, Siemens Energy’s FY2027 net income guide of about €5bn. Consensus
+EPS from Yahoo Finance (analysts’ estimates, secondary; Schneider has no EPS guide). Shares: company filings (GE Vernova 30
+September, before further buybacks), Yahoo Finance for Schneider and Siemens Energy. Andra Markets arithmetic.
+
+8.0 What Is New Since Our Earlier Reports
+GEV +19%
+since 11 Dec
+
+Since 11 and 15 December
+
+Our report on power (Andra Markets 2026-189) left GE Vernova at $684.93 on 11 December, 41.7%
+below its high; our report on the hyperscalers’ bill (2026-178) set out $720 to $740 billion of 2026
+spending by four customers now borrowing to fund it. Both remain the frame. Since then the supply
+side has grown more certain and the demand side’s financing less so, and the shares have recovered
+part of December’s fall.
+Exhibit D. What is new since our earlier reports
+
+Then
+
+Now
+
+Source
+
+GEV $684.93, −41.7% from high (11 Dec)
+
+$814.77, −30.6%; +19.0% since
+
+Yahoo Finance
+
+PJM 2029/30 auction pending (2026-189)
+
+cap $337.83; 16,313 MW short
+
+PJM, 22 Dec
+
+GEV: ≥130 GW gas by end-2026
+
+Q4: 15-20 GW new; ≥150 GW end-2027
+
+GEV, 3 Dec
+
+GEV backlog $197bn
+
+≥$250bn by end-2027
+
+GEV, 3 Dec
+
+Permitting reform in Congress
+
+signed into law, 3 Dec
+
+Axios; ajot
+
+Siemens Energy brand
+
+Omterra from 1 Dec
+
+company
+
+Sources: Andra Markets 2026-155, 2026-178, 2026-189, 2026-243 and 2026-286; GE Vernova transcript, Goldman Sachs Industrials and
+Materials conference, 3 December 2026; PJM release, 22 December 2026; Axios and AJOT on the signing; Siemens Energy (Omterra)
+releases.
+
+9.0 Three Ways 2027 Can Go
+deposits: the
+first cushion
+
+What the deposits protect
+
+The order books make 2027 revenue largely visible; what is uncertain is 2028 and later, and that is
+what the multiples price. If the four largest customers raise spending as they have signalled and the
+independent builders keep borrowing, backlogs keep rising and the June highs come back into reach. If
+builders stall, as Nscale did, orders slow but deposits are kept and backlog converts. Only a cut in
+hyperscaler budgets would empty the queue, and the companies with the shortest order books, Vertiv
+first, would feel it first.
+Exhibit E. Three cases for 2027
+
+Case
+
+What it takes
+
+Most exposed
+
+Shares
+
+Build-out holds
+
+budgets up; builders funded
+
+none
+
+June highs in reach
+
+Builders stall
+
+Nscale-type pauses spread
+
+Vertiv, Eaton
+
+earnings must lead
+
+Budgets cut
+
+hyperscalers cut 2027 capex
+
+Vertiv; slots
+
+GEV, SE cushioned
+
+Source: Andra Markets assumptions, not company or consensus forecasts; customers as in Andra Markets 2026-178, Nscale in 2026-155.
+SE: Siemens Energy.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTRICAL EQUIPMENT IN 2026
+
+5 OF 6
+
+10.0 Our Reading
+prefer GEV
+and Siemens
+Energy
+
+deals to close
+in 2027
+
+Own the queue, not the hall
+
+We prefer the companies whose order books run furthest out and are best protected by deposits:
+GE Vernova and Siemens Energy. Their turbines and grid equipment are sold into the 2030s at rising
+prices, and their cash flow shows it. Eaton and Hubbell are steadier and fairly priced. Vertiv has the
+fastest growth, the shortest order book and now the least disclosure; we would wait for its 2027 guide
+in February. Schneider is cheap for a reason of its own, PTC. The view breaks if the hyperscalers cut
+2027 budgets or the independent data-centre builders cannot borrow; it strengthens if January’s guides
+show prices still rising.
+2027 is also a year of integration. Eaton expects to hand its vehicle business to Dana in the first four
+months and to close COL Group in the first quarter; GE Vernova’s Trench purchase is due to close late
+in the year; Schneider’s PTC offer by the third quarter. Hubbell has a new president and chief
+operating officer, Greg Gumbs, from 1 January. Each deal changes what the companies sell, and adds
+to what can slip: we would read the January and February results for whether order books are still
+growing faster than revenue, and for any customer that asks to move its place in the queue.
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Hubbell: Greg Gumbs president and COO
+
+succession at the laggard
+
+27 Jan 2027
+
+GE Vernova Q4 results
+
+margin in backlog; 2027 guide
+
+Early Feb 2027
+
+Eaton, Hubbell Q4 results (estimated)
+
+2027 guides; Dana deal close
+
+10 Feb 2027 (est.)
+
+Vertiv Q4 results
+
+first 2027 guide, without orders
+
+11 Feb 2027
+
+Siemens Energy (Omterra) Q1 FY2027
+
+slot conversions in Gas Services
+
+18 Feb 2027
+
+Schneider Electric 2026 results
+
+PTC financing; data centre growth
+
+March 2027
+
+PJM reliability backstop procurement
+
+who pays for new supply
+
+Spring 2027
+
+GE Vernova capital markets day
+
+2027-2030 guide
+
+Sources: Yahoo Finance earnings calendar (dates marked estimated are not confirmed by the companies); PJM release of 22 December
+2026 (backstop subject to FERC approval); GE Vernova transcript, 3 December 2026.
+
+reading: orders sold out to 2032, shares a third below june. the turbine
+and grid makers hold the deposits and the pricing; prefer ge vernova
+and siemens energy, wait for vertiv’s 2027 guide
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 results releases and Forms 10-Q of GE Vernova, Vertiv, Eaton and Hubbell
+(SEC EDGAR), Vertiv’s 8-Ks on UtilityInnovation Group, Eaton’s Form 425 on the Dana transaction, Siemens Energy’s earnings
+release Q4 FY2026 (11 November), Schneider Electric’s Q3 revenue release (16 October, via WebDisclosure), GE Vernova’s
+transcript of the Goldman Sachs conference of 3 December, PJM’s release of 22 December and BLS producer price indexes via
+FRED. Vertiv’s call is as transcribed by The Singju Post; the permitting law’s provisions are as reported by Axios and others, and the
+Omterra date by Turbomachinery Magazine and the company; GE Vernova’s earlier revenue guide is from its fourth-quarter 2025
+release. 2027 consensus EPS and the share counts of Schneider and Siemens Energy are from Yahoo Finance and are secondary. Share
+prices are Yahoo Finance closes to 23 December 2026. Multiples, the basket, drawdowns and rebased series are Andra Markets
+arithmetic; the three cases in Exhibit E are our assumptions, not forecasts by the companies or by analysts. Data as of 24 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. GE Vernova, Vertiv, Eaton, Hubbell (SEC EDGAR: 8-K, 10-Q, 425); Siemens Energy (Omterra); Schneider
+Electric; PJM Interconnection; US Bureau of Labor Statistics via FRED; Yahoo Finance; Axios; The Singju Post; Turbomachinery
+Magazine; Andra Markets 2026-155, 2026-178, 2026-189, 2026-206, 2026-208, 2026-243, 2026-286 and 2026-313.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ELECTRICAL EQUIPMENT IN 2026
+
+6 OF 6
+
+risk: a
+customer fails
