@@ -748,9 +748,16 @@ answer (`docs/monitor.sql` says how to add one). No paid service is used.
 - **What is kept.** The Flex token, encrypted in Supabase Vault, the last report's holdings without the account's
   number or name (`monitor_links`), and the other brokers' holdings (`monitor_books`). The files are never sent.
   Delete, or deleting the account, removes them. The browser keeps nothing.
-- **Prices.** Interactive Brokers sends its own. The rest take the site's last close and dollar rates, written into
-  the page by the build; a fund on the MSCI World or the S&P 500 moves on with its index; anything else stays at the
-  last price in the file or the price paid, and the page names it.
+- **Prices.** A share the site follows is worth its price of the minute (`assets/live-core.js`), or else its last close,
+  at the dollar rates written into the page by the build. A fund on the MSCI World or the S&P 500 moves on with its index;
+  anything else stays at Interactive Brokers' own value, the last price in the file or the price paid, and the page names it.
+- **What it says of each company** comes from `assets/monitor-facts/<n>.js`, 60 files written by the build (`monitor_facts()`),
+  of which the page loads only those of the shares held. They join the company pages' figures, the US insiders' trades
+  and `.cache/monitor/monitor.json`, which `tools/monitor_data.py` fills from Yahoo on every full deploy, the largest
+  companies first: dividends, ex-dates, next and past results, analysts and the falls of past crises.
+- **What is estimated.** Dividends ahead repeat the last twelve months'; unannounced dates are marked. "What if" uses the
+  portfolio's five-day moves over up to three years against the MSCI World, the Nasdaq 100, oil and the US 10-year yield
+  (`FACTORS` in `tools/lab_data.py`), and the weight in dollars. Past crises use only the shares already listed then.
 - **ISINs.** `data/isin.json`, written by `tools/isin_map.py` from Wikidata (CC0). A company it lacks is matched by name.
 - **When it updates.** On opening the page, if the last report is over six hours old, or with Update. Interactive
   Brokers' tokens expire; the page then asks for a new one.

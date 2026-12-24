@@ -954,16 +954,21 @@ the same day. The PDF summary still uses the four tones.
 
 **The saucer (owner-approved, 9 Dec 2026).** The setup dialog asks "Who reads it": Drones (the default) or Saucer, kept in the reader's profile as `k`. The saucer is one craft of brushed metal seen from above (`assets/analyzer-saucer.js`), with a ring of chasing lights and a dark glass dome. It takes the lead drone's place and the team is not drawn: it fires a laser from its rim to each line being underlined, four at a time, and to the finding it is on. Lasers and underlines keep the film's strong green and strong red.
 
-### Portfolio monitor (`portfolio-monitor/`; owner-approved mock, 22 Dec 2026: `docs/proposals/portfolio-monitor.html`, third pass; a closed preview)
+### Portfolio monitor (`portfolio-monitor/`; owner-approved mock, 24 Dec 2026: `docs/proposals/portfolio-monitor-site.html`; a closed preview)
 
-The reader's own brokers as one portfolio, read only (`assets/monitor.js`, `assets/monitor.css`, every rule under `.pm`). The owner turned down a page of tabs and then a system of planets: "quiero algo profesional". One dense screen on solid black, with two exceptions approved **for this page**: the terminal's panels with their own ground (`#07080a`, 1px gaps, `#1c1f22` lines) and Your fund's blue (`#4da3ff`) for the MSCI World on the chart.
+The reader's own brokers as one portfolio, read only (`assets/monitor.js`, `assets/monitor.css`, under `.pf`; the brokers' dialog under `.pm dialog`). It took the place of the terminal of 22 Dec ("muy soso") and of a page of nebulae ("demasiado ruidoso"): the owner asked for the site's own look, the companies' logos, no empty gaps and far more figures. So: the starry ground, the page title, hairlines and no panels. One exception, approved **for this page**: Your fund's blue (`#4da3ff`) for the MSCI World on the chart.
 
-- **Head:** the name (1.125rem/600), one line on the connection, then Update (Interactive Brokers only), Hide amounts and Brokers as text links. Seven figures in a row at 22px/400: Value, Last close, Gain since bought, Last 12 months, Volatility, Beta, Deepest fall.
-- **Left:** the chart (portfolio in ink, the index in blue, the distance from its high in red below, 1M to 3Y), then Holdings, a table sorted by any column. Choosing a holding puts it on the chart, with a ring on the day it was first bought and a dashed line at what was paid.
-- **Right (392px):** Allocation by sector, country or currency; Where the risk is, weight in grey over risk in ink; Next reports; Published on your holdings.
+- **Head:** the title, one sentence worked out from the portfolio, how fresh the connection and the prices are, then Update (Interactive Brokers only), Hide amounts and Brokers as text links. Under it the site's tabs: Overview, Dividends, Risk, Calendar (`#dividends` and so on in the address).
+- **Figures:** one large (up to 3.25rem) at the left and five or six at the right, each with its comparison in small.
+- **The line:** the portfolio as a white line of light over falling dust, as wide as the screen, the index in thin blue, 1M to 3Y. For a holding, a ring on the day it was bought and a dashed line at what was paid.
+- **Rays:** a list with a line of light as long as its figure (`.rays`), blue-white, or green and red when the figure is a rise or a fall. The dividends' twelve months are the same light, upright.
+- **Overview:** Holdings (sorted by any column), What moved it, Where your money is, Against the market, Next, Published on your holdings. Choosing a holding opens everything about it in the same place: Is it expensive, The business, What others do, Your purchase, News.
+- **Dividends:** month by month, who pays, next payments, whether earnings cover them, reinvesting, past years. **Risk:** What if, In past crises, What moves together (blue-white, stronger the closer to 1), Where the risk is. **Calendar:** results, ex-dividend days and the economy's dates, with why each matters to this portfolio.
+- **Blocks** go two or three abreast and are chosen so that their heights match; a block with no data is left out and its neighbour takes the width. An estimate or an expected date says so.
 - **Logos** are the company pages' own, cut from their ground and shown in white.
+- **Phones:** tables keep their main columns and the figures go three abreast.
 - **The brokers** are a dialog (owner-approved mock, 22 Dec 2026: `docs/proposals/portfolio-brokers.html`), 480px, `#0a0b0d`. Your brokers: a ruled list, each with how fresh it is, New token, New file or Edit, and Delete. Add a broker: a search field over the groups (Updates itself, From a file you download there, By hand). A file: that broker's own steps, a dashed drop area, then "Is this right?", a table whose quantity and price paid can be corrected before anything is kept. By hand: a search over the site's companies and index funds, and the same table. Errors are in ink, never red.
-- **With no broker yet** the same screen opens on the simulated broker (asked for by the owner, 22 Dec 2026), and Brokers reads Add a broker. A holding's logo and name, here and in the side lists, go to its company page; the rest of its row puts it on the chart.
+- **With no broker yet** the same screens open on the simulated broker (asked for by the owner, 22 Dec 2026), and Brokers reads Add a broker.
 - What the site has no prices for stays in the total and the table and is left out of the chart and the risk; the foot of the page names it. Nothing on the page suggests buying or selling.
 
 ### Asset versions

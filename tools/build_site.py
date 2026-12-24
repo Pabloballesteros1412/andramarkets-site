@@ -2429,6 +2429,7 @@ def risk_data():
             "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
             # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
             "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies},
+            "_yield": closes["^TNX"]["closes"][-1][1] if "^TNX" in extra else None,
             "_rates": {cur: closes[fx_symbol(cur)]["closes"][-1][1] for cur in fx}}   # units of each currency per dollar
 
 
@@ -4732,11 +4733,120 @@ def analyzer_summary_page():
                  nav=False, footer=False, scene=False, index=False, bare=("analyzer-summary.css",))
 
 
-def monitor_page(risk, cal, docs, paged=()):
-    """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 Dec 2026:
-    docs/proposals/portfolio-monitor.html and portfolio-brokers.html). assets/monitor.js asks the Edge Function
+MONITOR_DATA = ROOT / ".cache" / "monitor" / "monitor.json"
+FACT_FILES = 60  # assets/monitor-facts/<n>.js: a portfolio loads only the files its companies are in
+
+
+def fact_file(sym):
+    """The file a company's facts are in; assets/monitor.js works it out the same way."""
+    h = 0
+    for ch in sym:
+        h = (h * 31 + ord(ch)) % 9973
+    return h % FACT_FILES
+
+
+def monitor_facts(companies, cal):
+    """What the Portfolio monitor says of a holding beyond its price: its valuation against its own past and its
+    sector, its business, dividends, analysts, results and falls (tools/company_data.py, tools/monitor_data.py),
+    written to assets/monitor-facts/, and the same figures for all the companies together, weighted by size.
+    ({what the page needs of them}, None without company figures.)"""
+    if not companies:
+        return None
+    from lab_data import WORLD
+    from monitor_data import CRISES
+    from statistics import median
+    try:
+        more = json.loads(MONITOR_DATA.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        more = {}
+    try:
+        trades = json.loads((ROOT / ".cache" / "hf" / "insiders.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        trades = {}
+    deals, seen = {}, (trades.get("fetched") or "")[:10]
+    for t in trades.get("trades") or []:
+        if t.get("value") and t.get("ticker") and t["date"] <= seen:
+            d = deals.setdefault(t["ticker"], [0, 0, 0, 0])
+            k = 0 if t["code"] == "P" else 2
+            d[k] += 1
+            d[k + 1] += round(t["value"])
+    soon, today = {}, cal_today().isoformat()
+    for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
+        if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
+            soon.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
+    co, met = companies["co"], {}
+    for t in companies["order"]:
+        m = met[t] = co_metrics(co[t])
+        eps, fx = co[t].get("ttm_eps"), m["fx"]
+        # Earnings yield: earnings over price, which can be added up across holdings and is negative for a loss.
+        y = eps * fx / m["price"] * 100 if eps is not None and fx and m["price"] else None
+        m["ey"] = y if y is not None and -100 < y < 60 else None
+    rivals = {}
+    for t in companies["order"]:
+        if met[t]["pe"] and met[t]["pe"] < 200:
+            rivals.setdefault((co[t]["market"], co[t]["sector"]), []).append(met[t]["pe"])
+    r1 = lambda v: None if v is None else round(v, 1)  # noqa: E731
+    clock = lambda s: None if not s else dt.datetime.fromtimestamp(s, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")  # noqa: E731
+    files = {}
+    for t in companies["order"]:
+        rec, m, x = co[t], met[t], more.get(t) or {}
+        h, q = x.get("h") or {}, x.get("q") or {}
+        pes = [v for _, v in co_pe_hist(rec) or [] if 0 < v < 400]
+        mates = rivals.get((rec["market"], rec["sector"])) or []
+        f = {"ey": None if m["ey"] is None else round(m["ey"], 2), "rg": r1(m["revg"]), "om": r1(m["om"]), "dy": round(m["dy"], 2),
+             "ng": r1((m["ni"] / m["ni0"] - 1) * 100) if m["ni"] and m["ni0"] and m["ni0"] > 0 else None,
+             "de": None if m["de"] is None or not rec.get("dcf") else round(m["de"] / 100, 2),
+             "fc": m["fcf"] if rec.get("dcf") else None, "nd": m["net_debt"] if rec.get("dcf") else None, "cu": rec.get("fin_currency"), "fy": rec["fy"],
+             "ps": [round(sum(pes) / len(pes), 1), min(pes), max(pes)] if len(pes) >= 12 else None,
+             "pm": round(median(mates), 1) if len(mates) >= 4 else None,
+             "dv": [d for d in h.get("div") or [] if d[0] >= f"{int(today[:4]) - 7}"], "fl": h.get("falls"),
+             "dt": rec.get("div_ttm") or 0,
+             "ex": (clock(q.get("ex")) or "")[:10], "py": (clock(q.get("pay")) or "")[:10], "vo": q.get("votes"), "tg": q.get("target"),
+             "rs": x.get("e"), "cl": clock(q.get("call")), "in": deals.get(t) if rec["market"] == "us" else None}
+        nxt = soon.get(t) or ([clock(q["next"])[:10], int(q.get("est") or 0)] if q.get("next") and clock(q["next"])[:10] >= today else None)
+        f["nx"] = nxt
+        files.setdefault(fact_file(t), {})[t] = {k: v for k, v in f.items() if v not in (None, "", [])}
+    out = OUT / "assets" / "monitor-facts"
+    out.mkdir(exist_ok=True)
+    for old in out.glob("*.js"):
+        old.unlink()
+    stamp = hashlib.sha256()
+    for n in range(FACT_FILES):
+        text = json.dumps(files.get(n) or {}, separators=(",", ":"), ensure_ascii=False)
+        stamp.update(text.encode())
+        (out / f"{n}.js").write_text(f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_FACTS=window.ANDRA_FACTS||{{}})[{n}]={text};\n", encoding="utf-8")
+    # All of them together, weighted by size, in dollars.
+    whole = [(m["mcap_usd"], m) for m in met.values() if m["mcap_usd"]]
+    def mean(k):  # noqa: E306
+        have = [(w, m[k]) for w, m in whole if m.get(k) is not None]
+        return sum(w * v for w, v in have) / sum(w for w, _ in have) if have else None
+    def grown(now, was):  # noqa: E306
+        a = b = 0
+        for t, m in met.items():
+            r = m["fx"] and co[t].get("_usd") and m["fx"] * co[t]["_usd"]  # dollars for one of the currency it reports in
+            n, p = co[t]["annual"][now]["fy"], co[t]["annual"][was]["prev"]
+            if r and n is not None and p is not None:
+                a, b = a + n * r, b + p * r
+        return (a / b - 1) * 100 if b > 0 else None
+    ey = mean("ey")
+    # A lender has no operating margin: the companies that report one, their profits over their sales.
+    sales = profit = 0
+    for t, m in met.items():
+        r = m["fx"] and co[t].get("_usd") and m["fx"] * co[t]["_usd"]
+        op = co[t]["annual"]["OperatingIncome"]["fy"]
+        if r and op is not None and m["rev"]:
+            sales, profit = sales + m["rev"] * r, profit + op * r
+    return {"v": stamp.hexdigest()[:8], "files": FACT_FILES, "n": len(met), "insiders": seen,
+            "crises": [c[0] for c in CRISES], "worldFalls": ((more.get(WORLD) or {}).get("h") or {}).get("falls"),
+            "world": {"pe": round(100 / ey, 1) if ey and ey > 0 else None, "dy": round(mean("dy") or 0, 2), "om": r1(profit / sales * 100) if sales else None,
+                      "ng": r1(grown("NetIncomeCommonStockholders", "NetIncomeCommonStockholders")), "rg": r1(grown("TotalRevenue", "TotalRevenue"))}}
+
+
+def monitor_page(risk, cal, docs, paged=(), facts=None):
+    """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 and 24 Dec 2026:
+    docs/proposals/portfolio-brokers.html and portfolio-monitor-site.html). assets/monitor.js asks the Edge Function
     "monitor" (supabase/functions/monitor, docs/monitor.sql) for the holdings, and assets/monitor-files.js reads a
-    broker's file in the browser; the function answers only the accounts in monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
+    broker's file in the browser; the function answers only the accounts in monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it. facts: monitor_facts()."""
     from lab_data import WORLD
     data = pf_data(risk) or {"companies": [], "files": {}}
     last, isins = (risk or {}).get("_last") or {}, json.loads((ROOT / "data" / "isin.json").read_text(encoding="utf-8"))
@@ -4747,7 +4857,7 @@ def monitor_page(risk, cal, docs, paged=()):
         px = last.get(c["s"])
         if px and c["u"] == "GBP" and c["s"].endswith(".L"):
             px /= 100
-        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {}),
+        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or re.split(r" - |, ", co_short(c["n"]))[0], **({"g": logo.suffix[1:]} if logo else {}),
                               **({"p": round(px, 4)} if px else {}), **({"i": isins[c["s"]]} if c["s"] in isins else {}),
                               **({"x": 1} if paged and (c["s"] not in paged or co_slug(c["s"]) == "live") else {})))  # no page of its own
     today = cal_today().isoformat()
@@ -4755,34 +4865,40 @@ def monitor_page(risk, cal, docs, paged=()):
     for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
         if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
             reports.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
-    cfg = {"companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
+    # The economy's and the central banks' dates that matter most; monitor.js keeps those of the currencies held.
+    region = {"US": "US", "Euro area": "EA", "UK": "UK"}
+    econ = [[e["date"], e["title"], region[e["country"]], int("rate decision" in e["title"])]
+            for e in sorted((cal.get("events") or {}).values(), key=lambda e: (e["date"], e.get("utc") or ""))
+            if e.get("kind") == "macro" and e.get("imp") == "High" and e["country"] in region and e["date"] >= today and "press conference" not in e["title"]]
+    cfg = {"econ": econ, "facts": facts, "yield": (risk or {}).get("_yield"),
+           "companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
            "asof": data.get("asof") or "", "rates": dict((risk or {}).get("_rates") or {}, USD=1),
            "reports": reports, "docs": [{"t": d["t"], "s": d["s"], "d": d["d"], "u": d["u"], **({"x": d["x"]} if d.get("x") else {})} for d in docs[:250]]}
     payload = json.dumps(cfg, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
-    return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="pm-page">
-<div class="pm" data-pm data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
-  <section class="gate" id="gate" aria-live="polite"><h1>Portfolio monitor</h1><p>Loading your portfolio.</p></section>
-  <div class="app" id="app" hidden>
-    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Brokers</button></div>
-    <dl class="kpi" id="kpi"></dl>
-    <div class="l">
-      <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
-      <section class="hold" aria-label="Holdings"><div class="ph"><h2>Holdings</h2><span class="m">Choose a name for its company page, or the rest of the row for the chart</span></div><table><thead><tr id="hd"></tr></thead><tbody id="tb" translate="no"></tbody></table></section>
-    </div>
-    <div class="rt">
-      <section><div class="ph"><h2>Allocation</h2><span class="g"></span><div class="seg" id="al" role="group" aria-label="Allocation by"></div></div><ul class="bars" id="ab"></ul></section>
-      <section class="risk"><div class="ph"><h2>Where the risk is</h2><span class="g"></span><span class="m"><span class="sq w"></span>Weight</span><span class="m"><span class="sq"></span>Risk</span></div><ul class="bars" id="rb"></ul></section>
-      <section><div class="ph"><h2>Next reports</h2><span class="g"></span><span class="m">Weight</span></div><ul class="ev" id="ev"></ul></section>
-      <section><div class="ph"><h2>Published on your holdings</h2></div><ul class="ev" id="nw"></ul></section>
+    tabs = "".join(f'<button type="button" role="tab" id="pm-t-{k}" aria-controls="pane" aria-selected="{str(k == "overview").lower()}" data-v="{k}">{k.capitalize()}</button>'
+                   for k in ("overview", "dividends", "risk", "calendar"))
+    return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="page dd pgtabs pf pm" data-pm data-base="../" data-live-api="{esc(PROFILE_API)}" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <div class="wrap dd__grid">
+    <header class="page__head dd__head">
+      <h1 class="page__title">Portfolio monitor</h1>
+      <p class="lede" id="lede" role="status">Loading your portfolio.</p>
+      <p class="note__meta" id="meta"></p>
+      <p class="acts" id="acts" hidden><button type="button" class="lnk" id="re" hidden>Connect again</button><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Brokers</button></p>
+    </header>
+    <div class="dd__main">
+      <div class="gate" id="gate"></div>
+      <div id="app" hidden>
+        <nav class="pg-tabs" id="tabs" role="tablist" aria-label="Sections of your portfolio">{tabs}</nav>
+        <div id="pane" role="tabpanel"></div>
+        <p class="note" id="note"></p>
+      </div>
     </div>
   </div>
-  <p class="note" id="note" hidden></p>
   <dialog id="dg" aria-labelledby="dt"><div class="dg" id="db"></div></dialog>
-</div>
 <script type="application/json" id="pm-data">{payload}</script>
 </main>""",
-                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "monitor-files.js", "monitor.js"),
-                 footer=False, scene=False, index=False,
+                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "live-core.js", "monitor-files.js", "monitor.js"),
+                 index=False,
                  head=f'\n<link rel="stylesheet" href="../assets/monitor.css?v={ver("monitor.css")}">')
 
 
@@ -8423,7 +8539,7 @@ def main():
     (OUT / "analyzer" / "index.html").write_text(analyzer_page())
     (OUT / "analyzer" / "summary" / "index.html").write_text(analyzer_summary_page())
     (OUT / "portfolio-monitor").mkdir(exist_ok=True)
-    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe, set(companies["order"]) if companies else ()))
+    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe, set(companies["order"]) if companies else (), monitor_facts(companies, cal)))
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None

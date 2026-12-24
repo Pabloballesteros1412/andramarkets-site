@@ -46,7 +46,9 @@ MINOR = {"GBp": "GBP", "GBX": "GBP", "ZAc": "ZAR", "ILA": "ILS"}
 # Indices no company is measured against but a tool draws: the MSCI World, in US dollars,
 # beside the S&P 500 on the paper fund's chart (simulators/your-fund/).
 WORLD = "^990100-USD-STRD"
-EXTRA = (WORLD,)
+# The Portfolio monitor's "What if" measures a portfolio against the Nasdaq 100, oil and the US 10-year yield.
+FACTORS = ("^NDX", "CL=F", "^TNX")
+EXTRA = (WORLD,) + FACTORS
 
 
 def fx_symbol(cur):
