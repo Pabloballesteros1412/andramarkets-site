@@ -122,8 +122,8 @@ SUPABASE_URL = (os.environ.get("SUPABASE_URL", "").strip()
                 or "https://dykflnzntjqfrkiickfl.supabase.co").rstrip("/")
 SUPABASE_KEY = (os.environ.get("SUPABASE_KEY", "").strip()
                 or "sb_publishable_kztY8CEl3PeBheWcl-69Gw_AqJYFYvk")
-# The header's link to account/: "Sign in", or "Account" once THEME_BOOT has found a session.
-ACCOUNT_WORDS = '<span class="acct-out">Sign in</span><span class="acct-in">Account</span>'
+# The header's link to account/: "Sign in", or "Your account" once THEME_BOOT has found a session.
+ACCOUNT_WORDS = '<span class="acct-out">Sign in</span><span class="acct-in">Your account</span>'
 
 # Cloudflare Web Analytics (owner's choice, 9 Nov 2026): a count of visits that sets no
 # cookies and keeps nothing in the visitor's browser, so it needs no consent and the cookie
@@ -2416,7 +2416,8 @@ def risk_data():
     return {"companies": companies, "files": files, "asof": last,
             "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
             # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
-            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies}}
+            "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies},
+            "_rates": {cur: closes[fx_symbol(cur)]["closes"][-1][1] for cur in fx}}   # units of each currency per dollar
 
 
 # The portfolio the analyser opens with: (symbol, weight in %). Those not in the data are left out.
@@ -4711,6 +4712,60 @@ def analyzer_summary_page():
                  nav=False, footer=False, scene=False, index=False, bare=("analyzer-summary.css",))
 
 
+def monitor_page(risk, cal, docs, paged=()):
+    """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 Dec 2026:
+    docs/proposals/portfolio-monitor.html and portfolio-brokers.html). assets/monitor.js asks the Edge Function
+    "monitor" (supabase/functions/monitor, docs/monitor.sql) for the holdings, and assets/monitor-files.js reads a
+    broker's file in the browser; the function answers only the accounts in monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
+    from lab_data import WORLD
+    data = pf_data(risk) or {"companies": [], "files": {}}
+    last, isins = (risk or {}).get("_last") or {}, json.loads((ROOT / "data" / "isin.json").read_text(encoding="utf-8"))
+    companies = []
+    for c in data["companies"]:
+        logo = None if co_slug(c["s"]) == "live" else co_logo(c["s"])
+        # The last close; London's are in pence.
+        px = last.get(c["s"])
+        if px and c["u"] == "GBP" and c["s"].endswith(".L"):
+            px /= 100
+        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {}),
+                              **({"p": round(px, 4)} if px else {}), **({"i": isins[c["s"]]} if c["s"] in isins else {}),
+                              **({"x": 1} if paged and (c["s"] not in paged or co_slug(c["s"]) == "live") else {})))  # no page of its own
+    today = cal_today().isoformat()
+    reports = {}
+    for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
+        if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
+            reports.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
+    cfg = {"companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
+           "asof": data.get("asof") or "", "rates": dict((risk or {}).get("_rates") or {}, USD=1),
+           "reports": reports, "docs": [{"t": d["t"], "s": d["s"], "d": d["d"], "u": d["u"], **({"x": d["x"]} if d.get("x") else {})} for d in docs[:250]]}
+    payload = json.dumps(cfg, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
+    return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="pm-page">
+<div class="pm" data-pm data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <section class="gate" id="gate" aria-live="polite"><h1>Portfolio monitor</h1><p>Loading your portfolio.</p></section>
+  <div class="app" id="app" hidden>
+    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Brokers</button></div>
+    <dl class="kpi" id="kpi"></dl>
+    <div class="l">
+      <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
+      <section class="hold" aria-label="Holdings"><div class="ph"><h2>Holdings</h2><span class="m">Choose a name for its company page, or the rest of the row for the chart</span></div><table><thead><tr id="hd"></tr></thead><tbody id="tb" translate="no"></tbody></table></section>
+    </div>
+    <div class="rt">
+      <section><div class="ph"><h2>Allocation</h2><span class="g"></span><div class="seg" id="al" role="group" aria-label="Allocation by"></div></div><ul class="bars" id="ab"></ul></section>
+      <section class="risk"><div class="ph"><h2>Where the risk is</h2><span class="g"></span><span class="m"><span class="sq w"></span>Weight</span><span class="m"><span class="sq"></span>Risk</span></div><ul class="bars" id="rb"></ul></section>
+      <section><div class="ph"><h2>Next reports</h2><span class="g"></span><span class="m">Weight</span></div><ul class="ev" id="ev"></ul></section>
+      <section><div class="ph"><h2>Published on your holdings</h2></div><ul class="ev" id="nw"></ul></section>
+    </div>
+  </div>
+  <p class="note" id="note" hidden></p>
+  <dialog id="dg" aria-labelledby="dt"><div class="dg" id="db"></div></dialog>
+</div>
+<script type="application/json" id="pm-data">{payload}</script>
+</main>""",
+                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "monitor-files.js", "monitor.js"),
+                 footer=False, scene=False, index=False,
+                 head=f'\n<link rel="stylesheet" href="../assets/monitor.css?v={ver("monitor.css")}">')
+
+
 def account_page():
     """Sign in and the reader's account (account/, owner-approved mock, 2 Dec 2026): one screen
     in the homepage's language, a headline over the horizon of light (assets/horizon.js) and,
@@ -4718,10 +4773,14 @@ def account_page():
     email, the account, and the question before deleting it. Kept out of search engines."""
     # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
     menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
-    things = "".join(f'<li><a href="../{href}">{name}</a></li>' for name, href in (
-        ("Your interviews", "account/interviews/"), ("Application tracker", "application-tracker/"), ("Your fund", "simulators/your-fund/"),
-        ("Trading Simulator", "simulators/trading-simulator/"), ("Interview simulator", "interview-simulator/"),
-        ("Division test", "division-test/"), ("CV builder", "cv-builder/"), ("Forum", "forum/")))
+    # "Your account" (owner-approved mock, 24 Dec 2026: docs/proposals/your-account-ribbon.html): everything the site
+    # keeps for a reader, in two columns around a ribbon of light (assets/account-ribbon.js). The Portfolio monitor is a
+    # closed preview: account.js shows its name only to the accounts its function answers.
+    def side(key, items):
+        return f'<ul class="ya__col ya__col--{key}">' + "".join(f'<li><a class="ya__name" href="../{href}">{name}</a></li>' for name, href in items)
+    things = (side("l", (("Your fund", "simulators/your-fund/"), ("Trading account", "simulators/trading-simulator/"), ("Leagues", "leagues/")))
+              + '<li class="ya__last"><button class="ya__name" type="button" data-go="settings">Settings</button></li></ul>'
+              + side("r", (("Interviews", "account/interviews/"), ("Applications", "application-tracker/"), ("CV", "cv-builder/"), ("Division", "division-test/"))) + "</ul>")
     year = dt.datetime.now(dt.timezone.utc).year
     # "Settings." (owner-approved mock, 9 Dec 2026: docs/proposals/account-settings.html): Profile, Sign-in, Privacy
     # and Your data, reached from "Settings" under the address; a reader who signs in with no public name yet is
@@ -4763,11 +4822,9 @@ def account_page():
 <input class="acct-field" type="password" name="password" placeholder="New password" aria-label="New password" autocomplete="new-password" minlength="8" required>
 <button class="go" type="submit">Save it{HOME_ARROW}</button></form>
 <p class="acct-note" role="status">At least 8 characters.</p></div>
-<div data-view="account" hidden><p class="acct-copy" data-email></p>
-<p class="acct-row acct-row--top"><button class="acct-quiet" type="button" data-go="settings">Settings</button></p>
-<p class="acct-division" data-division hidden><span>Your division</span> <a href="../division-test/"></a> <span data-division-pct></span></p>
-<ul class="acct-links">{things}</ul>
-<button class="go" type="button" data-act="out">Sign out{HOME_ARROW}</button></div>
+<div data-view="account" hidden><p class="ya__who"><span data-email translate="no"></span><button type="button" data-act="out">Sign out</button></p>
+<canvas class="ya__ribbon" id="ya-ribbon" aria-hidden="true"></canvas>
+<nav class="ya" aria-label="Your account"><ul class="ya__col ya__col--c" data-monitor hidden><li><a class="ya__name" href="../portfolio-monitor/">Portfolio monitor</a></li></ul>{things}</nav></div>
 <div data-view="settings" hidden>
 <div class="acct-parts" role="group" aria-label="Settings" data-parts><button type="button" data-part="profile" aria-pressed="true">Profile</button><button type="button" data-part="signin" aria-pressed="false">Sign-in</button><button type="button" data-part="privacy" aria-pressed="false">Privacy</button><button type="button" data-part="data" aria-pressed="false">Your data</button></div>
 <section class="acct-pc" data-part-view="profile"><form data-form="profile" novalidate>
@@ -4848,7 +4905,7 @@ def account_page():
 </div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><button type="button" id="acct-del" hidden>Delete my account &middot;&nbsp;</button><a href="../privacy/">Privacy and cookies</a> &middot; <a href="../privacy/#storage" data-ck-open>Cookie settings</a></span>{lang_row("langs foot__langs")}</footer></section>
 </main>""",
-        home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account.js"),
+        home="../", base="../", path="account/", scripts=("space.js", "horizon.js", "account-ribbon.js", "account.js"),
         nav=False, footer=False, scene=False, index=False, bare=("home.css", "account.css"),
         head=f'\n<script>{ACCOUNT_BOOT}</script>\n<style>{HOME_VT}</style>')
 
@@ -8345,6 +8402,8 @@ def main():
     (OUT / "analyzer" / "summary").mkdir(parents=True, exist_ok=True)
     (OUT / "analyzer" / "index.html").write_text(analyzer_page())
     (OUT / "analyzer" / "summary" / "index.html").write_text(analyzer_summary_page())
+    (OUT / "portfolio-monitor").mkdir(exist_ok=True)
+    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe, set(companies["order"]) if companies else ()))
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None
@@ -8410,7 +8469,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "forum", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

@@ -725,6 +725,40 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
 - **Connecting.** In Claude: Settings, Connectors, Add custom connector, paste the address. In
   Claude Code: `claude mcp add --transport http andra <address>`. No key and no account.
 
+## Portfolio monitor
+
+`portfolio-monitor/` shows a reader their own brokers as one portfolio, read only. It is a closed preview:
+nothing links to it, search engines are told to leave it, and only the accounts in `monitor_testers` get an
+answer (`docs/monitor.sql` says how to add one). No paid service is used.
+
+- **Three ways in.** (1) Interactive Brokers: the Edge Function `monitor` (`supabase/functions/monitor/`) uses its
+  Flex Web Service: the reader defines a report there (Activity Flex Query: Account Information, Cash Report, Open
+  Positions) and gives a token and the Query ID. The service returns reports; it takes no orders. (2) A broker's own
+  download (DEGIRO's positions; every movement from Revolut, Scalable Capital, Trade Republic, Trading 212 and XTB),
+  read in the browser by `assets/monitor-files.js` and checked by the reader before it is kept. (3) By hand.
+- **With no broker yet** the page opens on a simulated one: a made-up list of shares (`MADE` in `assets/monitor.js`)
+  bought at the real closes of past days. It is made in the browser and never kept, the first real broker takes its
+  place, and the page says it is not a real account.
+- **Not connected by key:** Trading 212's API terms (6.3) forbid applications for other people without its written
+  consent; eToro and Coinbase want the application registered or approved; Kraken's and Binance's terms are unread.
+- **The files' formats** come from exports published by open source importers, not from Spanish accounts. Check each
+  broker with a real one before calling it supported.
+- **What is kept.** The Flex token, encrypted in Supabase Vault, the last report's holdings without the account's
+  number or name (`monitor_links`), and the other brokers' holdings (`monitor_books`). The files are never sent.
+  Delete, or deleting the account, removes them. The browser keeps nothing.
+- **Prices.** Interactive Brokers sends its own. The rest take the site's last close and dollar rates, written into
+  the page by the build; a fund on the MSCI World or the S&P 500 moves on with its index; anything else stays at the
+  last price in the file or the price paid, and the page names it.
+- **ISINs.** `data/isin.json`, written by `tools/isin_map.py` from Wikidata (CC0). A company it lacks is matched by name.
+- **When it updates.** On opening the page, if the last report is over six hours old, or with Update. Interactive
+  Brokers' tokens expire; the page then asks for a new one.
+- **The figures.** The chart and the risk carry today's holdings back with the site's own daily returns
+  (`assets/lab-risk-*.js`), not the account's real history.
+- **Deploying the function:** `supabase functions deploy monitor --no-verify-jwt`.
+- **Tests:** `node --test supabase/functions/monitor/test/*.test.js`.
+- **Before it opens to readers:** the privacy policy must describe it, the account's data export must include it,
+  and Interactive Brokers' terms for showing its reports to other people must be checked.
+
 ## FRED API key
 
 The dashboards, the calendar, Central banks and Recession watch read FRED through its official API
