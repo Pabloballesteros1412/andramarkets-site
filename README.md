@@ -45,6 +45,8 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `tools/legal_content.py`: the legal notice (`legal/`) and the privacy and cookies policy (`privacy/`).
 - `assets/lab.js`: ten of the eleven Lab tools (`lab/`), which run entirely in the browser. The inputs that differ from a tool's defaults are kept in the URL fragment (`#yld=5&freq=1`), never sent to the server, so a link shares a setup.
 - `assets/portfolio.js`: the eleventh, the portfolio analyser (`lab/portfolio-analyser/`): holdings entered as weights or dollar amounts, measured in US dollars in the browser. A setup that differs from the opening one is kept in the URL fragment (`#p=AAPL~18,MSFT~16&m=a`).
+- `tools/page_split_screen.py`, `assets/split.js`, `assets/split.css`: Split screen (`split-screen/`): two to four pages of the site at once, each in a frame. A page in one is marked `html.in-pane` by `THEME_BOOT` and leaves out its header, footer and sky (`assets/gear.css`); it neither asks for cookies nor counts a visit. The layout is kept in `localStorage` (`andra-split`).
+- `assets/gear.css`, `gear_menu()` in `tools/build_site.py`, `assets/lang.js`: the gear at the end of every bar, with the account, Contact, the languages and Split screen.
 - `assets/fund.js`, `assets/fund.css`: Your fund (`simulators/your-fund/`): a paper long-short fund the reader runs, marked from the Lab's daily returns (below, Lab data). Its ledger is kept by the `store` object at the top of `fund.js`, today in the browser (`localStorage`, `andra-fund`); that object is the one place to change when funds move into accounts. A ledger from before 2 Dec 2026 still opens: the new fields (a stop, a target and a thesis on a position; a trigger on an order; the fund's own limits and the fees shown) are filled in with their defaults. The page shows each company with the logo its company page publishes (`co_logo()` in `build_site.py`).
 - `assets/fed-night.js`, `assets/us-night.jpg`: the United States at night on Fed & Rates. A fragment
   shader casts each pixel's ray at the sphere from an orbit over the Gulf and reads the night lights
@@ -919,7 +921,7 @@ in all five.
   `python3 tools/i18n_translate.py auto` translates whatever is new into
   `.cache/i18n/` and the build uses it; a translation in `data/i18n/` always
   wins, so a correction is made there.
-- **Switcher:** the language code in the header and the five names in the
+- **Switcher:** the five names in the header's gear, in the
   footer and the phone menu (`assets/lang.js`). The site never redirects by
   browser language; a choice is remembered and offered once on the English
   homepage.
