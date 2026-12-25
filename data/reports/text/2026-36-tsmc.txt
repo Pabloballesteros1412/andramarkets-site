@@ -431,7 +431,7 @@ first comments on capital spending and growth in 2027, and updates on advanced p
 capacity and pricing. Because TSMC makes chips for almost every AI company, its comments
 are a read-across for Nvidia, AMD and Broadcom, which report later.
 
-verdict: the safest way to own AI chips, if you accept the
+verdict: the safest exposure to AI chips, if you accept the
 Taiwan risk
 Methodology and Source Notes
 Method. This note reviews TSMC’s results for the second quarter of 2026, reported on 16 July 2026, monthly revenue

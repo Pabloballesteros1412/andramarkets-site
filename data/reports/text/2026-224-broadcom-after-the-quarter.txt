@@ -857,21 +857,21 @@ BROADCOM AFTER THE QUARTER
 5 OF 6
 
 7.0 Our Reading
-hold; add on
-funding news
+neutral until new
+funding
 
 The best results, the cheapest multiple in years
 
 Broadcom is the cleanest way to own the AI build-out that is not Nvidia: its revenue doubled, its
-guidance rose and its multiple fell. We would hold the shares and add on evidence that its largest
-customers have financed 2027, such as completed funding for the paused campuses or Anthropic and
-OpenAI capacity coming online on schedule. We would not chase the two-day rally: the margin is
-slipping as racks replace chips, and a $125 billion outlook is a statement about other companies’
-balance sheets as much as Broadcom’s order book.
+guidance rose and its multiple fell. We are neutral on the shares; what would make us more positive
+is evidence that its largest customers have financed 2027, such as completed funding for the paused
+campuses or Anthropic and OpenAI capacity coming online on schedule. The two-day rally looks hasty:
+the margin is slipping as racks replace chips, and a $125 billion outlook is a statement about other
+companies’ balance sheets as much as Broadcom’s order book.
 
 reading: the quarter beat, the outlook rose and the multiple fell to about
-20 times the run rate. hold, add on proof that customers have funded
-2027; the risk is their financing, not demand
+20 times the run rate. neutral until customers have funded 2027; the
+risk is their financing, not demand
 Methodology and Source Notes
 Method. This report is based on Broadcom’s press release of 9 December 2026 for its fiscal fourth quarter, to 1 November 2026, and
 fiscal year. AI revenue for earlier quarters is from Broadcom’s quarterly releases and earnings calls as summarised in Andra Markets

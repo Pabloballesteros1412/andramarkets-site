@@ -32,8 +32,8 @@ back to 1.63% after the ECB’s eight cuts, and UniCredit, Intesa and BBVA are e
 tangible equity of 22% to 26%. They are paying most of it out, and the deals have moved: UniCredit
 holds just under half of Commerzbank, Intesa’s offer for Monte dei Paschi is open to 22 January and
 Crédit Agricole has proposed to merge its Italian bank into Banco BPM. Bad loans are 1.83% of the
-total. Our reading: the year’s lost lead is a verdict on the rate cycle, not on earnings; own the banks that
-pay out most of what they earn, and be wary of those priced on deals.
+total. Our reading: the year’s lost lead is a verdict on the rate cycle, not on earnings; we prefer the banks
+that pay out most of what they earn to those priced on deals.
 STOXX Europe 600 Banks
 
 STOXX Europe 600
@@ -824,8 +824,8 @@ is cheap only if it reaches its 2028 target.
 Three things would change that view. A rise in the cost of risk in Thursday’s EBA dashboard or the
 fourth-quarter results would show higher rates hurting borrowers. An ECB that hikes well past 2.75%
 would revive the old fear in reverse, of deposits repricing faster than loans. And a deal that fails, or
-succeeds at too high a price, would cost the bidder capital it would otherwise return. Each is a reason
-not to buy the sector whole.
+succeeds at too high a price, would cost the bidder capital it would otherwise return. Each is a reason to
+be selective.
 Exhibit E. What to watch, December 2026 to February 2027
 
 Date
@@ -873,7 +873,7 @@ Fourth-quarter results
 Sources: ECB; EBA; company calendars and releases; Andra Markets 2026-160. Results dates are indicative.
 
 reading: the banks lost their lead to the rate cycle, not to their
-earnings. own the payers, intesa, unicredit and bbva; be wary of banks
+earnings. we prefer the payers, intesa, unicredit and bbva, to banks
 priced on deals
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes; 15 December closes are Yahoo’s previous-close field read on 16 December, and

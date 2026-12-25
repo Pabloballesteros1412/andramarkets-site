@@ -703,20 +703,20 @@ prefer A and
 BBB away from
 AI supply
 
-Own the yield, not the top tier
+The yield, not the top tier
 
 High-grade credit ends 2026 sound and more expensive to borrow in, which is the right way round for
 a lender. Defaults are not the issue and upgrades outnumber downgrades. The issue is supply
 concentrated in a handful of the highest-rated names, and it has made the top of the ratings scale the
-worst place to be in 2026. We would own the yield, which is near the highest in three years, in single-A
-and BBB issuers outside the AI build-out, and stay underweight long-dated hyperscaler paper until
+worst place to be in 2026. We prefer the yield, which is near the highest in three years, in single-A
+and BBB issuers outside the AI build-out, and are cautious on long-dated hyperscaler paper until
 January shows what the next $2 trillion costs. The tail risk is a single name: a downgrade of Oracle to
 high yield would push about $135 billion into a market whose year of fallen angels came to $36
 billion.
 
-reading: a record year that the market absorbed at a price. own the
-5.9% yield away from the AI issuers; stay light in long hyperscaler
-bonds into January; watch Oracle’s ratings
+reading: a record year that the market absorbed at a price. we prefer
+the 5.9% yield away from the AI issuers and are cautious on long
+hyperscaler bonds; watch Oracle’s ratings
 Methodology and Source Notes
 Method. Spreads and yields are ICE BofA US Corporate Index option-adjusted spreads and effective yields, by rating, and the tenyear Treasury yield, all downloaded from FRED; FRED’s last value is for 11 December 2026, so the 14 December close is not
 included. Fund returns use Yahoo Finance adjusted closes to 14 December 2026. Oracle’s figures are from its Q2 fiscal 2027 earnings

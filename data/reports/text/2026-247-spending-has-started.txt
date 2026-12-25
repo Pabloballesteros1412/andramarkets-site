@@ -32,7 +32,7 @@ budget borrows €210.4 billion and lifts defence to €139.4 billion, yet ifo f
 infrastructure money replaced spending rather than adding to it. Industry is still shrinking, output fell
 2.8% in October and GDP grew 0.1% in the third quarter; weapons production is the exception, up
 32% this year. The two-year Bund rose 87 basis points as the ECB hiked twice; a third hike is expected
-on Thursday. Our reading: own the German companies paid by the state and the rate cycle, not the
+on Thursday. Our reading: we prefer the German companies paid by the state and the rate cycle to the
 exporters waiting for a recovery.
 DAX, 14 Dec close
 
@@ -741,20 +741,20 @@ Sources: Deutsche Bundesbank, term structure of listed Federal securities (Svens
 2026; ECB deposit facility rate (ECB Data Portal, FM.D.U2.EUR.4F.KR.DFR.LEV). Lower panel: Andra Markets arithmetic.
 
 4.0 Our Reading
-own: utilities,
+like: utilities,
 exchanges,
 insurers
 
-Own the state’s suppliers and the rate cycle
+The state’s suppliers and the rate cycle
 
 Germany’s year was a fiscal promise that markets priced early and the economy has not yet delivered.
 The defence money is real and visible in factory output, but the defence shares have already split by
 execution, and Rheinmetall shows that a budget is not a margin. The infrastructure fund is slower and
-less additional than the headline. Meanwhile the ECB is still hiking and the euro is weak. We would
-own the businesses that the state and the rate cycle pay directly, utilities, exchanges and insurers, and
-select defence suppliers with deliveries rather than promises, and stay underweight the carmakers until
-Chinese demand stops falling. Bunds look fair at 3.2%: the supply has been absorbed, and the next
-move depends on how long the ECB keeps hiking.
+less additional than the headline. Meanwhile the ECB is still hiking and the euro is weak. We prefer
+the businesses that the state and the rate cycle pay directly, utilities, exchanges and insurers, and select
+defence suppliers with deliveries rather than promises, and are cautious on the carmakers until Chinese
+demand stops falling. Bunds look fair at 3.2%: the supply has been absorbed, and the next move depends
+on how long the ECB keeps hiking.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -762,9 +762,8 @@ GERMANY IN 2026
 
 5 OF 6
 
-avoid: autos
-until China
-stabilises
+autos weak until
+China stabilises
 
 4.5 What Would Change Our View
 
@@ -822,7 +821,7 @@ the size of the year’s growth
 Sources: European Central Bank; Destatis release calendar as reported; Deutsche Finanzagentur; Andra Markets 2026-160 and 2026191. Dates marked second half or mid are estimates.
 
 reading: the fiscal turn is real but slow, and the ECB sets the Bund.
-Own what the state and the rate cycle pay for, not the exporters
+We prefer what the state and the rate cycle pay for to the exporters
 waiting for China
 Methodology and Source Notes
 Method. Index and share prices are Yahoo Finance closes to 14 December; the DAX in dollars uses Federal Reserve H.10 euro rates

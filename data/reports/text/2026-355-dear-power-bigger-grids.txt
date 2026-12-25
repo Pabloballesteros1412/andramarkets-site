@@ -30,8 +30,8 @@ held back by Italian retail margins, 13.5%. Three things did it. German baseload
 €138.74 a megawatt-hour, 67% more than a year ago, because gas sets the price; the networks, paid on
 regulated returns, grew fastest, and Iberdrola and Enel put 62% and 67% of record spending into grids;
 and offshore wind recovered, with Britain’s largest auction and Denmark’s first successful contract-fordifference round. The ten-year Bund rose about 30 basis points to 3.25% and the sector still re-rated.
-We prefer RWE and Iberdrola, would add E.ON on weakness and avoid the pure renewables until the
-US settles.
+We prefer RWE and Iberdrola, like E.ON and are cautious on the pure renewables until the US settles.
+
 Europe 600 Utilities fund,
 2026
 
@@ -785,18 +785,18 @@ Bund 3.25%:
 Engie +1.9,
 IBE −0.4
 
-Own the grids and the flexible plants
+The grids and the flexible plants
 
 The power windfall peaks in 2027. Generators have sold much of next year’s output forward at prices
 set this autumn, so 2027 earnings are largely locked in, but the forward curve falls €31 from 2027 to
 2028 as LNG supply grows, and that is the market’s warning. The grids are the durable part: regulated
 asset bases growing 10-14% a year with returns reset in 2026 do not depend on gas. We prefer RWE,
 whose contracted offshore pipeline, gas-plant contracts and trading earnings make 19 times reasonable,
-and Iberdrola, whose networks deserve a premium though 23 times leaves little room. We would add
-E.ON on weakness as a pure grid compounder. Enel and Engie are cheap for reasons: Italian retail
-margins and Belgian nuclear. Ørsted and EDP Renováveis need a calmer Washington and lower US
-rates. The risk to the sector is a fall in gas that takes German power below €100 and a Bund at 3.5%,
-which together would end the re-rating.
+and Iberdrola, whose networks deserve a premium though 23 times leaves little room. We like E.ON as a
+pure grid compounder. Enel and Engie are cheap for reasons: Italian retail margins and Belgian nuclear.
+Ørsted and EDP Renováveis need a calmer Washington and lower US rates. The risk to the sector is
+a fall in gas that takes German power below €100 and a Bund at 3.5%, which together would end the
+re-rating.
 Rates are the second test. Our economists expect a fourth ECB hike, to 3.00%, in March (Andra
 Markets 2026-276), and a ten-year Bund at 3.25% already pays more than Iberdrola’s 2.9% dividend
 yield, while Engie at 5.1% and Enel at 4.9% still offer 1.6 to 1.9 points more. That spread, not the level
@@ -920,7 +920,7 @@ Sources: company releases and calendars; ECB; Teleborsa (Enel dividend dates). E
 confirmed when this report went to press.
 
 reading: dear power pays for 2027, the grids pay for the decade. prefer
-rwe and iberdrola, add e.on on weakness; wait on ørsted and edpr until
+rwe and iberdrola, then e.on; cautious on ørsted and edpr until
 washington and rates calm
 Methodology and Source Notes
 Method. Share prices, dividends and share counts are Yahoo Finance closes to 23 December 2026, price only; the sector is the iShares

@@ -837,8 +837,8 @@ Sources: USDA APHIS and NASS calendars; WASDE 2027 schedule; company filings. Th
 had not been published when this report went to press; dates shown are the usual timing.
 
 reading: the herd is still shrinking but imports and mexico took the heat
-out of beef. live cattle 205-240¢, beef inflation 0-4%. own tyson for
-the turn in beef; hormel is cheap for a reason
+out of beef. live cattle 205-240¢, beef inflation 0-4%. we prefer tyson
+for the turn in beef; hormel is cheap for a reason
 Methodology and Source Notes
 Method. Futures and share prices are Yahoo Finance daily settlements and closes to 23 December 2026, price only; continuous frontmonth futures roll between contracts. Herd, feedlot and hog figures are from USDA NASS (‘Cattle’, 30 January 2026; ‘Cattle on
 Feed’, 18 December; ‘Quarterly Hogs and Pigs’, 23 December) and supply, use and price forecasts from WASDE-678 (10 December).

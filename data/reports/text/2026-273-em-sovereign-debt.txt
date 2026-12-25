@@ -767,8 +767,8 @@ Emerging-market sovereign debt has had a better year than its returns suggest. G
 at record pace, ratings rose, defaults stayed rare and the losses came mostly from Treasuries and the
 dollar. The problem is price, not credit. Spreads that tightened to about 187bp in September left little
 room for a quarter in which the dollar rose and foreigners sold, and they are wider since. With EMB
-yielding 7.4% and Treasuries 4.8%, the carry is real. We would own BB sovereigns, where upgrades
-are most likely, and local debt in Brazil and Colombia, where real rates are high, and we would avoid
+yielding 7.4% and Treasuries 4.8%, the carry is real. We prefer BB sovereigns, where upgrades are
+most likely, and local debt in Brazil and Colombia, where real rates are high, and are cautious on
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -843,8 +843,8 @@ first choice, and a return of the EMBI spread toward 200bp with Treasuries stabl
 the fourth-quarter selling was positioning rather than credit.
 
 reading: the credit is sound and the carry is real, but spreads pay too
-little for the weakest names. own BB sovereigns and high-real-rate local
-debt; avoid the single-B and CCC tail
+little for the weakest names. we prefer BB sovereigns and high-real-rate
+local debt to the single-B and CCC tail
 Methodology and Source Notes
 Method. Fund returns are total returns from Yahoo Finance daily closes and distributions, reinvested on the ex-date, from 31
 December 2025 to 15 December 2026; EMB’s spread, yield, duration and rating mix are from the iShares fund page as of 14

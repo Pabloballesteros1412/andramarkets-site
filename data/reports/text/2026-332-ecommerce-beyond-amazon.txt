@@ -29,8 +29,8 @@ record 17.9% of retail. The shares did not follow the volume. Sea is down 40.3% 
 MercadoLibre 24.7%, Coupang 23.1% and PDD 20.7%, because growth was bought with free
 shipping, credit and marketing, and PDD’s overseas fees fell after duty-free parcels ended. Etsy is up
 34.2%, eBay 12.9% and Shopify 10.9%, against 7.8% for the S&P 500. Investors paid for margin this
-year, not volume. Sea at about 25 times earnings, with revenue up 43%, is the one we would buy;
-Shopify, at 15 times sales, is priced for everything to go right.
+year, not volume. Sea at about 25 times earnings, with revenue up 43%, is the one we prefer; Shopify,
+at 15 times sales, is priced for everything to go right.
 Shopify GMV, Q3 2026
 
 US e-commerce, Q3 2026
@@ -717,7 +717,7 @@ breach, about $1.2 billion of customer vouchers, and a July fire at its Incheon 
 million in the quarter. On our arithmetic Shopify is worth $230 billion, about 15 times annualised
 revenue; MercadoLibre 43 times annualised nine-month earnings; Sea about 25 times, with revenue up
 43%; eBay 15.7 times its 2026 earnings guide; and PDD 6.9 times annualised earnings, with $67.9
-billion of cash. Sea is the one we would buy: Shopee’s take rate is rising, the buyback has another $1
+billion of cash. Sea is the one we prefer: Shopee’s take rate is rising, the buyback has another $1
 billion, and the risk is Monee’s credit. MercadoLibre is second, once margins stop falling. Shopify is a
 fine business at a full price. The tests are the fourth-quarter results from February, Coupang’s voucher
 costs as they are redeemed, and whether Monee’s late loans keep rising. Margins explain the year
@@ -860,8 +860,8 @@ Sources: Yahoo Finance closes; share counts from 10-Q covers and filings (Shopif
 1.792bn, Etsy 86.2m; Sea about 590m from its weighted average; PDD 1.42bn ADS equivalents from its AGM vote count); earnings from
 company releases; PDD converted at RMB6.7045 per dollar. Multiples on market value; Andra Markets arithmetic.
 
-reading: volume came easily and margin did not. buy sea at 25x, wait
-for mercadolibre's margins; shopify is priced in full
+reading: volume came easily and margin did not. we prefer sea at 25x;
+mercadolibre needs margins; shopify is priced in full
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: the third-quarter releases of Shopify, MercadoLibre, Sea,
 Coupang, eBay, Etsy and PDD, Shopify’s and Coupang’s 10-Qs, Shopify’s holiday release of 1 December, eBay’s restructuring 8-K of

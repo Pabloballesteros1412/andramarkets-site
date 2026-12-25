@@ -821,7 +821,7 @@ Prove it in 2027
 The next tests come quickly: fourth-quarter deliveries in the first days of January, results in late
 January with a capital spending plan for 2027, and the pace at which Cybercab moves beyond Austin.
 Without SpaceX, Tesla has to show that autonomy can earn money on its own balance sheet, and it has
-the cash to try. We would not buy the stock on the fall alone: 211 times earnings leaves no room for a
+the cash to try. The fall alone does not make the stock cheap: 211 times earnings leaves no room for a
 slower robotaxi roll-out, and car volumes have stalled. We would turn more positive if FSD
 subscriptions keep compounding near 15% a quarter and robotaxi revenue is disclosed, or if the price
 returns to its July low near $300, where much less of the future is in the price.
@@ -865,8 +865,8 @@ Sources: Tesla third-quarter 2026 update and 8-K of 7 December 2026; Andra Marke
 timetable and are not yet confirmed.
 
 reading: the merger is gone, the premium is not. cars stall, spending
-doubles, autonomy grows from a small base. 211x earnings: neutral, we
-would buy nearer the $300 july low
+doubles, autonomy grows from a small base. at 211x earnings we are
+neutral; the july low was near $300
 Methodology and Source Notes
 Method. This report is based on Tesla’s SEC filings: the 8-K of 7 December 2026 (end of the SpaceX talks), the 8-K of 4 December
 2026 (annual meeting votes of 3 December), the third-quarter update and 8-K of 21 October 2026, the production and deliveries 8-K
@@ -893,5 +893,5 @@ TESLA AFTER SPACEX
 
 6 OF 6
 
-neutral:
-wait for $300s
+neutral: still
+dear

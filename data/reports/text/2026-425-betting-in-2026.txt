@@ -28,8 +28,8 @@ Court considers the cases on 8 January. Money moved to the exchanges anyway. Kal
 billion in October, up from $11 billion a year ago. The sportsbooks paid to answer it: DraftKings cut
 its 2026 EBITDA guide from $700–900 million to $175–275 million and Flutter's US arm earned $3
 million in the third quarter. DraftKings is down 49.9% this year, Flutter 66.3% and Entain 36.6%,
-against +7.8% for the S&P 500. The fight is now about who regulates a bet, not who takes it. We
-would still wait: the Supreme Court and the rule's first test come in the first quarter.
+against +7.8% for the S&P 500. The fight is now about who regulates a bet, not who takes it. We are still
+neutral: the Supreme Court and the rule's first test come in the first quarter.
 DraftKings, 2026
 
 Flutter, 2026
@@ -779,7 +779,7 @@ that guide still carries $300 million of Predictions spending. Kalshi alone is v
 Either private money is too optimistic or the public shares price in a legal defeat. The outcome turns on
 the Supreme Court: if states win, the sportsbooks keep a licensed, taxed monopoly and their prediction
 spending can stop; if the CFTC wins, every state becomes open to the exchanges and the books must
-compete on price. We would wait, as in our casinos report, for the court's decision whether to take the
+compete on price. We are neutral, as in our casinos report, until the court’s decision whether to take the
 case and for the first contracts reviewed under the rule. The risks are a second year of customerfriendly results, more state taxes and the UK duty in April. BetMGM is the cleaner way to own US
 online betting: it spends little on prediction markets, earned $185 million of EBITDA in nine months
 and now sends cash to MGM and Entain, though at 8% of online sports betting it would lose least if
@@ -903,7 +903,7 @@ April, after Flutter's new chief executive gives his first full-year guide. Any 
 the trade, in either direction.
 
 reading: the exchanges took the growth and the books paid to keep up.
-wait for the supreme court before owning draftkings or flutter
+the supreme court is the test for draftkings and flutter
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: the quarterly releases and 10-Qs of DraftKings and Flutter
 Entertainment, Flutter's 8-Ks on Brazil, its credit agreement and its LSE delisting, DraftKings' 8-Ks on Predictions and its term loan,

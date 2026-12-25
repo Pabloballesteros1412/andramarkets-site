@@ -751,18 +751,17 @@ Sources: Yahoo Finance; Walmart release of 19 November 2026 and 10-Q (7,918.5m s
 not confirmed. Andra Markets arithmetic.
 
 8.0 Our Reading
-hold; prefer
-entry below 40x
 
 Right strategy, full price
 
-Walmart’s strategy is working: it is taking share online, its advertising and membership income are
+neutral: 36-40x in Walmart’s strategy is working: it is taking share online, its advertising and membership income are
 growing at rates a software company would accept, and those lines are lifting margins. But 2026 has
+the summer
 also shown the limits. The stores are not growing without e-commerce, a tenth of this year’s earnings
 came from one-off tariff refunds, and at 43 times earnings the market already prices Walmart as the
-technology company it says it is. We would hold rather than add, and look for entry closer to the 36 to
-40 times it touched in the summer. In February we would watch two things: US comparable sales back
-above 3%, and advertising growth in the US holding above 30% as the VIZIO effect fades.
+technology company it says it is. We are neutral: the price is full next to the 36 to 40 times it touched in the
+summer. In February we would watch two things: US comparable sales back above 3%, and advertising
+growth in the US holding above 30% as the VIZIO effect fades.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -775,7 +774,7 @@ and ads
 
 reading: a grocer that now earns like a platform, priced like one. online
 and ads carry the growth; the stores and the tariff refunds are the
-risk. hold, buy nearer 40x
+risk. neutral at this price
 Methodology and Source Notes
 Method. This report is based on Walmart’s filings via SEC EDGAR: the third-quarter fiscal 2027 earnings release and presentation (8K of 19 November 2026), the 10-Q for the quarter to 31 October 2026, the quarterly releases from February 2025 to August 2026, the
 8-K of 20 November 2025 with the Nasdaq transfer announcement and the 8-K of 16 November 2026. Costco figures come from its

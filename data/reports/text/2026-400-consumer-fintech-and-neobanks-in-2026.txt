@@ -822,14 +822,14 @@ SOFI
 what would
 change it
 
-Own the deposits
+The deposits
 
 The consumer fintechs had a better year in their accounts than in the market, and what separates the
 winners is funding. We prefer the two that gather their own deposits and earn high returns on them: Nu
 and SoFi, both at about 15 times earnings, Nu with a Brazilian discount that already prices the election
 and SoFi with a deposit base that will cost more in 2027 but less than any market funding. Chime is a
 good business at a full price. Affirm’s credit is clean and its multiple fair; it needs the Fed to stop.
-Upstart and Klarna depend most on outside money and on a turn in rates, and we would wait. On our
+Upstart and Klarna depend most on outside money and on a turn in rates, and we are cautious. On our
 numbers the group’s growth is not in question for 2027; its cost of funds is, and that is set in
 Washington, not in the apps.
 Two things would change this reading. A Fed pause in the first half of 2027 would help the lenders
@@ -902,8 +902,9 @@ Chime, Upstart
 
 Sources: Andra Markets 2026-305 for futures pricing; FRED (DGS2, 22 December); company releases as in Exhibits A, B and C.
 
-reading: the customers came, the money got dearer. own the depositfunded earners, nu and sofi; wait on the lenders that must sell their
-loans until the fed stops
+reading: the customers came, the money got dearer. we prefer the
+deposit-funded earners, nu and sofi, to the lenders that must sell their
+loans
 Methodology and Source Notes
 Method. This report is based on the third-quarter 2026 releases, shareholder letters and filings of SoFi, Chime, Affirm (fiscal first
 quarter 2027 and earlier letters), Upstart (release and 8-K of 20 October), Nu Holdings (6-K release and financial statements of 12
@@ -929,6 +930,6 @@ CONSUMER FINTECH AND NEOBANKS IN 2026
 
 6 OF 6
 
-avoid UPST
+UPST weak
 until the Fed
 pauses

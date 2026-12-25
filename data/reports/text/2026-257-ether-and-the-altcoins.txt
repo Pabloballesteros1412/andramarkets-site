@@ -678,9 +678,9 @@ BNB Chain
 
 46
 
-Base
-
 43
+
+Base
 
 18
 
@@ -823,17 +823,16 @@ Markets arithmetic.
 watch: exit
 queue, ETF flows
 
-Wait for the queue to clear
+The queue has to clear
 
 Ether has not broken from Bitcoin; it has amplified it. The two things that lifted it in the summer, ETF
 buying and a rising ratio to Bitcoin, have both reversed, and the fee income that would justify a higher
 value has moved to layer 2s and rival networks. Two things argue against chasing the decline. The ratio
 rose in the December crash, which suggests forced sellers have already left, and 36.5% of the supply is
 locked in staking. Against that sits the 1.4 million ether in the exit queue, about $2 billion at Monday’s
-price, which leaves through early January. We would wait for that queue to clear and for two weeks of
-ETF inflows before adding. Within the altcoins, we prefer tokens backed by fees, Hyperliquid and
-ether, to the platforms still looking for users; a further fall in Bitcoin would hit the long tail hardest
-again.
+price, which leaves through early January. We are cautious until that queue clears and the ETFs see two
+weeks of inflows. Within the altcoins, we prefer tokens backed by fees, Hyperliquid and ether, to the
+platforms still looking for users; a further fall in Bitcoin would hit the long tail hardest again.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -898,7 +897,7 @@ announced). Andra Markets 2026-154 and 2026-256.
 
 reading: the altcoins fell as leveraged Bitcoin, and only fee income held
 value. ether is cheap against its own history but not yet against its
-fees; wait for the exit queue and the ETFs
+fees; the exit queue and the ETFs decide
 Methodology and Source Notes
 Method. Prices are Yahoo Finance daily closes on UTC days to 14 December 2026, from 1 January 2024, so highs before 2024 are
 not counted. ETF flows are Farside Investors’ daily figures by fund, read from CryptoDataAPI’s monthly pages, and agree with

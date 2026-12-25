@@ -30,9 +30,9 @@ later PJM’s capacity auction cleared at its cap of $337.83 a megawatt-day and 
 short, more than twice the gap of the past two auctions. The shares rallied 18% to 25% from 11
 December, yet Constellation is still down 20.3% this year and Vistra 8.3%; only Talen, up 16.7%, is
 near a record. The developers of small reactors had no such buyers to point to: Oklo is down 71.5%
-and NuScale 79.8%, and NuScale is now worth less than its cash. Our reading: buy the contracted
-fleet, Constellation first and Vistra now that it has a PJM contract; hold Oklo as a funded option; avoid
-NuScale until a customer signs.
+and NuScale 79.8%, and NuScale is now worth less than its cash. Our reading: we prefer the contracted
+fleet, Constellation first and Vistra now that it has a PJM contract; we are neutral on Oklo, a funded
+option, and cautious on NuScale until a customer signs.
 Constellation (CEG),
 2026
 
@@ -758,22 +758,21 @@ Nov); share counts from the latest 10-Q covers. Cameco’s share count is approx
 Andra Markets arithmetic.
 
 7.0 Our Reading
-buy CEG,
-VST; hold
-OKLO
+like CEG, VST;
+OKLO neutral
 
 test: CEG’s
 2027 guide in
 February
 
-Own the contracts, rent the options
+The contracts over the options
 
 The nuclear trade of 2025 paid for everything with a reactor in it. The trade of 2026 has paid only for
 megawatts that exist and are sold, and we think that distinction lasts into 2027. Constellation remains
 our first choice: the largest fleet in PJM, contracts with Amazon, Google, Meta and Microsoft, a
-federal loan for its uprates and a valuation that is lower than a year ago. We upgrade our view of Vistra
-from avoid, as Beaver Valley gives it a large contract in PJM, away from the Texas rules we warned
-about in 2026-189. Talen has done the most and costs the most; we would hold it. Among the
+federal loan for its uprates and a valuation that is lower than a year ago. We raise our view of Vistra
+from cautious, as Beaver Valley gives it a large contract in PJM, away from the Texas rules we warned
+about in 2026-189. Talen has done the most and costs the most; we are neutral on it. Among the
 developers, Oklo has the cash to reach a first power plant and a market value close to that cash, which
 makes it a reasonable option; NuScale needs a customer before its cash is worth more than its burn.
 The risks are a Texas moratorium, a ten-year yield back above 5%, and a federal or state move to make
@@ -809,7 +808,7 @@ What would change it
 
 Constellation
 
-buy
+positive
 
 contracted PJM fleet; federal loan;
 22x
@@ -819,8 +818,7 @@ load
 
 Vistra
 
-buy (from
-avoid)
+positive
 
 Amazon at Beaver Valley; 9% FCF
 yield
@@ -829,7 +827,7 @@ a Texas moratorium on new loads
 
 Talen
 
-hold
+neutral
 
 contracted, but at a record price
 
@@ -838,7 +836,7 @@ a second hyperscaler contract
 BWX
 Technologies
 
-hold
+neutral
 
 steady growth; 30x earnings
 
@@ -847,7 +845,7 @@ orders
 
 Cameco
 
-buy (2026-252)
+positive
 
 term price at a record; Westinghouse
 
@@ -855,7 +853,7 @@ utilities delaying tenders
 
 Oklo
 
-hold
+neutral
 
 funded to a first plant; EV near
 $0.9bn
@@ -864,7 +862,7 @@ a binding power contract (upside)
 
 NuScale
 
-avoid
+cautious
 
 no order; ATM programme; cash burn
 
@@ -913,8 +911,8 @@ Sources: PJM (22 December); Andra Markets 2026-189 and 2026-252; Federal Reserve
 usual timetable and had not been announced at the time of writing.
 
 reading: the contracts went to the old reactors and the market followed
-them. buy constellation and vistra, hold talen and oklo, avoid nuscale
-until it has a customer
+them. we prefer constellation and vistra, are neutral on talen and oklo,
+and cautious on nuscale until it has a customer
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only. Contracts, guidance, buybacks, cash, losses
 and cleared capacity are from the companies’ filings on SEC EDGAR (Constellation 8-Ks of 9 November and 22 December; Vistra 8Ks of 6 November, 21 and 22 December; Talen 8-Ks of 3 and 9 November; Oklo and NuScale Forms 10-Q and 8-Ks; BWX

@@ -706,7 +706,7 @@ dollars.
 trust at
 0.81x NAV
 
-Own the fuel, then the producer
+The fuel first, then the producer
 
 The uranium market of 2026 is tighter than the share prices say. Term prices are at a record, utilities’
 coverage falls away after 2030, and the next pounds must come from greenfield mines that need $90plus contracts to be financed. What broke was liquidity: the wrappers that let investors own uranium
@@ -715,8 +715,8 @@ were sold with everything else that is volatile. The cheapest way to own the fue
 contract book will reprice upwards as old contracts roll off, to the developers and small-reactor names
 that still depend on capital markets. Kazatomprom is cheap for a reason until its auditor signs off. The
 risks are a longer bout of forced selling, a slip at Key Lake or Cigar Lake, and a spot price that drifts
-down if utilities delay tenders. We would buy the gap between the uranium price and the uranium
-stocks, starting with the trust.
+down if utilities delay tenders. We see value in the gap between the uranium price and the uranium
+stocks, above all in the trust.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -778,9 +778,9 @@ reagent supply for Kazakh output
 Sources: Cameco Q3 2026 MD&A (tenders, acid plant timing, Westinghouse); Kazatomprom announcement of 27 November; World
 Nuclear News; Constellation. Dates marked pending have not been announced.
 
-reading: the fuel is tight, the wrappers are cheap. buy the sprott trust
-below nav, then cameco; avoid the small-reactor names until capital
-markets reopen
+reading: the fuel is tight, the wrappers are cheap. we prefer the sprott
+trust below nav, then cameco; the small-reactor names need capital
+markets to reopen
 Methodology and Source Notes
 Method. Uranium prices are Cameco’s industry averages of the month-end spot and long-term prices published by UxC and
 TradeTech, to 30 November 2026; the 14 December spot figure is implied by dividing the market value of the Sprott Physical

@@ -30,8 +30,8 @@ billion in May, closed on Wednesday at $152.91, 84% above its $83 offer and abou
 Below the two leaders the rounds kept coming: Databricks at $236 billion on 16 December, Perplexity
 at $35 billion and Mistral at €21 billion. On revenue the private marks are no longer richer than the
 listed ones: OpenAI at 17–25 times its run-rate, Databricks at 29.5 and Anthropic at 25 against 54 for
-Palantir. The discount is now in the private shares, not the public ones. We would own the listed leader
-and treat private marks as stale until a round prices.
+Palantir. The discount is now in the private shares, not the public ones. We prefer the listed leader and
+see private marks as stale until a round prices.
 Anthropic, 23 Dec
 
 OpenAI, last priced round
@@ -889,15 +889,15 @@ private now
 
 two risks
 
-Own the listed leader
+The listed leader
 
 The private market set the price of AI for three years; since 19 November the public market sets it, and
 it has priced the listed leader at more than twice the private one. We read OpenAI’s $852 billion as
 stale in both directions: too low against Anthropic’s $2.04 trillion if its revenue is close to its rival’s,
 too high against a secondary market where sellers outnumber buyers thirty to one. The marks below it,
 Databricks, Mistral and Perplexity, rest on the same comparison: their multiples look reasonable only
-because Anthropic and Palantir trade higher. We would own the listed exposure, which can be sold, and
-wait for a price before paying for the private one.
+because Anthropic and Palantir trade higher. We prefer the listed exposure, which can be sold, to a private
+one that has no current price.
 
 OpenAI mark:
 stale
@@ -907,7 +907,7 @@ and, at the same time, add hundreds of billions of supply to a sector already ab
 lock-ups. And a correction in the listed stocks would pull every private mark down with it, because the
 comparison now runs from public to private. The next private round to price below its predecessor will
 tell us which way the benchmark is moving.
-We would pay a private price again after a round clears below its predecessor and still fills. Until then
+We would trust a private price again after a round clears below its predecessor and still fills. Until then
 the listed share is the cheaper way to own the theme.
 
 reading: the listed price now leads the private mark. anthropic at $2.04

@@ -746,12 +746,12 @@ INDIA IN 2026
 watch: SIP
 stoppages
 
-Indian households kept buying through every month of it. That resilience is the case for owning India,
-and the 139% premium is the case for not chasing it. We prefer the banks, which gain from higher rates
-and 20% credit growth, to IT services, whose earnings risk is structural and whose rally since July has
-been about relief. We expect the rupee to hold between 91 and 94 while the RBI stays ready to hike
-again and NRI deposits sit in its reserves, and one more quarter-point rise in February if inflation stays
-above 6%.
+Indian households kept buying through every month of it. That resilience is the case for India, and
+the 139% premium is the case against it. We prefer the banks, which gain from higher rates and 20%
+credit growth, to IT services, whose earnings risk is structural and whose rally since July has been
+about relief. We expect the rupee to hold between 91 and 94 while the RBI stays ready to hike again
+and NRI deposits sit in its reserves, and one more quarter-point rise in February if inflation stays above
+6%.
 Three things would change that view. A sustained fall in SIP contributions, or a second month in which
 more plans stop than start, would remove the floor that held the market this year; November was the
 first warning. A rebound in AI hardware would pull foreign money back to Korea and Taiwan. And the
@@ -818,8 +818,8 @@ Sources: RBI; MoSPI release calendar; AMFI; USTR notice of 25 November 2026 (via
 Dates other than the RBI and the Budget are indicative.
 
 reading: foreigners sold a record, households bought more, and the nifty
-barely moved. own india for its domestic bid, banks over IT; at 139%
-over EM, don’t chase the premium
+barely moved. we like india for its domestic bid, banks over IT; at 139%
+over EM, the premium is full
 Methodology and Source Notes
 Method. Index and share prices are Yahoo Finance daily closes; 15 December Indian closes are Yahoo’s previous-close field read on
 16 December, and returns are price returns from 31 December 2025. The rupee uses Yahoo hourly quotes at the New York close,

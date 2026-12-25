@@ -29,8 +29,8 @@ and falling 30.0% to 20 November. Quality (QUAL, +10.0%) and minimum volatility 
 +10.3%) were the steady middle. The academic factors tell the same story more sharply: to October,
 Fama and French’s value factor gained 10.6% and their profitability factor lost 11.1%, its third-worst
 start since 1963. The common thread is crowding: Micron is 20.7% of VLUE and the largest holding
-of MTUM, and the two funds’ excess returns, uncorrelated in 2025, moved together all year. We would
-hold quality and low volatility into 2027 and treat value as a memory-chip position.
+of MTUM, and the two funds’ excess returns, uncorrelated in 2025, moved together all year. We prefer
+quality and low volatility into 2027 and see value as a memory-chip bet.
 Value (VLUE), 2026 total
 
 Momentum (MTUM), 2026
@@ -824,10 +824,10 @@ and MTUM at 28.7, QUAL at 28.4 and USMV at 24.9, against 27.2 for the S&P 500 fu
 book value QUAL is the most expensive at 7.9 times. Value is cheap, but a fifth of it is one cyclical
 memory maker at the top of its cycle (Andra Markets 2026-277), so its multiple says more about
 Micron’s earnings than about value stocks. Momentum is expensive and now defensive. Into 2027,
-with the Fed still hiking and the equity market led by the same few names, we would hold quality and
-minimum volatility; USMV’s largest fall this year was 6.5%, against 11.6% for the S&P 500, and keep
-value only as a deliberate position in memory chips. 2026 rewarded cheapness and punished crowding;
-the funds that did both are the ones to watch.
+with the Fed still hiking and the equity market led by the same few names, we prefer quality and minimum
+volatility; USMV’s largest fall this year was 6.5%, against 11.6% for the S&P 500, and keep value only
+as a deliberate position in memory chips. 2026 rewarded cheapness and punished crowding; the funds
+that did both are the ones to watch.
 The risks run both ways. A second leg of the chip rally that began on 17 December would lift
 momentum and value together, because both own Micron and AMD, and would leave quality and
 minimum volatility behind, as the first half did, when USMV gained 0.9% and MTUM 38.2%. A pause
@@ -988,8 +988,8 @@ Sources: Federal Reserve calendar; Kenneth R. French data library (updated month
 marked early or late are Andra Markets expectations.
 
 reading: a value year that was partly a micron year, and a momentum
-crash made by crowding. own quality and low volatility into 2027; size
-value by what it holds
+crash made by crowding. we prefer quality and low volatility into 2027;
+value is only what it holds
 Methodology and Source Notes
 Method. Fund returns are total returns from Yahoo Finance adjusted closes (dividends reinvested) from 31 December 2025 to 23
 December 2026; index comparisons (Russell 1000 Value and Growth, the S&P 500 and its equal-weight version) are price returns.

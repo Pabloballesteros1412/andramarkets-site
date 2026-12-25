@@ -696,7 +696,7 @@ days; last close carried forward on local holidays (Tokyo base: 30 December).
 risk: Optimus
 units disclosed
 
-Buy the gears, not the faces
+The gears, not the faces
 
 Robotics in 2026 is a record year for the machines that already pay for themselves and a year of hope
 for the ones that do not yet. Installations are rising again, China is buying three in five of them, and the
@@ -706,7 +706,7 @@ humanoids prototypes. The listed humanoid names have mostly halved, yet the newe
 170 times sales. The best risk-reward is in the parts every robot needs, reducers and precision motion,
 and in the industrial makers whose orders are recovering. The upside risk is a Tesla disclosure of real
 Optimus volumes or a large external order. We prefer Fanuc and the reducer makers to Unitree and
-Agility, and would not pay for Optimus through Tesla at 211 times earnings.
+Agility, and see Optimus as dearly priced through Tesla at 211 times earnings.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -764,8 +764,8 @@ did installations reach 655,000?
 Sources: Tesla, Fanuc and Yaskawa reporting calendars; Andra Markets 2026-243 (ABB robotics); Agility Robotics merger terms (180day lock-up); IFR.
 
 reading: the robots that pay are cheap, the robots that might are not.
-own fanuc and the reducer makers; avoid unitree and agility at these
-prices; optimus is not yet in tesla’s numbers
+we prefer fanuc and the reducer makers; unitree and agility look dear;
+optimus is not yet in tesla’s numbers
 Methodology and Source Notes
 Method. Installation figures are from the International Federation of Robotics, World Robotics 2026 Executive Summary and its
 China press release of 24 September 2026; regional figures for 2015-24 are read from its Figure 2.2 in thousands. Tesla’s Optimus

@@ -793,7 +793,7 @@ for 2027-29
 prefer RSG
 and AWK
 
-Own the price setters
+The price setters
 
 The year showed that ‘defensive’ means two different things. A regulated utility’s price is set by a
 commission and its shares trade on the bond market; a hauler sets its own price and its shares trade on
@@ -803,7 +803,7 @@ Water, which earns returns of 9.7% to 10.2% on a rate base growing 8% a year, tr
 haulers’ multiples and should close its merger in the spring. Waste Management is fairly priced into its
 change of chief executive, and Waste Connections needs Chiquita Canyon resolved first. Veolia is
 cheap but carries more debt after Clean Earth. Xylem’s orders are growing faster than its revenue, so
-the next guide could surprise upward, but we would wait for it. What would change our mind: hauler
+the next guide could surprise upward, but it is not here yet. What would change our mind: hauler
 volumes falling more than 2%, which would mean a recession in the commercial customer, or a rate
 case cut below a 9.5% return. The risk to the whole group is a 10-year yield well above 5.3%, its
 October high, after the Fed meets on 26-27 January with a hike largely priced (Andra Markets 2026305).
@@ -859,8 +859,8 @@ Sources: American Water 8-Ks and Rule 425 filings; Waste Management 8-K of 26 Au
 Results dates are expected from each company’s usual timing and are not yet announced.
 
 reading: the haulers set their own price and shrugged off a 5% bond.
-own republic and american water; wait on xylem until orders turn into
-revenue
+we prefer republic and american water; neutral on xylem until orders
+turn into revenue
 Methodology and Source Notes
 Method. This report is based on the third-quarter releases of Waste Management (27 October), Republic Services (29 October), Waste
 Connections (21 October), American Water (28 October) and Xylem (27 October), their fourth-quarter 2025 releases and Waste

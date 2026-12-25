@@ -740,10 +740,9 @@ carbonate is back where it started, yet the industry is in better shape than a y
 growing by more than 70%, producers have cut capital spending and the forecast 2027 surplus is small.
 We think the price is nearer a floor than a top, because higher-cost restarted mines are unlikely to run
 for long at $12 a kilogram. We prefer Albemarle, with its Chilean brine, low debt and cost cuts, to the
-developers, and we would wait for the Jianxiawo decision and Zimbabwe’s 2027 rules before buying
-Chinese producers. The risks are more Australian and African restarts, a weaker EV market in China
-and a further revision to Chinese stocks. Lithium no longer looks like a glut, but it does not yet look
-like a shortage either.
+developers, and the Jianxiawo decision and Zimbabwe’s 2027 rules hang over the Chinese producers.
+The risks are more Australian and African restarts, a weaker EV market in China and a further revision
+to Chinese stocks. Lithium no longer looks like a glut, but it does not yet look like a shortage either.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -796,7 +795,7 @@ Sources: Trading Economics (EU cap); S&P Global (Zimbabwe); Benchmark and S&P Gl
 date has not been announced; it reported Q4 2025 on 11 February 2026.
 
 reading: the recovery is spent but the glut is not back. prefer albemarle
-to the developers; wait for jianxiawo and zimbabwe before buying china
+to the developers; jianxiawo and zimbabwe hang over china
 Methodology and Source Notes
 Method. Chinese lithium carbonate prices are from Trading Economics (spot battery-grade carbonate and futures commentary) and
 S&P Global Platts as reported; we could not check them against Guangzhou Futures Exchange data, and they are secondary. CME

@@ -812,11 +812,11 @@ and turbine capacity that is booked well into 2027. As long as that holds,
 the backlog converts into earnings whatever the multiple does. The second is the farmer’s margin: crop
 receipts rose 8.6% this year, but expenses rose faster and government payments supplied about 30% of
 net income, which is not a base for a buying spree. Steel is a third, smaller risk; at today’s prices the
-machinery makers must raise list prices in 2027 or give up margin. We would buy Caterpillar on
-weakness after its February outlook, hold Komatsu and Cummins, and wait for Deere’s first-quarter
-orders before paying 35 times. CNH’s sale of its construction arm to Kobelco and AGCO’s recovery
-from the PTx attack are company stories that can work in either case; at 26 and 18 times they need the
-farm turn to arrive on time.
+machinery makers must raise list prices in 2027 or give up margin. We prefer Caterpillar into its February
+outlook, are neutral on Komatsu and Cummins, and see Deere’s first-quarter orders as the test of a price
+of 35 times. CNH’s sale of its construction arm to Kobelco and AGCO’s recovery from the PTx attack
+are company stories that can work in either case; at 26 and 18 times they need the farm turn to arrive on
+time.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -941,9 +941,9 @@ early orders for large tractors and combines
 Sources: Komatsu release of 12 November 2026; USDA ERS release calendar. Companies have not yet confirmed fourth-quarter dates;
 timings are their usual calendar.
 
-reading: the backlog is real and the farm recovery is a forecast. own
-caterpillar at 23x and komatsu at 14x; deere at 35x a trough year has
-priced the turn already
+reading: the backlog is real and the farm recovery is a forecast. we
+prefer caterpillar at 23x and komatsu at 14x; deere at 35x a trough
+year has priced the turn already
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026; returns are price returns from 31 December 2025 (30
 December for Tokyo listings). Company figures are from results releases, Forms 10-Q and 10-K on SEC EDGAR and, for Komatsu,

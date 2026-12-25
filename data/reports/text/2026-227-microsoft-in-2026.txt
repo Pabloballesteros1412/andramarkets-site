@@ -753,18 +753,17 @@ a tenth of Microsoft’s revenue
 Sources: Microsoft 28 October call as reported; Andra Markets 2026-154 and 2026-178. Results dates are expected, not yet announced.
 
 6.0 Our Reading
-add MSFT on
-weakness
+MSFT: positive
 
 The best accounts at the worst price
 
 We think the market has thrown Microsoft out with the AI trade. It is the only hyperscaler still paying
 for its spending from cash, its backlog grew 73% in a year, its margin rose in a quarter of record
-spending and its multiple has fallen by a third. We would add to Microsoft on weakness, with one
-condition: the January results must show Azure growth of 49% or more and free cash flow still positive
-after a December quarter of more than $50 billion of spending. The risk is OpenAI. A customer that
-brings a tenth of revenue and depends on raising money could shrink its orders if its own growth stalls,
-and Microsoft does not tell investors how much of the $677 billion would go with it.
+spending and its multiple has fallen by a third. We are positive on Microsoft, with one condition: the
+January results must show Azure growth of 49% or more and free cash flow still positive after a December
+quarter of more than $50 billion of spending. The risk is OpenAI. A customer that brings a tenth of
+revenue and depends on raising money could shrink its orders if its own growth stalls, and Microsoft
+does not tell investors how much of the $677 billion would go with it.
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
 MICROSOFT IN 2026
@@ -775,7 +774,7 @@ risk: OpenAI
 funding
 
 reading: the accounts are the best of the hyperscalers, the share prices
-the openai risk. add on weakness if january shows azure ≥49% and free
+the openai risk. we are positive if january shows azure ≥49% and free
 cash flow still positive
 Methodology and Source Notes
 Method. This report is based on Microsoft’s fiscal first-quarter 2027 results release (8-K exhibit 99.1, 28 October 2026), its Form 10Q for the quarter ended 30 September 2026, its earlier 2026 results releases for the non-GAAP earnings per share, and Forms 10-K

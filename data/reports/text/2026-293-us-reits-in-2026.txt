@@ -927,18 +927,18 @@ Sources: Andra Markets 2026-154 and 2026-220 (Fed and refunding); MBA via second
 company’s usual schedule and are not yet announced.
 
 8.0 Our Reading
-own EQIX, WELL,
+like EQIX, WELL,
 PLD; watch BXP
 
 two ways
 to be wrong
 
-Own rent growth, rent the discount
+Rent growth over the discount
 
 REITs have done better than a 5% Treasury yield implied because their earnings grew and private
-buyers underwrote the floor. We would own the landlords whose rents grow faster than their cost of
-debt, data centres, senior housing and the best warehouses, and accept their high multiples, because
-their FFO is compounding at 7% to 25%. Among the cheap names, offices at 9 times FFO and Sunbelt
+buyers underwrote the floor. We prefer the landlords whose rents grow faster than their cost of debt,
+data centres, senior housing and the best warehouses, and accept their high multiples, because their
+FFO is compounding at 7% to 25%. Among the cheap names, offices at 9 times FFO and Sunbelt
 apartments at 14 are candidates for bids rather than for re-rating, and we expect more take-privates in
 2027, with Brookfield, Blue Owl and Ares all active buyers this year. The risk is the ten-year: a move
 above October’s 5.31% would raise cap rates again and hit the long-lease, slow-growth landlords
@@ -948,12 +948,12 @@ as recently as April, the laggards would gain most: a 50 basis point fall in the
 apartment REIT at 14 times FFO, with slow growth and a 5% dividend, than to a data-centre owner at
 21 to 24 times whose value rests on rents a decade out. And if the growth leaders stumble, if
 hyperscaler spending slows or senior-housing occupancy stalls, their multiples have far to fall:
-Welltower at 39 times FFO prices in years of 20% growth. We would hold the leaders in proportion,
-not in excess, and keep the cheap landlords whose balance sheets let them wait for a bid. The February
-guides will tell us which of the two worlds 2027 looks like.
+Welltower at 39 times FFO prices in years of 20% growth. We like the leaders, though not at any price,
+and the cheap landlords whose balance sheets let them wait for a bid. The February guides will tell us
+which of the two worlds 2027 looks like.
 
-reading: reits beat the market by growing, not by yielding. own rent
-growth; let private buyers close the discount on the rest
+reading: reits beat the market by growing, not by yielding. we prefer
+rent growth; private buyers can close the discount on the rest
 Methodology and Source Notes
 Method. This report is based on third-quarter 2026 results releases and supplements (8-K exhibits via SEC EDGAR) of Welltower,
 Equinix, Digital Realty, BXP, Prologis, Simon Property, Realty Income, American Tower, Public Storage and MAA, and on the merger

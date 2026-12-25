@@ -760,7 +760,7 @@ GD38
 what would
 change it
 
-Own the bonds, wait on the shares
+The bonds before the shares
 
 Argentina’s 2026 was a year of macro success and market failure. The band held without stress,
 reserves rose by $10 billion, the IMF is satisfied and inflation resumed its fall. What changed was
@@ -785,7 +785,7 @@ purchases, $613 million in December against a 2026 average of $1.4 billion a mon
 inflation. December has moved the right way on three; purchases are the exception.
 
 reading: the macro held, the politics did not. prefer the new york-law
-globales and ypf; wait on the banks until the 2027 race is clearer
+globales and ypf; cautious on the banks until the 2027 race is clearer
 Methodology and Source Notes
 Method. This report is based on the BCRA’s published series (A3500 exchange rate, gross reserves, CPI, REM expectations, TAMAR
 and private-sector loans, via its v4.0 statistics API), YPF’s third-quarter 2026 results and its 30 November relevant event on Argentina

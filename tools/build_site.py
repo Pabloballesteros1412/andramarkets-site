@@ -4008,7 +4008,7 @@ def methodology():
              "before publication. A report whose figures do not all match is held, reviewed and corrected before "
              "it is published, and its sources section says so. Opinions are marked as such and are Andra "
              "Markets' reading on the day of publication. Some research reports say which investments Andra Markets "
-             "prefers or would avoid: see <a href=\"../legal/#recommendations\">Opinions on specific investments</a>.</p>")}
+             "prefers or is cautious about: see <a href=\"../legal/#recommendations\">Opinions on specific investments</a>.</p>")}
       {sec("data", "Data sources",
            ruled([
                "<b>Prices and closes</b>: Yahoo Finance, for US and international equity indices, sector ETFs, "

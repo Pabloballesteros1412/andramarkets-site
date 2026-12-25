@@ -21,3 +21,6 @@ covers cannot be read and need one with at least `date`, `slug` and `title`.
 A PDF identical to a published one is dropped. A new file for a report
 already published (same slug) replaces it. A PDF that cannot be read stays
 here, and the workflow fails so GitHub emails you.
+
+Reports give opinions, not calls to buy, sell or hold: see "Opinions, not
+calls" in `../README.md`.

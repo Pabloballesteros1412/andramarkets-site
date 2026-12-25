@@ -1011,16 +1011,17 @@ DGRO, banks
 two ways
 to be wrong
 
-Own the growth, not the yield
+The growth, not the yield
 
 Dividend stocks had an excellent year for reasons that will not repeat on schedule: a war that lifted oil,
-and a market that punished the largest technology names for most of the year. We would not chase
-SCHD and HDV now. Their yields of about 3% pay two points less than a 10-year Treasury, and
-SCHD’s payout barely grew, so a holder relies on prices, and oil and the value tilt have already turned
-since early December. We prefer the growth side, VIG and DGRO, and within the index the companies
-that raised by more than inflation with room to keep doing so: the large banks, industrial and powerequipment makers and the utilities whose earnings data centres are lifting. The highest yields, real
-estate and option-income funds, pay the most and grew the least, and with 5% on offer in Treasuries
-we see no reason to own them for income.
+and a market that punished the largest technology names for most of the year. SCHD and HDV look full
+now. Their yields of about 3% pay two points less than a 10-year Treasury, and SCHD’s payout barely
+grew, so a holder relies on prices, and oil and the value tilt have already turned since early December.
+We prefer the growth side, VIG and DGRO, and within the index the companies that raised by more than
+inflation with room to keep doing so: the large banks, industrial and power-equipment makers and the
+utilities whose earnings data centres are lifting. The highest yields, real estate and option-income funds,
+pay the most and grew the least, and with 5% on offer in Treasuries we see little appeal in them for
+income.
 Two things would change this. A fall in Treasury yields, if inflation cools and the Fed stops after
 January, would help the highest yielders first, as it did utilities in 2024. And a second leg of the rotation
 into technology would hurt the high-dividend funds more than the growth funds, which hold Apple and
@@ -1028,8 +1029,8 @@ Microsoft. Either way, the payout record says companies can afford their dividen
 2027 is what they are worth against bonds.
 
 reading: the funds won on what they own, not on the yield. at 3%
-against a 5% treasury, own dividend growth, banks, industrials and
-utilities, not the highest yields
+against a 5% treasury, we prefer dividend growth, banks, industrials
+and utilities to the highest yields
 Methodology and Source Notes
 Method. Returns include distributions reinvested on the ex-date, from Yahoo Finance daily closes and dividend histories to the close
 of 23 December 2026. The dividend record covers the 500 companies listed as S&P 500 members on 23 December (Wikipedia list)

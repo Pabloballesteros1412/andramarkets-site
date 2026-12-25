@@ -400,8 +400,8 @@ nuclear deals
 
 reportedly agreed to buy 690 megawatts from Calvert Cliffs in Maryland. The Carnegie Endowment
 counted up to 13 gigawatts of announced hyperscaler nuclear agreements by June. Contracts like these
-turn merchant plants into something closer to annuities, which is the case for owning Constellation and
-Talen at today’s prices.
+turn merchant plants into something closer to annuities, which is the case for Constellation and Talen.
+
 Exhibit 4. Four power stocks in 2026: Vistra, Constellation, GE Vernova and Duke Energy (31 December 2025 =
 100)
 GE VERNOVA (R1) 105
@@ -683,14 +683,14 @@ been published when this report went to press.
 prefer CEG
 and Duke
 
-Own the contracts, not the queue
+The contracts, not the queue
 
 The market has stopped paying for electricity demand in general and started paying only for demand
 that has a contract and a connection. That is a sensible correction after two years in which every power
 stock traded on the same AI story. We prefer the generators whose output is already sold, Constellation
 above all, whose nuclear fleet in PJM and contracts with Google and Meta are not exposed to Texas
 politics, and the Southeastern regulated utilities, whose growth regulators have already approved. We
-would avoid Vistra and NRG until Texas writes its rules, and wait for a lower entry into GE Vernova,
+are cautious on Vistra and NRG until Texas writes its rules, and find a high price in GE Vernova,
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -707,8 +707,8 @@ centres connect if they pay for their own grid costs, which would make Vistra th
 the recovery.
 
 reading: demand is real, permission and rates are not. prefer contracted
-nuclear and southeastern regulated utilities; avoid texas merchants until
-the rules are written
+nuclear and southeastern regulated utilities; texas merchants stay
+uncertain until the rules are written
 Methodology and Source Notes
 Method. This report is based on the EIA’s Short-Term Energy Outlook of December 2026 (text and Table 7a, modelling completed on
 3 December), PJM’s announcement of 14 July 2026 on the 2028/29 auction and earlier results as reported by Utility Dive, S&P Global

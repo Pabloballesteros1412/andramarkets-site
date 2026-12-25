@@ -11,6 +11,14 @@ time and the library page links to them, newest first. These are the only
 PDFs the repo keeps and the deploy publishes: `.gitignore` and the deploy
 check in `pages.yml` refuse every other PDF.
 
+## Opinions, not calls
+
+A report may say what Andra Markets prefers, is neutral on or is cautious
+about, and why. It does not say to buy, sell, hold, add, avoid or wait for a
+price, in the text, the tables, the notes in the margin or the summary
+(owner, 25 Dec 2026). The legal notice, "Opinions on specific investments",
+says the same.
+
 ## Adding a report
 
 The usual way: drop the PDF in `inbox/` on `main` (on github.com, **Add file →

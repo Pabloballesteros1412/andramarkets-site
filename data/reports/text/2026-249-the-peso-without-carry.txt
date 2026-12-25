@@ -681,7 +681,7 @@ The peso has not fallen because Mexico broke. Remittances are growing, the trade
 and inflation is near 4%. It fell because Banxico kept cutting while the Fed began to hike, and the carry
 that had paid investors to hold it is now too thin to absorb a single bad week. We expect Banxico to
 hold at 6.25% on Thursday, probably with the same split, and USD/MXN to trade between 19.5 and
-20.5 into the first quarter. We would not buy the peso for carry until the gap widens again, through a
+20.5 into the first quarter. The peso does not pay enough carry until the gap widens again, through a
 Banxico that signals a hike or a Fed that stops. The risk to that view is the speed of the turn: with few
 longs left and remittances rising, a Fed pause would find the peso cheap and lightly owned.
 
@@ -691,9 +691,8 @@ THE PESO WITHOUT ITS CARRY
 
 5 OF 6
 
-buy below
-19 only with
-a hike bias
+below 19 only
+with a hike bias
 
 5.5 What Would Change Our View
 a hawkish
@@ -703,8 +702,8 @@ Three signals
 
 Three things would make us rethink. First, Banxico itself: if Thursday’s statement drops the ‘prolonged
 period’ language or a second member joins Mr Heath in warning about inflation, the market would
-start to price the next move as a hike, and the peso would recover part of its carry; we would then look
-for 19.0. Second, the Fed: a pause signalled in January, or a weak December payrolls report, would
+start to price the next move as a hike, and the peso would recover part of its carry; we would then
+expect 19.0. Second, the Fed: a pause signalled in January, or a weak December payrolls report, would
 turn the gap in the peso’s favour without Banxico doing anything, and with speculators holding only a
 fifth of their September position, buyers would have room to return. Third, and on the other side,
 inflation above 4% in the December figures combined with a Banxico that still talks of cuts would tell
@@ -756,7 +755,7 @@ an extension, or another year
 Sources: Banco de México; INEGI; Federal Reserve; USTR; Andra Markets 2026-154 and 2026-173.
 
 reading: the carry is gone, not the peso. Banxico holds, USD/MXN
-19.5–20.5 into Q1; buy it again only when the rate gap widens
+19.5–20.5 into Q1; it pays again only when the rate gap widens
 Methodology and Source Notes
 Method. Exchange rates are Federal Reserve H.10 noon buying rates via FRED to 11 December, with the 14 December close taken
 from Yahoo Finance hourly data at 21:00 UTC, because Yahoo’s daily foreign-exchange bars are stamped a day late; noon rates put the

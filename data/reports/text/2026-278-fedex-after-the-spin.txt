@@ -766,8 +766,8 @@ Sources: Yahoo Finance; FedEx results and 10-Q of 28 October 2026, 8-Ks of 26 Oc
 desk’s expectation, not announced. Market value uses 239m diluted shares. Andra Markets arithmetic.
 
 8.0 Our Reading
-hold; buy
-below $280
+neutral: $280 is
+15x
 
 Paid for price, waiting on margin
 
@@ -775,10 +775,10 @@ FedEx has done most of what it promised in 2026: it separated Freight, sold Supp
 billion, cut debt, bought back stock, raised its 2026 guidance and took parcel share from UPS. What it
 has not done is lift the US margin, which fell in the third quarter as fuel, wages and contractors
 absorbed a 7% rise in yield. At 16.5 times this year’s earnings the shares are not expensive, but the
-2029 target of an 8% margin is still a promise. We would hold, add below $280, about 15 times
-guidance, and judge the February results on two numbers: the US segment margin in the peak quarter
-and the first guidance for calendar 2027. For the economy, the message of the parcels is steady: flat
-volume, higher prices.
+2029 target of an 8% margin is still a promise. We are neutral, note that $280 is about 15 times guidance,
+and would judge the February results on two numbers: the US segment margin in the peak quarter and
+the first guidance for calendar 2027. For the economy, the message of the parcels is steady: flat volume,
+higher prices.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -795,7 +795,7 @@ $270-$335
 Exhibit E puts numbers on the peak quarter. If FedEx lands at the bottom of its range and the market
 values it like UPS, at 15 times, the shares would be worth about $270; at the midpoint and today’s
 multiple, about where they are; at the top of the range and 18 times, near the August high. The
-asymmetry is small, which is why we hold rather than buy at $301.
+asymmetry is small, which is why we are neutral at $301.
 Exhibit E. Three outcomes for the peak quarter, and the share prices they imply
 
 Case

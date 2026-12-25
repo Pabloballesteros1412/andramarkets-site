@@ -700,17 +700,17 @@ Pearson, Stride
 EDU ≈ 1.1x
 sales
 
-Own habits and credentials
+Habits and credentials
 
-AI has not ended paid education; it has ended paying for answers. We would own the companies
-whose product is a habit, a credential or a school place. Duolingo, because user growth near 29% with
-a 26% margin and $1.4 billion of cash gives it room to monetise later; Pearson, because tests and
-virtual schools are growing and AI raises the need to prove skills; and Stride, because the price
-assumes its enrolment losses are permanent. Coursera is a special situation: the business shrinks on a
-like-for-like basis, but the price leaves little for it beyond cash, and a 14.7% holder with a rights plan in
-force makes a bid or a fight plausible. We would not own Chegg: the cure period on its listing ends in
-January and the new business is too small to replace the old. Grand Canyon and the Chinese tutors are
-cheaper but need evidence that enrolment and growth hold in 2027.
+AI has not ended paid education; it has ended paying for answers. We prefer the companies whose
+product is a habit, a credential or a school place. Duolingo, because user growth near 29% with a 26%
+margin and $1.4 billion of cash gives it room to monetise later; Pearson, because tests and virtual schools
+are growing and AI raises the need to prove skills; and Stride, because the price assumes its enrolment
+losses are permanent. Coursera is a special situation: the business shrinks on a like-for-like basis, but the
+price leaves little for it beyond cash, and a 14.7% holder with a rights plan in force makes a bid or a fight
+plausible. Chegg is the weakest: the cure period on its listing ends in January and the new business is
+too small to replace the old. Grand Canyon and the Chinese tutors are cheaper but need evidence that
+enrolment and growth hold in 2027.
 The rest are cheaper for a reason. Grand Canyon, at 11 times this year’s adjusted earnings, has rising
 online enrolment, but revenue per student is falling and nine months of buybacks took its cash and
 investments to $162 million, so the February results must show new starts recovering. New Oriental is
@@ -723,7 +723,7 @@ EDUCATION AND EDTECH IN 2026
 
 5 OF 6
 
-avoid Chegg
+Chegg: weakest
 
 profit more than doubled. Both, though, guide to slower growth, and Gaotu’s fourth-quarter guide of
 about 5% shows where China’s cycle is heading.
@@ -799,9 +799,9 @@ Chegg: when AI does the task, the customer stops paying for it. The November AI 
 software (2026-331) spared the companies AI helps: Duolingo has risen 31.9% since its 3 November
 close.
 
-reading: ai ends paying for answers, not for learning. own duolingo,
-pearson and stride; treat coursera as an option on its cash; avoid
-chegg; watch master’s enrolment after the loan caps
+reading: ai ends paying for answers, not for learning. we prefer duolingo,
+pearson and stride; coursera is an option on its cash; chegg is the
+weakest; watch master’s enrolment after the loan caps
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance closes to Wednesday 23 December 2026, price only, in local currency. Read at source:
 Duolingo shareholder letters (Q3 2025 to Q3 2026), Coursera’s release, shareholder letter, Form 10-Q and Forms 8-K of 9 and 10

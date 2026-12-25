@@ -810,10 +810,10 @@ Gold’s 2026 has been a lesson in what drives it. The buyers who made 2025, cen
 away from the dollar and investors chasing a rising price, were still there in January; only the first
 stayed. When the Fed under Warsh turned to hikes, the real yield rose by about a point and the dollar
 by about 7%, and the price followed them down. The official sector has kept buying through the fall
-and gives gold a floor, roughly where it turned in November. We would not buy gold for a recovery
-until the real yield turns; miners with low costs are the better way to hold the metal meanwhile,
-because their margins survive at today’s price. The risk to this view is a fast Fed pause: a weak January
-payroll report or a fall in core inflation would bring the 2027 bank targets back into reach quickly.
+and gives gold a floor, roughly where it turned in November. We do not expect gold to recover until
+the real yield turns; miners with low costs look better placed than the metal meanwhile, because their
+margins survive at today’s price. The risk to this view is a fast Fed pause: a weak January payroll report
+or a fall in core inflation would bring the 2027 bank targets back into reach quickly.
 Exhibit F. The calendar for gold
 
 Date
@@ -856,7 +856,7 @@ Sources: Federal Reserve and BLS calendars as in Andra Markets 2026-154; Andra M
 the publishers’ usual timetable and were not announced at the time of writing.
 
 reading: a floor near $3,500 from the central banks, but no catalyst.
-wait for the real yield to turn before buying
+the real yield has to turn first
 Methodology and Source Notes
 Method. Gold, silver, platinum and palladium are Yahoo Finance front-month futures settlements (GC=F, SI=F, PL=F, PA=F), with
 dates taken in New York time; continuous series include contract rolls. ETF and share prices are Yahoo Finance closes. Real yields

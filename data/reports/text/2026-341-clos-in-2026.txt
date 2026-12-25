@@ -29,8 +29,8 @@ Managers used the year to cut their own funding costs, with about $267 billion o
 refinancings in the US by early December, a record $115 billion of them refinancings, while new
 issuance fell to about $164 billion from 2025’s record $209 billion. Defaults are low by payment and
 high once distressed exchanges are counted, 1.05% against 2.96% of loan issuers in November. The
-squeeze on equity is a margin problem more than a default problem. We would own AAA and AA,
-avoid BB until spreads pay more, and treat listed CLO equity at a 31-49% discount as a trade, not an
+squeeze on equity is a margin problem more than a default problem. We prefer AAA and AA, are
+cautious on BB until spreads pay more, and see listed CLO equity at a 31-49% discount as a bet, not an
 income.
 AAA CLO fund (JAAA),
 2026
@@ -736,23 +736,23 @@ Finance closes and dividend records; Oxford Lane’s $0.10 from January 2027 as 
 monthly payout times twelve over price (Oxford Lane at $0.10). Total return with distributions. Andra Markets arithmetic.
 
 8.0 Our Reading
-own AAA-AA
+prefer AAA-AA
 
 what would
 change it
 
-Own the coupon, not the residual
+The coupon, not the residual
 
 CLOs passed a real test in 2026: two sell-offs, a hiking Fed and rising distressed exchanges, and not
-one AAA or BBB fund lost money over the year. We would keep owning the top of the stack, where
-SOFR plus 1.2% on a floating coupon pays more than bills for very little default risk, and AA and A,
-where the extra spread is still paid for little extra risk. We would avoid new BB bonds until spreads
-reach the 600s, given thinning cushions and 8.5% of loans in distress. Listed CLO equity, at discounts
-of 31% for Eagle Point and 49% for Oxford Lane to their latest NAVs (Exhibit F), prices in much of
-the damage, and its headline payout yields of 24-29% say more about the price than the cash; it is a
-trade on cheaper refinancing, not a source of income, because payouts are being cut to what the deals
-actually distribute. The risk to this view is a recession that turns LMEs into losses fast enough to reach
-the BB and BBB tranches; the 17% of BBs below 101% cover is where that would show first.
+one AAA or BBB fund lost money over the year. We prefer the top of the stack, where SOFR plus 1.2%
+on a floating coupon pays more than bills for very little default risk, and AA and A, where the extra
+spread is still paid for little extra risk. We are cautious on new BB bonds until spreads reach the 600s, given
+thinning cushions and 8.5% of loans in distress. Listed CLO equity, at discounts of 31% for Eagle Point
+and 49% for Oxford Lane to their latest NAVs (Exhibit F), prices in much of the damage, and its headline
+payout yields of 24-29% say more about the price than the cash; it is a trade on cheaper refinancing, not
+a source of income, because payouts are being cut to what the deals actually distribute. The risk to this
+view is a recession that turns LMEs into losses fast enough to reach the BB and BBB tranches; the 17%
+of BBs below 101% cover is where that would show first.
 Two things would make us more positive on the equity. A pick-up in buyouts and mergers would bring
 new loans at wider margins than the repriced ones in today’s deals, and a second year of cheap
 refinancing would cut liability costs for the 2023 and 2024 vintages, which pay the most. Two would
@@ -761,9 +761,9 @@ of redemptions, and an LME cycle that spreads from building products and softwar
 borrowers that every CLO owns. The overlap of 22% means one large default is felt in hundreds of
 deals at once.
 
-reading: the structure worked. own aaa and aa for the floating coupon,
-wait on bb until 600bp, and treat listed clo equity at a deep discount as
-a trade on refinancing, not an income
+reading: the structure worked. we prefer aaa and aa for the floating
+coupon, are cautious on bb until 600bp, and see listed clo equity at a
+deep discount as a bet on refinancing, not an income
 Methodology and Source Notes
 Method. Returns are Yahoo Finance adjusted closes (distributions reinvested) from 31 December 2025 to 23 December 2026;
 distributions per share are Yahoo Finance dividend records. Eagle Point Credit’s NAV estimates are from its Forms 8-K; Oxford

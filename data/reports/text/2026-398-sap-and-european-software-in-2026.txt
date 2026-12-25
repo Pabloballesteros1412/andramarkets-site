@@ -29,8 +29,8 @@ quarter, its cloud revenue 25%, and it crossed €10 billion of quarterly revenu
 grew 11% and Nemetschek 14.6% organically. What broke was the price. SAP traded at 33.9 times its
 non-IFRS earnings at the start of the year and trades at 27.8 now; Nemetschek went from 43 to 21. The
 market no longer pays a premium for a European software name until AI shows up in its revenue rather
-than its costs. SAP is the one we would own; Nemetschek is the cheapest it has been in years and the
-most exposed to the doubt.
+than its costs. SAP is the one we prefer; Nemetschek is the cheapest it has been in years and the most
+exposed to the doubt.
 European software basket,
 2026
 
@@ -772,30 +772,30 @@ SAP AND EUROPEAN SOFTWARE IN 2026
 5 OF 6
 
 8.0 Valuation and Our Reading
-SAP: own
+SAP: prefer
 
 what would
 change it
 
-Own the backlog
+The backlog
 
 The year did not show that AI hurts European software. It showed that the market will not pay in
 advance for it to help. SAP has the best case: a backlog growing 26% for four quarters, a buyback of
 up to €10 billion of which €4.2 billion was spent by September at €164.79 a share, and guidance that
 total revenue growth will accelerate in 2027 with costs growing at 80% to 90% of revenue. At 27.8
-times trailing earnings it is no longer priced as a scarcity. We would own SAP into its fourth-quarter
-report in January, the same report that broke it this year. Nemetschek at 21 times is the cheapest growth
-in the group, but its organic growth is slowing and HCSS has to prove itself; we would wait for the
-2027 guide. Sage at 23 times is fairly priced for 10% growth. Dassault at 17 times is cheap for a
-reason, with 4% to 5% growth. Capgemini at 10 times prices in deflation; Atos is a recovery, not an
-investment.
+times trailing earnings it is no longer priced as a scarcity. We prefer SAP into its fourth-quarter report
+in January, the same report that broke it this year. Nemetschek at 21 times is the cheapest growth
+in the group, but its organic growth is slowing and HCSS has to prove itself; the 2027 guide is the test.
+Sage at 23 times is fairly priced for 10% growth. Dassault at 17 times is cheap for a reason, with 4% to
+5% growth. Capgemini at 10 times prices in deflation; Atos is a recovery, not an investment.
+
 Three things would change this reading. A slower current cloud backlog in SAP’s January report,
 below the mid-20s at constant currencies, would say the 2027 acceleration is at risk and would cost
 SAP the rating it has left. A first disclosure of AI revenue by any of the four, with numbers rather than
 adjectives, would do the opposite, and SAP’s move to price agents by the action makes it the likeliest
 to give one. And a fourth ECB hike with a stronger dollar would keep European multiples low
-whatever the companies report. We would add to Nemetschek only after its 2027 guide, and to
-Capgemini only if bookings grow faster than revenue.
+whatever the companies report. We would turn positive on Nemetschek only after its 2027 guide, and
+on Capgemini only if bookings grow faster than revenue.
 Exhibit E. The calendar for European software
 
 Date
@@ -837,9 +837,9 @@ AI in net revenue retention
 Sources: company financial calendars and usual timetables (dates for 2027 results not all confirmed); ECB meeting calendar; Andra
 Markets 2026-381 for the ECB expectation.
 
-reading: the growth held and the rating fell. own sap for its backlog;
-wait on nemetschek's 2027 guide; sage is fair, dassault cheap for a
-reason, capgemini priced for deflation
+reading: the growth held and the rating fell. we prefer sap for its
+backlog; nemetschek’s 2027 guide is the test; sage is fair, dassault cheap
+for a reason, capgemini priced for deflation
 Methodology and Source Notes
 Method. This report is based on SAP’s quarterly statements for the fourth quarter of 2025 and the first three quarters of 2026 (Form 6K exhibits 99.1 via SEC EDGAR) and its 2026 AGM results; Dassault Systèmes’ releases of 11 February and 28 October (3ds.com);
 Nemetschek’s release of 5 November (EQS); Sage’s full-year results (RNS 7692D, 19 November); Capgemini’s 2025 results and

@@ -29,8 +29,8 @@ weaker pound for AstraZeneca, which fell 9.0% on 3 August when the Financial Tim
 with Bristol Myers Squibb; and for GSK, a slowing vaccine business and an HIV franchise that loses
 dolutegravir’s patents from 2028. The result is a wide gap in price: GSK trades at about 10 times this
 year’s core earnings and AstraZeneca at about 17. Both deals with Washington are signed, so the gap is
-now about pipelines, not tariffs. We prefer AstraZeneca for growth and hold GSK for its 3.6% yield
-until the 2027 guide shows the HIV bridge.
+now about pipelines, not tariffs. We prefer AstraZeneca for growth and are neutral on GSK, with its
+3.6% yield, until the 2027 guide shows the HIV bridge.
 AstraZeneca, 2026 to 23
 Dec
 
@@ -829,11 +829,11 @@ Pay for breadth, wait for the bridge
 Nothing in 2026 broke either thesis. AstraZeneca is a broad growth company that had an unlucky year
 in the share price: its failures were in add-on indications, its approvals were new medicines, and its
 core EPS grew in the teens. At 17 times it is cheaper than the US growers and dearer than the European
-average, and we would buy it at this level; the Bristol Myers episode is the risk to watch, because a
+average, and we are positive at this level; the Bristol Myers episode is the risk to watch, because a
 large share-funded deal would dilute exactly the growth investors pay for. GSK is doing the right
 things under Luke Miels, buying approved or near-approved assets and cutting costs, but its growth
 depends on specialty medicines outrunning a vaccine slowdown and, from 2028, the loss of
-dolutegravir. At 10 times with a 3.6% yield we would hold it.
+dolutegravir. At 10 times with a 3.6% yield we are neutral.
 Two things would change this. For GSK, a 2027 guide in February that keeps core EPS growth near
 the top of 7–9% while R&D rises would show that the HIV bridge is funded, and would justify a
 higher multiple. For AstraZeneca, more failures among the 2027 readouts, or a return of merger talk,
@@ -841,9 +841,9 @@ would undercut the premium. The pound matters too: both earn most of their profi
 sterling’s 5% fall against the dollar this year has propped up the London prices. Washington is no
 longer the swing factor for either until 2029.
 
-reading: both delivered, neither was paid. buy astrazeneca for breadth
-of growth; hold gsk for the yield until the 2027 guide shows how it
-crosses dolutegravir
+reading: both delivered, neither was paid. we prefer astrazeneca for
+breadth of growth; neutral on gsk, for the yield, until the 2027 guide
+shows how it crosses dolutegravir
 Methodology and Source Notes
 Method. This report is based on AstraZeneca’s and GSK’s results and announcements filed as Forms 6-K on SEC EDGAR:
 AstraZeneca’s full-year 2025 (10 February), first-quarter, half-year and nine-month 2026 results (29 April, 27 July, 30 October), its
@@ -871,5 +871,5 @@ ASTRAZENECA AND GSK IN 2026
 
 6 OF 6
 
-GSK: hold
-for yield
+GSK: fair, for
+its yield

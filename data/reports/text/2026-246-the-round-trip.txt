@@ -748,7 +748,7 @@ Sources: Seoul Economic Daily (28 February 2026); Asiae and PwC Korea on the div
 reported law.
 
 5.0 Our Reading
-own: hynix,
+prefer: hynix,
 Samsung, banks
 
 A memory forecast, priced as a certainty

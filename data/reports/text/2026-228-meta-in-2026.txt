@@ -736,18 +736,18 @@ Sources: Yahoo Finance; Meta results of 21 October 2026 (diluted shares 2,573m);
 watch: 2027
 capex, Q4 FCF
 
-Own the ads, wait for the number
+The ads are proven, the number is not
 
 Meta is two companies in one share. The advertising business is growing a quarter a year at prices it
 sets, and at about 20 times earnings it is cheap. The superintelligence project is being funded with
 borrowed and promised money and has no revenue line of its own. Unlike Amazon, Microsoft and
 Alphabet, Meta has no cloud to rent out the capacity it builds, so every dollar must come back through
-ads or new products. We would hold rather than add before the fourth-quarter results in late January,
-when Meta should give its first 2027 spending figure. A number near this year’s, with free cash flow
-back above zero, would re-rate the shares; a higher one financed by more equity would keep them
-where they are. The Class C trial in April is the other date that matters.
+ads or new products. We are neutral before the fourth-quarter results in late January, when Meta should
+give its first 2027 spending figure. A number near this year’s, with free cash flow back above zero, would
+re-rate the shares; a higher one financed by more equity would keep them where they are. The Class C
+trial in April is the other date that matters.
 
-reading: the ads earn the capital, superintelligence borrows it. hold
+reading: the ads earn the capital, superintelligence borrows it. neutral
 before the 2027 capex number in late january; the shares re-rate only
 if cash flow turns positive again
 Methodology and Source Notes

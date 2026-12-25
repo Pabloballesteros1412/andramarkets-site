@@ -768,14 +768,14 @@ Pay for deliveries, not for backlog
 The rearmament trade has matured from a bet on budgets into a test of delivery. Demand is voted and
 long, so the risk has moved to execution: contracts that slip, programmes that are cancelled, margins
 diluted by cheaper products. We prefer the companies whose products are scarce and whose cash is
-coming in, Saab, Thales and BAE Systems, and we would pay up for air defence and sensors.
-Rheinmetall is now the cheapest large name in Europe and its backlog is real, but we would wait for
-the Arminius contract and a quarter of positive cash flow before buying. A Ukraine ceasefire would be
-a buying opportunity for the scarce names, not for those already late on their deliveries.
+coming in, Saab, Thales and BAE Systems, above all in air defence and sensors. Rheinmetall is now the
+cheapest large name in Europe and its backlog is real, but the case still needs the Arminius contract and
+a quarter of positive cash flow. A Ukraine ceasefire would be a buying opportunity for the scarce names,
+not for those already late on their deliveries.
 
 r
 reading: the money is voted, so the market now pays for deliveries. prefe
-saab, thales and bae; wait for arminius and cash before rheinmetall
+saab, thales and bae; rheinmetall needs arminius and cash
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -783,8 +783,8 @@ EUROPE’S DEFENCE STOCKS IN 2026
 
 5 OF 6
 
-RHM: wait for
-Arminius
+RHM: Arminius
+decides
 
 Methodology and Source Notes
 Method. Share prices, market values and trailing price-to-earnings ratios are from Yahoo Finance as of 11 December 2026, in local

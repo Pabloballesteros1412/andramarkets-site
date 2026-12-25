@@ -725,7 +725,7 @@ net retention
 usage over
 seats
 
-Own the meters, not the turnstiles
+The meters, not the turnstiles
 
 We read 2026 as the year the market stopped pricing software as one industry. The fear that set it off
 was about a pricing model, and the evidence so far supports the fear more than the panic: application

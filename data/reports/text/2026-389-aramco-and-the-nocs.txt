@@ -30,8 +30,8 @@ the rest: adjusted profit rose 9% to $31.2 billion and the base dividend 3.5% to
 but nine months of dividends, $65.7 billion, exceeded free cash flow of $59.1 billion. The dividend is
 now a fiscal transfer, paid partly with Aramco’s balance sheet. Among the others, ADNOC Logistics
 rose 58.6% on tanker rates and Petrobras, up 33.2% for the year, has fallen 30.1% since the eve of
-Brazil’s runoff despite a new $122 billion plan and a special dividend. We would hold Aramco for its
-5.2% yield, prefer ADNOC Gas, and treat Petrobras as cheap for a reason.
+Brazil’s runoff despite a new $122 billion plan and a special dividend. We are neutral on Aramco, with
+its 5.2% yield, prefer ADNOC Gas, and see Petrobras as cheap for a reason.
 Saudi Aramco, 2026 to 23
 Dec
 
@@ -832,30 +832,30 @@ capacity audit; fuel prices
 Sources: EIA release schedule; Petrobras Material Fact of 22 December 2026; OPEC+ statement of 29 November (Andra Markets 2026150, 2026-255). Dates marked early, mid or by month are the usual timing, not announced dates.
 
 9.0 Our Reading
-hold Aramco
+Aramco: neutral
 
 two risks
 
-Hold the yield, buy the barrels back
+The yield holds, the barrels return
 
 What is new since our Gulf review of 15 December (2026-255) is a war premium that returned without
 helping Aramco, a smaller December sukuk round, and a Petrobras plan and special dividend that the
-market did not reward. We would hold Aramco for a dividend the state cannot afford to cut and the
-recovery in volume that 2027 should bring, but not buy more before the March results show whether
-free cash flow covers it at $85 Brent. ADNOC Gas is our preference in the Gulf: a doubling of
-quarterly profit, a 4.9% yield and a parent outside the quota. ADNOC Logistics has priced a shipping
-windfall that will fade with peace. Petrobras is the cheapest company in this report and the most
-exposed to its owner; we would wait for June’s pricing review before buying. Across the group the
-lesson of 2026 is the same: the war raised the price of oil and lowered the share of it that reached
-minority shareholders, because states took it through lost volume, subsidies or tax. The private majors
-kept more of the windfall, and the market priced them accordingly.
+market did not reward. We value Aramco for a dividend the state cannot afford to cut and the recovery
+in volume that 2027 should bring, but are neutral until the March results show whether free cash flow
+covers it at $85 Brent. ADNOC Gas is our preference in the Gulf: a doubling of quarterly profit, a
+4.9% yield and a parent outside the quota. ADNOC Logistics has priced a shipping windfall that will
+fade with peace. Petrobras is the cheapest company in this report and the most exposed to its owner;
+June’s pricing review is the test. Across the group the lesson of 2026 is the same: the war raised the
+price of oil and lowered the share of it that reached minority shareholders, because states took it through
+lost volume, subsidies or tax. The private majors kept more of the windfall, and the market priced them
+accordingly.
 A durable peace would bring Saudi output back toward 10 million barrels a day and lift Aramco’s cash
 flow faster than the price falls; new attacks on Gulf routes would help Brent and hurt Saudi volume, as
 in 2026, and a larger 2027 borrowing plan in January would tell us the state expects less from Aramco
 than we do. For the state producers the barrel count matters more than the barrel price.
 
-reading: the war cut the gulf’s barrels and kept the dividend. hold
-aramco for the yield, prefer adnoc gas, petrobras is cheap for a reason
+reading: the war cut the gulf’s barrels and kept the dividend. neutral on
+aramco, prefer adnoc gas, petrobras is cheap for a reason
 Methodology and Source Notes
 Method. This report uses Aramco’s third-quarter 2026 release, its January 2026 bond announcement, Petrobras’s third-quarter results,
 Business Plan 2027–2031 and Material Facts (Forms 6-K via SEC EDGAR), the Ministry of Finance’s notice on the December 2026

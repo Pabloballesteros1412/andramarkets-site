@@ -650,8 +650,8 @@ ANALOG AND AUTO CHIPS IN 2026
 
 4 OF 6
 
-to €1 billion. The pattern is the same everywhere: buy the data-centre content that makes the multiple,
-and leave the commodity lines to Asia.
+to €1 billion. The pattern is the same everywhere: firms buy the data-centre content that makes the
+multiple, and leave the commodity lines to Asia.
 
 8.0 Valuation Against the AI Chips
 NXP 15.5x;
@@ -838,7 +838,7 @@ XBRL data. Andra Markets arithmetic, not consensus.
 prefer NXP,
 ADI
 
-Own the cycle still to come
+The cycle still to come
 
 The upcycle is real and it is in the numbers: sales up by a fifth to two-fifths, inventories down, margins
 up and capital spending low. What the shares now need is acceleration, and the guides do not give it.
@@ -864,7 +864,7 @@ MCHP: the
 recovery trade
 
 most after onsemi’s and Texas Instruments’, and guides its December quarter between a 3% fall and a
-1% rise. We would wait for the March-quarter guide before buying the laggard.
+1% rise. The March-quarter guide is the test for the laggard.
 
 risks: double
 orders, Beijing

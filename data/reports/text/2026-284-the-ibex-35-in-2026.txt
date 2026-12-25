@@ -881,10 +881,10 @@ Fairly priced, waiting for the banks
 The IBEX 35 had a good second year for reasons that may not repeat. Its gain came from utilities that
 won on inflation and power demand and from an oil company that won on a war; the banks, the index’s
 largest block, made almost nothing after a year of record profits. Repsol, up 75% for the year, is
-already 12% below its September high as Brent falls (Andra Markets 2026-215). We would keep
-Iberdrola and the high payers, whose income beats the Bono, and expect the banks to lead in 2027 if
-the European cycle turns, since they trade at 1.8 to 2.1 times book for returns of 16% to 22% and the
-ECB, at 2.75% from Wednesday, is close to its peak (Andra Markets 2026-276).
+already 12% below its September high as Brent falls (Andra Markets 2026-215). We prefer Iberdrola
+and the high payers, whose income beats the Bono, and expect the banks to lead in 2027 if the European
+cycle turns, since they trade at 1.8 to 2.1 times book for returns of 16% to 22% and the ECB, at 2.75%
+from Wednesday, is close to its peak (Andra Markets 2026-276).
 
 7.5 What Would Change Our View
 
@@ -899,7 +899,7 @@ would be the first place to see it. Second, the banks: if the cost of risk stays
 results and a new government keeps or lowers the banking levy, the sector that is 41% of the index can
 carry it again. Third, oil and power: a Brent price back near the $80s and lower wholesale power prices
 would take some of the gains out of Repsol, Endesa and Naturgy, which together added more than two
-points this year. None of these is a reason to sell Spain.
+points this year. None of these breaks the case for Spain.
 Exhibit F. What to watch, December 2026 to March 2027
 
 Date
@@ -942,8 +942,8 @@ Sources: Congreso de los Diputados and press reports (investiture timetable, sec
 results dates are indicative.
 
 reading: a second good year, carried by iberdrola and repsol, not by the
-banks. fairly priced at 14 to 15 times with a 4% yield; own the payers
-and wait for the banks
+banks. fairly priced at 14 to 15 times with a 4% yield; we prefer the
+payers to the banks for now
 Methodology and Source Notes
 Method. Index and share prices are Yahoo Finance daily closes to 21 December 2026; returns are price returns from the last 2025
 close (31 December; 30 December for the STOXX Europe 600) unless stated. Contributions use BME’s IBEX 35 weights at 19

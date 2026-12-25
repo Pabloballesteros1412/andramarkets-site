@@ -848,7 +848,7 @@ US gas
 
 We prefer CF Industries, at about 8 times trailing earnings with American gas below $4 and Europe’s
 closures working for it, and Nutrien, whose potash volumes and cash returns make it the steadiest of
-the five at 14.6 times. We would avoid Mosaic until sulfur and its phosphate costs come down, and
+the five at 14.6 times. We are cautious on Mosaic until sulfur and its phosphate costs come down, and
 Yara, whose European plants depend on TTF and the strait. ICL yields 4.6% but has lost a fifth this
 year; we are neutral. The risk to our view is a quick peace in the Gulf, which would cut gas in Europe
 and help Yara most, while a weak spring in the US would hit CF and Nutrien together.
@@ -957,8 +957,8 @@ Sources: USDA calendars; company statements. Exact dates for the January and Feb
 went to press.
 
 reading: nitrogen is a gas trade with a floor in europe, phosphate a
-china trade, potash the calm one. urea $400-500, dap $700-800. own
-cf and nutrien; avoid mosaic and yara
+china trade, potash the calm one. urea $400-500, dap $700-800. we
+prefer cf and nutrien to mosaic and yara
 Methodology and Source Notes
 Method. Fertiliser, gas and maize prices are World Bank Pink Sheet monthly averages (updated 2 December 2026) and its October
 2026 forecasts. Share, gas and futures prices are Yahoo Finance daily closes to 23 December 2026, price only. US producer prices are
@@ -983,6 +983,5 @@ FERTILISERS IN 2026
 
 6 OF 6
 
-Mosaic:
-wait for
-sulfur
+Mosaic: sulfur
+is the test

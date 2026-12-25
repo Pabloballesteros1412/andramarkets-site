@@ -30,7 +30,7 @@ our count of SEC filings, against 20% in the S&P SmallCap 600, which screens for
 6.5%. Banks are about a tenth of the index and almost all profitable, but KRE has fallen for twelve
 sessions in a row, its longest run ever. Valuations are low, 16.1 times trailing earnings against 26.2 for
 the S&P 500, but investors took about $5.9 billion out of IWM this year. Small caps are cheap and still
-ahead; until the Fed stops, we would own the profitable ones.
+ahead; until the Fed stops, we prefer the profitable ones.
 Russell 2000, 15 Dec
 
 Lead over the S&P 500
@@ -782,16 +782,16 @@ $267. Andra Markets arithmetic.
 S&P 600 over
 Russell 2000
 
-Own the profitable half
+The profitable half
 
 Small caps have won 2026 on paper and lost it in practice. They are ahead of the S&P 500 because of a
 first half that ended in June, and every hike since has been paid for by the companies that borrow at
 floating rates, the banks that lend to them and the four in ten that make no money. None of that
 changes while the Fed is hiking, and the dots say it is not done.
 We prefer the S&P SmallCap 600 to the Russell 2000, because its profit screen removes most of the
-loss-makers and their equity needs at little cost in valuation, and we would wait for fourth-quarter bank
-results before buying the regionals. The case for the whole index is a Fed that pauses on 27 January
-and a curve that steepens. Cheap is not enough; small caps need the Fed to stop.
+loss-makers and their equity needs at little cost in valuation, and fourth-quarter bank results are the test
+for the regionals. The case for the whole index is a Fed that pauses on 27 January and a curve that
+steepens. Cheap is not enough; small caps need the Fed to stop.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -844,8 +844,8 @@ Sources: S&P Dow Jones Indices; Federal Reserve calendar; SEC N-PORT rules (quar
 later); FTSE Russell. Dates marked mid or late are Andra Markets expectations.
 
 reading: ahead on paper, behind since june. the fed sets the price of
-small caps, not their profits; own the profitable half and wait for the
-pause
+small caps, not their profits; we prefer the profitable half; the pause
+decides the rest
 Methodology and Source Notes
 Method. Index and fund returns are price returns from Yahoo Finance closes of 31 December 2025 to 15 December 2026 (the 15
 December close is Yahoo’s regular-market price). Rates and spreads are from FRED and the US Treasury. The loss-maker counts are

@@ -813,14 +813,13 @@ Sources: Yahoo Finance closes; shares from 10-Q covers and balance sheets (DoorD
 2,041.9m as in 2026-294). DoorDash 2026 adjusted EBITDA is nine months ($2,728m) plus the midpoint of its fourth-quarter guide
 ($1.0bn); Uber EPS $3.37 from 2026-294. Andra Markets arithmetic.
 
-own DASH;
-CART for
-the spread
+like DASH; CART
+for the spread
 
 The market has punished the buyers and rewarded the sold. DoorDash, at about 20 times this year’s
 adjusted EBITDA, has fallen with Uber on the fear that robotaxis and AI agents will change how
 people order, and on the cost of Instacart; we think it is the industry’s best operator, growing order
-value by a fifth without acquisitions, and would own it. Instacart’s 13% spread to a mostly-cash offer is
+value by a fifth without acquisitions, and we prefer it. Instacart’s 13% spread to a mostly-cash offer is
 a good return for eighteen months if the deal clears, and the risk is real: together the two would lead
 US grocery delivery. Uber is covered in 2026-294; Delivery Hero is now an Uber subsidiary in waiting
 
@@ -920,7 +919,7 @@ the US benchmark for courier pay
 Sources: company filings; NYC DCWP. Results dates follow each company’s usual timing and are not yet announced.
 
 reading: demand is strong and the industry is consolidating into three
-groups. own doordash at 20 times ebitda; hold instacart for the 13%
+groups. we prefer doordash at 20 times ebitda; instacart is a 13%
 spread; the courier is the risk
 Methodology and Source Notes
 Method. US company figures are from the third-quarter 2026 results releases and Forms 10-Q of DoorDash, Uber and Instacart and

@@ -916,8 +916,8 @@ NORDIC INDUSTRIALS IN 2026
 NA trucks
 265k → 300k
 
-and Europe’s to edge up. We would own Volvo and Sandvik, hold ABB and Assa Abloy, and wait for
-Atlas Copco’s semiconductor orders and Kone’s merger approvals before paying more than 30 times.
+and Europe’s to edge up. We prefer Volvo and Sandvik, are neutral on ABB and Assa Abloy, and see Atlas
+Copco’s semiconductor orders and Kone’s merger approvals as the tests of prices above 30 times.
 Exhibit 5. Trailing price-to-earnings multiples on the basis in Exhibit E, 23 December (x)
 40.0
 30.0
@@ -1034,8 +1034,8 @@ Sources: Epiroc financial calendar; Kone and ABB deal statements. Only Epiroc’
 usual calendar.
 
 reading: the orders came back and the multiples were already there.
-own volvo at 18x and sandvik at 22x; atlas copco at 34x and kone at
-32x need more than this year’s orders
+we prefer volvo at 18x and sandvik at 22x; atlas copco at 34x and kone
+at 32x need more than this year’s orders
 Methodology and Source Notes
 Method. Share prices, exchange rates, copper and indices are Yahoo Finance daily closes to 23 December 2026; returns are price
 returns in local currency from 30 December 2025 (31 December for the STOXX 600). Orders, results, currency and tariff effects are

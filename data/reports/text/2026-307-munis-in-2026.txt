@@ -901,7 +901,7 @@ Source: Andra Markets judgement, set against AllianceBernstein’s scenarios of 
 
 reading: munis end 2026 cheap for technical reasons, not credit ones.
 72% of treasuries at ten years, 7.55% before tax at the top rate; we
-buy duration in january and stay choosy in hospitals and colleges
+like duration into january and are choosy in hospitals and colleges
 Methodology and Source Notes
 Method. Treasury yields are the US Treasury’s daily par yield curve; ETF returns are Yahoo Finance adjusted closes to 23 December
 2026 (the 24 December half-session is excluded); holders are the Federal Reserve’s Z.1 accounts for the third quarter of 2026 via

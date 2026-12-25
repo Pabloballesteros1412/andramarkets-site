@@ -970,9 +970,8 @@ account losses in a large ad market
 
 Sources: company filings cited above; typical reporting dates, not all confirmed; UK date as reported.
 
-reading: the users grew, the value per user did not. prefer pinterest, own
-reddit only on proof of logged-in growth, avoid snap until its advertising
-grows
+reading: the users grew, the value per user did not. prefer pinterest,
+reddit needs logged-in growth, snap needs advertising to grow
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: Snap’s 8-Ks of 4 February, 15 April, 8 September and 4
 November 2026 and its 10-Q for the third quarter; Pinterest’s 8-Ks of 27 January, 12 February, 3 March, 4 May, 4 August, 5 and 15

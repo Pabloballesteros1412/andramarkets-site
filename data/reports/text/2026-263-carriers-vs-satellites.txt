@@ -813,9 +813,9 @@ A slow threat at a fast discount
 Satellites will change the carriers’ business, but more slowly than the share prices of 9 October imply.
 SpaceX holds rights to spectrum it will not own until 2027, its phone service is folded into a revenue
 line it does not break out, and a satellite still carries far less traffic per square mile than a tower. We
-prefer Verizon, then AT&T, for their yields and their fibre, and we would not chase AST SpaceMobile
-until its satellites are launched. T-Mobile is the cheapest on free cash flow but the most exposed to a
-low-price entrant, and it is losing account growth already.
+prefer Verizon, then AT&T, for their yields and their fibre, and are cautious on AST SpaceMobile until
+its satellites are launched. T-Mobile is the cheapest on free cash flow but the most exposed to a low-price
+entrant, and it is losing account growth already.
 Two things would make us more cautious. The first is a SpaceX phone plan with a price, sold directly
 or through a cable company, which would turn a revenue line into a competitor. The second is a quarter
 in which postpaid phone additions fall at all three carriers at once, which none of the 2026 quarters
@@ -824,7 +824,7 @@ What would make us more constructive is the carriers’ joint venture signing a 
 beside SpaceX, which would make spectrum, not satellites, the scarce asset again.
 
 reading: the satellites took the carriers’ multiples in 2026, not their
-customers. prefer Verizon, then AT&T; wait for AST’s launches; watch
+customers. prefer Verizon, then AT&T; AST still has to launch; watch
 for a SpaceX phone plan with a price
 Methodology and Source Notes
 Method. Company figures are from the third-quarter 2026 earnings releases and Forms 10-Q of AT&T, Verizon, T-Mobile, SpaceX

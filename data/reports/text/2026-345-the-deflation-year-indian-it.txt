@@ -589,9 +589,9 @@ Jan 2026
 
 Apr 2026
 
-Jul 2026
-
 Oct 2026
+
+Jul 2026
 
 Sources: Federal Reserve H.10 noon buying rates via FRED (DEXINUS), 2 January 2025 to 18 December 2026; Yahoo Finance closes
 for 21 to 23 December. Wipro’s guidance rate is from its Form 6-K of 15 October.
@@ -680,7 +680,7 @@ in perpetuity
 
 The sector trades on 10 to 19 times earnings, well below the multiples the large firms commanded
 when they grew at double digits. Kotak estimated in April that the prices implied dollar growth of 3%
-to 4% in perpetuity at stable margins, a floor rather than a reason to buy, and the shares have fallen
+to 4% in perpetuity at stable margins, a floor rather than a sign of value, and the shares have fallen
 further since. Infosys at 14.6 times trailing earnings and Wipro near 14.5 are priced as utilities. What
 they lack is not cheapness but a catalyst: until renewals stop arriving with a discount, a growth rate of
 1% to 3% does not justify a higher multiple, and the cheapest, Cognizant at 10.4 times, is cheap partly
@@ -725,13 +725,13 @@ bonus issue. Rebased by Andra Markets.
 prefer HCLTech,
 TechM, CTSH
 
-Own the growers, not the cheapest
+The growers, not the cheapest
 
 AI is not ending the Indian services model; it is shrinking the price of each unit of it, and the market
-has priced that. We would own the firms that are still growing in constant currency and expanding
+has priced that. We prefer the firms that are still growing in constant currency and expanding
 margins: HCLTech, with services up 4% and a raised floor on its guide, Tech Mahindra, whose
 turnaround is in the numbers, and Cognizant, the cheapest of the six at 10.4 times with growth near
-5%. We would not buy Infosys or Wipro on valuation alone: Infosys’s mega deal helps next year, but a
+5%. Valuation alone is no case for Infosys or Wipro: Infosys’s mega deal helps next year, but a
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -746,7 +746,7 @@ guide of 1% to 2% leaves no room for error, and Wipro’s bookings fell by more 
 between. Into the January results the rupee is the near-term risk to margins, and the H-1B wage rule
 from February the slower one to costs.
 
-avoid Wipro
+Wipro: weak
 
 Exhibit D. The calendar for Indian IT services
 
@@ -817,9 +817,9 @@ the cheapest names would then lead. A US appeals ruling that reinstates the $100
 final $103,265 fee, would raise costs most for the companies most dependent on new visas, and we
 would expect Wipro and Infosys to be hit first.
 
-reading: ai deflation is real and priced. own the growers, hcltech, tech
-mahindra and cognizant; do not buy infosys or wipro for cheapness; the
-rupee takes margin in the december quarter
+reading: ai deflation is real and priced. we prefer the growers, hcltech,
+tech mahindra and cognizant; cheapness alone does not make infosys or
+wipro; the rupee takes margin in the december quarter
 Methodology and Source Notes
 Method. Share and index prices are Yahoo Finance closes to Wednesday 23 December 2026, price only, in local currency; Tech
 Mahindra is adjusted for its bonus issue. The rupee is the Federal Reserve’s H.10 noon rate via FRED to 18 December and Yahoo

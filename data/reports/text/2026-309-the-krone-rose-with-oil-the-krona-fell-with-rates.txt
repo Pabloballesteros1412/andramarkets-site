@@ -26,7 +26,7 @@ krona's low
 krona closed at 11.2462 per euro, 3.9% weaker. Norges Bank raised its rate twice, to 4.50%; the
 Riksbank, below the ECB all year, raised once, to 2.00%. Brent is $90.65, up 49%. Equinor has gained
 62.1% and the OBX 29.3%; Novo Nordisk has lost 15.8% and Copenhagen’s C25 has gained only
-9.7%. Our reading: hold the krone for carry but no longer for oil, buy the krona as the Riksbank closes
+9.7%. Our reading: we like the krone for carry but no longer for oil and the krona as the Riksbank closes
 the gap to the ECB, and prefer Oslo’s banks and defence to its oil and salmon.
 EUR/NOK, 23 Dec
 
@@ -716,12 +716,12 @@ Carry in Oslo, catch-up in Stockholm
 
 The Nordic year sorted currencies by oil and by rates. We think rates matter more in 2027. Oil is a
 quarter below its October high and a peace would take more; the krone’s two-point carry is what is left,
-and Norges Bank is more likely to raise than to cut. We hold the krone for carry, with EUR/NOK at
+and Norges Bank is more likely to raise than to cut. We like the krone for carry, with EUR/NOK at
 10.40-10.90 by June. The krona has the better case: the Riksbank intends to raise, the economy is
-forecast to grow 2.9% this year, and the krona is at its weakest of the year. We buy it against the euro,
+forecast to grow 2.9% this year, and the krona is at its weakest of the year. We prefer it to the euro,
 with EUR/SEK at 10.90-11.30. In shares, we prefer Oslo’s banks and defence to its oil and salmon,
-hold Stockholm’s cyclicals and would buy Novo Nordisk only on evidence that US prices have
-stopped falling.
+are neutral on Stockholm’s cyclicals and would turn positive on Novo Nordisk only on evidence that US
+prices have stopped falling.
 Exhibit C. The Nordics into mid-2027: desk scenarios from Wednesday’s closes
 
 EUR/NOK, endQ2
@@ -809,7 +809,7 @@ first prescriptions
 Sources: Norges Bank; Sveriges Riksbank; ECB; company calendars as reported. Only Norges Bank’s date is confirmed from the bank’s
 own schedule.
 
-reading: the krone for carry, not for oil; the krona to buy as the
+reading: the krone for carry, not for oil; the krona gains as the
 riksbank catches up; Oslo's banks and defence over its oil and salmon;
 Novo only when US prices stop falling
 Methodology and Source Notes

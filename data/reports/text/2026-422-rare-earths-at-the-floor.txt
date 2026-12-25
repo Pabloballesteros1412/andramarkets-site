@@ -660,11 +660,11 @@ Producers over promises
 We prefer the producers to the developers, and among them Lynas, which earns money at today’s
 prices, sells heavy rare earths that only it can supply at scale outside China and has floors under half its
 volume. MP is the purest hedge against a Chinese ban, because the Pentagon’s floor and offtake cap its
-downside on price, but at 14 times sales the 10X plant has to arrive on time in 2028; we would add
-below $35, where it traded a week ago. Iluka is a 2027 story that depends on commissioning. USA
-Rare Earth has the assets but not yet the output, and its federal funding agreements require $375
-million of new equity, plus Serra Verde’s cash cost, by March and $875 million by the end of 2027; we
-would wait. The events to watch are close together: the president’s decision on the chip bill, a written
+downside on price, but at 14 times sales the 10X plant has to arrive on time in 2028; it traded
+at $35 a week ago. Iluka is a 2027 story that depends on commissioning. USA Rare Earth has
+the assets but not yet the output, and its federal funding agreements require $375 million of new
+equity, plus Serra Verde’s cash cost, by March and $875 million by the end of 2027; we are
+cautious. The events to watch are close together: the president’s decision on the chip bill, a written
 extension of the truce before 10 January, and the December-quarter reports in late January. A ban
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
@@ -673,8 +673,8 @@ RARE EARTHS IN 2026
 
 5 OF 6
 
-USAR: wait
-for output
+USAR: output
+first
 
 would lift every Western name for days, as Tuesday showed, but would also cut the magnet supply
 their customers depend on.
@@ -785,7 +785,7 @@ Sources: Andra Markets 2026-104 and 2026-379; MP Materials 10-Q; Lynas and Iluka
 Results dates follow usual timetables and are not yet confirmed; the 10X timing is MP’s target.
 
 reading: floors make the producers investable, beijing makes them
-volatile. prefer lynas, add mp below $35, wait on usa rare earth
+volatile. prefer lynas, then mp; cautious on usa rare earth
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only, in local currency; Australian and Chinese
 stocks are carried forward on US trading days in Exhibit 1. MP Materials and USA Rare Earth figures come from their results releases

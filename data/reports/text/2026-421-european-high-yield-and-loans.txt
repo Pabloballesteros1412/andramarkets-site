@@ -29,7 +29,8 @@ widened. The ECB’s deposit rate went from 2.00% to 2.75% in three steps. The p
 in the weakest credits: to the end of September, Bloomberg’s CCC spreads widened by 232 basis
 points and BB by 14, the widest gap between the two since 2009, and BB borrowers raised two-thirds
 of the €96 billion issued. Fitch counts a 2.7% default rate on bonds and 4.1% on loans, more than half
-of it distressed exchanges, and expects 3.5-4.0% and 4.5-5.0% in 2027. We would own BB and shortdated B bonds at 6-7% and avoid CCC and loan-heavy CLO equity until defaults peak.
+of it distressed exchanges, and expects 3.5-4.0% and 4.5-5.0% in 2027. We prefer BB and short-dated B
+bonds at 6-7% to CCC and loan-heavy CLO equity until defaults peak.
 Euro HY spread, 23 Dec
 
 Euro HY yield, 23 Dec
@@ -792,15 +793,14 @@ the hike to 3.00% we expect
 Sources: ECB Governing Council 2027 calendar; Andra Markets 2026-276; agencies’ and AFME’s usual publication timing, which is
 indicative.
 
-own BB and
-short B;
-avoid CCC
+prefer BB and
+short B to CCC
 
 Since our reports on US high yield, CLOs and bank capital this month (Andra Markets 2026-223,
 2026-341 and 2026-327), the ECB has made its third hike effective, the euro spread has narrowed from
 its 375 peak to 352 and the US market has caught up with Europe’s. Our reading is that European high
-yield pays for its risks at the top and not at the bottom. We would own BB and short-dated single-B
-bonds, where 6-7% yields come with refinancing already done, and avoid CCC bonds, loans of French
+yield pays for its risks at the top and not at the bottom. We prefer BB and short-dated single-B bonds,
+where 6-7% yields come with refinancing already done, and are cautious on CCC bonds, loans of French
 and floating-rate borrowers with maturities in 2027-28, and CLO equity until defaults peak, which we
 expect in the second half of 2027. What would change our view is the ECB: a pause on 18 March
 would compress the yield component and make the lower tiers the better trade; a fourth and fifth hike
@@ -809,7 +809,8 @@ which has to narrow before the lower tiers are worth owning, and January’s new
 borrowers: if they price below 8%, the market has reopened to them; if they are pulled, as in October,
 the defaults of 2027 are already being made.
 
-reading: paid to wait, not to reach. own BB and short single-B at 67%; CCC, French floating-rate loans and CLO equity carry the 2027
+reading: paid to wait, not to reach. we prefer BB and short single-B at
+6-7%; CCC, French floating-rate loans and CLO equity carry the 2027
 defaults
 Methodology and Source Notes
 Method. Spreads, yields and total returns are ICE BofA indices published on FRED, to 23 December 2026; the yield minus the spread

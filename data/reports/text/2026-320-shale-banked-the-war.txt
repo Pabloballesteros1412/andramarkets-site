@@ -684,7 +684,7 @@ reinvests
 cash flow
 
 Range’s holders will own 27% of the new EQT. And part of the output is gas that the Permian could
-not sell at a profit for much of the year. None of this is a reason to avoid the group, but it is why the
+not sell at a profit for much of the year. None of this breaks the case for the group, but it is why the
 market wants a higher yield from it.
 Exhibit 4. Price return of US oil and gas producers, the majors and the benchmarks in 2026, to 23 December (%)
 +70.0%
@@ -1054,7 +1054,7 @@ have not yet announced their fourth-quarter dates.
 
 reading: shale banked $87 oil and spent it on debt and deals, not a
 drilling boom. at $70-85 in 2027 its free cash yields stay near the
-majors’ today; own the producers that pay out, EOG and Conoco
+majors’ today; we prefer the producers that pay out, EOG and Conoco
 Methodology and Source Notes
 Method. Daily oil and gas prices are front-month futures from Yahoo Finance and EIA spot prices from FRED; averages run to 22
 December. US output, exports and stocks are from the EIA’s Weekly Petroleum Status Report for the week to 18 December. Company

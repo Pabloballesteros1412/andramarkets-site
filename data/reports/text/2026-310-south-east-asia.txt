@@ -29,8 +29,8 @@ Thailand’s SET is up, by 15.4%. Every currency but the dong lost ground to the
 to a record low, and Bank Indonesia and the Philippine central bank have each raised rates by 1.5
 points this year. Foreign investors took more than $14 billion out of the region’s shares outside
 Singapore. The region is cheap, at 12.6 times forward earnings, but each market has its own reason. We
-prefer Indonesian local bonds to its shares, Thailand and Malaysia to the Philippines, and would wait
-for the tariff hearings before buying Vietnam.
+prefer Indonesian local bonds to its shares, Thailand and Malaysia to the Philippines, and are neutral on
+Vietnam until the tariff hearings.
 Jakarta Composite, 2026
 
 Rupiah per dollar, 23 Dec
@@ -442,8 +442,8 @@ it saw inflation climb from 1.5% in November 2025 to 7.8% in October and 7.4% in
 growth slowed to 2.1% in the third quarter, the weakest in the region. Bangko Sentral, which was
 cutting a year ago, has raised its rate five times since April, including half a point in October, to 5.75%
 on 17 December. The peso passed 64 per dollar, a record low, and is 8.2% weaker this year. The PSEi
-is down 6.4%, and 13.0% in dollars, and it is the cheapest market in the region on most counts, which
-is not yet a reason to buy it while real rates are negative.
+is down 6.4%, and 13.0% in dollars, and it is the cheapest market in the region on most counts, which is
+not yet a reason to like it while real rates are negative.
 Exhibit 3. South-East Asian currencies against the dollar in 2026 (index, 31 December 2025 = 100; a fall is a weaker
 currency)
 Rupiah
@@ -740,13 +740,13 @@ Malaysia (EWM), Philippines (EPHE) and Indonesia (EIDO) funds, the iShares MSCI 
 IDR bonds
 over JCI
 
-Buy the carry before the shares
+The carry before the shares
 
 The region’s problems are specific, and so are the answers. In Indonesia we prefer local government
 bonds to shares: Bank Indonesia pays 6.25% with inflation at 3%, foreigners are buying its debt while
 selling its stocks, and a stable rupiah needs only the Fed to pause. The shares need MSCI, and MSCI
 will not decide before June. In Vietnam the economy deserves a premium that the tariff proposal
-removes; we would wait for the January hearings, since a deal at 20% would turn the year’s foreign
+removes; we are neutral until the January hearings, since a deal at 20% would turn the year’s foreign
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -758,7 +758,7 @@ ASEAN −1%
 5 OF 6
 
 selling round. Thailand and Malaysia are the defensive holdings, with low inflation, stable policy and
-smaller tariff exposure. The Philippines is the cheapest market and the last we would buy: inflation at
+smaller tariff exposure. The Philippines is the cheapest market and the one we like least: inflation at
 7.4%, growth at 2.1% and a central bank still catching up is a combination that cheapness does not
 cure.
 
@@ -828,9 +828,9 @@ December. Two of the four are set in Washington, not in the region, which is the
 region’s own fundamentals, growth of 5% to 10% outside Thailand and the Philippines and reserves
 that cover months of imports, are not what investors are pricing.
 
-reading: cheap for a reason in each market. own indonesian bonds, not
-its shares; thailand and malaysia over the philippines; wait for the
-january tariff hearings on vietnam
+reading: cheap for a reason in each market. we prefer indonesian bonds
+to its shares, thailand and malaysia to the philippines; vietnam hangs
+on the january tariff hearings
 Methodology and Source Notes
 Method. Index, currency and fund prices are Yahoo Finance closes to Wednesday 23 December 2026, price only; the rupiah chart
 series is cleaned of bad ticks in Yahoo’s November and December quotes, and the SET and PSEi closes of 23 December come from

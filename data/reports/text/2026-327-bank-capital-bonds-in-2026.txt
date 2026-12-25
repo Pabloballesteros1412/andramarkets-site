@@ -834,7 +834,7 @@ high-reset AT1
 what would
 change it
 
-Own the coupon, not the structure
+The coupon, not the structure
 
 Bank capital bonds came through a year of hikes, a war and a regional-bank failure with their spreads
 close to record lows, because the banks behind them are strong and the market trusts them to call. That
@@ -848,7 +848,7 @@ the whole low-reset group at once and make the high-reset bonds look cheap in hi
 pauses in January with the five-year back below 4.5% would favour the long fixed-rate preferreds that
 lost most this year. The coupon is real; the call is a promise.
 
-reading: the spread held, the coupon rose. own the carry in tier 2 and
+reading: the spread held, the coupon rose. we like the carry in tier 2 and
 high-reset at1s; the market is pricing every call as certain, and that is
 the risk
 Methodology and Source Notes

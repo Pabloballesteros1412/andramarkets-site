@@ -842,7 +842,7 @@ Source: Andra Markets assumptions, not company or consensus forecasts; Nscale as
 prefer ANET,
 COHR, GLW
 
-Own the lasers and the switches
+The lasers and the switches
 
 Demand for optics is still rising faster than supply, and the order books of Ciena, Lumentum and Arista
 run well into 2027. We prefer Arista for its breadth, Coherent for its margin plan and Corning for its

@@ -31,7 +31,7 @@ itself, whose three largest CSI 300 ETFs in Shanghai shrank from ¥951 billion t
 first half before it bought back in. Mainland investors bought a net HK$178 billion of Hong Kong
 shares through Stock Connect from June, and Hong Kong raised HK$410 billion in IPOs in eleven
 months, second in the world. The listings have mostly fallen since. At 11.7 times earnings Hong Kong
-is cheap; we buy the dividend payers the state and mainland savers support, not the platforms or the
+is cheap; we prefer the dividend payers the state and mainland savers support to the platforms or the
 builders.
 Hang Seng, 21 Dec
 
@@ -770,7 +770,7 @@ raised; Yahoo Finance for first-day and latest closes. First-day close is the fi
 HSI range
 20,500-24,500
 
-Own what the state and the savers own
+What the state and the savers own
 
 China’s markets end 2026 cheap, supported and unloved. The support is real but selective: the state
 buys the CSI 300 when it falls toward 4,000 and sold it as it rose toward 5,000, so it caps volatility in
@@ -786,8 +786,8 @@ HKEX shares
 both directions, and the mainland buyer in Hong Kong wants dividends more than growth. Neither will
 buy the platforms out of their AI spending or the builders out of their debts.
 We expect the Hang Seng to trade between 20,500 and 24,500 into the National People’s Congress in
-March, and the CSI 300 between 3,800 and 4,400. We prefer the state banks, the telecoms and the Ashare large caps the national team holds to the technology index, and we would add to Alibaba and
-Tencent only when their capital spending stops rising. The chip stocks are a policy trade with record
+March, and the CSI 300 between 3,800 and 4,400. We prefer the state banks, the telecoms and the Ashare large caps the national team holds to the technology index, and would turn positive on Alibaba
+and Tencent only when their capital spending stops rising. The chip stocks are a policy trade with record
 accounts; at 2.8 times its H-share price, SMIC’s Shanghai line prices more policy than the Hong Kong
 one, which we prefer. What would change our view is a household-income package at the NPC or a
 fall in the platforms’ capital spending. The risks are the end of the truce on 10 January and a stronger
@@ -874,8 +874,8 @@ Sources: Andra Markets 2026-104 and 2026-147 (truce and licence dates); NPC usua
 Dates marked by month are expected, not announced.
 
 reading: cheap, propped and unloved. the state caps the swings and
-mainland savers buy the dividends; own the banks, not the platforms or
-the builders, until capex peaks
+mainland savers buy the dividends; we prefer the banks to the platforms
+and the builders until capex peaks
 Methodology and Source Notes
 Method. Index levels are from Yahoo Finance (Hang Seng, Hang Seng China Enterprises, Shanghai Composite, S&P 500), China
 Securities Index (CSI 300, CSI Semiconductor, P/E) and MSCI (Emerging Markets, China); the Hang Seng Tech index history is

@@ -787,7 +787,7 @@ most of it: the two at 15 times grow 35% to 45%, the applications about 10% to 2
 a tailwind here? For companies paid by the query, the numbers say a tailwind, with two caveats the
 year exposed: a few AI customers can swing a quarter, and the guide, not the beat, moves the shares.
 Elastic, at 4.1 times, is priced like an application company although it grows 17%. We prefer
-MongoDB on valuation and Snowflake on momentum, and would wait on Datadog until its February
+MongoDB on valuation and Snowflake on momentum, and are cautious on Datadog until its February
 guide shows how much of 2027 depends on one customer.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
@@ -903,8 +903,8 @@ Sources: company releases via SEC EDGAR; Andra Markets 2026-185. Results dates a
 not yet announced; a Databricks listing has not been announced.
 
 reading: the meter beats the seat. growth accelerated where AI is billed
-by use, but one AI customer can stop. own mongodb on price, snowflake
-on momentum; wait on datadog
+by use, but one AI customer can stop. we prefer mongodb on price and
+snowflake on momentum to datadog
 Methodology and Source Notes
 Method. This report is based on the results releases (8-K exhibits 99.1) of Snowflake, Datadog, MongoDB (with its management
 overview, exhibit 99.2) and Elastic for each quarter of 2026, Confluent’s fourth-quarter 2025 release and its 8-K of 17 March 2026,
