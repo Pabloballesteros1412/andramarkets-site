@@ -4853,7 +4853,7 @@ def monitor_page(risk, cal, docs, paged=(), facts=None):
     """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 and 24 Dec 2026:
     docs/proposals/portfolio-brokers.html and portfolio-monitor-site.html). assets/monitor.js asks the Edge Function
     "monitor" (supabase/functions/monitor, docs/monitor.sql) for the holdings, and assets/monitor-files.js reads a
-    broker's file in the browser; the function answers only the accounts in monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it. facts: monitor_facts()."""
+    broker's file in the browser; the function answers any signed-in reader. Linked from "Your account"; search engines are told to leave it, as it is empty without an account. facts: monitor_facts()."""
     from lab_data import WORLD
     data = pf_data(risk) or {"companies": [], "files": {}}
     last, isins = (risk or {}).get("_last") or {}, json.loads((ROOT / "data" / "isin.json").read_text(encoding="utf-8"))
@@ -4917,8 +4917,7 @@ def account_page():
     # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
     menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     # "Your account" (owner-approved mock, 24 Dec 2026: docs/proposals/your-account-ribbon.html): everything the site
-    # keeps for a reader, in two columns around a ribbon of light (assets/account-ribbon.js). The Portfolio monitor is a
-    # closed preview: account.js shows its name only to the accounts its function answers.
+    # keeps for a reader, in two columns around a ribbon of light (assets/account-ribbon.js).
     def side(key, items):
         return f'<ul class="ya__col ya__col--{key}">' + "".join(f'<li><a class="ya__name" href="../{href}">{name}</a></li>' for name, href in items)
     things = (side("l", (("Your fund", "simulators/your-fund/"), ("Trading account", "simulators/trading-simulator/"), ("Leagues", "leagues/")))
@@ -4967,7 +4966,7 @@ def account_page():
 <p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="ya__who"><span data-email translate="no"></span><button type="button" data-act="out">Sign out</button></p>
 <canvas class="ya__ribbon" id="ya-ribbon" aria-hidden="true"></canvas>
-<nav class="ya" aria-label="Your account"><ul class="ya__col ya__col--c" data-monitor hidden><li><a class="ya__name" href="../portfolio-monitor/">Portfolio monitor</a></li></ul>{things}</nav></div>
+<nav class="ya" aria-label="Your account"><ul class="ya__col ya__col--c"><li><a class="ya__name" href="../portfolio-monitor/">Portfolio monitor</a></li></ul>{things}</nav></div>
 <div data-view="settings" hidden>
 <div class="acct-parts" role="group" aria-label="Settings" data-parts><button type="button" data-part="profile" aria-pressed="true">Profile</button><button type="button" data-part="signin" aria-pressed="false">Sign-in</button><button type="button" data-part="privacy" aria-pressed="false">Privacy</button><button type="button" data-part="data" aria-pressed="false">Your data</button></div>
 <section class="acct-pc" data-part-view="profile"><form data-form="profile" novalidate>

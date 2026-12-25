@@ -685,7 +685,8 @@
     ip: "The token is limited to one IP address. Make one with that field left blank.", query: "Interactive Brokers does not find that query. Check its Query ID.",
     account: "Interactive Brokers says the account is not active.", none: "Interactive Brokers has no report for that day yet. Try again later.",
     busy: "Interactive Brokers has not answered in time. Try again in a minute.", bases: "The query joins accounts with different base currencies. Choose one account in it.",
-    report: "The query lacks something this page needs. Add it in Interactive Brokers and update."
+    report: "The query lacks something this page needs. Add it in Interactive Brokers and update.",
+    tries: "Too many tries. Wait an hour and try again."
   };
   function bar(text) {
     var asks = link && /^(expired|token|ip|query|account|bases|report)$/.test(link.problem || "");

@@ -5,7 +5,7 @@
 // wrote by hand (the file itself is read in the browser and never sent). docs/monitor.sql holds the tables.
 //
 //   {action: "state"}                      what is kept: the connection, the last report and the other brokers
-//   {action: "connect", token, query}      try a key and a query, and keep them if IBKR takes them
+//   {action: "connect", token, query}      try a key and a query, and keep them if IBKR takes them (ten tries an hour)
 //   {action: "refresh"}                    ask IBKR for a new report
 //   {action: "disconnect"}                 delete the connection, its key and its report
 //   {action: "save", broker, kind, book}   keep another broker's holdings, in place of what it had
@@ -61,9 +61,6 @@ Deno.serve(async (req: Request) => {
   const { data: who } = await db.auth.getUser(auth.slice(7));
   const uid = who?.user?.id;
   if (!uid) return json({ error: "signin" }, 401);
-  const { data: may, error } = await db.from("monitor_testers").select("user_id").eq("user_id", uid).maybeSingle();
-  if (error) return json({ error: "server" }, 500);
-  if (!may) return json({ error: "closed" }, 403);
 
   const state = async (extra = {}) => {
     const { data: l, error } = await db.from("monitor_links").select("connected_at, read_at, tried_at, problem, snapshot").eq("user_id", uid).maybeSingle();
@@ -100,6 +97,9 @@ Deno.serve(async (req: Request) => {
     const token = String(b.token || "").trim(), query = String(b.query || "").trim();
     if (!/^[0-9A-Za-z]{10,100}$/.test(token)) return json({ error: "token" }, 400);
     if (!/^[0-9]{1,12}$/.test(query)) return json({ error: "query" }, 400);
+    const { data: may, error: e0 } = await db.rpc("monitor_try", { p_user: uid });
+    if (e0) return json({ error: "server" }, 500);
+    if (!may) return json({ error: "tries" }, 429);
     const a = answer(await flex("SendRequest", token, query));
     if (!a?.ref) return json({ error: a?.problem || "busy" }, 422);       // nothing is kept
     const { error } = await db.rpc("monitor_keep", { p_user: uid, p_token: token, p_query: query });
