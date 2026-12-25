@@ -5,7 +5,7 @@
    nobody is ever sent to another language without asking (owner, 11 Dec 2026). */
 (function () {
   "use strict";
-  var KEY = "andra-lang";
+  var KEY = "andra-lang", pane = document.documentElement.classList.contains("in-pane");
   function store(k, v, s) { try { (s || localStorage).setItem(k, v); } catch (e) { /* storage off */ } }
   function read(k, s) { try { return (s || localStorage).getItem(k); } catch (e) { return null; } }
 
@@ -13,7 +13,10 @@
   document.querySelectorAll(".gear").forEach(function (box) {
     var btn = box.querySelector(".gear__btn");
     box.classList.add("on");
-    function set(open) { box.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", String(open)); }
+    function set(open) {
+      if (open && pane) mark();
+      box.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", String(open));
+    }
     btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
     document.addEventListener("click", function (e) { if (!box.contains(e.target) || e.target.closest(".gear__menu a")) set(false); });
     box.addEventListener("focusout", function (e) { if (e.relatedTarget && !box.contains(e.relatedTarget)) set(false); });
@@ -21,12 +24,20 @@
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { set(false); btn.focus(); }
     });
-    // Split screen: Off there comes back to this page (assets/split.js). On any other page Off is where the reader already is.
-    if (!document.querySelector(".sp")) box.addEventListener("click", function (e) {
-      var a = e.target.closest("[data-split]");
-      if (!a) return;
-      if (a.getAttribute("data-split") === "1") e.preventDefault();
-      else store("andra-split-back", location.pathname + location.search, sessionStorage);
+    // Split screen. In a pane the choice goes to the page that holds the panes (assets/split.js), which has the number of them now.
+    // On any other page Off is where the reader already is.
+    function mark() {
+      var n = "4";
+      try { n = top.document.querySelector(".sp").getAttribute("data-n"); } catch (e) { /* not there: four, as it opens */ }
+      box.querySelectorAll("[data-split]").forEach(function (a) {
+        if (a.getAttribute("data-split") === n) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+      });
+    }
+    box.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-split]"), n = a && +a.getAttribute("data-split");
+      if (!a || (n > 1 && !pane)) return;
+      e.preventDefault();
+      if (pane) top.postMessage({ andraSplit: n }, location.origin);
     });
   });
   document.addEventListener("click", function (e) {

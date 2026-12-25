@@ -1137,13 +1137,13 @@ THEME_BOOT = (
     "var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();"
     # a signed-in reader (assets/account.js keeps the session): the header says Account, not Sign in
     "try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}"
-    # inside a pane of Split screen (split-screen/): no header, footer or sky (assets/gear.css). Another site's frame throws.
+    # inside a pane of Split screen (split-screen/): its gear changes the panes (assets/gear.css, assets/lang.js). Another site's frame throws.
     "try{if(self!==top&&/\\/split-screen\\/$/.test(top.location.pathname))document.documentElement.classList.add('in-pane')}catch(e){}"
 )
 
 # The space in three depths (assets/space.js) under the same conditions as that script: motion allowed.
 SPACE_BOOT = ("try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches"
-              "&&!document.documentElement.classList.contains('in-pane'))document.documentElement.classList.add('has-space')}catch(e){}")
+              ")document.documentElement.classList.add('has-space')}catch(e){}")
 SPACE_HTML = ('<div class="space" aria-hidden="true"><i class="space__cloud"></i>'
               '<i class="space__far"></i><i class="space__near"></i></div>\n')
 

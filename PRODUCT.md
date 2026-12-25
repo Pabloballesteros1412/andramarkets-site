@@ -103,8 +103,8 @@ record. The daily note is one module among others, not the centrepiece.
     know, a worked example, practice cards whose progress stays in the
     browser, and common mistakes; Brainteasers adds a timed mental maths drill.
     Content in `data/technicals/`, reviewed before publishing.
-- Split screen (`split-screen/`, owner-approved mock and build, 24 Dec 2026): two, three or four sections of the
-  site on one screen, chosen and sized by the reader and kept in their browser. Free, no account needed, from
+- Split screen (`split-screen/`, owner-approved mock and build, 24 Dec 2026): two, three or four whole
+  Andra Markets on one screen, each opening on the homepage and used on its own (owner, 25 Dec 2026). Free, no account needed, from
   900px wide. Opened from the gear in the bar. A paid desktop app (Andra Desktop) with this same screen is an
   idea of the owner's, not built: it waits for licensed prices, the company (SL) and a price.
 - Firms (`firms/`, owner-approved sketch, 1 Nov 2026): the ~70 firms of the

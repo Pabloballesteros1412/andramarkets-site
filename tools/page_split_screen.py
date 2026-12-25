@@ -1,31 +1,20 @@
-"""Split screen (split-screen/): two, three or four pages of the site at once (owner-approved mock, 24 Dec 2026:
-docs/proposals/split-screen.html). It is opened from the gear of the bar (gear_menu in build_site.py).
+"""Split screen (split-screen/): two, three or four Andra Markets at once (owner, 24 and 25 Dec 2026: "quiero que cada parte sea la
+propia web"). It is opened from the gear of the bar (gear_menu in build_site.py).
 
-Each pane is a frame with a page of the site, so nothing is written twice: a page leaves out its header, footer and sky
-when it is in one (THEME_BOOT marks it html.in-pane; assets/gear.css). The list a pane chooses from is the menu's own
-(NAV_GROUPS), written once in the page so every language gets its words and addresses, and copied by assets/split.js.
+Each pane is a frame with the whole site: its own header, menu, gear, sky and footer, and all of them open on the homepage.
+THEME_BOOT marks a page in one html.in-pane: its gear is shown at every width (assets/gear.css) and its Split screen speaks to
+this page (assets/lang.js, assets/split.js). There is no bar of this page's own.
 """
-FIRST = ("live-markets/", "calendar/", "fed-rates/", "reports/")  # what a new reader finds
 
 
 def pages(site):
     base = "../"
-    groups = [(name, [(n, href) for n, href, _ in links]) for _, name, _, links in site.NAV_GROUPS]
-    groups.append(("Forum", [("Forum", "forum/")]))
-    items = "".join(f'<div><p>{name}</p>' + "".join(f'<a href="{base}{href}" data-p="{href}">{n}</a>' for n, href in links) + "</div>"
-                    for name, links in groups)
-    panes = "".join(f'<section class="sp-pane" aria-label="Pane {i}" data-first="{p}"><header><button type="button" class="sp-name" aria-expanded="false" aria-controls="sp-l{i}">'
-                    f'<span translate="no"></span><svg viewBox="0 0 9 6" aria-hidden="true"><path d="M.5.5l4 4 4-4"/></svg></button>'
-                    f'<button type="button" class="sp-max"><b>Enlarge</b><b>Back to panes</b></button></header>'
-                    f'<div class="sp-list" id="sp-l{i}" hidden></div><iframe title="Pane {i}"></iframe></section>'
-                    for i, p in enumerate(FIRST, 1))
+    panes = "".join(f'<iframe class="sp-pane" title="Pane {i}"></iframe>' for i in range(1, 5))
     bars = "".join(f'<div class="sp-bar sp-bar--{k}" data-k="{k}" tabindex="0" role="separator" aria-orientation="{o}" aria-label="{label}" '
                    'aria-valuemin="25" aria-valuemax="75" aria-valuenow="50"></div>'
                    for k, o, label in (("x", "vertical", "Width of the panes"), ("y", "horizontal", "Height of the panes")))
-    body = f"""<header class="sp-top"><a class="brand" href="{base}" aria-label="Andra Markets, home"><img src="{base}assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>{site.gear_menu(base)}</header>
-<h1 class="vh">Split screen</h1>
-<nav id="sp-list" data-root="{base}" hidden>{items}</nav>
-<main id="main" class="sp" data-n="4">{panes}{bars}</main>
+    body = f"""<h1 class="vh">Split screen</h1>
+<main id="main" class="sp" data-n="4" data-root="{base}">{panes}{bars}</main>
 <p class="sp-small">Split screen needs a wider window. <a href="{base}">Go to the home page</a></p>
 <noscript><p>Split screen needs JavaScript.</p></noscript>"""
     return {"split-screen/": site.shell(

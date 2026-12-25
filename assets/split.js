@@ -1,90 +1,53 @@
-/* Split screen (split-screen/, tools/page_split_screen.py; owner-approved, 24 Dec 2026). Each pane is a frame with a page of the site,
-   which leaves out its header and footer there (html.in-pane, assets/gear.css). The number of panes, their pages and their sizes are
-   kept in this browser (localStorage "andra-split"). The number is chosen in the gear; Off goes back to the page the reader came from. */
+/* Split screen (split-screen/, tools/page_split_screen.py; owner, 25 Dec 2026). Each pane is a frame with the whole site, and all of
+   them open on the homepage. The number of panes and their sizes are kept in this browser (localStorage "andra-split"); the pages, only
+   while the tab is open (sessionStorage "andra-split-pages"), so a reload loses nothing. The number is chosen in the gear of any pane
+   (assets/lang.js sends it here); Off leaves the page of that pane filling the window. */
 (function () {
   "use strict";
-  var sp = document.querySelector(".sp"), KEY = "andra-split";
+  var sp = document.querySelector(".sp"), KEY = "andra-split", PAGES = "andra-split-pages", LEAST = 360; // px a pane keeps
   if (!sp) return;
-  var list = document.getElementById("sp-list"), links = [].slice.call(list.querySelectorAll("a"));
-  var site = new URL(list.getAttribute("data-root"), location.href).pathname;      // this language's own root
+  var root = new URL(sp.getAttribute("data-root"), location.href).pathname;       // this language's homepage
   var panes = [].slice.call(sp.querySelectorAll(".sp-pane")), wide = matchMedia("(min-width: 900px)");
-  if (self !== top) { location.replace(site); return; }                            // never a split inside a pane
+  if (self !== top) { location.replace(root); return; }                           // never a split inside a pane
 
-  function key(a) { return a.getAttribute("data-p"); }
-  function find(k) { return links.filter(function (a) { return key(a) === k; })[0]; }
-  // a page of the menu by its key, any other by its address on this site
-  function good(p) { return typeof p === "string" && (!!find(p) || (/^\/(?![\/\\])/.test(p) && new URL(p, location.href).origin === location.origin)); }
-  var FIRST = panes.map(function (p) { return p.getAttribute("data-first"); }), S = {};
-  try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { /* storage off or spoiled: as new */ }
+  function read(k, s) { try { return JSON.parse(s.getItem(k)) || {}; } catch (e) { return {}; } }
   function size(v) { return typeof v === "number" && v >= 25 && v <= 75 ? v : 50; }
-  S = { n: [2, 3, 4].indexOf(S.n) < 0 ? 4 : S.n, x: size(S.x), y: size(S.y), p: FIRST.map(function (f, i) { var p = S.p && S.p[i]; return good(p) ? p : f; }) };
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* storage off */ } }
-  var asked = +new URLSearchParams(location.search).get("n");
-  if (asked >= 2 && asked <= 4 && asked % 1 === 0) S.n = asked;
+  function good(p) { return typeof p === "string" && /^\/(?![\/\\])/.test(p) && new URL(p, location.href).origin === location.origin; }
+  var kept = read(KEY, localStorage), asked = +new URLSearchParams(location.search).get("n"), P = {};
+  var S = { n: [2, 3, 4].indexOf(kept.n) < 0 ? 4 : kept.n, x: size(kept.x), y: size(kept.y) };
+  if ([2, 3, 4].indexOf(asked) >= 0) S.n = asked;                                  // opened from the gear: every pane on the homepage
+  else P = read(PAGES, sessionStorage);
+  P = panes.map(function (_, i) { return good(P[i]) ? P[i] : root; });
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(S)); sessionStorage.setItem(PAGES, JSON.stringify(P)); } catch (e) { /* storage off */ }
+  }
   if (location.search) history.replaceState(null, "", location.pathname);
   save();
 
-  function address(p) { var a = find(p); return a ? a.href : p; }
-  function name(i, text) { panes[i].querySelector(".sp-name span").textContent = text; }
-  function mark(i) { panes[i].querySelectorAll(".sp-list a").forEach(function (a) { if (key(a) === S.p[i]) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }); }
-  function whole(p) {
-    panes.forEach(function (q) { q.classList.toggle("is-full", q === p); });
-    sp.classList.toggle("is-full", !!p);
-  }
   function draw() {
+    var least = Math.max(25, Math.min(50, LEAST / innerWidth * 100)), x = Math.max(least, Math.min(100 - least, S.x));
     sp.setAttribute("data-n", S.n);
-    sp.style.setProperty("--x", S.x + "%");
+    sp.style.setProperty("--x", x + "%");
     sp.style.setProperty("--y", S.y + "%");
-    document.querySelectorAll("[data-split]").forEach(function (a) { if (+a.getAttribute("data-split") === S.n) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    sp.querySelectorAll(".sp-bar").forEach(function (b) { b.setAttribute("aria-valuenow", Math.round(b.getAttribute("data-k") === "x" ? x : S.y)); });
     // a pane loads when it is first shown, and none does where the window is too narrow for them
-    if (wide.matches) panes.forEach(function (p, i) { var f = p.querySelector("iframe"); if (i < S.n && !f.getAttribute("src")) f.src = address(S.p[i]); });
+    if (wide.matches) panes.forEach(function (f, i) { if (i < S.n && !f.getAttribute("src")) f.src = P[i]; });
   }
 
-  document.addEventListener("click", function (e) {
-    var a = e.target.closest("[data-split]");
-    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    e.preventDefault();
-    var n = +a.getAttribute("data-split"), back = null;
-    if (n > 1) { S.n = n; whole(null); draw(); save(); return; }
-    try { back = sessionStorage.getItem("andra-split-back"); } catch (x) { /* storage off */ }
-    location.href = back && /^\/(?![\/\\])/.test(back) ? back : site;
+  // the gear of a pane
+  window.addEventListener("message", function (e) {
+    var i = panes.map(function (f) { return f.contentWindow; }).indexOf(e.source), n = e.data && e.data.andraSplit;
+    if (e.origin !== location.origin || i < 0) return;
+    if (n === 1) location.href = e.source.location.href;
+    else if (n >= 2 && n <= 4 && n % 1 === 0) { S.n = n; draw(); save(); }
   });
 
-  panes.forEach(function (p, i) {
-    var btn = p.querySelector(".sp-name"), box = p.querySelector(".sp-list"), f = p.querySelector("iframe");
-    box.innerHTML = list.innerHTML;
-    function open(o) { box.hidden = !o; btn.setAttribute("aria-expanded", String(o)); }
-    var first = find(S.p[i]);
-    if (first) name(i, first.textContent);
-    mark(i);
-    btn.addEventListener("click", function () { open(box.hidden); });
-    document.addEventListener("click", function (e) { if (!btn.contains(e.target) && !box.contains(e.target)) open(false); });
-    window.addEventListener("blur", function () { open(false); });
-    p.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) { open(false); btn.focus(); } });
-    box.addEventListener("click", function (e) {
-      var a = e.target.closest("a");
-      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
-      e.preventDefault();
-      S.p[i] = key(a);
-      name(i, a.textContent);
-      mark(i);
-      open(false);
-      f.src = a.href;
-      btn.focus();
-      save();
-    });
-    p.querySelector(".sp-max").addEventListener("click", function () { whole(p.classList.contains("is-full") ? null : p); });
-    // a link followed inside stays in the pane: its bar takes the new page's name, and it comes back there next time
+  panes.forEach(function (f, i) {
     f.addEventListener("load", function () {
       var d, at;
       try { d = f.contentDocument; at = f.contentWindow.location; } catch (x) { return; }
       if (!d || !/^https?:$/.test(at.protocol)) return;
-      // the sections of Tools are parts of one page: the one that was chosen keeps its name
-      var here = function (l) { return !!l && new URL(l.href).pathname === at.pathname; }, now = find(S.p[i]);
-      var a = here(now) ? now : links.filter(here)[0];
-      S.p[i] = a ? key(a) : at.pathname + at.search;
-      name(i, a ? a.textContent : d.title.replace(/\s*[:|–-]\s*Andra Markets.*$/, "") || "Andra Markets");
-      mark(i);
+      P[i] = at.pathname + at.search;
       save();
       // other sites refuse to be framed and a PDF needs its own room: a tab of their own
       d.addEventListener("click", function (e) {
@@ -97,7 +60,7 @@
 
   sp.querySelectorAll(".sp-bar").forEach(function (b) {
     var k = b.getAttribute("data-k");
-    function set(v) { S[k] = Math.max(25, Math.min(75, v)); b.setAttribute("aria-valuenow", Math.round(S[k])); draw(); }
+    function set(v) { S[k] = Math.max(25, Math.min(75, v)); draw(); }
     function move(e) { var r = sp.getBoundingClientRect(); set(k === "x" ? (e.clientX - r.left) / r.width * 100 : (e.clientY - r.top) / r.height * 100); }
     function end() { b.removeEventListener("pointermove", move); sp.classList.remove("is-drag"); save(); }
     b.addEventListener("pointerdown", function (e) { b.setPointerCapture(e.pointerId); sp.classList.add("is-drag"); b.addEventListener("pointermove", move); });
@@ -108,8 +71,7 @@
       var d = (k === "x" ? { ArrowLeft: -2, ArrowRight: 2 } : { ArrowUp: -2, ArrowDown: 2 })[e.key];
       if (d) { e.preventDefault(); set(S[k] + d); save(); }
     });
-    b.setAttribute("aria-valuenow", Math.round(S[k]));
   });
-  if (wide.addEventListener) wide.addEventListener("change", draw);
+  window.addEventListener("resize", draw);
   draw();
 })();

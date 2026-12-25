@@ -31,9 +31,17 @@
 @media(max-width:860px){.bar .gear{display:none}}
 @media(max-width:520px){.site-header .gear{display:none}}
 
-/* A page inside a pane of Split screen (html.in-pane, set in the head before the first paint): without its header, footer, sky and
-   title, which the pane's own bar gives. --nav-h is the room every page leaves for the header. */
-html.in-pane{--nav-h:0px}
-html.in-pane .site-header,html.in-pane .site-footer,html.in-pane header.bar,html.in-pane .rail,html.in-pane .space,html.in-pane body::before,html.in-pane .skip{display:none!important}
-html.in-pane .page{padding-top:20px;background:none}
-html.in-pane .page__title{position:absolute!important;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* A page inside a pane of Split screen (html.in-pane, set in the head before the first paint) is the whole site. Its gear is the only
+   way to change the panes, so it is there at every width, with Split screen first: a pane is often too low for the whole menu. */
+html.in-pane .bar .gear,html.in-pane .site-header .gear,html.in-pane .gear__part--split{display:block}
+html.in-pane .gear__menu{display:flex;flex-direction:column;width:min(352px,calc(100vw - 24px));max-height:calc(100vh - 76px)}
+html.in-pane .gear__menu>*{flex:none}
+html.in-pane .gear__part--split{order:-1;margin:0 0 10px;padding-bottom:10px;border-top:0;border-bottom:1px solid rgba(242,243,243,.2)}
+html.in-pane .gear__part--split p{padding-top:4px}
+@media(max-width:860px){html.in-pane .bar{gap:8px}html.in-pane .bar .gear{margin:0 0 0 auto}}
+/* a narrow pane: the menu hangs from the bar, not from the gear, so it never leaves the pane */
+@media(max-width:520px){html.in-pane .gear{position:static}html.in-pane .gear__menu{right:12px;top:calc(100% + 4px)}html.in-pane .site-header .wrap{position:relative}}
+@media(max-width:420px){html.in-pane .site-header .wrap{gap:0}html.in-pane .site-header .gear__btn{width:38px}}
+/* the homepage's and the account page's menu starts under the bar and scrolls: a pane is lower than a phone */
+html.in-pane .sheet{inset:64px 0 0;justify-content:flex-start;overflow:auto;padding-block:8px 28px;box-shadow:0 -64px 0 #000}
+html.in-pane .sheet>*{flex:none}
