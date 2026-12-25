@@ -7,14 +7,7 @@
 -- which can fetch reports and nothing else) is kept encrypted in Supabase Vault, never in a table here, and
 -- goes when the connection goes, the account's deletion included.
 --
--- A closed preview: only the accounts in monitor_testers may use it. Add one by hand:
---   insert into public.monitor_testers (user_id) select id from auth.users where email = '...';
-
-create table if not exists public.monitor_testers (
-  user_id uuid primary key references auth.users(id) on delete cascade,
-  added_at timestamptz not null default now()
-);
-alter table public.monitor_testers enable row level security;
+-- Open to every account since 25 Dec 2026. (The table monitor_testers, of its closed preview, is no longer read.)
 
 create table if not exists public.monitor_links (
   user_id uuid primary key references auth.users(id) on delete cascade,
@@ -28,7 +21,7 @@ create table if not exists public.monitor_links (
   snapshot jsonb check (snapshot is null or octet_length(snapshot::text) <= 1000000)
 );
 alter table public.monitor_links enable row level security;
-revoke all on public.monitor_testers, public.monitor_links from anon, authenticated;
+revoke all on public.monitor_links from anon, authenticated;
 
 create or replace function public.monitor_forget_key() returns trigger
 language plpgsql security definer set search_path = ''
@@ -72,7 +65,27 @@ end $$;
 revoke all on function public.monitor_keep(uuid, text, text), public.monitor_key(uuid) from public, anon, authenticated;
 grant execute on function public.monitor_keep(uuid, text, text), public.monitor_key(uuid) to service_role;
 grant select, insert, update, delete on public.monitor_links to service_role;
-grant select on public.monitor_testers to service_role;
+
+-- Ten tries at connecting a key in an hour, for each account: the function asks Interactive Brokers from one
+-- address for everybody, and must not be used to guess keys. True if this try may go on.
+create table if not exists public.monitor_tries (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  since timestamptz not null default now(),
+  n integer not null default 1
+);
+alter table public.monitor_tries enable row level security;
+revoke all on public.monitor_tries from anon, authenticated;
+create or replace function public.monitor_try(p_user uuid) returns boolean
+language sql security definer set search_path = ''
+as $$
+  insert into public.monitor_tries as t (user_id) values (p_user)
+    on conflict (user_id) do update set
+      n = case when t.since < now() - interval '1 hour' then 1 else t.n + 1 end,
+      since = case when t.since < now() - interval '1 hour' then now() else t.since end
+    returning t.n <= 10;
+$$;
+revoke all on function public.monitor_try(uuid) from public, anon, authenticated;
+grant execute on function public.monitor_try(uuid) to service_role;
 
 -- The other brokers: what the reader read from a broker's file, or wrote by hand. The file is never sent here.
 create table if not exists public.monitor_books (

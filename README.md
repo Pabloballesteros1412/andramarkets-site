@@ -729,9 +729,9 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
 
 ## Portfolio monitor
 
-`portfolio-monitor/` shows a reader their own brokers as one portfolio, read only. It is a closed preview:
-nothing links to it, search engines are told to leave it, and only the accounts in `monitor_testers` get an
-answer (`docs/monitor.sql` says how to add one). No paid service is used.
+`portfolio-monitor/` shows a reader their own brokers as one portfolio, read only. It is open to
+every account since 25 Dec 2026, from "Your account"; search engines are told to leave it, as there is nothing to
+see without signing in. An account may try ten Interactive Brokers keys an hour (`docs/monitor.sql`). No paid service is used.
 
 - **Three ways in.** (1) Interactive Brokers: the Edge Function `monitor` (`supabase/functions/monitor/`) uses its
   Flex Web Service: the reader defines a report there (Activity Flex Query: Account Information, Cash Report, Open

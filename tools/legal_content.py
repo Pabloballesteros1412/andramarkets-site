@@ -208,8 +208,15 @@ PRIVACY = [
      "as you typed it or as your browser wrote it down. Never the sound of your voice. Only you see your "
      "reports, in <a href=\"../account/interviews/\">Your interviews</a>, where you can delete one or all "
      "of them; we keep the last 300.</p>"
+     "<p>If you add a broker to the <a href=\"../portfolio-monitor/\">Portfolio monitor</a>, we keep the holdings you add: each "
+     "one's name and codes, quantity, price or value, cost and dates where you give them, your cash, and the broker's name. A file you "
+     "download from a broker is read in your browser and never sent. If you connect Interactive Brokers, we also keep the "
+     "reporting token you give, encrypted, its Query ID and the holdings of the last report, without your account number or name. The token can "
+     "only fetch reports: it cannot place orders or move money. We send it to Interactive Brokers and to no one else, when you connect and "
+     "when a report is asked for. Only you see your portfolio, and it is not used for anything else. Deleting a broker on that page removes "
+     "what we keep of it at once. The simulated broker shown before you add one is made in your browser and not kept.</p>"
      "<p>You can delete your account at any time on the account page (Delete my account). The account, "
-     "its email address, your profile and its photo, any division test result, your mock interview reports, your forum messages and "
+     "its email address, your profile and its photo, any division test result, your mock interview reports, the brokers of your Portfolio monitor, your forum messages and "
      "reactions and, if you played in the leagues, your public name and your scores are then removed at once.</p>"),
 
     ("collect", "What we collect",
@@ -279,7 +286,7 @@ PRIVACY = [
      "in. It writes the emails that confirm an address and reset a password, which Brevo delivers (below). When you sign in, your browser connects to it and it processes your IP address to "
      "answer and to limit excessive requests. It also keeps and serves the leagues: the public names, "
      "scores and tables, which your browser asks it for when you open the Leagues page or play a league "
-     "session. It keeps and serves the forum's messages and the profiles of those who fill one in, photo included. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in. Nothing is sent to it unless you use the account page, the division test, the Interview simulator or Your interviews while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
+     "session. It keeps and serves the forum's messages and the profiles of those who fill one in, photo included. It keeps the result of the division test with the account of whoever takes it, and the reports of the mock interviews of the Interview simulator with the account of whoever finishes them signed in, and the holdings and the encrypted token of whoever adds a broker to the Portfolio monitor. Nothing is sent to it unless you use the account page, the division test, the Interview simulator, Your interviews or the Portfolio monitor while signed in, the Leagues page or the league session of the Trading Simulator.</li>"
      "<li><b>The Andra Markets MCP server</b> lets you connect an AI assistant of your own to what this site "
      "publishes (<a href=\"../research/\">Research Library</a>, Connect your AI). It runs on Supabase, needs no "
      "account and only reads what is already public here: it holds nothing about you and writes nothing. When "

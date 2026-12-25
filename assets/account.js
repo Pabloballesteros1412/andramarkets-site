@@ -78,7 +78,7 @@
   }
   if (WIDE.addEventListener) WIDE.addEventListener("change", function () { if (html.classList.contains("acct-hub")) show("account"); });
   function go(view) { if (view in HELP) note(view, HELP[view]); if (view === "settings") return settings(); show(view, true); }
-  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.name || s.email; show("account", false); if (focus) title.focus(); name(s); monitor(s); }
+  function account(s, focus) { root.querySelector('[data-view="account"] [data-email]').textContent = s.name || s.email; show("account", false); if (focus) title.focus(); name(s); }
   // The reader's public name (the one of the leagues and the Forum) stands under the headline; the
   // email address only until one is chosen. Kept with the session so it is there at the first paint.
   function name(s) {
@@ -88,17 +88,6 @@
       if (cur && cur.access_token === s.access_token && (cur.name || "") !== n) { cur.name = n; save(cur); }
       s.name = n;
       root.querySelector('[data-view="account"] [data-email]').textContent = n || s.email;
-    });
-  }
-  // The Portfolio monitor is a closed preview (docs/monitor.sql): its name shows only to the accounts its function
-  // answers. The answer is kept with the session, so the name is there at the first paint.
-  function monitor(s) {
-    var el = root.querySelector("[data-monitor]"); el.hidden = !s.monitor;
-    ask("/functions/v1/monitor", { action: "state" }, s.access_token).then(function (a) {
-      if (!a.ok && a.status !== 403) return;
-      var cur = load(); if (!cur || cur.access_token !== s.access_token) return;
-      el.hidden = !a.ok;
-      if (!!cur.monitor !== a.ok) { cur.monitor = a.ok; save(cur); }
     });
   }
   // ---------------------------------------------------------------- "Settings."
