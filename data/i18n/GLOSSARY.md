@@ -45,6 +45,7 @@ The site's own names and the terms that recur, in the four languages besides Eng
 | Dashboards | Paneles | Painéis | Tableaux de bord | Dashboards |
 | Fed & Rates | Fed y tipos | Fed e juros | Fed et taux | Fed & Zinsen |
 | Calendar | Calendario | Calendário | Calendrier | Kalender |
+| Market Map | Mapa de mercados | Mapa dos mercados | Carte des marchés | Marktkarte |
 | World / World markets | Mundo / Mercados del mundo | Mundo / Mercados do mundo | Monde / Marchés du monde | Welt / Weltmärkte |
 | FX | Divisas | Câmbio | Changes | Devisen |
 | Companies | Empresas | Empresas | Entreprises | Unternehmen |

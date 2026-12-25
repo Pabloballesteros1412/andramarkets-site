@@ -308,7 +308,7 @@
     busy = true;
     try {
       deepQ.forEach(function (n) { if (n.isConnected && !underNo(n)) { var b = blockOf(n); if (b && b !== n && b.nodeType === 1) visit(b, false); visit(n, true); } });
-      queue.forEach(function (n) { if (n.isConnected && n.nodeType === 1 && !underNo(n)) visit(n, false); });
+      queue.forEach(function (n) { if (n && n.isConnected && n.nodeType === 1 && !underNo(n)) visit(n, false); });
     } finally {
       deepQ.clear(); queue.clear();
       takeAll();

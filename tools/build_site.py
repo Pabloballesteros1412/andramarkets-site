@@ -55,6 +55,7 @@ import page_chart_of_the_day  # noqa: E402
 import page_central_banks  # noqa: E402
 import live_page_data  # noqa: E402
 import page_live_markets  # noqa: E402
+import page_market_map  # noqa: E402
 import page_split_screen  # noqa: E402
 import page_recession_watch  # noqa: E402
 import page_market_history  # noqa: E402
@@ -1466,6 +1467,7 @@ NAV_GROUPS = (
         ("Fed &amp; Rates", "fed-rates/", "Policy rate, FOMC odds and countdown, the Treasury curve."),
         ("Calendar", "calendar/", "Releases, central banks and earnings, five weeks ahead."),
         ("World", "world/", "Fifty markets compared on the same scale."),
+        ("Market Map", "market-map/", "Ports, mines, refineries, pipelines and sea routes, from space."),
         ("FX", "fx/", "The dollar and thirty-nine currencies against it."),
         ("Companies", "companies/", f"Earnings and figures for {CO_TOTAL} companies."))),
     ("research", "Research", "What happened and why, on the record.", (
@@ -1527,6 +1529,7 @@ NAV_CHARTS = {
     "fed-rates/": '<path class="base" d="M2 60H110"/><path class="draw" pathLength="1" d="M2 52H24V42H46V32H68V24H84"/><path class="soft" d="M84 24H96V30H110"/><circle class="dot" cx="84" cy="24" r="3"/>',
     "calendar/": '<path class="base" d="M2 44H110"/><path class="draw" pathLength="1" d="M14 44V26M34 44V32M54 44V14M74 44V30M94 44V20"/><circle class="dot" cx="54" cy="14" r="3"/>',
     "world/": '<path class="soft" d="M56 4L84 18L82 46L56 60L30 46L28 18Z"/><path class="draw" pathLength="1" d="M56 12L74 22L78 42L56 50L38 40L34 22Z"/><circle class="dot" cx="78" cy="42" r="3"/>',
+    "market-map/": '<path class="base" d="M2 60H110"/><path class="soft" d="M4 18C22 6 36 20 30 34S48 56 60 44M78 8C96 10 108 22 100 38"/><path class="draw" pathLength="1" d="M10 40C34 60 58 12 98 26"/><circle class="dot" cx="98" cy="26" r="3"/>',
     "fx/": '<path class="draw" pathLength="1" d="M2 14C30 18 50 46 110 50"/><path class="draw" pathLength="1" d="M2 48C34 44 60 18 110 14"/><circle class="dot" cx="57" cy="32" r="3"/>',
     "companies/": '<path class="base" d="M2 60H110"/><path class="draw bar" pathLength="1" d="M12 60V42M28 60V32M44 60V38M60 60V22M76 60V28M92 60V12"/>',
     "lab/options/": '<path class="base" d="M2 60H110"/><path class="soft" d="M48 8V60"/><path class="draw" pathLength="1" d="M2 46H48L106 8"/><circle class="dot" cx="106" cy="8" r="3"/>',
@@ -2016,8 +2019,8 @@ CAREERS_MAP = (
 
 def markets_map_page():
     """The Markets front (owner-approved mock, 10 Dec 2026; until then a map of every section and its parts, which
-    read badly on phones): Jupiter rising from the bottom right corner, three sections at each side and Live Markets
-    under a price line in light, names only (owner: "quita los subtitulos"; the parts stay here for the record and
+    read badly on phones): Jupiter rising from the bottom right corner, four sections at each side (Live Markets
+    first at the left and Market Map at the right since 25 Dec 2026) and a price line in light between them, names only (owner: "quita los subtitulos"; the parts stay here for the record and
     are reached from each section). assets/front-planet.js draws the planet, assets/markets-front.js the line."""
     groups_ = (
         ("live-markets", "Live Markets", "live-markets/",
@@ -2035,6 +2038,8 @@ def markets_map_page():
          (("This week", "calendar/"), ("Macro", "calendar/#macro"), ("Earnings", "calendar/#earnings"))),
         ("world", "World", "world/",
          (("The Earth", "world/"), ("Every figure", "world/#wm-all"))),
+        ("market-map", "Market Map", "market-map/",
+         (("The map", "market-map/"),)),
         ("fx", "FX", "fx/",
          (("The Earth", "fx/"), ("Every pair", "fx/#fx-market-t"), ("Charts", "fx/#fx-ch-t"))),
         ("companies", "Companies", "companies/",
@@ -2049,7 +2054,7 @@ def markets_map_page():
   <div class="wrap"><section class="mf">
     <h1 class="page__title">Markets</h1>
     <div class="mf__stage"><canvas class="mf__line" aria-hidden="true"></canvas></div>
-    <nav class="mf__nav" aria-label="Markets"><div class="mf__col mf__col--c">{name["live-markets"]}</div><div class="mf__col mf__col--l">{name["dashboards"]}{name["fed-rates"]}{name["calendar"]}</div><div class="mf__col mf__col--r">{name["world"]}{name["fx"]}{name["companies"]}</div></nav>
+    <nav class="mf__nav" aria-label="Markets"><div class="mf__col mf__col--l">{name["live-markets"]}{name["dashboards"]}{name["fed-rates"]}{name["calendar"]}</div><div class="mf__col mf__col--r">{name["world"]}{name["market-map"]}{name["fx"]}{name["companies"]}</div></nav>
   </section></div>
 </main>"""
     return shell(title="Markets: Andra Markets", desc="Prices, rates and what is coming: dashboards, the Fed and rates, the calendar, "
@@ -4524,10 +4529,10 @@ DATA_SOURCES = [
      "Hedge Fund Data: Jets", "Every 30 minutes"),
     ("aisstream.io", "https://aisstream.io/",
      "Vessel positions from the global AIS stream, each where it was last heard.",
-     "Hedge Fund Data: Ships", "Every 30 minutes"),
+     "Hedge Fund Data: Ships; Market Map", "Every 30 minutes"),
     ("IMF PortWatch", "https://portwatch.imf.org/",
      "Daily transit calls through the world's shipping chokepoints, by vessel type.",
-     "Hedge Fund Data: Ships", "Every 30 minutes"),
+     "Hedge Fund Data: Ships; Market Map", "Every 30 minutes"),
     ("NASA FIRMS", "https://firms.modaps.eosdis.nasa.gov/",
      "Heat anomalies detected by the VIIRS instruments on NASA and NOAA satellites in the last 24 hours: "
      "fires, gas flares and industrial heat.",
@@ -4537,10 +4542,28 @@ DATA_SOURCES = [
      "Hedge Fund Data: From orbit", "Once a day"),
     ("NASA GIBS", "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
      "The Blue Marble picture of the Earth under the maps when Esri imagery is not available.",
-     "Hedge Fund Data: Ships, Jets, From orbit", "Fixed pictures"),
+     "Hedge Fund Data: Ships, Jets, From orbit; Market Map", "Fixed pictures"),
     ("Esri", "https://www.esri.com/",
      "Satellite imagery and place names under the maps: imagery Esri, Maxar, Earthstar Geographics.",
-     "Hedge Fund Data: Ships, Jets, From orbit", "Live, in your browser"),
+     "Hedge Fund Data: Ships, Jets, From orbit; Market Map", "Live, in your browser"),
+    ("Global Energy Monitor", "https://globalenergymonitor.org/",
+     "Gas pipelines and LNG terminals (October 2026), coal mines (August 2026), steel and iron ore plants (September 2026), under the "
+     "Creative Commons Attribution 4.0 licence; filtered by size and simplified by Andra Markets.", "Market Map", "A fixed copy"),
+    ("OGIM, Environmental Defense Fund", "https://zenodo.org/records/24505991",
+     "Refineries, oil pipelines, oil and gas fields, offshore platforms and storage from the Oil and Gas Infrastructure Mapping database, under the "
+     "Creative Commons Attribution 4.0 licence. Seventeen refineries carry a newer capacity, from Wikipedia and the trade press.", "Market Map", "A fixed copy"),
+    ("World Resources Institute", "https://datasets.wri.org/datasets/global-power-plant-database",
+     "Power stations from the Global Power Plant Database, 2021, under the Creative Commons Attribution 4.0 licence.", "Market Map", "A fixed copy"),
+    ("Jasansky and others", "https://zenodo.org/records/7369478",
+     "An open database on global coal and metal mine production, Scientific Data: each mine's latest recorded output, under the Creative "
+     "Commons Attribution 4.0 licence.", "Market Map", "A fixed copy"),
+    ("World Bank and IMF", "https://datacatalog.worldbank.org/search/dataset/0037580",
+     "Global shipping traffic density, the glow of ship traffic on the seas, under the Creative Commons Attribution 4.0 licence.", "Market Map", "A fixed picture"),
+    ("Eurostat maritime network", "https://github.com/eurostat/searoute",
+     "The network of sea lanes the routes and their distances are measured on, by the searoute package.", "Market Map", "A fixed copy"),
+    ("OurAirports, Natural Earth and Wikidata", "https://ourairports.com/data/",
+     "Airports; railways and rivers; central banks: open data. Cargo by airport from Airports Council International, and the value "
+     "listed on each exchange from Wikipedia, September 2026.", "Market Map", "A fixed copy"),
     ("U.S. Energy Information Administration", "https://www.eia.gov/electricity/gridmonitor/",
      "Electricity demand from the Hourly Electric Grid Monitor: the lower 48 states and the largest grids, "
      "daily for three years and hourly for the last 14 days.",
@@ -8093,6 +8116,8 @@ SEARCH_PAGE_TERMS = {
                      "losers most active news headlines crypto ETF cross rates quotes table indicators "
                      "moving average RSI MACD Bollinger compare world economy map GDP unemployment inflation debt IBEX 35 Euro Stoxx 50 "
                      "S&P 500 Nasdaq 100 EUR/USD Brent gold bitcoin indices currencies commodities bonds",
+    "market-map/": "map satellite ports mines refineries pipelines LNG terminals airports oil gas fields shipping routes trade routes straits "
+                   "Hormuz Suez Panama Malacca chokepoints exchanges central banks chip plants steel coal power stations ships",
     "contact/": f"contact email {CONTACT_EMAIL} write to us LinkedIn TikTok social media follow",
     "forum/": "forum chat group talk community discuss readers members messages",
     "fed-rates/": "Fed FOMC policy rate fed funds futures meeting probabilities yield curve Treasury 2s10s 3m10y "
@@ -8343,6 +8368,7 @@ SEARCH_PAGES = [
     ("Companies", "companies/", "Page"),
     ("Economic calendar", "calendar/", "Page"),
     ("World markets", "world/", "Page"),
+    ("Market Map", "market-map/", "Page"),
     ("FX", "fx/", "Page"),
     ("Research Library", "research/", "Page"),
     ("Daily close notes", "reports/", "Archive"),
@@ -8472,7 +8498,7 @@ def write_discovery(notes, library):
 
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
-PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
+PAGE_MODULES = (page_live_markets, page_market_map, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
                 page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
 
 
@@ -8645,7 +8671,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "split-screen",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "market-map", "split-screen",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

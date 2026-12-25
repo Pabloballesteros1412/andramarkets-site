@@ -158,6 +158,10 @@ record. The daily note is one module among others, not the centrepiece.
   GDP growth, inflation, unemployment), up to three compared, each figure with
   its official source and date (Yahoo Finance, OECD, World Bank, IMF); an axis
   with no free official figure stays empty.
+- Market Map (`market-map/`, owner-approved sketch and build, 25 Dec 2026): the ports, airports, refineries, LNG terminals,
+  mines, fields, power stations, chip plants, exchanges and central banks that move markets, with pipelines, railways and thirty
+  sea routes, over satellite imagery; filtered by market, with the ships a day through each strait, a route planner that closes
+  any passage and a measure. Every figure has its source and year; the places are read once (`data/market-map/README.md`).
 - FX (`fx/`): the agent's daily FX analysis after the US close (the dollar,
   G10 majors, emerging markets, rate differentials, levels, what is ahead),
   latest on top with an archive by date, shown only when its figure check

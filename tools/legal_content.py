@@ -7,7 +7,7 @@ cookie, a vendor or the newsletter changes, change the privacy policy too.
 Both should be reviewed by a qualified lawyer before the paid tier opens.
 """
 
-LEGAL_UPDATED = "2026-12-22"
+LEGAL_UPDATED = "2026-12-25"
 PRIVACY_UPDATED = "2026-12-25"
 
 LEGAL = [
@@ -140,7 +140,7 @@ LEGAL = [
     ("links", "Links to other websites",
      "<p>The site links to third-party websites, such as data publishers and the Andra Markets pages on "
      "LinkedIn and TikTok. The only third-party content it embeds is the satellite imagery of NASA and Esri under the maps of the "
-     "Hedge Fund Data screens. Andra Markets is not responsible for "
+     "Hedge Fund Data screens and the Market Map. Andra Markets is not responsible for "
      "the content or practices of other websites, which are governed by their own terms.</p>"),
 
     ("liability", "Limitation of liability",
@@ -326,7 +326,7 @@ PRIVACY = [
      "from OKX's public streams by Andra Markets' own service on Cloudflare (the same as the data service "
      "above); your browser asks it for them, and Cloudflare processes your IP address to answer, as for the data service.</li>"
      "<li><b>NASA and Esri</b> supply the satellite imagery under the maps of the Hedge Fund Data screens "
-     "(Ships, Corporate jets and From orbit). The map itself is drawn by software served from this site, "
+     "(Ships, Corporate jets and From orbit) and under the Market Map. The map itself is drawn by software served from this site, "
      "but the pictures of the Earth it lays down are fetched by your browser as you move the map: from "
      "NASA's Global Imagery Browse Services (National Aeronautics and Space Administration, United States), "
      "and, where the site uses it, from Esri's World Imagery (Environmental Systems Research Institute, "
