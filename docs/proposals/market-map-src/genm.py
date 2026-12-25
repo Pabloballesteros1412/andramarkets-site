@@ -2,7 +2,7 @@ import json,re
 src=open('genr.py').read();i=src.index("t=open('r.html')")
 src=src[:i].replace("('Brent crude','WTI crude','Natural gas','Gold','Wheat','Corn')","('Brent crude','WTI crude','Natural gas','Gold','Silver','Copper','Wheat','Corn')")
 src=re.sub(r"'NIGHT':[^,]+,'image/jpeg'\),|'LAND':[^,]+\.read\(\),","",src);exec(src)
-L=json.load(open('geo/L2.json'))
+L=json.load(open('geo/L2.json'));exec(open('extra.py').read());L['mine']=[m for m in L['mine'] if 'oal' not in (m[6] or '') and 'ignite' not in (m[6] or '')];L.update(M)
 rf=L['refinery'];W='Capacity: Wikipedia list of refineries, December 2026'
 def up(n,k,cap,src=W,op=None):
     m=[x for x in rf if x[2]==n and x[3]==k];assert m,(n,k);x=max(m,key=lambda q:q[4]);x[4]=cap;x[5]=op or x[5];x[8:]=[src]
@@ -28,6 +28,7 @@ L['steel']=sorted(S,key=lambda x:-x[4]);print('steel',len(S),[(x[2],x[4]) for x 
 d=s;a=open('live/data.js').read();A=json.loads(a[a.index('{'):a.rindex('}')+1])['AIS']
 import datetime as DT
 v['SHIPS']=json.dumps({'at':DT.datetime.fromisoformat(A['sampled'].replace('Z','')).strftime('%-d %b %Y, %H:%M UTC'),'v':[x[:8] for x in A['v']]},ensure_ascii=False,separators=(',',':'))
+v['NET']=open('geo/net.json').read()
 v['LAYERS']=json.dumps(L,ensure_ascii=False,separators=(',',':'))
 cl=json.load(open('geo/close.json'))
 v['IMG']=json.dumps({'world':b('geo/world.jpg','image/jpeg'),'lanes':b('geo/lanes.jpg','image/jpeg'),'close':[[b(f'geo/sat/{n}.jpg','image/jpeg'),bb] for n,bb,_ in cl]})
@@ -35,4 +36,4 @@ v['BASE']='[-75.45612929,139.58661673]'
 t=open('m.html').read()
 for k,x in v.items():t=t.replace('@@'+k+'@@',x.replace('</','<\\/') if k in('LAYERS','SHIPS','DATA','REP') else x)
 import sys;m=re.findall(r'@@\w+@@',t);assert not m,m
-open(R+'docs/proposals/market-map.html','w').write(t);print(len(t)//1024,'KB')
+open(R+'docs/proposals/market-map-2.html','w').write(t);print(len(t)//1024,'KB')
