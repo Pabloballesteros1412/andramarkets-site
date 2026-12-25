@@ -203,6 +203,12 @@ html.js .nav__group:not(.is-open) .nav__links{visibility:hidden!important}
 /* Wide screens: inner pages use the whole width (owner, 11 Nov 2026). The page title sits in
    the middle; each section puts its heading at the left and its content across the rest.
    Phones and tablets keep the single column. A close note keeps its own grid. */
+/* A figure across the whole screen is centred on the head it sits in: that head takes the page's width, its words keep theirs.
+   (Between 740 and 960px it was a 44rem column at the left, and the figure lost its left side.) */
+@media(max-width:960px){
+.page__head:has(>:is(.fr-night,.nr,.rw-seis,.cb-map,.dash-wall,.vr,.cg,.lib-map)){max-width:none}
+.page__head:has(>:is(.fr-night,.nr,.rw-seis,.cb-map,.dash-wall,.vr,.cg,.lib-map))>:is(.lede,.page__title,.note__meta){max-width:44rem}
+}
 @media(min-width:961px){
 .page__head{max-width:none;text-align:center}
 .page__head .lede{margin-inline:auto}
@@ -780,7 +786,7 @@ a.nav__btn{display:inline-flex}
 .cg-top{color:var(--ink-2);text-align:left!important;white-space:normal!important;font-size:.875rem}
 .cs-h{margin:clamp(40px,7vh,80px) 0 6px;font-size:1.375rem;font-weight:400;letter-spacing:-.02em}
 .cs-sub{margin:0 0 20px;max-width:70ch;font-size:.9375rem;color:var(--ink-2)}
-.cs-scroll{overflow-x:auto}
+.cs-scroll{position:relative;overflow-x:auto}
 .cs-tab{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .cs-tab th,.cs-tab td{padding:13px 12px 13px 0;border-top:1px solid var(--rule);text-align:right;font-weight:400;white-space:nowrap}
 .cs-tab thead th{border-top:1px solid var(--rule-strong);font-size:.8125rem;color:var(--ink-3)}

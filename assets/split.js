@@ -24,11 +24,22 @@
   if (location.search) history.replaceState(null, "", location.pathname);
   save();
 
+  function whole(i) {
+    sp.classList.toggle("is-full", i >= 0);
+    panes.forEach(function (f, j) { f.classList.toggle("is-full", i === j); });
+  }
   function draw() {
     var least = Math.max(25, Math.min(50, LEAST / innerWidth * 100)), x = Math.max(least, Math.min(100 - least, S.x));
     sp.setAttribute("data-n", S.n);
     sp.style.setProperty("--x", x + "%");
     sp.style.setProperty("--y", S.y + "%");
+    // a pane is a small window: its page is shown from 80% of its size, as with the browser's zoom, to whole in a large one
+    var W = sp.clientWidth, H = sp.clientHeight, full = sp.classList.contains("is-full");
+    panes.forEach(function (f, i) {
+      var w = full ? W : W * (i % 2 ? 100 - x : x) / 100, h = full || S.n === 2 || (S.n === 3 && !i) ? H : H * (i > 1 ? 100 - S.y : S.y) / 100;
+      if (S.n === 3 && i === 2 && !full) w = W * (100 - x) / 100;
+      f.style.setProperty("--k", Math.max(0.8, Math.min(1, w / 960, h / 640)).toFixed(3));
+    });
     sp.querySelectorAll(".sp-bar").forEach(function (b) { b.setAttribute("aria-valuenow", Math.round(b.getAttribute("data-k") === "x" ? x : S.y)); });
     // a pane loads when it is first shown, and none does where the window is too narrow for them
     if (wide.matches) panes.forEach(function (f, i) { if (i < S.n && !f.getAttribute("src")) f.src = P[i]; });
@@ -38,8 +49,9 @@
   window.addEventListener("message", function (e) {
     var i = panes.map(function (f) { return f.contentWindow; }).indexOf(e.source), n = e.data && e.data.andraSplit;
     if (e.origin !== location.origin || i < 0) return;
-    if (n === 1) location.href = e.source.location.href;
-    else if (n >= 2 && n <= 4 && n % 1 === 0) { S.n = n; draw(); save(); }
+    if (n === "full") { whole(sp.classList.contains("is-full") ? -1 : i); draw(); }
+    else if (n === 1) location.href = e.source.location.href;
+    else if (n >= 2 && n <= 4 && n % 1 === 0) { S.n = n; whole(-1); draw(); save(); }
   });
 
   panes.forEach(function (f, i) {

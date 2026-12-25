@@ -29,6 +29,7 @@
     function mark() {
       var n = "4";
       try { n = top.document.querySelector(".sp").getAttribute("data-n"); } catch (e) { /* not there: four, as it opens */ }
+      try { box.classList.toggle("is-whole", !!top.document.querySelector(".sp.is-full")); } catch (e) { /* as above */ }
       box.querySelectorAll("[data-split]").forEach(function (a) {
         if (a.getAttribute("data-split") === n) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
       });
@@ -39,7 +40,27 @@
       e.preventDefault();
       if (pane) top.postMessage({ andraSplit: n }, location.origin);
     });
+    var full = box.querySelector(".gear__full");
+    if (full) full.addEventListener("click", function () { set(false); top.postMessage({ andraSplit: "full" }, location.origin); });
   });
+  // In a pane of Split screen the header goes away as the page goes down and comes back as it goes up, and the homepage's
+  // scene rests while the reader is in another pane (html.pane-idle, assets/home.js).
+  if (pane) {
+    var root = document.documentElement, last = window.scrollY, inside = false;
+    window.addEventListener("scroll", function () {
+      var y = Math.max(0, window.scrollY);
+      if (Math.abs(y - last) < 6) return;
+      root.classList.toggle("pane-down", y > last && y > 80 && !document.querySelector('.gear.is-open,.sheet.open,.menu-btn[aria-expanded="true"]'));
+      last = y;
+    }, { passive: true });
+    document.addEventListener("focusin", function () { root.classList.remove("pane-down"); });
+    var rest = function () { root.classList.toggle("pane-idle", !inside && !document.hasFocus()); };
+    root.addEventListener("pointerenter", function () { inside = true; rest(); });
+    root.addEventListener("pointerleave", function () { inside = false; rest(); });
+    window.addEventListener("focus", rest);
+    window.addEventListener("blur", rest);
+    setTimeout(rest, 7000);  // after the opening
+  }
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[hreflang]");
     if (a) store(KEY, a.getAttribute("hreflang"));

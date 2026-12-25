@@ -38,6 +38,9 @@ html.in-pane .gear__menu{display:flex;flex-direction:column;width:min(352px,calc
 html.in-pane .gear__menu>*{flex:none}
 html.in-pane .gear__part--split{order:-1;margin:0 0 10px;padding-bottom:10px;border-top:0;border-bottom:1px solid rgba(242,243,243,.2)}
 html.in-pane .gear__part--split p{padding-top:4px}
+.gear__full{display:none;min-height:40px;margin:0;padding:0;border:0;background:none;color:rgba(242,243,243,.88);font:inherit;cursor:pointer}.gear__full b{font-weight:400}
+html.in-pane .gear__full{display:block}.gear__full:hover{color:#fff}.gear__full:focus-visible{outline:1px solid #f2f3f3;outline-offset:4px}
+.gear.is-whole .gear__full b:first-child,.gear:not(.is-whole) .gear__full b+b{display:none}
 @media(max-width:860px){html.in-pane .bar{gap:8px}html.in-pane .bar .gear{margin:0 0 0 auto}}
 /* a narrow pane: the menu hangs from the bar, not from the gear, so it never leaves the pane */
 @media(max-width:520px){html.in-pane .gear{position:static}html.in-pane .gear__menu{right:12px;top:calc(100% + 4px)}html.in-pane .site-header .wrap{position:relative}}
@@ -45,3 +48,24 @@ html.in-pane .gear__part--split p{padding-top:4px}
 /* the homepage's and the account page's menu starts under the bar and scrolls: a pane is lower than a phone */
 html.in-pane .sheet{inset:64px 0 0;justify-content:flex-start;overflow:auto;padding-block:8px 28px;box-shadow:0 -64px 0 #000}
 html.in-pane .sheet>*{flex:none}
+/* less spent before the page's own matter (owner-approved, 26 Dec 2026): a lower header, a smaller title, two lines of introduction */
+html.in-pane{--nav-h:52px}
+html.in-pane body{overflow-x:clip}
+html.in-pane .page:not(.lv):not(.cw):not(.term-page){padding-top:calc(var(--nav-h) + 14px)}
+html.in-pane .page__head,html.in-pane .cw__head{margin-top:0;padding-top:0;padding-bottom:14px;margin-bottom:14px}
+html.in-pane .page .page__title{margin:0 0 4px;font-size:1.625rem;line-height:1.15}
+html.in-pane .page__head .lede{display:-webkit-box;overflow:hidden;max-width:none;margin:0 0 6px;font-size:.9375rem;line-height:1.45;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+html.in-pane .page__head .note__meta{margin-block:0 6px}
+html.in-pane .page :is(.nr,.rw-seis,.cb-map,.dash-wall,.fr-night){height:max(460px,calc(100vh - 124px));min-height:0;margin-top:0}
+html.in-pane .page .cb-map{height:max(620px,calc(100vh - 60px));margin-top:-5.5rem}
+/* the header goes as the page goes down (assets/lang.js) */
+html.in-pane .site-header,html.in-pane header.bar{transition:transform .25s ease,background-color .24s ease}
+html.in-pane.pane-down .site-header,html.in-pane.pane-down header.bar{transform:translateY(-100%)}
+/* the Hedge Fund Data screens have no header: the gear stands at the end of their own bar */
+.gear--pane{display:none}
+html.in-pane .gear--pane{display:block;position:fixed;z-index:60;top:1px;right:4px;margin:0;border-radius:22px;background:rgba(6,9,11,.82)}
+html.in-pane .gear--pane .gear__menu{position:fixed;top:56px;right:12px}
+html.in-pane .top.glass{right:60px}html.in-pane .top.glass>*{padding-inline:11px}html.in-pane:has(.top.glass) .gear--pane{top:14px}
+html.in-pane .cx-open{position:sticky;right:48px;z-index:2;flex:none;background:#070b0d}
+html.in-pane .top .cx-open{right:0;background:none}
+@media(prefers-reduced-motion:reduce){html.in-pane .site-header,html.in-pane header.bar{transition:none}}

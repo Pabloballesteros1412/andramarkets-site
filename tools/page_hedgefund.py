@@ -317,7 +317,9 @@ def pages(site):
         head = f'\n<script src="data.js?v={hashlib.sha1(raw).hexdigest()[:10]}" defer></script>'
         if styles:  # a map screen: name its basemap (csp_policy() in build_site.py opens the policy to it)
             head += f'\n<meta name="hf-tiles" content="{html.escape(json.dumps(tiles(), separators=(",", ":")), quote=True)}">'
-        out[path] = site.shell(title=f"{name}: Andra Markets", desc=desc, body=(HERE / "hf" / f"{slug}.html").read_text(encoding="utf-8"),
+        out[path] = site.shell(title=f"{name}: Andra Markets", desc=desc, body=(HERE / "hf" / f"{slug}.html").read_text(encoding="utf-8")
+                               # these screens have no header: their gear is there only in a pane of Split screen (assets/gear.css)
+                               + site.gear_menu("../../").replace('class="gear"', 'class="gear gear--pane"', 1),
                                home="../../", base="../../", path=path, nav=False, footer=False, scene=False, head=head,
                                bare=(*styles, f"hf/{slug}.css", *(["connections.css"] if cx else [])),
                                scripts=(*scripts, f"hf/{slug}.js", *(["live-core.js", "live-chart.js", "connections.js"] if cx else [])))

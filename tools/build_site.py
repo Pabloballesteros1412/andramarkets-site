@@ -1637,7 +1637,8 @@ def gear_menu(base, here=""):
     return (f'<div class="gear"><button class="gear__btn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="gear-menu">{GEAR}</button>'
             f'<div class="gear__menu" id="gear-menu">{page("account/", ACCOUNT_WORDS)}{page("contact/", "Contact")}'
             f'<div class="gear__part"><p>Language</p><nav class="gear__langs" aria-label="Language" translate="no">{langs}</nav></div>'
-            f'<div class="gear__part gear__part--split"><p>Split screen</p><nav class="gear__split" aria-label="Split screen">{split}</nav></div></div></div>')
+            f'<div class="gear__part gear__part--split"><p>Split screen</p><nav class="gear__split" aria-label="Split screen">{split}</nav>'
+            '<button class="gear__full" type="button"><b>Enlarge</b><b>Back to panes</b></button></div></div></div>')
 
 
 def site_header(home, base, nav=True):
