@@ -4376,6 +4376,15 @@ def interview_page(notes):
 # Data sources (/sources/), legal notice (/legal/), privacy (/privacy/) ---------
 
 # (provider, url, what it supplies, where it is used, how often it is read)
+def ships_source():
+    """Whoever gave the vessel positions the Ships screen shows (tools/ships_data.py)."""
+    try:
+        ais = json.loads((ROOT / ".cache" / "hf" / "ships.json").read_text(encoding="utf-8")).get("ais") or {}
+    except (OSError, ValueError):
+        ais = {}
+    return ("Open Waters AIS", "https://openwaters.io/ais/") if ais.get("provider") == "openwaters" else ("aisstream.io", "https://aisstream.io/")
+
+
 DATA_SOURCES = [
     ("Yahoo Finance, live", "https://finance.yahoo.com/",
      "Live prices, candles, the day's movers, the symbol search and headlines, asked for by Andra Markets' own data service and drawn "
@@ -4493,7 +4502,7 @@ DATA_SOURCES = [
      "Aircraft heard by OpenSky's receivers: how many are airborne, and business jets by type at the airfields "
      "where business aviation gathers. Only types and counts are shown; no owner or operator.",
      "Hedge Fund Data: Jets", "Every 30 minutes"),
-    ("aisstream.io", "https://aisstream.io/",
+    (*ships_source(),
      "Vessel positions from the global AIS stream, each where it was last heard.",
      "Hedge Fund Data: Ships", "Every 30 minutes"),
     ("IMF PortWatch", "https://portwatch.imf.org/",
