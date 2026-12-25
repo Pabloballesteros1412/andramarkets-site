@@ -1,6 +1,6 @@
 /* Andra Markets Lab tools: bond price and duration, options payoff, compound
    growth, Black-Scholes pricer, yield to maturity, two-asset frontier,
-   discounted cash flow, position sizing and value at risk, real return, and
+   discounted cash flow, position sizing and value at risk, and
    risk and correlation. Everything is calculated in the browser from the
    inputs on the page: nothing is sent or stored. The inputs that differ from
    the defaults are kept in the URL fragment, which the browser never sends, so
@@ -686,41 +686,6 @@
     });
   }
 
-  /* Real return after inflation -------------------------------------------- */
-
-  function real() {
-    var p0 = val("r-start"), nom = val("r-nom"), inf = val("r-inf"), tax = val("r-tax"), years = val("r-yrs");
-    if (invalid()) return;
-    years = Math.round(years);
-    var net = nom * (nom > 0 ? 1 - tax / 100 : 1);
-    var realRate = ((1 + net / 100) / (1 + inf / 100) - 1) * 100;
-    var xs = [0], nv = [p0], rv = [p0];
-    for (var t = 1; t <= years; t++) {
-      xs.push(t);
-      nv.push(p0 * Math.pow(1 + net / 100, t));
-      rv.push(nv[t] / Math.pow(1 + inf / 100, t));
-    }
-    var end = nv[years], endReal = rv[years];
-    kpis([
-      ["Real return", mv(signed(realRate, 2, "%")), "A year, after " + (tax ? "tax and " : "") + "inflation"],
-      ["Simple difference", mv(signed(net - inf, 2, "%")), "Return less inflation, which overstates it"],
-      ["Value, money of the day", num(end, 0), "After " + years + " year" + (years === 1 ? "" : "s")],
-      ["Value, today's money", num(endReal, 0), "What it can buy at today's prices"],
-      ["Purchasing power lost", num(end - endReal, 0), end > 0 ? num((1 - endReal / end) * 100, 0) + "% of the end value" : ""],
-      ["Prices after " + years + " year" + (years === 1 ? "" : "s"), "×" + num(Math.pow(1 + inf / 100, years), 2), "At " + num(inf, 1) + "% a year"],
-    ]);
-    draw({
-      xs: xs,
-      series: [{ values: nv, cls: "line" }, { values: rv, cls: "dash" }],
-      floor0: true,
-      fx: function (v) { return "Year " + num(v, 0); },
-      fy: function (v) { return v >= 1e6 ? num(v / 1e6, v % 1e6 ? 1 : 0) + "m" : v >= 1e3 ? num(v / 1e3, v % 1e3 ? 1 : 0) + "k" : num(v, 0); },
-      read: function (i) {
-        return "Year " + xs[i] + ": " + num(nv[i], 0) + " in money of the day, " + num(rv[i], 0) + " in today's money.";
-      },
-    });
-  }
-
   /* Risk and correlation ----------------------------------------------------- */
 
   var R = null; // {companies, files, asof, picked: [symbols], weights: {sym: %}, data: {market: {start, series}}}
@@ -1134,7 +1099,7 @@
   }
 
   var run = { bond: bond, options: options, growth: growth, bs: pricer, ytm: ytm, frontier: frontier, dcf: dcf,
-    "var": sizing, real: real, risk: risk }[tool];
+    "var": sizing, risk: risk }[tool];
   page.querySelectorAll(".lt-chips .chip").forEach(function (chip) {
     chip.addEventListener("click", function () {
       chip.parentNode.querySelectorAll(".chip").forEach(function (c) {

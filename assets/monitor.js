@@ -21,6 +21,11 @@
   var by = {}, data = {}, parsed = {}, S = null, link = null, snap = null, books = [], H = [], T = [], M = [], F = {};
   var E = 0, first = 0, total = 0, cov = 0, hid = false, sel = -1, rng = YEAR, cur = null, sort = ["v", -1], split = "k", busy = false, LIVE = window.AndraLive;
   P.companies.forEach(function (c) { by[c.s] = c; });
+  // The hundred largest coins, by their letters; the larger of two that share them. {s letters, n name, id, p dollars, y Yahoo's symbol, h has a past, st pegged}
+  var coins = {};
+  (P.coins || []).forEach(function (c) { if (!coins[c.s]) coins[c.s] = c; });
+  function coinOf(p) { return p.a === "CRYPTO" && coins[String(p.s).toUpperCase()] || null; }
+  function known(p) { return by[p.y] && by[p.y].p ? by[p.y] : coinOf(p); }   // what has a daily price here
   var which = R.matcher(P.companies), IB = "Interactive Brokers";
 
   /* Words and figures --------------------------------------------------------- */
@@ -131,7 +136,7 @@
     books.forEach(function (k) {
       k.book.cash.forEach(function (c) { var v = to(c[1], c[0]); if (v == null) S.left.push(c[0] + " cash at " + k.n); else S.cash += v; });
       k.book.pos.forEach(function (p) {
-        var c = by[p.y], own = c && c.p, x = own ? "" : index(p), f = x ? onward(x, p.on || p.d, p.u) : null, px = own ? c.p : p.p == null ? p.c : p.p, u = own ? c.u : p.u, name = c ? c.d || c.n : title(p.n || p.s || p.i);
+        var c = by[p.y] || coinOf(p), own = c && c.p, x = own ? "" : index(p), f = x ? onward(x, p.on || p.d, p.u) : null, px = own ? c.p : p.p == null ? p.c : p.p, u = own ? c.u || "USD" : p.u, name = c ? c.d || c.n : title(p.n || p.s || p.i);
         if (f) { px *= f; S.moved = true; }
         var v = px == null ? null : to(p.q * px, u), paid = p.c == null ? null : to(p.q * p.c, p.u);
         if (v == null) { S.left.push(name + " at " + k.n); return; }
@@ -145,16 +150,19 @@
     // The same holding at two brokers is one line.
     var same = {}, rows = [];
     S.pos.forEach(function (p) {
-      var c = match(p), k = c ? c.s : p.i || [p.a, p.s || p.n, p.x, p.u].join("|"), t = same[k];
+      var c = match(p), m = coinOf(p), k = c ? c.s : m ? "coin " + m.id : p.i || [p.a, p.s || p.n, p.x, p.u].join("|"), t = same[k];
       if (!t) { rows.push(same[k] = Object.assign({}, p, { at: [p.b] })); return; }
       if (t.at.indexOf(p.b) < 0) t.at.push(p.b);
       t.q += p.q; t.v += p.v; t.c = t.c == null || p.c == null ? null : t.c + p.c; t.d = t.d && p.d ? t.d < p.d ? t.d : p.d : null;
       if (t.p == null || t.u !== p.u) { t.p = p.p; t.u = p.u; }
     });
     H = rows.map(function (p) {
+      var m = p.u === "USD" ? coinOf(p) : null;
+      if (m) return { p: p, at: p.at, co: null, cn: m, src: m.h && P.files.coins ? { key: "coins", sym: m.id, u: "USD" } : null, n: m.n, t: m.s, u: "USD", m: m.st ? "USD" : "Crypto", px: p.p, q: p.q, v: p.v, c: p.c, d: p.d,
+                      k: "Crypto", l: "Crypto", gain: p.c == null || !p.c ? null : p.v - p.c, r: null };
       var c = match(p), x = index(p), f = c ? { key: c.m, sym: c.s, u: c.u } : x ? { key: "us", sym: follows(x), u: "USD" } : null, isFund = !!x || p.a === "FUND";
-      return { p: p, at: p.at, co: c, src: f && f.sym && P.files[f.key] ? f : null, n: c ? c.d || c.n : p.a === "STK" || p.a === "FUND" ? title(p.n || p.s) : p.n || p.s, t: p.s, u: p.u, px: p.p, q: p.q, v: p.v, c: p.c,
-               d: p.d, k: c ? c.k || "Other" : isFund ? "Funds" : KINDS[p.a] || "Other", l: c ? c.c : isFund ? "Funds" : "Not known",
+      return { p: p, at: p.at, co: c, src: f && f.sym && P.files[f.key] ? f : null, n: c ? c.d || c.n : p.a === "STK" || p.a === "FUND" ? title(p.n || p.s) : p.n || p.s, t: p.s, u: p.u, m: p.a === "CRYPTO" ? "Crypto" : p.u, px: p.p, q: p.q, v: p.v, c: p.c,
+               d: p.d, k: c ? c.k || "Other" : isFund ? "Funds" : KINDS[p.a] || "Other", l: c ? c.c : isFund ? "Funds" : p.a === "CRYPTO" ? "Crypto" : "Not known",
                gain: p.c == null || !p.c ? null : p.v - p.c, r: c && P.reports[c.s] || null };
     });
     var keys = {};
@@ -182,7 +190,8 @@
       for (var i = E; i >= 0; i--) { h.a[i] = v; v /= Math.exp((step(a, i) + fx(h.src.u, i)) / 1e4); }
       h.bi = h.d ? axisIndex(h.d) : -1;
       h.mon = (Math.exp(a.slice(E - 20, E + 1).reduce(function (s, x) { return s + (isNaN(x) ? 0 : x); }, 0) / 1e4) - 1) * 100; h.monE = h.v - h.a[E - 21];
-      if (h.co) { h.close = (Math.exp(a[last] / 1e4) - 1) * 100; results(h); }
+      if (h.co || h.cn) h.close = (Math.exp(a[last] / 1e4) - 1) * 100;
+      if (h.co) results(h);
       h.closeE = h.v - h.v / Math.exp((a[last] + fx(h.src.u, last)) / 1e4);
     });
     F.on = ok && cov > 0;
@@ -211,7 +220,8 @@
   function slug(s) { var f = s.toLowerCase().replace(/[.&]/g, "-"); return f === "go" || f === "live" ? f + "-us" : f; }
   // A company's page on the site: its own, or for a US one without it, the live profile. Elsewhere there is none.
   function page(c) { return !c || (c.x && c.m !== "us") ? "" : BASE + "companies/" + (c.x ? "live/?t=" + encodeURIComponent(c.s) : esc(slug(c.s)) + "/"); }
-  function named(h, text) { return page(h.co) ? '<a href="' + page(h.co) + '">' + text + "</a>" : text; }
+  function link2(h) { return h.cn ? BASE + "crypto/" + esc(h.cn.id) + "/" : page(h.co); }
+  function named(h, text) { return link2(h) ? '<a href="' + link2(h) + '">' + text + "</a>" : text; }
   function logo(h) {
     var c = h.co;
     if (!c || !c.g || cut[c.s] === "") return '<span class="logo t" aria-hidden="true" translate="no">' + (h.t && h.t !== h.n ? esc(short(h.t).split("-")[0].slice(0, 6)) : "") + "</span>";
@@ -308,15 +318,19 @@
 
   /* The prices of the day, over the closes the page was built with (assets/live-core.js, once a minute) ------ */
 
+  function ticker(h) { return h.co ? h.co.s : h.cn && h.cn.y || ""; }
+  // A coin can be worth a fraction of a cent.
+  function price(v) { return num(v, Math.abs(v) >= 1 || !v ? 2 : Math.min(10, 3 - Math.floor(Math.log10(Math.abs(v))))); }
   function revalue() {
     F.seen = 0; F.dayE = 0; F.live = false;
+    var shares = H.some(function (h) { return h.co; });   // coins never close: the day is the exchanges' when there are shares
     H.forEach(function (h) {
-      var q = LIVE && h.co ? LIVE.Q[h.co.s] : null, p = q ? q.p / (h.co.u === "GBP" && /\.L$/.test(h.co.s) ? 100 : 1) : 0, r = p && h.px0 && h.u === h.co.u ? p / h.px0 : 0;
+      var y = ticker(h), q = LIVE && y ? LIVE.Q[y] : null, p = q ? q.p / (h.co && h.co.u === "GBP" && /\.L$/.test(y) ? 100 : 1) : 0, r = p && h.px0 && (h.cn || h.u === h.co.u) ? p / h.px0 : 0;
       if (!(r > 0.5 && r < 2)) r = 0;
       h.px = r ? p : h.px0; h.v = r ? h.v0 * r : h.v0;
       h.day = r && q.pv ? (q.p / q.pv - 1) * 100 : h.close;
       h.dayE = h.day == null ? 0 : r ? h.v - h.v / (1 + h.day / 100) : h.closeE;
-      if (r) { F.live = true; F.seen = Math.max(F.seen, q.t || 0); }
+      if (r && (h.co || !shares)) { F.live = true; F.seen = Math.max(F.seen, q.t || 0); }
       F.dayE += h.dayE;
       h.gain = h.c == null || !h.c ? null : h.v - h.c; h.s = h.gain == null ? null : h.gain / Math.abs(h.c) * 100;
     });
@@ -376,12 +390,12 @@
     var cell = function (x, i) { return "<td" + (COLS[i][2] ? ' class="x"' : "") + ">" + x + "</td>"; };
     return '<div class="tw"><table class="hh hd"><thead><tr>' + head + "</tr></thead><tbody>" + o.map(function (i) {
       var h = H[i], p = pe(h);
-      return "<tr" + (i === sel ? ' class="on"' : "") + ">" + ['<button type="button" data-i="' + i + '">' + co(h, who(h)) + "</button>", h.px == null ? "" : esc(unit(h.u)) + num(h.px, 2), money(h.v), q0(share(h.w, 1)), pc(h.day, 2), pc(h.mon), gained(h.gain), pc(h.s), q0(p == null ? "" : p ? num(p, 1) + "x" : "Loss"), q0(h.known ? num(h.dy, 1) + "%" : "")].map(cell).join("") + "</tr>";
+      return "<tr" + (i === sel ? ' class="on"' : "") + ">" + ['<button type="button" data-i="' + i + '">' + co(h, who(h)) + "</button>", h.px == null ? "" : esc(unit(h.u)) + price(h.px), money(h.v), q0(share(h.w, 1)), pc(h.day, 2), pc(h.mon), gained(h.gain), pc(h.s), q0(p == null ? "" : p ? num(p, 1) + "x" : "Loss"), q0(h.known ? num(h.dy, 1) + "%" : "")].map(cell).join("") + "</tr>";
     }).join("") + "<tr>" + [co(null, "Cash"), "", money(S.cash), q0(share(total ? S.cash / total * 100 : 0, 1)), "", "", "", "", "", ""].map(cell).join("") + "</tr></tbody></table></div>";
   }
   function allocation() {
     var o = {}, cash = split === "u" ? S.base : "Cash";
-    H.forEach(function (h) { var k = split === "u" ? h.u : h[split]; o[k] = (o[k] || 0) + h.w; });
+    H.forEach(function (h) { var k = split === "u" ? h.m : h[split]; o[k] = (o[k] || 0) + h.w; });
     if (S.cash) o[cash] = (o[cash] || 0) + S.cash / total * 100;
     var a = Object.keys(o).map(function (k) { return [split === "u" && MONEY[k] || esc(k), o[k]]; }).sort(function (x, y) { return y[1] - x[1]; });
     if (a.length > 8) { var rest = a.splice(7); a.push(["The rest", rest.reduce(function (s, x) { return s + x[1]; }, 0)]); }
@@ -427,19 +441,19 @@
     var firm = list([row("Sales growth", pc(f.rg)), row("Profit growth", pc(f.ng)), row("Operating margin", f.om == null ? null : share(f.om, 1)), row("Free cash flow", f.fc == null ? null : big(f.fc, f.cu)), row(f.nd < 0 ? "Net cash" : "Net debt", f.nd == null ? null : big(Math.abs(f.nd), f.cu)), row("Debt to equity", f.de == null ? null : num(f.de, 1) + "x")]).slice(0, 5);
     var rest = list([row("Analysts who say buy", votes && votes[0] + " of " + (votes[0] + votes[1] + votes[2])), row("Their target price", target && esc(unit(h.u)) + num(target, 2)), row("From today's price", target && pc((target / h.px - 1) * 100)),
       us && P.facts.insiders ? row("Its executives, 45 days", deals ? '<span class="lines">' + list([deals[0] && deals[0] + (deals[0] > 1 ? " purchases, " : " purchase, ") + big(deals[1]), deals[2] && deals[2] + (deals[2] > 1 ? " sales, " : " sale, ") + big(deals[3])]).join("<br>") + "</span>" : "No trades") : null, row("Next results", f.nx ? date(f.nx[0]) + (f.nx[1] ? ", expected" : "") : "Not announced")]);
-    var mine = list([row("Bought", h.d && date(h.d, true)), row("Shares", (h.q < 0 ? MINUS : "") + (hid ? "••••" : num(h.q, h.q % 1 ? 4 : 0))), row("What you paid", h.c == null ? null : money(h.c)), row("Dividends a year", h.known && money(h.inc)), row("Share of your risk", h.rk == null ? null : share(+h.rk.toFixed(0), 0)), sources().length > 1 && row("At", esc(h.at.join(", ")))]);
-    var wire = h.co ? news[h.co.s] : [], own = blk("Your purchase", tb(null, mine));
+    var mine = list([row("Bought", h.d && date(h.d, true)), row(h.m === "Crypto" || h.cn ? "Coins" : "Shares", (h.q < 0 ? MINUS : "") + (hid ? "••••" : h.m === "Crypto" || h.cn ? Math.abs(h.q).toLocaleString("en-US", { maximumFractionDigits: 8 }) : num(h.q, h.q % 1 ? 4 : 0))), row("What you paid", h.c == null ? null : money(h.c)), row("Dividends a year", h.known && money(h.inc)), row("Share of your risk", h.rk == null ? null : share(+h.rk.toFixed(0), 0)), sources().length > 1 && row("At", esc(h.at.join(", ")))]);
+    var wire = ticker(h) ? news[ticker(h)] : [], own = blk("Your purchase", tb(null, mine));
     var said = [dear.length > 1 && blk("Is it expensive", tb(null, dear)), firm.length && blk("The business", tb(null, firm)), h.co && rest.length && blk("What others do", tb(null, rest))].filter(Boolean), sheets;
     // With no news (Yahoo has little on European shares) the purchase takes its place among the others.
     if (wire && !wire.length) { said.push(own); sheets = said.length > 3 ? two(said[0], said[1]) + two(said[2], said[3]) : two.apply(null, said); }
     else sheets = two.apply(null, said) + two(own, blk("News", !wire ? none("Loading the news.") : tb(null, wire.slice(0, mine.length).map(function (n) { var d = new Date(n.a * 1000); return ['<a href="' + esc(n.u) + '" target="_blank" rel="noopener" translate="no">' + esc(n.t) + "</a>", q0(n.a ? date(d.toISOString().slice(0, 10)) : "")]; }), "mt nw")));
     return '<div class="sh top">' + (h.co && h.co.g ? logo(h) : "") + "<h2>" + who(h) + '</h2><button type="button" class="back" data-back>Back to your portfolio</button></div>' +
-      fig([h.px != null ? ["Price", esc(unit(h.u)) + num(h.px, 2)] : ["Worth", money(h.v)], h.day != null && [dayWord(), pc(h.day, 2)], h.mon != null && ["1 month", pc(h.mon)], h.gain != null && ["Your gain", gained(h.gain)], h.s != null && ["Since bought", pc(h.s)], h.px != null && ["Worth", money(h.v)], ["Weight", share(h.w, 1)]]) + plot() +
+      fig([h.px != null ? ["Price", esc(unit(h.u)) + price(h.px)] : ["Worth", money(h.v)], h.day != null && [dayWord(), pc(h.day, 2)], h.mon != null && ["1 month", pc(h.mon)], h.gain != null && ["Your gain", gained(h.gain)], h.s != null && ["Since bought", pc(h.s)], h.px != null && ["Worth", money(h.v)], ["Weight", share(h.w, 1)]]) + plot() +
       sheets +
-      (page(h.co) ? '<p class="act"><a class="btn" href="' + page(h.co) + '"><span>Everything on ' + who(h) + "</span></a></p>" : "");
+      (link2(h) ? '<p class="act"><a class="btn" href="' + link2(h) + '"><span>Everything on ' + who(h) + "</span></a></p>" : "");
   }
   function readNews(h) {
-    var s = h && h.co && h.co.s;
+    var s = h && ticker(h);
     if (!s || news[s]) return;
     if (!LIVE || !LIVE.api) { news[s] = []; return; }
     LIVE.get("/headlines?s=" + encodeURIComponent(s)).then(function (j) { news[s] = (j.items || []).filter(function (n) { return /^https:\/\//.test(n.u); }); }, function () { news[s] = []; }).then(function () { if (H[sel] === h && view === "overview") render(); });
@@ -488,7 +502,7 @@
     var c = P.facts && P.facts.crises || [], wf = P.facts && P.facts.worldFalls || [];
     return c.map(function (name, i) {
       var s = 0, w = 0, n = 0, all = H.reduce(function (t, h) { return t + Math.abs(h.v); }, 0) || 1;
-      H.forEach(function (h) { var v = h.co ? (h.f.fl || [])[i] : h.src ? wf[i] : null; if (v == null) return; s += v * h.v; w += Math.abs(h.v); n++; });
+      H.forEach(function (h) { var v = h.co ? (h.f.fl || [])[i] : h.src && !h.cn ? wf[i] : null; if (v == null) return; s += v * h.v; w += Math.abs(h.v); n++; });
       return w / all >= 0.5 ? { n: name, v: s / w * (all / (all + Math.max(0, S.cash))), w: wf[i], k: n } : null;
     }).filter(Boolean);
   }
@@ -507,7 +521,7 @@
   }
   function riskPane() {
     if (!F.on) return none("The risk needs at least one holding that Andra Markets has prices for.");
-    var cr = crises(), usd = H.reduce(function (s, h) { return s + (h.u === "USD" ? h.w : 0); }, 0), what = [], add = function (t, v) { if (v != null && isFinite(v)) what.push([t, Math.max(-100, v)]); };
+    var cr = crises(), usd = H.reduce(function (s, h) { return s + (h.m === "USD" ? h.w : 0); }, 0), what = [], add = function (t, v) { if (v != null && isFinite(v)) what.push([t, Math.max(-100, v)]); };
     var other = 100 - usd - (S.base === "USD" ? S.cash / total * 100 : 0), nd = follow("^NDX"), oil = follow("CL=F"), up = P.yield ? follow("^TNX", P.yield) : null, covid = cr.filter(function (c) { return /2020/.test(c.n); })[0];
     if (covid) add("Another 2020", covid.v);
     add("Stocks fall 20%", F.beta == null ? null : -20 * F.beta); add("Tech falls 30%", nd == null ? null : -30 * nd);
@@ -533,7 +547,7 @@
       (h.pays || []).forEach(function (p) { if (p.ex > now && p.ex <= end && p.v > 0) out.push({ d: p.ex, t: who(h) + " ex-dividend", why: "Hold it the day before and you are paid " + money(p.v) + (p.sure ? " on " : " about ") + date(p.pay) + "", k: "Dividend", h: h }); });
     });
     (P.econ || []).forEach(function (e) {
-      var z = REGION[e[2]], w = z ? H.reduce(function (s, h) { return s + (h.u === z[0] ? h.w : 0); }, 0) + (S.base === z[0] ? S.cash / total * 100 : 0) : 0;
+      var z = REGION[e[2]], w = z ? H.reduce(function (s, h) { return s + (h.m === z[0] ? h.w : 0); }, 0) + (S.base === z[0] ? S.cash / total * 100 : 0) : 0;
       if (e[0] >= now && e[0] <= end && w >= 5) out.push({ d: e[0], t: esc(e[1]) + (e[3] || e[1].toLowerCase().indexOf(z[2].toLowerCase()) >= 0 ? "" : ", " + z[2]), why: num(w, 0) + "% of your portfolio is " + z[1], k: e[3] ? "Central bank" : "Economy" });
     });
     return out.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : (b.h ? b.h.w : 0) - (a.h ? a.h.w : 0); });
@@ -662,6 +676,7 @@
     if (snap) t.push("Holdings and what you paid come from Interactive Brokers at the close of " + date(snap.asof, true) + ".");
     if (bookOf(SIM)) t.push("The simulated broker is not a real account: its holdings are invented, bought at the real prices of past days.");
     if (books.some(function (k) { return k.n !== SIM; })) t.push((snap ? "The other brokers' holdings are as you last gave them." : "Holdings are as you last gave them."));
+    if (H.some(function (h) { return h.cn; })) t.push("Coins are priced in dollars, by CoinGecko and, by the minute, Yahoo Finance. A coin has no results or dividends, and past crises leave it out.");
     if (H.some(function (h) { return h.co; })) t.push("Prices are those of the minute, or the last close" + (P.asof ? " (" + date(P.asof, true) + ")" : "") + " where there is none, at the exchange rates of that close.");
     if (S.still.length) t.push("There is no daily price here for " + few(S.still) + ", kept at the last price you gave.");
     if (S.moved) t.push("A fund that follows the MSCI World or the S&P 500 has its price estimated from its index since the day of your file or purchase.");
@@ -670,9 +685,9 @@
     if (H.some(function (h) { return h.gain == null && h.v; }) && H.some(function (h) { return h.gain != null; })) t.push("The gain since bought counts only the holdings with what you paid.");
     if (F.on) t.push("Return, volatility, beta and risk are today's holdings carried back over the last 12 months, from Andra Markets' own prices to " + date(axisDay(E).toISOString().slice(0, 10), true) + "; the last three use five-day moves. They leave out dividends and what you bought or sold on the way.");
     if (out.length && held) t.push("They cover " + num(Math.min(99, Math.floor(cov / held * 100)), 0) + "% of what you hold: there is no price history here for " + few(out.map(function (h) { return h.n; })) + ".");
-    if (H.some(function (h) { return h.src && !h.co && h.a; })) t.push("A fund that follows the MSCI World or the S&P 500 is shown with its index's past.");
+    if (H.some(function (h) { return h.src && !h.co && !h.cn && h.a; })) t.push("A fund that follows the MSCI World or the S&P 500 is shown with its index's past.");
     if (H.some(function (h) { return h.inc; })) t.push("Dividends ahead repeat those of the last 12 months, before tax; companies can change them. A date is the company's own only where it does not say about or expected.");
-    if (H.some(function (h) { return h.inc; }) && H.some(function (h) { return !h.co; })) t.push("What funds and other holdings pay is not counted.");
+    if (H.some(function (h) { return h.inc; }) && H.some(function (h) { return !h.co && !h.cn; })) t.push("What funds and other holdings pay is not counted.");
     if (F.on) t.push("What if is an estimate from how these holdings have moved in five days with each thing over up to three years; past crises count only the shares already listed then, without dividends.");
     t.push("For information only. Not investment advice.");
     $("#note").textContent = t.join(" ");
@@ -780,7 +795,9 @@
   }
   // Every broker with a way in of its own, and how its download is found there. "all" is every movement, not positions.
   var HAND = ["eToro", "ING", "MyInvestor", "Renta 4"], OTHER = "By hand", SIM = "Simulated broker", now = "", kept = null;
-  var FILES = {
+  var WALLETS = ["Ledger", "Trezor"], FILES = {
+    "Ledger": ["all", "On your computer open Ledger's app and choose <b>Accounts</b>.", "In its <b>three dots</b> choose <b>Export operation history</b>, tick every account and save the file."],
+    "Trezor": ["all", "In Trezor Suite open an account and go to its <b>Transactions</b>.", "Choose <b>Export</b>, then <b>CSV</b>. Do the same in every account you have."],
     "DEGIRO": ["", "Open <b>Portfolio</b> on DEGIRO's website.", "Choose <b>Export</b>, then <b>CSV</b>."],
     "Revolut": ["all", "In the app open <b>Invest</b>, then <b>More</b> and <b>Documents</b>.", "Choose <b>Account statement</b>, the <b>Excel</b> format and every date since you opened it."],
     "Scalable Capital": ["all", "Open <b>Transactions</b> on Scalable Capital's website.", "Choose <b>Export CSV</b> with every date since you opened the account."],
@@ -792,7 +809,7 @@
   function bookOf(n) { return books.filter(function (k) { return k.n === n; })[0] || null; }
   function dated(iso) { var d = new Date(iso); return d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear(); }
   function choose() {
-    show('<h2 id="dt">Add a broker</h2><p>Add as many as you have. They are shown as one portfolio.' + (demo() ? " They take the place of the simulated one." : "") + '</p><input type="search" id="fd" placeholder="Find your broker" aria-label="Find your broker" autocomplete="off"><ul class="bk" id="bk"></ul>');
+    show('<h2 id="dt">Add a broker</h2><p>Add as many as you have. They are shown as one portfolio.' + (demo() ? " They take the place of the simulated one." : "") + '</p><input type="search" id="fd" placeholder="Find your broker or wallet" aria-label="Find your broker or wallet" autocomplete="off"><ul class="bk" id="bk"></ul>');
     var fill = function () {
       var q = $("#fd").value.trim().toLowerCase(), any = false;
       var part = function (t, a) {
@@ -800,7 +817,7 @@
         if (a.length) any = true;
         return a.length ? '<li class="hd">' + t + "</li>" + a.map(function (b) { return '<li><button type="button" data-b="' + esc(b) + '">' + esc(b) + (sources().indexOf(b) >= 0 ? "<span>Added</span>" : "") + "</button></li>"; }).join("") : "";
       };
-      var h = part("Updates itself", [IB]) + part("From a file you download there", Object.keys(FILES)) + part("By hand", HAND);
+      var h = part("Updates itself", [IB]) + part("Crypto wallets, from their own file", WALLETS) + part("From a file you download there", Object.keys(FILES).filter(function (b) { return WALLETS.indexOf(b) < 0; })) + part("By hand", HAND);
       $("#bk").innerHTML = h + '<li><button type="button" data-b="' + OTHER + '">' + (any ? "Another broker" : "Add it by hand") + "</button></li>";
     };
     $("#fd").oninput = fill; fill();
@@ -840,9 +857,9 @@
 
   function file() {
     var f = FILES[now];
-    show('<h2 id="dt">' + esc(now) + "</h2><p>" + (f[0] ? "Its file lists every purchase and sale. Your holdings are worked out from them." : "Its file lists what you hold.") + '</p><ol class="steps">' + f.slice(1).map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>" +
+    show('<h2 id="dt">' + esc(now) + "</h2><p>" + (WALLETS.indexOf(now) >= 0 ? "Its file lists every coin in and out. What you hold is worked out from it." : f[0] ? "Its file lists every purchase and sale. Your holdings are worked out from them." : "Its file lists what you hold.") + '</p><ol class="steps">' + f.slice(1).map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>" +
       '<input type="file" id="fi" class="vh" tabindex="-1" aria-hidden="true" accept=".csv,.txt,.xlsx,.xls"' + (f[0] ? " multiple" : "") + '><button type="button" class="fz" id="fz">Choose the file<span>or drop it here</span></button><p class="err" id="er" role="alert"></p>' +
-      '<p class="sm">' + (f[0] ? "If it comes in several files, choose them all at once. They are" : "The file is") + ' read in your browser and stay' + (f[0] ? "" : "s") + ' there. Only the holdings are kept, once you have checked them.</p><div class="ac"><button type="button" class="lnk" data-c>Another broker</button><button type="button" class="lnk" data-hand>Add by hand</button></div>');
+      '<p class="sm">' + (f[0] ? "If it comes in several files, choose them all at once. They are" : "The file is") + ' read in your browser and stay' + (f[0] ? "" : "s") + ' there. Only the holdings are kept, once you have checked them.' + (WALLETS.indexOf(now) >= 0 ? " The file has no keys in it. Andra Markets never asks for your recovery phrase: do not write it anywhere." : "") + '</p><div class="ac"><button type="button" class="lnk" data-c>Another broker</button><button type="button" class="lnk" data-hand>Add by hand</button></div>');
     var z = $("#fz"), i = $("#fi");
     z.onclick = function () { i.click(); };
     i.onchange = function () { pour(i.files); i.value = ""; };
@@ -866,17 +883,18 @@
 
   /* The table of holdings, the same after a file and by hand: what is kept is what is written in it. */
   function sym(u) { return esc((SIGN[u] || u) + ""); }
-  function plainNum(v, d) { return v == null ? "" : String(+v.toFixed(d)); }
+  function plainNum(v, d) { return v == null ? "" : v.toFixed(v && Math.abs(v) < 1 ? Math.max(d, 10) : d).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, ""); }
   function remark(p) {
     var c = by[p.y], t = [];
-    if (p.o === 2) t.push("The file sells more than it buys. Write what you hold, or leave it blank to leave it out.");
+    if (p.o === 2 && p.a === "CRYPTO") t.push("More goes out than comes in. Choose the files of every account together, or write what you hold.");
+    else if (p.o === 2) t.push("The file sells more than it buys. Write what you hold, or leave it blank to leave it out.");
     else if (p.o) t.push("The file has a movement that could not be read. Check the quantity.");
-    if (!(c && c.p) && !(index(p) && (p.on || p.d))) t.push(p.p != null ? "No daily price here. It stays at the price in the file." : "No daily price here. It stays at what you paid.");
+    if (!known(p) && !(index(p) && (p.on || p.d))) t.push(p.a === "CRYPTO" && p.p == null && p.c == null ? "No price here. Write what you paid for each, or clear the quantity to leave it out." : p.p != null ? "No daily price here. It stays at the price in the file." : "No daily price here. It stays at what you paid.");
     return t.join(" ");
   }
   function rows() {
     $("#rv").innerHTML = kept.pos.map(function (p, i) {
-      var c = by[p.y], n = c ? c.d || c.n : title(p.n || p.s || p.i), m = remark(p);
+      var c = by[p.y] || coinOf(p), n = c ? c.d || c.n : p.a === "CRYPTO" ? p.n || p.s : title(p.n || p.s || p.i), m = remark(p);
       return "<tr><td>" + esc(n) + "<small>" + esc([c ? short(c.s) : p.s || p.i, m].filter(Boolean).join(". ")) + "</small>" + (kept.hand ? '<button type="button" class="lnk rm" data-rm="' + i + '">Remove</button>' : "") + '</td><td><input data-q="' + i + '" inputmode="decimal" autocomplete="off" aria-label="Quantity of ' + esc(n) + '" value="' + plainNum(p.q, 8) + '"></td><td><input data-p="' + i + '" inputmode="decimal" autocomplete="off" aria-label="Paid for each share of ' + esc(n) + ", in " + esc(p.u) + '" placeholder="' + sym(p.u) + '" value="' + plainNum(p.c, 4) + '"></td></tr>';
     }).join("") + kept.cash.map(function (c, i) { return "<tr><td>Cash<small>" + esc(c[0]) + '</small></td><td></td><td><input data-cash="' + i + '" inputmode="decimal" autocomplete="off" aria-label="Cash in ' + esc(c[0]) + '" placeholder="' + sym(c[0]) + '" value="' + plainNum(c[1], 2) + '"></td></tr>'; }).join("");
   }
@@ -891,7 +909,7 @@
     var er = $("#er"), go = $("#go"), bad = written(), hand = kept.hand;
     if (bad) { er.textContent = "Write the figure without thousands separators, such as 1234.5."; bad.focus(); return; }
     var pos = kept.pos.filter(function (p) { return p.q; }), cash = kept.cash.filter(function (c) { return c[1]; });
-    if (hand && pos.some(function (p) { return p.c == null && p.p == null && !(by[p.y] && by[p.y].p); })) { er.textContent = "A holding with no daily price here needs what you paid."; return; }
+    if (hand && pos.some(function (p) { return p.c == null && p.p == null && !known(p); })) { er.textContent = "A holding with no daily price here needs what you paid."; return; }
     if (!pos.length && !cash.length) { er.textContent = "There is nothing to keep yet."; return; }
     if (busy) return;
     busy = true; go.disabled = true; er.textContent = "";
@@ -905,7 +923,8 @@
   function review(b) {
     var had = bookOf(now), blank = b.pos.some(function (p) { return p.c == null; });
     kept = b; kept.hand = false;
-    if (!b.cash.length) b.cash = [[b.base, null]];
+    var purse = WALLETS.indexOf(now) >= 0;
+    if (!b.cash.length && !purse) b.cash = [[b.base, null]];
     b.pos.forEach(function (p) {
       var c = which(p, now);
       p.y = c ? c.s : "";
@@ -914,7 +933,7 @@
       if (old) { p.c = old.c; p.d = p.d || old.d; }
     });
     b.pos.sort(function (x, y) { return (y.o || 0) - (x.o || 0) || Math.abs(y.q * y.p) - Math.abs(x.q * x.p); });
-    show('<h2 id="dt">Is this right?</h2><p>' + (!FILES[now][0] ? "DEGIRO's file leaves out what you paid. Add it to see your gains, or leave it blank." : "Worked out from every movement in " + esc(now) + "'s file. Correct whatever is not right" + (blank ? ", and add what you paid where it is blank." : ".")) + '</p><table class="rv"><thead><tr><th>Holding</th><th>Quantity</th><th>Paid a share</th></tr></thead><tbody id="rv" translate="no"></tbody></table><p class="err" id="er" role="alert"></p><div class="ac"><button type="button" class="pbtn" id="go">Add to the portfolio</button><button type="button" class="lnk" data-file>Another file</button></div>');
+    show('<h2 id="dt">Is this right?</h2><p>' + (purse ? esc(now) + "'s file does not say what you paid. Add it to see your gains, in " + esc(b.base) + " for each coin, or leave it blank." : !FILES[now][0] ? "DEGIRO's file leaves out what you paid. Add it to see your gains, or leave it blank." : "Worked out from every movement in " + esc(now) + "'s file. Correct whatever is not right" + (blank ? ", and add what you paid where it is blank." : ".")) + '</p><table class="rv"><thead><tr><th>Holding</th><th>Quantity</th><th>' + (purse ? "Paid for each" : "Paid a share") + '</th></tr></thead><tbody id="rv" translate="no"></tbody></table><p class="err" id="er" role="alert"></p><div class="ac"><button type="button" class="pbtn" id="go">Add to the portfolio</button><button type="button" class="lnk" data-file>Another file</button></div>');
     rows(); $("#go").onclick = keep;
   }
   function hand() {
@@ -922,19 +941,19 @@
     kept = had ? JSON.parse(JSON.stringify(had.book)) : { base: S && S.base || "EUR", asof: null, cash: [], pos: [] };
     kept.hand = true; kept.asof = null;
     if (!kept.cash.length) kept.cash = [[kept.base, null]];
-    show('<h2 id="dt">' + (now === OTHER ? "Add by hand" : esc(now)) + '</h2><p>Prices follow the market by themselves. Purchases and sales are yours to keep up to date.</p><form class="hf" id="hf"><label class="w">Company, fund or ISIN<input id="hn" autocomplete="off" spellcheck="false" placeholder="Search" role="combobox" aria-expanded="false" aria-controls="sg" aria-autocomplete="list"><span class="sg" id="sg" hidden></span></label>' +
+    show('<h2 id="dt">' + (now === OTHER ? "Add by hand" : esc(now)) + '</h2><p>Prices follow the market by themselves. Purchases and sales are yours to keep up to date.</p><form class="hf" id="hf"><label class="w">Company, fund, coin or ISIN<input id="hn" autocomplete="off" spellcheck="false" placeholder="Search" role="combobox" aria-expanded="false" aria-controls="sg" aria-autocomplete="list"><span class="sg" id="sg" hidden></span></label>' +
       '<label>Quantity<input id="hq" inputmode="decimal" autocomplete="off"></label><label><span id="hu">Paid a share</span><input id="hp" inputmode="decimal" autocomplete="off"></label><label>Bought on<input id="hd2" type="date" min="1970-01-01" max="' + new Date().toISOString().slice(0, 10) + '"></label><div class="w"><button class="lnk" id="ha">Add it to the list</button></div></form>' +
       '<table class="rv"><tbody id="rv" translate="no"></tbody></table><p class="err" id="er" role="alert"></p><div class="ac"><button type="button" class="pbtn" id="go">Save</button><button type="button" class="lnk" data-c>Another broker</button></div>');
     rows();
     var n = $("#hn"), g = $("#sg"), er = $("#er"), found = [];
-    var set = function (x) { pickd = x; $("#hu").textContent = "Paid a share" + (x ? " (" + (SIGN[x.u] || x.u) + ")" : ""); };
+    var set = function (x) { pickd = x; $("#hu").textContent = (x && x.a === "CRYPTO" ? "Paid for each" : "Paid a share") + (x ? " (" + (SIGN[x.u] || x.u) + ")" : ""); };
     var shut = function () { g.hidden = true; n.setAttribute("aria-expanded", "false"); };
     var free = function (t) { var isin = R.ISIN.test(t.toUpperCase()) ? t.toUpperCase() : ""; return { n: isin || t, s: "", i: isin, y: "", u: kept.base, t: "Not in the list" }; };
     n.oninput = function () {
       var t = n.value.trim(), q = t.toLowerCase(), rank = function (x) { var s = x.t.toLowerCase(), m = x.n.toLowerCase(); return s === q || (x.i && x.i.toLowerCase() === q) ? 0 : m.indexOf(q) === 0 ? 1 : s.indexOf(q) === 0 ? 2 : m.indexOf(q) > 0 ? 3 : 9; };
       set(null);
       if (!q) { found = []; shut(); return; }
-      found = TRACKERS.map(function (f) { return { n: f[0], t: f[1], s: f[1], i: f[2], y: "", u: f[2].slice(0, 2) === "US" ? "USD" : "EUR" }; }).concat(P.companies.map(function (c) { return { n: c.d || c.n, t: short(c.s), s: c.s, i: c.i || "", y: c.s, u: c.u }; }))
+      found = TRACKERS.map(function (f) { return { n: f[0], t: f[1], s: f[1], i: f[2], y: "", u: f[2].slice(0, 2) === "US" ? "USD" : "EUR" }; }).concat(P.companies.map(function (c) { return { n: c.d || c.n, t: short(c.s), s: c.s, i: c.i || "", y: c.s, u: c.u }; }), Object.keys(coins).map(function (k) { return { n: coins[k].n, t: k, s: k, i: "", y: "", a: "CRYPTO", u: kept.base }; }))
         .map(function (x) { return [rank(x), x]; }).filter(function (x) { return x[0] < 9; }).sort(function (a, b) { return a[0] - b[0] || a[1].n.length - b[1].n.length; }).slice(0, 5).map(function (x) { return x[1]; }).concat(q.length > 1 ? [free(t)] : []);
       g.innerHTML = found.map(function (x, i) { return '<button type="button" data-n="' + i + '">' + esc(x.n) + "<span>" + esc(x.t) + "</span></button>"; }).join("");
       g.hidden = !found.length; n.setAttribute("aria-expanded", String(!g.hidden));
@@ -950,9 +969,9 @@
       if (!x) { er.textContent = "Search for the holding and choose it."; n.focus(); return; }
       if (!q) { er.textContent = "Write how many you hold, without thousands separators."; $("#hq").focus(); return; }
       if (c !== c || c < 0) { er.textContent = "Write the figure without thousands separators, such as 1234.5."; $("#hp").focus(); return; }
-      if (c == null && !(by[x.y] && by[x.y].p)) { er.textContent = "There is no daily price here for it. Write what you paid."; $("#hp").focus(); return; }
+      if (c == null && !known(x)) { er.textContent = "There is no daily price here for it. Write what you paid."; $("#hp").focus(); return; }
       if (written()) { er.textContent = "One of the figures below is not right. Correct it first."; return; }
-      kept.pos.unshift({ i: x.i, s: x.s, n: x.n, y: x.y, a: "", u: x.u, q: q, p: null, on: null, c: c, d: d });
+      kept.pos.unshift({ i: x.i, s: x.s, n: x.n, y: x.y, a: x.a || "", u: x.u, q: q, p: null, on: null, c: c, d: d });
       rows(); $("#hf").reset(); set(null); n.focus();
     };
     $("#rv").onclick = function (e) { var b = e.target.closest("[data-rm]"); if (b) { written(); kept.pos.splice(+b.getAttribute("data-rm"), 1); rows(); n.focus(); } };
@@ -1035,7 +1054,7 @@
   };
   window.addEventListener("resize", function () { if (S && !$("#app").hidden) { chart(); months(); } });
   // New prices: the page is drawn again, unless something in it is being used at that moment.
-  function watched() { return S ? H.filter(function (h) { return h.co; }).map(function (h) { return h.co.s; }) : []; }
+  function watched() { return S ? H.map(ticker).filter(Boolean) : []; }
   if (LIVE) {
     LIVE.watch(watched);
     LIVE.on(function () { if (!S || $("#app").hidden || cur != null) return; revalue(); bar(); if (!$("#pane").contains(document.activeElement)) render(); });

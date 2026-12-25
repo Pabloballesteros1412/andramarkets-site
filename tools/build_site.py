@@ -1219,7 +1219,7 @@ PROFILE_REDIRECT_JS = ("var t=new URLSearchParams(location.search).get('t');"
 
 # How many tools and simulators there are, in words (kept in step with LAB_N and SIM_N below, which the build checks).
 NUM_WORD = {5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 16: "Sixteen", 17: "Seventeen", 18: "Eighteen", 19: "Nineteen", 20: "Twenty", 21: "Twenty-one"}
-LAB_N, SIM_N = 11, 10
+LAB_N, SIM_N = 11, 10   # the Lab's ten and the Portfolio monitor, which has its own page
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
 HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
@@ -1489,8 +1489,8 @@ NAV_GROUPS = (
     ("tools", "Tools", f"{TOOLS_N} tools and simulators that run in your browser.", (
         ("Options", "lab/options/", "The payoff at expiry and Black-Scholes with its Greeks."),
         ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
-        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
-        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
+        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Your own portfolio, correlation, the efficient frontier, position size and VaR."),
+        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow and compound growth."),
         ("Market replays", "simulators/market-replays/", "The Trading Simulator, Trade the History and the Panic Test, on real markets."),
         ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
@@ -1906,12 +1906,11 @@ TOOL_THEMES = (
      "Two bond calculators: a fixed-coupon bond's price, duration and convexity from its yield, and its yield to "
      "maturity from its price.", ("bond-calculator", "yield-to-maturity")),
     ("risk", "lab/risk-and-portfolio/", "Risk &amp; portfolio",
-     "How companies move together, how two assets mix into a frontier of risk and return, and how large a position "
+     "Your own portfolio in one place, how companies move together, how two assets mix into a frontier of risk and return, and how large a position "
      "can be for the loss you accept, and what a whole portfolio adds up to.",
-     ("portfolio-analyser", "risk-correlation", "efficient-frontier", "position-sizing")),
+     ("portfolio-monitor", "portfolio-analyser", "risk-correlation", "efficient-frontier", "position-sizing")),
     ("valuation", "lab/valuation-and-growth/", "Valuation &amp; growth",
-     "A business valued from its cash flows, a sum compounding at a steady return, and what a return is worth after "
-     "inflation and tax.", ("dcf", "compound-growth", "real-return")),
+     "A business valued from its cash flows, and a sum compounding at a steady return.", ("dcf", "compound-growth")),
     ("replays", "simulators/market-replays/", "Market replays",
      "Real markets, replayed: a hidden session to day-trade, hidden years of history to trade through, and one of the great crashes to sit through.",
      ("trading-simulator", "trade-the-history", "panic-test", "name-the-crash")),
@@ -1919,6 +1918,9 @@ TOOL_THEMES = (
      "Run a paper long-short fund of your own, call the Fed's next move from the figures it had, and take a "
      "portfolio of stocks, bonds and cash through ten hidden years.", ("your-fund", "guess-the-fed", "portfolio-builder", "recession-call", "higher-or-lower", "lump-sum-or-drip")),
 )
+# Among the Lab's tools with a page of its own at portfolio-monitor/ (owner, 25 Dec 2026): (slug, name, description).
+MONITOR = ("portfolio-monitor", "Portfolio monitor", "Your brokers and your crypto wallets as one portfolio, at today's prices: what moved it, "
+           "what it pays you, how far it could fall and what is coming.")
 LAB_GROUPS = tuple((key, name, slugs) for key, page, name, _, slugs in TOOL_THEMES if page.startswith("lab/"))
 SIM_GROUPS = tuple((key, name, slugs) for key, page, name, _, slugs in TOOL_THEMES if page.startswith("simulators/"))
 # Each tool's theme page, from its own folder (lab/<slug>/ or simulators/<slug>/): (link, name).
@@ -1946,6 +1948,8 @@ def tools_map_page():
     assets/front-planet.js draws the planet and assets/tools-front.js the frontier; without it the page is the two lists. Each theme's
     list carries the name the old section addresses arrive at (tools-map/#options)."""
     def tool(slug):
+        if slug == MONITOR[0]:
+            return f'<li><a href="../{slug}/">{MONITOR[1]}</a></li>'
         if any(t[0] == slug for t in LAB_TOOLS):
             return f'<li><a href="../lab/{slug}/">{next(t for t in LAB_TOOLS if t[0] == slug)[2]}</a></li>'
         return f'<li><a href="../simulators/{slug}/">{next(x for x in SIMULATORS if x[0] == slug)[1]}</a></li>'
@@ -2239,14 +2243,6 @@ LAB_TOOLS = [
      "Parametric VaR assumes normally distributed returns with no drift; real returns have fatter tails, so large losses "
      "are more frequent than the model says. A stop is not guaranteed: prices can gap through it. Whole shares only, no "
      "fees or slippage. For learning, not for managing a portfolio."),
-    ("real-return", "real", "Real return after inflation",
-     "See what a return is worth once inflation, and tax if you set one, have taken their share.",
-     "The real return is the nominal return deflated by inflation: (1 + nominal) / (1 + inflation) \u2212 1, which is "
-     "slightly less than the simple difference. Tax, if set, is taken from each year's gain before inflation. The solid line "
-     "is the value in money of the day; the dashed line the same value in today's money, which is what it can buy. "
-     "Purchasing power lost is how much of the nominal end value inflation has eaten.",
-     "Constant return, inflation and tax rate every year, tax paid yearly on the gain, no fees. Figures are in whatever "
-     "currency you think in. An illustration, not a forecast."),
 ]
 
 
@@ -2333,14 +2329,6 @@ def lab_inputs(kind):
                 + lab_field("v-vol", "Volatility", 30, 1, 300, 1, "% a year")
                 + lab_field("v-days", "Holding period", 1, 1, 250, 1, "trading days")
                 + "</div>")
-    if kind == "real":
-        return ('<div class="lt-fields">'
-                + lab_field("r-start", "Starting sum", 10000, 0, 1e10, 100, "")
-                + lab_field("r-nom", "Nominal return", 6, -20, 40, 0.1, "% a year")
-                + lab_field("r-inf", "Inflation", 3, -5, 50, 0.1, "% a year")
-                + lab_field("r-tax", "Tax on gains", 0, 0, 60, 1, "% of each year's gain")
-                + lab_field("r-yrs", "Years", 20, 1, 60, 1, "years")
-                + "</div>")
     return ('<div class="lt-fields">'
             + lab_field("g-start", "Starting sum", 10000, 0, 100000000, 100, "")
             + lab_field("g-add", "Added each month", 200, 0, 1000000, 10, "")
@@ -2351,6 +2339,45 @@ def lab_inputs(kind):
 
 LAB_CLOSES = ROOT / ".cache" / "lab" / "closes.json"
 RISK_MARKETS = [("us", "US"), ("europe", "Europe"), ("asia", "Asia")]
+
+
+def coin_returns(risk):
+    """The coins the Portfolio monitor prices (Crypto's hundred largest), and their daily returns in assets/lab-risk-coins.js,
+    on the weekday axis and in the form of risk_data()'s files: a Monday's carries the weekend. Read from tools/crypto_data.py's files."""
+    folder = ROOT / ".cache" / "crypto"
+
+    def read(p):
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return {}
+    listed = read(folder / "crypto.json").get("coins") or []
+    if not (CRYPTO_PUBLIC and risk and listed):
+        return [], None
+    match, out, series = live_page_data.load(sys.modules[__name__])[1].get("coins") or {}, [], {}
+    for c in listed:
+        if not c.get("price"):
+            continue
+        past = read(folder / ("btc.json" if c["id"] == "bitcoin" else f"coins/{c['id']}.json"))
+        if past.get("p"):
+            d0, p, prev, moves = dt.date.fromisoformat(past["start"]), past["p"], None, []
+            for day in risk["_axis"]:
+                i = (dt.date.fromisoformat(day) - d0).days
+                v = p[i] if 0 <= i < len(p) else None
+                moves.append("" if not v or not prev else str(round(math.log(v / prev) * 1e4)))
+                prev = v or prev
+            text = ",".join(moves).rstrip(",")
+            if text:
+                series[c["id"]] = text
+        out.append({"s": c["symbol"].upper(), "n": c["name"], "id": c["id"], "p": c["price"], **({"y": match[c["id"]]} if match.get(c["id"]) else {}),
+                    **({"h": 1} if c["id"] in series else {}), **({"st": 1} if c.get("stable") and c["symbol"].lower() not in ("xaut", "paxg", "eurc") else {})})
+    if not series:
+        return out, None
+    name = "lab-risk-coins.js"
+    payload = json.dumps({"start": risk["_axis"][0], "series": series}, separators=(",", ":"))
+    (OUT / "assets" / name).write_text(f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_RISK=window.ANDRA_RISK||{{}})"
+                                       f'["coins"]={payload};\n', encoding="utf-8")
+    return out, f"{name}?v={ver(name)}"
 
 
 def risk_data():
@@ -2425,7 +2452,7 @@ def risk_data():
         (OUT / "assets" / "lab-risk-fx.js").write_text(
             f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_RISK=window.ANDRA_RISK||{{}})"
             f'["fx"]={payload};\n', encoding="utf-8")
-    return {"companies": companies, "files": files, "asof": last,
+    return {"companies": companies, "files": files, "asof": last, "_axis": axis,
             "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
             # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
             "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies},
@@ -2561,8 +2588,7 @@ LAB_KEYS = {"options": [("k-solid", "Profit or loss today"), ("k-dash", "At expi
             "ytm": [("k-solid", "Price at each yield")],
             "frontier": [("k-solid", "Mixes of A and B"), ("k-dash", "Capital market line")],
             "dcf": [("k-solid", "Free cash flow"), ("k-dash", "Value today")],
-            "var": [("k-solid", "Value at risk"), ("k-dash", "Expected shortfall"), ("k-ref", "Loss at the stop")],
-            "real": [("k-solid", "Value, money of the day"), ("k-dash", "Value, today's money")]}
+            "var": [("k-solid", "Value at risk"), ("k-dash", "Expected shortfall"), ("k-ref", "Loss at the stop")]}
 
 
 def lab_page(i, risk=None):
@@ -2828,6 +2854,9 @@ def fund_page(risk):
 
 def lab_row(slug, to=""):
     """A Lab tool's row in a ruled list; to is the way from the page to lab/."""
+    if slug == MONITOR[0]:
+        return (f'<li><a href="{to}../{slug}/"><span class="learn-list__title">{MONITOR[1]}</span>'
+                f'<span class="learn-list__desc">{MONITOR[2]}</span><span class="learn-list__time">Live prices, needs a free account</span></a></li>')
     _, kind, title, desc = next(t for t in LAB_TOOLS if t[0] == slug)[:4]
     meta = "Yahoo Finance closes, calculated in your browser" if kind in ("risk", "pf") else "Calculator, runs in your browser"
     return (f'<li><a href="{to}{slug}/"><span class="learn-list__title">{title}</span>'
@@ -2840,13 +2869,13 @@ def lab_index():
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Lab</h1>
-      <p class="lede">Interactive quant tools. Change the inputs, watch the result move. Every tool runs in your browser: nothing you enter is sent or stored.</p>
+      <p class="lede">Interactive quant tools. Change the inputs, watch the result move. Nothing you enter is sent or stored, except in the Portfolio monitor, which keeps your holdings in your account.</p>
     </header>
     {rows}
     <p class="lab-index__next">A momentum regime backtest is in development. New tools are announced in the daily note.</p>
   </div>
 </main>"""
-    return shell(title="Lab: Andra Markets", desc="Eleven interactive quant tools that run in your browser: a portfolio analyser, risk and correlation, options payoff and Black-Scholes Greeks, bond price, yield to maturity, efficient frontier, DCF, value at risk, real return, compound growth.",
+    return shell(title="Lab: Andra Markets", desc="Eleven interactive quant tools: a portfolio monitor, a portfolio analyser, risk and correlation, options payoff and Black-Scholes Greeks, bond price, yield to maturity, efficient frontier, DCF, value at risk, compound growth.",
                  body=body, home="../", base="../", path="lab/", scripts=("tools-figure.js",))
 
 
@@ -3714,7 +3743,7 @@ def sim_fed_page(sim):
     return sim_shell_page(slug, name, desc, inner, ("fed-game.js",), bool(fed))
 
 
-assert len(LAB_TOOLS) == LAB_N and len(SIMULATORS) == SIM_N, "update LAB_N and SIM_N: the pages say how many tools there are"
+assert len(LAB_TOOLS) + 1 == LAB_N and len(SIMULATORS) == SIM_N, "update LAB_N and SIM_N: the pages say how many tools there are"
 
 
 # The question games (assets/quiz-game.js): ten rounds, one question each, in Guess the Fed's layout.
@@ -4877,7 +4906,10 @@ def monitor_page(risk, cal, docs, paged=(), facts=None):
     econ = [[e["date"], e["title"], region[e["country"]], int("rate decision" in e["title"])]
             for e in sorted((cal.get("events") or {}).values(), key=lambda e: (e["date"], e.get("utc") or ""))
             if e.get("kind") == "macro" and e.get("imp") == "High" and e["country"] in region and e["date"] >= today and "press conference" not in e["title"]]
-    cfg = {"econ": econ, "facts": facts, "yield": (risk or {}).get("_yield"),
+    coins, coin_file = coin_returns(risk)
+    if coin_file:
+        data["files"] = dict(data["files"], coins=coin_file)
+    cfg = {"coins": coins, "econ": econ, "facts": facts, "yield": (risk or {}).get("_yield"),
            "companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
            "asof": data.get("asof") or "", "rates": dict((risk or {}).get("_rates") or {}, USD=1),
            "reports": reports, "docs": [{"t": d["t"], "s": d["s"], "d": d["d"], "u": d["u"], **({"x": d["x"]} if d.get("x") else {})} for d in docs[:250]]}
@@ -7546,6 +7578,7 @@ def moved_redirect(path, to, title, text):
 # section that shows its subject live. The careers guide was renamed.
 _LEARNT = "Learn was removed. This subject is now covered in"
 MOVED = {
+    "lab/real-return/": ("lab/compound-growth/", "Compound growth", "Real return after inflation was removed. The closest tool is"),
     "learn/": ("", "Andra Markets", "Learn was removed. Go to the home page of"),
     "learn/yield-curve/": ("fed-rates/", "Fed &amp; Rates", _LEARNT),
     "learn/fed-rates/": ("fed-rates/", "Fed &amp; Rates", _LEARNT),
@@ -8090,8 +8123,7 @@ SEARCH_PAGE_TERMS = {
     "lab/bonds/": "bonds price yield duration modified Macaulay convexity DV01 coupon yield to maturity",
     "lab/risk-and-portfolio/": "risk correlation volatility beta efficient frontier diversification Sharpe position size "
                                "stop loss value at risk VaR expected shortfall",
-    "lab/valuation-and-growth/": "valuation DCF discounted cash flow terminal value compound growth interest inflation "
-                                 "real return tax",
+    "lab/valuation-and-growth/": "valuation DCF discounted cash flow terminal value compound growth interest",
     "simulators/market-replays/": "trading simulator panic test crash bear market replay market history game",
     "simulators/strategy-games/": "guess the Fed rate decision cut hold hike portfolio builder 60/40 stocks bonds cash game",
 }
@@ -8341,6 +8373,8 @@ def search_index(notes, companies=None, library=()):
     for r in library:
         items.append({"g": "Reports", "t": r["title"], "m": f"{LIB_TYPE_NAME[r['type']]}, {day_med(r['day'])}",
                       "u": f"research/pdf/{r['slug']}.pdf", "k": r["summary"] + " " + " ".join(r["tags"])})
+    items.append({"g": "Pages", "t": MONITOR[1], "m": "Lab", "u": f"{MONITOR[0]}/",
+                  "k": MONITOR[2] + " my portfolio holdings brokers Interactive Brokers DEGIRO Trade Republic Trading 212 XTB Revolut Scalable Ledger Trezor wallet crypto dividends"})
     for slug, _, title, desc, _, _ in LAB_TOOLS:
         # the slug carries the short names readers type ("dcf"); a few more by hand
         extra = {"yield-to-maturity": "ytm", "position-sizing": "var", "black-scholes": "greeks"}.get(slug, "")
