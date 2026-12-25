@@ -4006,7 +4006,8 @@ def methodology():
              "only, with the help of a language model, and every figure in it is checked against the data set "
              "before publication. A report whose figures do not all match is held, reviewed and corrected before "
              "it is published, and its sources section says so. Opinions are marked as such and are Andra "
-             "Markets' reading on the day of publication.</p>")}
+             "Markets' reading on the day of publication. Some research reports say which investments Andra Markets "
+             "prefers or would avoid: see <a href=\"../legal/#recommendations\">Opinions on specific investments</a>.</p>")}
       {sec("data", "Data sources",
            ruled([
                "<b>Prices and closes</b>: Yahoo Finance, for US and international equity indices, sector ETFs, "
@@ -4275,10 +4276,11 @@ def library_page(docs):
   <p class="uni__foot"><span class="uni__soon" data-uni-soon>Your mind <em>Coming soon</em></span><button type="button" data-uni-note hidden>New note</button><button type="button" data-uni-mind aria-pressed="false" hidden>Your mind</button><button type="button" data-uni-home hidden>See the whole galaxy</button></p>
   <aside class="uni__panel" aria-live="polite"><p class="k"></p><h2 translate="no"></h2><p class="m"></p>
     <p class="a"><a class="btn" href="#"></a><button type="button" class="link" data-close>Back</button></p>
+    <p class="m"><a href="../legal/#recommendations">Disclosures</a></p>
     <div class="uni__mine" hidden></div></aside>
   <script type="application/json" id="uni-data">{json.dumps([{k: v for k, v in d.items() if k != "s"} for d in docs], ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")}</script>
   <div class="wrap uni__list" id="uni-list">
-    <p class="lede">Weekly market reviews and research as PDFs, every filing read by the <a href="../analyzer/">Filing Analyzer</a> and every <a href="../reports/">close note</a>.</p>
+    <p class="lede">Weekly market reviews and research as PDFs, every filing read by the <a href="../analyzer/">Filing Analyzer</a> and every <a href="../reports/">close note</a>. Some research reports give an opinion on specific investments: <a href="../legal/#recommendations">who writes them, conflicts of interest and what the words mean</a>.</p>
     <p class="uni__back" hidden><button type="button" class="link" data-uni-list>Back to the universe</button></p>
     {listing}
   </div>
@@ -5046,6 +5048,7 @@ def account_page():
 <li><div><b>Forum</b><span>Your messages and reactions.</span></div><span class="acct-num" data-n="forum">0</span></li>
 <li><div><b>Leagues</b><span>Your sessions and scores.</span></div><span class="acct-num" data-n="sessions">0</span></li>
 <li><div><b>Interviews</b><span>Your mock interview reports.</span></div><span class="acct-num" data-n="interviews">0</span></li>
+<li><div><b>Portfolio monitor</b><span>Your brokers, wallets and holdings. Never a broker&rsquo;s key.</span></div><span class="acct-num" data-n="monitor">0</span></li>
 <li><div><b>Division test</b><span>Your result and answers.</span></div><span class="acct-num" data-n="division">0</span></li>
 </ul><div class="acct-acts"><button class="go" type="button" data-act="export">Download your data{HOME_ARROW}</button><span class="acct-small">A JSON file, made in your browser. Nothing is emailed.</span></div>
 <p class="acct-note" role="status" data-note="data"></p></section>

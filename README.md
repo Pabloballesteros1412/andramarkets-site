@@ -771,8 +771,9 @@ see without signing in. An account may try ten Interactive Brokers keys an hour 
   (`assets/lab-risk-*.js`), not the account's real history.
 - **Deploying the function:** `supabase functions deploy monitor --no-verify-jwt`.
 - **Tests:** `node --test supabase/functions/monitor/test/*.test.js`.
-- **Before it opens to readers:** the privacy policy must describe it, the account's data export must include it,
-  and Interactive Brokers' terms for showing its reports to other people must be checked.
+- **Privacy.** The privacy policy describes it and Download your data (`profile_export()`, `docs/forum.sql`) carries the
+  holdings and the connection's dates, never the token. Interactive Brokers' Flex guide says nothing about a third
+  party asking for a client's report with the client's token (read 25 Dec 2026); ask it before charging for this.
 
 ## FRED API key
 

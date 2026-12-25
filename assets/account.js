@@ -151,7 +151,7 @@
     if (m.dv) V.querySelector("[data-dv]").textContent = m.dv.name + (m.dv.pct ? ", " + m.dv.pct + "% match." : ".");
     if (m.iv) V.querySelector("[data-iv]").textContent = Math.round(m.iv.score) + "%, " + (TRACK[m.iv.track] || "mock interview") + ".";
     var n = m.n || {}, num = function (k, v) { V.querySelector('[data-n="' + k + '"]').textContent = Number(v || 0).toLocaleString("en-US"); };
-    num("forum", (n.msgs || 0) + (n.rx || 0)); num("sessions", n.sessions); num("interviews", n.interviews); num("division", m.dv ? 1 : 0);
+    num("forum", (n.msgs || 0) + (n.rx || 0)); num("sessions", n.sessions); num("interviews", n.interviews); num("monitor", n.monitor); num("division", m.dv ? 1 : 0);
     paint();
   }
   function part(name) {
