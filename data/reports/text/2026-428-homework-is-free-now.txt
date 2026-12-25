@@ -1,0 +1,834 @@
+Andra Markets · Global Markets Research
+Equities · Education
+
+Thematic Research
+Report No. 2026-428 · Thursday, 24 December 2026
+
+Equity Research · Duolingo, Coursera, Chegg, Grand Canyon, Stride, Pearson and China’s tutors, closes of
+Wednesday 23 December
+
+Homework Is Free Now:
+Education and Edtech in 2026
+Artificial intelligence gave every student a free tutor in 2026, and the education stocks split
+on whether that tutor is a rival or a feature. Duolingo grew its users 29%, Chegg’s revenue
+fell 40% and Coursera, merged with Udemy, trades near its cash. Washington capped
+graduate borrowing from July and master’s enrolment fell. This report reads the results, the
+users, the loans, the enrolment figures and the valuations, from Phoenix to Beijing.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Education shares have had a year of two halves and two camps. Pearson is up
+
+DAUs +29%
+
+26.8% in 2026 and Stride 26.5%, against 7.8% for the S&P 500; Coursera is down 46.1%, Chegg
+37.6%, Grand Canyon 32.8% and New Oriental 17.5%. Duolingo is down 3.8%, after a round trip
+from $175.50 to $90.03 in April and back to $168.79, because its users grew faster: 64.9 million daily,
+up 29% in the third quarter. The dividing line is AI. Where it is the product, as in Duolingo’s video
+calls or Pearson’s AI-skills exams, it sells; where it replaces the product, as at Chegg, revenue is
+collapsing, and Coursera’s combined revenue fell 3% on a like-for-like basis. Policy adds a second
+line: since 1 July graduate PLUS loans are closed to new borrowers, and master’s enrolment fell 3.7%
+this autumn. The market pays for engagement and assessment, and gives no value to content AI can
+write. We prefer Duolingo, Pearson and Stride; Coursera is an option on its cash, and Chegg is not
+investable.
+Duolingo daily users, Q3
+
+Coursera, 2026 to 23 Dec
+
+64.9m
+
+−46.1%
+
++29% y/y; +23% in Q2,
++21% in Q1
+
+$3.97; $1.01bn value,
+$776m cash
+
+Master’s enrolment, fall
+2026
+
+−3.7%
+undergraduate +0.6%;
+preliminary
+
+Pearson, 2026 to 23 Dec
+
+Pearson +26.8%
+Coursera −46.1%
+
+master’s
+−3.7%
+
++26.8%
+1,331p; Q3 underlying
+growth 6%
+
+Exhibit 1. Duolingo’s share price since January 2025 ($), and its performance against the S&P 500 below (% since 2
+January 2025)
+
+14 May 2025:
+$540.68
+
+DUOLINGO (R1) 169
+500
+400
+300
+200
+
+169
+
+100
+
+Duolingo relative to the S&P 500 (%)
+
+10 Apr 2026:
+$90.03
+
+50
+0
+−50
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE DUOL, ^GSPC, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for Duolingo (DUOL) and the S&P 500, 2 January 2025 to 23 December 2026. Lower panel: ratio of
+the two rebased to 2 January 2025, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EDUCATION AND EDTECH IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+10 April:
+IGV low
+
+Engagement up, content down
+
+Education stocks spent the first quarter falling with software. By 10 April, the low of the sell-off that
+hit every company selling seats or content (Andra Markets 2026-331), Duolingo had lost 49% of its
+end-2025 price and the software ETF 29%. What followed was decided on results days. Duolingo rose
+26.0% on 4 November when users accelerated for a second quarter. Coursera fell 25.5% on 30 October
+after its first full quarter with Udemy showed revenue shrinking, and Grand Canyon 18.9% on 5
+November when revenue missed and new enrolments slowed. Pearson rose steadily on assessment and
+virtual schools. In China, New Oriental and TAL grew revenue at 23% and 16% and their shares still
+fell, as investors priced slower growth into 2027. Across the sector the winners sell an outcome, a test
+passed or a habit kept; the losers sell answers.
+Exhibit 2. Change in 2026 to 23 December: education shares, the software ETF and the S&P 500 (%, local
+currency)
+Pearson (p)
+Stride
+S&P 500
+Graham Holdings
+Laureate
+Software ETF, IGV
+Duolingo
+Perdoceo
+TAL
+New Oriental
+Gaotu
+Grand Canyon
+Strategic Education
+Chegg
+Coursera
+
+results days:
+COUR −25.5%
+LOPE −18.9%
+DUOL +26.0%
+
++26.8%
++26.5%
++7.8%
++2.3%
+−0.3%
+−2.0%
+−3.8%
+−4.7%
+−8.6%
+
+assessment
+and K-12 lead
+
+−17.5%
+−20.3%
+−32.8%
+−36.8%
+−37.6%
+−46.1%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. Pearson in pence on the London Stock
+Exchange; New Oriental, TAL and Gaotu are US-listed ADSs; all others in dollars. Andra Markets arithmetic.
+
+2.0 Duolingo: Users First
+26 Feb: −14%
+next day
+
+A strategy the market first sold
+
+Duolingo’s year began with a choice investors disliked. On 26 February its founder wrote that user
+growth had slowed from above 40% to 30% because the app had added friction to sell subscriptions,
+and that 2026 would give up more than $50 million of bookings to win users back, with bookings
+growth of about 11% against nearly 20% otherwise and a margin near 25%. The shares fell 14.0% the
+next day. The plan has worked faster than promised. Daily users grew 21% in the first quarter, 23% in
+the second and 29% in the third, to 64.9 million, helped by more speaking exercises, chess and ingame partnerships with Brawl Stars and Eggy Party. Bookings rose 12% to $316.1 million and paid
+subscribers 14% to 13.1 million, and the company raised its 2026 guide to $1,296 million of bookings
+and $323 million of adjusted EBITDA, a 26.5% margin. It is also closing Duolingo Max, the tier built
+on AI conversation, because unlimited Video Call is moving into the cheaper Super plan for all
+subscribers by the end of the year. AI is becoming a feature of the subscription, not a premium on top
+of it, which works only because the company says its AI costs per unit keep falling.
+
+goal: 100m
+DAUs in 2028
+
+Exhibit 3. Duolingo daily active users by quarter, Q3 2024 to Q3 2026 (millions), with year-on-year growth in the
+labels below
+
+growth back
+to 29%
+
+64.9
+
+60.0
+40.0
+
+37.2
+
+46.6
+
+47.7
+
+Q1 25
+
+Q2 25
+
+50.5
+
+52.7
+
+Q3 25
++36%
+
+Q4 25
++30%
+
+56.5
+
+58.7
+
+Q1 26
++21%
+
+Q2 26
++23%
+
+40.5
+
+20.0
+0.0
+
+Q3 24
+
+Q4 24
+
+Q3 26
++29%
+
+Sources: Duolingo shareholder letters for Q3 2025, Q4 2025, Q1, Q2 and Q3 2026 (Forms 8-K, SEC EDGAR). Growth rates as reported
+by the company.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EDUCATION AND EDTECH IN 2026
+
+2 OF 6
+
+3.0 Coursera and Udemy
+normalised
+revenue −3%
+
+A merger priced near its cash
+
+Coursera closed its all-share purchase of Udemy on 11 May, at 0.8 Coursera shares for each Udemy
+share. In the third quarter revenue rose 94% as reported to $376.7 million, and fell 3% as if the two had
+always been one: enterprise revenue grew 2% on that basis, while one-off course purchases on
+Udemy’s marketplace, the business most exposed to free AI explanations, shrank. Enterprise customers
+fell 4% to 11,897. Costs are going better: the $115 million net synergy target will be met by the end of
+2026, sixteen months early, the adjusted EBITDA margin rose to 16.3% and on 9 November it
+announced a 10% staff cut. It has also bought back $215 million of stock since May. The market is not
+convinced. At $3.97 the company is worth $1.01 billion against $776 million of cash and securities and
+no debt. On 7 November the board adopted a one-year rights plan after a holder built a 14.7% stake;
+the Czech press names Pale Fire Capital, which we have not confirmed. A buyer, not the business, may
+set the price.
+
+4.0 Chegg and the Answer Engines
+revenue
+−40%
+
+What AI took
+
+Chegg is the clearest case of a business that AI replaced. Third-quarter revenue fell 40% to $46.5
+million and the company guides to $38 to $40 million for the fourth quarter, against more than $600
+million a year at its peak. Its chief executive told investors that ‘AI hit our business hard’; homework
+help is being run for cash, which repaid the convertible debt: Chegg ended September with $43.6
+million and no borrowings, and now calls itself an employability company, with an internships site
+launched in September and three college pilots. The equity is an option. At $0.58 the market value is
+about $64 million, and on 24 July the New York Stock Exchange warned for the second time in a year
+that the price had been below $1 for thirty days; the six-month cure period ends in January, and a
+reverse split may be needed. The same technology lifts companies that put it inside a product people
+keep paying for: Duolingo’s gross margin rose to 72.9% on lower AI costs, and Pearson sells
+certification of AI skills, including a programme with Anthropic.
+
+5.0 Enrolment and Student Loans
+Grad PLUS
+closed 1 July
+
+rights plan
+at 15%
+
+NYSE notice
+24 July
+
+Graduate borrowing capped from July
+
+Two federal changes arrived this year. Since 1 July new graduate students can no longer take Grad
+PLUS loans, which had no fixed ceiling: unsubsidised loans are capped at $20,500 a year and
+$100,000 in total, or $50,000 and $200,000 for professional degrees, and Parent PLUS at $20,000 a
+year and $65,000 per student. New borrowers repay under the Repayment Assistance Plan. The
+collection side is still messy: 10.9% of student debt was seriously late in the third quarter and
+involuntary collections remain on hold (Andra Markets 2026-272). The first enrolment data since the
+caps are soft. The Clearinghouse’s preliminary fall count shows undergraduates up 0.6%, after 2.4% a
+year earlier, graduate students down 1.6% and master’s students down 3.7%, and undergraduate
+computer science majors at four-year colleges down 12.4%, which the press links to automated coding.
+We read the master’s fall as the first effect of the loan caps, though the report gives no cause and
+covers 46% of institutions; the final count comes in January.
+
+CS majors
+−12.4%
+
+Exhibit 4. US postsecondary enrolment, fall 2026 against fall 2025, preliminary (% change)
++1.2%
+
+graduate
+school shrinks
+
++0.6%
+
+0.0%
+−1.6%
+−3.7%
+
+−5.0%
+
+−10.0%
+−12.4%
+
+−15.0%
+
+Community college
+
+Undergraduate
+
+Graduate
+
+Master’s
+
+Computer science
+
+Source: National Student Clearinghouse Research Center, preliminary fall 2026 enrolment report (data as of 24 September, 46% of
+institutions), as reported by Higher Ed Dive on 29 October 2026. Computer science is undergraduate majors at four-year institutions.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EDUCATION AND EDTECH IN 2026
+
+3 OF 6
+
+Exhibit A. Federal student aid from 1 July 2026
+
+Programme
+
+Before
+
+From 1 July 2026
+
+Grad PLUS loans
+
+up to cost of attendance
+
+closed to new borrowers
+
+Graduate unsubsidised loans
+
+$20,500 a year
+
+$20,500 a year, $100,000 in total
+
+Professional degrees
+
+$20,500 plus Grad PLUS
+
+$50,000 a year, $200,000 in total
+
+Parent PLUS loans
+
+up to cost of attendance
+
+$20,000 a year, $65,000 per student
+
+Repayment (new loans)
+
+several income-driven plans
+
+standard plan or Repayment Assistance Plan
+
+Short courses
+
+not Pell-eligible
+
+Workforce Pell for 150 to 600 clock hours
+
+Sources: US Department of Education final rule and Stanford University financial aid office (loan limits); university financial aid offices
+(Workforce Pell, repayment). Borrowers with a Grad PLUS loan before 1 July may continue for up to three years.
+
+GCU online
++7.1%
+
+The two US operators show the split. Grand Canyon’s partner enrolments rose 5.2% to 145,270, with
+online students at Grand Canyon University up 7.1% and ground students down 4.1%, but service
+revenue grew only 2.4% to $267.3 million, as a new services agreement removed GCU’s housing, food
+and arena fees and a later term start moved $7.5 million into the fourth quarter. Revenue per student is
+falling, and the company spent $278 million on its own shares in nine months, so its cash and
+investments fell to $162 million. Stride, which runs online public schools, saw average enrolment fall
+2.5% to 241,400 after the platform problems that cut its shares by 54% in a day in October 2025, but
+career-learning revenue rose 9.7% and revenue per student 7.0%, so revenue grew 3.0% to $639.4
+million; it guides to $2.53 to $2.61 billion for the year to June. An activist, Fivespan Partners, won a
+board seat and a capital-allocation committee in October.
+
+6.0 Pearson and China’s Tutors
+assessment
+Q3 +10%
+
+Tests, virtual schools and learning centres
+
+Pearson’s underlying revenue grew 5% in nine months and 6% in the third quarter, with assessment
+and qualifications up 10% in the quarter, virtual learning up 13% on fall enrolments 8% higher, and
+only English language learning shrinking, by 5%. It narrowed its adjusted operating profit guide to
+£650 to £675 million, agreed to buy Workera, an AI skills-assessment platform, and will report in four
+units from January; its shares stand 3.2% below their high of 1,374.5p on 16 October. In China the
+tutors are growing again. New Oriental’s revenue rose 23.1% to $1,874.5 million in the quarter to
+August, driven by new learning services and the East Buy livestream shop, and it kept a full-year guide
+of 14% to 18%. TAL’s revenue rose 15.5% to $994.6 million and its operating profit 145%, though
+investment losses left a net loss, and management warned that its learning devices face a weaker
+market. Gaotu’s rose 18.3% but it guides to about 5% for the fourth quarter. Growth is slowing into
+2027, and the shares have priced it.
+Exhibit B. The latest reported quarter
+
+Company
+
+Revenue
+
+Growth, y/y
+
+Duolingo
+
+$309.0m
+
++14%
+
+Coursera
+
+$376.7m
+
++94% (−3% like for like)
+
+Chegg
+
+$46.5m
+
+−40%
+
+Grand Canyon
+
+$267.3m
+
++2.4%
+
+Stride
+
+$639.4m
+
++3.0%
+
+Pearson
+
+not given
+
++6% underlying
+
+not given op. profit £650-675m
+
+New Oriental
+
+$1,874.5m
+
++23.1%
+
+20.0% operating FY27 +14% to +18%
+
+TAL
+
+$994.6m
+
++15.5%
+
+23.7% operating none given
+
+Gaotu
+
+RMB1,868m
+
++18.3%
+
+operating profit Q4 +4.3% to +5.5%
+
+Margin Outlook
+25.5% adj. EBITDA 2026 bookings $1,296m
+16.3% adj. EBITDA 2026 $1,229-1,237m
+11.6% adj. EBITDA Q4 $38-40m
+19.3% operating 2026 adj. EPS $10.11
+12.3% adj. operating FY27 $2.53-2.61bn
+
+Quarters to September 2026; New Oriental and TAL to August. Grand Canyon’s EPS is the midpoint of $10.09 to $10.13. Sources:
+company releases and Forms 8-K, 6-K and 10-Q via SEC EDGAR (Duolingo, Coursera, Chegg, Grand Canyon, Stride, New Oriental,
+TAL); Pearson nine-month trading update of 22 October (PR Newswire). Gaotu from its release as reproduced by newswires (secondary).
+Margins are Andra Markets arithmetic where not reported.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Stride
+enrolment −2.5%
+
+EDUCATION AND EDTECH IN 2026
+
+4 OF 6
+
+East Buy
+inside EDU
+
+7.0 Valuation
+
+Paying for habits, not for content
+
+Exhibit C. Prices and multiples at the closes of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+Multiple Basis
+
+Duolingo
+
+$168.79
+
+−3.8%
+
+$8.57bn
+
+22.2x EV / 2026 adj. EBITDA guide
+
+Coursera
+
+$3.97
+
+−46.1%
+
+$1.01bn
+
+≈ 0.9x EV / Q3 adj. EBITDA ×4
+
+Chegg
+
+$0.58
+
+−37.6%
+
+$0.06bn
+
+n/m cash $43.6m
+
+Grand Canyon
+
+$111.78
+
+−32.8%
+
+$2.85bn
+
+11.1x 2026 adj. EPS guide
+
+Stride
+
+$82.14
+
++26.5%
+
+$3.45bn
+
+5.8x EV / FY27 adj. op. income guide
+
+Pearson
+
+1,331p
+
++26.8%
+
+£8.0bn
+
+≈ 12.1x value / 2026 adj. op. profit guide
+
+New Oriental
+
+$45.40
+
+−17.5%
+
+$7.0bn
+
+≈ 1.1x value / FY27 revenue guide
+
+Sources: Yahoo Finance closes; company filings via SEC EDGAR for share counts, cash and guidance. Duolingo uses 50.8 million diluted
+shares and $1.4 billion of cash; Coursera 253.3 million shares and $775.5 million of cash and securities; Stride adds its $420 million
+2027 convertible and deducts $884 million of cash. Pearson’s 602 million shares are derived from a BlackRock holding notice of 22
+December. Multiples marked ≈ are approximate, Andra Markets arithmetic.
+
+Stride:
+5.8x EBIT
+
+The multiples rank the companies by how far investors trust their customers to stay. Duolingo, at 22
+times this year’s adjusted EBITDA after cash, is priced for its users to keep compounding, and the
+bookings guide for 2027 in February will test that; a 26% margin with growth near 13% is not
+expensive if user growth near 29% turns into bookings. Stride, at 5.8 times operating income after cash
+and debt, is priced as though its enrolment problem were permanent, though revenue per student is
+rising and a capital-allocation committee now sits on the board. Coursera’s enterprise value, about
+$230 million, is less than a year of its adjusted EBITDA, which prices the content business as if it
+would shrink to nothing.
+Exhibit 5. Six education shares in 2026 (31 December 2025 = 100; local currency)
+Duolingo
+
+Coursera
+
+Grand Canyon
+
+Stride
+
+Pearson
+
+Duolingo:
+22x EBITDA
+
+New Oriental
+
+150
+125
+
+127
+126
+
+100
+
+96
+
+75
+
+67
+54
+
+50
+Jan 2026
+
+Pearson and
+Stride above
+100
+
+82
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; Pearson in pence, the others in dollars. Rebased by Andra
+Markets.
+
+8.0 Our Reading
+prefer DUOL,
+Pearson, Stride
+
+EDU ≈ 1.1x
+sales
+
+Own habits and credentials
+
+AI has not ended paid education; it has ended paying for answers. We would own the companies
+whose product is a habit, a credential or a school place. Duolingo, because user growth near 29% with
+a 26% margin and $1.4 billion of cash gives it room to monetise later; Pearson, because tests and
+virtual schools are growing and AI raises the need to prove skills; and Stride, because the price
+assumes its enrolment losses are permanent. Coursera is a special situation: the business shrinks on a
+like-for-like basis, but the price leaves little for it beyond cash, and a 14.7% holder with a rights plan in
+force makes a bid or a fight plausible. We would not own Chegg: the cure period on its listing ends in
+January and the new business is too small to replace the old. Grand Canyon and the Chinese tutors are
+cheaper but need evidence that enrolment and growth hold in 2027.
+The rest are cheaper for a reason. Grand Canyon, at 11 times this year’s adjusted earnings, has rising
+online enrolment, but revenue per student is falling and nine months of buybacks took its cash and
+investments to $162 million, so the February results must show new starts recovering. New Oriental is
+valued at about 1.1 times its revenue guide for the year to May, with $1.75 billion of cash and $1.44
+billion of term deposits at the end of August and a new $200 million buyback, and TAL’s operating
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EDUCATION AND EDTECH IN 2026
+
+5 OF 6
+
+avoid Chegg
+
+profit more than doubled. Both, though, guide to slower growth, and Gaotu’s fourth-quarter guide of
+about 5% shows where China’s cycle is heading.
+Exhibit D. The calendar for education stocks
+
+Date
+
+Event
+
+Why it matters
+
+Late January
+
+Chegg NYSE cure period ends
+
+reverse split or delisting
+
+January
+
+Clearinghouse final fall enrolment
+
+confirms the master’s decline
+
+Late January
+
+Stride Q2 FY27; New Oriental Q2 FY27
+
+enrolment; China growth
+
+February
+
+Grand Canyon, Coursera Q4 results
+
+start trends; synergies, 2027 guide
+
+Late February
+
+Duolingo Q4 and 2027 outlook
+
+bookings follow users?
+
+25 Feb 2027
+
+Pearson preliminary results
+
+first year in four units
+
+7 Nov 2027
+
+Coursera rights plan expires
+
+or earlier, if a bid comes
+
+Sources: Chegg Form 8-K of 24 July (six-month cure period); Pearson trading update of 22 October; Coursera Form 8-K of 9 November;
+National Student Clearinghouse. Other dates follow each company’s pattern in earlier years and were not confirmed.
+
+Two things would change our reading. A 2027 guide from Duolingo in which bookings growth does
+not rise toward user growth would say free users are not paying later, and the stock would trade back
+toward its April low. And a final enrolment count showing master’s students down by much more than
+3.7% would make the loan caps a revenue problem for every operator with graduate programmes,
+Grand Canyon and Strategic Education first.
+
+new since
+2026-272
+
+What is new since our earlier reports. On 16 December we described student debt as the most visible
+casualty of the end of the pandemic pause, with 10.9% of it seriously late (Andra Markets 2026-272);
+the enrolment count adds the other side, fewer graduate students now that borrowing is capped. On 15
+December we counted 482,000 jobs added in health care and education in a year (2026-218), so the
+classroom is still hiring even as the homework market shrinks. And the mechanism that is deflating
+Indian IT services, clients taking AI’s savings as lower prices (2026-345), is the one that emptied
+Chegg: when AI does the task, the customer stops paying for it. The November AI sell-off that hit data
+software (2026-331) spared the companies AI helps: Duolingo has risen 31.9% since its 3 November
+close.
+
+reading: ai ends paying for answers, not for learning. own duolingo,
+pearson and stride; treat coursera as an option on its cash; avoid
+chegg; watch master’s enrolment after the loan caps
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to Wednesday 23 December 2026, price only, in local currency. Read at source:
+Duolingo shareholder letters (Q3 2025 to Q3 2026), Coursera’s release, shareholder letter, Form 10-Q and Forms 8-K of 9 and 10
+November, Chegg’s release and Forms 8-K, Grand Canyon’s and Stride’s releases, Forms 10-Q and 8-K, and New Oriental’s and
+TAL’s Forms 6-K, all via SEC EDGAR; Pearson’s nine-month trading update (PR Newswire) and a BlackRock holding notice (Form
+6-K) for the share count. Secondary: Gaotu’s results (newswire copies), the National Student Clearinghouse figures as reported by
+Higher Ed Dive, the loan limits from university financial aid offices and the Education Department’s announcement, the identity of
+Coursera’s 14.7% holder (Forbes Czech), the reasons for Grand Canyon’s share fall (press), and Stride’s 2025 platform problems
+(press). Multiples, enterprise values and margins are Andra Markets arithmetic; Pearson’s share count is derived from a holding notice.
+Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Yahoo Finance; SEC EDGAR (Duolingo, Coursera, Chegg, Grand Canyon Education, Stride, Pearson, New
+Oriental, TAL); Pearson plc; Gaotu Techedu; National Student Clearinghouse Research Center; Higher Ed Dive; US Department of
+Education; Stanford University; Forbes Czech; Andra Markets 2026-218, 2026-272, 2026-331 and 2026-345.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EDUCATION AND EDTECH IN 2026
+
+6 OF 6
+
+what would
+change it

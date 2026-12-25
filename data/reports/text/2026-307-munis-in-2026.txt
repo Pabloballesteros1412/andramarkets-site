@@ -1,0 +1,934 @@
+Andra Markets · Global Markets Research
+Rates · US Municipal Bonds
+
+Thematic Research
+Report No. 2026-307 · Thursday, 24 December 2026
+
+Analysis · Muni yields and ratios, supply, flows, after-tax value, credit by sector, defaults and 2027
+
+Munis in 2026: A Record Supply
+Year Ends on Sale
+American states and cities borrowed more than ever this year and the buyers came, until
+September broke the market and December’s tax-loss selling took back the autumn rally.
+The ten-year AAA muni yields 3.59%, 81 basis points more than in January, and 72% of the
+Treasury, against 66%. This report reads the yields, the ratios, the after-tax arithmetic at
+the top bracket, the supply, the flows, the credit of states, hospitals, colleges and transit, the
+defaults and the case for 2027.
+Global Markets Research · Rates Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Bloomberg Municipal Index has lost 1.66% this year to 18 December, after
+
+ratio
+66% → 72%
+
+a gain of more than 2% by March, a September that was among the worst months since 1980 and a
+December that has cost 1.55% so far. The ten-year AAA yield rose from 2.78% on 2 January to 4.23%
+on 29 September, fell to 3.24% in November and is back at 3.59%. Against the ten-year Treasury that
+is 72%, from 66% in January and 80% at the September low. Issuers sold $543 billion of bonds in the
+eleven months to November on LSEG’s count, 2.2% more than a year earlier, and funds took in about
+$79 billion before five weeks of outflows. Credit is sound but slowing: state reserves are at a record,
+hospitals and colleges face cuts. At 40.8% the index yield of 4.47% is worth 7.55% before tax. Munis
+end the year cheap, and January usually pays for that.
+10-year AAA muni, 18 Dec
+
+Muni/Treasury, 10-year
+
+Muni index return, 2026
+
+New issues, Jan–Nov
+
+3.59%
+
+72%
+
+−1.66%
+
+$543bn
+
+2.78% on 2 Jan; 4.23% on
+29 Sep
+
+66% on 2 Jan; 80% on 29
+Sep
+
+to 18 Dec; −1.55% in
+December
+
++2.2% on 2025, LSEG
+count
+
+AAA 10y
+2.78% → 3.59%
+
+TEY 7.55%
+at 40.8%
+
+Exhibit 1. Municipal and Treasury bond funds in 2026: total return indices, 31 December 2025 = 100, with MUB
+minus IEF below (points)
+MUB (R1) 97.6
+
+HYD (R1) 96.8
+
+SUB (R1) 101.0
+
+IEF (R1) 98.2
+
+102.0
+
+29 Sep:
+MUB 95.7
+
+101.0
+
+100.0
+98.2
+98.0
+97.6
+96.8
+
+September broke munis and Treasuries alike
+
+96.0
+
+MUB minus IEF (points)
+2.0
+
+munis ahead
+by 2.8 pts
+in Nov
+
+1.0
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO ADJ CLOSE, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance adjusted closes (dividends reinvested) to 23 December 2026. MUB: iShares National Muni Bond ETF; HYD:
+VanEck High Yield Muni ETF; SUB: iShares Short-Term National Muni Bond ETF; IEF: iShares 7-10 Year Treasury Bond ETF. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US MUNIS IN 2026
+
+1 OF 6
+
+1.0 The Year in Yields
+UST 10y
+4.19% → 5.03%
+
+Up 81 basis points, with a detour
+
+Munis followed Treasuries for most of the year and then did something worse. The ten-year Treasury
+rose from 4.19% on 2 January to 5.31% on 5 October, as the Federal Reserve raised rates in September
+and again in December, to 4.00–4.25% (Andra Markets 2026-164). Munis held up into the summer: the
+index had made 2.2% by early March and the ten-year AAA yield was 3.23% in mid-August, 69% of
+the Treasury. Then September brought a record $52 billion of new issues for the month into a falling
+market, bid-wanted lists above $7 billion a day and dealers who would not take the bonds. The ten-year
+AAA reached 4.23% on 29 September, 80% of the Treasury, and the index lost more in that month than
+in all but nine months since 1980. The cheapening was technical, not credit, and October and
+November reversed it: by 6 November the ten-year AAA was back at 3.24% and the ratio at 67%, and
+MUB had gained 3.3% in October alone.
+
+Sep: record
+$52bn supply
+
+Exhibit 2. Ten-year AAA municipal yield as a share of the ten-year Treasury yield, six dates in 2026 (%)
+
+cheapest:
+29 Sep
+
+80
+
+80
+66
+
+65
+
+2 Jan
+
+6 Mar
+
+72
+
+69
+
+67
+
+60
+
+40
+
+20
+
+0
+
+14 Aug
+
+29 Sep
+
+6 Nov
+
+18 Dec
+
+Sources: AAA yields from Piper Sandler’s Municipal Market Monitor (ICE AAA curve; 2 January, 6 March) and AllianceBernstein’s The
+Week in Muniland (MMD AAA curve; 14 August, 29 September, 6 November, 18 December); Treasury par yields from the US Treasury.
+Ratios are Andra Markets arithmetic on plain yields, and the two AAA curves differ by a few basis points.
+
+Exhibit 3. The Treasury market behind the munis: ten- and thirty-year par yields, daily, 2 January to 23 December
+2026 (%)
+Treasury 30-year
+
+Treasury 10-year
+
+5.50
+
+5.00
+
+5 Oct:
+10y 5.31%
+
+5.42
+
+the Fed hikes in Sep and Dec
+
+5.03
+
+4.50
+
+4.00
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: US Treasury, daily par yield curve rates. The ten-year AAA muni was 2.78% on 2 January, 4.23% on 29 September, 3.24% on 6
+November and 3.59% on 18 December (Exhibit A, Exhibit 2).
+
+1.5 December’s Tax-Loss Selling
+Dec MTD
+−1.55%
+
+The rally that did not come
+
+December normally belongs to munis. Supply thins, coupons and maturities return cash to investors
+and the index rises. This year the index lost 1.55% in the first eighteen days of the month, the ten-year
+AAA rose 8 basis points to 3.59% in the week to 18 December alone, and MUB has fallen 2.1% in
+December against 0.3% for IEF, giving back most of what it had gained on Treasuries since September.
+The seller is the investor who bought in 2024 and 2025 at lower yields and is now harvesting the loss:
+bid-wanted lists reached $7.5 billion a day last week. Funds lost money for five straight weeks to 9
+December, the last of them $1.5 billion, the most since mid-September. This is selling for tax reasons,
+not because of doubt about the credit, and it ends on 31 December. The new-issue calendar is empty
+this week and net supply in January and February is expected to be negative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US MUNIS IN 2026
+
+2 OF 6
+
+bid-wanted
+$7.5bn a day
+
+Exhibit A. AAA municipal yields and their ratio to Treasuries
+
+Date
+
+AAA 10-year
+
+UST 10-year
+
+Ratio
+
+AAA 30-year
+
+UST 30-year
+
+Ratio
+
+2 January
+
+2.78%
+
+4.19%
+
+66%
+
+4.25%
+
+4.86%
+
+87%
+
+6 March
+
+2.70%
+
+4.15%
+
+65%
+
+4.26%
+
+4.77%
+
+89%
+
+11 December
+
+3.51%
+
+4.88%
+
+72%
+
+5.02%
+
+5.26%
+
+95%
+
+18 December
+
+3.59%
+
+4.98%
+
+72%
+
+5.05%
+
+5.37%
+
+94%
+
+Change in 2026
+
++81bp
+
++79bp
+
++6pts
+
++80bp
+
++51bp
+
++7pts
+
+Sources: Piper Sandler Municipal Market Monitor (2 January, 6 March) and Piper Sandler public finance weekly (11 and 18 December),
+ICE AAA curve; US Treasury daily par yield curve. Ratios are Andra Markets arithmetic on plain yields; Piper Sandler’s own ratios use
+5% coupon bonds and read about half a point lower.
+
+2.0 The After-Tax Arithmetic
+30y: +187bp
+vs 103bp avg
+
+Cheap at every point past five years
+
+For a buyer in the top bracket, who pays 37% federal tax and the 3.8% investment-income tax, a taxexempt yield is worth its value divided by 0.592. On that basis the ten-year AAA at 3.59% is worth
+6.06% before tax, against 4.98% on the Treasury, and the thirty-year at 5.05% is worth 8.53%.
+AllianceBernstein’s measure of after-tax spreads over Treasuries, on Municipal Market Data’s curve at
+the same tax rate, puts the ten-year at 67 basis points on 18 December against a five-year average of
+40, and the thirty-year at 187 against 103. The index as a whole yields 4.47% to worst, 134 basis points
+above its 25-year average and worth 7.55% before tax, more than the 5.97% on investment-grade
+corporates. Only the short end is fair: two-year munis give 12 basis points after tax, below their
+average of 15. The value is in the long end, which is also where the tax-loss sellers are.
+
+index 4.47%
+= 7.55% TEY
+
+Exhibit 4. Municipal minus Treasury yields after tax at 40.8%, by maturity: 18 December 2026 against the five-year
+average (basis points)
+18 December 2026
+
+long end:
++84bp vs avg
+
+Five-year average
+
+200
+
+187
+140
+
+150
+
+103
+
+98
+
+100
+67
+40
+
+50
+0
+
+78
+
+40
+
+15
+
+19
+
+2-year
+
+5-year
+
+12
+
+64
+
+10-year
+
+15-year
+
+20-year
+
+30-year
+
+Source: AllianceBernstein, The Week in Muniland, 21 December 2026, using Municipal Market Data AAA yields and a 40.8% tax rate.
+
+Exhibit B. What a tax-exempt yield is worth before tax, by federal bracket
+
+Federal rate
+
+AAA 10-year, 3.59%
+
+Muni index, 4.47%
+
+AAA 30-year, 5.05% Compare
+
+24%
+
+4.72%
+
+5.88%
+
+6.64% UST 10-year 4.98%
+
+32% plus 3.8%
+
+5.59%
+
+6.96%
+
+7.87% UST 30-year 5.37%
+
+35% plus 3.8%
+
+5.87%
+
+7.30%
+
+8.25% IG index 5.97%
+
+37% plus 3.8% (top)
+
+6.06%
+
+7.55%
+
+8.53%
+
+Sources: AAA yields of 18 December from Piper Sandler (ICE); index yield to worst of 18 December from AllianceBernstein (Bloomberg
+Municipal Index); ICE BofA US Corporate Index effective yield of 22 December from FRED. Andra Markets arithmetic; state taxes
+ignored, which raises the value further in high-tax states.
+
+2.5 Supply
+2025: $586bn
+LSEG record
+
+A record, depending on who counts
+
+Issuers came to market in size for a second year. LSEG, whose count the Bond Buyer uses, puts 2025
+at a record $586.2 billion, 14.1% above 2024, and the first eleven months of 2026 at $543.5 billion,
+2.2% ahead of the same months of 2025, although November alone was 24.8% lower at $32.1 billion
+as the market digested the autumn. To beat last year on that count December needs about $43 billion,
+which it may not reach with the calendar now empty. Bloomberg’s count, which includes more taxable
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US MUNIS IN 2026
+
+3 OF 6
+
+and private-placement deals, passed the previous record of $573 billion by the end of November. The
+reasons are the same as in 2025: deferred infrastructure, hospitals and universities funding capital
+plans, issuers pulling deals forward and higher construction costs. Either way it is the most debt
+American local governments have sold in a year, and JPMorgan’s forecast for 2027 runs from $590
+billion to $650 billion.
+
+Nov −24.8%
+
+Exhibit C. Long-term municipal issuance and fund flows
+
+Measure
+
+2024
+
+New issues, full year (LSEG)
+
+2025 2026 to date Source
+
+$513.7bn $586.2bn
+
+New issues, January–November (LSEG)
+
+$531.8bn
+
+Fund inflows, year to late October (Lipper)
+
+Bond Buyer year-end data
+$543.5bn Bond Buyer, 1 December 2026
+about $79bn AllianceBernstein
+
+Weeks of outflows to 9 December
+
+5 AllianceBernstein
+
+2027 forecast (JPMorgan)
+
+$590–650bn press reports
+
+Sources as listed. The 2025 January–November figure is implied by LSEG’s 2.2% growth rate (Andra Markets arithmetic). Bloomberg’s
+count is higher than LSEG’s in both years.
+
+3.0 Who Owns Munis
+households
+45.6%
+
+Households first, ETFs fastest
+
+The Federal Reserve’s financial accounts put the market value of municipal securities at $4.08 trillion
+at the end of September, down from $4.30 trillion in June because prices fell. Households own
+$1.86 trillion directly, 45.6%, and mutual funds $832 billion, 20.4%. The fastest-growing owner is the
+exchange-traded fund: $229.9 billion, up from $184.4 billion at the end of 2025 despite the losses,
+because ETFs took most of this year’s inflows. Banks hold $326 billion, insurers about $358 billion
+between them and foreigners only $121 billion, since the tax exemption is worth nothing to them. A
+market owned by taxable individuals moves with the tax calendar, which is why the losses of
+September became the selling of December, and why ETF flows now set the tone week by week.
+Exhibit 5. Holders of US municipal securities, 30 September 2026 ($ billion, market value)
+
+$4.08tn
+in all
+
+1,861
+
+Households
+
+ETFs +$46bn
+in 2026
+
+832
+
+Mutual funds
+326
+
+Banks
+230
+
+ETFs
+
+203
+
+Property-casualty insurers
+Money market funds
+
+160
+
+Life insurers
+
+154
+
+Rest of world
+
+121
+
+0
+
+250
+
+500
+
+750
+
+1,000
+
+1,250
+
+1,500
+
+1,750
+
+2,000
+
+Source: Federal Reserve, Financial Accounts of the United States (Z.1), table L.212, via FRED; third quarter of 2026.
+
+3.5 Credit by Sector
+rainy-day
+funds $197bn
+
+Strong states, tired hospitals
+
+The credit is better than the price. The states enter 2027 with a record $197 billion in rainy-day funds,
+on the budget officers’ autumn survey, and total balances worth 22.6% of general-fund spending,
+against 14.0% at the pre-pandemic peak; but the median state expects general-fund revenue to grow
+only 0.7% in fiscal 2027, after 3.3%. Cities and counties are on negative outlook at Moody’s for 2027,
+as are school districts. The weak sectors are the ones that depend on Washington. Fitch expects hospital
+margins to slip from 1.8% this year to 1.4% in 2027 and 1.2% in 2028 as the 2025 Medicaid cuts phase
+in and the enhanced ACA subsidies are gone. All three agencies are negative or deteriorating on higher
+education, where Moody’s sees revenue growing 4.5% and costs 5.1%. Transit got a lifeline: Bay Area
+voters approved a 14-year sales tax worth about $980 million a year on 3 November with 62% of the
+vote. The risk is in hospitals and small colleges, not in general obligations.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US MUNIS IN 2026
+
+4 OF 6
+
+hospitals
+1.8% → 1.4%
+
+Exhibit D. Sector outlooks for 2027
+
+Sector
+
+Agency view
+
+What drives it
+
+States
+
+Record reserves (NASBO)
+
+general-fund revenue growth slows to 0.7%
+
+Cities and counties
+
+Moody’s negative (2 Dec)
+
+revenue +2% against inflation of 2.8%
+
+School districts
+
+Moody’s negative (18 Dec)
+
+costs and enrolment (trade press)
+
+Hospitals
+
+Fitch neutral (4 Dec)
+
+margins 1.8% → 1.4% → 1.2%; Medicaid, 340B
+
+Higher education
+
+Moody’s and S&P negative
+
+costs +5.1% against revenue +4.5%
+
+Transit
+
+Bay Area measure passed
+
+about $980m a year for 14 years
+
+Sources: NASBO Fiscal Survey of States, autumn 2026, as reported by AllianceBernstein; Moody’s, Fitch and S&P outlooks as reported
+by the trade press; California election results. Secondary sources except the vote count.
+
+4.0 Defaults and Total Returns
+0.08% vs
+7.07%
+
+Rare, and small
+
+Defaults remain the exception. Moody’s puts the five-year cumulative default rate of rated munis at
+0.08%, against 7.07% for global corporates, and about 98% of what it rates is investment grade. The
+defaults that do happen are in unrated project finance: senior living, charter schools and private
+projects financed through conduits. Municipal Market Analytics counted 33 first-time defaults worth
+$2.81 billion by late August, and the largest name in trouble, Brightline’s Florida rail bonds, has spent
+the year in forbearance talks with bondholders rather than in formal default. In returns, only short
+maturities made money: SUB is up 1.1% to 23 December with dividends, MUB has lost 2.4%, HYD
+3.2% and the long-dated MLN 3.7%, against 1.8% for IEF and 1.9% for LQD. On a taxable-equivalent
+basis the muni losses are smaller than they look, but the year still ends with a loss for most holders.
+Exhibit 6. Total return of bond ETFs in 2026, 31 December 2025 to 23 December 2026 (%)
+SUB (short muni)
+−0.6%
+−1.8%
+
+IEF (7-10y Treasuries)
+
+−1.9%
+
+LQD (IG corporates)
+−2.4%
+
+MUB (national muni)
+
+−2.5%
+
+VTEB (national muni)
+
+−2.7%
+
+TFI (national muni)
+−3.2%
+
+HYD (high-yield muni)
+MLN (long muni)
+TLT (20y+ Treasuries)
+
+munis lag
+Treasuries
+
++1.1%
+
+GOVT (Treasuries)
+
+SUB +1.1%
+MLN −3.7%
+
+−3.6%
+−4.0%
+
+−4.0%
+
+−3.0%
+
+−2.0%
+
+−1.0%
+
+0.0%
+
++1.0%
+
+Source: Yahoo Finance adjusted closes, dividends reinvested. TFI: SPDR Nuveen Municipal Bond ETF; VTEB: Vanguard Tax-Exempt
+Bond ETF; MLN: VanEck Long Muni ETF; GOVT: iShares US Treasury Bond ETF; LQD: iShares iBoxx Investment Grade Corporate
+Bond ETF; TLT: iShares 20+ Year Treasury Bond ETF. Andra Markets arithmetic.
+
+4.5 Washington and the Ballot Box
+divided
+government
+to 2028
+
+The exemption is safe
+
+The political risk that hung over munis in 2025 has gone. The tax law of July 2025 kept the exemption
+on municipal interest and the 37% top rate, and November’s midterms gave the Democrats Congress
+and left a Republican in the White House, which means no new federal tax law of consequence before
+2029. The states moved the other way: AllianceBernstein notes higher taxes on top earners in Colorado
+and Washington and higher income-tax revenue in California, which make in-state bonds worth more
+to their residents. Voters also approved about $120 billion of new state and local bond authorizations
+on 3 November, which will reach the market in 2027 and 2028. The supply is pre-approved, and so is
+the tax exemption that sells it. The federal risk now runs through spending, in Medicaid and grants, not
+through the tax code, and a Democratic Congress makes deep cuts to health, transport and housing
+programmes less likely. One state cut points the other way: Florida widened its property-tax
+exemptions, which will squeeze some local budgets that rely on that tax: the kind of local credit story
+to watch in 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US MUNIS IN 2026
+
+5 OF 6
+
+$120bn of
+new bonds
+approved
+
+Exhibit F. Total return by period in 2026, bond ETFs (%)
+
+Fund
+
+First half
+
+Third quarter
+
+Q4 to 23 Dec
+
+December to 23rd
+
+2026 to 23 Dec
+
+SUB (short muni)
+
++0.84
+
+−1.17
+
++1.39
+
+−0.11
+
++1.05
+
+MUB (national muni)
+
++1.82
+
+−5.29
+
++1.24
+
+−2.08
+
+−2.37
+
+HYD (high-yield muni)
+
++2.57
+
+−5.66
+
+0.00
+
+−3.07
+
+−3.24
+
+MLN (long muni)
+
++3.00
+
+−7.17
+
++0.77
+
+−2.41
+
+−3.65
+
+IEF (7-10y Treasuries)
+
+−0.06
+
+−4.58
+
++3.03
+
+−0.26
+
+−1.75
+
+LQD (IG corporates)
+
++0.88
+
+−5.18
+
++2.54
+
+−0.04
+
+−1.92
+
+Source: Yahoo Finance adjusted closes, dividends reinvested; periods end on the last trading day (30 June, 30 September, 30 November)
+and on 23 December. Andra Markets arithmetic.
+
+5.0 2027 and Our Reading
+Jan–Feb net
+supply < 0
+
+Cheap into January
+
+The case for munis in January is mostly arithmetic. The tax-loss sellers stop on 31 December, coupons
+and maturities return more cash in January and February than issuers are expected to borrow, and the
+ratio of 72% at ten years and 94% at thirty leaves room to richen. The case against is the Treasury
+market: AllianceBernstein expects the Fed to raise rates in January and March, and a ten-year Treasury
+at 5.5% would hold muni returns to about 3% over twelve months on its scenarios, against 5.1% if
+yields stay put and 7.0% if they fall to 4.5%. We expect the ten-year ratio to return to 65–68% by the
+end of the first quarter and the index to earn its 4.5% yield or a little more in 2027, with the gains in
+long, high-grade bonds and the losses, if any, in hospitals, small colleges and unrated projects.
+Exhibit E. Three paths for municipal bonds in 2027
+
+Path
+
+UST 10-year
+
+AAA 10y ratio
+
+Index return, 12 months
+
+Our odds
+
+January relief, then range
+
+4.75–5.25%
+
+65–70%
+
+4–6%
+
+50%
+
+Rates higher
+
+5.25–5.75%
+
+70–75%
+
+0–3%
+
+30%
+
+Slowdown rally
+
+4.25–4.75%
+
+75–85%
+
+6–8%
+
+20%
+
+Source: Andra Markets judgement, set against AllianceBernstein’s scenarios of 18 December (3.15% if the ten-year Treasury rises to
+5.50%, 5.10% if unchanged at 4.99%, 7.00% if it falls to 4.50%). In a slowdown munis lag Treasuries, so the ratio rises.
+
+reading: munis end 2026 cheap for technical reasons, not credit ones.
+72% of treasuries at ten years, 7.55% before tax at the top rate; we
+buy duration in january and stay choosy in hospitals and colleges
+Methodology and Source Notes
+Method. Treasury yields are the US Treasury’s daily par yield curve; ETF returns are Yahoo Finance adjusted closes to 23 December
+2026 (the 24 December half-session is excluded); holders are the Federal Reserve’s Z.1 accounts for the third quarter of 2026 via
+FRED; the corporate yield is ICE BofA’s index via FRED. AAA muni yields are from Piper Sandler (ICE curve) and
+AllianceBernstein (MMD curve), and the index returns, yield to worst, after-tax spreads, fund flows, bid-wanted volumes and the
+NASBO survey figures from AllianceBernstein’s weekly commentary, not checked against Bloomberg, ICE, MMD, Lipper or
+NASBO directly. Secondary and not checked against a primary source: LSEG issuance totals (via the Bond Buyer), Bloomberg’s
+issuance count, the 2027 dealer forecasts, the rating-agency sector outlooks and the Moody’s default study (trade press), Municipal
+Market Analytics’ default count and Brightline’s forbearance (press reports). Full-year 2026 issuance will be known in January. The
+paths and odds are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. US Treasury; Federal Reserve (Z.1) and FRED; Yahoo Finance; AllianceBernstein, The Week in Muniland; Piper
+Sandler; The Bond Buyer (LSEG data); Fitch Ratings, Moody’s and S&P via the trade press; Andra Markets 2026-164, 2026-220 and
+2026-222.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US MUNIS IN 2026
+
+6 OF 6
+
+Fed: hikes
+in Jan, Mar?

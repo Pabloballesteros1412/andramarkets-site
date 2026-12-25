@@ -1,0 +1,904 @@
+Andra Markets · Global Markets Research
+Equities · US Financials
+
+Thematic Research
+Report No. 2026-324 · Thursday, 24 December 2026
+
+Company Review · Berkshire Hathaway after Greg Abel’s first year as chief executive
+
+Berkshire Hathaway in 2026:
+Abel’s Year, Buffett’s Farewell
+Greg Abel’s first year in charge ends with Warren Buffett’s death on 1 December and a
+share price that has beaten the S&P 500 by almost nine points. He bought a chemicals
+maker and a homebuilder, spent $14.4 billion on Berkshire’s own shares, turned over half
+the stock portfolio’s small holdings and still sits on $352 billion of cash and bills. This
+report reads the segments, the cash, the buybacks, the 13Fs, the deals, the shares and the
+price to book.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Berkshire’s Class B shares closed at $585.42 on Wednesday, 16.5% higher this
+
+buybacks
+$14.4bn, 9M
+
+year against 7.8% for the S&P 500, and all of the lead was built after September: on 30 September they
+trailed the index by 12.7 points. Operating earnings rose 8.0% to $37.0 billion in the first nine months,
+with the railroad, the utilities and the factories up 10% to 14% while insurance underwriting fell 16%
+and GEICO’s 41%. Abel bought back $14.4 billion of stock at about 1.45 times book, closed OxyChem
+and Taylor Morrison for $16.2 billion, and was a net buyer of $11.2 billion of shares, Alphabet above
+all. The shares now trade at 1.64 times book, the level at which buybacks have stopped before. The
+discount Abel was buying has gone. We would hold, not add: the cash earns more at 4.3% bills, but the
+price already pays for continuity.
+BRK.B share price, 2026
+
+Operating earnings, 9
+
++16.5%
+
+months
+
+Cash and T-bills, net, 30
+Sep
+
+$37.0bn
+
+$352.3bn
+
++8.0%; Q3 −5.8%;
+underwriting −16%
+
+$369.0bn at end-2025; 3m
+bill 4.34%
+
+$585.42; S&P 500 +7.8%;
+high $592.94, 13 Nov
+
+1.64x book;
+bought at 1.45x
+
+Price to book, Class B
+
+1.64x
+book $357.73 at 30 Sep;
+1.39x then
+
+Exhibit 1. Berkshire Hathaway Class B, the S&P 500 and the KBW Nasdaq Insurance Index in 2026 (31 December
+2025 = 100); Berkshire minus S&P 500 in points below
+BERKSHIRE HATHAWAY B (R1) 116
+
+S&P 500 (R1) 108
+
+KBW NASDAQ INSURANCE (R1) 108
+116
+
+115
+110
+
+108
+
+105
+100
+95
+
+Berkshire minus S&P 500 (pts)
+
+10
+
+1 Jun: behind
+by 17.5 pts
+
+0
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (BRK-B, ^GSPC, ^KIX), 31 December 2025 to 23 December 2026, price only. Lower panel: Berkshire
+minus S&P 500, rebased points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BRK.B +16.5%;
+S&P +7.8%
+
+BERKSHIRE HATHAWAY IN 2026
+
+1 OF 6
+
+20 Nov: ahead
+by 12.5 pts
+
+1.0 The Year in Brief
+1 Dec: shares
+−0.07%
+
+A new chief, an old discipline, a founder lost
+
+Abel became chief executive on 1 January, and the year has been his in every filing: the OxyChem
+purchase closed the next day, buybacks restarted on 4 March after almost two years, and the portfolio
+was cut from 39 listed holdings to 27. Warren Buffett, who gave up the chair in September, died on
+1 December at 96. The Class B shares slipped 0.07% that day while the S&P 500 rose 0.8%. A
+Schedule 13D amendment filed on 21 December shows his estate, run by Susan, Howard and Peter
+Buffett, holding 182,140 Class A shares, 38.4% of that class, 29.6% of the votes and 12.9% of the
+economic interest; in July and November he had converted 14,150 A shares into B stock and given it
+away. The estate is a seller over years, not days: Reuters reports the children are to distribute the shares
+by 2034, which keeps a steady supply of B stock coming but no block sale. The market’s verdict on the
+succession is in Exhibit 1. Berkshire trailed for nine months, then gained 17.6% from 30 September as
+the index fell 3.6%, the haven trade of the AI sell-off (Andra Markets 2026-93 and 2026-209).
+
+2.0 Operating Earnings by Segment
+BNSF Q3
++19.3%
+
+estate: 29.6%
+of the votes
+
+The railroad and factories carry insurance
+
+Operating earnings, which exclude investment gains, rose 8.0% to $37.03 billion in the first nine
+months, although the third quarter fell 5.8% to $12.71 billion (Andra Markets 2026-103). The mix
+changed. BNSF earned $4.66 billion, up 13.0%, on fuel surcharges and 5% more consumer and
+intermodal traffic, and its third-quarter pre-tax earnings rose 18.5% (Andra Markets 2026-203).
+Berkshire Hathaway Energy rose 10.0% to $3.62 billion and manufacturing, service and retailing
+14.0% to $11.71 billion, helped by two acquisitions: industrial revenue rose 28.8% in the quarter and
+homebuilding 41.4% once Taylor Morrison was added. Insurance went the other way. After-tax
+underwriting profit fell to $4.80 billion from $5.70 billion, and GEICO’s pre-tax underwriting profit
+fell 41% to $3.39 billion as its loss ratio rose 4.9 points: injury claims are 9% to 11% more expensive
+and premiums per policy are lower, the same squeeze on car insurers described in Andra Markets
+2026-300. Investment income fell 10.3% to $8.47 billion because bills paid less than a year earlier. The
+railroad, utilities and factories earned 54% of the total.
+
+GEICO combined
+91.4 vs 84.3
+
+Exhibit 2. Operating earnings by segment, after tax, first nine months of 2026 against 2025 ($ billion)
+9M 2026
+
+9M total
++8.0%
+
+9M 2025
+11.7
+
+12.0
+10.0
+
+8.5
+
+10.3
+
+9.4
+
+8.0
+6.0
+
+4.8
+
+5.7
+4.7
+
+4.0
+
+4.1
+
+3.6
+
+3.8
+
+3.3
+
+1.4
+
+2.0
+0.0
+
+Underwriting
+
+Investment income
+
+BNSF
+
+BH Energy
+
+Mfg, service, retail
+
+Other
+
+Source: Berkshire Hathaway news release of 7 November 2026 (Form 8-K, Exhibit 99.1) and Form 10-Q for the third quarter, via SEC
+EDGAR. ‘Other’ includes equity-method earnings and currency effects on non-dollar debt.
+
+Exhibit A. The segments in the third quarter and the first nine months
+
+Segment ($ million)
+
+Q3 2026
+
+Q3 change
+
+9M 2026
+
+9M change Note
+
+Insurance underwriting
+
+1,352
+
+−42.9%
+
+4,800
+
+−15.7% GEICO pre-tax 9M −41.2%
+
+Insurance investment income
+
+2,734
+
+−14.1%
+
+8,472
+
+−10.3% lower bill yields
+
+BNSF
+
+1,729
+
++19.3%
+
+4,664
+
++13.0% revenue 9M +11.5%
+
+Berkshire Hathaway Energy
+
+1,612
+
++8.3%
+
+3,617
+
++10.0% wildfire suits continue
+
+Manufacturing, service, retail
+
+4,042
+
++11.8%
+
+11,711
+
++14.0% OxyChem, Taylor Morrison
+
+Operating earnings
+
+12,705
+
+−5.8%
+
+37,034
+
++8.0% net earnings 9M $57.9bn
+
+Sources: as Exhibit 2. Float was $178.5 billion on 30 September, up $2.1 billion in nine months, at a negative cost. Andra Markets
+arithmetic for percentage changes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BERKSHIRE HATHAWAY IN 2026
+
+2 OF 6
+
+2.5 Insurance and the Float
+float $178.5bn
+at negative cost
+
+Ajit Jain’s units choose margin over volume
+
+The float, the premiums Berkshire holds before claims are paid, rose to $178.5 billion and again cost
+nothing: every unit made an underwriting profit. But the cycle is visible. GEICO grew policies while
+its average premium fell, so written premiums were flat, up 0.8% in nine months, and its combined
+ratio rose to 90.0 from 82.6; its prior-year releases, $628 million, were larger than a year ago and still
+did not hold the margin. The primary group, which writes commercial lines, shrank its premiums 4.0%,
+with RSUI down 11.5% and GUARD 14.5%, and the reinsurance group grew mainly through new
+contracts, among them a whole-account deal worth about $700 million, citing ‘increased price
+competition in U.S. property markets’. That is the softening described in Andra Markets 2026-200 and
+2026-300, and Berkshire’s answer is the one it has always given: write less rather than cut price. Both
+commercial units earned more than in 2025, when the Los Angeles fires hit; GEICO is where 2027’s
+underwriting profit is at risk.
+
+BH Primary
+written −4.0%
+
+Exhibit B. The insurance units in the first nine months of 2026
+
+Unit
+
+Premiums
+Change
+written
+
+Combined
+ratio
+
+Pre-tax
+underwriting
+
+9M
+2025
+
+GEICO
+
+$34.51bn
+
++0.8%
+
+90.0% (82.6%)
+
+$3,392m
+
+$5,767m
+
+BH Primary Group
+
+$13.94bn
+
+−4.0%
+
+93.7%
+
+$868m
+
+$425m
+
+BH Reinsurance, propertycasualty
+
+$16.76bn
+
++2.6%
+
+82.9%
+
+BH Reinsurance, all lines
+
+$1,868m
+
+$1,227m
+
+Total
+
+$6,128m
+
+$7,419m
+
+Source: Berkshire Hathaway Form 10-Q for the third quarter of 2026 (MD&A, Insurance—Underwriting) via SEC EDGAR. Combined
+ratio is losses and expenses over premiums earned; prior year in brackets. Reinsurance all lines includes life, health and retroactive
+business.
+
+3.0 The Cash and the Bills
+$369.0bn to
+$352.3bn
+
+Less cash, better paid
+
+On Berkshire’s own net measure, cash, equivalents and Treasury bills held by the insurance and other
+businesses fell to $352.3 billion on 30 September from $369.0 billion at the end of 2025, after peaking
+at $373.5 billion in March; press reports of $377.4 billion add the railroad’s and utilities’ cash (Andra
+Markets 2026-103). The uses are visible in the cash-flow statement: $16.2 billion for businesses, $13.8
+billion for buybacks and $11.2 billion of net share purchases. Bills are about nine-tenths of it, and their
+yield has turned. The three-month rate bottomed at 3.52% in January and is 4.34% now that the Fed
+has raised its target range to 4.00-4.25% (Andra Markets 2026-154), which is why investment income,
+down 14% in the third quarter, should rise again from the fourth. Each percentage point on roughly
+$350 billion is about $3.5 billion a year before tax. Abel also kept borrowing in yen: ¥272.3 billion in
+April at 2.4% on average and ¥182.3 billion on 19 November at 2.6% to 4.6%, money that matches the
+Japanese holdings.
+Exhibit 3. Three-month Treasury bill yield and the top of the Fed funds target range, January 2025 to December
+2026 (%)
+3-month Treasury bill
+
+Fed funds, top of range
+
+4.4%
+
+4.3%
+4.2%
+
+4.2%
+4.0%
+3.8%
+3.6%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve Bank of St. Louis (FRED), series DTB3 (secondary-market discount basis) and DFEDTARU, daily, 2 January
+2025 to 22 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BERKSHIRE HATHAWAY IN 2026
+
+3 OF 6
+
++1 pt on bills
+≈ $3.5bn a year
+
+bills 4.34%
+from 3.52%
+
+4.0 Buybacks
+Sep: $3.9bn
+of B shares
+
+Bought below 1.5 times book, then stopped looking
+
+The rule is unchanged: Berkshire buys its own stock only when the chief executive, after consulting
+the chairman, judges the price below intrinsic value. Abel judged it so from 4 March. He spent $234
+million in March, $4.53 billion in the second quarter and $9.65 billion in the third, the largest quarter
+in Berkshire’s history, paying an average of $487 a B share in the first half and $503 in the third
+quarter, about 1.44 to 1.46 times the previous quarter’s book. The share count fell 1.34% in nine
+months, to 1,418,900 Class A equivalents. The 10-Q cover shows 2,554 fewer by 28 October, about
+$2.0 billion at October’s average price, in line with the figure Reuters reported (Andra Markets 2026103). Since then the shares have risen above $570, and the November rally to $592.94 took the
+multiple to 1.66 times the September book. We expect the fourth quarter to show little or nothing after
+October; the 10-K in late February will say.
+
+1.34% of the
+shares retired
+
+Exhibit C. Repurchases in 2026
+
+Period
+
+Amount
+
+Average per B share
+
+Price to book paid
+
+A-equivalent shares
+
+Q1 (from 4 March)
+
+$0.23bn
+
+$486.92
+
+1.46x
+
+1,438,223 → 1,437,903
+
+Q2
+
+$4.53bn
+
+$486.08
+
+1.44x
+
+→ 1,431,693
+
+Q3
+
+$9.65bn
+
+$502.69
+
+1.44x
+
+→ 1,418,900
+
+October (to the 28th)
+
+≈ $2.0bn
+
+≈ $525
+
+≈ 1.47x
+
+→ 1,416,346
+
+Nine months
+
+$14.4bn
+
+$497.17
+
+−1.34%
+
+Sources: Forms 10-Q (Part II, Item 2) and quarterly releases via SEC EDGAR. Average per B share converts A shares at 1,500 B; price to
+book uses the previous quarter-end book per B share. October is Andra Markets arithmetic from the 10-Q cover count and average BRKA closes, 1-28 October.
+
+5.0 The Portfolio in the 13Fs
+
+Alphabet in, Bank of America and Chevron out, small names
+cleared
+
+Apple: 227.9m
+shares all year
+
+The four 13F filings since February tell a consistent story. Apple, cut in 2024 and 2025, was left alone:
+227.9 million shares in every quarter, now worth $78.0 billion after a 26.0% rise this year (Andra
+Markets 2026-226). Bank of America kept shrinking, from 517.3 million shares to 455.9 million, 6.6%
+of the bank, and the stock is 14.7% lower this year. Chevron was cut by a third in the first quarter,
+before a 36.8% rally. The big buy was Alphabet, from 17.9 million shares to 106.0 million, including
+$10 billion bought from the company at $351.81 in June (Andra Markets 2026-266); at $289.42 that
+placement is 18% under water. New or enlarged stakes are in airlines, housing and media: Delta Air
+Lines, bought every quarter and lifted above 10% with purchases at $79 to $82 on 16-18 December,
+Lennar, now 12.5%, the New York Times, tripled, Macy’s and 6.4% of Bending Spoons; Sirius XM
+was topped up in October. Visa, Mastercard, Amazon, UnitedHealth, Aon, Domino’s, Pool and nine
+other small holdings were sold. The portfolio is more concentrated and more domestic, with the five
+largest at 65% of equities.
+Exhibit D. The main moves in the listed portfolio
+
+Holding
+
+Shares, Dec 2025
+
+Latest
+
+Change
+
+Value, 23 Dec
+
+Stock, 2026
+
+Apple
+
+227.9m
+
+227.9m
+
+0.0%
+
+$78.0bn
+
++26.0%
+
+Alphabet (Class A, C)
+
+17.9m
+
+106.0m
+
++494%
+
+$30.7bn
+
+−7.5%
+
+Bank of America
+
+517.3m
+
+455.9m
+
+−11.9%
+
+$21.4bn
+
+−14.7%
+
+Chevron
+
+130.2m
+
+84.4m
+
+−35.2%
+
+$17.6bn
+
++36.8%
+
+Delta Air Lines
+
+none
+
+69.6m (18 Dec)
+
+new
+
+$5.8bn
+
++20.5%
+
+Lennar
+
+7.2m
+
+26.6m
+
++268%
+
+$1.7bn
+
+−38.4%
+
+all above 10%
+
+three raised
+
+Japan’s five trading houses
+
++3.9% to +42.4%
+
+Sources: Berkshire Forms 13F-HR for 31 December 2025 and 30 September 2026, Form 4 (Delta, 18 December) via SEC EDGAR; Yahoo
+Finance closes, 23 December. Trading-house stakes from filings with Japan’s regulator as reported by the Motley Fool (secondary); price
+changes in yen.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BERKSHIRE HATHAWAY IN 2026
+
+4 OF 6
+
+Delta above
+10%, 18 Dec
+
+Exhibit 4. Change in share price in 2026 to 23 December, Berkshire’s main listed holdings and benchmarks (%)
++65.8%
+
+Sirius XM
+DaVita
+Chevron
+Coca-Cola
+Occidental
+Apple
+Delta Air Lines
+Berkshire Hathaway B
+Chubb
+S&P 500
+Kraft Heinz
+Moody’s
+Alphabet
+Bank of America
+American Express
+Lennar
+
+sold Chevron
+before +36.8%
+
++43.6%
++36.8%
++33.9%
++26.3%
++26.0%
++20.5%
++16.5%
++15.5%
++7.8%
+−1.4%
+−5.6%
+−7.5%
+−14.7%
+−18.2%
+−38.4%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only, in dollars. Holdings as of the latest 13F or
+Form 4. Andra Markets arithmetic.
+
+Mitsubishi
+11.1%
+
+Japan is the exception to the domestic tilt. Filings with Japan’s regulator, as reported, show Berkshire
+raising Mitsubishi to 11.1% by April and Sumitomo to 10.3% in May, and lifting Marubeni above
+10%; Abel’s first letter called the five houses comparable to the main US holdings. In yen this year
+Mitsubishi is up 42.4%, Sumitomo 21.4%, Itochu 18.1%, Marubeni 7.0% and Mitsui 3.9%, and the yen
+borrowing hedges the currency (Andra Markets 2026-245).
+
+6.0 Acquisitions
+$16.2bn for
+businesses, 9M
+
+Two whole companies and a placement
+
+Abel’s deals were sized like Berkshire’s, not like his cash. OxyChem, agreed in October 2025, closed
+on 2 January for $9.4 billion; Occidental kept its legacy environmental liabilities, and the chemicals
+business earned $192 million before tax in nine months after acquisition accounting, a thin start. Taylor
+Morrison, his first acquisition, was agreed on 31 May at $72.50 a share, $6.8 billion, and closed on 24
+July; site-built homes sold rose 87% in the third quarter, at the moment Lennar’s results showed the
+housing market weakening (Andra Markets 2026-283). Add the $10 billion Alphabet placement and
+Abel committed about $26 billion in the year, under a tenth of the cash. No acquisition has been
+announced since July. The elephant has not appeared, and at today’s private-equity prices (Andra
+Markets 2026-262) Berkshire is rarely the highest bidder.
+Exhibit 5. Berkshire Hathaway Class B price to book value per share, January 2025 to December 2026 (times)
+
+May 2025:
+1.78x
+
+Price to book, BRK.B
+
+1.70
+1.64
+
+1.60
+
+Apr 2026 low
+1.38x
+
+1.50
+
+1.5x
+
+1.40
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes; Berkshire shareholders’ equity and Class A equivalent shares at each quarter-end from Forms 10-Q
+and 10-K and quarterly releases via SEC EDGAR. Each day uses the latest quarter-end book (Class B = 1/1,500 of Class A). Andra
+Markets arithmetic.
+
+7.0 Valuation
+1.64x book;
+≈ 26x earnings
+
+From a discount to a premium in three months
+
+At $585.42 Berkshire trades at 1.64 times its September book of $357.73 a B share and at about 26
+times trailing operating earnings of $47.2 billion. The book multiple was 1.78 times on 2 May 2025,
+the eve of Buffett’s retirement announcement, fell to 1.38 times in April this year, when Abel was
+buying, and has risen 0.24 points since September. Part of that is the market paying for safety:
+Berkshire is more than a quarter cash and bills, its businesses have no AI exposure, and it gained while
+chips fell. Part is the portfolio, where Apple, Coca-Cola and Chevron are up 26% to 37%. Book value
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BERKSHIRE HATHAWAY IN 2026
+
+no deal
+since July
+
+5 OF 6
+
+per share rose 7.6% in nine months. On book, the shares are dearer than at any point Abel has bought
+them.
+
++0.24 since
+30 September
+
+Exhibit E. What Abel bought in 2026, and what to watch
+
+Date
+
+Item
+
+Size Why it matters
+
+2 Jan
+
+OxyChem closed
+
+$9.4bn chemicals cycle; thin margins so far
+
+Jun
+
+Alphabet placement at $351.81
+
+$10.0bn now 18% below cost
+
+24 Jul
+
+Taylor Morrison closed
+
+$6.8bn housing slowdown
+
+16 Feb 2027
+
+13F for Q4
+
+Delta, Lennar, Bank of America, Apple
+
+27 Feb 2027
+
+10-K and Abel’s second letter
+
+Q4 buybacks; first letter without Buffett
+
+1 May 2027
+
+Annual meeting
+
+a first without Buffett in the arena
+
+Sources: Berkshire Forms 10-Q and 8-K via SEC EDGAR; Alphabet 8-K (Andra Markets 2026-266). Dates in 2027 follow Berkshire’s
+usual calendar (13F within 45 days of quarter-end; 10-K and letter on the last Saturday of February; meeting on the first Saturday of
+May) and are not yet announced.
+
+8.0 Our Reading
+hold,
+not add
+
+what would
+change it
+
+Continuity was bought; now it is priced
+
+Abel’s first year answered the succession question as well as it could be answered. Operating earnings
+grew, the businesses he ran for years did best, he bought stock when it was cheap and stopped when it
+was not, and the cash was used without being spent wholesale. Buffett’s death did not move the price.
+That is why the shares beat the market, and why at 1.64 times book they now price in the continuity
+rather than offer it at a discount. We would hold. The earnings drivers for 2027 are mixed: bill income
+turns up as yields rise, BNSF and the utilities are growing, but GEICO is losing margin in a carinsurance price war and the homebuilding business arrived just as housing slowed.
+Two things would change this. A fall back to 1.4 to 1.5 times book, about $500 to $537 a share on
+September’s book, would bring Abel back as a buyer and make the shares attractive again; the fourthquarter 10-K will show how he behaved above $560. And a large acquisition, the use of $100 billion or
+more that shareholders have waited a decade for, would test whether the new chief executive can find
+what the old one could not. Against that, a severe catastrophe year would hit the reinsurance book that
+earned $1.9 billion in nine months (Andra Markets 2026-200). The haven is real, but it is no longer
+cheap.
+
+reading: abel passed his first year, and buffett’s death did not shake
+the shares. but at 1.64x book the discount he was buying is gone. hold,
+and add below 1.5x
+Methodology and Source Notes
+Method. This report is based on Berkshire Hathaway’s Forms 10-K for 2025 and 10-Q for the first three quarters of 2026, its quarterly
+news releases (Form 8-K, Exhibit 99.1), the 8-Ks of 5 March (buyback restart) and 19 November (yen notes), Forms 13F-HR for 30
+September 2025 to 30 September 2026, Forms 3 and 4 for Delta Air Lines, Lennar, Sirius XM and DaVita, and the Schedule 13D
+amendments of 17 November and 21 December 2026, all via SEC EDGAR and read for the figures cited. Share prices are Yahoo
+Finance closes to 23 December, price only; bill yields and the Fed range are FRED. Price to book uses Berkshire shareholders’ equity
+per Class A equivalent share at each quarter-end; the October buyback is an estimate from the share count. Secondary, not checked
+against the original: the Japanese trading-house stakes and Abel’s letter quote (Motley Fool, from filings with Japan’s regulator), the
+estate’s 2034 distribution, Buffett’s age and his stepping down as chairman in September (Reuters via The Standard). Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Berkshire Hathaway (SEC EDGAR: 10-K, 10-Q, 8-K, 13F-HR, Schedule 13D, Forms 3 and 4); Federal Reserve
+Bank of St. Louis (FRED); Yahoo Finance; Reuters; Motley Fool; Andra Markets 2026-93, 2026-103, 2026-154, 2026-200, 2026-203,
+2026-209, 2026-226, 2026-245, 2026-262, 2026-266, 2026-283 and 2026-300.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BERKSHIRE HATHAWAY IN 2026
+
+6 OF 6
+
+risk: GEICO
+in 2027

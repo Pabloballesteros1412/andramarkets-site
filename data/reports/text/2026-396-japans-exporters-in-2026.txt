@@ -1,0 +1,996 @@
+Andra Markets · Global Markets Research
+Equities · Japan
+
+Thematic Research
+Report No. 2026-396 · Thursday, 24 December 2026
+
+Sector Review · Toyota, Sony, Hitachi, Honda, Denso and Tokyo Electron: yen, tariffs, results, buybacks, valuation
+
+Japan’s Exporters in 2026: A
+Weak Yen That Paid Less Than
+It Promised
+The dollar buys 161.6 yen, more than any of these six companies plans for, yet an equalweighted basket of Toyota, Sony, Hitachi, Honda, Denso and Tokyo Electron is up 11.5%
+this year, behind the Nikkei’s 19.6%. Tariffs ate part of the currency gain, chips gave back
+their first half, and the shareholders were paid with buybacks instead. This report reads the
+yen, the tariffs, the results, the capital returns and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Five of the six raised their profit forecasts in October and November, and all six
+plans ¥153–160
+spot 161.6
+
+plan on a stronger yen than the market’s: Toyota assumes ¥157 to the dollar for its year to March, Sony
+about ¥153 for the second half and Hitachi ¥160, against 161.6 on Wednesday. The shares did not pay
+for it. Their daily moves this year have had almost no correlation with the dollar-yen rate (0.05),
+because US duties of 15% on cars and 12.5% on most other goods absorbed part of the gain and the
+chip trade dominated Tokyo Electron. What moved the shares was capital policy: Toyota rose 16.7% in
+a day on a ¥1.3 trillion buyback and the sale of insurers’ cross-holdings back to it, and the six have
+¥2.65 trillion of buybacks running. Valuations run from 0.6 times book at Honda to 28 times earnings
+at Hitachi. We prefer Toyota and Hitachi; Honda is cheap for a reason, and Tokyo Electron trades on
+the chip cycle, not the yen.
+Six exporters, 2026 to 23
+Dec
+
++11.5%
+equal weight; Nikkei
++19.6%, Topix ETF
++14.4%
+
+USD/JPY, 23 Dec
+
+Buybacks running, the six
+
+US duty on Japanese cars
+
+161.6
+
+¥2.65tn
+
+15%
+
+156.4 at end-2025; high
+163.86 on 29 Jul
+
+Toyota ¥1.3tn; Sony and
+Hitachi ¥500bn each
+
+Section 232; 12.5% on
+most other goods
+
+six +11.5%
+Nikkei +19.6%
+
+corr. with
+USD/JPY 0.05
+
+Exhibit 1. Six Japanese exporters (equal weight), the Nikkei 225 and the Topix ETF in 2026 (30 December 2025 =
+100), with the dollar-yen rate against its end-2025 level below
+NIKKEI 225 (R1) 120
+
+TOPIX ETF (R1) 114
+
+Toyota +16.7%
+on 5 Nov
+
+SIX EXPORTERS (R1) 112
+
+exporters lag the index
+
+140
+
+120
+120
+114
+112
+
+100
+
+USD/JPY, yen above end-2025 level (156.41)
+
+USD/JPY
+152.5 → 163.9
+→ 161.6
+
+5
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of Toyota (7203), Sony (6758), Hitachi (6501), Honda (7267), Denso (6902), Tokyo Electron (8035),
+the Nikkei 225 and the NEXT FUNDS Topix ETF (1306), 30 December 2025 to 23 December 2026, split-adjusted price only; USD/JPY
+Yahoo daily bars, dates corrected for the one-day stamp during US daylight saving time. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S EXPORTERS
+
+1 OF 6
+
+1.0 Six Shares in 2026
+Honda +26.0%
+Denso −5.5%
+
+Honda leads, Denso lags
+
+The six are worth about ¥124 trillion, $770 billion, and in 2026 they went separate ways. Honda leads
+with +26.0%, within 0.3% of its high, followed by Hitachi +18.1% and Tokyo Electron +17.4%;
+Toyota is up 7.1%, Sony 5.9% and Denso is down 5.5%. Our last read of Japan (Andra Markets 2026245, closes of 14 December) had Toyota up 2.8% and Sony 3.8%; both have gained since, Toyota 4.2%
+in seven sessions. The path mattered as much as the result. Toyota and Sony fell by a fifth or more into
+the spring, when the war in the Middle East lifted oil and materials; Toyota’s low came on 24 June and
+Denso’s on 2 October. Tokyo Electron more than doubled by 1 July and has since lost 48.9%, falling
+again after the House passed the chip export bill on 21 December (Andra Markets 2026-296). Only
+Hitachi and Honda are near their highs; Toyota, Sony and Denso trade 6% to 11% below theirs, Tokyo
+Electron aside. In dollars the gains shrink by 3.5 to 4.5 points, because the dollar rose 3.3% against the
+yen, from 156.4 to 161.6.
+
+TEL −48.9%
+from 1 Jul
+
+Exhibit A. The six exporters on 23 December 2026 (yen; price change and market value)
+
+Company
+
+23 Dec
+
+2026
+
+In dollars
+
+From high (date)
+
+Market value
+
+Since 18 Dec
+
+Toyota Motor
+
+3,595
+
++7.1%
+
++3.4%
+
+−8.8% (2 Mar)
+
+¥42.3tn
+
++8.5%
+
+Sony Group
+
+4,262
+
++5.9%
+
++2.2%
+
+−5.6% (25 Nov)
+
+¥25.2tn
+
++4.4%
+
+Hitachi
+
+5,789
+
++18.1%
+
++14.0%
+
+−1.9% (21 Dec)
+
+¥26.0tn
+
++1.8%
+
+1,935.5
+
++26.0%
+
++21.6%
+
+−0.3% (5 Nov)
+
+¥7.5tn
+
++8.6%
+
+Denso
+
+2,039
+
+−5.5%
+
+−8.8%
+
+−11.3% (18 Feb)
+
+¥5.1tn
+
++4.7%
+
+Tokyo Electron
+
+8,061
+
++17.4%
+
++13.4%
+
+−48.9% (1 Jul)
+
+¥18.3tn
+
+−6.3%
+
+Honda Motor
+
+Sources: Yahoo Finance closes (Tokyo Electron adjusted for its 5-for-1 split of 1 October); USD/JPY 156.41 on 31 December 2025 and
+161.61 on 23 December 2026. Market value on shares outstanding excluding treasury stock at 30 September (Toyota, Honda) or as
+implied by each company’s latest buyback notice (Sony, Hitachi, Denso, Tokyo Electron). Since 18 Dec: from the close on the day of the
+Bank of Japan’s hike. Andra Markets arithmetic.
+
+Exhibit 2. The six shares one by one in 2026 (30 December 2025 = 100)
+Tokyo Electron
+
+Honda
+
+Hitachi
+
+Toyota
+
+Sony
+
+TEL: 230
+to 117
+
+Denso
+
+225
+200
+175
+150
+126
+118
+117
+107
+106
+94
+
+125
+100
+75
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 30 December 2025 to 23 December 2026, split-adjusted price only. Tokyo Electron peaked at 230 on
+1 July. Andra Markets arithmetic.
+
+2.0 The Yen: Above Every Plan
+Toyota plan
+¥157
+
+A cushion the market does not pay for
+
+Every company in this report earns more abroad than at home, and every one plans on a yen stronger
+than today’s. Toyota’s November forecast assumes ¥157 to the dollar and ¥182 to the euro for the year
+to March, after ¥159 in the first half, so the second half is planned near ¥155. Sony assumes about
+¥153 for October to March, Hitachi ¥160. With the dollar at 161.6, after a high of 163.86 on 29 July
+and Tokyo’s six days of intervention (Andra Markets 2026-232), the plans leave room to beat. The
+sizes differ. Toyota’s first-half operating profit gained ¥340 billion from the dollar alone; Hitachi says
+each yen of weakness adds only ¥1.1 billion to its second-half adjusted EBITA, because it produces
+where it sells. The Bank of Japan’s hike to 1.5% on 18 December did not change the direction (Andra
+Markets 2026-274): the dollar closed that day at 161.78 and the six rose 3.2% in three sessions. The
+currency is a cushion under the forecasts, not a reason the market has paid for: across the year the
+basket’s daily moves show a correlation of 0.05 with the dollar-yen rate.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S EXPORTERS
+
+2 OF 6
+
+Hitachi: +¥1.1bn
+per yen, H2
+
+Exhibit B. What the companies assume for the yen, and what it is worth to them
+
+Spot, 23
+Dec
+
+Company
+
+Assumption (period)
+
+Gap What the company discloses
+
+Toyota
+
+¥157/$, ¥182/€ (full year)
+
+161.6 +2.9% H1 operating profit: +¥340bn from the dollar
+
+Sony
+
+≈ ¥153/$, ≈ ¥175/€ (Oct–
+Mar)
+
+161.6 +5.6% Q2 sales +¥321.5bn, of which about 6 points
+FX
+
+Hitachi
+
+¥160/$, ¥185/€ (Oct–Mar)
+
+161.6 +1.0% +¥1.1bn adj. EBITA per yen, second half
+
+Honda
+
+not in the filing read
+
+161.6
+
+– H1 operating profit up on ‘positive currency
+effects’
+
+Tokyo
+Electron
+
+not in the summary read
+
+161.6
+
+– no sensitivity disclosed in the summary
+
+Sources: Toyota FY2027 second-quarter presentation (Form 6-K, 5 November 2026); Sony Q2 FY2026 presentation (Form 6-K, 5
+November); Hitachi Q2 FY2026 presentation (28 October); Honda semi-annual report (Form 6-K, 12 November); Tokyo Electron secondquarter summary (30 October). Gap: spot against the assumption.
+
+2.5 Tariffs: The Cost That Stayed
+hearings
+25 Jan 2027
+
+15% on cars, a new 301 to come
+
+The trade deal of July 2025 set a 15% US duty on Japanese cars, and that part has held: it sits under
+Section 232, which the Supreme Court’s ruling of 20 February against the emergency-powers tariffs
+did not touch. Most other Japanese goods have paid a 12.5% ‘forced labour’ duty under Section 301
+since 24 July, netted against normal rates, while chips are exempt (Andra Markets 2026-144). The
+February ruling paid something back: Sony credits ‘U.S. tariff refunds’ for part of its electronics profit
+in the September quarter. The risk ahead is the US Trade Representative’s proposal of 25 November for
+rates of up to 15% on Japan, with hearings from 25 January; whether they would stack on top of the
+car duty is not yet clear (Andra Markets 2026-181). Carmakers have answered by building in America:
+Honda announced a $3 billion Ohio plant on 9 November that will add 240,000 cars a year from 2029
+and take its US capacity to about 1.3 million, and Toyota calls North America a ‘tariff-driven’ loss it
+aims to restore with more hybrids built there.
+
+Sony: US tariff
+refunds
+
+Exhibit C. US duties on Japanese goods at the end of 2026
+
+Measure
+
+Goods
+
+Section 232 (national
+security)
+
+cars and parts
+
+Section 232
+
+steel, aluminium,
+copper
+
+Section 301 (‘forced
+labour’)
+
+most other goods
+
+Section 232 exemption
+
+semiconductors
+
+IEEPA tariffs
+
+all goods
+
+Section 301 proposal
+
+Japan and 13 others
+
+Rate for Japan Status
+15% in force since the 2025 deal
+set by product overhauled 6 April 2026
+12.5%, net of normal since 24 July 2026
+duty
+0% chips excluded from 301
+struck down Supreme Court 20 Feb; refunds
+ordered 4 Mar
+up to 15% hearings from 25 January 2027
+
+Sources: Andra Markets 2026-144 (USTR notices of 25 November 2026 as summarised by Baker McKenzie) and 2026-181; Sony Q2
+FY2026 presentation (‘U.S. tariff refunds’). Not checked by us against the Federal Register.
+
+3.0 Results: Five Raised, One Held
+TEL sales
++51% in FY
+
+Pictures, power grids and chips lead
+
+The first half to September was good for five of the six. Toyota’s operating profit rose 9.2% to ¥2,191
+billion, and it lifted its forecast for the year by ¥500 billion to ¥3.9 trillion, citing lower tariff costs and
+price rises, despite ¥465 billion of dearer materials. Sony raised its operating profit goal 9% to ¥1.87
+trillion on a Spider-Man film and PlayStation, where third-party games are the draw (Andra Markets
+2026-334). Hitachi’s adjusted EBITA rose 25% in the half, led by Hitachi Energy’s grid business,
+which has data centres for more than a tenth of its revenue; it raised its net profit goal to ¥920 billion.
+Tokyo Electron, which had given no full-year number, now expects sales of ¥3.70 trillion, up 51%, on
+AI-server demand. Honda raised its operating profit goal to ¥780 billion from ¥650 billion, but its
+quarter to September earned only ¥118 billion, down 39%, after ¥531 billion in the first; motorcycles
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S EXPORTERS
+
+3 OF 6
+
+Honda Q2
+profit −39%
+
+made ¥439 billion in the half while cars lost ¥5.7 billion. Denso is the exception: its operating profit
+fell 19.5% to ¥170 billion in the half and it kept a forecast of ¥500 billion, 9.5% below last year. The
+companies that sell grids, chips and content grew; the ones that sell cars and parts mostly priced their
+way through.
+Exhibit 3. Full-year operating profit forecasts for the year to March 2027: before and after the October–
+November results (¥ billion; Hitachi adjusted EBITA)
+Before (Tokyo Electron: last year)
+4,000
+
+Toyota
++¥500bn
+
+After
+
+3,900
+3,400
+
+3,000
+1,720 1,870
+
+2,000
+
+1,520 1,560
+1,169
+
+1,000
+0
+
+650
+
+625
+
+Toyota
+
+Sony
+
+Hitachi
+
+Tokyo Electron
+
+780
+
+500
+
+500
+
+Denso
+
+Honda
+
+Sources: Toyota, Sony and Honda Forms 6-K (5 and 10 November 2026); Hitachi Q2 FY2026 presentation (28 October); Denso forecast
+of 31 July, unchanged at its October results (Kabutan, secondary); Tokyo Electron second-quarter summary (30 October), whose earlier
+forecast covered only the first half, so its prior-year actual is shown as ‘before’.
+
+Exhibit D. First half to September 2026 and the year to March 2027 (¥ billion)
+
+Company
+
+H1
+sales
+
+H1 op.
+Change
+profit
+
+FY op. profit
+(forecast)
+
+FY net profit
+(forecast)
+
+FY change in
+net
+
+Toyota
+
+26,962
+
+2,191
+
++9.2%
+
+3,900
+
+3,570
+
+−7.2%
+
+Sony
+
+6,267
+
+1,099
+
++42.9%
+
+1,870
+
+1,330
+
++29.0%
+
+Hitachi
+
+5,614
+
+700*
+
++24.5%
+
+1,560*
+
+920
+
++14.7%
+
+Honda
+
+12,038
+
+649
+
++48.1%
+
+780
+
+500
+
+loss last year
+
+Denso
+
+3,844
+
+170
+
+−19.5%
+
+500
+
+382
+
+−13.9%
+
+Tokyo
+Electron
+
+1,667
+
+507
+
++67.2%
+
+1,169
+
+865
+
++50.6%
+
+Sources: company releases as in Exhibit B; Sony’s half is the sum of its two quarters; Denso’s from Kabutan’s summary of its 29 October
+results (secondary). *Hitachi adjusted EBITA. Honda lost ¥424bn last year after charges on electric vehicles. Andra Markets arithmetic.
+
+Astemo
+consolidated
+23 Dec
+
+Two moves since the results change the carmakers’ shape. Honda made the parts maker Astemo a
+consolidated subsidiary, disclosed on Wednesday with nine Astemo units named as its own; it brings
+Honda more of its own supply chain and more of its costs. Toyota deconsolidated Hino’s 70 companies
+in the half and cancelled 1.2 billion treasury shares, 7.6% of its issued stock, bought back largely in the
+privatisation of Toyota Industries. Denso, the largest Toyota-group supplier, earned a 4.5% operating
+margin in the September quarter against 8.6% in the March quarter. The groups are being simplified
+from the top, and the parts makers feel it first.
+
+4.0 Buybacks and Governance
+tender at
+¥2,725
+
+The cross-holdings come home
+
+The decisive event for Toyota was not the yen but its capital policy. On 5 November it raised its
+buyback authority by ¥300 billion to ¥1.3 trillion, said it would cancel 1.2 billion treasury shares in the
+year, and launched a tender for its own shares at ¥2,725, about 10% below the previous close, to take
+back 108.8 million shares the three big non-life insurers had agreed to sell; MS&AD, Tokio Marine
+and Sompo are unwinding cross-holdings. The shares rose 16.7% that day. When the tender closed on
+7 December, 274.7 million shares had been offered, two and a half times what Toyota would buy.
+Denso followed on 29 October with ¥200 billion, 3.9% of its value; Sony has spent ¥367 billion of a
+¥500 billion programme, Hitachi ¥361 billion of ¥500 billion, and Tokyo Electron ¥60 billion of a new
+¥150 billion. Honda, which bought ¥671 billion in the same half last year, bought nothing. The Tokyo
+exchange’s push on the cost of capital now reaches the biggest names (Andra Markets 2026-245), and
+it also changes who runs them: Honda named Mahito Shikama president from April.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S EXPORTERS
+
+4 OF 6
+
+274.7m shares
+offered for
+108.8m
+
+Exhibit 4. Buyback programmes in force as a share of market value at 23 December 2026 (%)
+4.0%
+
+Denso and
+Toyota
+lead
+
+3.9%
+3.1%
+
+3.0%
+2.0%
+
+2.0%
+
+1.9%
+0.8%
+
+1.0%
+0.0%
+
+0.0%
+
+Denso
+
+Toyota
+
+Sony
+
+Hitachi
+
+Tokyo Electron
+
+Honda
+
+Sources: Toyota (5 November and 3 December), Sony (3 December), Hitachi (2 December), Denso (4 December) and Tokyo Electron (1
+December) buyback notices on TDnet or Form 6-K; market values from Exhibit A. Honda has no programme running. Andra Markets
+arithmetic.
+
+5.0 Valuation and Our Reading
+Honda
+0.63x book
+
+Toyota and Hitachi first
+
+The market prices the six as three groups. The carmakers are cheap: Toyota trades at 12.0 times its own
+forecast and 1.1 times book, Honda at 15.1 times and 0.63 times book, Denso at 13.3 times and about
+book, with yields of 2.8% to 3.6%. Hitachi, at 28 times, is priced as a grid and software company, not
+an exporter, and Sony at 18.8 times as an entertainment group. Tokyo Electron, at 21.1 times a forecast
+51% higher than last year, is the only one priced on the chip cycle. We prefer Toyota, whose buyback
+and the insurers’ selling remove supply, and Hitachi, whose orders run a year ahead of revenue. Honda
+is cheap because its second quarter showed how thin the car business is; Denso needs Toyota’s
+volumes and a reason to hold its forecast. A weaker yen beyond 163 would add to every forecast;
+tariffs that stack would take more from the carmakers. Against the Nikkei’s 19.6% this year, only
+Honda has kept pace, Hitachi and Tokyo Electron are within 2.2 points, and Toyota, Sony and Denso
+trail by 12.5 to 25.1.
+Exhibit E. Valuation on 23 December 2026
+
+Company
+
+P/E, FY3/27
+
+P/B
+
+Div. yield
+
+Buyback/value What the market prices
+
+Toyota
+
+12.0x
+
+1.13x
+
+2.8%
+
+3.1% tariffs, offset by price and FX
+
+Sony
+
+18.8x
+
+–
+
+0.8%
+
+2.0% content and platform
+
+Hitachi
+
+28.0x
+
+≈ 3.9x
+
+–
+
+1.9% grids and data centres
+
+Honda
+
+15.1x
+
+0.63x
+
+3.6%
+
+0.0% motorcycles carry cars
+
+Denso
+
+13.3x
+
+≈ 1.0x
+
+3.6%
+
+3.9% Toyota’s volumes
+
+Tokyo Electron
+
+21.1x
+
+8.45x
+
+2.4%
+
+0.8% the chip cycle
+
+Sources: company forecasts of net profit per share (Toyota ¥299.95, Sony on ¥1,330bn and 5.88bn shares as in Andra Markets 2026-334,
+Hitachi ¥206.41, Honda ¥128.44, Denso ¥153.7, Tokyo Electron ¥381.69) and dividend forecasts; equity at 30 September (Toyota, Honda,
+Tokyo Electron); Hitachi and Denso P/B from Kabutan (secondary), restated to 23 December. Andra Markets arithmetic.
+
+Exhibit F. Three paths into the spring, and the dates
+
+Odds or
+watch
+
+Path or date
+
+What happens
+
+Who gains, who loses
+
+Yen weaker, tariffs
+steady
+
+USD/JPY 160–168; 301 rates not
+stacked
+
+carmakers beat plans; Toyota,
+Honda
+
+45%
+
+Tariffs stack
+
+15% 301 on top of the car duty
+
+Toyota, Honda, Denso hit; Hitachi
+less
+
+30%
+
+Yen rally
+
+intervention, BoJ to 1.75%, Fed
+pause
+
+all six lose translation gains
+
+25%
+
+21–22 Jan
+
+Bank of Japan meeting
+
+a hike, or a date for one
+
+–
+
+25 Jan
+
+USTR hearings on Section 301
+
+stacking on cars
+
+–
+
+Late Jan–mid Feb
+
+Third-quarter results, all six
+
+FX assumptions; Honda’s cars
+
+–
+
+Source: Andra Markets judgement, set against the results above and Andra Markets 2026-144, 2026-232 and 2026-274. Odds are the
+desk’s view, not market pricing; results dates follow the usual timetable and are not yet all announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S EXPORTERS
+
+5 OF 6
+
+Hitachi
+28x
+
+5.5 What Is New Since Our Last Reads
+Toyota +4.2%
+since 14 Dec
+
+Ten days of filings
+
+Andra Markets 2026-245 and 2026-232 read Japan and the yen on 14 December, 2026-274 the hike
+and 2026-380 the banks. Since then the exporters have had their own news. Toyota’s tender closed two
+and a half times oversubscribed and settles on 29 December. Honda named a new president and
+consolidated Astemo. Tokyo Electron fell 5.7% in the two sessions after the House vote on chip
+exports, and Hitachi set a closing high on 21 December. None of it came from the yen, which has
+hardly moved since 14 December.
+Exhibit 5. Change from 14 to 23 December 2026, the six and the indices (%)
+Hitachi
+Honda
+Toyota
+Tokyo Electron
+Nikkei 225
+Denso
+Sony
+Topix ETF
+0.0%
+
+Hitachi
++6.9%
+
++6.9%
++4.4%
++4.2%
++3.1%
++2.6%
++2.1%
++2.0%
++2.0%
+
++1.0%
+
++2.0%
+
++3.0%
+
++4.0%
+
++5.0%
+
++6.0%
+
++7.0%
+
+Source: Yahoo Finance closes of 14 and 23 December 2026; Topix as the NEXT FUNDS Topix ETF (1306). USD/JPY moved from 161.41
+to 161.61 (+0.1%). Andra Markets arithmetic.
+
+Exhibit G. Company news since 14 December and what to watch
+
+Company
+
+Since 14 December
+
+Next
+
+Toyota
+
+tender result: 108.8m shares bought at ¥2,725 (8 Dec); +4.2%
+
+settlement 29 Dec; Q3 results
+
+Sony
+
+¥58bn bought in November; +2.0%
+
+programme ends 10 May
+
+Hitachi
+
+¥61bn bought in November; closing high 21 Dec
+
+Energy orders; Q3 results
+
+Honda
+
+Shikama to be president from April (10 Dec); Astemo
+consolidated (23 Dec)
+
+Q3 car margin
+
+Denso
+
+¥41bn bought in November; +2.1%
+
+whether the ¥500bn forecast
+holds
+
+Tokyo
+Electron
+
+−3.2% on 22 Dec after the House vote; +3.1% since 14 Dec
+
+the law’s list of tools
+
+Sources: Forms 6-K (Toyota 8 December; Honda 10 and 23 December), TDnet buyback notices of 1 to 4 December, Yahoo Finance
+closes. Changes are from 14 to 23 December. Andra Markets arithmetic.
+
+reading: the yen gave these six a cushion the market did not price;
+tariffs took part of it and buybacks did the rest. prefer toyota and
+hitachi; honda is cheap for a reason
+Methodology and Source Notes
+Method. Share prices, the Nikkei 225, the NEXT FUNDS Topix ETF and USD/JPY are Yahoo Finance daily closes to 23 December
+2026; dollar-yen bars stamped a day early during US daylight saving time were moved to their trading day. Toyota’s, Sony’s and
+Honda’s results, forecasts, buybacks, the Toyota tender offer and Honda’s plant, management and Astemo notices are from Forms 6-K
+on SEC EDGAR; Hitachi’s from its Q2 presentation and Q&A of 28 October; Tokyo Electron’s from its second-quarter summary of
+30 October; buyback progress from TDnet notices of 1 to 4 December. Secondary and not checked against the original filing: Denso’s
+half-year results and forecast and the P/B of Hitachi and Denso, from Kabutan’s summaries. The tariff regime (Section 232 cars at
+15%, Section 301 duties at 12.5%, the 25 November proposals) follows Andra Markets 2026-144 and 2026-181. Correlations use daily
+log changes. Odds and preferences are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Toyota Motor, Sony Group and Honda Motor (SEC EDGAR: Forms 6-K); Hitachi; Tokyo Electron; Denso; TDnet;
+Kabutan; Yahoo Finance; Andra Markets 2026-144, 2026-181, 2026-232, 2026-245, 2026-274, 2026-296 and 2026-334.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+JAPAN’S EXPORTERS
+
+6 OF 6

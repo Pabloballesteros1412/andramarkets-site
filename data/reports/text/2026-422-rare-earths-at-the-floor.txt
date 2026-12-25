@@ -1,0 +1,818 @@
+Andra Markets · Global Markets Research
+Commodities · Rare Earths and Critical Minerals
+
+Thematic Research
+Report No. 2026-422 · Thursday, 24 December 2026
+
+Sector Analysis · China’s export controls, NdPr, MP Materials, Lynas, Iluka, USA Rare Earth, magnets,
+stockpiles, results and valuation
+
+Rare Earths in 2026: Priced at
+the Floor, Traded on Beijing
+China’s price for neodymium-praseodymium oxide rose 21% this year and Washington
+guaranteed $110 a kilogram to its only miner, yet the Western rare-earth stocks gave most
+of their spring gains back. MP Materials is down 20.7%, USA Rare Earth 51.1%; Lynas is
+up 31.2%. This week Beijing’s threat of a ban moved them again. This report reads the
+controls, the prices, the four companies, the magnet chain, the stockpiles and the
+valuations.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. MP Materials closed on Wednesday at $40.08, down 20.7% this year and 44.8%
+
+ban floated
+23 Dec
+
+below its high of 6 May, after jumping 14.0% on Tuesday when Congress sent the president a bill
+tightening chip exports to China and Beijing threatened to retaliate. On Wednesday Reuters reported
+that China is weighing broad new rare-earth curbs, possibly an outright ban; MP traded near $45 before
+closing 1.8% lower. Lynas rose 5.7% in Sydney to A$16.32, up 31.2% for the year, and Iluka 5.3%.
+Since our note of 8 November (Andra Markets 2026-104) Beijing extended the suspension of its
+October 2025 controls to 10 January, and Chinese magnet shipments to the US reached their highest
+since January 2025. Prices tell a calmer story: NdPr oxide trades at about ¥733,000 a tonne, roughly
+$97 a kilogram before VAT, below the Pentagon’s floor. The floor has turned the producers into cash
+flows; the shares still trade on Beijing’s headlines, and the developers on their next equity raise.
+NdPr oxide, China, 21 Dec
+
+MP Materials, 2026
+
+Pentagon floor, NdPr
+
+Dysprosium, Rotterdam
+
++20.9%
+
+−20.7%
+
+$110/kg
+
+12.8x
+
+¥733,000/t; peak ≈
+¥887,500 in late Feb
+
+$40.08; Lynas +31.2%,
+USA Rare Earth −51.1%
+
+MP PPA income $68.0m in
+9M 2026
+
+the China price; terbium
+6.6x (SMM, 23 Dec)
+
+1.0 A Spring Rally, an Autumn Slide, a December Scare
+
+MP +14.0%
+on 22 Dec
+
+NdPr ≈ $97/kg
+floor $110
+
+Three markets in
+one year
+
+REMX −56.6%
+from 11 May
+
+The year had three phases. In the first, to May, the shares rose with Chinese prices and with
+Washington’s money: NdPr oxide climbed about 46% to a peak near ¥887,500 a tonne at the end of
+February, the White House announced a $12 billion minerals reserve in February and USA Rare Earth
+signed a $1.6 billion federal funding package in June. MP Materials reached $72.65 on 6 May and the
+VanEck rare-earth ETF, REMX, its high on 11 May. In the second, from June to November, the
+premium drained away: Chinese prices eased to about ¥739,500 by September, the truce with Beijing
+was extended to January, and REMX fell 61.6% from its high to its low on 20 November. The third
+phase began this month. Since our note of 8 November Lynas has risen 32.6%, MP 13.2% and Iluka
+10.1%, while USA Rare Earth has fallen 29.2% after selling new shares at $5.42. The producers with
+sales and price floors have recovered; the developers that still need capital have not. December
+compressed the whole year into a week. On 16 December MP closed at $32.52 and USA Rare Earth at
+$4.46, both their lows for the year; in the five sessions since, MP has risen 23.2% and USA Rare Earth
+30.5%, against 5.8% for the S&P 500, on nothing more than a bill in Washington and an answer from
+Beijing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RARE EARTHS IN 2026
+
+1 OF 6
+
+since 6 Nov:
+LYC +32.6%
+
+Exhibit 1. Rare-earth stocks and the S&P 500 in 2026 (31 December 2025 = 100)
+S&P 500 107.8
+
+MP 79.3
+
+LYNAS 131.2
+
+ILUKA 112.8
+
+REMX 64.3
+
+Lynas held
+its gains
+
+180.0
+
+MP high, 6 May: $72.65
+
+160.0
+140.0
+131.2
+
+120.0
+
+112.8
+107.8
+
+everyone
+peaks in May
+
+100.0
+79.3
+80.0
+
+MP +14.0%, 22 Dec
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+64.3
+
+60.0
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency (Lynas and Iluka in Australian dollars,
+carried forward on US trading days). REMX is the VanEck Rare Earth and Strategic Metals ETF. USA Rare Earth, which peaked at 258
+on 2 June, is in Exhibit 2. Andra Markets arithmetic.
+
+Exhibit 2. Rare-earth and critical-mineral stocks in 2026: change from 31 December 2025 to 23 December 2026 (%,
+local currency)
+
+developers
+last
+
+Neo Performance
+Lynas
+Iluka
+S&P 500
+ASX 200
+MP Materials
+China Northern RE
+JL Mag
+Shenghe
+REMX (ETF)
+Arafura
+USA Rare Earth
+Energy Fuels
+Critical Metals
+
++90.3%
++31.2%
++12.8%
++7.8%
++2.9%
+−20.7%
+−23.9%
+−24.4%
+−32.6%
+−35.7%
+−48.1%
+−51.1%
+−55.0%
+−58.5%
+
+−75.0%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
+Source: Yahoo Finance closes, prices only. Neo Performance Materials (Toronto) makes magnets in Estonia; China Northern Rare Earth
+and Shenghe trade in Shanghai, JL Mag in Shenzhen; Arafura is an Australian NdPr developer; Energy Fuels a US uranium and rareearth processor; Critical Metals a Greenland developer. Andra Markets arithmetic.
+
+2.0 China’s Controls: Suspended, Listed, Threatened
+No. 18 never
+suspended
+
+Beijing keeps the valve
+
+Beijing used three instruments this year, and none of them is a ban. The licensing of seven medium and
+heavy rare earths and their magnets, in force since April 2025, was never suspended. The October 2025
+package, including the rule that would reach foreign-made products with 0.1% or more Chinese rareearth content, stayed suspended: on 9 November, a day before it lapsed, China extended the suspension
+to 10 January (Andra Markets 2026-210), and on 17 December the Commerce Ministry said the truce
+would be extended again after the leaders met in Miami, without a new date (2026-379). The third
+instrument was targeted: on 22 June MOFCOM put ten US companies on its export-control list, among
+them MP Materials, USA Rare Earth and the drone maker Red Cat, which bars Chinese dual-use items
+from reaching them. In January it had already barred dual-use exports to Japanese military users. This
+week added a fourth, so far only a threat: Congress passed the Export Controls Modernization Act on
+20 and 21 December, the House by 331 votes to none; MOFCOM called it vile on 22 December;
+President Trump said it could cause a serious trade war and has not said whether he will sign it. The
+bill would require licences for advanced chips sold to China, cap those shipments at half of US
+domestic sales and raise penalties fourfold. Reuters’ sources said Beijing’s answer could include
+controls on foreign chipmaking equipment that contains Chinese rare earths, the logic of the suspended
+0.1% rule applied to the one industry Washington most wants to protect. Markets moved on cue: on
+Tuesday China Northern Rare Earth rose 4.9% in Shanghai, then MP 14.0%, Neo Performance 13.3%
+in Toronto and USA Rare Earth 7.3%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RARE EARTHS IN 2026
+
+2 OF 6
+
+MP and USAR
+listed 22 Jun
+
+Exhibit A. China’s rare-earth measures and the US response, 2025-2026
+
+Date
+
+Measure
+
+Status, 24 December 2026
+
+4 Apr 2025
+
+MOFCOM No. 18: licences for seven heavy rare earths and magnets
+
+in force, never suspended
+
+9 Oct 2025
+
+Nos. 55-58, 61, 62: five more elements, equipment, the 0.1% rule
+
+suspended to 10 Jan 2027
+
+6 Jan 2026
+
+No. 1: dual-use exports to Japanese military users barred
+
+in force
+
+22 Jun 2026
+
+No. 23: MP, USA Rare Earth, Red Cat and seven others listed
+
+in force
+
+9 Nov 2026
+
+suspension of the October package extended
+
+to 10 Jan 2027
+
+17 Dec 2026
+
+MOFCOM: truce to be extended after Miami
+
+no date or text yet
+
+21 Dec 2026
+
+US House passes chip-export bill 331-0
+
+awaits signature
+
+23 Dec 2026
+
+Reuters: Beijing weighs broad curbs, possibly a ban
+
+unconfirmed
+
+Sources: MOFCOM announcements as compiled by China Countermeasures and Commodity Origins; Andra Markets 2026-104, 2026210 and 2026-379; Congress.gov record as summarised by Wikipedia; Politico and Reuters as reported. Not legal advice.
+
+3.0 Prices: Up a Fifth, Below the Floor
+¥606,500 →
+¥733,000
+
+And a two-tier market for heavies
+
+In China the light rare earths had a good year that ended quietly. Shanghai Metals Market put NdPr
+oxide at ¥606,500 a tonne on 31 December 2025, near ¥887,500 at the end of February, ¥739,500 on
+30 September and ¥733,000 on 21 December, 20.9% up on the year but 17% below the peak, with
+buyers quiet in December. At 6.705 yuan to the dollar that is about $97 a kilogram before China’s 13%
+VAT, still under the $110 the Pentagon guarantees MP. The heavy rare earths now have two prices.
+Because Beijing licenses every shipment, dysprosium oxide in bonded Rotterdam cost $3,860 a
+kilogram on 23 December, about 12.8 times the Chinese export price, and terbium $7,995, about 6.6
+times, according to SMM. USA Rare Earth says the non-China prices it sells against are 14 to 16 times
+China’s for dysprosium. For a Western producer the heavy rare earths, not NdPr, are now where the
+margin is, which is why Lynas, MP and Iluka are all racing to separate them.
+Exhibit 3. NdPr oxide in China at five points of 2026 (thousand yuan per tonne, including VAT)
+1,000.0
+
+600.0
+
++46% to
+February,
+then down
+
+887.5
+777.5
+
+800.0
+
+739.5
+
+733.0
+
+30 Sep 2026
+
+21 Dec 2026
+
+Dy: $3,860/kg
+in Rotterdam
+
+606.5
+
+400.0
+200.0
+0.0
+
+31 Dec 2025
+
+26 Feb 2026
+
+15 Apr 2026
+
+Source: Shanghai Metals Market (SMM) average assessments, as reported by SMM news: 31 December 2025, 26 February (range
+¥885,000-890,000, midpoint), 15 April (range ¥775,000-780,000, midpoint), 30 September and 21 December 2026. Not checked against
+the SMM database, which needs a subscription.
+
+4.0 MP Materials: The Pentagon’s Miner
+PPA: $51m
+→ $8m
+
+A floor, an offtake, a warrant
+
+The July 2025 agreement with the Department of War made MP a different company. The Pentagon
+pays the gap between $110 a kilogram and the market price on its NdPr, guarantees at least $140
+million a year of EBITDA from the 10X magnet plant it will buy all the output of, holds $400 million
+of convertible preferred and a warrant for 11.2 million shares at $30.03, now in the money. The results
+show the floor working and then fading as prices rose. MP’s revenue per kilogram of NdPr oxide and
+metal sold rose from $62 in the fourth quarter of 2025 to $99 in the third quarter of 2026, and the
+Pentagon’s top-up fell from $51.0 million to $8.1 million. Third-quarter revenue rose 176% to $147.7
+million, adjusted EBITDA was $41.1 million against a loss a year earlier, and NdPr output rose 41% to
+1,018 tonnes. GM qualified MP’s magnets, with paid deliveries starting this quarter, and in September
+MP sold $31.6 million of heavy rare earths to a US defence customer. It still lost $20.7 million, and it
+holds $1.34 billion of cash against $936 million of debt while it builds the 10X plant in Texas. Its
+revenue has nearly tripled in a year; its shares are down a fifth.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RARE EARTHS IN 2026
+
+3 OF 6
+
+GM magnets
+from Q4
+
+Exhibit 4. MP Materials: NdPr revenue per kilogram sold and Pentagon price-floor income, by quarter
+
+price up,
+top-up down
+
+NdPr revenue per kg sold ($)
+
+Price-floor income ($m)
+
+80.0
+
+99.0
+
+93.9
+
+100.0
+70.7
+
+62.0
+
+60.0
+
+51.0
+
+42.3
+
+40.0
+17.6
+
+20.0
+0.0
+
+Q4 2025
+
+Q1 2026
+
+8.1
+
+Q2 2026
+
+Q3 2026
+
+Sources: MP Materials results releases and Forms 10-K and 10-Q (SEC EDGAR). Revenue per kilogram is NdPr oxide and metal revenue
+divided by NdPr sales volume, including intercompany sales, Andra Markets arithmetic; metal sells above oxide, so it overstates the oxide
+price. Price-floor income is the price protection agreement income recognised in the quarter ($ million).
+
+5.0 Lynas and Iluka: The Australian Pair
+ASP record
+A$102.1/kg
+
+One earning, one building
+
+Lynas is the only producer of both light and heavy separated rare earths outside China at commercial
+scale, and 2026 was its best year since 2022. Revenue for the year to June rose 76% to A$977.9 million
+and net profit to A$222.4 million from A$8.0 million. In the September quarter revenue rose 55% to
+A$310.1 million, NdPr output reached a record 2,082 tonnes and the average selling price a record
+A$102.1 a kilogram, 88% more than a year earlier, because floor-price contracts now cover more than
+half of its output and it sells light and heavy oxides together. It holds A$1.21 billion of cash, agreed on
+1 October to buy Meteoric Resources and its Caldeira clay deposit in Brazil for shares, and will lose
+about a month of Malaysian output to maintenance this quarter. Iluka is the opposite case: a mineralsands company building Australia’s first integrated refinery at Eneabba with an A$1.65 billion
+government loan. Its first-half revenue fell 22% to A$433 million, underlying EBITDA 81% to A$53
+million and it lost A$24 million; the refinery was 60% built in August, at an unchanged A$1.7-1.8
+billion, for commissioning in 2027. Lynas is paid now; Iluka is paid from 2027 if it finishes on budget.
+Exhibit 5. Lynas: average selling price across all rare-earth products, by quarter (A$ per kilogram)
+
+100.0
+
+85.6
+
+84.6
+
+Dec 2025
+
+Mar 2026
+
+98.2
+
+102.1
+
+Jun 2026
+
+Sep 2026
+
+Eneabba 60%
+built
+
++88% in
+a year
+
+75.0
+54.3
+
+50.0
+25.0
+0.0
+
+Sep 2025
+
+Source: Lynas quarterly report for the period ended 30 September 2026 (ASX, 29 October 2026). Lynas’s financial year ends in June: Q1
+FY26 is the September 2025 quarter. Excludes price adjustments on quotational sales.
+
+6.0 USA Rare Earth and the Magnet Chain
+USAR −81%
+from 2 Jun
+
+Capital first, output later
+
+USA Rare Earth shows what the market now charges for promises. It raised $1.5 billion in January,
+signed $277 million of Commerce Department grants and a $1.3 billion loan guarantee in June, giving
+Washington 16.1 million shares and a warrant, and in September closed its purchase of Serra Verde, a
+Brazilian clay mine that sells all its heavy rare-earth carbonate for 15 years to a vehicle backed by
+$750 million from the Pentagon. Its Stillwater, Oklahoma, plant sold its first magnets in September.
+Yet third-quarter revenue was $3.0 million against an operating loss of $141.4 million, and on 14
+December it sold 55.4 million shares at $5.42 to raise $300 million; the stock fell 15.2% that day and is
+81% below its June high. The rest of the magnet chain outside China is small. MP makes magnets in
+Fort Worth for GM, Neo Performance in Estonia, and Lynas will supply a 3,000-tonne plant that JS
+Link is building in Malaysia. China still shipped 6,081 tonnes of magnets in November alone, 59,800
+tonnes in eleven months (+16.3%), including 678 tonnes to the US, the most since January 2025, but
+54% less to Japan, whose military users it stopped supplying in January. Beijing rations by customer,
+not by volume, and it can turn one customer off without touching the rest.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RARE EARTHS IN 2026
+
+4 OF 6
+
+SPV $1.55bn;
+DoW $750m
+
+7.0 Stockpiles and Price Floors
+Vault: $12bn,
+no buys shown
+
+Governments promised more than they bought. Project Vault, the $12 billion US reserve announced on
+2 February, rests on a $10 billion Export-Import Bank loan, the bank’s largest; Glencore and Mercuria
+joined on 23 September with $1 billion, but no purchases had been disclosed by October. FORGE, the
+54-country forum launched on 4 February, was meant to set reference prices enforced by tariffs; by
+October no agreement had been signed, and the January finding under Section 232 that processed
+minerals threaten national security came with no tariff. Floors exist only deal by deal: the Pentagon’s
+$110 for MP, a Japanese floor of the same level for Lynas, and dysprosium and terbium floors in the
+Serra Verde offtake. The EU’s RESourceEU plan of December 2025 promised joint purchasing, a
+stockpiling pilot and a raw materials centre in 2026; we have seen no purchase. Floors are bilateral
+contracts, not a market, and they protect the companies that hold them, not the developers that want
+them.
+
+8.0 Valuation: Paying for Security
+LYC 21x
+forward
+
+Announced, not yet bought
+
+FORGE floor:
+unsigned
+
+Sales multiples of a scarce asset
+
+On any normal measure the Western producers are expensive, and the Chinese ones are not. MP is
+worth about $7.1 billion, 14 times its trailing revenue of $518 million, and analysts expect it to turn a
+small profit next year. Lynas is worth about A$16.4 billion, 15 times sales over the past four quarters,
+73 times trailing earnings and 21 times next year’s consensus. Iluka, at A$2.8 billion, trades at three
+times sales of a business that is losing money while it builds. USA Rare Earth, at about $2.5 billion on
+its enlarged share count, is valued on assets and plans. China Northern Rare Earth, the world’s largest
+light rare-earth producer, is worth ¥127 billion and trades at 29 times trailing earnings, and JL Mag,
+China’s largest magnet maker, at 38. The premium in the West is a price for supply that Beijing cannot
+license, and it is justified only where a floor or an offtake turns that scarcity into cash.
+
+MP ≈ 14x
+sales
+
+Exhibit B. Rare-earth companies at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+From 2026
+high
+
+Market
+Latest results
+value
+
+P/E
+fwd
+
+MP Materials
+
+$40.08 −20.7%
+
+−44.8%
+
+$7.1bn Q3 rev +176%, net loss
+$20.7m
+
+n/m
+
+Lynas
+
+A$16.32 +31.2%
+
+−26.1%
+
+A$16.4bn FY26 NPAT A$222.4m
+
+21.2x
+
+Iluka
+
+A$6.53 +12.8%
+
+−23.6%
+
+A$2.8bn H1 rev −22%, loss A$24m
+
+n/m
+
+USA Rare Earth
+
+$5.82 −51.1%
+
+−81.0%
+
+≈ $2.5bn Q3 rev $3.0m, op. loss
+$141m
+
+n/m
+
+Neo Performance
+
+C$29.61 +90.3%
+
+−33.2%
+
+C$1.4bn magnet plant in Estonia
+
+13.0x
+
+China Northern
+RE
+
+¥35.09 −23.9%
+
+−43.8%
+
+¥127bn P/E trailing 29x
+
+24.2x
+
+JL Mag
+
+¥25.79 −24.4%
+
+−37.3%
+
+¥29bn* P/E trailing 38x
+
+30.1x
+
+Sources: Yahoo Finance closes, share counts and consensus forward earnings per share; company releases (MP and USA Rare Earth on
+SEC EDGAR; Lynas and Iluka on the ASX). USA Rare Earth’s value adds the 55.4 million shares sold on 14 December to the 375.1
+million outstanding on 30 September. *JL Mag on the share count of its Shenzhen A shares. Forward P/E is the close divided by Yahoo’s
+consensus for the next year; n/m where losses are expected. Andra Markets arithmetic.
+
+9.0 What to Watch, and Our Reading
+prefer Lynas,
+then MP
+
+Producers over promises
+
+We prefer the producers to the developers, and among them Lynas, which earns money at today’s
+prices, sells heavy rare earths that only it can supply at scale outside China and has floors under half its
+volume. MP is the purest hedge against a Chinese ban, because the Pentagon’s floor and offtake cap its
+downside on price, but at 14 times sales the 10X plant has to arrive on time in 2028; we would add
+below $35, where it traded a week ago. Iluka is a 2027 story that depends on commissioning. USA
+Rare Earth has the assets but not yet the output, and its federal funding agreements require $375
+million of new equity, plus Serra Verde’s cash cost, by March and $875 million by the end of 2027; we
+would wait. The events to watch are close together: the president’s decision on the chip bill, a written
+extension of the truce before 10 January, and the December-quarter reports in late January. A ban
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RARE EARTHS IN 2026
+
+5 OF 6
+
+USAR: wait
+for output
+
+would lift every Western name for days, as Tuesday showed, but would also cut the magnet supply
+their customers depend on.
+
+risk: a deal
+that sticks
+
+The risks run both ways. A durable truce in January, with the October package dropped for good,
+would take the scarcity premium out of the Western names again and leave MP leaning on the
+Pentagon’s top-up; USA Rare Earth would raise money into a falling market. A real ban would favour
+Lynas and MP over everyone, but it would also halt the Chinese magnets that GM, the defence primes
+and the robot makers still buy. Our view would change if Chinese NdPr fell back toward ¥600,000,
+which would test the floors, or if Project Vault began buying in size, which would put a public bid
+under the whole market.
+Exhibit 6. Since our note of 8 November: change from the close of 6 November to 23 December 2026 (%, local
+currency)
+Lynas
+Neo Performance
+MP Materials
+Iluka
+JL Mag
+S&P 500
+ASX 200
+China Northern RE
+REMX (ETF)
+USA Rare Earth
+
++32.6%
++18.9%
++13.2%
++10.1%
++7.0%
+0.0%
+−0.6%
+−3.4%
+−7.5%
+−29.2%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance closes, prices only. Andra Markets 2026-104 was published on Sunday 8 November. Andra Markets arithmetic.
+
+Exhibit C. The calendar for rare earths
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan 2027
+
+Trump signs or vetoes the chip-export bill
+
+the trigger for a Chinese response
+
+1 Jan 2027
+
+US defence rules on magnet sourcing
+
+demand for non-Chinese magnets
+
+10 Jan 2027
+
+Truce and rare-earth suspension expire
+
+a written extension is still missing
+
+Late Jan 2027
+
+Lynas December-quarter report
+
+price premium; maintenance shutdown
+
+Feb 2027
+
+MP and Iluka full-year results
+
+PPA income, GM magnets; Eneabba cost
+
+2027
+
+Eneabba commissioning; Meteoric scheme
+
+Australian and Brazilian supply
+
+2028
+
+MP 10X plant
+
+the Pentagon’s magnet offtake begins
+
+Sources: Andra Markets 2026-104 and 2026-379; MP Materials 10-Q; Lynas and Iluka ASX releases; USA Rare Earth Q3 release.
+Results dates follow usual timetables and are not yet confirmed; the 10X timing is MP’s target.
+
+reading: floors make the producers investable, beijing makes them
+volatile. prefer lynas, add mp below $35, wait on usa rare earth
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only, in local currency; Australian and Chinese
+stocks are carried forward on US trading days in Exhibit 1. MP Materials and USA Rare Earth figures come from their results releases
+and Forms 10-K and 10-Q on SEC EDGAR; Lynas and Iluka from their ASX quarterly, half-year and annual releases (Lynas’s FY26
+profit as reported in summaries of its 26 August release). Revenue per kilogram, multiples and market values are Andra Markets
+arithmetic. Secondary sources, not checked against official texts: Chinese prices and export data (Shanghai Metals Market, Bloomberg
+and Global Times); the Rotterdam dysprosium and terbium prices (SMM); MOFCOM announcements (China Countermeasures,
+Commodity Origins); the chip bill and the Reuters report (as summarised by Wikipedia, The Motley Fool and Forbes); Project Vault
+and FORGE (Bipartisan Policy Center, CrossGov); the Japanese floor for Lynas (press reports). Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. MP Materials; USA Rare Earth; Lynas Rare Earths; Iluka Resources; SEC EDGAR; ASX; Yahoo Finance;
+Shanghai Metals Market; MOFCOM; China Countermeasures; Commodity Origins; Reuters; Bloomberg; Forbes; Politico; Bipartisan
+Policy Center; CrossGov; Andra Markets 2026-74, 2026-104, 2026-210, 2026-253 and 2026-379.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RARE EARTHS IN 2026
+
+6 OF 6
+
+Lynas led;
+USAR sold
+shares

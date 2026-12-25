@@ -1,0 +1,937 @@
+Andra Markets · Global Markets Research
+Equities · Optical Networking
+
+Thematic Research
+Report No. 2026-375 · Thursday, 24 December 2026
+
+Sector Review · Arista, Ciena, Lumentum, Coherent, Corning and Credo, closes of Wednesday 23 December
+
+Optical Networking in 2026:
+Record Orders, a Merger and a
+51% Fall
+The makers of the switches, lasers, transceivers, fibre and cables that tie AI clusters
+together had their best year of sales and their worst autumn in the market. This report
+covers cluster networking, 800G and 1.6T optics, co-packaged optics, results, valuation
+and what is new since our earlier reports.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of the six closed on Wednesday 33.8% above the end
+Ciena backlog
+$10.9bn
+
+of 2025, after being 116.7% up on 2 June and 51.4% below that peak on 20 November. Sales have not
+wavered: Lumentum’s grew 137% in its latest quarter, Credo’s 102%, Arista’s 59%, Coherent’s 50%
+and Corning’s optical business 44%, and Ciena’s order backlog more than doubled to $10.9 billion.
+The shares fell on the price of the AI build-out and on competition from co-packaged optics, and
+Marvell agreed on 1 November to buy Lumentum in shares, a deal Lumentum trades 13.1% below.
+Arista, at a record high, is the only one the market now treats as safe; Credo is down 32.6% for the
+year.
+Six-stock basket, 2026
+
++33.8%
+equal-weighted; −38.3%
+from 2 June peak
+
+Lumentum revenue, Q1
+FY27
+
++136.5%
+
+Ciena backlog, 31 Oct
+
+Lumentum v deal terms
+
+$10.9bn
+
+−13.1%
+
+from $5.0bn a year earlier
+
+$643.99 v 4.5 Marvell
+shares ($740.61)
+
+$1.26bn; Q2 guide $1.5751.625bn
+
+basket +33.8%
+SOX +38.8%
+
+ANET at
+its high
+
+Exhibit 1. Arista, Ciena, Lumentum and Credo against the semiconductor index in 2026 (31 December 2025 = 100),
+with the six-stock basket’s distance from its high
+ARISTA (R1) 177
+
+CIENA (R1) 117
+
+LUMENTUM (R1) 175
+
+CREDO (R1) 67
+
+LITE +207%
+by 6 Oct
+
+SOX (R1) 139
+
+LITE high $1,133.40
+
+300
+250
+200
+
+177
+175
+
+150
+139
+117
+100
+
+2 Nov: Marvell deal
+Six-stock basket from its 2026 high (%)
+
+basket low
+−51.4%, 20 Nov
+
+67
+
+50
+0
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; SOX is the PHLX Semiconductor index. The basket is the
+equal-weighted average of the six companies in this report, each rebased. Lower panel: basket against its running 2026 high (%). Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPTICAL NETWORKING IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+GLW +192%
+in H1
+
+Doubled by June, halved by November
+
+Optics was the best trade of the first half. By 30 June Corning had risen 191.7%, Lumentum 132.8%,
+Coherent 113.7% and Ciena 109.8%, and the basket had more than doubled. The second half took most
+of it back. Chips fell 11.4% in the week to 16 October (Andra Markets 2026-206) and Intel broke their
+rally on 30 October (2026-208); on 2 November, the day Marvell’s offer was announced,
+Lumentum fell 18.6% and Marvell 12.7%, and on 5 November Coherent lost 13.0% after its results.
+Credo fell 6.6% intraday on 2 December when Nvidia’s chief conceded to Congress that some of its
+chips had reached China (2026-152), and 9.9% on 4 December; on 10 December Ciena lost 11.6% on
+an inventory charge (2026-155). The group rallied on 16 and 17 December with the chips, then fell
+again on 22 December, when Coherent lost 12.6% and Lumentum 8.1% for no reason we could find.
+Arista closed Wednesday at its high, up 76.9%; Credo is the only one of the six down on the year,
+against rises of 7.8% for the S&P 500 and 38.8% for the chip index.
+
+LITE −18.6%
+CRDO −9.9%
+
+Exhibit 2. Change in 2026 to 23 December: the six, Marvell, other AI networking names and the market (%)
+Marvell
+Arista
+Lumentum
+Cisco
+Coherent
+SOX
+Astera Labs
+Corning
+Ciena
+Broadcom
+S&P 500
+Fabrinet
+Nvidia
+Credo
+
++93.7%
++76.9%
++74.7%
++70.2%
+
+Credo the
+only faller
+of the six
+
++41.8%
++38.8%
++27.4%
++24.6%
++17.3%
++15.5%
++7.8%
+−22.2%
+−24.5%
+−32.6%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Fabrinet assembles optical modules for Nvidia and others;
+Astera Labs makes connectivity chips. Andra Markets arithmetic.
+
+2.0 AI Cluster Networking
+ANET 2027:
++38-40%
+
+Ethernet won the back end
+
+Every AI cluster needs two networks: a scale-up fabric that joins the accelerators in a rack and a scaleout fabric that joins the racks. Arista sells the Ethernet switches for the second and is now chasing the
+first. Its third-quarter revenue rose 58.5% to $3.66 billion at a 49.1% operating margin, it guided to
+$3.9 to $4.0 billion for the fourth quarter, and on the call it guided to a 62% to 64% gross margin and
+put 2026 at about $13.3 billion with $3.5 billion from AI, and 2027 at 38% to 40% growth with AI near
+$7 billion. Its deferred revenue reached $6.8 billion and its purchase commitments $11.4 billion; its
+newest switches are liquid-cooled and built for Ethernet scale-up networks of up to 144 accelerators a
+rack, and it joined the S&P 100 in September. Credo sells active electrical cables, the copper links
+inside racks: revenue doubled to $540 million, at a 67.6% gross margin, but one customer took 51% of
+it, against 16% a year earlier, and another fell from 64% to 21%. That swing is what the market priced,
+not the growth.
+Exhibit A. Where the six sit in an AI cluster
+
+Company
+
+What it sells
+
+Where in the cluster
+
+Latest AI signal
+
+Arista
+
+Ethernet switches, software
+
+scale-out; scale-up next
+
+AI ≈ $3.5bn of 2026 sales
+
+Credo
+
+active electrical cables, chips
+
+copper links in the rack
+
+one customer 51% of sales
+
+Lumentum
+
+lasers, transceivers, optical switches
+
+links between racks
+
+CPO win, > $5bn commitments
+
+Coherent
+
+transceivers, lasers, materials
+
+links between racks
+
+FY27 growth > 60% pro forma
+
+Corning
+
+optical fibre, cable, connectivity
+
+inside and between halls
+
+Gen AI sales doubled
+
+Ciena
+
+optical transport systems
+
+between data centres
+
+backlog $10.9bn
+
+Sources: company releases and filings as in Exhibit B; Arista’s AI figure from its third-quarter call (Webull transcript, secondary). Andra
+Markets classification.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPTICAL NETWORKING IN 2026
+
+2 OF 6
+
+CRDO: one
+customer 51%
+
+Exhibit 3. Revenue growth on a year in the latest reported quarter (%)
+150.0%
+
+all six
+grew > 30%
+
++136.5%
++101.5%
+
+100.0%
+
++58.5%
+
+50.0%
+
+0.0%
+
+Lumentum
+
+Credo
+
+Arista
+
++52.0%
+
+Marvell
+
++49.9%
+
+Coherent
+
++44.0%
+
+Corning optical
+
++33.0%
+
+Ciena
+
+Sources: company releases (8-K exhibits via SEC EDGAR): Lumentum Q1 FY2027 (2 November), Credo Q2 FY2027 (1 December),
+Arista Q3 (3 November), Marvell Q3 FY2027 (1 December), Coherent Q1 FY2027 (4 November), Corning Q3 (27 October; Optical
+Communications segment), Ciena Q4 FY2026 (10 December).
+
+3.0 800G and 1.6T Transceivers
+Ethernet optics
++120% in 2026
+
+Lasers are the bottleneck
+
+The links between racks run on pluggable optical transceivers, now moving from 800 gigabits to 1.6
+terabits a second. LightCounting expects Ethernet transceiver sales to grow about 120% in 2026 and
+76% in 2027. The constraint is the lasers inside them, which is why the laser makers grew fastest.
+Lumentum’s revenue rose 136.5% to $1.26 billion with a 42.3% non-GAAP operating margin, and it
+guided to $1.575 to $1.625 billion. Coherent’s rose 50%, or 56% pro forma, to $2.37 billion; it expects
+more than 60% growth for the year to June, its first $3 billion quarter before then, and a gross margin
+above 45% before the end of 2028. Corning’s Optical Communications sales rose 44% to $2.38 billion,
+its enterprise sales 84% and its sales of products for generative AI more than doubled; it has signed
+four multibillion-dollar supply agreements, including with Verizon and AT&T. Supply, not demand,
+sets the pace.
+
+4.0 Co-Packaged Optics
+LITE: >$5bn
+CPO commitments
+
+The threat that is also an order
+
+Co-packaged optics puts the optical engine on the switch package itself, removing the pluggable
+module and much of its power. Broadcom and Meta reported 65% lower power and a million link
+hours last year; Nvidia planned its Spectrum-X Photonics switches for the second half of 2026. The
+risk for module makers is obvious, but the lasers remain: Lumentum said in November it had won a
+second near-packaged or co-packaged design, backed by purchase commitments above $5 billion, and
+that its optical circuit switches will be a multibillion-dollar business. Arista’s view is slower: copackaged optics in the 2028 to 2030 time frame, and ‘long live pluggable optics’ until then. For the
+laser makers co-packaging moves the content, it does not remove it.
+
+5.0 Ciena and the Wide Area
+FY27 guide
+$8.6bn
+
+Exhibit 4. Ciena: revenue by fiscal year and the order backlog at year-end ($bn)
+Backlog at year-end
+
+6.47
+
+5.00
+
+0.00
+
+5.00
+
+FY2025
+
+FY2026
+
+Sources: Ciena Q4 FY2026 release (8-K, 10 December 2026) and Form 10-K, via SEC EDGAR; FY2027 guidance is $8.6bn ± $0.2bn of
+revenue (not shown). Fiscal years end in late October or early November.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPTICAL NETWORKING IN 2026
+
+CIEN −11.6%
+on 10 Dec
+backlog
+×2.2
+
+10.90
+
+10.00
+4.77
+
+Arista:
+‘’28 to ’30’
+
+Backlog doubled, margin dented
+
+Ciena connects data centres to each other. Its year to October brought revenue of $6.47 billion, up
+36%, and backlog of $10.9 billion, from $5.0 billion; it guided to $8.6 billion for the year to October
+2027 at a 46% gross margin and a 27% operating margin, and authorised a $5 billion buyback. The
+shares still fell 11.6% on 10 December: an excess-inventory charge on its older routing and 6500 lines
+cut the quarter’s gross margin by about 3.4 points, and two customers took 42% of revenue. The guide
+implies another year of growth above 30%.
+
+Revenue
+
+COHR: >60%
+FY27 growth
+
+3 OF 6
+
+6.0 Marvell and Lumentum
+vote:
+9 Feb 2027
+
+A $115 billion bet on the optical rack
+
+On 1 November Marvell agreed to buy Lumentum for 4.5 of its shares for each Lumentum share,
+worth $1,132 a share and an enterprise value of $115 billion at the time, a 23.9% premium to
+Lumentum’s close of 28 October; Marvell’s holders would own 67% of the group. Marvell expects
+more than $1 billion of synergies and a combined profit above $35 a share in its 2031 fiscal year, and
+aims to close by the end of 2027. Lumentum’s holders vote on 9 February 2027, under the proxy filed
+on 22 December. Both shares fell on the news, Marvell 12.7% and Lumentum 18.6%, and the gap
+between Lumentum and the terms widened to 19.1% on 25 November before narrowing to 13.1%. The
+gap prices the time and the regulators, not doubt about Lumentum’s business. Marvell itself is up
+93.7% this year, on data-centre revenue up 75% in its October quarter and a guide of $3.9 billion for
+the next.
+Exhibit 5. Lumentum against the value of 4.5 Marvell shares since the deal ($), with the gap (%)
+4.5 x MARVELL 741
+
+LUMENTUM 644
+800
+
+22 Dec: proxy filed
+
+741
+
+700
+644
+
+600
+500
+
+widest
+−19.1%, 25 Nov
+
+0
+
+Lumentum against terms (%)
+
+−10
+−20
+2 Nov
+
+9 Nov
+
+16 Nov
+
+YAHOO FINANCE, DAILY, 02NOV2026-23DEC2026
+
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+21 Dec
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 2 November to 23 December 2026; terms from the merger agreement (Marvell 8-K, 2 November
+2026). Lower panel: Lumentum’s close against 4.5 times Marvell’s, minus one (%). Andra Markets arithmetic.
+
+7.0 Results and Guidance
+
+Every guide raised
+
+Exhibit B. Latest quarter and guidance
+
+Company (quarter)
+
+Revenue
+
+Change
+
+Margin*
+
+EPS* Next-quarter guide
+
+Arista (Q3)
+
+$3.66bn
+
++58.5%
+
+49.1% op.
+
+$1.20 $3.9-4.0bn; EPS $1.26-1.30
+
+Ciena (Q4 FY26)
+
+$1.80bn
+
++33%
+
+n/a
+
+Lumentum (Q1 FY27)
+
+$1.26bn
+
++136.5%
+
+42.3% op.
+
+$4.57 $1.575-1.625bn; EPS $5.90-6.20
+
+Coherent (Q1 FY27)
+
+$2.37bn
+
++49.9%
+
+40.6% gross
+
+$2.09 $2.55-2.75bn; EPS $2.28-2.48
+
+Corning (Q3, core)
+
+$5.08bn
+
++19%
+
+n/a
+
+Credo (Q2 FY27)
+
+$540m
+
++101.5%
+
+67.6% gross
+
+$1.89 $1.85bn; FY27 $8.6bn
+
+$0.91 $5.2-5.3bn; EPS $0.96-1.00
+$1.36 $645-655m
+
+Sources: company releases (8-K exhibits via SEC EDGAR): Arista 3 November, Ciena 10 December, Lumentum 2 November, Coherent 4
+November, Corning 27 October, Credo 1 December 2026. *Non-GAAP or adjusted, as each company defines it; Corning core sales and
+core EPS.
+
+8.0 Valuation
+ANET 45x
+CRDO 18x
+
+18 to 45 times run-rate earnings
+
+On each company’s next-quarter guide, multiplied by four, the group trades between 17.8 times
+earnings for Credo and 45.3 times for Arista; Lumentum, Coherent and Corning sit between 26.6 and
+27.8 times, and Ciena at 39.3 times its last year. The order is the market’s ranking of durability:
+Arista’s customers are many and its software is sticky, while Credo’s revenue rests on two buyers.
+Lumentum is cheaper than it looks: its price is held below the deal terms, so its multiple is Marvell’s,
+discounted, and it trades on almost the same multiple as Coherent while growing more than twice as
+fast.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPTICAL NETWORKING IN 2026
+
+4 OF 6
+
+gap −13.1%
+on 23 Dec
+
+Exhibit C. The six at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+From high
+
+Market value
+
+P/E, run-rate*
+
+Arista
+
+$231.83
+
++76.9%
+
+0.0%
+
+$293bn
+
+45.3x
+
+Ciena
+
+$274.38
+
++17.3%
+
+−56.2%
+
+$39bn
+
+39.3x (FY26)
+
+Lumentum
+
+$643.99
+
++74.7%
+
+−43.2%
+
+$58bn
+
+26.6x
+
+Coherent
+
+$261.73
+
++41.8%
+
+−38.7%
+
+$52bn
+
+27.5x
+
+Corning
+
+$109.10
+
++24.6%
+
+−57.3%
+
+$94bn
+
+27.8x
+
+Credo
+
+$96.99
+
+−32.6%
+
+−67.9%
+
+$18bn
+
+17.8x
+
+Sources: Yahoo Finance closes and share counts (secondary); ‘from high’ is from the highest close of 2026. *Midpoint of next-quarter
+adjusted EPS guidance times four (Credo: last quarter times four, as it guides revenue only; Ciena: adjusted EPS for fiscal 2026). Andra
+Markets arithmetic.
+
+Exhibit 6. Distance from the 2026 closing high at 23 December (%)
+0.0%
+
+Arista
+−32.8%
+
+SOX
+
+−38.7%
+
+Coherent
+
+−43.2%
+
+Lumentum
+
+−48.0%
+
+Marvell
+−56.2%
+
+Ciena
+
+−57.3%
+
+Corning
+Credo
+
+only Arista
+at its high
+
+−67.9%
+
+−70.0%
+
+−60.0%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes, 2026. Andra Markets arithmetic.
+
+buybacks:
+CIEN $5bn
+COHR $2bn
+
+The balance sheets show how firm the demand is. Arista carried $5.1 billion of current deferred
+revenue at the end of September, from $4.0 billion at the end of 2025, and purchase commitments of
+$11.4 billion; Ciena has $4.1 billion of remaining performance obligations and $6.6 billion of purchase
+obligations behind its backlog. Both are buying stock: Ciena authorised $5 billion and Coherent $2
+billion on 18 November. Lumentum is cleaner than its accounts: its $7.2 billion loss for the year to
+June came from a $7.8 billion non-cash charge on converting notes into shares. Customers are paying
+ahead and suppliers are committing ahead; the risk is a sudden stop, not a slow fade.
+
+9.0 What Is New Since Our Earlier Reports
+
+Since mid-December
+
+Exhibit D. What is new since our earlier reports
+
+Then
+
+Now
+
+Source
+
+Broadcom: AI networking a quarter of AI sales (2026224)
+
+Arista at a record, +27.3% in
+December
+
+Yahoo
+Finance
+
+Ciena −11.6% on 10 Dec (2026-155)
+
+10-K: backlog $10.9bn, RPO $4.1bn
+
+Ciena 10-K
+
+Lumentum 13.0% below terms (2026-322)
+
+13.1%; proxy filed, vote 9 Feb
+
+LITE, 22 Dec
+
+CoreWeave borrows at 7.4% to 18% (2026-239)
+
+funding still the swing factor
+
+Andra
+Markets
+
+Credo after Huang testimony (2026-152)
+
+Job Lam leaves the board, 17 Dec
+
+Credo 8-K
+
+Sources: Andra Markets 2026-152, 2026-155, 2026-224, 2026-239 and 2026-322; company filings via SEC EDGAR; Yahoo Finance.
+
+10.0 Three Ways 2027 Can Go
+1.6T and CPO
+both need lasers
+
+Which names carry which risk
+
+Most of 2027 is already ordered; what the shares price is 2028 and later. If the hyperscalers raise
+spending as signalled and the independent clouds keep borrowing, 1.6T demand outruns laser supply
+and the laser makers set prices. If some builders pause, as Nscale did, the companies with concentrated
+customers, Credo and Ciena, feel it first. If co-packaged optics arrives faster than Arista expects,
+module assemblers lose and laser and fibre makers keep their content.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPTICAL NETWORKING IN 2026
+
+5 OF 6
+
+ANET deferred
+revenue $6.8bn
+
+Exhibit E. Three cases for 2027
+
+Case
+
+What it takes
+
+Most exposed
+
+Best placed
+
+Build-out holds
+
+budgets up; clouds funded
+
+none
+
+Lumentum, Coherent
+
+Builders pause
+
+Nscale-type pauses spread
+
+Credo, Ciena
+
+Arista, Corning
+
+CPO comes early
+
+switch makers adopt in 2027
+
+module assemblers
+
+lasers, fibre
+
+Source: Andra Markets assumptions, not company or consensus forecasts; Nscale as in Andra Markets 2026-155.
+
+11.0 Our Reading
+prefer ANET,
+COHR, GLW
+
+Own the lasers and the switches
+
+Demand for optics is still rising faster than supply, and the order books of Ciena, Lumentum and Arista
+run well into 2027. We prefer Arista for its breadth, Coherent for its margin plan and Corning for its
+long contracts, which now trade 39% and 57% below their highs. Lumentum is a bet on Marvell and
+the deal closing; Credo is cheap for a reason until its customer list widens. The view breaks if the
+hyperscalers or the independent clouds cut spending for 2027, which our report on the hyperscalers’
+bill (2026-178) put at $720 to $740 billion for 2026; it strengthens if February’s guides keep rising.
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+27 Jan 2027
+
+Corning Q4 results
+
+optical growth; Springboard
+
+Late Jan 2027 (est.)
+
+Microsoft, Meta, Alphabet, Amazon Q4
+
+2027 capital spending
+
+2-3 Feb 2027 (est.)
+
+Lumentum Q2 FY27; Coherent Q2 FY27
+
+laser supply; 1.6T ramp
+
+9 Feb 2027
+
+Lumentum special meeting
+
+vote on Marvell deal
+
+9 Feb 2027 (est.)
+
+Arista Q4 results
+
+2027 guide; AI share
+
+3-4 Mar 2027 (est.)
+
+Credo Q3 FY27; Marvell Q4 FY27
+
+customer mix; deal update
+
+11 Mar 2027 (est.)
+
+Ciena Q1 FY27
+
+backlog conversion; margin
+
+Sources: company announcements (Corning; Lumentum proxy of 22 December 2026); Yahoo Finance earnings calendar for dates marked
+estimated, which the companies have not confirmed.
+
+reading: sales up 33% to 137%, shares a third off the june peak. supply
+sets the pace and co-packaging moves the lasers rather than removing
+them; prefer arista, coherent and corning
+Methodology and Source Notes
+Method. This report is based on the 2026 results releases, Forms 10-Q and 10-K and 8-Ks of Arista, Ciena, Lumentum, Coherent,
+Corning, Credo and Marvell, the Marvell and Lumentum merger announcement and Lumentum’s definitive proxy of 22 December
+(SEC EDGAR). Arista’s 2026 and 2027 outlook, its view of co-packaged optics and its deferred revenue are from its call as
+transcribed by Webull; the LightCounting forecast is as reported by Lightwave; the Broadcom and Meta co-packaged optics results
+and Nvidia’s Spectrum-X Photonics timing are as reported by the companies and the trade press and are not verified against filings.
+Share counts, market values and earnings dates marked estimated are from Yahoo Finance and are secondary. Share prices are Yahoo
+Finance closes to 23 December 2026. Multiples, the basket, drawdowns and the deal gap are Andra Markets arithmetic; the cases in
+Exhibit E are our assumptions. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Arista, Ciena, Lumentum, Coherent, Corning, Credo and Marvell (SEC EDGAR: 8-K, 10-Q, 10-K, DEFM14A);
+Yahoo Finance; Webull; Lightwave (LightCounting); Andra Markets 2026-152, 2026-155, 2026-178, 2026-206, 2026-208, 2026-224,
+2026-239 and 2026-322.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OPTICAL NETWORKING IN 2026
+
+6 OF 6
+
+risk: capex
+funding

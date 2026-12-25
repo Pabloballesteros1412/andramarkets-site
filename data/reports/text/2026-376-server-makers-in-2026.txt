@@ -1,0 +1,968 @@
+Andra Markets · Global Markets Research
+Global Equities · Technology Hardware
+
+Thematic Research
+Report No. 2026-376 · Thursday, 24 December 2026
+
+Sector Review · Dell, HPE, Super Micro, Lenovo and the Taiwanese ODMs
+
+Server Makers in 2026: Record
+Backlogs, Memory-Priced
+Margins
+Dell’s shares are up 187% this year and Hewlett Packard Enterprise’s 108%, while Super
+Micro, which sold more servers in one quarter than in all of 2024, is down 6%. Dell
+carries $132 billion of AI orders it has not yet shipped. This report reads the backlogs, the
+margins, the memory bill now running through every price list, the latest results and what
+the shares are worth on them.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The server makers had the year the chipmakers promised. Dell’s revenue
+
+growth = price,
+not units
+
+doubled in its October quarter to $54.9 billion and it ended it with $132.3 billion of AI backlog, three
+times February’s $43 billion; Super Micro sold $19.9 billion in the September quarter, four times a
+year earlier; Taiwan’s Quanta and Wistron have doubled revenue in eleven months. Much of the
+growth is price, not units: Dell says traditional server revenue rose 235% on higher prices and fewer
+units sold, and HPE’s annual report credits most of its 40.5% server growth to memory and SSD costs
+passed on. The margins show who keeps it: HPE 38%, Dell 21%, Super Micro 12.7% and the contract
+makers 5–9%. The market pays 3.8 to 12 times earnings for all of them, and Dell is 39% below its
+September high. Revenue is being priced as a pass-through, not as a franchise. We prefer Dell and
+Wiwynn, where backlog and margin are both visible, to Super Micro’s cheapness.
+Dell AI backlog, 30 Oct
+
+Dell, 2026 to 23 Dec
+
+Super Micro gross margin
+
+Quanta revenue, Jan–Nov
+
+$132.3bn
+
++186.6%
+
+12.7%
+
++99.1%
+
+$60.2bn booked in the
+quarter; $43bn in Feb
+
+$360.77; 38.7% below the
+17 Sep high
+
+Sep quarter; 17.5% in
+June; sales $19.9bn
+
+NT$3.68 trillion; Wistron
++99.6%
+
+Dell backlog
+×3 since Feb
+
+SMCI 3.8x,
+Dell 12.2x
+
+Exhibit 1. Dell, HPE, Super Micro, Lenovo, Quanta, Wiwynn and the S&P 500 in 2026 (31 December 2025 = 100);
+Dell relative to the S&P 500 below (%)
+S&P 500 108
+
+DELL 287
+
+HPE 208
+
+LENOVO 196
+
+QUANTA 106
+
+WIWYNN 103
+
+Dell peaked
+17 Sep at $588
+
+SMCI 94
+400
+300
+287
+208
+196
+200
+108
+106
+103
+100
+94
+
+SMCI below
+where it began
+
+Dell relative to the S&P 500 (%)
+200
+
+0
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency; price returns. Lower panel: Dell’s index
+over the S&P 500’s, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SERVER MAKERS IN 2026
+
+1 OF 6
+
+1.0 A Year Split Between Assemblers
+Dell +186.6%,
+HPE +108.0%
+
+Same demand, different prices
+
+Every company in this report sold more servers this year than ever, and the share prices still went
+different ways. Dell is up 186.6% to Wednesday’s close of $360.77, HPE 108.0% and Lenovo 95.7%
+in Hong Kong, against 7.8% for the S&P 500 and 38.8% for the Philadelphia semiconductor index.
+The Taiwanese contract makers that build most of the hyperscalers’ racks are flat or down: Quanta
++6.4%, Wiwynn +2.8%, Wistron −4.7%, Hon Hai −4.8% and Inventec −7.2%, and Super Micro is
+down 6.4%. All of them peaked between June and October and fell with the AI trade in November,
+when Nvidia told Dell and Super Micro to stop shipping to four South-East Asian countries (Andra
+Markets 2026-147) and credit for the data-centre builders tightened (2026-145). Dell has since
+recovered 29.8% from its 20 November close, but it is still 38.7% below its 17 September record.
+
+Nvidia −24.5%
+this year
+
+Exhibit 2. Change in share price in 2026 to 23 December: server makers, Nvidia and the indices (%, local currency)
+Dell
+HPE
+Lenovo
+PHLX semiconductors
+S&P 500
+Quanta
+Wiwynn
+Wistron
+Hon Hai (Foxconn)
+Super Micro
+Inventec
+Nvidia
+
++186.6%
++108.0%
++95.7%
++38.8%
+
+brands up,
+builders flat
+
++7.8%
++6.4%
++2.8%
+−4.7%
+−4.8%
+−6.4%
+−7.2%
+−24.5%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
++200.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only; Lenovo in Hong Kong, the ODMs in Taipei.
+Andra Markets arithmetic.
+
+2.0 The Backlogs
+$18.4bn →
+$132.3bn
+
+Orders far ahead of shipments
+
+Dell’s order book is the best measure of what the industry has sold and not yet built. It booked $12.3
+billion of AI server orders in the quarter to October 2025 and ended it with an $18.4 billion backlog; a
+year later it booked $60.2 billion in a quarter, shipped $22.0 billion and ended October with $132.3
+billion, mostly for Nvidia’s Vera Rubin racks. Each quarter has added more than it shipped, which is
+why the company has raised its AI revenue forecast for the year from $60 billion in May to $74 billion
+in September and $78 billion now, against $25 billion shipped last year; that implies about $23.4
+billion in the January quarter. Lenovo reports a pipeline, not a backlog: $80 billion at the end of
+September, up 48% in a quarter, with GPU server revenue up more than 300%. HPE’s Antonio Neri
+put its AI backlog at $10.5 billion, and Super Micro raised $5.75 billion of equity in June to buy
+components for about $39 billion of orders from more than 20 customers. A backlog is an order for a
+rack that still needs power, land and financing, and Dell says each of its orders is vetted for exactly
+that.
+
+FY27 AI guide
+$60bn → $78bn
+
+Exhibit 3. Dell: AI-optimized server orders booked and revenue shipped by quarter ($ billion)
+AI orders booked
+
+orders 3x
+shipments
+
+AI server revenue
+
+70.0
+
+60.9
+
+60.2
+
+60.0
+50.0
+40.0
+
+34.0
+
+30.0
+20.0
+10.0
+0.0
+
+24.4
+
+22.0
+16.1
+
+12.3
+5.6
+
+Q3 FY26
+
+16.4
+
+9.0
+
+Q4 FY26
+
+Q1 FY27
+
+Q2 FY27
+
+Q3 FY27
+
+Sources: Dell Technologies earnings releases (Form 8-K, Exhibit 99.1) of 25 November 2025 and 26 February, 28 May, 1 September and
+24 November 2026. Fiscal Q4 FY26 orders are the full-year $64 billion less $30 billion booked in the first three quarters.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SERVER MAKERS IN 2026
+
+2 OF 6
+
+Exhibit A. AI backlogs and pipelines at the latest report
+
+Company
+
+Measure
+
+Latest
+
+Earlier Date
+
+Dell
+
+AI server backlog
+
+Lenovo
+
+AI/GPU server pipeline
+
+Super Micro
+
+orders behind the June raise
+
+≈ $39bn
+
+from 20+ customers Jun 2026
+
+HPE
+
+AI backlog (CEO, call)
+
+$10.5bn
+
+orders +88% in Q4 31 Oct 2026
+
+HPE networking
+
+AI networking backlog
+
+$1.7bn
+
+AI orders $1.2bn in Q4 31 Oct 2026
+
+$132.3bn
+
+$95bn (Jul); $43bn (Jan) 30 Oct 2026
+
+$80bn
+
++48% q/q 30 Sep 2026
+
+Sources: Dell 8-Ks; Lenovo Q2 FY2026/27 release (19 November); Super Micro 10-Q (30 September) and offering press release; HPE
+call as reported by SiliconANGLE (24 November). HPE does not quantify backlog in its 10-K and calls backlog ‘not a reliable indicator’.
+
+3.0 Memory: The Price Inside the Price
+trad. servers
++235%, fewer
+units
+
+Revenue inflated, margin squeezed
+
+The memory shortage that has made Micron the most profitable chipmaker per dollar of sales (Andra
+Markets 2026-170 and 2026-277) shows up at the server makers as revenue they cannot keep. Dell’s
+10-Q, filed on 8 December, says ‘substantial inflation in memory component costs’ will persist through
+the fiscal year, and that traditional server and networking revenue rose 235% in the quarter
+‘primarily driven by an increase in the average selling prices’, partially offset by fewer units sold.
+HPE’s 10-K, filed on 14 December, says the $7.3 billion, 40.5% rise in its server revenue was ‘mostly
+driven by higher average selling prices resulting from commodity price increases in memory and
+SSDs’, and warns that contracts priced before the cost increases will hurt margins in the near term. Its
+chief financial officer expects gross margin to moderate in the second half as costs rise faster than
+prices. On the device side the cost is plainer still: Dell’s consumer revenue fell 15% on fewer units, and
+Lenovo kept PC margins flat only by giving up volume. Memory is lifting the revenue line and
+capping the margin line at the same time.
+
+HPE: GM to
+moderate in H2
+
+Exhibit B. What the companies say about memory and component costs
+
+Company
+
+Filing
+
+What it says
+
+Dell
+
+10-Q, 8 Dec
+
+memory cost inflation to persist through FY27; server ASPs up, units down
+
+HPE
+
+10-K, 14 Dec
+
+server revenue +40.5% mostly from memory and SSD prices; old contracts
+dilute
+
+Super Micro
+
+10-Q, 6 Nov
+
+gross margin 12.7% from 17.5%; inventory $15.1bn
+
+Lenovo
+
+Q2 release, 19
+Nov
+
+‘industry-wide higher component costs’; PC margin held at 7.1%
+
+Micron
+(supplier)
+
+8-K, 17 Dec
+
+DRAM prices ≈ +10% in the quarter, NAND low 20s % (2026-277)
+
+Sources: Dell Form 10-Q (quarter to 30 October 2026); HPE Form 10-K (year to 31 October 2026); Super Micro Form 10-Q; Lenovo
+results release; Andra Markets 2026-277. Quotes from the filings via SEC EDGAR; HPE’s second-half margin comment is from its call, as
+reported by SiliconANGLE.
+
+4.0 Margins: Who Keeps the Dollar
+
+From 38% to 4%
+
+Exhibit 4. Gross and operating margin, latest reported period (%)
+Gross margin
+40.0
+
+design earns,
+assembly doesn’t
+
+Operating margin
+
+38.2
+
+30.0
+21.2
+
+20.0
+
+16.9
+
+14.2
+
+10.0
+0.0
+
+HPE
+
+Dell
+
+12.7
+
+10.4
+
+Super Micro
+
+8.6
+
+7.1
+
+Wiwynn
+
+6.1
+
+3.7
+
+Hon Hai
+
+5.6
+
+3.9
+
+Wistron
+
+4.9
+
+3.0
+
+Quanta
+
+4.4
+
+1.7
+
+Inventec
+
+Sources: HPE and Dell 8-Ks (quarters to 31 and 30 October, non-GAAP); Super Micro 8-K (quarter to 30 September, GAAP gross;
+operating margin Andra Markets arithmetic); Taiwan Stock Exchange open data (nine months to 30 September, consolidated). Lenovo
+does not report a group gross margin in its release.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SERVER MAKERS IN 2026
+
+3 OF 6
+
+Dell non-GAAP
+opex 7.0%
+
+Gross margin ranks the companies by how much of the rack they design. HPE, with Juniper’s
+networking inside since July 2025, earned a 38.2% non-GAAP gross margin in its October quarter; its
+networking segment runs at 60% gross and 22.3% operating margin, against 15.2% operating margin
+for Cloud & AI. Dell’s non-GAAP gross margin was 21.2%, but it has cut operating expenses to
+7.0% of revenue, the lowest in its history, so its operating margin rose to 14.2% and its infrastructure
+group’s to 17.0%, from 12.4% a year earlier. Super Micro’s gross margin fell to 12.7% as one datacentre customer took 44% of sales, and it guides 12.0–12.5% for December. The contract makers live
+on less: for the nine months to September Wiwynn earned 8.6% gross and 7.1% operating, Wistron
+5.6% and 3.9%, Quanta 4.9% and 3.0% and Hon Hai 6.1% and 3.7%. Scale has lifted operating
+margins even where gross margins have not moved.
+
+Wiwynn 8.6%,
+Quanta 4.9%
+
+Exhibit C. HPE after Juniper: fiscal 2026 by segment and line ($ million)
+
+Segment or line
+
+FY2026
+
+FY2025
+
+Change
+
+Operating margin
+
+Networking
+
+11,345
+
+6,536
+
++73.6%
+
+22.3% (24.4%)
+
+of which routing
+
+3,236
+
+1,026
+
++215.4%
+
+Cloud & AI
+
+34,340
+
+26,670
+
++28.8%
+
+of which servers
+
+25,242
+
+17,971
+
++40.5%
+
+HPE total
+
+46,739
+
+34,296
+
++36.3%
+
+15.2% (7.8%)
+
+9.8% GAAP
+
+Source: HPE Form 10-K for the year to 31 October 2026, segment results (via SEC EDGAR); prior-year operating margins in brackets.
+Juniper was consolidated from July 2025, so most of the networking growth is the acquisition. HPE raised its annual cost-synergy target
+to $800 million on its call (SiliconANGLE).
+
+5.0 Results and Guidance
+HPE +17.4%,
+then −16.3%
+
+Beats, raises, and doubts
+
+Dell reported $54.9 billion of revenue and $9.45 of non-GAAP EPS on 24 November against $49.3
+billion and $6.59 expected, raised its year to $202 billion and added $25 billion to its buyback; the
+shares traded as much as 5.4% lower the next day (2026-145) and closed up 0.6%. HPE’s fiscal 2026
+ended with revenue of $46.7 billion, up 36.3%, and a fiscal 2027 guide of $59.4–63.1 billion and
+$5.05–5.35 of EPS; the stock rose 17.4% the day of the report in a market-wide rebound and
+fell 16.3% the next. Super Micro pre-announced $18.5–19.5 billion on 20 October, rose 9.5%, then
+reported $19.9 billion and lost 5.7% on a margin of 12.7%. Lenovo’s infrastructure group grew 178%
+to $11.3 billion and made more than $1 billion of operating profit for the first time. In Taipei,
+November sales were near records: Wistron’s rose 99.9% and Quanta’s 91.9%. Nobody missed; the
+argument is about what comes after 2027.
+Exhibit D. Latest quarterly results and guidance
+
+Company
+
+Quarter
+
+Revenue
+
+Change Next guide
+
+Year guide
+
+Dell
+
+Q3 FY27 (Oct)
+
+$54.9bn
+
++103% Q4 $56.3bn; EPS $8.40
+
+$202bn; EPS $29.68
+
+Lenovo
+
+Q2 FY27 (Sep)
+
+$30.2bn
+
++48% n/a
+
+n/a
+
+Super Micro
+
+Q1 FY27 (Sep)
+
+$19.9bn
+
++298% $19.5–21.5bn; GM 12–12.5%
+
+FY27 $72–82bn
+
+HPE
+
+Q4 FY26 (Oct)
+
+$14.5bn
+
++50% Q1 $14.0–14.6bn
+
+FY27 $59.4–63.1bn
+
+Quanta
+
+Nov sales
+
+NT$370.2bn
+
++91.9% Jan–Nov NT$3.68tn
+
++99.1% YTD
+
+Wiwynn
+
+Nov sales
+
+NT$171.6bn
+
++77.1% Jan–Nov NT$1.33tn
+
++56.7% YTD
+
+Sources: Dell, HPE and Super Micro 8-Ks via SEC EDGAR; Lenovo release (19 November 2026); Taiwan Stock Exchange monthly
+revenue open data (filed by 17 December 2026). EPS non-GAAP; Super Micro’s gross-margin guide from its call as reported by TIKR;
+Dell consensus as in Andra Markets 2026-145.
+
+6.0 Valuation
+SMCI 3.8x
+H1 annualized
+
+Paid like distributors
+
+On their own earnings the server makers trade like distributors. Dell, worth about $232 billion, is on
+12.2 times its fiscal 2027 non-GAAP EPS guide of $29.68; HPE on 9.6 times the midpoint of its fiscal
+2027 guide. Super Micro, at $27.40, is on 3.8 times its first-half non-GAAP EPS annualized, about $21
+billion for a company guiding to $72–82 billion of sales: the market is discounting the margin path, the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SERVER MAKERS IN 2026
+
+4 OF 6
+
+SMCI FY27
+$72–82bn
+
+customer concentration and the export case in which three people associated with the company were
+indicted in March. In Taipei, on nine months of earnings annualized, Wistron trades at 7.9 times,
+Quanta 10.8, Inventec 12.1 and Wiwynn and Hon Hai 12.3. Falls of 27% to 52% from the summer
+highs have taken back most of the year’s rerating; only Dell, HPE and Lenovo keep large gains, and
+their earnings rose faster than their prices.
+
+Dell $232bn,
+HPE $72bn
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+$360.77
+
++186.6%
+
+$232bn 12.2x (FY27 guide)
+
+−38.7%
+
+NT$219.5
+
+−4.8%
+
+$93bn 12.3x (9M ann.)
+
+−29.0%
+
+HPE
+
+$49.95
+
++108.0%
+
+$72bn 9.6x (FY27 guide)
+
+−32.0%
+
+Quanta
+
+NT$289.5
+
++6.4%
+
+$34bn 10.8x (9M ann.)
+
+−30.6%
+
+Lenovo
+
+HK$18.12
+
++95.7%
+
+$29bn ≈ 5x (Q2 adj. ann.)
+
+−51.8%
+
+Wiwynn
+
+NT$1,545
+
++2.8%
+
+$26bn 12.3x (9M ann.)
+
+−40.9%
+
+$27.40
+
+−6.4%
+
+$21bn 3.8x (H1 FY27 ann.)
+
+−45.4%
+
+NT$143.5
+
+−4.7%
+
+$14bn 7.9x (9M ann.)
+
+−27.5%
+
+Dell
+Hon Hai (Foxconn)
+
+Super Micro
+Wistron
+
+Market value P/E (basis)
+
+From high
+
+Sources: Yahoo Finance closes; share counts from diluted EPS denominators (Dell, HPE, Super Micro), TWSE nine-month EPS and net
+income (Taiwan) and 12.40 billion shares for Lenovo; USD/TWD 33.08, USD/HKD 7.83. Super Micro H1 uses Q1 actual and the Q2
+guide midpoint. Andra Markets arithmetic, not consensus.
+
+Exhibit 5. Price-to-earnings multiples on the bases in Exhibit E (x)
+
+the cheapest
+have the
+thinnest margins
+
+12.3
+
+Wiwynn
+Hon Hai
+Dell
+Inventec
+Quanta
+HPE
+Wistron
+Lenovo
+Super Micro
+
+12.3
+12.2
+12.1
+10.8
+9.6
+7.9
+5.3
+3.8
+
+0.0
+
+2.0
+
+4.0
+
+6.0
+
+8.0
+
+10.0
+
+12.0
+
+14.0
+
+Source: Exhibit E. Bases differ: guidance for Dell and HPE, annualized reported or guided earnings for the rest.
+
+6.5 What to Watch
+
+February decides
+
+The next numbers come in a fixed order. Taiwan’s contract makers file December sales by 10 January,
+and their fourth-quarter results in March will show whether margins hold as Vera Rubin racks ramp.
+Super Micro reports first: it needs a December-quarter gross margin of at least 12% and positive
+operating cash flow, since its 10-Q shows $15.1 billion of inventory and $9.7 billion of receivables
+against $6.9 billion of cash. Dell’s fiscal 2028 guide in late February is the largest single test of how
+much of the $132 billion converts next year. Each of these shows in the results, not in the order books.
+
+SMCI: GM ≥
+12%,
+cash flow > 0
+
+Exhibit 6. Taiwanese server makers: revenue in January to November 2026 against the same months of 2025 (%)
+Wistron
+Quanta
+Gigabyte
+Asia Vital (cooling)
+Wiwynn
+Inventec
+Hon Hai (Foxconn)
+Pegatron
+0.0%
+
+two have
+doubled
+
++99.6%
++99.1%
++74.1%
++61.9%
++56.7%
++44.8%
++41.4%
++20.9%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
+Source: Taiwan Stock Exchange open data, monthly revenue (t187ap05_L), November 2026 filings; consolidated, New Taiwan dollars.
+Gigabyte and Asia Vital Components shown for comparison.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SERVER MAKERS IN 2026
+
+5 OF 6
+
+Exhibit F. The calendar for the server makers
+
+Date
+
+Event
+
+Why it matters
+
+~10 Jan 2027
+
+Taiwan December sales
+
+Q4 shipments at Quanta, Wistron, Wiwynn
+
+Early Feb
+
+Super Micro Q2 FY27
+
+gross margin at or above 12%
+
+Feb
+
+Lenovo Q3 FY27
+
+pipeline conversion, ISG margin
+
+Late Feb
+
+Dell Q4 FY27 and FY28 guide
+
+backlog conversion, memory pass-through
+
+Early Mar
+
+HPE Q1 FY27
+
+second-half margin warning
+
+Mar
+
+Micron FQ2
+
+next memory price step (2026-277)
+
+Sources: company guidance and past reporting patterns; Super Micro timing as reported by TIKR. Dates other than Taiwan’s 10th-ofmonth filing rule are Andra Markets expectations, not announced dates.
+
+7.0 Our Reading
+prefer Dell,
+Wiwynn
+
+two risks
+
+Backlog is not a moat
+
+The server makers have proved the demand; the market doubts they will keep the money. Much of this
+year’s growth is memory passed through, and the companies with the most backlog relative to their
+size, Dell and Super Micro, are the ones whose customers depend most on borrowed money. We prefer
+Dell, whose operating expenses are falling as a share of sales and whose $132 billion book is vetted for
+power and financing, and Wiwynn, which has the best margin among the builders. Super Micro’s 3.8
+times is a price for doubt: one customer, a 12% margin, negative operating cash flow and an export
+investigation.
+
+SMCI cheap
+for a reason
+
+Two things would change this. A turn in memory prices, which Bernstein expects within six to twelve
+months (2026-170), would cut server prices and reported growth but widen margins, the opposite of
+what the shares now price. And financing: if the neoclouds and labs that fill the backlogs cannot fund
+their sites, orders slip, as Nscale’s pause showed (2026-155). Dell’s February guide for fiscal 2028 is
+the next test of both.
+What has changed since our November coverage of Dell’s quarter (2026-145) is the evidence on price.
+The filings of December, Dell’s 10-Q and HPE’s 10-K, say in plain words that memory costs, not more
+machines, drove much of this year’s server growth outside AI, and Taiwan’s November sales show the
+builders still growing at 40–100%. The volumes are real; part of the revenue is the memory bill.
+
+reading: record backlogs, memory-inflated revenue and margins that
+only design protects. prefer dell and wiwynn; super micro is cheap
+because the earnings are doubted
+Methodology and Source Notes
+Method. This report is based on Dell’s earnings releases of 25 November 2025 and 26 February, 28 May, 1 September and 24
+November 2026 and its 10-Q of 8 December; HPE’s release of 23 November and 10-K of 14 December; Super Micro’s releases of 20
+October and 3 November and its 10-Q (all via SEC EDGAR); Lenovo’s Q2 FY2026/27 release; and Taiwan Stock Exchange open
+data for monthly revenue and nine-month income statements. Prices are Yahoo Finance closes of 23 December. Multiples are Andra
+Markets arithmetic on company guidance or annualized results. Secondary: HPE’s $10.5 billion AI backlog and margin comments
+(SiliconANGLE), Super Micro’s customer share and margin guide (TIKR), its June raise and $39 billion of orders (press reports),
+Dell’s Vera Rubin mix (Futurum), and Dell consensus and its intraday fall (2026-145). Data as of 24 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Dell Technologies, Hewlett Packard Enterprise, Super Micro Computer (SEC EDGAR); Lenovo Group; Taiwan
+Stock Exchange; SiliconANGLE; TIKR; Futurum; Yahoo Finance; Andra Markets 2026-145, 2026-147, 2026-155, 2026-170 and
+2026-277.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SERVER MAKERS IN 2026
+
+6 OF 6
+
+what is new
+since Nov

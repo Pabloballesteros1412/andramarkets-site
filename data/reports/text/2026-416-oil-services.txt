@@ -1,0 +1,1086 @@
+Andra Markets · Global Markets Research
+US Equities · Oil Services
+
+Thematic Research
+Report No. 2026-416 · Thursday, 24 December 2026
+
+Sector Review · Rigs, international work, offshore day rates, gas equipment, results and valuation
+
+Oil Services in 2026: Oil Rose by
+Half, the Service Bill Did Not
+Brent is up 49% this year and the VanEck oil services fund 22.5%. The producers banked
+the war’s prices instead of drilling more, US fracking shrank, and the Gulf, the largest
+international market, lost a quarter to the fighting. The growth came from offshore rigs and
+gas equipment. This report covers SLB, Halliburton, Baker Hughes, Weatherford and the
+offshore drillers.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The war lifted oil and left the service companies behind. SLB, Halliburton,
+
+US rigs +13%,
+HAL NAm −8.6%
+
+Baker Hughes and Weatherford rose between 6.0% and 20.8% this year, against 49.0% for Brent and
+37.6% for the XLE energy fund, and each is 23–31% below its 2026 high. Third-quarter revenue rose
+6% at SLB and 2% at Halliburton, fell 7% at Weatherford and grew at Baker Hughes only through
+Chart: US rigs are up 13% on a year, but Halliburton’s North American revenue fell 8.6% as fracking
+slowed, and the Middle East shrank before it recovered. The growth is elsewhere. Valaris’ drillships
+earned $469,000 a day, 10% more than a year earlier, Transocean has absorbed Valaris, and Baker
+Hughes booked $5.9 billion of gas-technology and power orders. The shares price a flat 2027 for the
+oilfield and pay nothing for the gas and offshore cycle. We prefer Baker Hughes and SLB, and Noble
+among the drillers.
+VanEck oil services fund,
+2026
+
+US rigs, 18 Dec (Baker
+Hughes)
+
+Valaris drillships, Q3 day
+rate
+
+Baker Hughes order book
+(RPO)
+
++22.5%
+
+612
+
+$469k
+
+$46.4bn
+
+Brent +49.0%; −23.1%
+from 18 May high
+
++70 on a year; oil 476, gas
+126
+
+Q3 2025: $425k; Noble
+leading edge to $500k
+
+gas and power (IET)
+$39.4bn, a record
+
+Brent +49%
+services +6–21%
+
+growth: offshore
+and gas kit
+
+Exhibit 1. SLB, Halliburton, Baker Hughes, Weatherford, Transocean, Noble, the VanEck oil services fund and the
+S&P 500 in 2026 (31 December 2025 = 100); Brent crude below ($ a barrel)
+S&P 500 108
+
+OIH 123
+
+SLB 121
+
+HALLIBURTON 108
+
+BAKER HUGHES 106
+
+peaks in
+May with oil
+
+NOBLE 147
+180
+160
+147
+
+140
+
+123
+121
+120
+108
+106
+
+100
+
+Brent front month ($/bbl)
+
+100
+
+Brent $118.35,
+31 Mar
+
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only; OIH is the VanEck Oil Services ETF. Lower
+panel: ICE Brent front month (BZ=F); before 1 November Yahoo dates futures one day early and the series is not adjusted.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL SERVICES IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+OIH +22.5%,
+XLE +37.6%
+
+Half of oil’s gain, then a quarter back
+
+Owning the people who drill was a worse way to own the war than owning the oil. The VanEck oil
+services fund rose 22.5% this year to Wednesday’s close, against 37.6% for the XLE energy fund,
+28.4% for the shale producers (Andra Markets 2026-320) and 49.0% for Brent. Among the four largest
+service companies SLB did best, up 20.8% to $46.38; Halliburton rose 8.0%, Weatherford 7.4% and
+Baker Hughes 6.0%. Almost all of them peaked with crude in April and May, and have given back 23–
+31% since. The spread inside the group tells the story of the year: Tenaris, which sells pipe to offshore
+and Middle East projects, rose 61.5% and Noble 46.9%, while the US frackers fell: Liberty Energy
+28.5%, ProPetro 27.5% and ProFrac 10.8%. The market paid for offshore and international work, and
+sold the US pressure pumpers.
+
+frac names
+−11 to −29%
+
+Exhibit 2. Change in share price in 2026 to 23 December: oil service companies, offshore drillers, the energy funds
+and the S&P 500 (%)
++80.5%
+
+Patterson-UTI
+Tenaris
+Noble
+Tidewater
+TechnipFMC
+XLE energy fund
+Seadrill
+Helmerich & Payne
+OIH services fund
+SLB
+Transocean
+NOV
+Halliburton
+S&P 500
+Weatherford
+Baker Hughes
+ProFrac
+ProPetro
+Liberty Energy
+
++61.5%
+
+the four in
+this report:
++6.0 to +20.8%
+
++46.9%
++41.1%
++39.2%
++37.6%
++31.1%
++24.7%
++22.5%
++20.8%
++16.0%
++13.9%
++8.0%
++7.8%
++7.4%
++6.0%
+−10.8%
+−27.5%
+−28.5%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. Valaris is not shown: it was delisted on 1
+December, when Transocean completed its purchase. Andra Markets arithmetic.
+
+2.0 Rigs: More of Them, Less Work Each
+612 rigs, most
+since Apr 2024
+
+US +13%, the world +5%
+
+The rig counts went up, but less than oil and later than it. Baker Hughes counted 612 rigs drilling in the
+US on 18 December, the most since April 2024 and 70 more than a year earlier; oil rigs rose to 476
+from 406 while gas rigs were flat at 126, as Henry Hub fell. The monthly average went from 544 in
+January to 605 in November, so almost all of the increase came after June, when budgets were reset on
+$80 oil. Outside North America Baker Hughes counted 1,131 rigs in November, 5.4% more than a year
+earlier, with 259 offshore, up 18 in a month, and 504 in the Middle East, where the war closed fields in
+March and SLB says work has been recovering since. Rigs are only half the bill: the frac fleets that
+complete the wells were short of work, and Halliburton’s US pressure pumping fell in the third quarter.
+More rigs did not mean more spending per well.
+Exhibit A. Rig counts, latest against a year earlier
+
+Measure
+
+Latest
+
+Year earlier
+
+US, total
+
+612
+
+542
+
++12.9% week to 18 Dec
+
+US, oil
+
+476
+
+406
+
++17.2% week to 18 Dec
+
+US, gas
+
+126
+
+127
+
+−0.8% week to 18 Dec
+
+Canada, monthly average
+
+229
+
+190
+
++20.5% November
+
+1,131
+
+1,073
+
++5.4% November
+
+259
+
+n.a.
+
++18 on Oct November
+
+1,966
+
+1,812
+
++8.5% November
+
+International (excl. US, Canada)
+of which offshore
+Worldwide, monthly average
+
+Change Date
+
+Sources: Baker Hughes rig counts as reported by Reuters (via BOE Report, 18 December) and Petroleum News (13 December); monthly
+US averages from EIA series E_ERTRR0_XR0_NUS_C (January) and Petroleum News (November). Secondary: Baker Hughes’ own site
+was not reachable. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL SERVICES IN 2026
+
+2 OF 6
+
+Middle East
+504 rigs
+
+3.0 International Against North America
+SLB Middle East
++13% q/q
+
+Two cycles going opposite ways
+
+The two largest companies show the split. SLB’s international revenue fell 13% between the fourth
+quarter of 2025 and the first of 2026, as the war shut work in the Gulf, and has climbed back since: it
+was $6.99 billion in the third quarter, 1% more than a year earlier, with the Middle East up 13% in the
+quarter despite what SLB called late-quarter disruptions. Halliburton’s international revenue rose 9.5%
+on a year to $3.54 billion, with Saudi Arabia, Kuwait and Mexico busier in the quarter. North America
+went the other way. Halliburton’s revenue there fell 8.6% on a year to $2.16 billion on lower pressure
+pumping; SLB’s rose 24%, but only 13% without ChampionX, which it bought in July 2025, and much
+of it from production chemicals and artificial lift, which follow output rather than drilling. The smaller
+two agree: Baker Hughes’ oilfield international revenue rose 2% and its North American fell 3%, while
+Weatherford’s international revenue fell 8%, its Middle East 16%. Halliburton guides to mid-singledigit growth in 2027 with a flat North America. The international cycle has restarted; the North
+American one has not.
+
+HAL 2027:
+margin
+~15%, NAm flat
+
+Exhibit 3. SLB and Halliburton combined: revenue from international markets and from North America, by quarter
+($ million)
+International
+12,000
+10,000
+
+10,903
+
+10,152
+
+10,098
+
+9,908
+
+Q1 26: the
+war quarter
+
+North America
+10,536
+
+10,109
+
+9,737
+
+8,000
+6,000
+4,000
+
+3,955
+
+4,294
+
+3,914
+
+4,419
+
+4,303
+
+4,561
+
+4,520
+
+2,000
+0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: SLB and Halliburton quarterly earnings releases (Form 8-K exhibits, April 2025 to October 2026), revenue by geography;
+international is SLB’s reported figure plus Halliburton’s total less North America. SLB includes ChampionX from July 2025. Andra
+Markets arithmetic.
+
+Exhibit B. The four service companies in the third quarter of 2026
+
+Company
+
+Revenue
+
+y/y
+
+Adj. EBITDA
+
+Margin
+
+Adj. EPS
+
+Q3 2025
+
+FCF
+
+SLB
+
+$9,449m
+
++5.8%
+
+$2,067m
+
+21.9%
+
+$0.64
+
+$0.69
+
+$828m
+
+Halliburton
+
+$5,703m
+
++1.8%
+
+≈ $1.0bn
+
+≈ 18%
+
+$0.60
+
+$0.58
+
+$156m
+
+Baker Hughes
+
+$8,025m
+
++14.5%
+
+$1,415m
+
+17.6%
+
+$0.70
+
+$0.68
+
+$769m
+
+Weatherford
+
+$1,143m
+
+−7.0%
+
+$254m
+
+22.2%
+
+$1.66*
+
+$1.12*
+
+$155m
+
+Sources: third-quarter 2026 releases (8-Ks of 20 October, Halliburton and Weatherford; 23 October, SLB; 27 October, Baker Hughes).
+Adjusted figures are each company’s own non-GAAP measures. *Weatherford: GAAP diluted EPS. Baker Hughes includes Chart from 16
+July ($888m of revenue); without it revenue rose 1.8%.
+
+4.0 Offshore: Day Rates Climb, Owners Merge
+VAL drillships
+80% busy
+
+Transocean buys Valaris
+
+Offshore is where the cycle is clearest. Valaris’ drillships earned an average of $469,000 a day in the
+third quarter, up from $425,000 a year earlier, and 80% of its active drillships were working, against
+63%. Noble put its leading-edge rate for top drillships at the mid-$400,000s to $500,000 and for harshenvironment jackups at $230,000–300,000; Transocean added $2.0 billion of backlog at about
+$423,000 a day and has about 95% of 2027 contracted. The owners used the better market to
+consolidate. Transocean completed its all-share purchase of Valaris on 1 December, giving 15.235 of
+its shares for each Valaris share and issuing about 1.06 billion; the combined company has 68 rigs,
+$12.7 billion of backlog and targets $200 million of savings. Supply is shrinking too: Valaris sold a
+semisubmersible for scrap and Noble has sold one older rig and is selling another. Results still lag:
+Transocean’s revenue fell 9% on a year and Noble lost $117 million, as rigs moved between contracts.
+Rates are rising faster than utilisation, which is what a tightening market looks like.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL SERVICES IN 2026
+
+3 OF 6
+
+68 rigs,
+$12.7bn backlog
+
+Exhibit 4. Valaris drillships: average daily revenue by quarter ($ thousand a day)
+500
+
+425
+
+434
+
+436
+
+451
+
+469
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
++10% in
+a year
+
+400
+300
+200
+100
+0
+
+Source: Valaris third-quarter 2026 release (8-K, 2 November 2026), operating statistics; average daily revenue excludes reimbursable
+items. Transocean’s ultra-deepwater fleet averaged $442,100 in the third quarter (10-Q).
+
+Exhibit C. The offshore drillers in the third quarter of 2026
+
+Company
+
+Revenue
+
+y/y
+
+Adj. EBITDA
+
+Day rate
+
+Utilisation
+
+Backlog
+
+Transocean
+
+$937m
+
+−8.9%
+
+$313m
+
+$462,600
+
+74.7%
+
+$8.0bn
+
+Valaris
+
+$594m
+
+−0.4%
+
+$151m
+
+$469,000*
+
+80%*
+
+$4.8bn
+
+Noble
+
+$729m
+
+−8.7%
+
+$201m
+
+to $500,000†
+
+66%‡
+
+$6.7bn
+
+68 rigs
+
+$12.7bn
+
+Transocean + Valaris
+
+Sources: Transocean release and 10-Q (2 and 3 November), Valaris and Noble releases (2 November, 26 October), Transocean closing
+release (8-K, 1 December). *Drillships, active fleet. †Leading edge for top drillships. ‡Floaters contracted. Valaris’ EBITDA bears about
+$24m of war costs.
+
+5.0 Gas and LNG Equipment
+IET orders
++42% y/y
+
+The order book that grew
+
+Baker Hughes is the service company whose order book grew most this year, because half of it sells
+turbines, compressors and liquefaction kit rather than oilfield work. Its Industrial and Energy
+Technology arm booked $5.9 billion of orders in the third quarter, 42% more than a year earlier, after a
+record $7.1 billion in the second; the group’s order book reached $46.4 billion. The buyers are LNG
+plants and data centres: Venture Global ordered equipment for its Plaquemines expansion and 13
+compressor trains for its Cloud Connector pipeline, and data-centre builders ordered about 1.6
+gigawatts of its turbines for their own power. The purchase of Chart, closed on 16 July for about $14
+billion in cash, added the cold boxes that liquefy gas. On 13 December Baker Hughes agreed to sell its
+subsea and surface pressure business to Expro for $3.5 billion, more than half in cash, leaving less
+offshore and more gas. SLB’s data-centre unit grew 23% in the quarter, and it is buying Kelvion for
+$3.4 billion. Gas equipment is now a growth business attached to an oilfield one.
+Exhibit 5. Baker Hughes: orders for its Industrial and Energy Technology segment (gas, LNG and power equipment)
+by quarter ($ billion)
+8.0
+
+7.1
+5.9
+
+6.0
+4.0
+
+4.9
+3.2
+
+3.5
+
+Q1 25
+
+Q2 25
+
+4.1
+
+4.0
+
+Q3 25
+
+Q4 25
+
+2.0
+0.0
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Baker Hughes quarterly earnings releases (Form 8-K exhibits, April 2025 to October 2026). Second quarter 2026: $7,088
+million.
+
+6.0 Results and Valuation
+HAL 12.8x,
+SLB 18.6x adj.
+
+Priced for a flat oilfield
+
+The four service companies are worth about $148 billion together. On the past four quarters of adjusted
+earnings Halliburton trades at 12.8 times, Baker Hughes at 17.9, SLB at 18.6 and Weatherford, on
+GAAP earnings, at 15.0. Those earnings fell this year: SLB’s adjusted EPS over the last four quarters,
+$2.49, is 15% below the $2.93 of 2025, and Halliburton’s adjusted operating margin slipped to 12.8%
+from 15% in the fourth quarter of 2025. Both expect better in 2027: Halliburton guides to a margin of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL SERVICES IN 2026
+
+4 OF 6
+
+SSPS to Expro
+for $3.5bn
+
+data centres
+and LNG
+
+about 15%. The drillers are priced on cash flow: the new Transocean is worth about $10.4 billion in
+shares and about $15 billion with its debt, some eight times third-quarter EBITDA annualised before
+savings; Noble trades at about nine times its 2026 EBITDA guidance and pays a 4.8% dividend.
+Nothing here prices the offshore and gas cycle that the order books show.
+
+Noble yields
+4.8%
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+From high
+
+Market value
+
+P/E, GAAP
+
+P/E, adj.
+
+Yield
+
+SLB
+
+$46.38
+
++20.8%
+
+−22.8%
+
+$68.5bn
+
+22.5x
+
+18.6x
+
+2.5%
+
+Halliburton
+
+$30.51
+
++8.0%
+
+−29.0%
+
+$25.2bn
+
+12.8x
+
+12.8x
+
+2.2%
+
+Baker Hughes
+
+$48.28
+
++6.0%
+
+−30.7%
+
+$47.9bn
+
+16.6x
+
+17.9x
+
+1.9%
+
+Weatherford
+
+$84.05
+
++7.4%
+
+−24.6%
+
+$6.1bn
+
+15.0x
+
+—
+
+1.3%
+
+Transocean
+
+$4.79
+
++16.0%
+
+−36.8%
+
+≈ $10.4bn
+
+EV/EBITDA ≈ 8x
+
+—
+
+Noble
+
+$41.48
+
++46.9%
+
+−23.7%
+
+$6.6bn
+
+EV/EBITDA ≈ 9x
+
+4.8%
+
+Sources: Yahoo Finance closes; share counts from 10-Q cover pages (Transocean plus 1.058bn shares issued for Valaris); trailing EPS =
+Q4 2025 to Q3 2026, GAAP diluted from SEC XBRL, adjusted from releases. Yield: latest quarterly dividend × 4. EV/EBITDA:
+Transocean on Q3 EBITDA of both companies × 4, Noble on 2026 guidance midpoint. Andra Markets arithmetic, not consensus.
+
+Exhibit 6. Change in share price from each company’s 2026 closing high to 23 December (%)
+
+Transocean
+
+all a quarter
+or more off
+
+−23.4%
+
+Brent crude
+−36.8%
+−30.7%
+
+Baker Hughes
+
+−29.0%
+
+Halliburton
+
+−24.6%
+
+Weatherford
+Noble
+
+−23.7%
+
+OIH services fund
+
+−23.1%
+
+SLB
+
+−22.8%
+
+−40.0%
+
+−35.0%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes. Highs: Baker Hughes 30 April; Transocean, Halliburton, Weatherford, Noble and the OIH fund 18–
+19 May; SLB 31 August; Brent 31 March (futures, Yahoo date).
+
+6.5 Where the Cash Went
+SLB returned
+148% of FCF
+
+Paid out, or paid for Chart
+
+The companies paid shareholders more than the business made this year, a sign that management does
+not need the money for growth in the oilfield. In the first nine months SLB generated about $2.1 billion
+of free cash flow and returned $3.1 billion, $1.76 billion of it in buybacks; Halliburton returned $984
+million from $772 million. Baker Hughes bought back nothing and paid $14.2 billion in cash for
+acquisitions, almost all of it for Chart, funded partly with new debt, which the Expro cash can reduce.
+Weatherford, the smallest, has the highest free cash yield, near 8%, and redeemed its 2030 notes.
+Transocean’s free cash flow went to debt: it repaid the Aquila notes early and expects to reach 1.5
+times EBITDA within two years. On free cash flow the large three yield 4–5%, against 8–14% for the
+shale producers (2026-320).
+Exhibit F. Cash flow and returns, January to September 2026 ($ million)
+
+Company
+
+Operating cash
+
+Capex
+
+Free cash
+
+Dividends
+
+Buybacks
+
+FCF yield*
+
+SLB
+
+3,356
+
+1,287
+
+2,069
+
+1,305
+
+1,755
+
+4.0%
+
+Halliburton
+
+1,465
+
+693
+
+772
+
+426
+
+558
+
+4.1%
+
+Baker Hughes
+
+2,850
+
+907
+
+1,943
+
+684
+
+0
+
+5.4%
+
+Weatherford
+
+503
+
+141
+
+362
+
+59
+
+54
+
+7.9%
+
+Transocean (before Valaris)
+
+574
+
+95
+
+479
+
+0
+
+0
+
+11.9%
+
+Sources: Forms 10-Q via SEC EDGAR XBRL (operating cash flow, payments for property and productive assets, dividends, repurchases).
+*Nine months × 4/3 over market value on 23 December; Transocean on its pre-merger 1.117bn shares. SLB capex excludes investments in
+multiclient data and APS projects. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL SERVICES IN 2026
+
+5 OF 6
+
+BKR: $14.2bn
+for deals
+
+7.0 What to Watch
+
+The first quarter of 2027
+
+Exhibit E. The calendar for oil services
+
+Date
+
+Event
+
+Why it matters
+
+Weekly,
+Fridays
+
+Baker Hughes US rig count
+
+whether $80 oil adds rigs beyond
+612
+
+Late Jan 2027
+
+Q4 results and 2027 outlooks: SLB, Halliburton, Baker
+Hughes
+
+Middle East recovery; NAm frac
+
+10 Feb 2027
+
+Shannon Slocum becomes Halliburton CEO
+
+Jeff Miller to executive chairman
+
+H1 2027
+
+Baker Hughes–Expro and SLB–Kelvion close
+
+more gas and power, less subsea
+
+2027
+
+Transocean–Valaris integration
+
+$200m of savings; debt to 1.5x
+EBITDA
+
+Mid-2027
+
+First LNG from CP2; Plaquemines Phase 2
+
+more LNG kit and service orders
+
+Sources: Baker Hughes, SLB, Halliburton, Transocean and Venture Global filings (SEC EDGAR, July–December 2026). Results dates are
+not yet confirmed.
+
+8.0 Our Reading
+prefer BKR,
+SLB; NE for yield
+
+what would
+change our view
+
+Own the gas cycle, not the frac cycle
+
+This is the library’s first look at oil services; the shale report (2026-320) showed the producers banking
+$87 oil instead of drilling, and this one shows the bill that was not paid. What is new this month is the
+structure: Transocean has absorbed Valaris, Baker Hughes is selling its subsea arm and Halliburton is
+changing chief executive. We prefer Baker Hughes, whose gas and power orders, the same demand
+that has sold out GE Vernova’s turbines (2026-374), are now the larger part of its book, and SLB, the
+most international and the first to show the Middle East recovering. Among the drillers we prefer
+Noble, which pays a 4.8% yield while rates rise, to the new Transocean, whose debt comes first.
+Halliburton is the cheapest but needs US fracking to turn. The risk is a peace that takes oil back below
+$65 and budgets with it.
+Two things would make us more positive on the whole group: fourth-quarter results showing Gulf
+revenue back above 2025 levels, and a US frac recovery, which Halliburton calls pure upside and
+which 612 rigs have not yet produced. Until then, gas and offshore carry the sector.
+
+reading: oil rose by half and the service bill barely moved; the producers
+kept the cash. the cycle is offshore and gas kit, not us frac. prefer
+baker hughes and slb, noble for yield
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 releases of SLB, Halliburton, Baker Hughes, Weatherford, Transocean, Valaris and
+Noble (8-K exhibits via SEC EDGAR), earlier quarterly releases for the geographic and order series, Transocean’s 10-Q, the
+Transocean–Valaris closing 8-K (1 December), Baker Hughes’ Expro 8-K (14 December) and SEC XBRL company facts for EPS and
+share counts. Share prices and Brent are Yahoo Finance closes. Multiples are Andra Markets arithmetic on trailing earnings, not
+consensus; EV/EBITDA for the drillers is approximate. Secondary: the Baker Hughes rig counts, reported by Reuters (via BOE
+Report) and Petroleum News because Baker Hughes’ site was not reachable, except the EIA’s monthly US series; the shale and turbine
+context is from Andra Markets 2026-320 and 2026-374. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SLB, Halliburton, Baker Hughes, Weatherford, Transocean, Valaris, Noble, Venture Global (SEC EDGAR); Baker
+Hughes rig counts via Reuters and Petroleum News; US Energy Information Administration; Yahoo Finance; Andra Markets 2026-320
+and 2026-374.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+OIL SERVICES IN 2026
+
+6 OF 6
+
+risk: peace,
+$65 oil

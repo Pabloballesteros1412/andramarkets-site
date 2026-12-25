@@ -1,0 +1,956 @@
+Andra Markets · Global Markets Research
+Equities · Real Estate
+
+Thematic Research
+Report No. 2026-403 · Thursday, 24 December 2026
+
+Analysis · Towers and data centres in 2026, closes of Wednesday 23 December
+
+Full Racks, Flat Towers: Towers
+and Data Centres in 2026
+The two kinds of digital landlord had opposite years. Equinix and Digital Realty signed
+record AI leases and raised their guidance three and four times; the tower REITs lost
+EchoStar as a tenant and grew organically by almost nothing, until a satellite company’s
+spectrum deal sent them up in October. This report reads the leasing, the power, the cost of
+money at a 5% Treasury, the results and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Equinix signed a record $533 million of annualized bookings in the third
+
+towers +26.8%
+from 1 Oct
+
+quarter, 35% more than a year earlier, and Digital Realty a record $855 million at full share, with a
+$2.5 billion backlog; both raised their 2026 guides again. The towers had the opposite quarter:
+American Tower’s US organic billings were flat and Crown Castle’s site rental revenue fell 4.5%, as
+EchoStar’s DISH network walked away from its leases. The shares split accordingly until October.
+Equinix is up 38.6% this year and Digital Realty 12.3%, against 14.6% for American Tower, 1.8% for
+Crown Castle and −2.3% for SBA; but the towers are 26.8% above their 1 October low, helped by a
+fourth wireless network that would need their sites. The ten-year at 5.03% is the common constraint:
+only SBA earns an AFFO yield clearly above it, and Equinix earns less than the bond. We prefer
+Equinix among data centres and American Tower among towers; the build is limited by power, not
+demand.
+Equinix, 2026
+
++38.6%
+$1,061.93; AFFO/share
++18% in Q3
+
+Digital Realty bookings,
+Q3
+
+American Tower US
+organic billings
+
+US 10-year Treasury, 23
+Dec
+
+$855m
+
+0.0%
+
+5.03%
+
+100% share, a record;
+backlog $2.5bn
+
+Q3; cancellations $63m vs
+$28m
+
+4.18% end-2025; 5.31% on
+5 Oct
+
+EQIX
+bookings
++35%
+
+10-year
+5.03%
+
+Exhibit 1. The five digital REITs against the S&P 500 in 2026 (31 December 2025 = 100), with data centres minus
+towers in points
+
+EQIX 139
+
+DLR 112
+
+AMT 115
+
+CCI 102
+
+SBAC 98
+
+SPX 108
+
+9 Oct:
+CCI +15.6%,
+AMT +9.3%
+
+140
+139
+120
+
+115
+112
+108
+102
+100
+98
+
+80
+
+gap +45.5 pts
+on 24 Jul,
+now +20.7
+
+Data centres minus towers (pts)
+
+40
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, prices only. Lower panel: the average of EQIX and DLR,
+rebased, minus the average of AMT, CCI and SBAC. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOWERS AND DATA CENTRES
+
+1 OF 6
+
+1.0 Two Landlords, Two Years
+DC +25.5,
+towers +4.7
+(rebased)
+
+Racks up, towers flat
+
+Towers and data centres are both digital real estate, and in 2026 they had nothing else in common. The
+data-centre pair (Equinix and Digital Realty) ended Wednesday 25.5% above where it started; the three
+tower REITs 4.7%. The gap opened in the first half, when hyperscaler spending pushed data-centre
+rents up and the loss of EchoStar as a tenant pushed tower growth to zero, and peaked at 45.5 points on
+24 July. It has since halved. The towers bottomed on 1 October, four days before the ten-year yield
+peaked at 5.31%, and have risen 26.8% since, while Digital Realty is 1.6% lower and the S&P 500
+3.8% lower. Two things changed the tower story in October: bond yields stopped rising, and SpaceX
+agreed on 8 October to buy Grain’s 800 MHz licences, ground spectrum that needs ground sites. The
+next day, as the carriers fell (Andra Markets 2026-263), Crown Castle rose 15.6%, American Tower
+9.3% and SBA 7.3%. The market priced a fourth network as a new tenant.
+
+1 Oct: the
+low, as the
+10-year peaked
+
+Exhibit 2. Revenue growth in the third quarter of 2026 on a year earlier, by business (%)
++21.0%
+
+Digital Realty (total)
++17.4%
+
+AMT data centres (CoreSite)
++13.3%
+
+SBA international
+Equinix (total)
+
++11.0%
+
+AMT Latin America
+
++10.4%
++5.9%
+
+AMT Europe
+AMT US & Canada
+
+−3.3%
+
+SBA domestic
+
+−3.4%
+
+Crown Castle (US)
+
+abroad and
+in racks:
+growth
+
+−4.5%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Sources: third-quarter 2026 releases of American Tower (27 October), Crown Castle (21 October), SBA (2 November), Equinix (28
+October) and Digital Realty (29 October), 8-K exhibits via SEC EDGAR. AMT segment property revenue; CCI site rental revenue; SBA
+site leasing revenue; EQIX and DLR total revenue. Reported currency.
+
+2.0 Towers: EchoStar Leaves, SpaceX Arrives
+AMT US
+cancellations
+$63m vs $28m
+
+Churn, then a new tenant
+
+The tower year was decided by one customer. After EchoStar sold its spectrum, its DISH network
+stopped paying for sites, and the cancellations arrived in 2026. At American Tower, US cancellations
+were $63 million in the third quarter against $28 million a year earlier, wiping out colocations and
+contractual escalators: organic US billings growth was 0.0%. Crown Castle lost $61 million of billings
+to DISH terminations and its site rental revenue fell 4.5%; excluding DISH its organic growth was
+3.8%. SBA puts EchoStar churn at about $56 million this year and its domestic leasing revenue fell
+3.4%. On 23 November American Tower agreed a settlement under which it expects $525 million in
+cash by 31 December from the trust the FCC set up from EchoStar’s spectrum sales, subject to the
+bankruptcy court. The companies have also been reshaping themselves: Crown Castle sold its fibre and
+small-cell businesses and is now a pure US tower company; SBA sold its towers in Chile and Ecuador
+and agreed to sell Peru; American Tower is selling Canada. The churn is a one-time step down, not a
+trend.
+
+$525m from
+the FCC
+trust
+
+Exhibit 3. American Tower, US & Canada: what moved tenant billings in the third quarter of 2026 ($ million)
+
++25
+
+Colocations and amendments
+New sites
+
+0
+
+Other
+
+0
+
+Cancellations
+
+net: zero
+
++38
+
+Escalations
+
+−63
+
+−60
+
+−40
+
+−20
+
+0
+
++20
+
++40
+
+Source: American Tower third-quarter 2026 release (8-K of 27 October 2026) via SEC EDGAR, revenue components table. Prior-year
+tenant billings $1,275m; organic tenant billings $1,275m; organic growth 0.0% against 3.9% a year earlier.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOWERS AND DATA CENTRES
+
+2 OF 6
+
+3.0 Data Centres: AI Leasing at a Record
+DLR: 267 MW
+signed at
+100% share
+
+Bookings, backlog, rents
+
+Demand for data-centre space is the strongest it has been. Equinix, which rents cabinets and sells the
+connections between them, signed annualized gross bookings of $533 million in the third quarter, up
+35%, grew interconnection revenue 10% and plans nearly 40% more cabinets for 2026 than it first
+expected. Digital Realty, which leases whole halls to the hyperscalers, signed $855 million of annual
+rent at full share, $627 million at its own share, for 185 megawatts; the largest blocks were in AsiaPacific at $297 per kilowatt a month and the Americas at $264. Its backlog of signed leases not yet
+paying is a record $2.5 billion, with a 17-month lag to commencement, and renewals were signed
+11.8% above expiring cash rents; it has lifted its renewal guidance from 6-8% in February to 10-12%.
+Northern Virginia, its largest market, is 99.0% occupied. The leasing supports what we said in Andra
+Markets 2026-193: the buildings are full, and the question is the cost of the next ones.
+Exhibit 4. Digital Realty: new leases signed in the third quarter of 2026 at its share, by region and size (megawatts)
+0-1 MW (retail colocation)
+
+> 1 MW (hyperscale)
+
+80.0
+
+73.2
+64.0
+
+60.0
+
+renewals
++11.8% cash
+the big
+blocks are
+hyperscale
+
+40.0
+23.1
+
+20.0
+
+11.6
+
+0.0
+
+6.5
+
+6.4
+
+Americas
+
+EMEA
+
+Asia-Pacific
+
+Source: Digital Realty third-quarter 2026 earnings release and supplement (8-K of 29 October 2026) via SEC EDGAR. Excludes
+interconnection ($22m) and other space. Annualized GAAP base rent: Americas $243m, EMEA $78m, Asia-Pacific $283m.
+
+4.0 Power: The Binding Constraint
+
+Sites wait for the grid
+
+Electricity, not demand, limits how fast the landlords can deliver. On 22 December PJM, the grid
+PJM 2029/30:
+serving Northern Virginia, said its 2029/30 capacity auction cleared at the cap of $337.83 a megawatt$337.83 cap,
+ort
+sh
+MW
+3
+day and 16,313 megawatts short of its reliability requirement, and blamed load growth driven mainly
+16,31
+by data centres (Andra Markets 2026-374). Politics has hardened too: voters backed restrictions on
+data centres in 38 of 39 local measures in November (Andra Markets 2026-91), and a federal law
+signed on 3 December makes developers plan and pay for their power. The landlords are adapting by
+buying sites with power attached and paying for the grid: Equinix will fund all grid costs for its
+Hampton, Georgia campus under a 20-year commitment. Digital Realty has 1,464 megawatts under
+construction, 63% leased, at expected stabilised yields of 11.6%, and spent $742 million on land in the
+quarter, including a site near Indianapolis for more than a gigawatt. Power with a permit is now the
+scarce asset, and the incumbents own most of it.
+Exhibit 5. Digital Realty: IT capacity under construction at 30 September 2026 and share pre-leased, by market
+(megawatts)
+Under construction
+400
+
+of which leased (approx.)
+
+390
+332
+
+317
+
+300
+
+260
+212
+
+200
+
+199
+
+211
+
+192
+
+142
+
+107
+
+100
+0
+
+25
+
+0
+
+N. Virginia
+
+Charlotte
+
+Atlanta
+
+Other Americas
+
+EMEA
+
+Asia-Pacific
+
+Source: Digital Realty third-quarter 2026 supplement, development lifecycle (8-K of 29 October 2026) via SEC EDGAR; 100% share
+including joint ventures. Pre-leased: Northern Virginia 85%, Charlotte 94%, Atlanta 0%, other Americas 82%, EMEA 12%, Asia-Pacific
+75%; total 63%.
+
+5.0 The Cost of Capital at a 5% Treasury
+EQIX: 6.30%
+→ 4.77% in €
+
+What the new money costs
+
+The ten-year Treasury ended 2025 at 4.18%, peaked at 5.31% on 5 October and closed Wednesday at
+5.03%, with the Fed at 4.00-4.25% after hikes in September and December and futures pricing more
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOWERS AND DATA CENTRES
+
+3 OF 6
+
+Atlanta:
+192 MW,
+0% leased
+1,464 MW,
+63% leased
+
+(Andra Markets 2026-305). Every landlord has refinanced into it. American Tower sold dollar notes
+due 2036 at 5.75% and euro notes due 2034 at 4.50%; SBA paid 5.45% for 2033 money; Equinix sold
+$750 million of 2034 notes at 6.30% on 14 December and swapped them into euros at about 4.77%.
+Euro funding is the cheaper door, and all five use it. Equity is the other source: Digital Realty raised
+$2.9 billion through its at-the-market programme this year at an average $185.98, above Wednesday’s
+price, and $1.4 billion of cornerstone money for a perpetual fund of stabilised hyperscale buildings.
+Against a 5.03% Treasury, Equinix’s AFFO yield of 4.1% only works if AFFO keeps growing in
+double digits; Digital Realty’s 4.8% sits just under the bond, and SBA’s 6.5% is the only clear
+premium.
+Exhibit 6. AFFO yield on 2026 guidance against the 10-year Treasury, close of 23 December 2026 (%)
+AFFO yield
+
+only SBAC
+clearly above
+the bond
+
+10-year Treasury
+
+6.5%
+
+6.0%
+5.0%
+
+5.5%
+
+5.0%
+
+5.1%
+
+5.0%
+
+4.8%
+
+5.0%
+
+DLR ATM
+$2.9bn at
+$185.98
+
+5.0%
+4.1%
+
+4.0%
+
+2.0%
+
+0.0%
+
+SBA
+
+American Tower
+
+Crown Castle
+
+Digital Realty
+
+Equinix
+
+Sources: Yahoo Finance closes of 23 December 2026; full-year 2026 AFFO per share guidance midpoints from third-quarter releases via
+SEC EDGAR (Digital Realty: core FFO excluding net promote); 10-year Treasury 5.03% (CBOE; FRED DGS10 5.02% on 22
+December). Andra Markets arithmetic.
+
+Exhibit A. What the landlords paid for new money in the second half of 2026
+
+Issuer
+
+Date
+
+Instrument
+
+Coupon or price
+
+SBA
+
+23 Jul
+
+$1.35bn 2030, $1.35bn 2031, $0.8bn 2033
+
+4.875%, 5.150%, 5.450%
+
+American Tower
+
+14 Sep / 9 Nov
+
+$ notes due 2031, 2033, 2036 (tapped)
+
+5.300%, 5.560%, 5.750%
+
+Digital Realty
+
+Oct
+
+€1bn notes due 2036; CHF510m 2029-36
+
+Equinix
+
+9 Nov
+
+€2.5bn notes due 2028-2038
+
+4.150% to 5.450%
+
+American Tower
+
+25 Nov
+
+€600m 2031, €600m 2034
+
+4.200%, 4.500%
+
+Equinix
+
+14 Dec
+
+$750m notes due 2034, swapped to euros
+
+Digital Realty
+
+Jan-Sep
+
+15.9m shares through the ATM
+
+5.125%; 1.68-2.42%
+
+6.300% (≈ 4.77% in €)
+$185.98 average
+
+Sources: 8-Ks of SBA (24 July), American Tower (14 September, 9, 16 and 25 November), Equinix (9 November and 14 December) and
+Digital Realty’s third-quarter release (29 October 2026), via SEC EDGAR.
+
+6.0 Results and Guidance
+DLR guide
+raised four
+times
+
+Raised, raised, raised
+
+The third-quarter results confirmed the split. Equinix grew AFFO per share 18% to $11.64, helped by a
+one-off fee from its atNorth joint venture, and raised its full-year guide for the third quarter running, to
+$43.71-44.11, 14-15% growth. Digital Realty’s core FFO per share rose 11.1% to $2.10 and its guide
+has gone up at every report, from $7.90-8.00 in February to $8.30-8.35. Among the towers, Crown
+Castle’s AFFO per share rose 11% to $1.24 because the sale proceeds cut its interest bill and share
+count, not because its business grew; American Tower’s rose 3.2% to $2.87, its data-centre unit lifting
+the property revenue guide for the third time; SBA’s fell 3.3% to $3.19, though it raised its full-year
+AFFO guide by $0.08. The dividends tell the same story: American Tower raised its payout 5.3% to
+$1.79 a quarter, Crown Castle held $1.0625 after resetting it, and SBA pays $1.25. The spending
+behind the growth is large: Equinix expects $5 to $6 billion of capital expenditure this year and Digital
+Realty $4.25 to $4.75 billion of development net of partners, at stabilised yields it puts above 10%,
+against about $1.8 billion at American Tower, $695 million of it in data centres. A 10% yield on a new
+building is twice the Treasury, which is why the data-centre landlords keep building at 5% money and
+the towers, with less to build, return cash instead. Data centres grow their earnings; towers buy theirs
+back.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOWERS AND DATA CENTRES
+
+4 OF 6
+
+SBAC AFFO/
+share −3.3%
+
+Exhibit 7. AFFO (or core FFO) per share, third quarter of 2026 on a year earlier (%)
+
+20.0%
+
+CCI: fewer
+shares, less
+interest
+
++18.0%
+
+15.0%
++11.1%
+
++10.7%
+
+10.0%
+
+5.0%
+
++3.2%
+
+0.0%
+−3.3%
+
+−5.0%
+Equinix
+
+Digital Realty
+
+Crown Castle
+
+American Tower
+
+SBA
+
+Sources: third-quarter 2026 releases via SEC EDGAR. Equinix diluted AFFO per share (12% excluding the atNorth fee, normalized and
+at constant currency); Digital Realty core FFO per share excluding net promote ($2.10 against $1.89); Crown Castle AFFO per share
+($1.24 against $1.12); American Tower AFFO per share ($2.87); SBA AFFO per share ($3.19 against $3.30).
+
+Exhibit B. The third quarter of 2026 and the full-year guides
+
+REIT
+
+Revenue
+
+Change
+
+Adj. EBITDA
+
+Change
+
+2026 AFFO/share guide
+
+Equinix
+
+$2,571m
+
++11%
+
+$1,321m
+
++15%
+
+$43.71-44.11 (raised)
+
+Digital Realty
+
+$1.9bn
+
++21%
+
+$978m
+
++13%
+
+$8.30-8.35 core FFO (raised)
+
+American Tower
+
+$2,785m
+
++2.5%
+
+$1,832m
+
++0.9%
+
+$11.04-11.16 (raised)
+
+Crown Castle
+
+$966m site rental
+
+−4.5%
+
+$673m
+
+−6%
+
+$4.54-4.66 (raised)
+
+SBA
+
+$665m site leasing
+
++1.4%
+
+$488m
+
+−1.1%
+
+$12.15-12.37 (raised)
+
+Sources: third-quarter 2026 releases (8-K exhibits) via SEC EDGAR. Crown Castle excludes the fibre business, in discontinued
+operations to 30 April 2026. Measures as each company defines them.
+
+7.0 Valuation and Our Reading
+EQIX 24.2x,
+DLR 20.9x,
+AMT 18.1x
+
+Paying for growth at 5%
+
+The market pays for growth even at a 5% Treasury. Equinix trades at 24.2 times its 2026 AFFO guide,
+Digital Realty at 20.9 times core FFO, Crown Castle at 19.7, American Tower at 18.1 and SBA at 15.4.
+Leverage runs the other way: SBA carries 6.4 times net debt to EBITDA and Crown Castle about 6.5,
+against 4.9 at American Tower, 5.2 at Digital Realty and about 4.1 at Equinix. We prefer Equinix:
+interconnection is the part of the AI build that does not depend on one tenant, its balance sheet is the
+strongest, and it is growing AFFO three times faster than the towers. Among towers we prefer
+American Tower, whose CoreSite data centres grow 17% and whose EchoStar cash is close. Digital
+Realty is the more leveraged bet on hyperscale; it is 14.8% below its April high and funds itself with
+shares issued above today’s price. The risks are the ten-year above 5.31%, a hyperscaler pause, and for
+the towers a SpaceX network that prefers satellites to sites. A ten-year back at 4.5% would help the
+towers most: they have the longest leases and the least growth.
+Exhibit C. Valuation at the close of 23 December 2026
+
+REIT
+
+Price
+
+2026
+
+Mkt value
+
+P/AFFO
+
+Div. yield
+
+Net debt/EBITDA
+
+$1,061.93
+
++38.6%
+
+$105bn
+
+24.2x
+
+1.9%
+
+≈ 4.1x
+
+Digital Realty
+
+$173.76
+
++12.3%
+
+$66bn
+
+20.9x
+
+2.8%
+
+5.2x
+
+Crown Castle
+
+$90.51
+
++1.8%
+
+$39bn
+
+19.7x
+
+4.7%
+
+≈ 6.5x
+
+American Tower
+
+$201.18
+
++14.6%
+
+$93bn
+
+18.1x
+
+3.6%
+
+4.9x
+
+SBA
+
+$189.05
+
+−2.3%
+
+$20bn
+
+15.4x
+
+2.6%
+
+6.4x
+
+Equinix
+
+Sources: Yahoo Finance closes; shares from 10-Q covers (AMT 463.8m, CCI 425.5m, SBAC 104.4m, EQIX 99.0m) and Digital Realty’s
+supplement (374.9m at 30 September plus 3.4m issued for Teraco); guidance midpoints as in Exhibit B; dividends annualize the latest
+quarterly payment. Leverage as reported by AMT, SBA and DLR; Crown Castle and Equinix are Andra Markets arithmetic on annualized
+third-quarter EBITDA.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOWERS AND DATA CENTRES
+
+5 OF 6
+
+SBAC 15.4x:
+cheapest,
+6.4x levered
+
+Exhibit 8. Change in 2026 to 23 December: digital landlords, builders and the market (%)
+
+Iron Mountain
+
++38.7%
+
+Equinix
+
++38.6%
++14.6%
+
+American Tower
+Digital Realty
+
++12.3%
+
+Real estate (XLRE)
+
++10.6%
++7.8%
+
+S&P 500
+
++1.8%
+
+Crown Castle
+Cellnex
+
+−2.0%
+
+SBA
+
+−2.3%
+−21.9%
+
+Core Scientific
+Applied Digital
+
+landlords
+beat the
+builders
+
+−52.8%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, prices only. Cellnex in euros. Andra Markets arithmetic.
+
+Exhibit D. What to watch in the first quarter of 2027
+
+When
+
+Event
+
+What to look for
+
+by 31 Dec
+
+EchoStar settlement cash to American Tower
+
+$525m from the FCC trust, court approval
+
+27 Jan
+
+Federal Reserve decision
+
+a third hike, and the ten-year against 5.31%
+
+Feb
+
+Q4 results and 2027 guides
+
+AFFO growth at 5% money; tower churn after DISH
+
+Feb-Mar
+
+Hyperscaler capex guides for 2027
+
+whether $720-740bn of 2026 spending grows
+
+from Mar
+
+PJM backstop procurement
+
+who pays for the 16,313 MW shortfall
+
+2027
+
+SpaceX’s 800 MHz network
+
+whether it leases ground sites or relies on satellites
+
+Sources: American Tower 8-K of 23 November 2026; Andra Markets 2026-305, 2026-178 and 2026-374. Results dates follow each
+company’s usual schedule and are not yet confirmed.
+
+reading: data centres won 2026 on leasing, towers lost it to one tenant
+and won back october. own equinix and american tower; power and the
+ten-year set the pace
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: the third-quarter 2026 releases and supplements of American
+Tower (27 October), Crown Castle (21 October), SBA Communications (2 November), Equinix (28 October) and Digital Realty (29
+October); the 10-Q covers for share counts; and the 8-Ks on debt issues, dividends and the EchoStar settlement listed in Exhibit A and
+Exhibit D. The ten-year yield is FRED (DGS10) to 22 December and the CBOE close (5.03%) for 23 December; the Fed path follows
+Andra Markets 2026-305. Secondary: the PJM auction result, the 3 December power law and the November ballot measures are as
+reported in Andra Markets 2026-374 and 2026-91; the reading of the 9 October tower rally as a response to SpaceX’s 800 MHz deal is
+ours, not the companies’. Baskets, multiples, yields, leverage for Crown Castle and Equinix and the leased megawatts in Exhibit 5
+(applied from DLR’s percentages) are Andra Markets arithmetic; share prices are Yahoo Finance closes, price only. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. American Tower, Crown Castle, SBA Communications, Equinix, Digital Realty (8-K, 10-Q via SEC EDGAR);
+FRED; Yahoo Finance; Cboe; Andra Markets 2026-91, 2026-178, 2026-193, 2026-263, 2026-293, 2026-305 and 2026-374.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOWERS AND DATA CENTRES
+
+6 OF 6

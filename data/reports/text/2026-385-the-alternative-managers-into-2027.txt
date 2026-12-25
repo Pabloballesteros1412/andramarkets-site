@@ -1,0 +1,902 @@
+Andra Markets · Global Markets Research
+Equities · Alternative Asset Managers
+
+Thematic Research
+Report No. 2026-385 · Thursday, 24 December 2026
+
+Sector Review · Fundraising, private credit, the wealth and 401(k) channels, realisations and valuation
+
+The Alternative Managers into
+2027: The 401(k) Door Opens,
+the Queues Shorten
+Blackstone, KKR, Apollo, Brookfield, Ares and Carlyle lost a fifth of their value on average
+in 2026 while their fee earnings grew. Since our review of 15 December, a federal rule has
+opened 401(k) plans to private assets, the queues at the private credit funds have shortened
+again and Blackstone has said its fourth-quarter exits are the year’s best. This report reads
+what is new, and what the prices now assume.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The six managers are down 22.1% on average this year, against a 7.8% gain for
+401(k) rule:
+in force
+16 Feb 2027
+
+the S&P 500. Carlyle is down 38.3%, KKR 27.0%, Blackstone 26.3%, Apollo 20.1% and Ares 19.1%;
+only Brookfield, at −1.4%, is close to flat. Three things have changed since our last review (Andra
+Markets 2026-262). The Labor Department published a final rule on 10 December that gives 401(k)
+fiduciaries a safe harbour for funds holding private assets, from 16 February. Fourth-quarter requests to
+sell fell at Apollo’s and HPS’s lending funds, to 13.3% and 9.4% of shares. And Blackstone said on 22
+December that its realised performance revenue and investment income for the quarter already exceed
+$1.175 billion, more than twice the third quarter’s. The shares have risen 2.3% to 8.6% since 14
+December. The year’s two worries, the wealth channel and the missing exits, are both easing. We add
+Apollo to Brookfield and KKR; Carlyle needs fee growth first.
+Six managers, 2026
+
+Q4 requests to sell
+
+Blackstone Q4
+
+401(k) safe harbour
+
+−22.1%
+
+13.3%, 9.4%
+
+realisations
+
+16 Feb
+
+average; CG −38.3%,
+BAM −1.4%; S&P +7.8%
+
+ADS and HLEND, from
+14.8% and 11.4%
+
+> $1.18bn
+to 22 Dec; Q3 $517m
+
+six −22.1%
+S&P +7.8%
+
+BX Q4 exits
+> $1.175bn
+
+final rule of 10 Dec, 91 FR
+81280
+
+Exhibit 1. Brookfield, Blackstone, KKR and Carlyle against the S&P 500 in 2026 (31 December 2025 = 100), with
+the six managers’ average gap in points
+BAM (R1) 99
+
+BX (R1) 74
+
+KKR (R1) 73
+
+CG (R1) 62
+
+12 March:
+lows for BX,
+KKR, APO, ARES
+
+S&P 500 (R1) 108
+108
+
+100
+99
+80
+
+74
+73
+
+the March redemption scare
+
+16 Dec: Carlyle’s low
+
+Six managers minus S&P 500 (pts)
+
+gap now
+−29.8 pts
+
+62
+60
+
+0
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, prices only. Lower panel: equal-weighted average of BX,
+KKR, APO, BAM, ARES and CG, rebased, minus the S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS INTO 2027
+
+1 OF 6
+
+1.0 The Shares
+since 15 Sep:
+CG −11.9%
+BAM +12.7%
+
+Worse than the funds they run
+
+Five of the six peaked in January, four hit their lows on 12 March during the run on private credit
+funds, and the Fed’s hikes gave the selling a second leg: since 15 September Carlyle has lost 11.9%,
+Blackstone 10.4%, Apollo 8.9% and KKR 7.0%, against 2.7% for the S&P 500. On 10 December, the
+day after the second hike, all six fell between 4.6% and 5.8%. Brookfield is the exception in both legs,
+up 12.7% since September, because its money is mostly institutional and in infrastructure, which a
+world short of power keeps paying for. Carlyle is the new worst of the group: its shares hit a low of
+$35.32 on 16 December, 40.3% below where they began the year and 46.6% below their January high.
+The bounce since 14 December has been led by Apollo (+8.6%) and KKR (+6.7%); Carlyle and
+Blackstone have lagged the market’s 5.6%.
+
+10 Dec: all six
+−4.6% to −5.8%
+
+Exhibit 2. Share price change in 2026 to 23 December: the managers, listed private credit, high yield and the S&P
+500 (%)
+Carlyle (CG)
+Blue Owl (OWL)
+
+−38.3%
+
+managers fell
+more than the
+loans they hold
+
+−36.5%
+
+TPG
+
+−27.3%
+
+KKR
+
+−27.0%
+
+Blackstone (BX)
+
+−26.3%
+−20.1%
+
+Apollo (APO)
+
+−19.1%
+
+Ares (ARES)
+
+−14.7%
+
+BDC fund (BIZD)
+
+−8.5%
+
+Brookfield Corp (BN)
+
+−5.5%
+
+High yield (HYG)
+
+−1.4%
+
+Brookfield AM (BAM)
+
++7.8%
+
+S&P 500
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
+Source: Yahoo Finance closes, 31 December 2025 and 23 December 2026, prices only. OWL is Blue Owl and TPG is TPG Inc., shown for
+comparison; BIZD is the VanEck BDC Income ETF; HYG the iShares iBoxx $ High Yield Corporate Bond ETF; BN is Brookfield
+Corporation. Andra Markets arithmetic.
+
+2.0 The 401(k) Door
+$10.8tn in
+401(k)s
+
+The largest change since our last review is in Washington. On 8 December the Labor Department
+finalised its rule on choosing investments for workplace savings plans, published in the Federal
+Register on 10 December and in force from 16 February 2027. It implements the President’s August
+2025 order on alternative assets: a plan fiduciary who weighs six factors (performance, fees, liquidity,
+valuation, the benchmark and complexity) and acts on a reasoned judgment is deemed to have met the
+duty of prudence, including when the fund chosen, such as a target-date fund, holds private equity or
+private credit. The draft of March drew more than 47,000 comments. The prize is large and slow:
+401(k) plans hold about $10.8 trillion, InvestmentNews reported, but sponsors fear lawsuits more than
+they want new asset classes, and the safe harbour covers the default funds, not brokerage windows. We
+expect the first money through target-date funds built with partners, which Blackstone, Apollo and
+KKR already have, and little of it before 2028.
+
+3.0 The Fees
+9-month FRE:
+KKR +29%
+APO +26%
+BX +17%
+
+A safe harbour, from 16 February
+
+Growing, except at Carlyle
+
+Fee-related earnings, the part of a manager’s profit that comes from management fees, kept rising at
+five of the six. Over the first nine months KKR’s grew 29%, Apollo’s 26% and Blackstone’s 17%, and
+Brookfield’s and Ares’s rose 15% and 11% in the third quarter (Andra Markets 2026-262). Carlyle,
+which we did not cover then, is the outlier. Its fee-related earnings fell 6% to $293 million in the third
+quarter, below the $323 million analysts expected, Bloomberg reported, and were flat over nine
+months; fee-earning assets fell 1% to $330 billion as buyout funds returned money faster than new
+ones charged fees. Its inflows were $10.8 billion, against $63.3 billion at Blackstone. Carlyle earns
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+six factors:
+fees, liquidity,
+valuation...
+
+THE ALTERNATIVE MANAGERS INTO 2027
+
+2 OF 6
+
+CG FRE −6%;
+fee-earning
+
+more from selling than from managing: distributable earnings rose 17% to $1.12 a share on exits, and
+its funds have returned almost $100 billion since the start of 2024.
+Exhibit 3. Fee-related earnings in the first nine months, 2025 against 2026 (US$ m)
+Nine months 2025
+
+KKR +29%
+APO +26%
+BX +17%
+CG +0.5%
+
+Nine months 2026
+
+4,903
+
+5,000
+4,202
+
+4,000
+
+3,546
+2,742
+
+3,000
+
+2,315
+1,838
+
+2,000
+
+950
+
+946
+
+1,000
+0
+
+AUM −1%
+
+Blackstone
+
+KKR
+
+Apollo
+
+Carlyle
+
+Sources: third-quarter 2026 earnings releases of Blackstone (22 October), KKR (9 November), Apollo (3 November) and Carlyle (5
+November), year-to-date columns. Brookfield and Ares report on other bases and are not shown.
+
+3.5 The Wealth Channel
+K-Series AUM
+$45bn, from
+$29bn
+
+Smaller cheques, newer funds
+
+Money from wealthy individuals did not stop in 2026; it moved away from private credit. KKR’s KSeries funds, its range of private equity and infrastructure vehicles for individuals, held $45 billion at
+the end of September against $29 billion a year earlier, and K-Series Private Equity led its new capital
+in the quarter. Blackstone raised $2.9 billion for BXPE, its private equity fund for individuals, $1.1
+billion for BXINFRA and $1.3 billion for BREIT in the quarter, while its credit inflows came mostly
+from insurers. Apollo said wealth inflows complemented a quarter led by institutions. The wealth
+channel is rotating from lending funds into equity and infrastructure funds, which charge more and
+lock money up longer, and which the 401(k) rule now lets into default funds.
+
+3.8 The Insurers
+APO GAAP loss
+$1.1bn in Q3
+
+Rates hit the book, not the fees
+
+Higher rates cut the other way at the two managers that own insurers. Apollo reported a GAAP net loss
+of $1.1 billion, or $1.78 a share, in the third quarter, mostly from unrealised marks on investments at
+Athene as yields rose, while its adjusted net income was $1.3 billion and spread-related earnings
+slipped 3% (Andra Markets 2026-262). Athene still took in $19 billion of annuities and funding
+agreements. The marks reverse if yields fall; the narrower spread would not, which is why a third hike
+in January matters more to Apollo and KKR than to Brookfield or Blackstone.
+Exhibit A. The six managers at the third quarter of 2026
+
+Manager
+
+AUM, 30 Sep
+
+AUM y/y
+
+Q3 inflows
+
+Q3 FRE
+
+FRE y/y
+
+Shares, 2026
+
+Blackstone (BX)
+
+$1,368bn
+
++10%
+
+$63.3bn
+
+$1,572m
+
++6%
+
+−26.3%
+
+Apollo (APO)
+
+$1,074bn
+
++18%
+
+$53.5bn
+
+$802m
+
++23%
+
+−20.1%
+
+$804bn
+
++11%
+
+$25.2bn
+
+$1,316m
+
++27%
+
+−27.0%
+
+$682bn fee-bearing
+
++13%
+
+$25bn
+
+$864m
+
++15%
+
+−1.4%
+
+Ares (ARES)
+
+$691bn
+
++16%
+
+$31.0bn
+
+$524m
+
++11%
+
+−19.1%
+
+Carlyle (CG)
+
+$479bn
+
++1%
+
+$10.8bn
+
+$293m
+
+−6%
+
+−38.3%
+
+KKR
+Brookfield AM (BAM)
+
+Sources: third-quarter 2026 earnings releases and presentations (SEC EDGAR), as in Andra Markets 2026-262 for the first five; Carlyle’s
+release of 5 November 2026. Inflows are each firm’s own definition. Share prices: Yahoo Finance, 23 December 2026.
+
+4.0 The Queues
+ADS: 14.8%
+→ 13.3%
+
+Shorter for a second quarter
+
+The fourth-quarter tender letters are in, and the queues at the large private credit funds sold to wealthy
+individuals are shorter again. Apollo Debt Solutions was asked to buy back 13.3% of its shares, down
+from about 14.8% in the third quarter and the second fall in a row; it will pay 5%, about $0.7 billion,
+and says investors who asked for money in 2026 will have received about 84% of it. HPS Corporate
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS INTO 2027
+
+3 OF 6
+
+BXPE $2.9bn
+in Q3
+
+Lending, now part of BlackRock, was asked for 9.4%, down from 11.4%, and will pay 53% of what
+was tendered, about $590 million; nearly two-thirds of the requests were resubmissions. Blackstone’s
+BCRED, with requests of about 9%, will pay about 55% (Andra Markets 2026-262). Most of the queue
+is the same investors asking again, and both letters say new money and loan repayments cover the
+payments: at ADS, repayments and $0.2 billion of new subscriptions are 182% of the quarter’s
+buybacks. The Fed’s December hike helps the funds’ income: 96% of ADS’s loans float.
+
+HLEND: full-year
+requesters got
+≈ 92% of shares
+
+Exhibit 4. Requests to sell as a share of shares outstanding, third and fourth quarters of 2026 (%)
+Q3 2026
+15.0%
+
+each pays
+5% of shares
+
+Q4 2026
+14.8%
+13.3%
+
+12.5%
+
+11.4%
+9.4%
+
+10.0%
+7.5%
+5.0%
+2.5%
+0.0%
+
+Apollo Debt Solutions (ADS)
+
+HPS Corporate Lending (HLEND)
+
+Sources: Apollo Debt Solutions BDC, letter to shareholders (Form 8-K, 21 December 2026) and Schedule TO-I/A of 5 November 2026;
+HPS Corporate Lending Fund, letter to shareholders (Form 8-K, 16 December 2026); Third-quarter ADS figure is Andra Markets
+arithmetic, as in 2026-262.
+
+Exhibit B. The fourth-quarter tender rounds at three of the largest non-traded credit funds
+
+Fund
+
+Asked,
+Q3
+
+Asked,
+Q4
+
+Apollo Debt Solutions (ADS)
+
+≈ 14.8%
+
+13.3%
+
+HPS Corporate Lending
+(HLEND)
+
+≈ 11.4%
+n/a
+
+Blackstone BCRED
+
+Share of requests
+paid
+
+NAV, 30 Nov
+
+≈ $0.7bn
+(5%)
+
+≈ 38%
+
+$23.53 a share
+
+9.4%
+
+≈ $590m
+(5%)
+
+≈ 53%
+
+$12.0bn;
+$24.29
+
+≈ 9%
+
+$2.0bn
+
+≈ 55%
+
+$41.2bn;
+$23.28
+
+Paid, Q4
+
+Sources: fund letters and Forms 8-K of 4, 16, 18 and 21 December 2026 (SEC EDGAR). ADS share of requests paid is Andra Markets
+arithmetic (5% of 13.3%). Final amounts are set at year-end NAV and reported in the first quarter.
+
+5.0 The Exits
+BX Q4 to 22 Dec
+> $1,175m;
+Q3 $517m
+
+KKR: USI sale,
+≈ $2.0bn of
+ANI in Q4
+
+The fourth quarter pays
+
+Realisations, the sales that turn paper gains into carried interest, were the missing piece of the first nine
+months at Blackstone: its realised performance revenue fell 38% in the third quarter to $464 million.
+On 22 December it said realised performance revenue and principal investment income for 1 October
+to 22 December already exceed $1,175 million, more than twice the $517 million of the third quarter,
+with the rest of the month still to come. Elsewhere exits picked up earlier. KKR’s monetisation revenue
+rose 47% in the first nine months, to $3.4 billion, and Carlyle’s carry funds returned $39.6 billion of
+proceeds in the twelve months to September, 23% more than a year before. Apollo is the exception by
+design: almost all of its profit comes from fees and its insurer’s spread, and principal investing earned
+it only $143 million in nine months. Exits lift the earnings that are paid out as dividends, so
+Blackstone’s fourth-quarter dividend should rise from the third quarter’s $1.12.
+KKR has the largest single exit of the quarter. It agreed on 31 August to sell USI Insurance Services,
+the first deal of its core private equity strategy, and said that if the sale closes in the fourth quarter it
+expects about $2.0 billion of adjusted net income from it, more than $2 a share, against $4.96 a share
+of fee-related earnings over the last twelve months. The pipeline behind the exits is large: Blackstone
+had $7.3 billion of net accrued performance revenue at the end of September, $5.84 a share, and
+Carlyle $2.1 billion. Carried interest is the profit that the market stopped paying for in 2026; a quarter
+of large exits will test whether it starts again. KKR has backed its own view: it bought back 6.2 million
+shares at an average of $92 between 30 June and 4 November, about Wednesday’s price.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS INTO 2027
+
+4 OF 6
+
+KKR monetisation
++47% YTD
+
+accrued carry:
+BX $7.3bn
+CG $2.1bn
+
+Exhibit 5. Blackstone’s realised performance revenue and principal investment income, by quarter (US$ m)
+
+a floor,
+not the
+final number
+
+1,175
+
+1,200
+1,000
+807
+
+800
+600
+
+517
+
+400
+200
+0
+
+Q3 2025
+
+Q3 2026
+
+Q4 2026, to 22 Dec
+
+Sources: Blackstone third-quarter 2026 earnings release (Form 8-K, 22 October 2026); Blackstone intra-quarter realisation update
+(Form 8-K, 22 December 2026), which gives a floor of $1,175m for 1 October to 22 December. Third-quarter bars add realised
+performance revenues and realised principal investment income.
+
+6.0 What the Shares Assume
+CG 10x FRE;
+8.9x DE
+
+Ten to twenty-six times fees
+
+After the December bounce Blackstone trades at about 22 times its trailing fee-related earnings a share,
+KKR at 19 and Brookfield at 25; on annualised third-quarter earnings Apollo is at 14 times adjusted
+net income and Ares at 26 times after-tax realised income. Carlyle is far cheaper, at about 10 times its
+fee-related earnings over the last four quarters and 8.9 times its distributable earnings, with a 3.8%
+yield. Those are Andra Markets arithmetic, not the companies’ multiples. Carlyle’s board is betting on
+a recovery: on 15 December it agreed awards for chief executive Harvey Schwartz over 10.5 million
+shares, most of them granted on 4 January, worth about $383 million at Wednesday’s close, 5 million
+of which vest only if the shares rise by 20% to 75% from the price at grant, and set up a new carried
+interest pool for its executives. Cheap on earnings, Carlyle is priced for fees that do not grow, and the
+third quarter gave the market no reason to disagree.
+
+CEO award:
+10.5m shares
+
+Exhibit C. The managers’ multiples on 23 December 2026 (Andra Markets arithmetic)
+
+Manager
+
+Earnings measure
+
+Per share Basis
+
+Price
+
+Multiple
+
+Dividend yield
+
+Blackstone (BX)
+
+FRE
+
+$5.20 LTM
+
+$113.54
+
+21.8x
+
+3.9%
+
+KKR
+
+FRE
+
+$4.96 LTM
+
+$93.00
+
+18.8x
+
+0.8%
+
+Brookfield AM (BAM)
+
+FRE
+
+$2.05 LTM
+
+$51.65
+
+25.2x
+
+3.9%
+
+Apollo (APO)
+
+adj. net income
+
+$8.28 Q3 × 4
+
+$115.67
+
+14.0x
+
+1.9%
+
+Ares (ARES)
+
+realised income
+
+$5.04 Q3 × 4
+
+$130.69
+
+25.9x
+
+4.1%
+
+Carlyle (CG)
+
+FRE
+
+$3.51 LTM
+
+$36.49
+
+10.4x
+
+3.8%
+
+Sources: per-share earnings from the companies’ third-quarter 2026 releases (Carlyle: $1,241m of fee-related earnings over four quarters
+on 353.7m shares, Andra Markets arithmetic); Yahoo Finance closes and dividend history to 23 December 2026. FRE: fee-related
+earnings; LTM: last twelve months. Yields annualise the latest quarterly dividend. Measures differ and are not strictly comparable.
+
+Exhibit 6. Price to trailing fee-related earnings a share on 23 December 2026 and on 14 December 2026 (times)
+14 Dec 2026
+25.0x
+
+24.2x
+
+Brookfield
+the dearest,
+Carlyle the
+cheapest
+
+23 Dec 2026
+25.2x
+21.3x
+
+21.8x
+
+20.0x
+
+18.8x
+
+17.6x
+
+15.0x
+10.2x
+
+10.0x
+
+10.4x
+
+5.0x
+0.0x
+
+Brookfield AM
+
+Blackstone
+
+KKR
+
+Carlyle
+
+Sources: Yahoo Finance closes; fee-related earnings a share over the four quarters to September 2026 from the companies’ releases
+(Blackstone $5.20, KKR $4.96, Brookfield $2.05; Carlyle $3.51, Andra Markets arithmetic). 14 December multiples as in Andra Markets
+2026-262.
+
+BAM: 25x for
+15% growth
+
+Brookfield’s premium is the price of steadiness. Its fee-bearing capital grew 13% to $682 billion on
+institutional money for infrastructure, and on 22 December it sold 65% of a $3.4 billion hydroelectric
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS INTO 2027
+
+5 OF 6
+
+portfolio, most of whose output is sold to a technology company under 20-year contracts, to a vehicle
+of ArcLight and North Carolina’s state investment authority. It is the one manager the market has not
+asked to prove anything this year.
+Exhibit D. What to watch, January to February 2027
+
+Date
+
+Event
+
+Why it matters
+
+31 Dec
+
+Q4 tender prices set at year-end NAV
+
+final amounts paid at ADS, HLEND, BCRED
+
+26-27 Jan
+
+FOMC
+
+a third hike raises floating loan yields and annuity
+costs
+
+Late JanFeb
+
+Q4 results: BX, KKR, APO, ARES, BAM,
+CG
+
+the size of the exits, and 2027 fundraising
+
+16 Feb
+
+401(k) safe harbour takes effect
+
+the first target-date funds with private assets
+
+Feb-Mar
+
+Q1 2027 tender offers
+
+a third quarter of shorter queues, or not
+
+Sources: Federal Reserve 2027 FOMC calendar; Federal Register, 91 FR 81280 (10 December 2026); fund letters; usual reporting
+timetables. Dates other than the FOMC and the rule are indicative.
+
+7.0 Our Reading
+add APO to
+BAM and KKR
+
+Buy the fees as the worries fade
+
+A week ago we preferred the managers that raise money from institutions, Brookfield and KKR, and
+waited on the wealth channel. The news since has gone the managers’ way: the queues are shorter, the
+payments are covered by repayments, the exits have returned and the 401(k) rule is final. We now add
+Apollo to Brookfield and KKR: its fee earnings are growing fastest after KKR’s, Athene funds it
+without a queue, and its lending funds are the ones whose requests are falling. Blackstone is the
+cleanest way to own a recovery in exits but already trades at 22 times fees. Carlyle is cheap for a
+reason, and we would wait for fee growth before buying it.
+What would make us more cautious is a reversal in the tender rounds of the first quarter, or a third hike
+that squeezes the annuity spread at Apollo and KKR further (Andra Markets 2026-262). What would
+make us more constructive on the whole group is the first 401(k) sponsor of size to put private assets in
+its default fund: that would turn a rule into a flow.
+
+reading: fees grew all year and the two worries, the queues and the
+missing exits, are fading. add apollo to brookfield and kkr; carlyle is
+cheap but needs fees that grow
+Methodology and Source Notes
+Method. Company figures are from the third-quarter 2026 earnings releases and presentations of Blackstone, KKR, Apollo, Ares,
+Brookfield Asset Management and Carlyle, Blackstone’s Form 8-K of 22 December 2026 and Carlyle’s Form 8-K of 18 December
+2026, all on SEC EDGAR. Tender figures are from the letters and Forms 8-K of Apollo Debt Solutions BDC (21 December), HPS
+Corporate Lending Fund (16 and 23 December) and Blackstone Private Credit Fund (4 and 21 December). The 401(k) rule is from the
+Federal Register (91 FR 81280, 10 December 2026, effective 16 February 2027). Share prices are Yahoo Finance daily closes to 23
+December 2026, prices only. Multiples, yields, rebased indices and the value of the Carlyle award are Andra Markets arithmetic. Not
+checked against a primary source: the comment count and the $10.8 trillion of 401(k) assets (InvestmentNews, from the Investment
+Company Institute); analysts’ expectations for Carlyle (Bloomberg); third-quarter figures for Brookfield, Ares and BCRED taken from
+Andra Markets 2026-262. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Blackstone; KKR; Apollo Global Management; Ares Management; Brookfield Asset Management; Carlyle Group;
+Apollo Debt Solutions BDC; HPS Corporate Lending Fund; Blackstone Private Credit Fund (all SEC EDGAR); US Department of
+Labor and Federal Register; Federal Reserve; Yahoo Finance; InvestmentNews; Bloomberg; Andra Markets 2026-53, 2026-180, 2026262, 2026-322 and 2026-341.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ALTERNATIVE MANAGERS INTO 2027
+
+6 OF 6
+
+the risk: a
+third hike and
+slow sponsors
+what would
+change our view

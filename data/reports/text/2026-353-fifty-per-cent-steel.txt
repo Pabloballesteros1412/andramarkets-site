@@ -1,0 +1,1008 @@
+Andra Markets · Global Markets Research
+Equities · Steel
+
+Thematic Research
+Report No. 2026-353 · Thursday, 24 December 2026
+
+Equities · Steel prices, trade walls and steelmakers, closes of Wednesday 23 December
+
+Fifty Per Cent Steel: US Prices
+at a Four-Year High, and the
+Profits Went to the Mini-Mills
+America’s 50% tariff and a slow, steady fall in imports took US hot-rolled coil to $1,416 a
+short ton, its highest since 2022. Europe built a wall of its own, China cut output and
+exported nearly as much as ever. This report covers prices, the three trade regimes, Nippon
+Steel’s US Steel, Nucor, Steel Dynamics, Cleveland-Cliffs and ArcelorMittal, results and
+valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The CME Midwest hot-rolled coil contract settled at $1,416 a short ton on 23
+
+2026 avg
+$1,154, +36%
+on 2025
+
+December, 51.4% higher on the year and the highest since 2022; Nucor has raised its spot price for 22
+weeks in a row, to $1,385. The 50% Section 232 tariff keeps imports out, so the gains stay with
+whoever melts steel in America. Nucor’s shares are up 68.0% and it guides to $6.70-6.80 a share in the
+fourth quarter; Steel Dynamics is up 31.2%, but Cleveland-Cliffs, with its debt and its Canadian mills,
+only 1.6%. Nippon Steel lifted its profit forecast for US Steel to ¥230 billion. In Europe a new quota
+halved import access from 1 July and ArcelorMittal restarted every blast furnace; China made 3.1%
+less steel but still exported 106 million tonnes. We expect US hot-rolled coil at $1,200-1,450 in the
+first half and see more value in Steel Dynamics and ArcelorMittal than in Nucor at 13 times earnings.
+CME Midwest HRC, 23
+Dec
+
+Nucor, fourth-quarter
+guidance
+
+China crude steel, JanNov
+
+EU import quota from 1
+July
+
+$1,416
+
+$6.70-6.80
+
+864.0 Mt
+
+18.3 Mt
+
+a short ton; +51.4% in
+2026
+
+a share; $1.64 a year
+earlier
+
+−3.1%; exports 106.2 Mt,
+−1.4%
+
+−47%; 50% duty out of
+quota
+
+Exhibit 1. CME Midwest hot-rolled coil futures, front month, since January 2024 ($ per short ton), with the
+change on a year earlier below (%)
+
+1,416
+1,400
+
+1,200
+1,000
+
+50% tariff
+from 4 Jun
+2025
+
+800
+
+$655, July 2024
+Change on a year earlier, %
+
++56% on
+a year
+
+50
+0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+CME VIA YAHOO FINANCE, DAILY, 02JAN2024-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance (HRC=F), CME US Midwest Domestic Hot-Rolled Coil Steel (CRU) Index futures, front-month settlements, 2
+January 2024 to 23 December 2026. The contract settles on the monthly average of the CRU index. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STEEL IN 2026
+
+NUE +68.0%
+CLF +1.6%
+
+$1,416,
+highest
+since 2022
+
+CME MIDWEST HRC, FRONT MONTH (R1) 1,416
+
+22 weekly rises at Nucor
+
+HRC $1,416
+Nucor CSP
+$1,385
+
+1 OF 6
+
+1.0 Prices: The Tariff Became the Floor
+imports −13%
+through Q3
+(Nucor)
+
+Four-year high, steady climb
+
+American steel had its best year since 2021, and it came slowly. The CME contract on the Midwest
+hot-rolled coil index ended 2025 at $935 a short ton, rose to $1,048 by the end of March, $1,155 by
+June and $1,275 by September, and settled at $1,416 on Wednesday, a whisker below the year’s high
+of $1,419 in mid-December and the highest since the spring of 2022. It averaged $1,154 this year
+against $850 in 2025. Nothing dramatic drove it. The 50% Section 232 tariff, in force since 4 June
+2025 for steel from everywhere but Britain, made imports dear enough that domestic mills set the
+price; finished steel imports fell 13% in the first nine months, Nucor says, and 24% against 2024.
+Demand held up: data centres, power grids and factories built under the reshoring programme used
+plate, beams and sheet, and Steel Dynamics calls customer order activity ‘extraordinarily strong’.
+Nucor has raised its consumer spot price every week since July, to $1,385 in its letter of 21 December,
+with lead times of three to five weeks; Kallanish puts the market at $1,450-1,480. A market that rises
+$10 a week for 22 weeks is one where sellers, not buyers, set the pace.
+
+Kallanish
+$1,450-1,480
+
+Exhibit A. Steel prices at the end of 2026
+
+Price
+
+Unit
+
+23 Dec 2026
+
+End-2025
+
+Change
+
+CME Midwest HRC futures, front month
+
+$/short ton
+
+1,416
+
+935
+
++51.4%
+
+Nucor consumer spot price (CSP), HRC
+
+$/short ton
+
+1,385
+
+n.a.
+
+22 weekly rises
+
+California Steel Industries CSP, HRC
+
+$/short ton
+
+1,450
+
+n.a.
+
+n.a.
+
+Kallanish US HRC assessment (18 Dec)
+
+$/short ton
+
+1,450-1,480
+
+n.a.
+
+n.a.
+
+North-west Europe HRC, ex-works (Dec)
+
+€/tonne
+
+790-810
+
+n.a.
+
+n.a.
+
+Imported HRC, Italy, CIF (Dec)
+
+€/tonne
+
+620-640
+
+n.a.
+
+n.a.
+
+Nucor realised steel mill price (Q3)
+
+$/short ton
+
+1,233
+
+1,038 (Q3 2025)
+
++18.8%
+
+Nucor scrap cost (Q3)
+
+$/gross ton
+
+421
+
+n.a.
+
+n.a.
+
+Sources: CME via Yahoo Finance; Nucor customer letter of 21 December and Kallanish as reported by GMK Center (secondary); WSD
+via GMK Center for European prices (secondary); Nucor third-quarter 2026 results (Form 8-K, 26 October). A short ton is 907 kg.
+
+2.0 Three Walls: America, Europe and China’s Licences
+EU quota
+18.35 Mt,
+−47%
+
+Korea +57%
+into the US
+(Nucor)
+
+Trade sets the price
+
+The steel world now has three trade regimes, and each raised prices at home. America’s is the simplest:
+a 50% duty at the border, kept after the Supreme Court’s February ruling because it rests on Section
+232, not on emergency powers (Andra Markets 2026-177), and widened in April to the full value of
+many steel-containing goods. Europe’s safeguard expired at the end of June and Regulation 2026/1384
+replaced it on 1 July with no end date: a quota of 18.35 million tonnes a year, 47% smaller, a 50% duty
+beyond it instead of 25%, and no exemption for free-trade partners; Ukraine’s share was cut 58.5%. On
+top sits the carbon border levy, definitive since 1 January, which WSD estimates costs importers of flat
+steel about €65 a tonne now and €75-78 from the first quarter. European mills answered by producing
+more: ArcelorMittal has every European blast furnace running again, and imports fell to almost
+nothing in November. China’s is a wall in the other direction. Since January exporters have needed
+licences, and Beijing set output controls for 2026-30. Exports dipped only 1.4% in eleven months, to
+106.2 million tonnes, and rose 7.4% on the year in November, as billets and semi-finished steel, up
+44%, took the place of sheet.
+The walls also divert. Steel that cannot enter one market looks for another, and the neighbours have
+built walls of their own: Canada put quotas on steel from countries without trade agreements in 2025,
+and Mexico raised its duties on Chinese steel from January. Nucor counts finished imports into the
+United States 13% lower in the first nine months, but some suppliers pushed harder: shipments from
+South Korea rose 57%. Canada is the awkward case. Its mills pay the same 50% to sell south,
+Cleveland-Cliffs’ Stelco among them, and Cliffs says Ottawa must do more to keep foreign steel out of
+Canada; Stelco still turned a profit in the third quarter as Canadian prices rose. For American buyers,
+carmakers, appliance makers and builders, the result is the dearest steel in the rich world: $1,416 a
+short ton is about $1,560 a metric tonne, against about €800 in northern Europe. The gap between the
+two is the price of the wall, and it has widened all year.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STEEL IN 2026
+
+2 OF 6
+
+CBAM
+€65 → €75-78
+a tonne
+
+Stelco
+profitable
+in Q3
+
+Exhibit B. The trade measures that set steel prices in 2026
+
+Region
+
+Measure
+
+Since
+
+What it does
+
+United States
+
+Section 232 duty on steel, 50% (UK 25%)
+
+4 Jun
+2025
+
+domestic mills set the price
+
+United States
+
+Duty on the full value of derivative goods
+
+6 Apr
+2026
+
+closes the content gap
+
+European
+Union
+
+CBAM definitive phase
+
+1 Jan
+2026
+
+€65 a tonne on flat imports
+(WSD)
+
+European
+Union
+
+Regulation 2026/1384: 18.35 Mt quota, 50%
+beyond
+
+1 Jul 2026
+
+import access −47%
+
+China
+
+Steel export licences
+
+Jan 2026
+
+exports −1.4% in 11 months
+
+China
+
+Crude steel output controls, 2026-30
+
+2026
+
+output −3.1% in 11 months
+
+Sources: Andra Markets 2026-177; European Commission regulation as summarised by GMK Center and EUROFER (secondary); WSD
+via GMK Center; China’s General Administration of Customs via SteelOrbis and GMK Center (secondary); National Bureau of Statistics
+of China.
+
+3.0 China: Less Steel, Almost as Many Exports
+crude steel
+864.0 Mt,
+−3.1%
+
+Property still shrinking
+
+China makes more than half the world’s steel and is making less. Crude steel output was 864.01
+million tonnes in the eleven months to November, 3.1% lower, and 67.88 million in November, 2.9%
+lower, the statistics bureau said on 17 December; pig iron fell 3.0% and rolled steel 2.5%. That is the
+second year of decline after 2025’s fall below a billion tonnes for the first time in six years, and it
+follows the property slump our iron ore report described (Andra Markets 2026-312): cement output fell
+11.9% in November. The cuts protect margins, not the rest of the world. Exports fell only 1.4% in
+eleven months after 2025’s record of about 119 million tonnes; flat products dropped 6.1% but bars
+rose 13.6% and semi-finished steel 44.2%, much of it to south-east Asia and the Gulf, where it is rolled
+and sold on. Baoshan Iron & Steel, China’s largest listed mill, is down 19.7%, and Korea’s POSCO
+Holdings and Japan’s JFE fell too, squeezed between Chinese exports and America’s wall. China
+exports its overcapacity; the tariffs decide where it lands.
+
+cement −11.9%
+in November
+
+Exhibit 2. Price return of steel and steelmakers in 2026, to 23 December (%)
+Nucor
+CME Midwest HRC futures
+ArcelorMittal (Amsterdam)
+Ternium (ADR)
+SSAB (Stockholm)
+Steel Dynamics
+Gerdau (ADR)
+thyssenkrupp (Frankfurt)
+VanEck Steel ETF (SLX)
+Nippon Steel (Tokyo)
+S&P 500
+Cleveland-Cliffs
+JFE Holdings (Tokyo)
+voestalpine (Vienna)
+POSCO Holdings (Seoul)
+Commercial Metals
+Baoshan Iron & Steel (Shanghai)
+
++68.0%
++51.4%
++45.9%
++39.5%
++35.8%
++31.2%
++18.7%
++15.8%
++8.6%
++8.3%
++7.8%
++1.6%
+−6.3%
+−7.8%
+−8.5%
+−13.4%
+−19.7%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes in local currency, 31 December 2025 to 23 December 2026 (30 December 2025 for Tokyo, Seoul,
+Frankfurt, Stockholm and Vienna). Price returns, dividends excluded. HRC is the CME front-month future.
+
+4.0 The American Mills: Same Price, Different Results
+Nucor 9M
+EPS $14.06
+v $5.88
+
+Mini-mills win
+
+All American steelmakers sell at the same price; they do not make it at the same cost. Nucor and Steel
+Dynamics melt scrap in electric arc furnaces, and scrap barely moved: Nucor paid $421 a gross ton in
+the third quarter. Nucor earned $5.80 a share against $2.63 a year earlier on record third-quarter
+shipments of 7.2 million tons at $1,233 a ton, and on 17 December guided to $6.70-6.80 for the fourth,
+which would make about $20.80 for the year. It has returned $2.09 billion to shareholders this year and
+lit its first heat at the new West Virginia sheet mill in September. Steel Dynamics earned $5.26 on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STEEL IN 2026
+
+3 OF 6
+
+mini-mills
+led, Cliffs
+lagged
+
+record shipments of 3.8 million tons at $1,400 a ton, guides to $5.51-5.55 and has a fabrication backlog
+65% above a year ago; its new aluminium rolling mill only broke even in the third quarter, which is
+why its shares are 21% below June’s high. Cleveland-Cliffs is the blast-furnace producer, and the most
+indebted. Its adjusted EBITDA rose to $612 million from $286 million in the second quarter and it
+guides to about $715 million, but it carries $7.7 billion of debt against $77 million of cash and has
+idled galvanising lines at Stelco in Canada, behind the wall from the wrong side. Its shares are up
+1.6%, though it says new contracts should lift 2027 EBITDA above $4 billion.
+
+STLD
+$1,400/t
+Q3
+
+Exhibit 3. Average realised steel price per ton at three US steelmakers ($ per short ton for Nucor and Steel
+Dynamics, $ per net ton for Cleveland-Cliffs)
+Q3 2025
+
+Q2 2026
+
+1,250
+
+1,038
+
+1,145
+
+STLD most
+value-added
+mix
+
+Q3 2026
+
+1,500
+
+1,298
+
+1,233
+
+1,400
+
+1,119
+
+1,124
+
+1,032
+
+1,177
+
+1,000
+750
+500
+250
+0
+
+Nucor
+
+Steel Dynamics
+
+Cleveland-Cliffs
+
+Sources: Nucor (Form 8-K, 26 October; steel mills segment, external sales), Steel Dynamics (third-quarter release; steel operations) and
+Cleveland-Cliffs (Form 8-K, 19 October; average net selling price of steel). Third quarter of 2025, second and third quarters of 2026.
+
+5.0 Nippon Steel’s US Steel and ArcelorMittal’s Europe
+US Steel
+¥230bn FY
+v −¥5.6bn
+
+The two big bets
+
+The two foreign giants made opposite bets and both are paying. Nippon Steel bought US Steel in June
+2025 for $14.9 billion, gave Washington a golden share and promised $11 billion of investment by
+2028. Eighteen months later, US Steel is the group’s growth engine: its underlying business profit was
+¥99.0 billion in the half to September, from ¥22.2 billion, and on 5 November
+Nippon Steel raised its forecast for US Steel to ¥230 billion for the year to March from ¥180 billion,
+against a loss of ¥5.6 billion last year. Group net profit is forecast at ¥440 billion, ¥84 a share,
+including a one-off ¥96.1 billion tax credit for the Big River 2 mill in Arkansas. At ¥694.8 the shares
+trade at 8.3 times that, 10.6 times without the credit, and yield 3.5%; they are up only 8.3% because
+Japanese steel demand keeps falling. ArcelorMittal bet on Europe’s wall. Its third-quarter EBITDA
+rose 34% to $2.0 billion, $155 a tonne, adjusted earnings were $1.15 a share, and it expects doubledigit growth in flat shipments in the fourth quarter; a reported loss came from idling Kryvyi Rih in
+Ukraine. Its North American arm earned $487 million. The Amsterdam shares are up 45.9%, and it has
+cut its share count by 39% since 2020. Both companies now earn most of their growth behind a tariff
+wall, one in America and one in Europe.
+
+MT Europe
+EBITDA
+$548m Q3
+
+Exhibit 4. Five steelmakers in 2026, share prices rebased to 100 at the end of 2025
+NUCOR 168
+
+ARCELORMITTAL 146
+
+STEEL DYNAMICS 131
+
+NIPPON STEEL 108
+
+Cliffs never joined in
+
+CLEVELAND-CLIFFS 102
+168
+
+160
+146
+
+140
+
+131
+
+120
+108
+102
+100
+
+80
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency (Nucor, Steel Dynamics and Cleveland-Cliffs in New York, ArcelorMittal in
+Amsterdam, Nippon Steel in Tokyo), 31 December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STEEL IN 2026
+
+4 OF 6
+
+Nucor 168
+MT 146
+CLF 102
+
+6.0 Results and Valuation
+NUE 13.2×
+STLD 12.9×
+2026E
+
+Priced for a plateau
+
+On this year’s earnings the American mini-mills are not dear for a peak. Nucor’s guidance implies
+about $20.80 a share for 2026, so at $274.08 it trades at 13.2 times; Steel Dynamics, at about $17.25,
+trades at 12.9 times, and both have bought back stock all year. But these are peak margins: Nucor’s
+realised price rose 19% in a year while scrap barely moved, and a lower steel price would cut earnings
+faster than revenue. Cleveland-Cliffs is the opposite trade. On about $1.7 billion of adjusted EBITDA
+this year its enterprise value of roughly $15.3 billion is about nine times; if 2027 reaches the $4 billion
+it expects, under four. Its new $4.3 billion asset-based loan, signed on 17 December, buys time.
+ArcelorMittal trades at 16 times nine months of adjusted earnings annualised, but the fourth quarter
+should be its best of the year. Each share prices a different steel price: Nucor assumes today’s holds,
+Cliffs a higher one.
+
+CLF <4×
+2027 EBITDA
+if $4bn
+
+Exhibit C. Results and valuation of five steelmakers
+
+Nucor
+
+STLD
+
+Cliffs
+
+ArcelorMittal
+
+Nippon Steel
+
+Latest EPS
+
+$5.80 Q3
+
+$5.26 Q3
+
+$0.28 Q3*
+
+$1.15 Q3*
+
+¥263bn H1
+
+Latest EBITDA
+
+$2.28bn
+
+$1.2bn
+
+$612m*
+
+$2.02bn
+
+n.a.
+
+Q3 realised price
+
+$1,233/st
+
+$1,400/st
+
+$1,177/nt
+
+n.a.
+
+n.a.
+
+Q4 guidance
+
+$6.70-6.80
+
+$5.51-5.55
+
+~$715m
+
+n.a.
+
+n.a.
+
+2026E EPS
+
+$20.81
+
+$17.25
+
+n.m.
+
+$3.73
+
+¥84
+
+P/E
+
+13.2×
+
+12.9×
+
+~9×†
+
+16.4×
+
+8.3×
+
+Dividend yield
+
+0.8%
+
+1.0%
+
+none
+
+n.a.
+
+3.5%
+
+Price, 23 Dec
+
+$274.08
+
+$222.39
+
+$13.49
+
+€57.02
+
+¥694.8
+
+Change in 2026
+
++68.0%
+
++31.2%
+
++1.6%
+
++45.9%
+
++8.3%
+
+Sources: Nucor, Steel Dynamics, Cleveland-Cliffs (Form 8-K and 10-Q), ArcelorMittal (Form 6-K, 5 November), Nippon Steel (results of
+5 November); Nucor and Steel Dynamics guidance of 16-17 December via company releases as reported by RTTNews and SMM
+(secondary for Nucor); Yahoo Finance closes. *Adjusted. Q4 guidance is EPS, and adjusted EBITDA for Cliffs. 2026E: nine months plus
+the midpoint of fourth-quarter guidance (Andra); ArcelorMittal: nine-month adjusted EPS of $2.80 annualised, P/E on the $61.24 New
+York ADR; Nippon Steel: company forecast for the year to March 2027. †Cliffs: enterprise value over Andra’s 2026 adjusted EBITDA
+estimate. STLD: Steel Dynamics.
+
+inside the
+wall: up
+
+Beyond the five, the shares sorted themselves by which side of a wall a company sells on. Those
+selling inside one rose: Ternium, with its mills in Mexico, SSAB, which sells in Europe and rolls plate
+in Alabama and Iowa, Gerdau, a large maker of long steel in the United States, and thyssenkrupp.
+Those exposed to Chinese exports or to weak home markets fell: POSCO Holdings is down 8.5% and
+48% below its May high, JFE and voestalpine lost 6-8%, and Commercial Metals, a rebar maker
+whose fiscal-first-quarter results are due in January, is down 13.4%. The gap between Nucor and
+Baosteel is almost 90 points.
+Exhibit F. Other steelmakers in 2026
+
+Company
+
+Listing
+
+23 Dec
+
+Change in 2026
+
+2026 high
+
+From high
+
+Ternium
+
+New York (ADR)
+
+$53.26
+
++39.5%
+
+$59.69 (20 Oct)
+
+−10.8%
+
+SSAB
+
+Stockholm
+
+SEK 95.68
+
++35.8%
+
+SEK 108.80 (17 Sep)
+
+−12.1%
+
+Gerdau
+
+New York (ADR)
+
+$4.38
+
++18.7%
+
+$5.24 (21 Oct)
+
+−16.4%
+
+thyssenkrupp
+
+Frankfurt
+
+€10.74
+
++15.8%
+
+€15.65 (7 Sep)
+
+−31.4%
+
+JFE Holdings
+
+Tokyo
+
+¥1,871.5
+
+−6.3%
+
+¥2,359 (12 Feb)
+
+−20.7%
+
+voestalpine
+
+Vienna
+
+€34.84
+
+−7.8%
+
+€49.02 (25 Feb)
+
+−28.9%
+
+POSCO Holdings
+
+Seoul
+
+₩279,000
+
+−8.5%
+
+₩535,000 (7 May)
+
+−47.9%
+
+Commercial Metals
+
+New York
+
+$59.94
+
+−13.4%
+
+$83.21 (11 Feb)
+
+−28.0%
+
+Baoshan Iron & Steel
+
+Shanghai
+
+CNY 5.98
+
+−19.7%
+
+CNY 7.37 (29 Jan)
+
+−18.9%
+
+Source: Yahoo Finance daily closes in local currency; change from 31 December 2025 (30 December for Stockholm, Frankfurt, Tokyo,
+Vienna and Seoul). Highs are daily closes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STEEL IN 2026
+
+5 OF 6
+
+outside
+it: down
+
+7.0 Our Reading: 2027
+HRC $1,2001,450 in H1
+
+Plateau, not cliff
+
+We expect US hot-rolled coil to hold a high plateau rather than fall off a cliff.
+Our central case is $1,200-1,450 a short ton in the first half of 2027: new capacity arrives slowly, at
+Nucor’s West Virginia mill, which reaches half its rate only by the end of 2027, and at US Steel’s Big
+River 2; demand from power, data centres and factories stays firm; and the 50% tariff stays, since
+Section 232 needs no vote in Congress. The risks are a weaker economy, a surge in semi-finished
+imports, and a new Democratic Congress pressing for cuts for Canada and Mexico, which together
+supply a large share of America’s imports. In Europe we expect prices to firm, with WSD forecasting
+€820-840 a tonne in the first quarter, as the quota and CBAM bite. In China we expect output controls
+to tighten again at March’s National People’s Congress. We prefer Steel Dynamics, with its backlog
+and aluminium upside, and ArcelorMittal, the cheapest way to own Europe’s wall; Nucor is a fine
+company at a full price, and Cliffs a bet on 2027 contract resets that we would size small.
+Exhibit D. Three cases for US hot-rolled coil in the first half of 2027 ($ per short ton)
+
+Case
+
+CME HRC average
+
+Odds What it takes
+
+Best placed
+
+Weak
+
+1,000-1,200
+
+20% tariff cut for Canada and Mexico, slower economy
+
+Nippon Steel
+
+Central
+
+1,200-1,450
+
+55% tariff kept, imports flat, demand firm
+
+STLD, MT
+
+Strong
+
+1,450-1,650
+
+25% outages, stronger factory and grid demand
+
+Cliffs
+
+Source: Andra Markets estimates. Ranges are for the average over the half, not single days.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly
+
+Nucor consumer spot price
+
+the 23rd rise, or the first cut
+
+27 Jan 2027
+
+Nucor and Steel Dynamics fourth-quarter results
+
+2027 outlook and buybacks
+
+Early Feb 2027
+
+ArcelorMittal and Nippon Steel results
+
+Europe’s restart; US Steel profits
+
+Q1 2027
+
+Cleveland-Cliffs contract resets
+
+the $4bn EBITDA claim
+
+Mar 2027
+
+China’s National People’s Congress
+
+steel output targets
+
+Sources: Nucor and Steel Dynamics (16-17 December announcements); company calendars; Andra Markets. ArcelorMittal, Nippon Steel
+and Cleveland-Cliffs have not confirmed dates; these are their usual months.
+
+reading: the tariff is the floor under us steel, not a ceiling. hrc $1,2001,450 in the first half. prefer steel dynamics and arcelormittal; nucor
+full, cliffs small
+Methodology and Source Notes
+Method. US hot-rolled coil is the CME Midwest HRC (CRU index) future, front month, from Yahoo Finance; it tracks the CRU
+assessment but is not the assessment itself. Company figures are from Nucor, Steel Dynamics and Cleveland-Cliffs filings on SEC
+EDGAR, ArcelorMittal’s Form 6-K and Nippon Steel’s results published on 5 November. Chinese output is from the National Bureau
+of Statistics. Nucor’s weekly spot prices, California Steel Industries and Kallanish prices, WSD’s European prices and CBAM
+estimates, the EU regulation’s details, Chinese customs export data, Nucor’s fourth-quarter guidance and buyback figures, the 2025
+Chinese output and export totals, Nippon Steel’s purchase terms, Canada’s quotas and Mexico’s duties are from GMK Center,
+SteelOrbis, EUROFER, RTTNews, SMM and other press reports and are secondary. Share returns are price returns in local currency.
+The cases in Exhibit D are our judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. CME and Yahoo Finance; Nucor, Steel Dynamics, Cleveland-Cliffs and Commercial Metals (SEC EDGAR);
+ArcelorMittal (Form 6-K); Nippon Steel; National Bureau of Statistics of China; GMK Center; SteelOrbis; EUROFER; Kallanish;
+WSD; RTTNews; SMM; Andra Markets 2026-177 and 2026-312.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STEEL IN 2026
+
+6 OF 6
+
+watch the
+midterm
+Congress

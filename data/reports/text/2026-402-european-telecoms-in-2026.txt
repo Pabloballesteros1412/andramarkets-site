@@ -1,0 +1,936 @@
+Andra Markets · Global Markets Research
+Equities · European Telecoms
+
+Thematic Research
+Report No. 2026-402 · Thursday, 24 December 2026
+
+Analysis · European telecoms in 2026, closes of Wednesday 23 December
+
+Fewer Operators, More Cash:
+European Telecoms in 2026
+Europe’s telecom shares beat the market in 2026 for the first time in years. France agreed
+to go from four operators to three, Orange and Vodafone bought out their partners in Spain
+and Britain, and Brussels proposed a Digital Networks Act that will not be law before
+2028. Deutsche Telekom, the largest of them, is now mostly an American company. This
+report reads the deals, the rules, prices and fibre, the results, the dividends and the
+valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The STOXX Europe 600 telecoms fund is up 17.6% this year to Wednesday,
+SFR: 4 → 3
+in France
+
+against 10.8% for the STOXX 600. Consolidation and cash did it. On 6 June Bouygues, Free-iliad and
+Orange agreed to buy and split SFR for an enterprise value of €20.35 billion, which would leave
+France with three networks; Orange took full control of MasOrange for €4.25 billion and Vodafone
+bought out CK Hutchison’s 49% of VodafoneThree for £4.3 billion. Vodafone has risen 28.1%, Orange
+21.4% and KPN 21.1%, while Deutsche Telekom gained 5.5%, Telefónica 7.5% and Telenor lost 4.9%.
+Deutsche Telekom trades with T-Mobile US: its 55% stake is worth about €92 billion, 65% of its
+market value, and T-Mobile is down 16.5% in dollars. We prefer Orange for the French repair and
+Telefónica for its cash; Deutsche Telekom is a call on T-Mobile.
+STOXX 600 telecoms
+fund, 2026
+
++17.6%
+€29.00; STOXX 600
++10.8%
+
+SFR, enterprise value
+
+T-Mobile US in DT’s value
+
+Vodafone, 2026
+
+€20.35bn
+
+≈ 65%
+
++28.1%
+
+Bouygues 42%, iliad 31%,
+Orange 27%
+
+55% stake ≈ €92bn of
+€141bn
+
+126.70p; Telenor −4.9%
+
+sector
++17.6% vs
+STOXX +10.8%
+
+TMUS ≈ 65%
+of DT’s value
+
+Exhibit 1. Six European operators against the STOXX Europe 600 in 2026 (31 December 2025 = 100), with Deutsche
+Telekom minus T-Mobile US in euros
+VOD 128
+
+ORA 121
+
+KPN 121
+
+TEF 108
+
+DTE 105
+
+TEL 95
+
+9 Oct:
+DTE −7.9%,
+TMUS −13.3%
+
+SXXP 111
+130
+128
+121
+120
+111
+110
+108
+105
+
+100
+
+95
+
+90
+
+DT ahead of
+its own stake
+by 13.2 pts
+
+DTE minus TMUS in euros (pts)
+10
+
+0
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 30-31 December 2025 to 23 December 2026, prices only, local currency (Vodafone in pence,
+Telenor in kroner). Lower panel: DTE rebased minus TMUS converted to euros at Yahoo’s daily EUR/USD, rebased. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN TELECOMS IN 2026
+
+1 OF 6
+
+1.0 The Sector Finally Outperforms
+Telia +35.8%,
+VOD +28.1%
+
+Deals, cash and defence
+
+European telecoms have been the market’s funding source for a decade; in 2026 they were among its
+winners, though not in a straight line. The iShares STOXX Europe 600 telecoms fund is up 17.6%,
+seven points ahead of the index, after a year in three parts: a rise of 28.3% to a peak on 25 May, as the
+French deal took shape; a slide to only 4.7% up on 25 November, as the ten-year Bund rose to 3.25%
+and the ECB raised its deposit rate three times, to 2.75% (Andra Markets 2026-381); and a rebound of
+12.3% in the four weeks since. The winners were the operators where markets consolidated or cash
+flow turned: Telia rose 35.8%, Vodafone 28.1%, Swisscom 26.6%, BT 22.1%, Orange 21.4% and KPN
+21.1%. Deutsche Telekom followed T-Mobile US down after SpaceX’s 800 MHz deal of 8 October;
+Telefónica is still rebuilding after halving its dividend, although it has risen 4.2% in the last two
+sessions; Telenor lost 4.9% in what it calls an unusually promotional Norwegian market, and has been
+charged in connection with its former Myanmar business, which it contests. Investors paid for fewer
+competitors and more cash, not for growth.
+
+Bund 3.25%,
+ECB 2.75%
+
+Exhibit 2. Change in 2026 to 23 December: European telecoms, towers and the market (%, local currency)
+Telia
+Vodafone
+Swisscom
+BT
+Orange
+KPN
+STOXX 600 telecoms
+Telecom Italia
+STOXX Europe 600
+Tele2
+Telefónica
+Deutsche Telekom
+Cellnex
+Elisa
+Telenor
+T-Mobile US ($)
+
+consolidators
+at the top
+
++35.8%
++28.1%
++26.6%
++22.1%
++21.4%
++21.1%
++17.6%
++17.4%
++10.8%
++10.7%
++7.5%
++5.5%
+−2.0%
+−3.4%
+−4.9%
+−16.5%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 30-31 December 2025 and 23 December 2026, prices only. Telecoms fund: iShares STOXX Europe
+600 Telecommunications (EXV2). T-Mobile US in dollars (−7.7% in euros). Andra Markets arithmetic.
+
+2.0 Consolidation: Four to Three, at Last
+SFR split
+42 / 31 / 27
+
+France, Spain, Britain
+
+The deal the industry has asked Brussels for since 2016 was signed in Paris. On 6 June Bouygues
+Telecom, Free-iliad and Orange agreed with Altice France to buy SFR, France’s second operator, for an
+enterprise value of €20.35 billion, paid about 42%, 31% and 27%. Each buyer takes a share of SFR’s
+customers, spectrum and assets, so that France goes from four networks to three. Closing is expected in
+the second half of 2027, subject to competition review and to proceedings brought by SFR’s works
+council. The other deals were in-market buyouts that make earlier mergers whole: Orange bought
+Lorca’s 50% of MasOrange for €4.25 billion on 8 June and renamed it Orange España; Vodafone paid
+£4.3 billion in July for CK Hutchison’s 49% of VodafoneThree and raised the merger’s savings target
+to £0.8 billion a year by 2030. Telenor is buying fibre in Sweden and Norway, and Deutsche Telekom
+fibre in Poland. Each deal removes a price-cutter or a partner.
+Exhibit 3. Change from the close of Friday 5 June, before the SFR agreement, to 23 December 2026 (%, local
+currency)
+Vodafone
+KPN
+Deutsche Telekom
+STOXX Europe 600
+Orange
+Telefónica
+Bouygues
+STOXX 600 telecoms
+Telenor
+
++14.8%
++10.9%
++5.5%
++5.5%
+−1.1%
+−3.3%
+−3.8%
+−4.5%
+−6.3%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Yahoo Finance daily closes, prices only. On Monday 8 June Orange rose 2.1% and Bouygues fell 1.9%. Free-iliad is not listed.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN TELECOMS IN 2026
+
+2 OF 6
+
+closing
+H2 2027
+the buyers
+have not
+been paid yet
+
+Exhibit A. The European telecom deals of 2026
+
+Date
+
+Deal
+
+Terms
+
+Status
+
+6 Jun
+
+Bouygues, iliad and Orange to buy SFR
+
+EV €20.35bn; 42% / 31% / 27%
+
+H2 2027
+
+8 Jun
+
+Orange takes 100% of MasOrange
+
+€4.25bn to Lorca
+
+completed
+
+30
+Jun
+
+Vodacom takes 55% of Safaricom
+
+KES 272bn for 20%
+
+completed
+
+Jul
+
+Vodafone buys CK Hutchison’s 49% of
+VodafoneThree
+
+£4.3bn (€5.0bn)
+
+completed
+
+Jul
+
+Telenor to buy Bahnhof; GlobalConnect consumer
+
+Swedish and Norwegian fibre
+
+Q1 2027
+
+Oct
+
+DT, Orange, Telefónica, Vodafone letter of intent
+
+joint bid for EU satellite (MSS)
+spectrum
+
+exploring
+
+Nov
+
+Deutsche Telekom closes Fiberhost and INEA
+
+Polish fibre, from Macquarie
+
+completed
+
+Sources: Orange third-quarter release (27 October) and release of 8 June 2026; Bouygues release of 6 June (split and EV); Vodafone H1
+FY27 results (10 November 2026); Telenor third-quarter report (28 October 2026); Deutsche Telekom media releases of August and
+November 2026.
+
+3.0 The Digital Networks Act: Not Before 2028
+proposed
+21 Jan 2026
+
+A regulation, slowly
+
+The rulebook is changing more slowly than the market. The Commission proposed the Digital
+Networks Act on 21 January: a single regulation to replace the 2018 Electronic Communications Code,
+with a single passport for operators that work across borders, longer and renewable spectrum licences,
+harmonised consumer rules and a switch-off of copper networks, proposed for the end of 2035. What it
+does not do is rewrite merger control, which stays with the competition authorities; commentators read
+the text as more cautious on consolidation than the industry hoped. In the Council, the Irish
+Presidency’s progress report of 13 November, prepared for ministers’ meeting of 1 December, records
+a first partial compromise covering the general provisions, authorisation, the single passport and
+services, and a second, on spectrum and numbering, due this month; Member States are resisting the
+shift of spectrum powers to Brussels and the copper deadline. The joint roadmap of April targets
+adoption in the fourth quarter of 2027. The deals are being done under today’s rules, case by case.
+Exhibit 4. Adjusted EBITDA (after leases) growth in the latest reported period, organic or comparable (%)
+
++6.4%
+
+Vodafone (H1)
++4.6%
+
+Orange (Q3)
++2.8%
+
+Telefónica (Q3)
++1.5%
+
+Telenor (Q3)
+KPN (Q3)
+
+T-Mobile
+carries DT
+
++8.0%
+
+Deutsche Telekom (Q3)
+
+target:
+Q4 2027
+
+−0.1%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
+Sources: Deutsche Telekom Q3 (5 November), Vodafone H1 FY27 to 30 September (10 November), Orange Q3 (27 October), Telefónica
+Q3 (12 November, adjusted EBITDA at constant exchange rates), Telenor Q3 (28 October), KPN Q3 (28 October; +2.4% excluding a
+prior-year benefit) releases. Definitions differ by company.
+
+4.0 Prices and Fibre at Home
+VOD Germany
+−3.2%
+EBITDAaL;
+€4.85bn writedown
+
+Flat markets, more fibre
+
+At home the operators still fight over flat markets. In France Orange’s mobile-only revenue per
+customer fell €0.8 to €15.9 in the third quarter in what it calls a competitive market, while fixed
+broadband rose €0.4; its French revenue grew 0.5%. Vodafone’s German service revenue grew 0.4% in
+the half, its German EBITDAaL fell 3.2%, and it wrote the business down by €4.85 billion, mainly
+because interest rates rose. Telenor called Norway unusually promotional. Spain is the exception:
+Telefónica España grew revenue 2.6% with churn at a record low of 0.7% a month and average
+revenue per user of €90.4, and Orange España 3.5%. The capital goes into fibre. Deutsche Telekom
+signed a record 190,000 new fibre-to-the-home users in the quarter and added broadband customers
+after a year of losses; KPN and its joint venture passed 6 million fibre homes; Telefónica passes 77.6
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN TELECOMS IN 2026
+
+3 OF 6
+
+DT: record
+190k FTTH
+users in Q3
+
+million premises with fibre to the home; Vodafone’s OXG venture in Germany has passed 1.1 million
+homes. Fibre, not price, is where the returns are being built.
+
+Q
+
+Exhibit 5. Home markets: revenue or service revenue growth in the latest reported period (%)
+
++3.5%
+
+Orange Spain
++2.7%
+
+KPN Netherlands
+
++2.6%
+
+Telefónica España
++0.9%
+
+Vodafone UK
+Orange France
+Vodafone Germany
+0.0%
+
+Germany and
+France: flat
+
++3.9%
+
+DT Germany
+
++0.5%
++0.4%
+
++0.5%
+
++1.0%
+
++1.5%
+
++2.0%
+
++2.5%
+
++3.0%
+
++3.5%
+
++4.0%
+
+Sources: company releases as in Exhibit 4. Deutsche Telekom Germany total revenue (Q3); Orange Spain and Orange France revenue
+(Q3, comparable); KPN group service revenue (Q3); Telefónica España revenue (Q3); Vodafone UK and Germany organic service
+revenue (H1 FY27). Telefónica Germany reported a decline without a figure in the release.
+
+5.0 Deutsche Telekom Is an American Company
+US: 66.6% of
+Q3 EBITDA AL
+
+Two-thirds T-Mobile
+
+Deutsche Telekom’s third quarter looked strong: revenue up 5.5% organically to €31.1 billion, adjusted
+EBITDA AL up 8.0% to €12.2 billion, guidance raised to €47.6 billion and a dividend of €1.10 a share
+proposed, 10% more. But €8.1 billion of that EBITDA, 66.6%, came from T-Mobile US, of which it
+owns 55.0%. At Wednesday’s prices that stake is worth about €92 billion, against a group market value
+of about €141 billion. The rest of Deutsche Telekom, Germany, eleven European markets and TSystems, with €4.2 billion of quarterly EBITDA, is valued at about €49 billion before the group’s own
+debt. That is why the share follows T-Mobile: on 9 October, the day after SpaceX bought Grain’s 800
+MHz licences (Andra Markets 2026-263), T-Mobile fell 13.3% and Deutsche Telekom 7.9%. The
+company has leaned against it with buybacks, raised on 6 August to up to €5 billion for 2026 because
+its price-to-earnings ratio was at the low end of its range; the shares rose 6.3% that day. In euros, TMobile is down 7.7% this year and Deutsche Telekom is up 5.5%. The buyback has made Deutsche
+Telekom a better share than its own stake.
+Exhibit 6. Deutsche Telekom: adjusted EBITDA AL by segment, third quarter of 2025 and 2026 (€ million)
+Q3 2025
+8,000
+
+buyback €5bn
+in 2026, €2bn
+in 2027
+
+US +13.1%
+in euros
+
+Q3 2026
+8,135
+
+7,195
+
+6,000
+4,000
+
+2,733
+
+2,774
+
+2,000
+0
+
+1,235
+
+1,313
+127
+
+United States
+
+Germany
+
+Europe
+
+132
+
+Systems Solutions
+
+Source: Deutsche Telekom third-quarter 2026 results, media information of 5 November 2026. United States: €8,135m ($9,363m, +11.4%
+in dollars). Group adjusted EBITDA AL €12,210m, +9.9% reported, +8.0% organic. Segments do not add to the group because of
+reconciliation items.
+
+6.0 Results, Dividends and Valuation
+TEF debt
+−€1.6bn, 2.63x
+
+Cash is the product
+
+Every one of the six raised or confirmed its guidance this autumn. Vodafone lifted its EBITDAaL guide
+to €13.2-13.4 billion and adjusted free cash flow to €2.8-3.0 billion, about 21% organic growth, though
+net debt rose to €33.5 billion after the buyouts. Orange raised its EBITDAaL growth target to above
+4.5% and set a 2026 dividend of €0.79. Telefónica raised its EBITDA and cash targets, to free cash
+flow of about €3.1 billion, and cut debt by €1.6 billion in nine months to 2.63 times EBITDAaL. KPN
+confirmed its outlook; Telenor confirmed its own and plans to accelerate its NOK 15 billion buyback
+after selling half of Connexion and its stake in True. The dividends now pay more than bonds: Telenor
+yields 7.0%, Orange 4.6%, Telefónica 4.0%, KPN 3.9% and Deutsche Telekom 3.8%, against 3.25%
+on the ten-year Bund. The sector is priced as an income trade with a consolidation option.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN TELECOMS IN 2026
+
+4 OF 6
+
+VOD FCF
+guide +21%
+
+Exhibit 7. Dividend yield at the close of 23 December 2026 against the ten-year Bund (%)
+Dividend yield
+8.0%
+
+all above
+the Bund but
+Vodafone
+
+Ten-year Bund
+
+7.0%
+
+6.0%
+4.6%
+
+4.0%
+
+4.0%
+
+3.2%
+
+3.2%
+
+3.9%
+3.2%
+
+3.8%
+
+3.2%
+
+3.2%
+
+3.1%
+
+3.2%
+
+2.0%
+0.0%
+
+Orange
+
+Telenor
+
+Telefónica
+
+KPN
+
+Deutsche Telekom
+
+Vodafone
+
+Sources: Yahoo Finance closes and dividends; Orange 2026 dividend €0.79, Deutsche Telekom proposed €1.10, Telefónica €0.15 for 2026
+(company releases); Telenor (NOK 9.70), KPN (€0.189) and Vodafone (3.91p) are the dividends paid in the last twelve months. Bund
+3.25% as in Andra Markets 2026-355. Andra Markets arithmetic.
+
+Exhibit B. The latest results of the six operators
+
+EBITDA (after
+Organic Guidance
+leases)
+
+Company
+
+Period
+
+Revenue
+
+Deutsche
+Telekom
+
+Q3
+
+€31.1bn
+
+€12.2bn
+
++8.0% €47.6bn; FCF AL ≈ €20.1bn
+
+Vodafone
+
+H1
+FY27
+
+€21.9bn
+
+€6.45bn
+
++6.4% €13.2-13.4bn; FCF €2.83.0bn
+
+Orange
+
+Q3
+
+€12.2bn
+
+€4.14bn
+
++4.6% growth > 4.5%; cash ≈
+€4.3bn
+
+Telefónica
+
+Q3
+
+€8.4bn
+
+€3.08bn
+
++2.8% growth > 2.5%; FCF ≈
+€3.1bn
+
+KPN
+
+Q3
+
+€1.38bn
+services
+
+€0.67bn
+
+−0.1% ≈ €2.67bn; FCF > €0.95bn
+
+Telenor
+
+Q3
+
+NOK 18.6bn
+
+NOK 8.8bn
+
++1.5% flat to slightly lower
+
+Sources: company results releases as in Exhibit 4. Vodafone and Orange cash guidance are adjusted free cash flow and organic cash flow;
+KPN guidance and service revenue from its release as reported (secondary for the full-year figures). Telefónica EBITDA adjusted,
+constant exchange rates. Measures as each company defines them.
+
+7.0 Valuation and Our Reading
+TEF FCF
+yield ≈ 15%
+
+Repair over growth
+
+The cheapest operators are the ones with something to repair. Telefónica, at €3.755, is worth about €21
+billion and guides to €3.1 billion of free cash flow, a yield near 15%, while it cuts debt; Orange is
+worth about €46 billion against organic cash flow of €4.3 billion, about 9%, and is the operator most
+exposed to a French market with three networks. Deutsche Telekom, at 13.3 times its recurring
+earnings guide of €2.20 a share, is a call on T-Mobile and on the dollar. We prefer Orange and
+Telefónica: one gains from consolidation without paying most of the price, the other from cash it
+already produces. Vodafone has had its re-rating, and needs Germany to turn; Telenor’s yield is high
+but its home market is not cooperating. The risks are a French competition review that demands
+remedies, a Digital Networks Act that slips past 2027, and higher bond yields.
+Exhibit C. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Deutsche Telekom
+
+€29.17
+
++5.5%
+
+3.8% 13.3x 2026 adj. EPS guide
+
+TMUS stake ≈ €92bn
+
+Vodafone
+
+126.70p
+
++28.1%
+
+3.1% FCF guide €2.8-3.0bn
+
+net debt €33.5bn
+
+Orange
+
+€17.25
+
++21.4%
+
+4.6% cash flow yield ≈ 9%
+
+MasOrange bought out
+
+Telefónica
+
+€3.755
+
++7.5%
+
+4.0% FCF yield ≈ 15%
+
+2.63x
+
+KPN
+
+€4.82
+
++21.1%
+
+3.9% FCF yield ≈ 5%
+
+6m fibre homes
+
+NOK 139.50
+
+−4.9%
+
+7.0% buyback NOK 15bn
+
+1.2x
+
+Telenor
+
+Div. yield Valuation
+
+Leverage
+
+Sources: Yahoo Finance closes and dividends; company guidance as in Exhibit B; Deutsche Telekom 4,849.8m shares (shareholder
+structure, 30 September 2026) and T-Mobile US 1,059.3m shares with 55.0% held by DT (10-Q), converted at the ECB’s $1.0678. Orange
+(≈ 2.66bn) and Telefónica (≈ 5.67bn) share counts are approximate and not verified here. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN TELECOMS IN 2026
+
+5 OF 6
+
+ORA:
+France 4 → 3
+
+Exhibit 8. What Deutsche Telekom’s market value pays for at the close of 23 December 2026 (€ billion)
+
+the rest of
+DT: ≈ €49bn
+
+€ billion
+141.5
+
+150.0
+
+92.5
+
+100.0
+
+49.0
+
+50.0
+
+0.0
+
+DT market value
+
+55% of T-Mobile US
+
+Everything else
+
+Sources: Yahoo Finance closes (DTE €29.17, TMUS $169.48); Deutsche Telekom shareholder structure, 4,849.8m shares at 30 September
+2026; T-Mobile US 10-Q, 1,059.3m shares, 55.0% held by Deutsche Telekom; ECB reference rate $1.0678 on 23 December. Andra
+Markets arithmetic; before net debt and minorities.
+
+Exhibit D. What to watch in the first half of 2027
+
+When
+
+Event
+
+What to look for
+
+Late Jan
+
+T-Mobile US fourth quarter
+
+account growth against SpaceX, and DT’s share price
+
+3 Feb
+
+Vodafone Q3 FY27 trading update
+
+German service revenue after the write-down
+
+25 Feb
+
+Deutsche Telekom full year 2026
+
+2027 guidance and the €2bn buyback
+
+H1 2027
+
+Council compromise on the DNA
+
+spectrum powers and the 2035 copper deadline
+
+H1 2027
+
+SFR: works council rulings, competition review
+
+the remedies France demands
+
+Sources: Deutsche Telekom and Vodafone financial calendars; Council progress report 15128/26 of 13 November 2026; Orange thirdquarter release. Other dates indicative.
+
+Exhibit E. The Digital Networks Act: where it stands
+
+Date
+
+Step
+
+Detail
+
+21 Jan 2026
+
+Commission proposal
+
+a regulation to replace the 2018 Code
+
+24 Apr 2026
+
+“One Europe, One Market” roadmap
+
+target adoption in Q4 2027
+
+13 Nov 2026
+
+Irish Presidency progress report
+
+first compromise done; spectrum text due in December
+
+2027
+
+Parliament (ITRE) report; trilogues
+
+copper switch-off date and governance open
+
+Source: Council of the European Union, progress report 15128/26 of 13 November 2026. The Parliament timetable is indicative.
+
+reading: europe’s telcos were paid in 2026 for fewer competitors and
+more cash. prefer orange and telefónica; deutsche telekom is a t-mobile
+trade
+Methodology and Source Notes
+Method. This report is based on company releases: Deutsche Telekom’s third-quarter media information of 5 November 2026, its ad
+hoc notice of 6 August and its shareholder-structure page; Vodafone’s H1 FY27 results of 10 November (RNS); Orange’s third-quarter
+release of 27 October and release of 8 June; Telefónica’s January-September release of 12 November; KPN’s third-quarter release of
+28 October; Telenor’s third-quarter report of 28 October; T-Mobile US’s 10-Q via SEC EDGAR; and the Council’s progress report on
+the Digital Networks Act (15128/26). Secondary: the SFR split and enterprise value (Bouygues and press accounts), KPN’s full-year
+guidance figures, commentary on the Act’s approach to consolidation, and the Orange and Telefónica share counts. Bund and ECB
+levels follow Andra Markets 2026-355 and 2026-381. Yields, values and returns are Andra Markets arithmetic; share prices are Yahoo
+Finance closes, price only. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Deutsche Telekom, Vodafone Group, Orange, Telefónica, KPN, Telenor, T-Mobile US (10-Q via SEC EDGAR);
+Council of the European Union; European Commission; Bouygues; Yahoo Finance; ECB; Andra Markets 2026-263, 2026-284, 2026309, 2026-355, 2026-372 and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN TELECOMS IN 2026
+
+6 OF 6

@@ -1,0 +1,1044 @@
+Andra Markets · Global Markets Research
+Equities · Capital Markets
+
+Thematic Research
+Report No. 2026-386 · Thursday, 24 December 2026
+
+Sector Review · US and global listings, the after-market and the 2027 pipeline, closes of Wednesday 23 December
+
+The IPO Market in 2026: $230
+Billion From 125 Deals, and a
+Window That Opens on Results
+The final counts are in. US listings raised a record $230 billion, four-fifths of it from three
+companies, while the number of deals fell by more than a third; the world raised about
+$410 billion. Since our review of 11 December the after-market has rallied and Anthropic
+has pulled the year’s class back above water. This report reads the year’s numbers, the
+largest deals, the after-market, the listings outside the US, the pipeline for 2027 and what
+the window depends on.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Renaissance Capital’s annual review of 18 December counts 125 US IPOs
+
+first day +16%,
+then −12%
+
+raising $230.3 billion, a record five times 2025’s $44.0 billion on 38% fewer deals, which confirms
+the estimate in our review of 11 December (2026-197). Anthropic, SpaceX and SK hynix raised about
+80% of it. EY puts global proceeds at about $410 billion from 1,125 listings, up 119% on 16% fewer
+deals. The after-market is the weak part: the average US IPO gained 16.1% on its first day and then
+lost 11.6%, and only 43.6% trade above their offer. Since 11 December, though, the Renaissance IPO
+ETF has risen 8.3%, Anthropic 25.7% and the beaten AI infrastructure names 20-46%, so five of the
+ten largest deals are now above their offer. The 2027 window depends less on rates than on whether
+Anthropic holds its gains through the lock-up releases that start on 5 January.
+US IPO proceeds, 2026
+
+Global IPO proceeds
+
+Average US IPO return
+
+Renaissance 2027 range
+
+$230.3bn
+
+≈$410bn
+
++4.9%
+
+$45-125bn
+
+125 deals, −38%; 2025
+$44.0bn
+
++119%; 1,125 listings to
+10 Dec (EY)
+
+day one +16.1%; after
+−11.6%
+
+125-185 IPOs; OpenAI the
+swing
+
+1.0 The Final Count
+ex top three:
+$47.5bn
+
+IPO ETF +8.3%
+since 11 Dec
+
+Record money, fewer deals
+
+The year now has its official numbers. Renaissance Capital counts 125 US IPOs and direct listings that
+raised $230.3 billion, against 202 deals and $44.0 billion in 2025 and the 2021 record of $142.4 billion.
+Three deals did most of it: Anthropic’s $81.3 billion in November, the largest IPO ever, SpaceX’s
+$75.0 billion in June and SK hynix’s $26.5 billion US listing in July. Without them proceeds were
+$47.5 billion, still the most since 2021, from 87 deals of $100 million or more, and the median deal
+reached $256 million, the highest in Renaissance’s records, because exchanges tightened their rules for
+micro-caps. The year stopped and started: the war in Iran shut the window in March, it reopened from
+mid-April to early August, and a sell-off in AI infrastructure muted the autumn. Fifteen companies
+chose direct listings, a record, and their shares averaged −81% from the first open. Blank-check
+companies raised a further $28.0 billion in 163 offerings, not counted in the total.
+The money came from venture investors cashing in. Venture-backed IPOs raised a record $177.1
+billion from 45 deals, nine-tenths of it Anthropic and SpaceX; private equity brought 37 deals and
+$48.7 billion, its best since 2021, led by SK hynix, while sponsors still hold far more companies than
+they have sold. Twenty-six foreign issuers listed in New York, including INNIO and Bending Spoons.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+a record
+made by three
+
+THE IPO MARKET IN 2026
+
+1 OF 6
+
+median deal
+$256m, a record
+VC $177bn,
+a record
+
+Only four venture-backed software or internet companies came, and their average valuation was 47
+times trailing sales excluding Quantinuum, so the traditional tech IPO is still missing.
+Exhibit 1. The Renaissance IPO ETF, the Renaissance International IPO ETF and the S&P 500 in 2026 (31
+December 2025 = 100), with the US IPO ETF’s gap to the S&P 500 below (points)
+INTL IPO ETF 96
+
+S&P 500 108
+
+gap +20.8 pts
+18 Jun;
+−12.0 on 5 Nov
+
+US IPO ETF 107
+
+140
+120
+108
+107
+
+100
+
+96
+
+20
+
+US IPO ETF minus S&P 500 (points)
+
+10
+0
+
+now −1.0 pt
+
+−10
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes for the Renaissance IPO ETF (IPO), the Renaissance International IPO ETF (IPOS) and the S&P
+500 (^GSPC), 31 December 2025 to 23 December 2026, price only. Lower panel: Andra Markets arithmetic.
+
+Exhibit A. The US IPO market by year
+
+2021
+
+2024
+
+2025
+
+2026
+
+397
+
+150
+
+202
+
+125
+
+Proceeds
+
+$142.4bn
+
+$29.6bn
+
+$44.0bn
+
+$230.3bn
+
+Median deal
+
+$176m
+
+$13m
+
+$15m
+
+$256m
+
+Venture-backed deals / proceeds
+
+168 / $74.7bn
+
+32 / $8.0bn
+
+34 / $14.7bn
+
+45 / $177.1bn
+
+Private-equity-backed deals / proceeds
+
+106 / $50.4bn
+
+20 / $15.2bn
+
+26 / $19.6bn
+
+37 / $48.7bn
+
+Average return from offer
+
+n.a.
+
+−0.2%
+
+1.5%
+
+4.9%
+
+Average first-day / after-market return
+
+n.a.
+
++11.1% / −9.2%
+
++19.7% / −12.0%
+
++16.1% / −11.6%
+
+Share trading above offer at year-end
+
+n.a.
+
+36.9%
+
+38.3%
+
+43.6%
+
+Priced below the range
+
+n.a.
+
+12.2%
+
+8.2%
+
+18.2%
+
+SPAC IPOs (not in totals)
+
+613
+
+57
+
+144
+
+163 / $28.0bn
+
+Number of deals
+
+Source: Renaissance Capital, US IPO Market 2026 Annual Review (18 December 2026): IPOs and direct listings with a market value of
+at least $50m, excluding closed-end funds and SPACs; returns to 17 December. 2021 performance rows were not given in the review.
+
+2.0 The Largest Deals and Their After-Market
+5 of 10 now
+above offer
+
+Day one was the best day
+
+The ten largest US listings raised $200.1 billion, 87% of the total, and fifteen raised more than $1
+billion, the most since 2021. Their after-market split along the year’s theme. Anthropic, after closing
+below its offer on 24 November, ended Wednesday at $152.91, 84.2% above, and Arxis, an aerospace
+parts maker, has doubled. The AI infrastructure deals that pleased investors in the spring are the losers:
+INNIO, which makes gas engines for data-centre power, is 42% below its offer, Fervo 35% and
+Cerebras 30%, after first days of +23% to +68%. Renaissance’s own measure, at 17 December, had
+three of the ten above their offer and the group averaging −2%. The last four sessions changed that:
+Quantinuum and Madison Air are back above their offers, five of the ten are, and the average is flat.
+Since our review of 11 December Fervo has risen 46%, X-Energy 29%, Cerebras 24% and
+Quantinuum 24%, as AI shares recovered with the market. Day one was still the best day to sell: 31.8%
+of deals closed their first session below the offer, up from 28.1%, and 18.2% priced below their range.
+Anthropic’s gain alone outweighs the rest of the class: its shares are worth about $2.04 trillion (2026377), against about $1.1 trillion at the offer.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE IPO MARKET IN 2026
+
+2 OF 6
+
+INNIO −42%,
+Fervo −35%
+
+Exhibit B. The ten largest US IPOs of 2026 and where they trade
+
+v offer
+
+v first
+close
+
+Since 11
+Dec
+
+$83
+
++17.1% $152.91 +84.2%
+
++57.4%
+
++25.7%
+
+$75.0bn
+
+$135
+
++19.2% $154.91
+
++14.7%
+
+−3.8%
+
++7.0%
+
+9 Jul
+
+$26.5bn
+
+$149
+
++12.8% $127.49
+
+−14.4%
+
+−24.1%
+
+−1.1%
+
+Cerebras
+
+13
+May
+
+$5.55bn
+
+$185
+
++68.1% $130.30
+
+−29.6%
+
+−58.1%
+
++23.7%
+
+INNIO
+
+3 Jun
+
+$2.43bn
+
+$27
+
++23.3%
+
+$15.58
+
+−42.3%
+
+−53.2%
+
++18.8%
+
+Madison Air
+
+15 Apr
+
+$2.23bn
+
+$27
+
++17.6%
+
+$27.23
+
++0.9%
+
+−14.2%
+
++8.4%
+
+Fervo Energy
+
+12
+May
+
+$1.89bn
+
+$27
+
++35.3%
+
+$17.64
+
+−34.7%
+
+−51.7%
+
++46.1%
+
+Blackstone Digital
+Infra
+
+13
+May
+
+$1.75bn
+
+$20
+
+−1.0%
+
+$15.70
+
+−21.5%
+
+−20.7%
+
++4.4%
+
+Bending Spoons
+
+30 Jun
+
+$1.68bn
+
+$29
+
++39.7%
+
+$40.36
+
++39.2%
+
+−0.3%
+
+−1.2%
+
+Quantinuum
+
+3 Jun
+
+$1.68bn
+
+$60
+
++0.6%
+
+$62.59
+
++4.3%
+
++3.7%
+
++23.6%
+
+Company
+
+Priced
+
+Raised Offer
+
+Anthropic
+
+18 Nov
+
+$81.3bn
+
+SpaceX
+
+11 Jun
+
+SK hynix (US)
+
+First
+day
+
+23 Dec
+
+Sources: Renaissance Capital annual review (deal size, pricing date, first-day return; offer prices of INNIO and Blackstone Digital
+Infrastructure Trust derived from its returns); offer prices of the others as in Andra Markets 2026-197; Yahoo Finance closes. Andra
+Markets arithmetic.
+
+Exhibit 2. Return from offer price to 23 December 2026: the ten largest US IPOs and Arxis (%)
++101.5%
+
+Arxis
++84.2%
+
+Anthropic
++39.2%
+
+Bending Spoons
+
++4.3%
+
+Quantinuum
+
++0.9%
+
+Madison Air
+−14.4%
+
+SK hynix (US)
+
+−21.5%
+
+Blackstone Digital Infra
+Cerebras
+Fervo Energy
+INNIO
+
+power and
+chips hit
+hardest
+
++14.7%
+
+SpaceX
+
+−29.6%
+−34.7%
+−42.3%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
+Sources: Yahoo Finance closes of 23 December 2026; offer prices as in Exhibit B. Andra Markets arithmetic.
+
+2.5 By Sector: Biotech Paid, AI Infrastructure Did Not
+
+Small deals, big
+returns
+
+Veradermics
++776%
+
+The best returns came from the smallest corner of the market. Healthcare, mostly biotech, brought 36
+deals and averaged +48%; eight of the ten best performers of $100 million or more were drug
+developers, led by Veradermics, a hair-loss company up 776% from its February offer. Technology
+averaged −22% and the sectors that sold AI power and equipment did worst: industrials −23%,
+materials −23% and utilities −33%. The worst large deals were York Space Systems, −91%, and BitGo,
+−81%, as defence and crypto enthusiasm faded. Venture-backed IPOs averaged +34%, private-equity
+IPOs −11%, because rising rates hit capital-heavy businesses twice: through their borrowing costs and
+the value of their future earnings. SPAC mergers did worse still: 49 companies went public by merging
+with blank checks and averaged −60%, with redemptions near 90%, and Xanadu Quantum, the largest,
+is below its deal price. Early-stage companies that would once have used a SPAC, such as
+Quantinuum, Fervo and X-Energy, chose IPOs at multi-billion-dollar valuations instead; only
+Quantinuum is above its offer. Biotech is the one theme Renaissance expects to carry straight into
+2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE IPO MARKET IN 2026
+
+3 OF 6
+
+Exhibit 3. Average return from offer by sector, US IPOs of 2026, to 17 December (number of deals in brackets, %)
++48.3%
+
+Healthcare (35)
++33.8%
+
+Real estate (3)
++7.4%
+
+Consumer discretionary (3)
+
++3.2%
+
+Financials (10)
+−15.5%
+
+Energy (5)
+Technology (13)
+
+−22.0%
+
+Consumer staples (4)
+
+−22.1%
+
+Industrials (26)
+
+−22.8%
+
+Materials (10)
+
+−23.0%
+
+Utilities (1)
+
+−33.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Renaissance Capital, US IPO Market 2026 Annual Review (18 December 2026). Offer price to 17 December close; excludes
+direct listings.
+
+3.0 Outside the US
+Europe 125 IPOs,
+$15.7bn
+
+Count abroad, money in New York
+
+Globally the year looks the same, only larger. EY’s IPO Barometer counts about $410 billion raised by
+1,125 listings to 10 December, 119% more money from 16% fewer deals; without Anthropic and
+SpaceX proceeds were $230.5 billion, still up 23%. EY counts Anthropic at $93.5 billion and SpaceX
+at $86.3 billion because it includes the over-allotments. The US took 63% of the money with 109 IPOs,
+a figure that agrees with Renaissance’s 125 once its 15 direct listings are removed. Europe had more
+deals, 125, but raised only $15.7 billion, less than in 2025; its largest was CSG, the Czech defence
+group, at $4.5 billion in Amsterdam. China and Hong Kong raised $92.1 billion from 279 listings, and
+Hong Kong alone HK$410.3 billion in eleven months, its post-listing returns as poor as New York’s
+(2026-290). India had its third record year in a row, ₹1.78 lakh crore from 124 companies to midDecember, led by Jio Platforms’ ₹30,188 crore, the largest Indian IPO ever. London and the Gulf
+stayed quiet (2026-254, 2026-255). Depth decided the venue: only New York could absorb $75-80
+billion in a week.
+Exhibit C. IPO markets in 2026
+
+Market
+
+Listings
+
+Proceeds
+
+Change Largest deal
+
+Source
+
+World
+
+1,125
+
+≈$410bn
+
++119% Anthropic
+
+EY, to 10 Dec
+
+United States
+
+109
+
+≈$259bn
+
++443% Anthropic, $93.5bn*
+
+EY
+
+Europe
+
+125
+
+$15.7bn
+
+−10% CSG, $4.5bn
+
+EY
+
+China and Hong Kong
+
+279
+
+$92.1bn
+
++39% InnoLight, HK$61.4bn
+
+EY; 2026-290
+
+Hong Kong, Jan-Nov
+
+130
+
+HK$410.3bn
+
+India
+
+124
+
+₹1.78 lakh cr
+
+United Kingdom
+
+14
+
+£1.3bn
+
+Germany
+
+11
+
+≈€875m
+
+InnoLight
+record Jio, ₹30,188 cr
+
+HKEX
+PRIME, to mid-Dec
+Peel Hunt, to 27 Nov
+
+−26%
+
+EY
+
+Sources: EY IPO Barometer as reported by Euronews (14 December 2026); HKEX 2026 Year in Review via Andra Markets 2026-290;
+PRIME Database as reported by Univest (15 December); Peel Hunt citing FactSet via Euronews. *EY includes over-allotments.
+Secondary sources, not checked against each exchange. Kirchhoff Consult’s narrower German count is five IPOs (2026-197).
+
+4.0 The 2027 Pipeline
+198 on file,
+$30bn+
+
+On file, waiting for prices
+
+The backlog is long and mostly waiting. Renaissance counts 223 filings in 2026 against 125 pricings,
+79 withdrawals and five postponements; 198 companies are on file to raise more than $30 billion, but
+only eleven in the active pipeline target $100 million or more. The largest are American Barrick Gold,
+Barrick’s North American carve-out, at an estimated $6 billion, and SB Energy at $5 billion; DayOne
+has reportedly paused, Nscale may stay private, and Oura and Holtec postponed in September. The
+deal that decides 2027 has not filed: OpenAI, which Business Insider reported on 11 December was
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE IPO MARKET IN 2026
+
+4 OF 6
+
+US 63% of
+global money
+
+aiming for the first half, and reports on 17 December of a spring listing lifted SoftBank, its large
+holder, 11.2% (2026-377). Renaissance expects 125-185 IPOs raising $45-125 billion, the range set by
+whether OpenAI raises about $50 billion. Most of the backlog is not yet public: Renaissance’s
+watchlist holds 252 private companies, about 140 of which have filed confidentially or hired banks,
+and 33 of this year’s IPOs came from it. Blank checks offer another route, with about 130 SPAC
+mergers pending and 250 SPACs seeking targets, though new SPAC filings fell to 166 from 213 as the
+fourth quarter weakened.
+
+OpenAI ≈$50bn
+(Renaissance est.)
+
+Exhibit D. The largest names in the pipeline
+
+Company
+
+Business
+
+Estimated size Filed
+
+Status
+
+OpenAI
+
+AI models
+
+≈$50bn not filed
+
+H1 2027 reported
+
+American Barrick Gold
+
+gold mining carve-out
+
+$6.0bn 10 Nov
+
+on file
+
+SB Energy
+
+power infrastructure
+
+$5.0bn 1 Sep
+
+on file
+
+DayOne Data Centers
+
+data centres
+
+$3.0bn 5 Oct
+
+reportedly paused
+
+Oura
+
+smart rings
+
+$2.1bn 3 Sep
+
+postponed in September
+
+Nscale
+
+AI data centres
+
+$2.0bn 18 Sep
+
+may stay private
+
+Aggreko
+
+power and cooling rental
+
+$1.5bn 24 Aug
+
+on file
+
+Cumberland Farms
+
+convenience stores
+
+$1.0bn 2 Jul
+
+on file
+
+Sources: Renaissance Capital annual review (estimated sizes, filing dates, status); OpenAI size is Renaissance’s estimate, timing as
+reported by Business Insider (11 December) via Andra Markets 2026-197.
+
+5.0 What the Window Depends On
+5 Jan: 303m
+ANT shares
+
+Results, supply and rates
+
+Three things will decide whether 2027 is broad or another year of giants. The first is the after-market
+of the year’s two largest deals as their shares come free. Anthropic’s holders can sell 303 million more
+shares from 5 January and 353 million on 19 January and 2 February, and up to 1.7 billion two days
+after its first annual results (2026-285); Elon Musk’s SpaceX stake stays locked until June. The shares
+are volatile, down 7.2% on Tuesday and up 10.9% on Wednesday. The second is rates. The Fed has
+raised its range twice, to 4.00-4.25%, and its officials see 4.6% by the end of 2027 (2026-154); a tenyear yield near 5% lowers what investors will pay for growth, which is why Renaissance names ‘rising
+rates’ among the reasons issuers waited. The third is AI sentiment, which drove both the spring rush
+and the autumn losses; the VIX, at 35.9 on 20 November, is back at 15.7. A calm market and Anthropic
+above $83 open the window for the backlog; a broken mega-deal would close it.
+
+Fed 4.00-4.25%;
+10-year ≈5.0%
+
+Exhibit 4. SpaceX and Anthropic against their offer prices, and the Renaissance IPO ETF, since SpaceX listed (offer
+or 11 June 2026 = 100)
+IPO ETF 88
+
+SPACEX v OFFER 115
+
+ANT 184,
+SPCX 115,
+ETF 88
+
+ANTHROPIC v OFFER 184
+184
+
+180
+
+160
+
+140
+
+120
+
+115
+
+offer
+
+100
+88
+
+80
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 12JUN2026-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 12 June to 23 December 2026 (SPCX, ANT from 19 November, IPO); offer prices $135 and $83
+(Renaissance Capital). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE IPO MARKET IN 2026
+
+5 OF 6
+
+Exhibit E. Three outcomes for 2027
+
+Outcome
+
+Odds What it takes
+
+US proceeds
+
+Broad reopening
+
+30% OpenAI lists; IPO ETF beats the S&P 500; backlog prices
+
+$120-150bn
+
+Giants and biotech
+
+45% OpenAI lists or waits; mid-size deals sporadic
+
+$60-100bn
+
+Shut again
+
+25% Anthropic below offer after unlocks; rates higher
+
+$30-45bn
+
+Source: Andra Markets judgments, not market-implied; proceeds ranges are ours, set against Renaissance’s $45-125bn.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+5 Jan
+
+Anthropic lock-up tranche, 303m shares
+
+first supply test of 2027
+
+19 Jan, 2 Feb
+
+Anthropic tranches, 353m shares each
+
+supply into the results
+
+Early 2027
+
+Anthropic and SpaceX annual results
+
+unlock up to 1.7bn ANT shares
+
+Q1 2027
+
+American Barrick Gold, SB Energy pricing
+
+whether large non-AI deals clear
+
+H1 2027
+
+OpenAI filing (reported)
+
+the year’s proceeds
+
+Weekly
+
+Renaissance IPO ETF against the S&P 500
+
+the after-market issuers price on
+
+Mid-Jan
+
+Fourth-quarter bank results
+
+underwriting fees and the backlog
+
+Jun 2027
+
+Musk’s SpaceX lock-up ends
+
+the largest single holder
+
+Sources: Anthropic final prospectus via Andra Markets 2026-285; Renaissance Capital; SpaceX lock-up as in 2026-197. Results dates not
+yet set by the companies.
+
+new since
+2026-197
+
+What is new since our review of 11 December is the official count, which matched our estimate, EY’s
+global tally, and a fortnight in which the after-market recovered: the IPO ETF trails the S&P 500 by
+only a point for the year, against 4.6 points then, and half the largest deals are above their offers again.
+Our reading is that 2026 proved the market can absorb any size of deal and has not yet proved it can
+price an ordinary one well. We would buy new issues at the offer or after the first month, not on day
+one, and watch Anthropic through January, because the backlog will price off it. The risk to that view
+is a second leg of the AI sell-off: the infrastructure names that lost 30-50% this year rose 20-46% in
+two weeks and would be the first to give it back. Disclosure: Andra Markets prepares its research with
+the assistance of Claude, developed by Anthropic.
+
+reading: a record built on three deals and a weak after-market that
+has just turned. 2027 opens if anthropic holds above $83 through the
+january unlocks; buy at the offer, not on day one
+Methodology and Source Notes
+Method. US counts, proceeds, returns, sector data, the pipeline and the 2027 range are Renaissance Capital’s annual review of 18
+December 2026 (IPOs and direct listings of at least $50m in market value, excluding SPACs and closed-end funds; returns to 17
+December). Global and regional figures are EY’s IPO Barometer as reported by Euronews on 14 December (to 10 December), with
+Hong Kong from HKEX via Andra Markets 2026-290 and India from PRIME Database as reported by Univest; these are secondary.
+Offer prices are from Renaissance and Andra Markets 2026-197; share prices are Yahoo Finance closes to 23 December 2026 and
+returns are price returns. Anthropic’s lock-up calendar is from its final prospectus as read in 2026-285. OpenAI’s timing is reported,
+not confirmed. Returns since 11 December, the top-ten average and the ETF gap are Andra Markets arithmetic; outcome odds are our
+judgment. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Renaissance Capital; EY via Euronews; HKEX; PRIME Database via Univest; Peel Hunt and FactSet via
+Euronews; Business Insider; Yahoo Finance; Andra Markets 2026-154, 2026-197, 2026-254, 2026-255, 2026-285, 2026-290, 2026322 and 2026-377.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE IPO MARKET IN 2026
+
+6 OF 6

@@ -1,0 +1,971 @@
+Andra Markets · Global Markets Research
+Equities · Machinery
+
+Thematic Research
+Report No. 2026-336 · Thursday, 24 December 2026
+
+Sector Review · Caterpillar, Deere, Komatsu, CNH, AGCO and Cummins, closes of Wednesday 23 December
+
+Machinery in 2026: Caterpillar
+Gave Back Its Rally, Deere Rose
+in a Slump
+Caterpillar ends the year with a record $78 billion backlog and its shares 45% below their
+June high. Deere earned less in a farm recession and its shares rose by a third. Steel costs
+30% more than a year ago and the machines barely 2%. This report covers orders and
+dealer stocks, power for data centres, the farm downturn, tariffs, the latest results and
+guidance, and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The year split the machinery makers in two. Caterpillar rose 86% to its high of
+CAT −44.9%
+from 30 June
+
+$1,064.90 on 30 June on engines and turbines for data centres, then lost 44.9% as the AI trade cracked
+and the 3 November vote turned against data centres; it closed on Wednesday at $586.40, up 2.4% on
+the year, with a record backlog of $78.1 billion. Cummins, the other data-centre engine maker, is down
+11.4%. The farm names went the other way: US net farm income will fall 11.8% this year, by the
+USDA’s count, yet Deere is up 37.1% and CNH 30.9%, because investors are buying the bottom of the
+cycle. Tariffs cut through both: Caterpillar expects about $2.2 billion of tariff costs this year and steel
+prices have risen 30% since December, against 1-3% for the machines. We prefer Caterpillar at 23
+times trailing earnings to Deere at 35 times a trough year.
+Caterpillar backlog, 30
+Sep
+
+Caterpillar, from 30 June
+
+Deere in 2026
+
+US net farm income, 2026
+
+high
+
+$78.1bn
+
+−44.9%
+
++37.1%
+
+$143.6bn
+
++$6.0bn in the quarter;
+$32.6bn beyond a year
+
+$586.40 on 23 Dec; +2.4%
+in 2026
+
+FY27 profit guide $4.505.25bn v $4.86bn
+
+−11.8% on 2025 (USDA, 2
+Dec)
+
+CAT backlog
+$78.1bn
+
+Deere +37.1%
+farm income
+−11.8%
+
+Exhibit 1. Caterpillar, Deere, Cummins, Komatsu and the S&P 500 in 2026 (31 December 2025 = 100), with
+Caterpillar’s distance from its 2026 high below (%)
+CATERPILLAR (R1) 102
+
+CUMMINS (R1) 89
+
+DEERE (R1) 137
+
+KOMATSU (R1) 123
+
+CAT $1,064.90, 30 Jun
+
+power names
+up first,
+down hardest
+
+S&P 500 (R1) 108
+180
+160
+140
+137
+123
+120
+108
+102
+100
+89
+
+80
+0%
+
+Caterpillar, % below its highest close of 2026 so far
+
+−20%
+
+low −52.1%
+on 20 Nov
+
+−40%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (CAT, DE, CMI, 6301.T in yen, ^GSPC), 31 December 2025 to 23 December 2026; Komatsu rebased
+to its 30 December close. Price returns. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MACHINERY IN 2026
+
+1 OF 6
+
+1.0 Orders and Dealers: The Backlog Is Real
+backlog
++$6.0bn
+in Q3
+
+Record order books
+
+The order books do not show a downturn. Caterpillar’s backlog reached $78.1 billion at the end of
+September, $6.0 billion more than in June, with the largest rise in Power & Energy, and $32.6 billion of
+it will not ship within a year, its Form 10-Q shows. Dealer sales to end users rose 22% in the third
+quarter, 36% in Power & Energy and 75% in power generation. US machinery makers took $46.0
+billion of new orders in November, 14.6% more than a year earlier and 38% above the 2019 average,
+the Census Bureau reports. Komatsu says world demand for its seven main machines rose 6% in its
+second quarter and raised its full-year forecast for the second time. The one soft spot is the dealers’
+own stock. Caterpillar’s dealers added $800 million of machines in the third quarter, and the company
+expects them to cut about $1.6 billion in the fourth, against $600 million a year ago, which is why it
+guided to flat construction sales and only moderate growth overall for the quarter. It still expects dealer
+stocks to end the year higher than in 2025, in anticipation of strong sales in 2027.
+
+dealers to cut
+$1.6bn
+in Q4
+
+Exhibit A. Orders, retail sales and dealer stocks: the latest readings
+
+Measure
+
+Latest
+
+Earlier Source
+
+Caterpillar backlog, 30 Sep
+
+$78.1bn
+
+$72.1bn, 30 Jun Form 10-Q
+
+of which beyond 12 months
+
+$32.6bn
+
+Form 10-Q
+
+CAT retail sales to end users, Q3
+
++22%
+
++25% in Q2 dealer statistics
+
+CAT power generation retail, Q3
+
++75%
+
++72% in Q2 dealer statistics
+
+CAT dealer inventory change, Q3 / Q4 guide
+
++$0.8bn / −$1.6bn
+
++$0.6bn / −$0.6bn, 2025 Form 10-Q
+
+US machinery new orders, Nov ($bn)
+
+46.0
+
+40.2 (Nov 2025) Census via FRED
+
+Komatsu world demand, 7 products, Q2
+
++6%
+
+FY: +5-10% Komatsu, 29 Oct
+
+Sources: Caterpillar Form 10-Q and retail statistics (Form 8-K, 29 October 2026); US Census Bureau manufacturers’ new orders for
+machinery (A33SNO), seasonally adjusted, via FRED; Komatsu presentation for the six months to 30 September 2026. Retail sales are as
+reported by dealers, three-month rolling, in dollars.
+
+2.0 Data-Centre Power: Growth Kept, Premium Lost
+power gen
++30%,
+$3.4bn
+
+Engines, turbines
+
+Caterpillar’s third quarter was its best: sales rose 17% to $20.7 billion, the adjusted operating margin
+reached 20.6% from 17.5% and adjusted earnings per share rose 45% to $7.20. Power generation sales
+rose 30% to $3.42 billion, ‘primarily in data centre applications’, and Power & Energy earned a 24.4%
+margin. Cummins told the same story: Power Systems sales rose 15% with a 25.4% margin and record
+EBITDA of 18.9% of sales. Neither result saved the shares. Caterpillar fell 9.3% on results day, when
+it kept its forecast of sales growth in the mid-to-high teens and of $2.2 billion of tariff costs, and 11.3%
+more in two sessions after the 3 November vote, when voters approved restrictions in 38 of 39 counted
+local ballot measures on data centres (2026-189). Cummins cut its revenue forecast to about 10%
+growth, from 10-13%, on weak pickup demand. The power trade had priced in more than growth: GE
+Vernova is still 31% below its June high on the same fear that a generator sold to a data centre that
+cannot connect is an order at risk.
+
+29 Oct: −9.3%
+5 Nov: −11.3%
+in 2 days
+
+Exhibit 2. Caterpillar’s third-quarter sales by application and segment, change on a year earlier (%)
+
+30.0%
+
++29.9%
+
+rail is the
+only fall
+
++21.8%
++18.1%
+
+20.0%
+
++17.3%
++13.0%
+
+10.0%
++4.0%
+
+0.0%
+−10.0%
+
+−5.3%
+
+Power gen
+
+Mining, quarry
+
+Construction
+
+Oil and gas
+
+Industrial
+
+Rail
+
+Total
+
+Source: Caterpillar third-quarter 2026 results (Form 8-K, 29 October 2026). Power generation, oil and gas and industrial are Power &
+Energy external sales; construction is the Construction Industries segment; mining includes heavy construction and quarry and
+aggregates.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MACHINERY IN 2026
+
+2 OF 6
+
+Exhibit B. Caterpillar’s segments in the third quarter of 2026
+
+Segment
+
+Sales ($m)
+
+Change
+
+Profit ($m)
+
+Margin
+
+A year earlier
+
+Power & Energy
+
+8,784
+
++18%
+
+2,143
+
+24.4%
+
+21.9%
+
+Construction Industries
+
+7,983
+
++18%
+
+1,831
+
+22.9%
+
+20.4%
+
+Resource Industries
+
+4,615
+
++15%
+
+622
+
+13.5%
+
+13.6%
+
+Financial Products
+
+1,177
+
++9%
+
+264
+
+Total sales and revenues
+
+20,682
+
++17%
+
+4,214*
+
+20.4%
+
+17.3%
+
+Source: Caterpillar third-quarter 2026 results (Form 8-K, 29 October 2026). *Consolidated operating profit, including $128 million of
+IEEPA tariff recoveries; segment margins are segment profit over segment sales. Resource Industries’ costs rose on ‘higher material costs,
+including tariffs’.
+
+3.0 The Farm Downturn: Earning Less, Worth More
+farm costs
+$497.9bn,
++5.6%
+
+Buying the trough
+
+US farmers had a poor year. The Department of Agriculture’s forecast of 2 December puts 2026 net
+farm income at $143.6 billion, 11.8% less than in 2025, as expenses rose 5.6% to $497.9 billion, fuel
+by 37.5% and fertiliser by 16.3% after the Gulf war, while government payments rose 56% to $43.6
+billion. Equipment sales followed: North American tractor sales fell 9% and combines 10% in nine
+months, AGCO says, and Brazil’s combines 38%. Deere’s Production & Precision Agriculture sales
+fell 9% in the year to 1 November and its operating profit 33%; group net income fell 3% to $4.86
+billion, rescued by small tractors and construction. For fiscal 2027 Deere sees large equipment demand
+in the US and Canada up 5-15% as used stocks fall and fleets age, and net income of $4.50-5.25
+billion, including a pension charge of up to $0.40 billion. The shares rose 4.4% on the day and Deere
+raised its dividend 5% a week later. Soybeans are up 24.7% this year on Chinese buying (2026-188),
+corn only 1.5%.
+
+FY27 large ag
+US & Canada
++5 to 15%
+
+Exhibit C. The farm economy and the farm machinery makers
+
+Measure
+
+2026
+
+Change Note
+
+US net farm income
+
+$143.6bn
+
+−11.8% USDA forecast, 2 Dec
+
+Fuel and oil expenses
+
+$23.1bn
+
++37.5% USDA
+
+Direct government payments
+
+$43.6bn
+
++56.3% USDA
+
+N. American tractor / combine units, 9M
+
+−9% / −10% AGCO estimate
+
+Deere Production & Precision Ag sales,
+FY
+
+$15.7bn
+
+−9% margin 11.3%
+
+Deere Small Ag & Turf / Construction
+sales
+
+$11.7bn /
+$13.9bn
+
++15% / FY to 1 Nov
++22%
+
+CNH Agriculture sales, Q3
+
+$2.9bn
+
+−2% adj. EBIT margin 6.0%
+
+AGCO sales, Q3
+
+$2.3bn
+
+−8.6% Europe −19.1%, N. America
++34.8%
+
+Sources: USDA Economic Research Service, farm income forecast of 2 December 2026; Deere fourth-quarter 2026 results (Form 8-K, 25
+November) and Form 10-K; CNH and AGCO third-quarter 2026 results (Form 8-K, 9 November and 29 October). Industry unit counts
+are company estimates.
+
+4.0 Tariffs and Steel: A Cost Not Passed On
+steel PPI
++29.6%
+since Dec
+
+Steel +30%
+
+Since 6 April steel and many steel goods have paid a 50% Section 232 duty on their full customs value,
+under the proclamation that overhauled the metals tariffs (2026-177). Domestic mills raised their prices
+behind it: hot-rolled coil futures closed at $1,416 a short ton on Wednesday, up 51.4% this year, and
+producer prices of steel mill products rose 29.6% between December and November. The machines did
+not follow: producer prices of construction machinery rose 1.1% and of farm machinery 2.6% over the
+same months, the Bureau of Labor Statistics shows. That gap is the margin squeeze. Caterpillar expects
+about $2.2 billion of tariff costs this year before $520 million of refunds of the emergency tariffs struck
+down in February; Deere put its net cost at $750 million in fiscal 2026, after $600 million in 2025;
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MACHINERY IN 2026
+
+3 OF 6
+
+CAT tariffs
+≈ $2.2bn
+in 2026
+
+Komatsu expects ¥44.8 billion gross and ¥17.7 billion net. Deere assembles nearly 75% of its US sales
+at home, which shields it from duties on machines but not on steel.
+Exhibit 3. US producer prices of steel mill products against construction and farm machinery, monthly (January
+2024 = 100)
+Steel mill products
+
+Construction machinery
+
+Farm machinery
+126
+
+steel 126
+
+120
+110
+
+a 20-point
+gap opened
+in 2026
+
+107
+106
+
+100
+90
+80
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: US Bureau of Labor Statistics producer price indexes via FRED (WPU1017, PCU333120333120, PCU333111333111), January
+2024 to November 2026, not seasonally adjusted. Andra Markets rebasing.
+
+Exhibit D. What tariffs cost the machinery makers in 2026
+
+Company
+
+Tariff cost
+
+Caterpillar
+
+≈ $2.2bn (2026)
+
+Deere
+
+Refunds of IEEPA tariffs Comment
+$520m (9M) outlook assumes no more refunds
+
+$750m net (FY26)
+
+Komatsu (FY to Mar-27)
+
+$383m $600m in FY25
+
+¥44.8bn gross
+
+¥27.0bn net ¥17.7bn
+
+CNH
+
+n.d.
+
+$109m (Q3) ~35% of Q3 refunds reinvested
+
+AGCO
+
+n.d.
+
+$13m (Q3) guidance on tariffs of 29 Oct
+
+Sources: Caterpillar Form 10-Q (third quarter 2026); Deere Form 10-K for fiscal 2026 and fourth-quarter release; Komatsu presentation
+of 29 October 2026; CNH and AGCO third-quarter releases. Refunds follow the Supreme Court’s ruling of 20 February 2026 against
+tariffs imposed under IEEPA.
+
+5.0 Results and Guidance: Six Companies
+Komatsu
+raised twice
+
+Power up, farms down
+
+The latest results sort the six by end market. Komatsu raised its full-year forecast again on 29 October,
+to sales of ¥4,450 billion and operating income of ¥585 billion, helped by a weaker yen and copper and
+gold mining, and agreed on 12 November to buy Astec’s road-building brands. CNH raised its 2026
+adjusted earnings forecast to $0.44-0.48 a share and agreed to sell 70% of its construction business to
+Kobelco at an enterprise value of $1 billion, becoming a pure farm-machinery company;
+its shares rose 10.9% on the day. AGCO, the most exposed to Europe and Brazil, called it ‘the weakest
+global industry demand environment in more than a decade’, kept a forecast of about $5.50 a share in
+October and then disclosed on 6 December a cyber attack on its precision-farming unit PTx that it
+expects to have a material impact on fourth-quarter results; the shares fell 4.5% the next day and hit a
+2026 low on 16 December.
+Exhibit E. Latest results and guidance
+
+Company
+
+Period
+
+Sales
+
+Change
+
+Caterpillar
+
+Margin Guidance
+
+Q3
+
+$20.7bn
+
++17%
+
+20.6% adj. 2026 sales up mid-to-high teens
+
+Deere
+
+FY to 1 Nov
+
+$47.7bn
+
++4%
+
+NI $4.86bn FY27 NI $4.50-5.25bn
+
+Cummins
+
+Q3
+
+$9.4bn
+
++13%
+
+EBITDA 18.9% 2026 rev. ≈ +10% (was 10-13%)
+
+Komatsu
+
+H1 to Sep
+
+¥2,158.6bn
+
++14.1%
+
+13.3% FY ¥4,450bn; OI ¥585bn (raised)
+
+CNH
+
+Q3
+
+$4.35bn
+
+−1%
+
+5.5% adj.* adj. EPS $0.44-0.48 (raised)
+
+AGCO
+
+Q3
+
+$2.3bn
+
+−8.6%
+
+adj. EPS $1.05 adj. EPS ≈ $5.50; cyber hit in Q4
+
+Sources: company results releases (Form 8-K: Caterpillar 29 October, Deere 25 November, Cummins 5 November, CNH 9 November,
+AGCO 29 October and 6 December 2026); Komatsu release and presentation of 29 October 2026. *Adjusted EBIT margin of industrial
+activities. Margins are operating margins unless stated.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MACHINERY IN 2026
+
+4 OF 6
+
+AGCO: cyber
+attack on
+PTx
+
+6.0 Shares and Valuation
+
+Farm turn priced
+
+Exhibit 4. Price return of the machinery makers, the industrials and the S&P 500 in 2026, to 23 December (%)
++37.1%
+
+Deere
+CNH
++22.6%
+
+Komatsu (yen)
++11.7%
+
+Hitachi Construction (yen)
+
++8.7%
+
+Industrial Select SPDR (XLI)
+
++7.8%
+
+S&P 500
++2.4%
+
+Caterpillar
+−3.0%
+
+PACCAR
+
+−5.2%
+
+AGCO
+Cummins
+
+farm names
+lead, power
+names lag
+
++30.9%
+
+−11.4%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026 (Komatsu and Hitachi Construction Machinery in yen, from
+30 December). Price returns.
+
+Deere 35x
+a trough year
+
+The market now pays more for the farm recovery than for the power boom. Deere trades at about 35
+times its fiscal 2027 guidance, on our arithmetic, and CNH at 26 times its adjusted 2026 forecast; both
+assume earnings that rise steeply from here. Caterpillar trades at 23 times trailing earnings, with a
+backlog that covers most of 2027, and Cummins at 19 times. Komatsu, at 14 times its raised forecast,
+is the cheapest. We prefer Caterpillar and Komatsu, whose orders are booked, to Deere, whose
+recovery is still a forecast: a 5-15% rise in large tractors from a low base is in the price. The risk to
+Caterpillar is a cut in data-centre spending that thins the backlog; the risk to the farm names is a second
+year of $4-5 corn and costly fuel.
+
+CAT 23x
+record backlog
+
+Exhibit F. Valuation, 23 December
+
+Price
+
+Market value
+
+Caterpillar
+
+$586.40
+
+$268bn
+
+Deere
+
+$638.08
+
+Cummins
+
+P/E Earnings basis
+
+Dividend yield
+
+2026
+
+23.0x trailing GAAP $25.48
+
+1.1%
+
++2.4%
+
+$172bn
+
+35.3x FY27 guide midpoint ≈ $18.1
+
+1.1%
+
++37.1%
+
+$452.29
+
+$62bn
+
+18.9x trailing GAAP $23.97
+
+1.9%
+
+−11.4%
+
+Komatsu
+
+¥6,129
+
+¥5.5trn
+
+14.3x FY to Mar-27 guide ¥428
+
+≈ 3.1%
+
++22.6%
+
+CNH
+
+$12.07
+
+$15bn
+
+26.2x 2026 adj. guide midpoint $0.46
+
+0.8%
+
++30.9%
+
+AGCO
+
+$98.91
+
+$7bn
+
+18.0x 2026 adj. guide ≈ $5.50
+
+1.2%
+
+−5.2%
+
+Sources: Yahoo Finance closes of 23 December 2026; SEC EDGAR XBRL diluted EPS (four quarters to September 2026) and cover-page
+share counts; company guidance as in Exhibit E; Komatsu shares derived from its first-half EPS. Deere’s guide includes a pension
+charge; excluding it the multiple is about 33x. Dividend yields use the latest declared rates; Komatsu’s from its 44.2% payout. Andra
+Markets arithmetic.
+
+7.0 Our Reading: 2027
+capex 2026
+$720-740bn
+(2026-178)
+
+Orders over hope
+
+Next year turns on two numbers that the companies do not control. The first is data-centre spending:
+the four largest US cloud companies guided to $720-740 billion of capital spending in 2026 and none
+has signalled a cut (2026-178), and Caterpillar is spending about $3.3 billion this year to add engine
+and turbine capacity that is booked well into 2027. As long as that holds,
+the backlog converts into earnings whatever the multiple does. The second is the farmer’s margin: crop
+receipts rose 8.6% this year, but expenses rose faster and government payments supplied about 30% of
+net income, which is not a base for a buying spree. Steel is a third, smaller risk; at today’s prices the
+machinery makers must raise list prices in 2027 or give up margin. We would buy Caterpillar on
+weakness after its February outlook, hold Komatsu and Cummins, and wait for Deere’s first-quarter
+orders before paying 35 times. CNH’s sale of its construction arm to Kobelco and AGCO’s recovery
+from the PTx attack are company stories that can work in either case; at 26 and 18 times they need the
+farm turn to arrive on time.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MACHINERY IN 2026
+
+5 OF 6
+
+CAT capex
+≈ $3.3bn
+in 2026
+
+Exhibit 5. Price-to-earnings multiples on the earnings basis in Exhibit F, 23 December (x)
+40.0
+
+farm names
+dearest
+
+35.3
+
+30.0
+
+26.2
+23.0
+18.0
+
+18.9
+
+AGCO
+
+Cummins
+
+20.0
+14.3
+
+10.0
+
+0.0
+
+Komatsu
+
+Caterpillar
+
+CNH
+
+Deere
+
+Sources: as Exhibit F. Trailing GAAP for Caterpillar and Cummins; company guidance for Deere (fiscal 2027), Komatsu (year to March
+2027), CNH and AGCO (adjusted 2026). Andra Markets arithmetic.
+
+Exhibit G. Three cases for 2027
+
+Case
+
+Odds What it takes
+
+For the group
+
+Weak
+
+25% a cut in data-centre capex; corn below $4
+
+CAT backlog shrinks; Deere guide at the low end
+
+Central
+
+55% capex held; large ag +5-15%; steel stays high
+
+CAT converts its backlog; margins flat
+
+Strong
+
+20% capex rises again; farm costs ease
+
+CAT and Cummins re-rate; Deere beats its range
+
+Source: Andra Markets estimates. Reference points from Deere’s fiscal 2027 outlook, Caterpillar’s Form 10-Q and Andra Markets 2026178.
+
+Exhibit H. What to watch
+
+When
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Komatsu closes the Astec road-equipment deal
+
+North American paving and milling
+
+Late Jan
+
+Komatsu nine-month results
+
+third raise, or a turn in mining
+
+Early Feb
+
+Caterpillar Q4 results and 2027 outlook
+
+backlog and dealer stocks after the $1.6bn cut
+
+Early Feb
+
+Cummins, CNH and AGCO Q4 results
+
+pickups, Europe, the PTx recovery
+
+Feb
+
+USDA farm income forecast for 2027
+
+whether the trough is behind farmers
+
+Feb
+
+Deere first-quarter results
+
+early orders for large tractors and combines
+
+Sources: Komatsu release of 12 November 2026; USDA ERS release calendar. Companies have not yet confirmed fourth-quarter dates;
+timings are their usual calendar.
+
+reading: the backlog is real and the farm recovery is a forecast. own
+caterpillar at 23x and komatsu at 14x; deere at 35x a trough year has
+priced the turn already
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026; returns are price returns from 31 December 2025 (30
+December for Tokyo listings). Company figures are from results releases, Forms 10-Q and 10-K on SEC EDGAR and, for Komatsu,
+its release and presentation of 29 October; trailing earnings are the last four reported quarters of GAAP diluted EPS from XBRL.
+Forward multiples use company guidance and current share counts, Andra Markets arithmetic, not consensus. Farm income is the
+USDA ERS forecast of 2 December 2026; producer prices and new orders are BLS and Census series via FRED; steel futures are
+CME hot-rolled coil via Yahoo. Industry unit sales are AGCO and CNH estimates. The ballot count is from Andra Markets 2026-189;
+the description of the Section 232 tariffs follows the White House proclamation of 2 April 2026. Komatsu’s market value and dividend
+are approximations. Analysts’ explanations of Caterpillar’s fall on 29 October were secondary and are not relied on. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Caterpillar, Deere, Cummins, CNH and AGCO (SEC EDGAR); Komatsu; USDA Economic
+Research Service; FRED (BLS, Census Bureau); the White House; Andra Markets 2026-177, 2026-178, 2026-188 and 2026-189.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MACHINERY IN 2026
+
+6 OF 6

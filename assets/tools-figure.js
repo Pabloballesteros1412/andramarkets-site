@@ -84,8 +84,8 @@
       return family(function (p, x) { return Math.pow(1.06 / (1.02 + p * 0.2), x * 12); }, 0.3); }],
     "compound-growth": ["Thirty years of compounding · 48 returns, 0% to 11.5% a year", function () {
       return family(function (p, x) { return Math.pow(1 + p * 0.115, x * 30); }, 7 / 11.5); }],
-    "real-return": ["7% a year for thirty years, before and after inflation · 48 rates, 0% to 9%", function () {
-      return family(function (p, x) { return Math.pow(1.07 / (1 + p * 0.09), x * 30); }, 0, 2.5 / 9); }],
+    "portfolio-monitor": ["Illustrative · a portfolio, the index and, fainter, 48 ways the year might go", function () {
+      return paths(83, 120, 0.013, 0.0012, null, [0.95, 0.5]); }],
     "trading-simulator": ["Illustrative · 48 ways a session might go, and the one you get", function () {
       return paths(11, 120, 0.012, 0.0004, null, [0.95]); }],
     "trade-the-history": ["Illustrative · 48 ways two years might go, and the one you get", function () {
@@ -121,7 +121,7 @@
   [].forEach.call(list.querySelectorAll(".archive__month"), function (sec) {
     var h = sec.querySelector("h2"), g = null;
     [].forEach.call(sec.querySelectorAll("li a"), function (a) {
-      var slug = a.getAttribute("href").replace(/\//g, ""), t = a.querySelector(".learn-list__title"), d = a.querySelector(".learn-list__desc");
+      var slug = a.getAttribute("href").replace(/\/$/, "").split("/").pop(), t = a.querySelector(".learn-list__title"), d = a.querySelector(".learn-list__desc");
       if (!FIGS[slug] || !t) return;
       if (!g && h) { g = document.createElement("p"); g.className = "tf__group"; g.textContent = h.textContent; names.appendChild(g); }
       var n = document.createElement("a"); n.href = a.getAttribute("href"); n.textContent = t.textContent; names.appendChild(n);

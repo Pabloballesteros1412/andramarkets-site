@@ -1,0 +1,889 @@
+Andra Markets · Global Markets Research
+Equities · E-commerce Platforms
+
+Thematic Research
+Report No. 2026-332 · Thursday, 24 December 2026
+
+Analysis · Shopify, MercadoLibre, Sea, Coupang, eBay, Etsy and PDD in 2026, closes of Wednesday 23 December
+
+Beyond Amazon: The Platforms
+That Grew, the Shares That Did
+Not, and the Parcel Loophole
+That Stayed Shut
+Online sales in America are growing at their fastest pace since 2023, and the platforms
+outside Amazon grew faster still. Yet four of the seven we follow are down this year. This
+report reads the third quarter, merchandise volume and take rates, the holiday weekend,
+the lenders inside the marketplaces, the end of duty-free parcels, AI shopping agents, and
+what the shares now cost.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The volume is there. Shopify processed $119.1 billion of merchandise in the
+Amazon online
+stores +2%
+
+third quarter, 29% more than a year earlier; MercadoLibre’s volume rose 38%, Shopee’s 23% and
+eBay’s 15%, while Amazon’s own online stores grew 2%. America’s e-commerce sales rose 10.4% to a
+record 17.9% of retail. The shares did not follow the volume. Sea is down 40.3% this year,
+MercadoLibre 24.7%, Coupang 23.1% and PDD 20.7%, because growth was bought with free
+shipping, credit and marketing, and PDD’s overseas fees fell after duty-free parcels ended. Etsy is up
+34.2%, eBay 12.9% and Shopify 10.9%, against 7.8% for the S&P 500. Investors paid for margin this
+year, not volume. Sea at about 25 times earnings, with revenue up 43%, is the one we would buy;
+Shopify, at 15 times sales, is priced for everything to go right.
+Shopify GMV, Q3 2026
+
+US e-commerce, Q3 2026
+
+Cyber Monday, US online
+
+Sea Ltd, 2026
+
++29%
+
+17.9%
+
++9.5%
+
+−40.3%
+
+$119.1bn; revenue $3.74bn,
++32%
+
+of retail; sales $347.3bn,
++10.4%
+
+$15.6bn; AI referrals
++91% (Adobe)
+
+$76.22; MercadoLibre
+−24.7%
+
+Shopify GMV
++29%
+
+SE −40.3%,
+ETSY +34.2%
+
+Exhibit 1. Shopify, MercadoLibre, Sea, eBay, PDD, Amazon and the S&P 500 in 2026 (31 December 2025 = 100), with
+the gap between the seven platforms and the S&P 500 in points
+SHOP 111
+
+MELI 75
+
+SE 60
+
+EBAY 113
+
+PDD 79
+
+AMZN 118
+
+SHOP low
+$95.40, 13 May
+
+SPX 108
+140
+120
+118
+113
+111
+108
+100
+
+79
+80
+75
+60
+60
+
+gap now
+−15.1 pts
+
+Seven platforms minus S&P 500 (pts)
+
+0
+
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, US listings in dollars. Lower panel: the equal-weighted
+average of Shopify, MercadoLibre, Sea, Coupang, eBay, Etsy and PDD minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+E-COMMERCE BEYOND AMAZON IN 2026
+
+1 OF 6
+
+1.0 Volume: Everyone Outgrew Amazon’s Shops
+eBay US GMV
++27%
+
+The third quarter in one line
+
+The third quarter was a good one for volume almost everywhere outside Amazon, whose online stores
+grew 2% (Andra Markets 2026-229). Shopify’s merchants sold $119.1 billion of goods, 29% more, and
+its revenue rose 32% to $3.74 billion with operating income up 66%. MercadoLibre’s merchandise
+volume rose 38% to $22.8 billion and its items sold 37%. Shopee handled 4.5 billion orders, 25.5%
+more, worth $39.7 billion. eBay, written off as a mature site, grew volume 15% to $23.2 billion, helped
+by Depop, which it bought from Etsy for $1.4 billion in July, and by collectibles: its US volume rose
+27%. Etsy’s own marketplace grew 8.8%, its best rate in years. The exceptions are in Asia. Coupang’s
+product sales rose 5% in dollars, with active customers up only 2% after the data breach of late 2025,
+and PDD’s revenue was flat at RMB108.3 billion as its transaction fees, which include Temu, fell 12%.
+Growth was broad; profit was not.
+
+PDD revenue
+flat at
+RMB108.3bn
+
+Exhibit 2. Third-quarter 2026 growth on a year earlier: merchandise volume, or revenue where none is published
+(%)
++37.9%
+
+MercadoLibre GMV
++29.5%
+
+Shopify GMV
++23.3%
+
+Shopee GMV
++15.2%
+
+eBay GMV
++8.8%
+
+Etsy marketplace GMS
+
+Asia’s two
+laggards
+
++5.0%
+
+Coupang product sales
++2.0%
+
+Amazon online stores
+
+PDD revenue 0.0%
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
++30.0%
+
++35.0%
+
++40.0%
+
+Sources: company releases via SEC EDGAR (Shopify 3 November, Coupang 3 November, MercadoLibre 4 November, Sea 10 November,
+PDD 19 November, eBay and Etsy 28 October 2026); Amazon from Andra Markets 2026-229. GMV in US dollars as reported. Coupang:
+Product Commerce revenue; PDD: total revenue in renminbi; Amazon: online stores revenue.
+
+Exhibit A. The platforms in the third quarter of 2026
+
+Company
+
+GMV
+
+Change
+
+Revenue
+
+Change
+
+Operating profit
+
+Shopify
+
+$119.1bn
+
++29%
+
+$3.74bn
+
++32%
+
+$568m (+66%)
+
+MercadoLibre
+
+$22.8bn
+
++38%
+
+$10.75bn
+
++45%
+
+$676m (−6%)
+
+Sea (Shopee GMV)
+
+$39.7bn
+
++23%
+
+$8.58bn
+
++43%
+
+$664m (+40%)
+
+eBay
+
+$23.2bn
+
++15%
+
+$3.21bn
+
++14%
+
+26.3% non-GAAP margin
+
+Etsy marketplace
+
+$2.6bn
+
++8.8%
+
+$692m
+
++10.9%
+
+adj. EBITDA $210m
+
+Coupang
+
+$9.96bn
+
++7%
+
+−$450m (−$202m ex fire)
+
+PDD (RMB)
+
+108.3bn
+
+0%
+
+RMB31.2bn
+
+Sources: company releases and 10-Qs via SEC EDGAR. Sea’s operating profit is group operating income; Etsy’s figures are continuing
+operations after the sale of Depop; Coupang’s fire figure excludes $248 million of costs from the July fire at its Incheon fulfilment centre.
+
+2.0 Take Rates: Selling More of Each Sale
+Shopee core
+11.6% of GMV
+
+Where the extra revenue came from
+
+The platforms that pleased investors raised the share of each sale they keep. Shopee’s core marketplace
+revenue, its commissions and advertising, rose 50.6% to $4.6 billion, 11.6% of volume against 9.5% a
+year earlier, and Shopee’s EBITDA rose 44.7% to $269 million. Etsy’s take rate rose half a point to
+26.2%, so revenue grew faster than sales; Shopify’s edged up to 3.14% as more merchants used its
+payments. eBay’s slipped to 13.8% as Depop and low-fee collectibles grew. MercadoLibre went the
+other way on purpose: it lowered Brazil’s free-shipping threshold in 2025, items per buyer jumped
+16%, and its net shipping margin fell about 2 points of volume. Operating income fell 6% to $676
+million on revenue up 45%, a 6.3% margin, and the shares fell 12.0% the next day. MercadoLibre is
+buying habits with margin; the market wants the margin first. Advertising is the common cushion:
+MercadoLibre’s rose 51% excluding currency.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+E-COMMERCE BEYOND AMAZON IN 2026
+
+2 OF 6
+
+MELI margin
+6.3%, −6%
+op. income
+
+Exhibit 3. Take rates: revenue as a share of merchandise volume, third quarter 2025 and 2026 (%)
+Q3 2025
+
+Q3 2026
+
+30.0%
+
+only eBay’s
+slipped
+
+26.2%
+
+25.7%
+
+25.0%
+20.0%
+14.0%
+
+15.0%
+10.0%
+5.0%
+0.0%
+
+13.8%
+
+11.6%
+9.5%
+
+3.1%
+
+3.1%
+
+Shopee (core)
+
+Shopify
+
+eBay
+
+Etsy
+
+Sources: company releases via SEC EDGAR. Shopify: total revenue over GMV; Shopee: core marketplace revenue (transaction fees and
+advertising) over GMV; eBay: net revenues over GMV; Etsy: as reported. Andra Markets arithmetic except Etsy.
+
+3.0 The Holidays: Shopify’s Weekend, America’s Quarter
+
+Records in
+dollars
+
+BFCM $18.1bn
++24%
+
+The holiday weekend confirmed the trend. Shopify’s merchants sold $18.1 billion from Black Friday to
+Cyber Monday, 24% more than in 2025, to 94 million shoppers; Shop Pay sales rose 44% and it
+handled 46% of orders, and 17% of orders crossed a border. Adobe counted $15.6 billion of US online
+spending on Cyber Monday, up 9.5%, and $48.6 billion over Cyber Week, up 9.9% (Andra Markets
+2026-192), so Shopify grew more than twice as fast as the market it sells into. The official data agree
+on direction. Census e-commerce sales reached $347.3 billion in the third quarter, 10.4% more than a
+year earlier and 17.9% of all retail, up from 17.1%; growth had slowed to 5% in 2025. Nonstore
+retailers’ sales rose 11.7% in November against 6.0% for all retail excluding food services. Shoppers
+are spending more online, and more of it away from Amazon. The fourth-quarter results arrive from
+February.
+
+nonstore
+sales Nov
++11.7%
+
+Exhibit 4. US e-commerce as a share of retail sales (%), 2019 to the third quarter of 2026, with e-commerce sales
+growth on a year earlier
+
+E-commerce share of retail
+17.9%
+
+17.5%
+15.0%
+12.5%
+10.0%
+E-commerce sales, y/y (%)
+
+40.0
+20.0
+0.0
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: US Census Bureau, Quarterly Retail E-Commerce Sales, seasonally adjusted (ECOMPCTSA and ECOMSA), via FRED, first
+quarter 2019 to third quarter 2026. Lower panel: change in e-commerce sales on a year earlier, %.
+
+Exhibit B. The holiday weekend in numbers, 2026 against 2025
+
+Measure
+
+2026
+
+Change
+
+$18.1bn
+
++24%
+
+46% of orders
+
++44%
+
+US online spending, Cyber Monday (Adobe)
+
+$15.6bn
+
++9.5%
+
+US online spending, Cyber Week (Adobe)
+
+$48.6bn
+
++9.9%
+
+Shopify merchants, Black Friday to Cyber Monday
+Shop Pay sales over the weekend
+
+AI referrals to US retail sites, Cyber Monday
+
++91%
+
+Sources: Shopify release of 1 December 2026 (8-K exhibit 99.1 via SEC EDGAR); Adobe Analytics release of 2 December 2026. Adobe
+measures checkouts at large US online retailers; Shopify counts its merchants’ sales worldwide, online and in store.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+E-COMMERCE BEYOND AMAZON IN 2026
+
+3 OF 6
+
+17.9%, a
+record
+
+4.0 The Lenders Inside the Marketplaces
+MELI credit
+≈ $18bn, +62%
+
+Credit grows faster than commerce
+
+The fastest-growing businesses in e-commerce are banks. MercadoLibre’s credit book reached almost
+$18 billion, 62% more than a year earlier, with payment volume up 53% to $108.8 billion and 93
+million monthly fintech users; the credit card is 47% of the book, its margin after losses fell a point to
+20.1%, and loans 15 to 90 days late held at 7.0%. Sea’s Monee lent $12.6 billion, up 60%, and its
+revenue rose 64%, but its EBITDA rose only 15.5% and Sea’s provisions for credit losses rose 82% to
+$682 million; loans more than 90 days late rose to 1.3% from 1.1%. In October Forrest Li told staff
+that Monee was approaching the point where a listing could suit it, and the shares fell 9.1% that day.
+Shopify’s loans and cash advances to merchants rose to $2.35 billion from $1.78 billion in nine
+months. Credit is where the growth and the risk now sit, in Brazil and Argentina above all, where both
+lenders say industry delinquency is weak.
+
+Sea: provisions
++82%
+
+Exhibit 5. Loan books inside the marketplaces, 30 September 2026 against a year earlier (Shopify: 31 December
+2025), $ billion
+Earlier
+
+MELI ≈ 7.6x
+Shopify’s
+
+Q3 2026
+
+20.0
+
+18.0
+
+15.0
+
+12.6
+11.1
+
+10.0
+
+7.9
+
+5.0
+
+2.4
+
+1.8
+
+0.0
+
+MercadoLibre
+
+Sea (Monee)
+
+Shopify Capital
+
+Sources: MercadoLibre shareholder letter, Q3 2026 (credit portfolio ‘almost $18bn’, up 62%; the year-earlier figure is derived); Sea
+release, Q3 2026 (Monee consumer and SME loans, on and off book); Shopify balance sheet (loans and merchant cash advances, net), 31
+December 2025 and 30 September 2026. All via SEC EDGAR.
+
+Exhibit C. The fintech arms in the third quarter of 2026
+
+Measure
+
+Mercado Pago
+
+Monee (Sea)
+
+Shopify
+
+Loan book
+
+≈ $18bn, +62%
+
+$12.6bn, +60%
+
+$2.35bn
+
+Payment volume
+
+$108.8bn, +53%
+
+Users
+
+93m MAU, +29%
+
+Revenue
+
+fintech +42% in $
+
+$1.6bn, +64%
+
+Profit measure
+
+NIMAL 20.1% (−1 pt)
+
+EBITDA $298m, +15.5%
+
+Credit quality
+
+15-90 day NPL 7.0%
+
+90+ day NPL 1.3%
+
+Shop Pay +44% (BFCM)
+
+Sources: MercadoLibre shareholder letter and Sea release for the third quarter of 2026; Shopify 10-Q and release of 1 December 2026,
+via SEC EDGAR. NIMAL: net interest margin after losses.
+
+5.0 After De Minimis: Temu Shrinks, the Rule Stays
+
+The loophole that the
+Court did not reopen
+
+PDD fees
+−12%
+
+The duty-free door for parcels under $800 closed for China in May 2025 and for every country on 29
+August 2025. When the Supreme Court struck down the emergency tariffs in February (Andra Markets
+2026-177), it did not reopen it: the administration kept the suspension in place, and on 13 August the
+Court of International Trade upheld it, finding that removing an exemption is not a tax. The statute
+itself ends the exemption on 1 July 2027. PDD shows the cost. Its transaction services revenue, which
+includes Temu’s fees, fell 12% to RMB48.5 billion in the third quarter while domestic advertising rose
+12%; it cut marketing 16.5% and still earned RMB31.2 billion of operating profit, flat. Its head of
+finance, Jun Liu, leaves on 31 December. The winners are the platforms that ship from local stock:
+eBay’s US volume rose 27%, and Shopify says 17% of weekend orders crossed a border. Temu has
+become a smaller, more domestic business in America; PDD’s earnings now rest on China.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+E-COMMERCE BEYOND AMAZON IN 2026
+
+4 OF 6
+
+statute ends
+it July 2027
+
+Exhibit D. The end of duty-free parcels: the timeline
+
+Date
+
+Event
+
+2 May 2025
+
+De minimis ends for goods from China and Hong Kong
+
+29 August 2025
+
+Suspended for goods from every country
+
+20 February 2026
+
+Supreme Court strikes IEEPA tariffs; suspension kept by a new order
+
+13 August 2026
+
+Court of International Trade upholds the suspension
+
+19 November 2026
+
+PDD: transaction services −12%, revenue flat
+
+1 July 2027
+
+Statutory repeal of the $800 exemption takes effect
+
+Sources: Andra Markets 2026-177; CNBC report of the Court of International Trade ruling, 13 August 2026; PDD release of 19
+November 2026 (6-K via SEC EDGAR). The executive order of 20 February is as reported by the trade press and was not read in the
+Federal Register.
+
+6.0 AI Shopping Agents: A Channel, Not Yet a Checkout
+
+Referrals convert;
+agents rarely pay
+
+AI visit
+revenue +103%
+
+AI assistants send shoppers who buy. Adobe found that visits referred by AI tools on Cyber Monday
+rose 91% and earned 103% more revenue per visit than other traffic, against 35% more a year ago;
+Shopify’s orders from AI channels were 6.6 times last year’s. The agents themselves are not yet the
+shop. OpenAI, which launched checkout inside ChatGPT with Etsy in September 2025, scaled it back
+in March and now sends buyers to merchants’ own apps and sites. That favours the platforms with
+clean product data and their own checkout: Etsy calls generative-AI search ‘an increasingly important
+discovery channel’, MercadoLibre’s AI advisor runs campaigns for 56,000 sellers, and eBay has rolled
+out AI listing to all new sellers in six markets. For now AI is a cheap source of high-intent traffic, not a
+toll on it. The risk is that an agent which compares prices across sites erodes the advertising that props
+up take rates.
+Exhibit 6. Change in 2026 to 23 December: e-commerce shares and the S&P 500 (%)
+Etsy
+Amazon
+eBay
+Shopify
+Walmart
+S&P 500
+Global-E
+JD.com
+Chewy
+PDD
+Coupang
+MercadoLibre
+Sea
+Alibaba
+
+OpenAI pulled
+back in March
+
+margin up,
+shares up
+
++34.2%
++18.4%
++12.9%
++10.9%
++10.7%
++7.8%
+−3.6%
+−6.1%
+−18.6%
+−20.7%
+−23.1%
+−24.7%
+−40.3%
+−41.9%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, US listings in dollars. Andra Markets arithmetic; price
+only.
+
+7.0 Bids, Fires and Valuation
+GME bid $125;
+EBAY $98.30
+
+What the shares cost now
+
+eBay had a bidder. GameStop proposed $125 a share in May, half in cash and half in its own stock;
+eBay’s board rejected it on 12 May, GameStop still owns 43.4 million eBay shares, and eBay at $98.30
+is 21% below that price and 21.5% below its 4 November high. Coupang’s year was accidents: the
+breach, about $1.2 billion of customer vouchers, and a July fire at its Incheon warehouse that cost $248
+million in the quarter. On our arithmetic Shopify is worth $230 billion, about 15 times annualised
+revenue; MercadoLibre 43 times annualised nine-month earnings; Sea about 25 times, with revenue up
+43%; eBay 15.7 times its 2026 earnings guide; and PDD 6.9 times annualised earnings, with $67.9
+billion of cash. Sea is the one we would buy: Shopee’s take rate is rising, the buyback has another $1
+billion, and the risk is Monee’s credit. MercadoLibre is second, once margins stop falling. Shopify is a
+fine business at a full price. The tests are the fourth-quarter results from February, Coupang’s voucher
+costs as they are redeemed, and whether Monee’s late loans keep rising. Margins explain the year
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+E-COMMERCE BEYOND AMAZON IN 2026
+
+5 OF 6
+
+Sea ≈ 25x;
+PDD ≈ 7x
+
+better than growth did. Of the four companies that report a comparable operating line, only Shopify
+widened its margin, to 15.2% from 12.1%; MercadoLibre’s fell to 6.3% from 9.8%, Sea’s was steady
+near 8% as marketing rose 64%, and Coupang swung to a loss. The share prices ranked them in the
+same order.
+Exhibit 7. Operating margin in the third quarter, 2025 and 2026 (% of revenue)
+Q3 2025
+15.0%
+
+only Shopify
+widened
+
+Q3 2026
+15.2%
+
+12.1%
+9.8%
+
+10.0%
+
+8.0%
+
+7.7%
+
+6.3%
+
+5.0%
+1.7%
+
+0.0%
+−5.0%
+
+−4.5%
+
+MercadoLibre
+
+Shopify
+
+Sea
+
+Coupang
+
+Sources: company releases via SEC EDGAR. Operating income over revenue (MercadoLibre: over net revenues and financial income).
+Coupang 2026 includes $248 million of fire costs; excluding them the margin was −2.0%. Andra Markets arithmetic.
+
+Exhibit E. E-commerce valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Shopify
+
+$178.48
+
++10.9%
+
+$230bn Q3 revenue × 4
+
+$1,517.36
+
+−24.7%
+
+$77bn 9M earnings, annualised
+
+43x
+
+Sea
+
+$76.22
+
+−40.3%
+
+≈ $45bn 9M earnings, annualised
+
+≈ 25x
+
+eBay
+
+$98.30
+
++12.9%
+
+$43bn 2026 non-GAAP EPS guide
+
+15.7x
+
+Coupang
+
+$18.14
+
+−23.1%
+
+$33bn Q3 revenue × 4
+
+0.8x
+
+Etsy
+
+$74.41
+
++34.2%
+
+$6.4bn Q3 adj. EBITDA × 4
+
+7.6x
+
+PDD
+
+$89.88
+
+−20.7%
+
+$128bn Q3 non-GAAP earnings × 4
+
+6.9x
+
+MercadoLibre
+
+Mkt value Measure
+
+Valuation
+15.3x
+
+Sources: Yahoo Finance closes; share counts from 10-Q covers and filings (Shopify 1.286bn, MercadoLibre 50.7m, eBay 439m, Coupang
+1.792bn, Etsy 86.2m; Sea about 590m from its weighted average; PDD 1.42bn ADS equivalents from its AGM vote count); earnings from
+company releases; PDD converted at RMB6.7045 per dollar. Multiples on market value; Andra Markets arithmetic.
+
+reading: volume came easily and margin did not. buy sea at 25x, wait
+for mercadolibre's margins; shopify is priced in full
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: the third-quarter releases of Shopify, MercadoLibre, Sea,
+Coupang, eBay, Etsy and PDD, Shopify’s and Coupang’s 10-Qs, Shopify’s holiday release of 1 December, eBay’s restructuring 8-K of
+20 October, Etsy’s shareholder letter, PDD’s 6-Ks of 9 and 18 December and GameStop’s Rule 425 filing of 7 December. Census
+Bureau e-commerce and retail sales come from FRED, and the Cyber Monday figures from Adobe’s release. Secondary: GameStop’s
+bid terms and eBay’s rejection, Coupang’s breach vouchers, OpenAI’s checkout retreat, the de minimis executive order of 20 February
+and the trade court ruling, all taken from press reports. Take rates, loan-book comparisons, market values and multiples are Andra
+Markets arithmetic; share returns are Yahoo Finance closes, price only. Company figures are as reported in each company’s currency;
+growth rates are those the companies publish unless stated. Data as of 24 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Shopify, MercadoLibre, Sea, Coupang, eBay, Etsy, PDD Holdings, GameStop (8-K, 10-Q, 6-K, 425 via SEC
+EDGAR); US Census Bureau via FRED; Adobe Analytics; CNBC; Yahoo Finance; Andra Markets 2026-177, 2026-192 and 2026-229.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+E-COMMERCE BEYOND AMAZON IN 2026
+
+6 OF 6

@@ -1,0 +1,926 @@
+Andra Markets · Global Markets Research
+Equities · Euro-Area Banks
+
+Thematic Research
+Report No. 2026-411 · Thursday, 24 December 2026
+
+Sector Review · Santander, BNP Paribas, UniCredit, ING, Deutsche Bank, Intesa and the bids, after the ECB’s
+third hike
+
+Euro-Area Banks in 2026:
+Wider Margins, Smaller
+Multiples
+The ECB raised rates three times and the euro area’s banks earned more on their deposits,
+paid out most of it and bid for each other. Their shares led the market until August and are
+now level with it. This report reads net interest income after the hikes, the government
+bonds on the banks’ books, the capital they return, the third-quarter results, the bids for
+Commerzbank and Monte dei Paschi, and what a buyer pays for book.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of Santander, BNP Paribas, UniCredit, ING,
+
+deposit rate
+2.00% → 2.75%
+
+Deutsche Bank, Intesa Sanpaolo and BBVA closed on Wednesday 7.2% higher than at the end of 2025,
+against 7.7% for the Euro Stoxx 50; it was 22.5% up on 14 August. The ECB’s deposit rate reached
+2.75% on 23 December after hikes in June, September and December, and the EBA’s dashboard of 21
+December shows the EU banks’ net interest margin at 1.65% in September, up from 1.58% a year
+earlier, with return on equity at 11.3%. The banks hold €4.5 trillion of government debt, 43% of it their
+own state’s, most at amortised cost. Since our report of 16 December the sector has rallied 4.9%,
+Intesa’s offer for Monte dei Paschi has drawn 7.3% of the shares and Commerzbank’s meeting on 4
+February is set. Higher rates lifted earnings and cut multiples. We prefer Intesa and UniCredit, which
+pay out most of returns above 20%; Deutsche Bank below book is the value case.
+Seven-bank basket, 2026
+
+ECB deposit rate
+
++7.2%
+
+2.75%
+
+Euro Stoxx 50 +7.7%;
+−12.5% from 14 Aug high
+
+from 2.00%; hikes in Jun,
+Sep and Dec
+
+EU banks’ net interest
+margin, Q3
+
+Sovereign debt held at
+
+1.65%
+
+43%
+
+1.58% a year earlier; RoE
+11.3%
+
+of €4.5tn; Italy 49%, Spain
+46%
+
+banks +7.2%,
+market +7.7%
+
+NIM 1.58% →
+1.65%
+
+home
+
+Exhibit 1. Seven large euro-area banks and the Euro Stoxx 50 in 2026 (31 December 2025 = 100); banks minus the
+index in points below
+
+EURO-AREA BANKS, EQUAL-WEIGHTED (R1) 107.2
+
+14 Aug: +22.5%;
+11 Sep: lead
+13.4 pts
+
+EURO STOXX 50 (R1) 107.7
+120.0
+110.0
+
+107.7
+107.2
+
+100.0
+90.0
+
+Banks minus Euro Stoxx 50 (pts)
+
+10
+
+16 Dec: level
+with the start
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of SAN.MC, BNP.PA, UCG.MI, INGA.AS, DBK.DE, ISP.MI and BBVA.MC (equal-weighted, price
+only) and ^STOXX50E, 31 December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EURO-AREA BANKS IN 2026
+
+1 OF 6
+
+1.0 Leaders to August, Level by December
+7 Sep to 16 Dec:
+Commerzbank
+−26.6%
+
+What is new since 16 December
+
+Euro-area banks were the market’s leaders for eight months. After the March sell-off of the Iran war
+they rose with the prospect of ECB hikes, and by 11 September the seven-bank basket was 13.4 points
+ahead of the Euro Stoxx 50. Then the same fear that hit banks in London and New York arrived: that
+higher rates cost banks in credit and bond values as much as they earn them in margins. From the
+sector’s high on 7 September to 16 December, the Euro Stoxx Banks ETF lost 17%, Santander 22.5%,
+CaixaBank 23% and Commerzbank 27%. Our report of 16 December found the European sector level
+with the start of the year (Andra Markets 2026-265). Since then the ECB’s third hike, the EBA’s Q3
+numbers and the end of the year have brought a rally: the euro-zone bank ETF is 6.3% higher than on
+16 December against 4.9% for the market, and the basket ends the year level with the index. The year’s
+winners were the takeover targets and the payers: ABN AMRO, Monte dei Paschi, BNP Paribas and
+UniCredit.
+
+since 16 Dec:
+banks +6.3%,
+market +4.9%
+
+Exhibit 2. Change in 2026 to 23 December: euro-area banks and their benchmarks (%, local currency, price only)
+ABN AMRO
+Monte dei Paschi
+BNP Paribas
+UniCredit
+ING
+Banco BPM
+BBVA
+Euro Stoxx 50
+Euro Stoxx Banks (ETF)
+Santander
+CaixaBank
+Sabadell
+Intesa Sanpaolo
+Commerzbank
+Deutsche Bank
+Crédit Agricole
+
++27.9%
++21.0%
++18.0%
++15.3%
++13.6%
++10.8%
++8.1%
++7.7%
++7.0%
++5.6%
++3.3%
++1.9%
+−2.3%
+−7.3%
+−7.8%
+−10.8%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance closes, last close of 2025 to 23 December 2026. Euro Stoxx Banks: iShares EURO STOXX Banks 30-15 ETF
+(EXX1.DE), a proxy for the index. Andra Markets arithmetic.
+
+2.0 Net Interest Income with ECB Hikes
+BBVA +20.8%,
+Intesa +2%
+
+targets and
+payers on top
+
+Germany and
+France’s mutual
+at the bottom
+
+Margins turned up in 2026
+
+The ECB cut its deposit rate eight times to 2.00% by June 2025 and raised it in June, September and on
+17 December this year, to 2.75% from 23 December, as energy pushed inflation to 3.7% in November
+(Andra Markets 2026-381). Margins followed with a lag. The EBA’s net interest margin for EU banks
+bottomed at 1.58% in mid-2025 and was 1.65% in September; net interest income rose to 59.2% of
+operating income from 58.5% in June. The gains are uneven because the banks hedged differently.
+BBVA’s net interest income rose 20.8% in nine months and Santander’s 10%, mostly outside the euro
+area; Deutsche Bank’s grew 8% in the third quarter and ING reported double-digit growth in
+commercial interest income. Intesa and UniCredit, which locked in rates on their deposits when they
+were high, grew about 2%, and Commerzbank 0.7%. For the hedged banks the hikes arrive slowly,
+through the replication portfolios, much as the hedge works in Britain. The risk is deposits: with the
+deposit rate at 2.75%, savers move from current accounts into term deposits and funds, and the cost of
+funding rises with a lag too.
+
+EBA: NII 59.2%
+of income
+
+Exhibit 3. EU banks’ net interest margin and the ECB deposit rate, quarter ends, December 2022 to September 2026
+(%)
+Net interest margin (left)
+
+margin
+lags the rate
+by a year
+
+ECB deposit rate (right)
+
+1.80
+
+4.0
+
+1.70
+
+1.65 3.5
+
+1.60
+3.0
+1.50
+2.50 2.5
+
+1.40
+1.30
+
+2.0
+Dec 22
+
+Sep 23
+
+Jun 24
+
+Mar 25
+
+Dec 25
+
+Sep 26
+
+Sources: EBA Risk Dashboard time series and Q3 2026 dashboard (EU/EEA, year to date annualised); ECB deposit rate at quarter end
+(FRED, ECBDFR); 2.75% from 23 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EURO-AREA BANKS IN 2026
+
+2 OF 6
+
+3.0 Sovereign Exposure
+Italy: 49%
+at home
+
+€4.5 trillion, mostly at cost
+
+Higher yields are where the rate cycle bites a bank’s book. The EBA counts €4,536 billion of exposure
+to governments at EU banks in June, up from €4,176 billion in December, 43% of it to the bank’s own
+state. Italian banks have 49% at home, Spanish 46% and French 45%; German and Dutch banks spread
+theirs more widely. What matters for capital is how it is held: across the EU 59% is at amortised cost,
+where a fall in price does not reach the accounts unless the bonds are sold, 20% at fair value through
+other comprehensive income, where it reduces CET1, and 18% for trading. Italian banks hold 28% at
+fair value through OCI. UniCredit has €43.0 billion of Italian government bonds, €22.3 billion of them
+at fair value, with a banking-book duration of four years; Intesa has €39.4 billion and, with its hedges,
+an adjusted duration of 0.6 years. With the BTP spread at 107 basis points over Bunds and France’s at
+144 (Andra Markets 2026-306 and 2026-349), the doom loop is quiet, but France is now where it
+would start.
+
+Intesa duration
+0.6 yrs hedged
+
+Exhibit 4. Government exposures of banks by home country, June 2026: own state and all other (€ billion)
+Own state
+800
+600
+
+French banks:
+€1.34tn, €604bn
+of it French
+
+Other governments
+
+738
+604
+
+400
+
+333
+
+391
+
+390
+
+282
+
+293
+
+211
+
+193
+
+200
+0
+
+113
+
+France
+
+Spain
+
+Germany
+
+Italy
+
+72
+
+Netherlands
+
+104
+
+Belgium
+
+Source: European Banking Authority, Risk Dashboard Q3 2026, sovereign exposure annex (total gross carrying amount of direct
+exposures to general governments, June 2026). Split by the EBA’s home-country share; Andra Markets arithmetic.
+
+Exhibit A. How the banks hold their government debt, June 2026 (% of carrying amount)
+
+Banks of
+
+Exposure
+
+Own state
+
+Trading
+
+Fair value, OCI
+
+Amortised cost
+
+France
+
+€1,342bn
+
+45%
+
+24%
+
+18%
+
+57%
+
+Spain
+
+€723bn
+
+46%
+
+18%
+
+13%
+
+69%
+
+Germany
+
+€602bn
+
+35%
+
+35%
+
+19%
+
+39%
+
+Italy
+
+€575bn
+
+49%
+
+6%
+
+28%
+
+66%
+
+Netherlands
+
+€306bn
+
+37%
+
+1%
+
+30%
+
+49%
+
+EU/EEA
+
+€4,536bn
+
+43%
+
+18%
+
+20%
+
+59%
+
+Source: European Banking Authority, Risk Dashboard Q3 2026, sovereign exposure annex. Trading = financial assets held for trading;
+rows do not sum to 100% because of other categories. UniCredit and Intesa figures in the text are from their third-quarter 2026 reports.
+
+4.0 Results and Capital Returns
+ING: €1.9bn
+more
+
+Paying out most of it
+
+The third quarter was another strong one, and the banks are giving most of it back. UniCredit earned
+€3.3 billion in the quarter and a 24.3% return on tangible equity, pays out 80% and doubled its interim
+dividend to €4.5 billion, paid in November. Intesa earned €8.2 billion in nine months, pays out 95%
+and has paid €6.1 billion this year. Santander’s underlying profit rose 16% to €11.2 billion and its
+CET1 ratio held at 12.7% after buying Webster. BNP Paribas earned €3.5 billion in the quarter, paid a
+€3.23 interim dividend and launched a €1.3 billion buyback. ING’s net result rose 3.5% to €1.85
+billion and on 29 October it announced a further €1.9 billion distribution, €1.65 billion in buybacks to
+April and €0.25 billion in cash in January. Deutsche Bank’s CET1 ratio is 14.0%, the level above
+which it hands back excess capital. The EBA shows the cost: the EU banks’ CET1 ratio fell 25 basis
+points in the quarter to 15.9%, as buybacks and deals used capital. Payout, not growth, is now the main
+source of a shareholder’s return. Taxes take a share: Italy’s budget raises more than €5 billion from
+banks and insurers (Andra Markets 2026-306), and Spain’s levy cost CaixaBank €452 million in nine
+months (Andra Markets 2026-284).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EURO-AREA BANKS IN 2026
+
+3 OF 6
+
+EBA CET1
+15.9%
+
+Exhibit B. The six banks and BBVA: results for 2026 so far
+
+Bank
+
+NII, y/y Profit
+
+CET1
+
+RoTE Capital returned
+
+UniCredit
+
++2.1% Q3 €3.3bn
+
+15.0%
+
+24.3% 80%; €4.5bn interim
+
+Intesa
+
++2% 9M €8.2bn
+
+13.1%
+
+26% 95%; €6.1bn paid
+
+Santander
+
++10% 9M €11.2bn*
+
+12.7%
+
+16.0%* ≈€9bn of €10bn+
+
+BNP Paribas
+
+n.a. Q3 €3.5bn
+
+12.9%
+
+13.2% €3.23; €1.3bn buyback
+
+see text Q3 €1.85bn
+
+13.3%
+
+16.3% (Q3) €1.9bn more
+
+14.0%
+
+>13% (2028) 60%; €1.5bn buybacks
+
+12.2%
+
+22.0% ≈€4bn + €2bn buybacks
+
+ING
+Deutsche Bank
+BBVA
+
++8% (Q3) note†
++20.8% 9M €9.1bn
+
+Sources: third-quarter 2026 results of the banks; ING and Santander via SEC EDGAR (Form 6-K), others from company releases as used
+in Andra Markets 2026-265. NII nine months unless shown. *Santander underlying. †Deutsche Bank reported a pre-tax loss under IFRS
+as issued by the IASB; it measures its targets under EU IFRS.
+
+Exhibit C. EU banks in the EBA Risk Dashboard: September 2026 against June and December 2025
+
+Indicator
+
+Sep 2026
+
+Jun 2026
+
+Dec 2025 Note
+
+Return on equity
+
+11.3%
+
+11.3%
+
+10.4% year to date, annualised
+
+Net interest margin
+
+1.65%
+
+1.63%
+
+1.60% 1.58% in Sep 2025
+
+NII share of operating income
+
+59.2%
+
+58.5%
+
+58.3% rising with rates
+
+Cost-income ratio
+
+51.0%
+
+51.4%
+
+53.2%
+
+CET1 ratio
+
+15.9%
+
+16.2%
+
+16.4% buybacks and deals
+
+Non-performing loans
+
+1.8%
+
+1.8%
+
+1.8% volume +1.3% q/q to €395bn
+
+Cost of risk
+
+0.50%
+
+0.52%
+
+0.48%
+
+Source: European Banking Authority, Risk Dashboard Q3 2026 (published 21 December 2026), EU/EEA sample. June figures as revised
+in the Q3 dashboard, which can differ slightly from the Q2 edition used in Andra Markets 2026-265.
+
+5.0 The Consolidation Bids
+MPS: 7.33%
+tendered by
+22 Dec
+
+Italy and Germany move, Spain waits
+
+Three bids define the year. Intesa Sanpaolo’s offer of 1.664 of its shares and €1.25 in cash for each
+Monte dei Paschi share, €1.55 if it reaches 90%, opened on 24 November and closes on 22 January. By
+22 December 7.33% of MPS had been tendered, with Edizione’s stake in and Delfin said to follow. At
+Wednesday’s prices the base offer is worth €10.87 and the 90% offer €11.18, against MPS at €11.04:
+the market expects the higher price. UniCredit holds 47.6% of Commerzbank’s votes after its exchange
+offer of 0.485 shares; Commerzbank traded above that ratio for much of the year, up to 11% in April,
+as investors hoped for a better offer; since the last approval on 26 November it has fallen to 15.6%
+below. UniCredit has asked the meeting on 4 February to vote no confidence in the whole management
+board and wants nine of the ten shareholder seats on the supervisory board. Crédit Agricole has been in
+talks since 13 November to merge its Italian bank into Banco BPM. In Spain, BBVA’s bid for Sabadell
+lapsed in October 2025 with 25.5% accepted; Sabadell sold TSB to Santander, paid a €0.50 special
+dividend in May and is level on the year, while BBVA is up 8.1%. The bidders’ shares rose as well as
+the targets’, which says the market trusts these managements with capital.
+Exhibit 6. Commerzbank against the value of 0.485 UniCredit shares, UniCredit’s exchange ratio, in 2026 (% above
+or below)
+Commerzbank vs 0.485 UniCredit shares
+10.0%
+
+26 Nov: last
+approval
+
+0.0%
+−10.0%
+−15.6%
+
+−20.0%
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of CBK.DE and UCG.MI, 2 January to 23 December 2026. Andra Markets arithmetic:
+Commerzbank price divided by 0.485 times the UniCredit price, minus one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EURO-AREA BANKS IN 2026
+
+4 OF 6
+
+Commerzbank
+15.6% below
+the ratio
+
+above the ratio
+to October;
+−15.6% now
+
+6.0 Valuation
+BBVA 2.18x,
+Deutsche 0.96x
+
+1.8x to 2.2x for the leaders
+
+On Wednesday’s prices BBVA trades at 2.18 times tangible book, Intesa at 1.99, UniCredit at 1.88 and
+Santander at 1.80, against 2.08, 1.89, 1.77 and 1.71 a week earlier (Andra Markets 2026-265);
+Deutsche Bank is at 0.96. Dividing the return on tangible equity by the multiple gives what a buyer
+earns on the book he pays for: 13.0% at Intesa, 12.9% at UniCredit, 10.1% at BBVA and 8.9% at
+Santander. Deutsche Bank offers 13.5% if it reaches its 2028 target. These are close to the 12% to 14%
+on offer in London at Barclays and NatWest, and the market is pricing returns to fall back toward 15%
+as rates rise into credit costs.
+Exhibit 5. Price to tangible book value per share, 23 December 2026 (times)
+2.50
+
+2.18
+
+1.99
+
+2.00
+
+1.88
+
+Intesa 13.0%
+on book paid
+RoTE 22%, 26%,
+24%, 16%
+
+1.80
+
+1.50
+0.96
+
+1.00
+0.50
+0.00
+
+BBVA
+
+Intesa Sanpaolo
+
+UniCredit
+
+Santander
+
+Deutsche Bank
+
+Sources: Yahoo Finance closes of 23 December 2026; tangible book value per share from the banks’ third-quarter 2026 reports (BBVA
+€9.95, Intesa €2.9 excluding AT1, UniCredit €43.50, Santander €5.92, Deutsche Bank €31.67). Andra Markets arithmetic.
+
+Exhibit D. What a buyer earns on the book he pays for, 23 December and 15 December
+
+Bank
+
+Price / TBV
+
+RoTE, 2026
+
+Return on book paid
+
+On 15 Dec
+
+Intesa Sanpaolo
+
+1.99x
+
+26%
+
+13.0%
+
+13.8%
+
+UniCredit
+
+1.88x
+
+24.3%
+
+12.9%
+
+13.7%
+
+BBVA
+
+2.18x
+
+22.0%
+
+10.1%
+
+10.6%
+
+Santander
+
+1.80x
+
+16.0%
+
+8.9%
+
+9.4%
+
+Deutsche Bank
+
+0.96x
+
+>13% (2028 target)
+
+13.5% if met
+
+>14% if met
+
+Sources: Exhibit 5 and Exhibit B; 15 December values from Andra Markets 2026-265. Return on book paid = RoTE divided by price to
+tangible book (Andra Markets arithmetic).
+
+7.0 Our Reading
+prefer Intesa,
+UniCredit
+
+Own the payers, watch the bonds
+
+Higher ECB rates did what they were meant to for the banks: margins are rising again and the EBA’s
+return on equity is 11.3%. Credit is still clean, with non-performing loans at 1.8% and a cost of risk of
+0.50%, though bad loans grew 1.3% in the quarter to €395 billion. We prefer Intesa and UniCredit,
+which return 80% to 95% of returns above 20% and whose bond books are hedged or short. Deutsche
+Bank below book is the value case if it reaches its target. BNP Paribas, up 18%, is the French bank to
+own, but French government debt is its largest exposure and the OAT spread the widest of the big four.
+The bids are a reason to own the bidders, not to chase the targets.
+The sector is not one trade, and 2026 showed it. The Spanish banks earn much of their growth in
+Mexico, Brazil, Turkey and now the United States, so their net interest income tracks those rates more
+than the ECB’s. The Italian banks are the purest play on euro rates and on the BTP, and they pay out
+the most. The French banks are diversified but carry the largest holdings of a sovereign whose spread
+has widened. The German banks are a restructuring and takeover story more than a rate story. Picking
+within the sector mattered more than owning it: the gap between ABN AMRO at the top and Crédit
+Agricole at the bottom was almost 39 points, more than five times the basket’s gain.
+
+what would
+change it
+
+Three things would change this reading. An ECB that goes past 3% would raise funding costs faster
+than loan yields. A French or Italian spread above 200 basis points would hit capital through fair-value
+bonds. And a bidder that overpays would spend capital it now returns. Margins are up; the price
+already knows.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EURO-AREA BANKS IN 2026
+
+5 OF 6
+
+EBA: NPLs
+1.8%, CoR 0.50%
+not one trade
+
+Exhibit E. The bids at 23 December 2026
+
+Deal
+
+Terms
+
+Where it stands
+
+Next
+
+Intesa / Monte dei Paschi
+
+1.664 ISP + €1.25 (€1.55 at
+90%)
+
+7.33% tendered by 22 Dec
+
+closes 22 Jan
+
+UniCredit / Commerzbank
+
+0.485 UCG per share
+
+47.6% of votes; −15.6% to
+ratio
+
+EGM 4 Feb
+
+Crédit Agricole Italia / Banco
+BPM
+
+merger; CA to ≈45%
+
+talks since 13 Nov
+
+terms in 2027
+
+BBVA / Sabadell
+
+lapsed Oct 2025 at 25.5%
+
+Sabadell sold TSB
+
+none
+announced
+
+Sources: Intesa Sanpaolo and UniCredit offer documents and releases; Borsa Italiana acceptance data as reported by Teleborsa (22
+December 2026) and Milano Finanza for Edizione and Delfin (secondary); Crédit Agricole; Yahoo Finance closes of 23 December 2026.
+
+Exhibit F. What to watch, January to February 2027
+
+Date
+
+Event
+
+Why it matters
+
+22 Jan
+
+Intesa offer for MPS closes
+
+does it reach 90% and €1.55?
+
+4 Feb
+
+Commerzbank EGM; ECB meeting
+
+no-confidence motion; a hold expected
+
+18 Mar
+
+ECB meeting, new projections
+
+the hike to 3.00% we expect
+
+Feb
+
+Fourth-quarter results
+
+2027 NII guidance and payouts
+
+23 Mar
+
+EBA Risk Dashboard, Q4 2026
+
+margins and the cost of risk
+
+Sources: Intesa Sanpaolo; Commerzbank; ECB meeting calendar; EBA. Our ECB case from Andra Markets 2026-381; results dates
+indicative.
+
+reading: three hikes widened the margins and the market paid less for
+them. own the banks that pay out returns above 20%, intesa and
+unicredit; watch french bonds
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price returns in local currency from the last close of 2025;
+the basket is an equal-weighted average of seven banks and the euro-zone bank sector is represented by the iShares EURO STOXX
+Banks 30-15 ETF. Net interest margin, return on equity, CET1, non-performing loans and sovereign exposures are from the European
+Banking Authority’s Risk Dashboard for Q3 2026 and its time series; the deposit rate is the ECB’s. Bank results are from the thirdquarter reports (Santander and ING via SEC EDGAR, others from company releases). Price to tangible book, return on book paid and
+offer values are Andra Markets arithmetic. Not checked against a primary source: MPS acceptances and the Edizione and Delfin
+tenders (Teleborsa, Milano Finanza), UniCredit’s supervisory-board request and some deal terms carried from Andra Markets 2026265. Data as of 24 December 2026. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. European Banking Authority; European Central Bank; FRED; Banco Santander and ING Groep (SEC EDGAR);
+UniCredit; Intesa Sanpaolo; BNP Paribas; Deutsche Bank; BBVA; Commerzbank; Crédit Agricole; Borsa Italiana; Teleborsa; Milano
+Finanza; Yahoo Finance; Andra Markets 2026-265, 2026-284, 2026-306, 2026-349 and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EURO-AREA BANKS IN 2026
+
+6 OF 6

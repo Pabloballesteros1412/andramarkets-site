@@ -1,0 +1,884 @@
+Andra Markets · Global Markets Research
+Equities · Business Services
+
+Thematic Research
+Report No. 2026-429 · Thursday, 24 December 2026
+
+Equity Research · ADP, Paychex, Paycom, Robert Half, ManpowerGroup, Randstad and Adecco, closes of
+Wednesday 23 December
+
+Fewer Hires, Richer Floats:
+Staffing and Payroll in 2026
+The US has added about 71,000 jobs a month in 2026, a slow pace for an economy still
+growing, and the companies that pay and supply workers still had a good year in the
+market. Temporary staffing turned up for the first time since 2022, and the Fed’s two hikes
+raised what the payroll firms earn on their clients’ cash. This report reads payrolls and
+hiring, temp volumes, interest on client funds, AI and white-collar work, the results and the
+valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Payroll and staffing shares have beaten the market in a year of weak hiring.
+
+temp help
++2.4% since Dec
+
+ManpowerGroup is up 47.5% in 2026, Randstad 32.1%, Robert Half 23.6%, ADP 21.5% and Paycom
+53.4%, against 7.8% for the S&P 500; only Paychex, down 1.2%, and Workday, down 24.2%, lag. The
+reason is the turn: temporary help employment, 20.6% below its 2022 peak, has risen 2.4% since
+December 2025 to 2.51 million, and in the third quarter Robert Half’s talent business grew for the first
+time since 2022 while Randstad and Adecco grew close to 4%. The payroll processors add a second
+engine: ADP expects $1.59 to $1.61 billion of interest on client funds this year, up about 18%, as the
+Fed hikes. The weak spot is the office. Randstad’s professional and digital revenue fell while its
+industrial staffing grew 6%, and Paychex on Monday cut its core growth guide. This is a blue-collar,
+rate-fuelled recovery, not a hiring boom. We prefer ADP and the European staffers; the US staffers
+have given back a quarter of their gains and need January’s payrolls to confirm the turn.
+Temporary help jobs,
+November
+
+ADP client-funds
+interest, FY27
+
+Paychex Management
+Solutions
+
+Robert Half, from 23 Oct
+
+2.51m
+
+$1.60bn
+
+4%-4.5%
+
+−26.8%
+
++2.4% since Dec 2025;
+−20.6% from 2022 peak
+
+guide midpoint; $1.36bn in
+FY26
+
+FY27 growth guide, from
+5%-6%, 22 Dec
+
+$33.58; +21.7% on results
+day
+
+MAN +47.5%
+PAYX −1.2%
+
+client funds
+≈ +18%
+
+high
+
+Exhibit 1. US temporary help services employment since January 2019 (thousands), with the change over twelve
+months below (thousands)
+
+Mar 2022 peak:
+3,161k
+
+TEMPORARY HELP SERVICES, K (R1) 2,510
+3,000
+
+2,510
+2,500
+
+2,000
+
+first rise
+since 2022
+
+Change over twelve months (k)
+0
+−1,000
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+FRED TEMPHELPS, MONTHLY, SA, JAN2019-NOV2026
+
+Andra Markets
+
+Source: BLS Current Employment Statistics via FRED (TEMPHELPS), seasonally adjusted, January 2019 to November 2026. Lower
+panel: change from the same month a year earlier, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING AND PAYROLL IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+10 April:
+ADP $188.79
+
+A recovery trade, then a pause
+
+The year began badly for both groups. In the first-quarter sell-off in software (Andra Markets 2026331), ADP fell to $188.79 and Paycom to $113.59 on 10 April, and the staffers, in their third year of
+falling volumes, made their lows between February and April. The recovery came on results. Robert
+Half rose 21.7% on 23 October when its talent business grew for the first time since 2022, Randstad
+20.2% on 21 October and Adecco 14.7% on 12 November. ManpowerGroup fell 15.8% on 15 October
+despite a 24% rise in adjusted EPS. Since late October the two sides of the Atlantic have parted. Robert
+Half has lost 26.8% from its 23 October close, Kforce 16.9% and ManpowerGroup 7.7%, through the
+November AI sell-off and a payroll report that showed jobs falling; Randstad and Adecco are near their
+highs for the year. The payroll processors moved with rates: ADP reached its 2026 high of $321.89 on
+9 December, the day the Fed raised rates for the second time.
+Exhibit 2. Change in 2026 to 23 December: payroll, HR software and staffing shares, with the S&P 500 and Euro
+Stoxx 50 (%, local currency)
+Kforce
+Paycom
+ManpowerGroup
+Randstad (€)
+Kelly Services
+Robert Half
+ADP
+Paylocity
+Adecco (CHF)
+S&P 500
+Euro Stoxx 50 (€)
+TriNet
+Korn Ferry
+Paychex
+Workday
+
++57.3%
++53.4%
++47.5%
+
+RHI +21.7%
+RAND +20.2%
+ADEN +14.7%
+staffers lead;
+Workday lags
+
++32.1%
++30.2%
++23.6%
++21.5%
++16.1%
++12.1%
++7.8%
++7.7%
++2.2%
++2.1%
+−1.2%
+−24.2%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. Randstad in euros in Amsterdam, Adecco in
+Swiss francs in Zurich, the others in dollars. Andra Markets arithmetic.
+
+2.0 Payrolls and Hiring
++777k in
+2026; Nov −6k
+
+Few hires, fewer workers
+
+The labour market these companies serve is hiring little and firing less. Payrolls rose 777,000 between
+December 2025 and November, about 71,000 a month (2026-304), and fell by 6,000 in November,
+while unemployment dropped to 4.0% because the workforce is shrinking (Andra Markets 2026-218).
+Jobless claims were 181,000 in the week to 19 December (2026-304) and the hiring rate was 3.4% in
+October, near the lows of the past decade. ADP’s count, built from its clients’ pay records, showed
+private employers adding 76,000 jobs in November, and its weekly estimate, published on Monday,
+slowed to an average of 4,750 a week in the four weeks to 5 December from 21,000 in early
+November. For a payroll processor that is a volume problem: ADP expects pays per control, the
+number of employees on each client’s payroll, to rise only about 1% this fiscal year, after 2% in the
+first quarter.
+Exhibit 3. ADP’s weekly estimate of private-sector job growth: four-week average change, weeks ending 19
+September to 5 December 2026 (thousands a week)
+30.0
+25.0
+
++25.2
+
+low of 2,750
+in late November
+
++26.0
++23.0
+
+20.0
+
++17.5
+
++19.5
+
++19.2
+
++21.0
+
++16.8
+
++16.5
+
+15.0
+
++12.0
+
+10.0
+5.0
+0.0
+
++2.8
+
+19 Sep
+
+26 Sep
+
+3 Oct
+
+10 Oct
+
+17 Oct
+
+24 Oct
+
+31 Oct
+
+7 Nov
+
+14 Nov
+
+21 Nov
+
+28 Nov
+
++4.8
+
+5 Dec
+
+Source: ADP Research, National Employment Report preliminary estimate for 5 December 2026, published 22 December (PR Newswire);
+seasonally adjusted, preliminary and subject to revision.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING AND PAYROLL IN 2026
+
+ADP pulse:
+4,750 a week
+
+2 OF 6
+
+PAYX core
+4%-4.5%
+
+Paychex, whose clients are smaller businesses, said as much on Monday. Its revenue grew 4% to $1.63
+billion in the quarter to November, growth it called steady once non-recurring items of a year earlier
+are set aside, and it cut its full-year growth guide for Management Solutions, its payroll and HR
+software, to 4% to 4.5% from 5% to 6%, while raising the guide for its professional employer business
+to 8.5% to 9.5% and for interest on client funds. The adjusted EPS guide moved up to 8% to 9%
+growth. The shares rose 1.9%, as total revenue growth stays at 5% to 6%: small employers are buying
+more outsourced HR and benefits and adding fewer people to pay.
+
+3.0 Temporary Staffing Volumes
+temps 1.58%
+of payrolls
+
+The turn, from a low base
+
+Temporary help is the most cyclical corner of the labour market, and it has turned. After three years of
+decline, from 3.16 million in March 2022 to 2.45 million in December 2025, temp employment rose to
+2.51 million in November, 44,600 more than a year earlier. It is still 1.58% of all payroll jobs against
+2.09% at the peak, so the recovery is in its early months. The companies confirm it. Robert Half’s
+talent solutions revenue grew 2% on an adjusted basis, its first rise since 2022, with permanent
+placement fees up 6.2%. ManpowerGroup grew 6% organically in constant currency, led by its
+industrial Manpower brand in the United States, and said US Experis returned to growth. Randstad
+grew 3.9% organically, with North America up 9%, and said October improved further, though its
+permanent fees fell 4%. Adecco grew 3.7%, with the Americas up 9% and permanent placement back
+to growth. Gross margins still fell, to 17.8% at Randstad and 18.9% at Adecco, because the growth is
+in lower-margin industrial work.
+Exhibit 4. Revenue growth in the latest reported quarter (%; measures differ, see source)
+
+growth
+everywhere,
+none fast
+
+12.0%
++10.2%
+
+10.0%
+8.0%
++6.0%
+
+6.0%
+
++6.0%
++4.0%
+
+4.0%
+
++3.9%
+
++3.7%
+
+2.0%
+0.0%
+
+perm fees:
+RAND −4%
+RHI +6.2%
+
++0.4%
+
+Paycom
+
+ADP
+
+ManpowerGroup
+
+Paychex
+
+Randstad
+
+Adecco
+
+Robert Half
+
+Sources: ADP Form 8-K (quarter to September, reported); Paychex Form 8-K (quarter to November, reported); Paycom Form 8-K
+(reported); Robert Half Form 8-K (reported; about flat adjusted); ManpowerGroup Form 8-K (organic, constant currency); Randstad and
+Adecco releases (organic; Adecco adjusted for trading days). Quarters to September unless stated.
+
+4.0 Interest on Client Funds
+new money
+at 5.3%
+
+The rare winner from Fed hikes
+
+The payroll firms hold their clients’ payroll and tax money for days or weeks before paying it out, and
+keep the interest. In a year when the Fed raised its range twice, to 4.00-4.25%, and futures price more
+(Andra Markets 2026-305), that float has become a growth engine. ADP earned $329 million on client
+funds in the quarter to September, up 15%, on balances of $36.9 billion yielding 3.6%. It now expects
+$1.59 to $1.61 billion for the fiscal year, against $1.355 billion last year, with the yield rising to about
+3.8% and new money invested at a blended 5.3%. The portfolio is laddered, so higher rates arrive over
+several years and the income is unusually predictable. Paychex has raised its guide twice, to $210 to
+$220 million, and Paycom expects about $107 million. On our arithmetic, each quarter point on ADP’s
+roughly $40 billion of average balances is worth about $100 million a year once fully reinvested,
+almost all of it profit.
+Exhibit A. Interest on funds held for clients
+
+Company
+
+Latest quarter
+
+Change
+
+Full-year guide
+
+Previous guide
+
+Share of revenue
+
+ADP (FY to June 2027)
+
+$329m
+
++15%
+
+$1,590-1,610m
+
+$1,540-1,560m
+
+≈ 6.9%
+
+Paychex (FY to May 2027)
+
+$49.9m
+
+−8%
+
+$210-220m
+
+$200-210m
+
+≈ 3.1%
+
+n/a
+
+n/a
+
+≈ $107m
+
+n/a
+
+≈ 4.8%
+
+Paycom (calendar 2026)
+
+Sources: ADP Form 8-K of 28 October (fiscal 2026 actual $1,355 million; average yield 3.6% in the quarter, about 3.8% guided);
+Paychex Forms 8-K of 23 September and 22 December (initial guide $195 to $205 million); Paycom Form 8-K of 4 November. Share of
+revenue uses guided revenue and is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING AND PAYROLL IN 2026
+
+3 OF 6
+
+≈ $100m a year
+per 25bp on
+$40bn: ours
+
+5.0 AI and White-Collar Hiring
+information
+−109k jobs
+
+The office shrinks, the warehouse hires
+
+The recovery is not reaching the office. Over the year to November the information sector lost 109,000
+jobs and financial activities 103,000, while health care and education added 482,000 (2026-218). The
+staffing results show the same split by type of work. At Randstad operational staffing, mostly industrial
+and logistics, grew 6% while professional fell 1% and digital 2%. At Robert Half contract
+administrative and customer-support staff fell 2.7%, the work most exposed to AI assistants, while
+technology contractors grew 4.6% and finance and accounting 2.2%. Adecco’s engineering and IT arm,
+Akkodis, was flat. Undergraduate computer science enrolment fell 12.4% this autumn, on the National
+Student Clearinghouse’s preliminary count. The large employers of graduates have not yet cut:
+Accenture’s headcount grew 4% to 815,000 (2026-282) and the five largest Indian IT firms added
+13,918 people in a quarter (2026-345), but both are selling AI savings to clients as lower prices. For
+the staffers, AI is taking the routine office temp first, while the companies themselves use it to cut
+costs: both Adecco and Randstad credit agentic AI, which Randstad says is reducing its cost to serve.
+
+RHI admin
+temps −2.7%
+
+Exhibit 5. Growth by type of work in the third quarter of 2026 (% year on year)
+Robert Half: permanent placement
+
++6.2%
+
+Randstad: operational
+
++6.0%
+
+industrial up,
+admin and
+digital down
+
++6.0%
+
+Randstad: enterprise
++4.7%
+
+Adecco: Adecco brand
+
++4.6%
+
+Robert Half: technology contract
++2.2%
+
+Robert Half: finance contract
++1.0%
+
+Adecco: LHH
+0.0%
+
+Adecco: Akkodis
+−1.0%
+
+Randstad: professional
+−2.0%
+
+Randstad: digital
+Robert Half: admin contract
+
+−2.7%
+
+Robert Half: Protiviti
+
+−2.9%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
+Sources: Robert Half Form 8-K of 22 October (reported revenue by line, Andra Markets arithmetic); Randstad Q3 2026 results as
+reported by Staffing Industry Analysts (organic); Adecco Q3 2026 release (organic, trading-days adjusted).
+
+seats: WDAY
+−24.2%
+
+The software side has a version of the same worry. HR systems sold per employee lose revenue when
+clients employ fewer people, which is why Workday, priced by the seat like Salesforce (2026-238), is
+down 24.2% this year. The payroll processors have so far escaped it: they charge per pay run and per
+client, and their smaller clients are not cutting staff. Paycom grew revenue 10.2% with a 49.3%
+adjusted EBITDA margin, and bought back $1.39 billion of stock in nine months, partly with $900
+million of new borrowing, cutting its diluted share count by a fifth.
+
+6.0 Results
+
+Margins up, revenue modest
+
+Exhibit B. The latest reported quarter
+
+Company
+ADP
+
+Revenue
+$5.5bn
+
+Growth Profit
+
+Outlook
+
++6% adj. EBIT margin 26.8%
+
+FY27 adj. EPS +10% to +12%
+FY27 adj. EPS +8% to +9%
+
+Paychex
+
+$1,626.0m
+
++4% adj. op. margin 40.4%
+
+Paycom
+
+$543.8m
+
++10.2% adj. EBITDA margin 49.3%
+
+2026 $2,213-2,218m
+
+Robert Half
+
+$1,359m
+
++0.4% EPS $0.49
+
+Q4 EPS $0.36-0.46
+
+ManpowerGroup
+
+$4.8bn
+
++6% organic cc adj. EPS $1.01
+
+Q4 EPS $1.03-1.13
+
+Randstad
+
+€6,115m
+
++3.9% organic EBITA margin 3.5%
+
+stable gross margin in Q4
+
+Adecco
+
+n/a
+
++3.7% organic EBITA margin 3.6%
+
+net debt ≤1.5x EBITDA by 2027
+
+Sources: ADP, Paychex, Paycom, Robert Half and ManpowerGroup Forms 8-K via SEC EDGAR (read at source); Randstad release of 21
+October and Staffing Industry Analysts; Adecco release of 12 November (newswire copy). Robert Half’s fourth-quarter range is from its
+call as reported by TIKR (secondary). Quarters to September; Paychex to November.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING AND PAYROLL IN 2026
+
+4 OF 6
+
+7.0 Valuation
+
+Quality priced, cyclicals cheap
+
+Exhibit C. Prices and earnings multiples at the closes of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+P/E Earnings basis
+
+ADP
+
+$312.50
+
++21.5%
+
+25.3x FY27 adj. EPS guide midpoint ($12.34)
+
+Paychex
+
+$110.80
+
+−1.2%
+
+18.5x FY27 adj. EPS guide midpoint ($5.98)
+
+Paycom
+
+$244.46
+
++53.4%
+
+≈ 18.1x Q3 non-GAAP EPS ×4
+
+Robert Half
+
+$33.58
+
++23.6%
+
+≈ 25.6x nine months plus Q4 guide midpoint
+
+ManpowerGroup
+
+$43.86
+
++47.5%
+
+≈ 12.2x adj. nine months plus Q4 guide midpoint
+
+Randstad
+
+€42.75
+
++32.1%
+
+≈ 14.3x Q3 underlying EPS (€0.75) ×4
+
+Adecco
+
+CHF25.92
+
++12.1%
+
+≈ 8.9x Q3 adjusted EPS (€0.79) ×4, at 0.9256
+
+Sources: Yahoo Finance closes and EUR/CHF; ADP and Paychex guidance from their Forms 8-K applied to fiscal 2026 adjusted EPS of
+$11.12 and $5.51 (Paychex’s from its 24 June release as reported); Randstad’s underlying EPS as reported by the press (secondary).
+Multiples marked ≈ annualise part-year earnings and are Andra Markets arithmetic.
+
+ADP 25x,
+PAYX 18.5x
+
+The market has split the group by the quality of its earnings. ADP, at 25 times this year’s guided
+earnings, is priced as the safest compounder in the group: revenue growth of 6%, margin expansion
+and a float income that rises with every Fed hike. Paychex, at 18.5 times with a dividend yield near
+4.3%, is cheaper because its core business is slowing and it carries $4.6 billion of debt from the Paycor
+purchase. The staffers trade on depressed earnings. Robert Half’s 26 times looks expensive only
+because its profit is near a cyclical low; ManpowerGroup at 12 times and Adecco at under 9 times
+price a recovery that has barely begun, with Adecco still carrying net debt of 2.5 times EBITDA. If
+temp volumes keep rising, the cyclicals’ earnings have the most room to grow; if January’s payrolls are
+negative again, ADP’s float protects it best.
+Exhibit 6. Six payroll and staffing shares in 2026 (31 December 2025 = 100; local currency)
+ADP
+
+Paychex
+
+Paycom
+
+Robert Half
+
+ManpowerGroup
+
+Adecco 8.9x
+MAN peaked
+at 212 in
+August
+
+Randstad
+
+200
+180
+160
+
+153
+148
+
+140
+120
+
+132
+124
+122
+
+100
+
+99
+
+80
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; Randstad in euros, the others in dollars. Rebased by Andra
+Markets.
+
+8.0 Our Reading
+prefer ADP,
+Randstad,
+Adecco
+
+Own the float and Europe
+
+The labour market of 2026 rewards the companies that are paid for complexity and for interest rates,
+and is only beginning to reward those paid for volume. We would own ADP, whose float income rises
+about 18% this year and keeps rising as low-yielding bonds mature, and whose 6% revenue growth
+does not need more hiring. Among the staffers we prefer Randstad and Adecco, which grew close to
+4% in the third quarter, with Randstad reporting a better October, and trade on 9 to 14 times annualised
+earnings, with Adecco cheapest and most indebted. We would wait on Robert Half and
+ManpowerGroup, whose shares have fallen since October and whose US businesses depend on the
+January payroll report. Paychex is cheap for a reason until its core growth stops slowing, and Paycom,
+up 53% this year, has used borrowed money to shrink its share count; we would want to see its revenue
+growth hold near 10% before paying more for it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING AND PAYROLL IN 2026
+
+5 OF 6
+
+wait on
+RHI, MAN
+
+Exhibit D. The calendar for payroll and staffing
+
+Date
+
+Event
+
+Why it matters
+
+Weekly, Tuesdays
+
+ADP preliminary weekly estimate
+
+hiring slowed into December
+
+Early January
+
+ADP employment report, December
+
+private payrolls
+
+8 January
+
+BLS employment report, December
+
+temp help; a second negative print?
+
+27 January
+
+FOMC decision
+
+a third hike lifts float income
+
+Late January
+
+ADP Q2 FY27; Robert Half Q4
+
+pays per control; Q4 talent growth
+
+Late Jan to Feb
+
+ManpowerGroup, Randstad, Adecco Q4
+
+European momentum; 2027 margins
+
+Early February
+
+January payrolls, benchmark revision
+
+the level of 2026 hiring
+
+Sources: BLS release schedule and Federal Reserve (Andra Markets 2026-218 and 2026-305); ADP preliminary estimates are published
+on Tuesdays. Company dates follow each company’s pattern in earlier years and were not confirmed.
+
+Two things would change our reading. A December payroll report with temporary help falling again
+would say the staffing turn was a pause in the decline, and the European rally would follow the US
+staffers down. And a Fed that stops hiking in January, with futures pricing cuts again, would slow the
+rise in float income, taking away the part of ADP’s growth that needs no hiring.
+
+new since
+2026-218
+
+what would
+change it
+
+What is new since our earlier reports. On 15 December we read November’s payroll fall as a sign of a
+market short of workers rather than of work (2026-218); the companies’ own data now add that the
+hiring that does happen is industrial and temporary, and that ADP’s weekly count slowed into
+December. The Fed outlook of 24 December (2026-305), with futures pricing more hikes than the dots,
+is the best news the payroll processors could have, and the deflation we described in IT services (2026345) and in Accenture’s managed services (2026-282) is now visible in the staffers’ office and digital
+lines.
+The European pair also have self-help that does not depend on hiring. Adecco expects €75 million of
+further run-rate savings by the third quarter of 2027, on top of €200 million achieved over three years,
+and aims to cut net debt to 1.5 times EBITDA or less by the end of 2027, from 2.5 times. Randstad
+guides to a broadly stable gross margin in the fourth quarter after volumes improved through the third
+and into October, and says 75% of its business is now growing. Neither needs a US hiring boom; both
+need Europe’s industrial staffing to keep recovering.
+
+reading: a blue-collar, rate-fuelled recovery. own adp for the float,
+randstad and adecco for the turn; wait on robert half and manpower
+until january’s payrolls; ai is taking the office temp first
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to Wednesday 23 December 2026, price only, in local currency; EUR/CHF is Yahoo
+Finance’s close of 0.9256. Labour data are BLS and Department of Labor series via FRED, seasonally adjusted, as published by 23
+December. Read at source: the ADP, Paychex, Paycom, Robert Half and ManpowerGroup releases and Forms 8-K and 10-Q via SEC
+EDGAR; ADP’s weekly estimate of 22 December (PR Newswire); Randstad’s release of 21 October. Secondary: the ADP November
+report as reported by the press (Fox Business and others), Randstad’s regional, service-line, gross-margin and EPS figures (Staffing
+Industry Analysts and press), Adecco’s results (newswire copy of its release), Robert Half’s fourth-quarter guide (TIKR, Zacks),
+Paychex’s fiscal 2026 adjusted EPS (press), and the Clearinghouse enrolment figure (Higher Ed Dive). Multiples, shares of revenue,
+the sensitivity of ADP’s float income and the year-on-year changes are Andra Markets arithmetic. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED (BLS, US Department of Labor); SEC EDGAR (ADP, Paychex, Paycom, Robert Half,
+ManpowerGroup); ADP Research; Randstad N.V.; The Adecco Group; Staffing Industry Analysts; TIKR; Fox Business; National
+Student Clearinghouse Research Center; Andra Markets 2026-218, 2026-238, 2026-282, 2026-304, 2026-305, 2026-331 and 2026345.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING AND PAYROLL IN 2026
+
+6 OF 6
+
+ADEN 2.5x
+to ≤1.5x

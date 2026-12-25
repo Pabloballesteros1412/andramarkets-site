@@ -1,0 +1,901 @@
+Andra Markets · Global Markets Research
+US Equities · Software
+
+Thematic Research
+Report No. 2026-315 · Thursday, 24 December 2026
+
+Equity Research · Adobe fiscal Q4 2026, reported 9 December, and the fiscal 2027 targets
+
+Adobe After the Quarter: A 3%
+Guide and a Share at Seven
+Times Earnings
+Adobe closed fiscal 2026 with record revenue and a new chief executive, then guided
+recurring revenue up about 3% and its creative business flat. This report reads the quarter,
+the AI numbers shown and dropped, the margins, the guide, the buyback and a share price
+down 41% this year.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Adobe reported revenue of $6.87 billion for the quarter to 27 November, up
+ARR guide
+≈ +3%
+
+11% and above its own range, and non-GAAP earnings per share of $6.38, up 16%. The problem is the
+year ahead. Total ARR grew 9.5%, short of the 10.2% promised, and the fiscal 2027 targets put ARR
+growth at about 3%, revenue growth at about 3% without an extra week, and Creativity, the Photoshop
+and Premiere business, flat. Earnings per share are still guided up 15%, carried by a share count 8.5%
+lower. The shares closed on 23 December at $205.06, down 41.4% this year. Generative AI is lifting
+Acrobat and marketing software while it takes users from the creative tools. At 7.3 times guided
+earnings the price assumes the creative business shrinks; the guide says only that it stops growing.
+Adobe, 2026 to date
+
+Revenue, Q4 FY26
+
+Total ARR guide, FY27
+
+Price / FY27 guided EPS
+
+−41.4%
+
++10.8%
+
+≈ +3%
+
+7.3x
+
+$205.06 on 23 Dec; IGV
+−2.0%
+
+$6.87bn; guide $6.806.85bn
+
+FY26 +9.5% against a
+10.2% target
+
+non-GAAP $28.00-28.20
+
+Exhibit 1. Adobe against the software ETF (IGV) and the S&P 500 in 2026 (31 December 2025 = 100), with the gap
+to the S&P 500 in points
+ADOBE (R1) 58.6
+
+SOFTWARE ETF IGV (R1) 98.0
+
+S&P 500 (R1) 107.8
+110.0
+107.8
+100.0
+98.0
+90.0
+80.0
+70.0
+
+gap now
+−49.2 pts
+
+60.0
+58.6
+
+25 Jun low: $193.41
+
+50.0
+0
+
+Adobe minus S&P 500 (pts)
+
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, ADBE, IGV and the S&P 500, 31 December 2025 to 23 December 2026. Lower panel: Adobe minus
+the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADOBE AFTER THE QUARTER
+
+1 OF 6
+
+ADBE −41.4%
+in 2026
+
+7.3x FY27
+guided EPS
+
+8 Jan high
+$339.04
+
+1.0 A Record Quarter, a Weaker Year-End
+revenue
+$6.87bn, +11%
+
+Fiscal Q4 2026, to 27 November
+
+On its own terms the quarter reported after the close on 9 December beat everything Adobe had
+guided. Revenue rose 10.8% to $6,866 million, above the $6.80 to $6.85 billion range, subscription
+revenue 11.5% to $6,675 million and non-GAAP earnings per share 16.0% to $6.38, against a guide of
+$6.30 to $6.35. For the year revenue rose 12.1% to $26.64 billion and non-GAAP earnings per share
+17.1% to $24.52, well above the $23.30 to $23.50 Adobe forecast a year ago, helped by Semrush,
+bought in the second quarter. Beneath the beat, growth slowed: fourth-quarter revenue growth was the
+lowest of the year after 12.9% in the third quarter, operating cash flow fell 11% to $2.80 billion, and
+half the rise in earnings per share came from fewer shares: non-GAAP net income rose 7.9%, while the
+diluted count fell 7% to 388 million.
+
+EPS +16%
+shares −7%
+
+Exhibit 2. Adobe revenue growth by quarter, year on year (%), with the first-quarter fiscal 2027 guide as reported
+and without the extra week
+
+15.0%
+
+the 53rd week is worth about 8 points in Q1
++12.0%
+
+12.5%
++10.3%
+
++10.6%
+
++10.7%
+
+Semrush
+from Q2 FY26
+
++14.5%
++12.7%
+
++12.9%
++10.8%
+
++10.5%
+
+10.0%
+7.5%
+
++6.4%
+
+5.0%
+2.5%
+0.0%
+
+Q1 FY25
+
+Q2 FY25
+
+Q3 FY25
+
+Q4 FY25
+
+Q1 FY26
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+Q1 FY27
+guide
+
+Q1 FY27
+ex-week
+
+Sources: Adobe Forms 10-Q and 10-K via SEC EDGAR (XBRL) and results releases (8-K exhibits 99.1); fourth quarters derived as the
+fiscal year less nine months. Q1 FY27 is the midpoint of the 9 December guide ($7.30-7.35bn), shown as reported and less the ≈ $520m
+the 53rd week adds. Andra Markets arithmetic.
+
+Exhibit A. The fourth quarter against a year earlier ($ million)
+
+Item
+
+Q4 FY26
+
+Q4 FY25
+
+Change
+
+Total revenue
+
+6,866
+
+6,194
+
++10.8%
+
+Subscription revenue
+
+6,675
+
+5,989
+
++11.5%
+
+681
+
+522
+
++30.5%
+
+2,418
+
+2,261
+
++6.9%
+
+3,046 (44.4%)
+
+2,824 (45.6%)
+
++7.9%
+
+Non-GAAP diluted EPS ($)
+
+6.38
+
+5.50
+
++16.0%
+
+Diluted shares (million)
+
+388
+
+417
+
+−7.0%
+
+2,802
+
+3,160
+
+−11.3%
+
+Cost of subscription revenue
+GAAP operating income
+Non-GAAP operating income (margin)
+
+Operating cash flow
+
+Source: Adobe Q4 and FY2026 results release (8-K exhibit 99.1, 9 December 2026), including the GAAP to non-GAAP reconciliation; Q4
+FY25 from the release of 10 December 2025. Andra Markets arithmetic.
+
+2.0 The AI Numbers, Shown and Dropped
+AI-first rev.
+> $450m
+
+Revenue instead of ARR
+
+Adobe has changed what it measures almost every quarter. It stopped reporting Digital Media ARR,
+$19.20 billion at the end of fiscal 2025, in favour of Total Adobe ARR, and defined an ‘AI-influenced’
+ARR that has not been given a number in this year’s releases. Its AI figure this year was ‘AI-first’
+ARR, the ARR of AI-native offerings, subscriptions and credit plans included: it more than tripled in
+the first quarter, passed $500 million in the second and grew more than 150% in the third. In December
+it became AI-first revenue, more than $450 million for the year and up more than 200%, with a target
+above $850 million for fiscal 2027, according to the call. That is 1.7% of revenue this year and about
+3% next, and from fiscal 2027 Adobe will no longer report ARR every quarter, because, management
+said, it is ‘becoming less indicative of underlying growth’. Like Salesforce with Agentforce (Andra
+Markets 2026-238), Adobe has made its AI revenue harder to follow just as investors want to follow it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADOBE AFTER THE QUARTER
+
+2 OF 6
+
+FY27 target
+> $850m
+
+Exhibit 3. Total Adobe ARR at the end of each quarter ($ billion), with the fiscal 2027 target
+35.00
+
+Semrush adds about $0.48bn in Q2
+
+30.00
+25.66
+
+26.06
+
+Q4 FY25
+
+Q1 FY26
+
+27.10
+
+27.50
+
+28.10
+
+Q2 FY26
+
+Q3 FY26
+
+Q4 FY26
+
+28.94
+
+FY27 target
+
+FY26 +9.5%
+target 10.2%
+
+25.00
+20.00
+15.00
+10.00
+5.00
+0.00
+
+Sources: Adobe results releases (8-K exhibits 99.1) of 10 December 2025 and 12 March, 11 June, 10 September and 9 December 2026. Q4
+FY25 is the revalued $25.66bn that FY26 growth is measured from. Q2 FY26 includes ≈ $480m from Semrush. FY27 is the ≈ 3% target
+applied by Andra Markets.
+
+Exhibit B. What Adobe said about AI products, quarter by quarter
+
+Release
+
+AI measure given
+
+Other disclosure
+
+Q4 FY25, 10 Dec 2025
+
+AI-influenced ARR defined
+
+Digital Media ARR $19.20bn, last time
+
+Q1 FY26, 12 Mar 2026
+
+AI-first ARR more than tripled
+
+Narayen to step down as CEO
+
+Q2 FY26, 11 Jun 2026
+
+AI-first ARR > $500m, tripled
+
+Semrush ARR ≈ $480m
+
+Q3 FY26, 10 Sep 2026
+
+AI-first ARR +150% or more
+
+1 billion monthly active users
+
+Q4 FY26, 9 Dec 2026
+
+AI-first revenue > $450m, FY26
+
+quarterly ARR to end in FY27
+
+Source: Adobe results releases (8-K exhibits 99.1) via SEC EDGAR. The FY27 AI-first revenue target and the end of quarterly ARR are
+from the 9 December call, via the Singju Post transcript (secondary).
+
+3.0 Three Businesses, Three Speeds
+Creativity
++9% → flat
+
+Creativity stops growing
+
+From fiscal 2027 Adobe reports subscription revenue in three lines, and the split explains the guide.
+Creativity, the Creative Cloud applications and Firefly, earned $11.89 billion this year, 46% of
+subscription revenue, and grew 9%; in the fourth quarter it grew only 6%, and for fiscal 2027 Adobe
+expects it to be relatively flat. Productivity, mainly Acrobat and Express, grew 15% to $7.49 billion
+and is guided to high single digits. Customer Experience Orchestration, the marketing software now
+including Semrush, grew 18% to $6.39 billion and is guided to low double digits. On the call
+management blamed the ARR miss on fewer new individual subscribers, as traffic moves to social and
+mobile channels that convert less well, and on smaller enterprise expansions as IT budgets absorb AI
+spending. The business most exposed to image and video generation is the one that has stalled.
+Exhibit C. Subscription revenue by the new reporting lines, fiscal 2026 and the fiscal 2027 targets
+
+Line
+
+Q4 FY26
+
+Growth
+
+FY26
+
+Growth FY27 target
+
+Creativity
+
+$3.01bn
+
++6%
+
+$11.89bn
+
++9% relatively flat
+
+Productivity
+
+$1.95bn
+
++14%
+
+$7.49bn
+
++15% high single digits
+
+Customer Experience Orchestration
+
+$1.69bn
+
++20%
+
+$6.39bn
+
++18% low double digits
+
+Total customer-group subscription
+
+$6.65bn
+
++12%
+
+$25.77bn
+
++13% Total ARR ≈ +3%
+
+Source: Adobe Q4 and FY2026 results release (8-K exhibit 99.1, 9 December 2026). Growth as reported; CXO includes Semrush from the
+second quarter of fiscal 2026.
+
+subscription
+costs +30%
+
+Margins show the cost of the AI products. Cost of subscription revenue rose 30.5% in the quarter,
+nearly three times as fast as subscription revenue, and the subscription gross margin fell to 89.8% from
+91.3%; on the call management said serving AI models could take about a point off gross margin next
+year. The non-GAAP operating margin was 44.4% in the quarter and 45.0% for the year, against 46.2%
+in fiscal 2025, and the guide holds it at about 45% while Adobe ‘invests behind its highest-priority AI
+and growth initiatives’. Generative AI is a cost Adobe pays on every image it makes, and one it
+recovers only in part through credit plans and AI tiers.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADOBE AFTER THE QUARTER
+
+3 OF 6
+
+CXO +18%,
+with Semrush
+
+4.0 The Fiscal 2027 Guide
+revenue
++3% ex-week
+
+Earnings up 15% on 3% growth
+
+The guide for the year to November 2027 is a lesson in what a 53-week year and a buyback can do.
+Revenue of $27.90 to $28.10 billion is growth of 4.7% to 5.5%, but the extra week in the first quarter
+adds about $520 million; without it growth is 2.8% to 3.5%, a third of this year’s pace. Non-GAAP
+earnings per share of $28.00 to $28.20 would be 14% to 15% higher, because Adobe assumes 365
+million diluted shares against 399 million this year, 8.5% fewer, and keeps the margin at about 45%.
+GAAP earnings per share are guided at $21.25 to $21.45 and operating cash flow at about $11 billion.
+Underlying profit grows about 5%; the rest is arithmetic. Reports of the call put analysts’ revenue
+forecast near $29 billion before the release, about $1 billion above the guide.
+
+shares
+399m → 365m
+
+Exhibit D. The fiscal 2027 targets against fiscal 2026
+
+Measure
+
+FY26 actual
+
+FY27 target
+
+Change
+
+Revenue
+
+$26.64bn
+
+$27.90-28.10bn
+
++4.7% to +5.5%
+
+Without the ≈ $520m extra week
+
+$26.64bn
+
+$27.38-27.58bn
+
++2.8% to +3.5%
+
+Total Adobe ending ARR
+
+$28.10bn
+
+≈ $28.9bn
+
+≈ +3%
+
+Non-GAAP operating margin
+
+45.0%
+
+≈ 45.0%
+
+flat
+
+Non-GAAP diluted EPS
+
+$24.52
+
+$28.00-28.20
+
++14.2% to +15.0%
+
+Diluted shares
+
+399m
+
+≈ 365m
+
+−8.5%
+
+$10.45bn
+
+≈ $11bn
+
+≈ +5%
+
+Operating cash flow
+
+Source: Adobe Q4 and FY2026 results release (8-K exhibit 99.1, 9 December 2026), financial targets and reconciliation. ARR level and
+changes are Andra Markets arithmetic.
+
+Exhibit 4. Change in 2026 to 23 December, Adobe, software peers and indices (%)
+
+Figma
+
+−62.2%
+
+HubSpot
+
+−60.9%
+
+Intuit
+ServiceNow
+
+design and
+seat sellers
+hit hardest
+
+−57.9%
+−49.0%
+−45.7%
+
+Wix
+Salesforce
+
+−41.9%
+
+Adobe
+
+−41.4%
+−39.6%
+
+Oracle
+
+−24.2%
+
+Workday
+
+−4.8%
+
+Microsoft
+
+−2.0%
+
+Software ETF (IGV)
+
++7.8%
+
+S&P 500
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026 (split-adjusted). Andra Markets arithmetic.
+
+5.0 The Buyback and the Share Price
+34.2m shares
+for $8.84bn
+
+Bought at $259, worth $205
+
+Adobe returns almost all its cash. It bought back 34.2 million shares for $8.84 billion in fiscal 2026, an
+average of about $258.5 a share, 85% of the year’s operating cash flow, and 8.2 million in the fourth
+quarter at about $247. At $205.06 the shares bought this year are worth about 21% less than was paid.
+$22.53 billion of authority is left, enough for about 110 million shares at today’s price, or 28% of the
+company. Unlike Salesforce, Adobe has not borrowed to do it: debt of $6.09 billion is matched by
+$5.95 billion of cash and short-term investments. The buyback is why earnings per share keep rising
+while the business slows, and at seven times earnings each dollar retires more of the company than it
+did a year ago.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADOBE AFTER THE QUARTER
+
+4 OF 6
+
+authority left
+$22.5bn
+
+Exhibit E. Adobe valuation at 23 December 2026
+
+Measure
+
+Value
+
+Note
+
+Close, 23 Dec
+
+$205.06
+
+−41.4% in 2026; −53.9% in two years
+
+Market value / enterprise value
+
+≈ $79.8bn / ≈ $80.0bn
+
+389.2m shares; net debt $0.15bn
+
+Price / FY27 non-GAAP EPS target
+
+7.3x
+
+$28.00-28.20
+
+Price / FY27 GAAP EPS target
+
+9.6x
+
+$21.25-21.45
+
+Price / FY26 non-GAAP EPS
+
+8.4x
+
+$24.52
+
+Free cash flow yield, FY26
+
+12.8%
+
+$10.45bn less $0.23bn of capex
+
+Salesforce, for comparison
+
+8.9x
+
+$153.80 / FY27 guide $17.32
+
+Sources: Yahoo Finance closes; Adobe 8-K exhibit 99.1 (9 December 2026) and Forms 10-Q via SEC EDGAR (share count of 18
+September 2026 from the cover of the Q3 10-Q; capex from XBRL and the Q4 cash flow statement). Andra Markets arithmetic.
+
+9-10 Dec
+−7.5%
+
+The market had sold before the release: the shares fell 5.7% on 9 December, before the numbers came
+out, and 2.0% the next day, less than the software ETF’s 3.5%. From the high of $339.04 on 8 January
+they have lost 39.5%.
+Exhibit 5. Adobe share price over two years ($), with the average price of the fiscal 2026 buybacks
+ADOBE, $ (R1) 205
+
+FY26 buyback
+≈ $258.5
+
+450
+400
+350
+300
+FY26 buyback average $258.5
+
+250
+
+two years: −53.9%
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+205
+
+200
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2024 to 23 December 2026; average buyback price is $8.84bn divided by 34.2m
+shares, from the Q4 FY26 release, the Q4 cash flow statement and the Q3 10-Q (XBRL), Andra Markets arithmetic.
+
+5.5 A New Chief Executive and What to Watch
+CEO hurdles
+$385 to $730
+
+A new team at the top
+
+The guide is the first from Anil Chakravarthy, who ran the marketing business and became chief
+executive on 1 December; Shantanu Narayen, chief executive for eighteen years, is now executive
+chair. The finance chief, Dan Durn, left in June and Steve Day is still interim, and David Wadhwani,
+who ran the creative business, stepped down in September. Chakravarthy’s promotion award pays only
+if the shares average between $385 and $730 in fiscal 2029 to 2031; $385 is 88% above Wednesday’s
+close. The first test is the first quarter, guided at $7.30 to $7.35 billion, about 6% growth without the
+extra week.
+Exhibit F. The calendar for Adobe shares
+
+Date
+
+Event
+
+Why it matters
+
+Jan 2027
+
+Form 10-K for fiscal 2026
+
+segment and AI cost detail
+
+27 Jan 2027
+
+Federal Reserve decision
+
+a 10-year yield of 5.02%
+
+Mid-Mar 2027
+
+Q1 FY27 results
+
+Creativity growth; first quarter without ARR
+
+2027
+
+Permanent CFO
+
+Steve Day interim since June
+
+FY29-FY31
+
+CEO award measured
+
+price hurdles from $385
+
+Sources: Adobe 8-K exhibit 99.1 (10-K timing) and 8-K/A of 1 December 2026 (award); FRED DGS10 (22 December); Andra Markets
+2026-154. The March results date is expected from Adobe’s usual timetable, not yet announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADOBE AFTER THE QUARTER
+
+5 OF 6
+
+6.0 Our Reading
+threat:
+Creativity
+
+≈ $253 at 9x
+FY27 EPS
+
+Threat to one business, tailwind to two
+
+Is generative AI a threat or a tailwind for Adobe? The fiscal 2027 targets answer: both, in different
+businesses. In Productivity and marketing software it is a tailwind, with Acrobat close to a billion
+monthly users, AI Assistant sold as an add-on and Semrush selling visibility in AI search. In Creativity
+it is a threat, because image and video models let more people make content without paying for
+Photoshop seats, and Adobe’s answer, Firefly and partner models inside its apps and its apps inside
+ChatGPT, Gemini, Claude and Copilot, brings in users faster than revenue. We would hold Adobe, not
+add, until Creativity revenue shows it can stop falling behind subscription growth elsewhere.
+
+tailwind:
+Acrobat, CXO
+
+The arithmetic is generous to buyers. At 7.3 times guided earnings and a free cash flow yield near
+13%, the price implies a business in decline; the guide describes one growing about 3%, with $11
+billion of operating cash a year to spend on its own shares. At nine times guided earnings, close to
+Salesforce’s 8.9 times, the shares would be worth about $253, 23% above Wednesday’s close; at six
+times they would be worth about $169. Which multiple applies depends on Creativity, and Adobe will
+now report it once a quarter as revenue, not ARR.
+Exhibit 6. What Adobe would be worth at different multiples of its guided fiscal 2027 earnings ($ a share)
+
+350
+
+each turn of the multiple is worth $28
+
+12x ≈ the
+8 Jan high
+
+337
+
+300
+
+281
+253
+
+250
+205
+
+200
+
+169
+
+150
+100
+50
+0
+
+6x
+
+7.3x (23 Dec)
+
+9x
+
+10x
+
+12x
+
+Sources: Adobe fiscal 2027 non-GAAP EPS target midpoint of $28.10 (8-K exhibit 99.1, 9 December 2026); Yahoo Finance close of 23
+December 2026 ($205.06, 7.3 times). Andra Markets arithmetic, not a price target.
+
+reading: a record year, a 3% guide and a creative business that has
+stopped growing. cheap at 7.3x, but hold; buy when creativity revenue
+grows again
+Methodology and Source Notes
+Method. This report is based on Adobe’s fourth-quarter and fiscal 2026 results release (8-K exhibit 99.1, 9 December 2026), its earlier
+results releases of 10 December 2025 and 12 March, 11 June and 10 September 2026 for ARR and AI disclosures, its Forms 10-Q and
+10-K via SEC EDGAR (XBRL) for quarterly revenue, buybacks, capital spending and the share count, and its 8-Ks of 12 March, 11
+June, 8 September and 1 December 2026 for the leadership changes and the chief executive’s award. Fourth quarters are the fiscal year
+less nine months. Growth without the 53rd week deducts the ≈ $520 million Adobe gives. The FY27 AI-first revenue target, the end of
+quarterly ARR, the reasons for the ARR shortfall, user numbers, the gross-margin comment and partner integrations come from the 9
+December call as transcribed by the Singju Post, and the pre-release revenue consensus near $29 billion from Constellation Research
+and PPC Land; these are secondary sources. Peer returns are split-adjusted Yahoo Finance closes; the market value uses the 389.2
+million shares on the cover of the Q3 10-Q, before fourth-quarter buybacks. Price-to-earnings ratios use guidance midpoints;
+Salesforce’s uses its fiscal 2027 guide as reported in Andra Markets 2026-238. We do not attribute the 5.7% fall of 9 December, before
+the release, to any one cause. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Adobe Inc. (8-K, 8-K/A, 10-Q, 10-K via SEC EDGAR); Yahoo Finance; FRED (DGS10); Singju Post call
+transcript; Constellation Research; PPC Land; Andra Markets 2026-154, 2026-185 and 2026-238.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADOBE AFTER THE QUARTER
+
+6 OF 6

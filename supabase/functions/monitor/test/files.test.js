@@ -192,3 +192,49 @@ test("a holding is matched to a company only when there is no doubt", () => {
   assert.equal(m({ s: "AAPL" }), "AAPL"); assert.equal(m({ s: "BTC", a: "CRYPTO" }), undefined);
   assert.equal(m({ s: "SAN.ES" }, "XTB"), "SAN.MC"); assert.equal(m({ s: "SAN.FR" }, "XTB"), "SAN.PA"); assert.equal(m({ s: "AAPL.US" }, "XTB"), "AAPL"); assert.equal(m({ s: "IWDA.NL" }, "XTB"), undefined);
 });
+
+// Crypto wallets. Ledger's columns, types and signs are its own exporter's (@ledgerhq/live-common, csvExport.ts); Trezor's are BittyTax's.
+const LH = "Operation Date,Status,Currency Ticker,Operation Type,Operation Amount,Operation Fees,Operation Hash,Account Name,Account xpub,Countervalue Ticker,Countervalue at Operation Date,Countervalue at CSV Export";
+const near = (a, b) => assert.ok(Math.abs(a - b) < 1e-9, `${a} is not ${b}`);
+test("Ledger: a payment's amount includes its fee, a failed one costs only the fee, staking stays held", async () => {
+  const b = await book("Ledger", [LH,
+    "2024-01-02T10:00:00.000Z,Confirmed,BTC,IN,0.5,0.0001,h1,Bitcoin 1,xpub1,EUR,20000.00,40000.00",
+    "2024-02-02T10:00:00.000Z,Confirmed,BTC,OUT,0.1001,0.0001,h2,Bitcoin 1,xpub1,EUR,4200.00,8008.00",
+    "2024-02-02T10:00:00.000Z,Confirmed,BTC,IN,0.1,0.0001,h2,Bitcoin 2,xpub2,EUR,4200.00,8000.00",
+    "2024-03-02T10:00:00.000Z,Confirmed,ETH,IN,2,0.001,h3,Ethereum 1,0xabc,EUR,5000.00,6000.00",
+    "2024-03-03T10:00:00.000Z,Failed,ETH,OUT,1.002,0.002,h4,Ethereum 1,0xabc,EUR,2500.00,3006.00",
+    "2024-03-04T10:00:00.000Z,Confirmed,ETH,FEES,0.003,0.003,h5,Ethereum 1,0xabc,EUR,7.00,9.00",
+    "2024-03-04T10:00:00.000Z,Confirmed,ETH,NFT_OUT,1,,h5,Ethereum 1,0xabc,EUR,,",
+    "2024-03-04T10:00:00.000Z,Confirmed,USDC,OUT,50,,h5,Ethereum 1,0xabc,EUR,46.00,43.00",
+    "2024-03-01T10:00:00.000Z,Confirmed,USDC,IN,50,,h6,Ethereum 1,0xabc,EUR,46.00,43.00",
+    "2024-04-01T10:00:00.000Z,Confirmed,DOT,IN,10,0.01,h7,Polkadot 1,1x,EUR,60.00,50.00",
+    "2024-04-02T10:00:00.000Z,Confirmed,DOT,BOND,8,0.02,h8,Polkadot 1,1x,EUR,48.00,40.00", ""].join("\r\n"));
+  assert.equal(b.base, "EUR"); assert.deepEqual(b.cash, []); assert.equal(b.pos.length, 3);
+  near(find(b, "BTC").q, 0.4999); near(find(b, "ETH").q, 1.995); near(find(b, "DOT").q, 9.98);
+  const btc = find(b, "BTC");
+  assert.equal(btc.a, "CRYPTO"); assert.equal(btc.c, null); assert.equal(btc.o, undefined); near(btc.p, 80000); assert.equal(btc.on, "2026-12-18");
+});
+test("Ledger: an operation nobody knows is flagged, and a file without the older column is read", async () => {
+  const old = LH.replace("Status,", "").replace("Account xpub", "Account id");
+  const b = await book("Ledger", `${old}\n2024-01-02T10:00:00.000Z,SOL,IN,3,0.00001,h1,Solana 1,x,USD,300.00,450.00\n2024-01-03T10:00:00.000Z,SOL,TELEPORT,1,0.00001,h2,Solana 1,x,USD,100.00,150.00\n`);
+  assert.equal(find(b, "SOL").o, 1); near(find(b, "SOL").q, 3); assert.equal(b.base, "USD");
+});
+const TH = "Timestamp;Date;Time;Type;Transaction ID;Fee;Fee unit;Address;Label;Amount;Amount unit;Fiat (EUR);Other";
+const trezor = (...rows) => [TH, ...rows].join("\r\n");
+test("Trezor: several accounts at once, one fee for a payment to two addresses, none for what arrives", async () => {
+  const enc = (s) => new TextEncoder().encode(s), day = "2026-12-18";
+  const r = await F.read([
+    { name: "btc.csv", day, bytes: enc(trezor("1704189600;1/2/2024;10:00:00 AM GMT+1;RECV;t1;0.0002;BTC;bc1a;;1;BTC;40,000.00;", "1706868000;2/2/2024;10:00:00 AM GMT+1;SENT;t2;0.0001;BTC;bc1b;;0.2;BTC;8,500.00;", "1706868000;2/2/2024;10:00:00 AM GMT+1;SENT;t2;;BTC;bc1c;;0.1;BTC;4,250.00;", "1706968000;2/3/2024;1:00:00 PM GMT+1;SELF;t3;0.0003;BTC;bc1d;;0.0003;BTC;12.00;")) },
+    { name: "eth.csv", day, bytes: enc(trezor("1704189600;1/2/2024;10:00:00 AM GMT+1;RECV;e1;0.001;ETH;0xa;;2;ETH;4,000.00;", "1704289600;1/3/2024;1:00:00 PM GMT+1;FAILED;e2;0.004;ETH;0xb;;1;ETH;2,000.00;", "1704189600;1/2/2024;10:00:00 AM GMT+1;RECV;e3;0.001;ETH;0xa;;100;USDT;92.00;", "1704389600;1/4/2024;1:00:00 PM GMT+1;SENT;e4;0.005;ETH;0xb;;100;USDT;92.00;")) }], "Trezor");
+  const b = r.book; assert.ok(b, JSON.stringify(r)); assert.equal(b.base, "EUR"); assert.equal(b.pos.length, 2);
+  near(find(b, "BTC").q, 0.6996); near(find(b, "ETH").q, 1.991);
+});
+test("Trezor: the same file chosen twice counts once", async () => {
+  const f = { name: "a.csv", day: "2026-12-18", bytes: new TextEncoder().encode(trezor("1704189600;1/2/2024;10:00:00 AM GMT+1;RECV;t1;0.0002;BTC;bc1a;;1;BTC;40,000.00;")) };
+  const r = await F.read([f, { ...f, name: "a (1).csv" }], "Trezor");
+  assert.equal(r.book.pos.length, 1); assert.equal(find(r.book, "BTC").q, 1);
+});
+test("Trezor: more out than in means a file is missing, and nothing is guessed", async () => {
+  const b = await book("Trezor", trezor("1706868000;2/2/2024;10:00:00 AM GMT+1;SENT;t2;0.0001;BTC;bc1b;;0.2;BTC;8,500.00;"));
+  assert.equal(find(b, "BTC").o, 2); assert.equal(find(b, "BTC").q, null);
+});

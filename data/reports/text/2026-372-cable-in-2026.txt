@@ -1,0 +1,966 @@
+Andra Markets · Global Markets Research
+Equities · Cable
+
+Thematic Research
+Report No. 2026-372 · Thursday, 24 December 2026
+
+Analysis · Cable in 2026, closes of Wednesday 23 December
+
+Fewer Pipes, More Phones:
+Cable in 2026
+Comcast and Charter lost broadband customers in every quarter of 2026 to fibre and fixed
+wireless, and made up for it with mobile lines sold on the same bill. Comcast spun off
+Versant and will split itself again; Charter closed its purchase of Cox; and in December the
+small operators broke, with Optimum in Chapter 11 and Cable One off the New York Stock
+Exchange. This report reads the customers, the deals, the results and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The two largest cable companies lost about 300,000 broadband customers
+
+CHTR
++75% from
+the low
+
+between them in the third quarter, while AT&T and Verizon added 769,000 and 314,000 on fibre and
+fixed wireless. Mobile is the offset: Comcast added 368,000 lines and Charter 508,000 on a pro forma
+basis, but wireless service is still a sixth of what broadband earns at Comcast. The shares had a round
+trip. Charter fell 25.5% on its first-quarter results and reached $102.18 on 26 October, then rose 75%
+on a $2 billion cost plan and a rival’s warning to close at $179.18, −14.2% on the year; Comcast is
+down 3.3% and Versant 8.4%, against a 7.8% gain for the S&P 500. Scale held up; the small operators
+did not: Optimum filed for Chapter 11 on 16 December and Cable One’s shares are down 97.8%. At
+about five times EBITDA the large operators price in a slow decline; we prefer Comcast, which pays
+4.9% and splits in 2027.
+Comcast + Charter
+broadband, Q3
+
+−300k
+Charter legacy only;
+−377k with Cox
+
+Their mobile lines, Q3
+
+Charter, 2026
+
+Comcast, 2026
+
++808k
+
+−14.2%
+
+−3.3%
+
+Comcast 10.6m, Charter
+13.5m lines
+
+$179.18; low $102.18 on
+26 Oct
+
+$27.10; S&P 500 +7.8%
+
+≈ 300k
+broadband
+lost in Q3
+
+OPTU, CABO:
+the small
+ones broke
+
+Exhibit 1. Comcast, Charter, Versant and the three carriers against the S&P 500 in 2026 (31 December 2025 =
+100), with the cable pair’s gap to the S&P 500 in points
+CMCSA 97
+
+CHTR 86
+
+VSNT 92
+
+VZ 125
+
+T 97
+
+TMUS 83
+
+24 Apr:
+CHTR −25.5%
+
+SPX 108
+125
+
+120
+
+108
+
+100
+97
+92
+86
+83
+80
+60
+
+gap −52.6 pts
+on 12 Oct,
+now −16.5
+
+Cable pair minus S&P 500 (pts)
+0
+
+−50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, prices only. Yahoo adjusts Comcast for the Versant spinoff of 2 January 2026; Versant from its when-issued close of $45.00. Lower panel: the average of CMCSA and CHTR, rebased, minus the
+S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CABLE IN 2026
+
+1 OF 6
+
+1.0 Broadband: Losing to Fibre and the Towers
+AT&T +769k,
+VZ +314k
+in Q3
+
+Every quarter of 2026
+
+Cable has not added a broadband customer in two years, and 2026 was worse than 2025. Comcast lost
+65,000 residential customers in the first quarter, 167,000 in the second and 144,000 in the third; legacy
+Charter lost 120,000, 172,000 and 156,000. The customers went to fibre and to fixed wireless, which
+sends home broadband over a mobile network. In the third quarter AT&T added
+442,000 fibre and 327,000 fixed-wireless customers and Verizon 155,000 and 159,000, as we noted in
+Andra Markets 2026-263. Price is the other loss. Comcast’s domestic broadband revenue fell 4.7% to
+$6.24 billion in the quarter, on fewer customers and lower average rates, because it now sells simpler
+plans with price guarantees to keep them. On 9 September its finance chief told investors that losses
+would not improve in the third quarter and called the $30 to $40 gigabit plans of rivals uneconomic;
+Comcast fell 6.6% and Charter 8.1% that day. Cable is defending its customers by charging them less.
+
+CMCSA
+broadband
+revenue −4.7%
+
+Exhibit 2. Comcast and Charter together: broadband net additions by quarter (thousand customers)
+
+no quarter
+of growth
+since 2024
+
+0
+−100
+−200
+
+−185
+
+−200
+−242
+
+−300
+
+−297
+
+−317
+
+−300
+−339
+−377
+
+−400
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Q3 26 with Cox
+
+Sources: Comcast quarterly results releases (domestic residential broadband) and Charter quarterly results releases (legacy Charter
+Internet customers, residential and small business), via SEC EDGAR. The last bar adds legacy Cox (−77,000) on Charter’s pro forma
+basis. Definitions differ; Andra Markets arithmetic.
+
+Exhibit 3. Who took the broadband customers: net additions in the third quarter of 2026 (thousand)
+
+fibre + FWA
+≈ +1.1m
+
++442
+
+AT&T fibre
++327
+
+AT&T fixed wireless
+Verizon fixed wireless
+
++159
+
+Verizon fibre
+
++155
+−144
+
+Comcast, residential
+
+−77
+
+Charter, legacy Cox
+−156
+
+Charter, legacy Charter
+
+−200
+
+−100
+
+0
+
++100
+
++200
+
++300
+
++400
+
++500
+
+Sources: AT&T (21 October), Verizon (26 October), Comcast (22 October) and Charter (6 November) third-quarter 2026 releases via
+SEC EDGAR. Charter is pro forma for Cox. T-Mobile no longer reports broadband additions separately. Definitions differ by company.
+
+2.0 Mobile: The Offset
+CMCSA 10.6m
+lines, 18% of
+broadband homes
+
+Phones on the cable bill
+
+Both companies sell mobile service on Verizon’s network to their own broadband customers, and it is
+the one line that grows. Comcast added 435,000, 448,000 and 368,000 lines in the first three quarters
+and reached 10.6 million, nearly 18% of its residential broadband homes; it gives a free line to many
+new customers and says the conversion to paid lines is strong. Charter added 368,000, 406,000 and
+440,000 at legacy Charter and 508,000 with Cox, and served 13.5 million lines in September. The
+arithmetic is still against them. At Comcast, wireless service revenue rose 14.7% to $1.05 billion in the
+third quarter, an extra $135 million, while broadband revenue fell $309 million and video $565
+million. Charter’s pitch is the same, with a $1,000 savings guarantee for switching two lines from
+AT&T, Verizon or T-Mobile, and its two-product households rose to 33.1% from 31.9%. Comcast is
+also selling up: premium unlimited plans were about 40% of its postpaid phone connections in the
+quarter, and its lines are 7% of the addressable lines in its footprint. Business services, the other
+growing line, rose 2.7% to $2.65 billion at a 55.9% margin. Mobile keeps customers; it does not yet
+replace what they paid for the pipe. The bundle is a defence, not a growth engine.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CABLE IN 2026
+
+2 OF 6
+
+wireless
+service
++14.7%
+
+Exhibit 4. Comcast and Charter together: mobile line net additions by quarter (thousand lines)
+1,000
+800
+
++854
+
++792
+
++803
+
+Q4 25
+
+Q1 26
+
+≈ 800k lines
+every quarter
+
++876
+
++808
+
+600
+400
+200
+0
+
+Q2 26
+
+Q3 26
+
+Q3 26 with Cox
+
+Sources: Comcast quarterly results releases (domestic wireless lines) and Charter quarterly results releases (legacy Charter mobile lines),
+via SEC EDGAR. The last bar adds legacy Cox on Charter’s pro forma basis (Charter +508,000). Andra Markets arithmetic.
+
+Exhibit 5. Comcast Residential Connectivity & Platforms: revenue change by line, third quarter of 2026 on a year
+earlier (%)
++43.6%
+
+Wireless equipment
++14.7%
+
+Wireless service
++3.1%
+
+International connectivity
+Advertising
+
++2.9%
+
+Business Services (segment)
+
++2.7%
+−4.7%
+
+Domestic broadband
+
+−7.3%
+
+Other (mainly voice)
+Video
+
+phones up,
+pipes and TV
+down
+
+−8.7%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Source: Comcast third-quarter 2026 results release (8-K of 22 October 2026) via SEC EDGAR. Business Services Connectivity is a
+separate segment. Domestic broadband $6.24bn, wireless service $1.05bn, video $5.91bn.
+
+3.0 Charter Buys Cox and Starts Again
+Cox: $4.2bn
+cash, $6bn
+pref., 33.6m
+units
+
+A new operating model
+
+Charter closed its purchase of Cox Communications on 19 August, adding more than 11 million
+passings and 5 million customer relationships. Cox Enterprises took $4.2 billion of cash, $6.0 billion of
+6.875% convertible preferred units and about 33.6 million common units of Charter Holdings. On 16
+September Charter put Spectrum’s prices and its free year of mobile into the Cox footprint. It will
+bring Cox’s customer service back to the United States over 18 months. The year before the close was
+hard: the shares fell 25.5% on 24 April, their worst day, after a profit miss and the loss of 120,000
+Internet customers. On 6 November Charter reported a pro forma third quarter with revenue down
+1.5%, adjusted EBITDA down 4.0% and a $6.3 billion franchise impairment, with an interim finance
+chief and a departed commercial chief, and announced a new operating model: $2 billion of annual
+cost savings within 18 months on top of more than $1 billion of Cox synergies. On 7 December the
+chief executive said Starlink had no material effect yet and that Cox’s Internet losses had halved; the
+next day AT&T’s chief warned of a lighter quarter for fibre and Charter rose 11.5%. The shares are up
+75% from October on costs, not customers.
+Exhibit 6. Charter with Cox, pro forma: third quarter of 2026 on a year earlier (%)
++15.4%
+
+Mobile lines
+Video customers
+
+−1.8%
+
+Revenue
+
+−1.5%
+
+Internet customers
+
+−2.5%
+
+Customer relationships
+
+−2.6%
+−4.0%
+
+Adjusted EBITDA
+Capital expenditures
+
+−11.1%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Charter third-quarter 2026 results release (8-K of 6 November 2026) via SEC EDGAR; pro forma as if the Cox Transactions had
+closed on 1 January 2024. Capital expenditures $3.2bn against $3.6bn.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CABLE IN 2026
+
+3 OF 6
+
+$6.3bn
+franchise
+impairment
+
+34.3m Internet
+customers
+
+4.0 Comcast Splits Twice
+NBCU + Sky
+spin ≈ mid2027
+
+Versant, then NBCUniversal
+
+Comcast began the year by spinning off Versant, its cable networks (CNBC, MS NOW, USA, Golf
+Channel) and Fandango, on 2 January, sold Sky’s German business on 31 May and on 29 June
+announced a tax-free spin-off of NBCUniversal and Sky, to be completed in about a year. Mike
+Cavanagh will run NBCUniversal; Michael Angelakis, a former finance chief, returns to run the
+connectivity company, which keeps broadband, mobile and business services. Comcast suspended
+buybacks from the third quarter until the split and bought back notes due 2027 to 2030 in June. The
+media side is in better shape than the cable side: Peacock made $261 million of EBITDA in the third
+quarter against a $217 million loss, and The Odyssey became Universal’s highest-grossing film; theme
+parks were weaker. Versant reaffirmed $1.90 to $2.05 billion of EBITDA for 2026 and said free cash
+flow would beat $1.0 to $1.2 billion. On 22 December Access Industries agreed to buy Brian Roberts’
+Class B shares, a third of Versant’s votes; Versant is 10.8% higher than on 18 December. Each split
+leaves a purer cable company behind.
+
+Peacock
+EBITDA
++$261m
+
+Exhibit 7. Versant in the third quarter of 2026: change on a year earlier by line (%)
+
+−4.2%
+
+Total revenue
+Advertising
+
+−5.3%
+
+Linear distribution
+
+−5.8%
+−20.9%
+
+Adjusted EBITDA
+Content licensing and other
+
+Fandango
+grows, TV
+shrinks
+
++9.6%
+
+Platforms
+
+−23.6%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Versant third-quarter 2026 results release (8-K of 3 November 2026) via SEC EDGAR. Revenue $1,594m; adjusted EBITDA
+$353m, −7.4% against standalone EBITDA a year earlier. Platforms is mainly Fandango and includes Full Swing; SportsEngine was sold
+in the second quarter.
+
+Exhibit A. The third quarter of 2026 at the four listed cable companies
+
+Adj.
+EBITDA
+
+Change
+
+Free cash flow
+
++0.5% pro
+forma
+
+$9.11bn
+
+−5.8%
+
+$4.21bn
+
+$16.5bn
+
+−1.5%
+
+$6.59bn
+
+−4.0%
+
+$0.67bn actual
+
+Versant
+
+$1.59bn
+
+−4.2%
+
+$0.35bn
+
+−7.4%
+standalone
+
+$0.30bn
+
+Cable One
+
+$0.33bn
+
+−11.7%
+
+$0.16bn
+
+−20.8%
+
+$0.08bn EBITDA less
+capex
+
+Company
+
+Revenue
+
+Change
+
+Comcast
+
+$29.30bn
+
+Charter (pro
+forma)
+
+Sources: third-quarter 2026 results releases of Comcast (22 October), Charter (6 November), Versant (3 November) and Cable One (5
+November) via SEC EDGAR. Comcast pro forma for Versant and Sky Germany; reported revenue −6.1%. Measures as each company
+defines them.
+
+Exhibit B. The deals that reshaped cable in 2026
+
+Date
+
+Event
+
+Terms
+
+Status
+
+2 Jan
+
+Comcast spins off Versant
+
+1 VSNT share per 25 CMCSA
+
+completed
+
+31 May
+
+Comcast sells Sky Germany
+
+Sky’s German operations
+
+completed
+
+29 Jun
+
+Comcast to spin off NBCUniversal and Sky
+
+tax-free; about one year
+
+pending
+
+19 Aug
+
+Charter closes Cox Communications
+
+$4.2bn cash, $6.0bn pref., 33.6m units
+
+completed
+
+16 Dec
+
+Optimum files prepackaged Chapter 11
+
+debt from > $25bn to $7.4bn
+
+in court
+
+22 Dec
+
+Access Industries buys Roberts’ Versant Class B
+
+33⅓% of votes; price not filed
+
+Q1 2027
+
+23 Dec
+
+NYSE suspends Cable One
+
+triggers 2028 convertible put
+
+delisting
+
+Sources: Comcast 8-Ks of 5 January, 29 June and 22 October 2026; Charter 8-K of 20 August and 10-Q for the third quarter; Optimum
+8-K of 17 December; Versant 8-K of 22 December; Cable One 8-K of 23 December 2026, all via SEC EDGAR. Versant distribution ratio
+as reported.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CABLE IN 2026
+
+4 OF 6
+
+5.0 The Small Operators Break
+OPTU debt
+$25bn → $7.4bn
+
+Debt without scale
+
+The same losses are fatal to an operator with too much debt and too few customers. Optimum, the
+former Altice USA, filed a prepackaged Chapter 11 on 16 December with the support of holders of
+more than two-thirds of CSC Holdings’ debt and more than 65% of its shares; the plan cuts funded
+debt from more than $25 billion to $7.4 billion. Its shares are down 68.9%. Cable One, with about a
+million customers, is worse: third-quarter revenue fell 11.7%, residential data revenue 10.3%, and it
+booked $412.1 million of impairments. It missed a coupon on its 2030 notes on 16 November and paid
+it in December; a lender obtained an order on 9 October blocking its purchase of the rest of Mega
+Broadband; and on 23 December the NYSE suspended its shares for a market value below $15 million,
+which lets holders of its 2028 convertibles demand repayment. Cable One says it may seek Chapter 11.
+The shares closed at $2.51, down 97.8% this year, while Charter, with some 37 times the customers, is
+down 14.2%.
+
+CABO
+$112.85 →
+$2.51
+
+Exhibit 8. Change in 2026 to 23 December: cable, carriers and the market (%)
+
++7.8%
++7.7%
+
+Nasdaq Composite
+−0.9%
+
+Comm. services (XLC)
+AT&T
+
+−2.7%
+
+Comcast
+
+−3.3%
+−8.4%
+
+Versant
+
+−14.2%
+
+Charter
+
+−16.5%
+
+T-Mobile
+−68.9%
+
+Optimum
+Cable One
+
+scale
+decided
+the year
+
++24.9%
+
+Verizon
+S&P 500
+
+−97.8%
+
+−100.0%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, prices only. Comcast adjusted by Yahoo for the Versant
+spin-off; Versant from its when-issued close. OPTU: Optimum Communications; CABO: Cable One, suspended by the NYSE after the
+close of 23 December. Andra Markets arithmetic.
+
+6.0 Valuation and Our Reading
+CMCSA 7.2x,
+FCF 17.8%
+
+Five times EBITDA
+
+The large operators are priced for slow decline. Comcast at $27.10 is worth $96 billion, 7.2 times its
+trailing adjusted earnings of $3.74 a share, about five times EBITDA with debt, and its $17.1 billion of
+free cash flow over four quarters is 17.8% of its market value; the dividend yields 4.9%. Charter, at
+$179.18 and with Cox’s units, is worth $26.5 billion, but carries $108.6 billion of debt, about 4.0 times
+pro forma EBITDA; with the preferred units its enterprise value is about 5.1 times EBITDA. Versant
+trades at 3.8 times its EBITDA guide and yields 3.6%. We prefer Comcast: the dividend is covered
+several times, the NBCUniversal spin should show what the media assets are worth, and its balance
+sheet can absorb a price war. Charter is the more leveraged bet on the $2 billion plan, after a 75% rally;
+we would wait for its fourth quarter. The risks: fixed wireless and fibre keep growing in 2027, and a
+satellite or carrier bundle takes price lower again.
+Exhibit C. Cable valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value Valuation
+
+Next results
+
+Comcast
+
+$27.10
+
+−3.3%
+
+$96.2bn 7.2x LTM adj. EPS; FCF 17.8%
+
+late Jan
+
+Charter (with Cox units)
+
+$179.18
+
+−14.2%
+
+$26.5bn ≈ 5.1x PF EBITDA (EV); 4.0x debt
+
+late Jan
+
+Versant
+
+$41.20
+
+−8.4%
+
+$5.6bn 3.8x 2026 EBITDA guide (EV)
+
+early Mar
+
+Optimum
+
+$0.51
+
+−68.9%
+
+prepackaged Chapter 11
+
+in court
+
+Cable One
+
+$2.51
+
+−97.8%
+
+NYSE delisting; may seek Ch. 11
+
+Verizon (for scale)
+
+$50.86
+
++24.9%
+
+adj. EPS guide $5.04-5.06
+
+late Jan
+
+Sources: Yahoo Finance closes; shares from Comcast’s 10-Q cover (3,551m), Charter’s 10-Q (114.5m Class A plus 33.6m Charter
+Holdings units held by Cox) and Versant’s third-quarter balance sheet (136.6m); debt and EBITDA from third-quarter releases (Comcast
+LTM adjusted EPS $3.74 and EBITDA $33.8bn; Charter pro forma LTM EBITDA $27.3bn, debt principal $108.6bn, $6.0bn preferred
+units; Versant net debt $1.9bn); Verizon guidance as in Andra Markets 2026-263. Andra Markets arithmetic; dates indicative.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CABLE IN 2026
+
+5 OF 6
+
+CHTR 4.0x
+levered
+
+7.0 2027: What Would Change Our View
+FCF ≈ 3.5x
+the dividend
+
+Losses, prices, satellites
+
+Three numbers will decide whether cable re-rates in 2027. The first is broadband losses: AT&T’s
+lighter fibre quarter should show up as smaller cable losses in January. The second is price: Comcast’s
+broadband revenue is falling faster than its customers, so a stable average rate would matter more than
+any one quarter of net additions. The third is cash. Comcast has made $4 billion or more of free cash
+flow in each of the last four quarters against about $1.2 billion of dividends. What would make us
+more cautious is the threat we flagged in Andra Markets 2026-263: a SpaceX phone plan with a price,
+sold on its own or bundled by a carrier, would cut the value of cable’s mobile offer, the one part of the
+business that grows. Until then, cable is a cash machine with a shrinking customer base, priced as one.
+Exhibit 9. Comcast free cash flow and dividends paid by quarter ($ billion)
+Free cash flow
+
+buybacks
+paused, not
+the dividend
+
+Dividends paid (approx.)
+
+6.0
+4.6
+
+4.4
+
+4.0
+
+2.0
+
+1.2
+
+0.0
+
+4.2
+
+3.9
+
+Q4 25
+
+1.2
+
+Q1 26
+
+1.2
+
+Q2 26
+
+1.2
+
+Q3 26
+
+Source: Comcast quarterly results releases (8-Ks of 29 January, 23 April, 23 July and 22 October 2026) via SEC EDGAR. Free cash flow
+as Comcast defines it; dividends $1.2bn in the third quarter, about $1.2bn a quarter at $0.33 a share. Buybacks suspended from the third
+quarter.
+
+Exhibit D. What to watch in the first half of 2027
+
+When
+
+Event
+
+What to look for
+
+Late Jan
+
+Comcast, Charter, AT&T, Verizon Q4
+
+broadband losses after AT&T’s lighter fibre
+quarter
+
+Q1 2027
+
+Optimum plan confirmation; Cable One’s
+convertible put
+
+who owns small cable
+
+H1 2027
+
+FCC on Grain’s 800 MHz sale to SpaceX
+
+a satellite phone plan to bundle
+
+≈ mid2027
+
+NBCUniversal and Sky spin-off
+
+what the connectivity company is worth alone
+
+Sources: company filings cited above and Andra Markets 2026-263. Dates other than those in filings are indicative.
+
+reading: cable lost the broadband war of 2026 slowly and the small
+operators lost it outright. prefer comcast into the split; wait on charter
+after a 75% rally
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: Comcast’s quarterly releases of 29 January, 23 April, 23 July and
+22 October 2026, its 10-Q and its 8-Ks of 29 June (separation) and May-June (tender offers); Charter’s quarterly releases, 8-K of 20
+August (Cox) and 10-Q; Versant’s releases and 8-K of 22 December; Optimum’s 8-K of 17 December; Cable One’s release of 5
+November and 8-Ks of November and December; and the AT&T and Verizon third-quarter releases used in Andra Markets 2026-263.
+Secondary: the 9 September comments of Comcast’s finance chief, the 7 December comments of Charter’s chief executive and the 8
+December comments of AT&T’s chief executive (press accounts), and the reasons for Charter’s fall of 24 April. Combined net
+additions, multiples, yields and returns are Andra Markets arithmetic; share prices are Yahoo Finance closes, price only. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Comcast, Charter Communications, Versant Media Group, Optimum Communications, Cable One, AT&T, Verizon
+(8-K, 10-Q via SEC EDGAR); Yahoo Finance; press accounts of investor conferences; Andra Markets 2026-263, 2026-287 and 2026231.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CABLE IN 2026
+
+watch Q4
+losses vs
+AT&T’s fibre
+
+6 OF 6

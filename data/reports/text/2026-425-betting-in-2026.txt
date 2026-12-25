@@ -1,0 +1,932 @@
+Andra Markets · Global Markets Research
+Equities · Gaming and Betting
+
+Thematic Research
+Report No. 2026-425 · Thursday, 24 December 2026
+
+Analysis · Sportsbooks and prediction markets in 2026, closes of Wednesday 23 December
+
+Betting in 2026: The Exchanges
+Grew, the Books Paid
+Prediction markets turned sports betting into a federal question this year. Kalshi is valued
+at $40 billion, more than DraftKings and Flutter together, while the listed sportsbooks
+spent their profits to compete and lost half their value or more. This report reads the
+CFTC's new rule, the courts, state taxes, hold rates, the results of DraftKings, Flutter,
+Entain and BetMGM, and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On 4 December the CFTC adopted a rule that lets it judge event contracts,
+3 of 4
+circuits for
+the states
+
+sports included, one by one; it takes effect on 8 February 2027. The courts point the other way: three
+of four federal appeals courts that ruled on Kalshi this year sided with the states, and the Supreme
+Court considers the cases on 8 January. Money moved to the exchanges anyway. Kalshi raised at $40
+billion in October, up from $11 billion a year ago. The sportsbooks paid to answer it: DraftKings cut
+its 2026 EBITDA guide from $700–900 million to $175–275 million and Flutter's US arm earned $3
+million in the third quarter. DraftKings is down 49.9% this year, Flutter 66.3% and Entain 36.6%,
+against +7.8% for the S&P 500. The fight is now about who regulates a bet, not who takes it. We
+would still wait: the Supreme Court and the rule's first test come in the first quarter.
+DraftKings, 2026
+
+Flutter, 2026
+
+Kalshi valuation
+
+CFTC event-contract
+
+−49.9%
+
+−66.3%
+
+$40bn
+
+rule
+
+$17.25; low $15.70 on 16
+Dec
+
+$72.56; US Q3 EBITDA
+$3m
+
+Series G, October; $11bn a
+year ago
+
+FLUT (R1) 34
+
+ENT (R1) 63
+
+MGM (R1) 90
+
+HOOD (R1) 67
+
+adopted 4 Dec; 24 states
+sue
+
+S&P 500 (R1) 108
+140
+120
+108
+
+100
+
+90
+
+80
+67
+63
+
+60
+
+50
+
+40
+
+34
+
+gap now
+−58.7 pts
+
+0
+
+Online operators (equal weight) minus S&P 500 (pts)
+
+−25
+−50
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; Entain in pence (London). Lower panel: equal-weighted
+average of DraftKings, Flutter and Entain minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Kalshi $40bn
+vs DK + FLU T
+$21bn
+
+8 Feb
+
+Exhibit 1. DraftKings, Flutter, Entain, MGM, Robinhood and the S&P 500 in 2026 (31 December 2025 = 100), with
+the three online operators' average gap to the S&P 500 in points
+DKNG (R1) 50
+
+rule live
+8 Feb 2027
+
+SPORTS BETTING AND PREDICTION MARKETS
+
+1 OF 6
+
+DKNG −21.3%
+on 6 Nov
+
+1.0 The Shares: Sportsbooks Out, Exchanges In
+
+Highs on 5 January, lows on 16
+December
+
+DKNG and
+FLUT peaked
+5 Jan
+
+DraftKings and Flutter set their highs on the first trading Monday of the year and their lows on 16
+December. The fall came in steps. Flutter lost 11.5% on 13 February and 13.8% on 27 February, the
+day after a first 2026 guide that put its prediction-market losses near $300 million. DraftKings fell
+21.3% on 6 November, when its first 2027 guide showed how long the spending lasts (Andra Markets
+2026-318). Entain fell 5.0% on 28 September, the first trading day after Brazil banned online betting.
+The groups that own pieces of the exchanges did better: ICE, which holds about 14% of Polymarket, is
+up 11.3% and CME, partner of FanDuel's first prediction venture, 17.1%. Robinhood, the largest
+broker of event contracts, is down 33.0% with the crypto market (Andra Markets 2026-297). Investors
+sold the sportsbooks and bought the venues. PENN, which sold out of most of its online business, is up
+18.7%.
+
+ICE +11.3%,
+CME +17.1%
+
+Exhibit 2. Change in 2026 to 23 December: betting operators, the exchanges and the S&P 500 (%)
+PENN Entertainment
+CME Group
+ICE
+S&P 500
+MGM Resorts
+Robinhood
+Rush Street
+Entain
+Genius Sports
+DraftKings
+Flutter
+
++18.7%
+
+venues up,
+sportsbooks
+down
+
++17.1%
++11.3%
++7.8%
+−9.9%
+−33.0%
+−33.7%
+−36.6%
+−39.5%
+−49.9%
+−66.3%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, in local currency (Entain in London, the rest in New
+York). Andra Markets arithmetic; price only.
+
+Exhibit A. The listed betting shares at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+High (date)
+
+Low (date)
+
+DraftKings
+
+$17.25
+
+−49.9%
+
+$36.24 (5 Jan)
+
+$15.70 (16 Dec)
+
+Flutter Entertainment
+
+$72.56
+
+−66.3%
+
+$221.42 (5 Jan)
+
+$66.52 (16 Dec)
+
+Entain (pence)
+
+485.7
+
+−36.6%
+
+777.8 (5 Jan)
+
+411.0 (1 Oct)
+
+MGM Resorts
+
+$32.87
+
+−9.9%
+
+$50.69 (1 Jun)
+
+$27.27 (28 Oct)
+
+Robinhood
+
+$75.76
+
+−33.0%
+
+$124.72 (3 Sep)
+
+$62.17 (20 Nov)
+
+S&P 500
+
+7,378.44
+
++7.8%
+
+7,818.93 (6 Oct)
+
+6,343.72 (30 Mar)
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Highs and lows are closing levels. Andra Markets
+arithmetic.
+
+2.0 Prediction Markets: From Sideshow to Rival
+
+Kalshi worth more than the
+incumbents
+
+Kalshi: $2bn
+→ $40bn in
+16 months
+
+Kalshi listed its first sports contracts in January 2025. By October 2026 it traded about $98 billion of
+contracts a month at face value, against under $1 billion in August 2025, and sports make up most of it.
+Its valuation followed: $2 billion in June 2025, $11 billion in December, $22 billion in May and
+$40 billion in a $1 billion round led by Wellington and Sequoia in October, more than DraftKings and
+Flutter together. Polymarket came back to America by buying a CFTC-licensed exchange; ICE carries
+its stake of about 14% at roughly $2.0 billion (Andra Markets 2026-323), and later rounds have been
+reported near $21 billion. The sportsbooks' own ventures are far smaller. FanDuel Predicts, which
+moved all its sports contracts to Crypto.com, traded $119 million in the third quarter with 66,000
+active players. DraftKings Predictions has reached 1.6 million customers this year and expects $650
+million to $750 million of revenue in 2027. The incumbents are buying customers the exchanges
+already have.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPORTS BETTING AND PREDICTION MARKETS
+
+2 OF 6
+
+FanDuel
+Predicts
+$119m in Q3
+
+Exhibit 3. Kalshi's valuation at each funding round ($ billion)
+
+×20 since
+June 2025
+
+40
+
+40
+30
+22
+
+20
+11
+
+10
+
+5
+
+2
+
+0
+
+Jun 2025
+
+Oct 2025
+
+Dec 2025
+
+May 2026
+
+Oct 2026
+
+Sources: press reports of each round (TechCrunch, The Block, Legal Sports Report via CDC Gaming, 1 November 2026); Kalshi is
+private and does not publish its valuations. Rounds dated by announcement.
+
+Exhibit B. Who sells sports event contracts in the United States
+
+Venue or brand
+
+Owner or partner
+
+2026 marker
+
+Kalshi
+
+private; Sequoia, Wellington, a16z
+
+$40bn round; ≈ $98bn traded in October
+
+Polymarket
+
+private; ICE ≈ 14%
+
+US relaunch via a CFTC exchange
+
+DraftKings Predictions
+
+DraftKings
+
+1.6m customers; $650-700m invested
+
+FanDuel Predicts
+
+Flutter; contracts via Crypto.com
+
+Q3 volume $119m; 66k players
+
+Robinhood
+
+brokers Kalshi and others
+
+event contracts above $200m a year
+
+Cboe Predicts
+
+Cboe
+
+launched 23 June
+
+Sources: DraftKings and Flutter third-quarter releases via SEC EDGAR; Andra Markets 2026-297 and 2026-323 (ICE, Robinhood,
+Cboe). Kalshi's round and volume (DeFi Rate data, face value) and Polymarket's relaunch are from press reports.
+
+3.0 The CFTC and the Courts
+rule: case
+by case
+
+A federal rule, and states that will not yield
+
+The CFTC, with Chairman Michael Selig as its only commissioner, adopted on 4 December a
+framework for deciding when an event contract on gaming, war or other listed activities is against the
+public interest. Contracts are no longer barred as a class; the Commission must find against each one,
+and its guidance flags contracts on injuries and officiating rather than results. The rule was published
+on 9 December and takes effect on 8 February 2027. The courts read the law differently. The Third
+Circuit sided with Kalshi over New Jersey in April, but the Ninth (Nevada, August), the Sixth (Ohio
+and Tennessee, September) and the Fourth (Maryland, November) held that the contracts are likely not
+swaps or that states may still police them, and Massachusetts' top court upheld a ban on 14 December.
+The CFTC has sued at least seven states, the latest California on 21 December. The Supreme Court is
+the only place this can end; Kalshi asked it on 15 December to send the cases back in light of the rule.
+Exhibit C. The main federal and court decisions on sports event contracts in 2026
+
+Date
+
+Body
+
+Decision
+
+For
+
+6 Apr
+
+3rd Circuit (New Jersey)
+
+Kalshi likely shielded by federal law
+
+Kalshi
+
+28 Aug
+
+9th Circuit (Nevada)
+
+contracts likely not swaps
+
+state
+
+25 Sep
+
+6th Circuit (Ohio, Tennessee)
+
+not swaps; no preemption
+
+states
+
+18 Nov
+
+4th Circuit (Maryland)
+
+injunction denied, 2-1
+
+state
+
+4 Dec
+
+CFTC
+
+case-by-case public-interest rule
+
+exchanges
+
+14 Dec
+
+24 state attorneys general
+
+sue the CFTC over the rule
+
+states
+
+14 Dec
+
+Massachusetts SJC
+
+upholds ban on Kalshi sports contracts
+
+state
+
+8 Jan 2027
+
+Supreme Court
+
+conference on the petitions
+
+pending
+
+Sources: CFTC Release 9334-26 (4 December 2026) and the final rule at 91 FR 80646. Court decisions, the states' suit, the CFTC's suits
+and the Supreme Court conference date are from press and legal reports (RecordingLaw, Bloomberg Government, SIGMA, Covers); we
+have not read the opinions.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPORTS BETTING AND PREDICTION MARKETS
+
+3 OF 6
+
+Supreme Court
+conference
+8 Jan
+
+4.0 States: Higher Taxes, Few New Markets
+NC 18% →
+23% from
+1 July
+
+The budgets need the money
+
+States kept raising the price of a licence while the exchanges paid none of it. North Carolina raised its
+sports betting tax from 18% to 23% from 1 July 2026, following New Jersey (19.75%), Maryland
+(20%) and Louisiana (21.5%) in 2025, and Illinois charges a fee on every wager on top of its graduated
+tax. New markets were few: Missouri went live in December 2025, FanDuel launched in Arkansas in
+the spring, and Wisconsin legalised online betting through its tribes in April. DraftKings now takes
+bets in 27 states, Washington and Puerto Rico, about 53% of Americans, and offers online casino in
+only five. Abroad the news was worse. The UK's online casino duty rose to 40% in April and its online
+sports duty rises to 25% next April; Brazil banned online betting by decree on 25 September, which
+cost Flutter an $873 million writedown, and Entain's Brazilian revenue fell 36% in the quarter. A
+prediction market pays no state gaming tax at all, which is why the states are fighting.
+
+Brazil ban
+25 Sep
+
+Exhibit D. Tax and legalisation changes that matter for 2026 and 2027
+
+Jurisdiction
+
+Change
+
+When
+
+North Carolina
+
+sports betting tax 18% → 23%
+
+1 Jul 2026
+
+New Jersey; Maryland; Louisiana
+
+to 19.75%; 20%; 21.5%
+
+2025
+
+Illinois
+
+per-wager fee on top of graduated tax
+
+since Jul 2025
+
+Arkansas
+
+FanDuel online launch
+
+spring 2026
+
+United Kingdom
+
+online casino duty 40%; sports duty 25%
+
+Apr 2026; Apr 2027
+
+Brazil
+
+online betting banned by provisional order
+
+25 Sep 2026
+
+Sources: Flutter releases of 26 February, 6 May and 4 November and 8-K of 28 September 2026; DraftKings 10-Q, via SEC EDGAR. US
+state tax rates from the Tax Foundation (23 November 2026); Missouri and Wisconsin from press reports.
+
+5.0 Hold: The Margin Turned Against the Books
+FanDuel Q3
+6.8% vs 7.4%
+
+Luck and promotions
+
+Hold, the share of stakes a sportsbook keeps after promotions, carried 2025 and turned in 2026.
+FanDuel kept 8.6% of its handle in the first quarter, 8.7% in the second and 6.8% in the third, against
+7.4% a year earlier, while its structural margin was 12.9%, so customer-friendly results and promotions
+took about six points. DraftKings' net revenue margin fell from 7.8% in the first quarter to 5.6% in the
+third. BetMGM, the smaller book, kept 6.7% after promotions on $3.24 billion of handle, 3% more
+than a year earlier; FanDuel took $12.0 billion of bets and DraftKings $13.9 billion. Parlays still lift the
+structural margin, but the promotions to defend customers against prediction markets come straight off
+it.
+
+BetMGM
+6.7%
+
+Exhibit 4. Sportsbook net revenue margin by quarter, 2025 and 2026: DraftKings and FanDuel (% of handle)
+DraftKings 2025
+
+DraftKings 2026
+
+FanDuel 2025
+
+Q3 below
+Q1 at both
+
+FanDuel 2026
+
+12.0
+10.4
+
+10.0
+8.6
+7.8
+
+8.0
+
+8.7
+
+8.7
+
+7.8
+
+7.4
+
+6.8
+
+6.4
+
+6.0
+
+5.2
+
+6.8
+
+5.6
+
+4.0
+2.0
+0.0
+
+Q1
+
+Q2
+
+Q3
+
+Sources: DraftKings and Flutter quarterly releases (8-K exhibits 99.1 via SEC EDGAR), first to third quarter 2026 with the comparisons
+each company gives for 2025. FanDuel: US sportsbook net revenue margin.
+
+6.0 Results: Revenue Up, Profit Spent
+DK EBITDA
+guide −72%
+at midpoint
+
+Four guides, all lower
+
+DraftKings grew third-quarter revenue 16% to $1.33 billion and lost $317 million of adjusted EBITDA
+after its Predictions spending; it held its 2026 guide of $700 million to $900 million through August,
+then cut it to $175 million to $275 million in November. Its core business still earns $875 million to
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPORTS BETTING AND PREDICTION MARKETS
+
+4 OF 6
+
+$925 million, and 2027 is guided to $800 million to $1 billion. Flutter cut its group EBITDA guide
+three times, from $2.97 billion in February to $2.495 billion, as US spending, bad sports results and
+Brazil added up; Dan Taylor replaced Peter Jackson as chief executive, buybacks stopped and leverage
+reached 4.6 times. Entain is the quiet one: online revenue rose 3% in the third quarter and it expects
+EBITDA at the low end of £910 million to £960 million. BetMGM, half Entain's and half MGM's,
+doubled its quarterly EBITDA to $86 million and paid its owners $68 million. The books that spend
+least on prediction markets are earning most.
+
+BetMGM
+EBITDA ×2
+
+Exhibit 5. 2026 adjusted EBITDA guidance midpoints at each results date: DraftKings and Flutter ($ billion)
+DraftKings
+3.00
+
+DK $0.80bn
+→ $0.225bn
+
+Flutter (group)
+2.97
+
+2.87
+2.65
+
+2.50
+
+2.50
+2.00
+1.50
+1.00
+
+0.80
+
+0.80
+
+0.80
+
+0.50
+0.00
+
+0.23
+
+Q4 25 results
+
+Q1 26 results
+
+Q2 26 results
+
+Q3 26 results
+
+Sources: DraftKings releases of February, 7 May, 6 August and 5 November 2026; Flutter releases of 26 February, 6 May, 5 August and 4
+November 2026 (8-K exhibits 99.1 via SEC EDGAR). Midpoints of the ranges given; Flutter's are group figures.
+
+Exhibit E. The third quarter of 2026 and the full-year guides
+
+Item
+
+DraftKings
+
+Flutter
+
+BetMGM
+
+Entain
+
+Q3 revenue
+
+$1,329m
+(+16%)
+
+$3,874m (+2%)
+
+$710m (+7%)
+
+NGR +2%
+
+Q3 adjusted
+EBITDA
+
+−$317m
+
+$360m (−25%)
+
+$86m (+112%)
+
+US EBITDA, Q3
+
+$3m (vs $51m)
+
+2026 EBITDA guide
+
+$175-275m
+
+2027 EBITDA guide
+
+$0.8-1.0bn
+
+Balance sheet
+
+cash $1.10bn
+
+$2.495bn
+
+$300-350m, low end
+
+£910-960m, low
+end
+
+$500m ‘in coming
+years’
+net debt $10.7bn;
+4.6x
+
+$68m paid to owners
+
+Sources: DraftKings release of 5 November and Flutter release of 4 November 2026 via SEC EDGAR; BetMGM business update of 13
+October 2026 (company release); Entain Q3 trading update of 15 October 2026 as reported by the press.
+
+7.0 Valuation: Cheap If the Law Settles
+FLUT ≈ 9.3x
+2026 EBITDA
+
+Private exchanges, public discounts
+
+On their guides the sportsbooks are no longer expensive. Flutter is worth $12.6 billion, and with $10.7
+billion of net debt about 9.3 times its cut 2026 EBITDA guide. DraftKings is worth $8.6 billion on its
+Class A shares, about 9.5 times the midpoint of its 2027 guide, or about 10.8 times with its net debt;
+that guide still carries $300 million of Predictions spending. Kalshi alone is valued at $40 billion.
+Either private money is too optimistic or the public shares price in a legal defeat. The outcome turns on
+the Supreme Court: if states win, the sportsbooks keep a licensed, taxed monopoly and their prediction
+spending can stop; if the CFTC wins, every state becomes open to the exchanges and the books must
+compete on price. We would wait, as in our casinos report, for the court's decision whether to take the
+case and for the first contracts reviewed under the rule. The risks are a second year of customerfriendly results, more state taxes and the UK duty in April. BetMGM is the cleaner way to own US
+online betting: it spends little on prediction markets, earned $185 million of EBITDA in nine months
+and now sends cash to MGM and Entain, though at 8% of online sports betting it would lose least if
+the exchanges won and gain least if they lost.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPORTS BETTING AND PREDICTION MARKETS
+
+5 OF 6
+
+DK ≈ 10.8x
+2027 EBITDA
+with debt
+
+Exhibit F. Betting valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value
+
+Net debt Valuation
+
+Flutter
+
+$72.56
+
+−66.3%
+
+$12.6bn
+
+$10.7bn ≈ 9.3x 2026 EBITDA guide
+
+DraftKings
+
+$17.25
+
+−49.9%
+
+$8.6bn
+
+$1.1bn ≈ 10.8x 2027 EBITDA guide (EV)
+
+MGM Resorts
+
+$32.87
+
+−9.9%
+
+$8.3bn
+
+$3.3bn owns 50% of BetMGM
+
+Entain (pence)
+
+485.7
+
+−36.6%
+
+owns 50% of BetMGM
+
+Kalshi (private)
+
+$40bn
+
+Polymarket (private)
+
+Series G, October 2026
+
+≈ $14-21bn
+
+ICE carrying value; reported round
+
+Sources: Yahoo Finance closes; share counts from 10-Q covers (Flutter 173.9m; DraftKings 498.0m Class A; MGM 253.0m); net debt
+from company releases (DraftKings: convertibles and term loan less cash at 30 September). Kalshi and Polymarket valuations from press
+reports and Andra Markets 2026-323. Andra Markets arithmetic.
+
+Exhibit 6. DraftKings adjusted EBITDA by quarter, including Predictions spending ($ million)
+400
+
+a loss once
+Predictions
+scaled up
+
+343
+
+168
+
+200
+
+115
+
+0
+
+−200
+
+−400
+
+−317
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: DraftKings quarterly results releases (8-K exhibits 99.1 via SEC EDGAR), fourth quarter 2025 to third quarter 2026. The fourthquarter 2026 guide implies Predictions spending of $175 million to $225 million.
+
+first test:
+8 Jan
+
+The calendar is short. The Supreme Court meets on 8 January to decide whether to take a predictionmarket case; DraftKings and Flutter report fourth-quarter results in February, with the Super Bowl in
+mid-February and the CFTC rule in force from 8 February. The UK's 25% online sports duty follows in
+April, after Flutter's new chief executive gives his first full-year guide. Any order from the Court resets
+the trade, in either direction.
+
+reading: the exchanges took the growth and the books paid to keep up.
+wait for the supreme court before owning draftkings or flutter
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: the quarterly releases and 10-Qs of DraftKings and Flutter
+Entertainment, Flutter's 8-Ks on Brazil, its credit agreement and its LSE delisting, DraftKings' 8-Ks on Predictions and its term loan,
+and MGM Resorts' third-quarter release; on BetMGM's third-quarter business update; and on the CFTC's Release 9334-26 and final
+rule (91 FR 80646). Share prices are Yahoo Finance closes to 23 December 2026, price only. Secondary: Kalshi's and Polymarket's
+valuations and volumes, the appeals court decisions, the states' suit against the CFTC, the Massachusetts ruling, the CFTC's suits
+against states and the Supreme Court conference date, Entain's third-quarter update, US state tax rates (Tax Foundation), and the
+Missouri and Wisconsin launches, all from press and legal reports. Multiples, market values and returns are Andra Markets arithmetic.
+Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. DraftKings, Flutter Entertainment, MGM Resorts (8-K, 10-Q via SEC EDGAR); BetMGM; CFTC; Federal
+Register; Entain (via the press); Tax Foundation; RecordingLaw; Bloomberg Government; TechCrunch; The Block; CDC Gaming;
+Yahoo Finance; Andra Markets 2026-297, 2026-318 and 2026-323.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPORTS BETTING AND PREDICTION MARKETS
+
+6 OF 6

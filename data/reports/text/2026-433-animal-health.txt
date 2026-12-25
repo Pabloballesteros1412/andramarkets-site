@@ -1,0 +1,957 @@
+Andra Markets · Global Markets Research
+US Equities · Animal Health and Pets
+
+Thematic Research
+Report No. 2026-433 · Thursday, 24 December 2026
+
+Sector Review · Zoetis, Elanco, IDEXX, Chewy, Freshpet and Petco after the autumn quarter; closes of
+Wednesday 23 December
+
+Fewer Visits, Dearer Bills:
+Animal Health and Pets in 2026
+Americans took their pets to the vet less often this year and paid more each time. That split
+the industry: the companies with new drugs and new tests grew, the incumbent and the petshop chain did not. Zoetis cut its guide twice and lost a third of its value; Elanco and
+IDEXX raised theirs. This report reads vet visits and prices, pet food volumes, the new
+drugs and diagnostics, the latest results and what the shares now price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. 2026 was the year the leader of animal health stopped growing. Zoetis’s revenue
+ZTS guide
+$7.05 → $6.30
+
+fell 1% in the third quarter as its dermatology franchise lost 15.7% to competition led by Elanco’s
+Zenrelia, and its adjusted earnings guide fell from $7.05 to $6.30 a share; the stock is down 34.1%.
+Elanco grew 11% and IDEXX 10%, even though American clinics saw 1.8% fewer visits: vet bills are
+5.9% higher than a year ago and each visit carries more tests. Pet food grew only where it is fresh or
+delivered: Freshpet’s volumes rose 10% and Chewy’s consumables 3.9%, while Blue Buffalo fell 2%
+and Petco’s comparable sales rose 0.2%. An equal-weighted basket of the six stocks is down 12.9%
+against a 7.8% rise for the S&P 500. Innovation is taking share from scale. We prefer Elanco and
+Chewy; Zoetis at 13 times needs dermatology to stabilise.
+Six-stock basket, 2026
+
+−12.9%
+equal-weighted; S&P
+500 +7.8%
+
+Zoetis dermatology,
+Q3
+
+−15.7%
+$398m; group revenue
+−1.3%
+
+US clinic visits, Q3
+
+Elanco vs Zoetis, 2026
+
+−1.8%
+
++18.4% / −34.1%
+
+IDEXX estimate; vet
+prices +5.9% in Nov
+
+a 52-point spread
+
+basket −12.9%
+S&P +7.8%
+
+visits −1.8%,
+vet prices
++5.9%
+
+Exhibit 1. Zoetis, Elanco, IDEXX, Chewy, Freshpet, Petco and the S&P 500 in 2026 (31 December 2025 = 100), with
+the six-stock basket’s gap to the S&P 500
+ELAN 118
+
+IDXX 107
+
+FRPT 102
+
+CHWY 81
+
+ZTS 66
+
+WOOF 48
+
+ZTS −21.5%
+on 7 May
+
+SPX 108
+125
+
+118
+108
+107
+102
+100
+81
+
+75
+
+66
+
+50
+48
+
+Six-stock basket minus S&P 500 (pts)
+
+widest gap
+−36 pts,
+1 Oct
+
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Lower panel: equal-weighted average of the six
+companies in this report minus the S&P 500, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANIMAL HEALTH AND PETS IN 2026
+
+1 OF 6
+
+1.0 Results: Innovation Grew, Scale Did Not
+
+Elanco +11%, IDEXX +10%, Zoetis
+−1%
+
+ELAN price
++4%, volume
++5%
+
+The quarter to September divided the industry by what it had launched lately (Exhibit 2). Elanco’s
+revenue rose 11% to $1.27 billion, 9% organically, with pet health up 14%, price up 4% and volume
+5%; its adjusted gross margin widened 300 basis points and it raised its guide. IDEXX grew 10% to
+$1.21 billion, with recurring diagnostics revenue up 11% and its in-clinic consumables 14%, and its
+shares rose 21.8% on the day. Zoetis, with nearly twice Elanco’s revenue, saw revenue fall 1.3% to
+$2.39 billion; American companion-animal sales fell 8%, which it blamed on ‘price sensitivity’ and
+competition. On the retail side, Chewy grew 8.3%, 6.4% without acquisitions, and rose 28.2% on its
+results; Freshpet grew 10%; Petco’s sales fell 0.3%, and it fell 24.3% after cutting its outlook for
+October’s weakness. New products took the growth, whether pills, tests or fresh food.
+Exhibit 2. Revenue growth in the latest reported quarter (% change on a year earlier)
+
+IDXX +21.8%
+on the day
+
++11.3%
+
+Elanco
+Freshpet
+IDEXX
+Chewy
+Petco
+Zoetis
+
++10.0%
++9.9%
++8.3%
+−0.3%
+−1.3%
+
+−2 0%
+0 0%
++2 0%
++4 0%
++6 0%
++8 0%
++10 0%
++12 0%
+Sources: Elanco (8-K, 6 November), IDEXX (8-K, 2 November), Freshpet (8-K, 4 November), Zoetis (8-K, 5 November), Chewy (8-K, 9
+December) and Petco (8-K, 8 December 2026) via SEC EDGAR. Quarters end 30 September except Chewy (1 November) and Petco (31
+October). Reported growth; Elanco’s organic constant-currency growth was 9%, Chewy’s organic 6.4%.
+
+the leader
+shrank
+
+Exhibit A. The latest quarter
+
+Company (quarter)
+
+Revenue
+
+Growth
+
+Organic
+
+Profit
+
+Results-day move
+
+Zoetis (Q3)
+
+$2,391m
+
+−1.3%
+
+−1%
+
+adj. EPS $1.75, +3%
+
+−7.9%
+
+Elanco (Q3)
+
+$1,265m
+
++11.3%
+
++9%
+
+adj. EPS $0.27, +42%
+
++8.7%
+
+IDEXX (Q3)
+
+$1,214m
+
++9.9%
+
++10%
+
+EPS $4.01, +18%
+
++21.8%
+
+Chewy (Q3 FY26)
+
+$3,375m
+
++8.3%
+
++6.4%
+
+adj. EBITDA 6.8% of sales
+
++28.2%
+
+Freshpet (Q3)
+
+$318m
+
++10.0%
+
+volume +10.0%
+
+adj. EBITDA 20.3% of sales
+
+Petco (Q3 FY26)
+
+$1,460m
+
+−0.3%
+
+comps +0.2%
+
+adj. EBITDA $100.9m
+
+−24.3%
+
+Sources: as Exhibit 2; Yahoo Finance closes (Petco’s move is the next session; Freshpet’s is omitted as its release time is unconfirmed).
+Organic: Zoetis organic operational, Elanco organic constant currency, Chewy excluding SmartPak and Modern Animal.
+
+2.0 Zoetis: Four Guides in One Year
+Apoquel and
+Cytopoint
+−15.7%
+
+Dermatology lost to a cheaper pill
+
+Zoetis started the year guiding to revenue of up to $10.0 billion and adjusted earnings of $7.00 to $7.10
+a share. It cut both in May, when the shares fell 21.5% in a day, cut them hard in August, to revenue of
+$9.12 to $9.32 billion, an organic decline, and nudged earnings back up in November to $6.25 to $6.35
+(Exhibit B). The damage is concentrated. Dermatology, the Apoquel pill and Cytopoint injection for
+itchy dogs, fell 15.7% in the quarter to $398 million as Elanco’s Zenrelia gained seven points of the
+American JAK market in a year; generics hit its Convenia antibiotic and Cerenia anti-nausea drug, and
+sales of Librela, its arthritis antibody, fell. The rest of the business is healthy: livestock grew 5% in
+America and 9% abroad, vaccines 5.5% and diagnostics 14.3%. Zoetis is a good business with one
+broken franchise, priced as if it had several.
+Exhibit B. Zoetis’s 2026 guidance, and its sales by product in the third quarter
+
+Guide issued
+
+Revenue
+
+Organic
+
+Adj. EPS Q3 product line
+
+Sales
+
+Change
+
+12 Feb
+
+$9.825-10.025bn
+
++3% to +5%
+
+$7.00-7.10 Parasiticides
+
+$576m
+
++2.7%
+
+7 May
+
+$9.68-9.96bn
+
++2% to +5%
+
+$6.85-7.00 Vaccines
+
+$540m
+
++5.5%
+
+6 Aug
+
+$9.12-9.32bn
+
+−3% to −1%
+
+$6.15-6.25 Dermatology
+
+$398m
+
+−15.7%
+
+5 Nov
+
+$9.22-9.32bn
+
+−2% to −1%
+
+$6.25-6.35 Diagnostics
+
+$128m
+
++14.3%
+
+Sources: Zoetis releases of 12 February, 7 May, 6 August and 5 November 2026 and third-quarter 10-Q, via SEC EDGAR.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANIMAL HEALTH AND PETS IN 2026
+
+2 OF 6
+
+livestock
++5% US,
++9% abroad
+
+3.0 Vet Visits: Fewer, Dearer, More Tests
+
+The bill rises faster than inflation
+
+Exhibit 3. US consumer prices: veterinarian services, pet food and all items (% change on a year earlier), January
+2024 to November 2026
+Veterinarian services
+
+Pet food and treats
+
+All items
+
+10%
+
+vet +5.9%,
+food +2.5%
+
+8%
+6%
+
+5%
+4%
+3%
+
+2%
+0%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: Bureau of Labor Statistics consumer price index, not seasonally adjusted (CUUR0000SS62054, CUUR0000SS61031,
+CUUR0000SA0), from the BLS database and FRED. October 2025 was not published, so October 2025 and October 2026 are omitted.
+Andra Markets arithmetic.
+
+≈ 1,100bp
+gap, 4th
+quarter
+
+The volume problem in animal health is at the clinic door. IDEXX estimates that American same-store
+clinic visits fell 1.8% in the third quarter, while its own recurring diagnostics revenue in America grew
+9.6%: a gap of about 1,100 basis points, the fourth quarter in a row above 1,000. The difference is
+price and intensity. Veterinarian services cost 5.9% more in November than a year earlier, against 3.7%
+for all items, after rising 9.6% at the start of 2024; each visit carries more tests, and IDEXX took about
+4% in price. The mix is ageing: pets of five and older drove visit growth, while puppy and kitten
+numbers were soft. That is good for diagnostics and chronic-disease drugs and bad for the products a
+pet owner can skip or replace with something cheaper, which is where Zoetis’s ‘price sensitivity’
+shows. Owners are paying for medicine they think they need and shopping around for the rest.
+
+4.0 Pet Food: Volumes Only Where It Is Fresh or Delivered
+
+older pets
+grow, puppies
+lag
+
+Kibble flat;
+Freshpet and
+Purina cat up
+
+FRPT gross
+margin 50%
+adjusted
+
+Pet food is a staple, and like other staples it sold on volume only where it offered something new
+(Exhibit 4). Freshpet’s sales rose 10.0%, all of it volume, and its adjusted gross margin reached 50.0%,
+its best in more than seven years, as its plants filled; it raised its sales guide to growth of 12% to 13%.
+Nestlé’s Purina grew 5.3% organically in its third quarter, with real growth of 4.3%, on cat food and
+veterinary diets. The mass dry-food brands lagged: General Mills’ North American pet segment, Blue
+Buffalo, fell 2% in the quarter to November with volume down five points, and it said organic sales
+lagged the category by about two (Andra Markets 2026-288). Channel matters as much as brand.
+Chewy’s consumables rose 3.9%, with 84.7% of sales on automatic repeat orders, while Petco’s rose
+1.1%. Pet-food prices are up only 2.5% on the year, so volume, not price, is the variable to watch.
+
+Blue Buffalo
+−2%
+
+Exhibit 4. Pet food sales growth in the latest quarter (% change on a year earlier)
++10.0%
+
+Freshpet
++5.3%
+
+Nestlé Purina (organic)
++3.9%
+
+Chewy consumables
++1.1%
+
+Petco consumables
+Blue Buffalo (General Mills)
+
+−2.0%
+
+−2.0%
+0.0%
++2.0%
++4.0%
++6.0%
++8.0%
++10.0%
+Sources: Freshpet (8-K, 4 November), Chewy (10-Q, 9 December), Petco (10-Q, 9 December) and General Mills (8-K, 17 December
+2026; North America Pet segment, quarter to 29 November) via SEC EDGAR; Nestlé nine-month sales of 22 October 2026 as reported by
+Pet Food Processing (Purina PetCare third-quarter organic growth). Chewy and Petco are their consumables categories.
+
+5.0 The New Drugs and Tests
+ELAN
+innovation
+$1.275bn
+
+What drove 2026 and what launches in 2027
+
+The share shift has names (Exhibit C), and it widened through the year (Exhibit 5): Zoetis’s
+dermatology sales fell 7.9% in the first quarter and almost 16% in each of the next two, while Elanco’s
+pet-health sales grew 12%, 12% and 14%. Elanco’s Zenrelia, a once-daily JAK pill for itch, is now in
+about 19,000 American clinics, and Credelio Quattro, a monthly chew against fleas, ticks and worms,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANIMAL HEALTH AND PETS IN 2026
+
+3 OF 6
+
+fresh and
+cat food
+lead
+
+has passed Seresto as Elanco’s largest American pet product; together with Befrena, an itch antibody
+going into full launch in the first quarter, they lift Elanco’s target for innovation revenue to
+$1.275 billion this year. Zoetis’s answers are longer-acting antibodies for arthritis pain, Lenivia for
+dogs and Portela for cats, launched in Britain and approved in Switzerland, and Convenia RTU, a
+ready-to-use antibiotic due in America in the first quarter. IDEXX placed 1,904 inVue Dx analysers in
+the quarter, which read cells from a needle sample, and added mast-cell tumours to its Cancer Dx panel
+at no extra cost. Zoetis’s Simparica Trio also won emergency authorisation in the third quarter against
+New World screwworm in dogs.
+Exhibit 5. The share shift by quarter: Zoetis dermatology sales and Elanco pet health sales in 2026 (% change on a
+year earlier)
+Zoetis dermatology
+
+Elanco pet health
+11.8
+
+14.1
+
+11.7
+
+the gap
+widened
+after Q1
+
+10.0
+0.0
+−10.0
+
+−7.9
+
+−20.0
+
+−15.7
+
+−15.9
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Zoetis 10-Qs for the first three quarters of 2026 (dermatology: $349m, $398m and $398m against $379m, $473m and $472m a
+year earlier, as restated); Elanco results releases of 6 May, 5 August and 6 November 2026 (pet health: $710m, $718m and $608m against
+$635m, $643m and $533m), via SEC EDGAR. Reported growth. Andra Markets arithmetic.
+
+Exhibit C. The products that moved share in 2026
+
+Product (company)
+
+Use
+
+2026 milestone
+
+Next
+
+Zenrelia (Elanco)
+
+itch in dogs, daily JAK
+pill
+
+US JAK share +7 pts; ≈ 19,000
+clinics
+
+Europe share gains
+
+Credelio Quattro (Elanco)
+
+fleas, ticks, worms
+
+US share +9 pts; ≈ 55% of clinics
+
+EU launch Q1 2027
+
+Befrena (Elanco)
+
+itch, antibody injection
+
+access opened in Q3
+
+full launch Q1 2027
+
+Apoquel, Cytopoint
+(Zoetis)
+
+itch in dogs
+
+−15.7% in Q3 (dermatology)
+
+price and share
+defence
+
+Lenivia, Portela (Zoetis)
+
+arthritis pain, dogs and
+cats
+
+launched in Britain; Swiss
+approval
+
+long-acting mAbs
+
+Convenia RTU (Zoetis)
+
+antibiotic injection, dogs
+
+FDA approval, October
+
+US launch Q1 2027
+
+inVue Dx (IDEXX)
+
+cell and fine-needle tests
+
+≈ 11,000 installed
+
+more menu
+
+Sources: Elanco release of 6 November 2026 (share data per Kynetec, as stated by Elanco), Zoetis release of 5 November 2026 and its 10Q, IDEXX release and prepared remarks of 2 November 2026, via SEC EDGAR and IDEXX’s website.
+
+6.0 Pet Retail: The Box Beat the Aisle
+Autoship
+84.7% of
+sales
+
+The two American pet retailers sell much the same goods and had opposite years. Chewy grew in every
+category: consumables 3.9%, hardgoods 16.0%, and pet health and pharmacy 16.0%, with active
+customers up 3.5% to 21.9 million and each spending 2.2% more. It bought SmartPak and the vet
+clinics of Modern Animal, taking on $592 million of debt, and still bought back stock. Petco’s
+comparable sales rose 0.2%, its third positive quarter, but only food grew, by 1.1%; supplies and live
+animals fell 2.7% and its services, which include its vet clinics, rose 0.4%. Its chief executive blamed
+‘industry headwinds’ in October in discretionary categories. Petco has cut its debt by $180 million in a
+year, but at $1.41 billion it is still more than three times its yearly profit before depreciation. A pet
+owner who trims spending keeps the food on repeat order and skips the new bed in the shop.
+
+7.0 The Shares and the Valuations
+ZTS 13.2x,
+IDXX 48.1x
+
+Chewy grew in every category, Petco only in food
+
+The market paid for growth; Zoetis is now the cheap one
+
+For a decade Zoetis was the premium name in animal health; 2026 ended that. Zoetis, at 13.2 times the
+middle of its guide with a 2.7% dividend yield after a 3.8% increase, trades at a discount to the S&P
+500. Elanco, up 18.4%, trades at 22.6 times, and IDEXX, at its 2026 high on Tuesday, at 48.1 times.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANIMAL HEALTH AND PETS IN 2026
+
+4 OF 6
+
+Petco
+supplies
+−2.7%
+
+Among the retailers, Chewy is worth about 11 times this year’s adjusted operating profit before
+depreciation and is buying back stock, including $200 million bought from its largest owner, BC
+Partners at $24, agreed on 11 December; Freshpet trades at about 14 times. Petco, at $1.34, is worth
+$386 million against $1.41 billion of debt, 3.8 times its profit before depreciation, a price that assumes
+its sales keep falling.
+
+WOOF
+3.8x EBITDA
+
+Exhibit 6. Change in 2026 to 23 December: animal health, pet retail and pet food shares and indices (%)
+Merck
+Elanco
+Health care (XLV)
+Henry Schein
+Nestlé
+S&P 500
+IDEXX
+Freshpet
+Phibro
+Chewy
+Tractor Supply
+Zoetis
+General Mills
+Petco
+PetMed Express
+
+−69.4%
+
+−80.0%
+
+−52.5%
+
+−60.0%
+
+−29.3%
+−34.1%
+−34.9%
+
+−4.4%
+
+−18.6%
+
+−40.0%
+
++18.4%
++16.1%
++13.7%
++10.2%
++7.8%
++7.1%
++2.4%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++31.0%
+
+Elanco and
+IDEXX beat
+the market
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, in local currency (Nestlé in Zurich); price only. XLV is
+the Health Care Select Sector fund. Andra Markets arithmetic.
+
+Exhibit D. Guidance for 2026
+
+Company
+(year)
+
+Revenue
+
+Profit
+
+Changed in the autumn
+
+Zoetis (2026)
+
+$9.22-9.32bn, −2% to −1%
+organic
+
+adj. EPS $6.25-6.35
+
+EPS raised, revenue narrowed
+
+Elanco (2026)
+
+$5.155-5.18bn, ≈ +8% organic
+
+adj. EPS $1.17-1.20
+
+raised; 2027 mid-single-digit
+growth
+
+IDEXX (2026)
+
+$4,741-4,767m, +10.1% to
++10.8%
+
+EPS $14.96-15.16
+
+raised $0.25 at mid-point
+
+Chewy (FY26)
+
+$13.56-13.59bn, +7.6% to
++7.9%
+
+adj. EBITDA margin 6.756.80%
+
+raised
+
+Freshpet (2026)
+
++12% to +13%
+
+adj. EBITDA $215-220m
+
+raised; 2027 margin 20-22%
+
+Petco (FY26)
+
+−0.5% to +0.3%; Q4 −2% to
+−1%
+
+adj. EBITDA $415-419m
+
+cut (was flat to +1.5%)
+
+Sources: third-quarter results releases via SEC EDGAR (Zoetis 5 November, Elanco 6 November, IDEXX 2 November, Freshpet 4
+November, Petco 8 December 2026); Chewy’s guidance as reported by StockAnalysis and others from its call of 9 December, not in the
+filed release. Chewy’s and Petco’s fiscal years end in early February 2027.
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026 Earnings basis
+
+Multiple
+
+Zoetis
+
+$82.91
+
+−34.1% adj. EPS $6.30, guide mid
+
+13.2x
+
+Elanco
+
+$26.79
+
++18.4% adj. EPS $1.185, guide mid
+
+22.6x
+
+IDEXX
+
+$724.43
+
++7.1% EPS $15.06, guide mid
+
+48.1x
+
+Chewy
+
+$26.89
+
+−18.6% adj. EBITDA ≈ $920m (est.)
+
+11.2x EV
+
+Freshpet
+
+$62.41
+
++2.4% adj. EBITDA $217.5m, guide mid
+
+14.1x EV
+
+Petco
+
+$1.34
+
+−52.5% adj. EBITDA $417m, guide mid
+
+3.8x EV
+
+Sources: Yahoo Finance closes; company guidance; share counts from 10-Q covers via SEC EDGAR (Zoetis 406.3m; Chewy 392.8m less
+8.3m repurchased on 14 December; Freshpet 48.3m; Petco 288.1m Class A and B-1). EV adds debt less cash at the latest quarter end.
+Chewy’s EBITDA is its guided sales times its guided margin. Andra Markets arithmetic.
+
+8.0 Our Reading
+prefer ELAN
+and CHWY
+
+Own the share-takers; Zoetis is a 2027 option
+
+The pet economy did not shrink in 2026; it moved. Owners kept paying for diagnosis and for drugs
+that work, and they switched to the cheaper or newer product when one appeared. We prefer Elanco,
+whose growth comes from products still gaining share, whose debt is falling to 2.9 times profit and
+whose multiple is below IDEXX’s by half; and Chewy, whose repeat-order model kept consumables
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANIMAL HEALTH AND PETS IN 2026
+
+5 OF 6
+
+changes our
+mind: visits
+fall faster
+
+growing and whose buybacks are shrinking the share count. IDEXX is the best business here, but at 48
+times it is priced for every quarter to look like the third. Zoetis is the value case: at 13 times, with
+livestock and diagnostics growing, a stabilising dermatology line would re-rate it, but two cuts in a
+year argue for waiting for its 2027 guide in February. Freshpet is the one pet-food grower; Petco is
+cheap for a reason. What would change our mind: clinic visits falling faster than 2% a year, which
+would end the diagnostics premium, or a price cut on Apoquel large enough to restart a price war with
+Zenrelia. Three things decide 2027: whether Zoetis’s antibodies for pain replace what it lost in itch,
+whether Elanco’s European launches repeat its American share gains, and whether vet prices, now
+rising 2 points faster than inflation, finally push owners to skip the visit altogether. Two smaller points
+matter for the year ahead. Livestock, which few investors buy these companies for, was the steadiest
+business in 2026: Zoetis’s grew 5% in America and 9% abroad, and Elanco’s cattle sales 17% in the
+third quarter; the New World screwworm, against which Zoetis now has authorised treatments for dogs
+and cattle, adds demand at the margin. And the line between the vet and the retailer is blurring: Chewy
+now runs clinics through Modern Animal, Petco has its own, and IDEXX sells software that helps a
+practice run more tests per visit. Whoever owns the visit will own the most valuable sale in the pet
+economy, the prescription that follows it.
+Exhibit F. The calendar into March
+
+Date
+
+Event
+
+Why it matters
+
+13 Jan 2027
+
+US consumer prices, December
+
+vet services +5.9% in November
+
+Early Feb
+2027
+
+IDEXX fourth-quarter results and 2027 guide
+
+visits and the growth premium
+
+Mid-Feb
+2027
+
+Zoetis fourth-quarter results and 2027 guide
+
+the first guide after two cuts
+
+Late Feb
+2027
+
+Elanco and Freshpet results
+
+2027 growth algorithm; fresh food
+volume
+
+Q1 2027
+
+Befrena full launch; Credelio Quattro in the EU; Convenia
+RTU in the US
+
+the next share shift
+
+2 Mar 2027
+
+Zoetis dividend of $0.55 paid
+
+first payment at the raised rate
+
+Late Mar
+2027
+
+Chewy and Petco fourth-quarter results
+
+holiday demand; Petco’s debt
+
+Sources: Zoetis dividend release of 10 December 2026; product timing from the companies’ third-quarter releases. Results dates are
+expected from each company’s usual timing and are not yet announced; the CPI date is the BLS schedule.
+
+reading: owners kept paying for medicine and switched brands when
+they could. own elanco and chewy; zoetis is cheap but wait for its 2027
+guide
+Methodology and Source Notes
+Method. This report is based on the third-quarter results releases (8-K exhibits 99) of Zoetis, Elanco, IDEXX, Freshpet, Chewy and
+Petco, Zoetis’s earlier 2026 releases and 10-Q, the 10-Qs of Chewy, Petco and Freshpet, Chewy’s 8-K of 11 December, Zoetis’s
+dividend release of 10 December and General Mills’ release of 17 December, all via SEC EDGAR, and IDEXX’s prepared remarks of
+2 November. Prices are BLS consumer price indices; share prices are Yahoo Finance closes, price only. Secondary: Chewy’s full-year
+guidance (call reports), Nestlé Purina’s growth (Pet Food Processing). Market shares are the companies’ own, from Kynetec. No
+library report has covered animal health; Chewy’s 2026 change matches 2026-332 and General Mills follows 2026-288. Multiples are
+Andra Markets arithmetic. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Zoetis, Elanco, IDEXX, Chewy, Freshpet, Petco, General Mills (8-K, 10-Q via SEC EDGAR); IDEXX; BLS;
+FRED; Yahoo Finance; Pet Food Processing; Andra Markets 2026-288, 2026-299, 2026-321 and 2026-332.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANIMAL HEALTH AND PETS IN 2026
+
+6 OF 6

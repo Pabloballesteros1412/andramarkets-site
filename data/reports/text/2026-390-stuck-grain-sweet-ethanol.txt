@@ -1,0 +1,926 @@
+Andra Markets · Global Markets Research
+Commodities · Grains and Sugar
+
+Thematic Research
+Report No. 2026-390 · Thursday, 24 December 2026
+
+Commodities · Wheat, corn and sugar, closes of Wednesday 23 December
+
+Stuck Grain, Sweet Ethanol:
+Wheat, Corn and Sugar at the
+End of 2026
+Wheat lost its Black Sea premium, corn finished where it started and the funds turned short
+of both, while sugar rose 18% as rain in Brazil and drought in India and Thailand cut the
+world’s crop. This report covers the USDA’s December balances, the Black Sea and South
+American crops, ethanol and biofuel policy, fertiliser costs, the funds’ positions and our
+ranges for 2027.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Chicago wheat’s March contract closed at 553¼ cents a bushel on 23
+
+funds short
+206k corn
+
+December, 9.1% higher this year but 27.9% below its 28 August high, and corn at 447 cents, up 1.5%.
+Raw sugar closed at 17.67 cents a pound, up 17.7%, the best of the three. The USDA’s December
+balance left US corn stocks at 1.858 billion bushels and world wheat stocks at 282.9 million tonnes:
+the war has trapped Russian and Ukrainian grain rather than destroyed it. Money managers have turned
+from a net long of 414,000 corn contracts in September to a net short of 206,000, the largest of the
+year, while staying long sugar. Biofuels are the bullish thread: record US mandates, a farm bill that
+allows E15 all year, and Brazilian mills sending cane to ethanol. We expect wheat at 500-620 cents,
+corn at 420-500 and sugar at 15.5-20 cents in the first half of 2027.
+Chicago wheat, March, 23
+Dec
+
+Corn, March, 23 Dec
+
+447¢
+
+553¼¢
+
++1.5% in 2026; −17.7%
+from 21 Sep high
+
++9.1% in 2026; −27.9%
+from 28 Aug high
+
+Raw sugar No. 11, March,
+23 Dec
+
+Funds’ net corn position,
+21 Dec
+
+17.67¢
+
+−206k
+
++17.7% in 2026; high
+21.13¢ on 15 Oct
+
+contracts; +414k on 15
+Sep (CFTC)
+
+wheat +9.1%,
+corn +1.5%,
+sugar +17.7%
+
+E15 all year
+passed 18 Dec
+
+Exhibit 1. Chicago wheat and corn, CBOT front-month futures since January 2025 (US cents a bushel), with money
+managers’ net position in corn below (thousand contracts)
+CHICAGO WHEAT (R1) 553
+
+28 Aug:
+wheat 767¢,
+Black Sea
+strikes
+
+CORN (R1) 447
+
+700
+600
+553
+
+500
+447
+
+400
+
+Managed money net position in CBOT corn, thousand contracts
+250
+
+funds: +414k
+→ −206k
+
+0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+CBOT VIA YAHOO FINANCE; CFTC, 07JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (ZW=F, ZC=F), daily closes, 7 January 2025 to 23 December 2026; the continuous front month rolls between
+contracts, which lifted wheat 34 cents on 15 December when March replaced December. Lower panel: CFTC disaggregated Commitments
+of Traders, futures only, managed money long minus short, carried forward between reports.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHEAT, CORN AND SUGAR IN 2026
+
+1 OF 6
+
+1.0 Wheat: The War Premium Came and Went
+Aug: 1.8 Mt,
+Russia’s
+lowest since
+2010
+
+Trapped grain is still grain
+
+Wheat’s year was made by the Black Sea. Ukrainian drones hit the grain terminals at Novorossiysk in
+August, Russia’s wheat exports that month fell to about 1.8 million tonnes, the lowest for an August
+since 2010, S&P Global reported, and Chicago wheat rose to 767 cents on 28 August, with Kansas City
+at 827¾. The premium has gone because the grain did not disappear; it piled up. The USDA’s
+December report of the 10th cuts Russia’s 2026/27 exports to 38.0 million tonnes, from 48.0 million
+last season, and Ukraine’s to 10.5 million, from 14.1 million, noting that the conflict ‘continues to
+disrupt exports for both countries’. Russia’s ending stocks almost double to 21.1 million tonnes and
+Ukraine’s quadruple to 8.3 million. Importers have bought elsewhere: the EU’s exports were raised to
+32.5 million tonnes and Argentina’s to 17.5 million on its second-largest crop, 24.0 million, while India
+harvested a record 122.1 million. The front month closed at 553¼ cents, 7.0% above a year ago, after a
+9.1% rise in 2026 that followed an 8.1% fall in 2025.
+
+Russia stocks
+21.1 Mt,
+×1.8
+
+Exhibit 2. Where the wheat went: change in 2026/27 wheat production against 2025/26, largest producers (million
+tonnes)
++4.1
+
+India
++2.4
+
+Ukraine
++0.9
+
+China
+−3.2
+
+Canada
+
+−3.5
+
+Australia
+
+−3.9
+
+Argentina
+−11.3
+
+European Union
+United States
+
+US and EU
+−23.7 Mt
+between them
+
+−2.3
+
+Russia
+
+−12.4
+
+−12.5
+
+−10.0
+
+−7.5
+
+−5.0
+
+−2.5
+
+0.0
+
++2.5
+
++5.0
+
+Source: USDA, World Agricultural Supply and Demand Estimates, WASDE-678, 10 December 2026, world wheat tables. World
+production falls 14.6 million tonnes to 829.2 million; Andra Markets arithmetic.
+
+Exhibit A. The December WASDE: US wheat and corn, and the world’s stocks
+
+Item
+
+2025/26
+
+2026/27 Nov
+
+2026/27 Dec
+
+Change on year
+
+US wheat production (m bu)
+
+1,989
+
+1,534
+
+1,534
+
+−22.9%
+
+US wheat exports (m bu)
+
+908
+
+750
+
+750
+
+−17.4%
+
+US wheat ending stocks (m bu)
+
+920
+
+743
+
+748
+
+−18.7%
+
+US corn production (m bu)
+
+16,964
+
+15,893
+
+15,893
+
+−6.3%
+
+US corn for ethanol (m bu)
+
+5,548
+
+5,650
+
+5,650
+
++1.8%
+
+US corn exports (m bu)
+
+3,429
+
+3,275
+
+3,175
+
+−7.4%
+
+US corn ending stocks (m bu)
+
+2,095
+
+1,758
+
+1,858
+
+−11.3%
+
+World wheat ending stocks (Mt)
+
+282.85
+
+280.82
+
+282.94
+
++0.0%
+
+World corn ending stocks (Mt)
+
+309.25
+
+281.94
+
+281.36
+
+−9.0%
+
+Source: USDA, WASDE-678, 10 December 2026, US and world tables. Marketing years begin in June for wheat and September for corn.
+Season-average farm prices: wheat $6.10 a bushel (from $5.06), corn $4.60 (from $4.16). Changes are Andra Markets arithmetic.
+
+2.0 Corn: A Smaller Crop That Still Feels Big
+
+Exports slow, South America
+competes
+
+stocks/use
+11.5%
+
+Corn has spent four months giving back a rally that was never about corn. The front month rose to
+543 cents on 21 September with wheat and the war, then fell 17.7% as the harvest came in. The US
+crop is 15.893 billion bushels on a yield of 179.6, 6.3% below 2025’s record, but last year’s carry-in of
+2.095 billion leaves plenty, and in December the USDA cut exports by 100 million bushels to 3.175
+billion because shipments in September to November ran more than 200 million behind last year.
+Ending stocks of 1.858 billion are 11.5% of use. South America is the competition: the USDA puts
+Brazil’s 2026/27 crop at 141 million tonnes and its exports at 43 million, 5 million more than last
+season, while Argentina’s falls to 57 million. World stocks drop 9% to 281.4 million tonnes, mostly in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHEAT, CORN AND SUGAR IN 2026
+
+2 OF 6
+
+Brazil 141 Mt,
+exports 43 Mt
+
+China, where they are hard to reach. Ethanol is the one use that grows: a record 5.65 billion bushels,
+35% of US use, which is why the policy in section 4 matters to the price.
+
+2.5 The Competitors: Black Sea and South America
+
+Who sells the grain in
+2027
+
+Brazil soy
+186 Mt, record
+
+The grain that importers could not buy from Russia came from the Southern Hemisphere and Europe.
+Argentina’s wheat exports were raised to 17.5 million tonnes in December on ‘very competitive export
+prices’, in the USDA’s words, Australia ships 24.5 million and the EU 32.5 million, so world wheat
+trade falls only 8% to 208.5 million tonnes despite the war. Corn is the same story: Brazil’s exports rise
+to 43 million tonnes while those of Ukraine and Russia fall, as strikes on shipping and winter weather
+hold back cargoes ‘despite sizeable stock levels’. The next test is Brazil’s soybean harvest, which
+begins in January and which the USDA puts at a record 186 million tonnes, with 118 million for
+export; behind it comes the second-crop corn planted straight after. Brazil is now also forecast to be the
+largest sorghum exporter. A big South American season would weigh on US export sales through the
+spring; El Niño, which brought rain to the south and drought to the north of Brazil this year, is the
+weather risk to that harvest.
+
+Argentina
+wheat 17.5 Mt
+exports
+
+Exhibit 3. Raw sugar No. 11, ICE front-month futures since January 2025 (US cents a pound), with money managers’
+net position below (thousand contracts)
+
+15 Oct:
+21.13¢
+
+RAW SUGAR No. 11 (R1) 17.7
+
+20.0
+18.0
+17.7
+16.0
+14.0
+
+Managed money net position in ICE sugar No. 11, thousand contracts
+
+200
+0
+
+funds: −238k
+→ +265k
+
+−200
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+ICE US VIA YAHOO FINANCE; CFTC, 07JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (SB=F), daily closes, 7 January 2025 to 23 December 2026; CFTC disaggregated Commitments of Traders,
+futures only, managed money long minus short, carried forward between reports. The continuous front month rolls between contracts.
+
+3.0 Sugar: El Niño Turned the Surplus
+17 Apr:
+13.31¢
+
+Sugar began 2026 as a glut and ended it as a deficit. Raw sugar fell to 13.31 cents on 17 April, near a
+five-year low, then rose 59% to 21.13 cents on 15 October as El Niño brought heavy rain to Brazil’s
+centre-south and drought to India and Thailand. The USDA’s November outlook cuts world production
+5% to 178.1 million tonnes, against consumption of 176.4 million, and world ending stocks 12% to
+39.8 million, the lowest since 2011/12. Brazil’s output falls 6% to 40.5 million tonnes because wet
+cane yields less sugar and more of it is sent to ethanol, and its exports 7% to 31.7 million; Thailand’s
+crop falls 18%; India’s stocks fall to the lowest in 20 years, and New Delhi had banned exports until 30
+September. StoneX now sees a 2.4 million-tonne deficit in 2026/27. The price has eased 16% from
+October because late milling has helped: Brazil’s ministry counted 1.60 million tonnes in the second
+half of November, more than double a year earlier, and Indian mills made 5.71 million tonnes by 30
+November, 39% more.
+
+4.0 Biofuels: The Policy Floor
+RFS 2026:
+26.81bn gal
+
+Three exporters short at once
+
+Mandates, E15 and Brazil’s mills
+
+If the funds are short grain, Washington is long it. The Environmental Protection Agency’s final
+renewable fuel standard of 27 March set record volumes of 26.81 billion gallons for 2026 and 27.02
+billion for 2027, kept 15 billion gallons for corn ethanol, raised biomass-based diesel to 9.07 and 9.20
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHEAT, CORN AND SUGAR IN 2026
+
+3 OF 6
+
+world stocks
+39.8 Mt, low
+since 2011/12
+
+billion after reallocating 70% of small-refinery exemptions, and halves the credit for imported fuels
+and feedstocks from 2028. Soybean oil is up 20.4% this year as a result, though 27% below its 1 June
+high. On 11 December the House passed a farm bill that lets retailers sell E15, gasoline with 15%
+ethanol, all year; the Senate followed by 88 votes to 9 on 18 December and the bill awaits the
+President’s signature. The Renewable Fuels Association counted 1.52 billion gallons of E15 sold in
+2025. Oil adds a second floor: WTI is up 41.6% this year after the Gulf war, which made ethanol a
+better deal than sugar for Brazilian mills when crude rose to $112.95 in April and still pays them to tilt
+the mix towards fuel.
+
+Senate 88-9,
+18 Dec
+
+Exhibit B. The world sugar balance: USDA forecasts for 2026/27 (million tonnes, raw value)
+
+2026/27
+
+Change on year Note
+
+World production
+
+178.1
+
+about −5% India, EU, Philippines, Australia lower
+
+World consumption
+
+176.4
+
+≈ 0% India, Brazil, Turkey up
+
+World exports
+
+61.5
+
+−5.0% Brazil and EU lower
+
+World ending stocks
+
+39.8
+
+−12% lowest since 2011/12
+
+Brazil production / exports
+
+40.5 / 31.7
+
+−6% / −7% rain, more cane to ethanol
+
+India production / exports
+
+29.5 / 3.1
+
+−0.5 Mt / −13% stocks 4.3 Mt, a 20-year low
+
+Thailand production / exports
+
+9.5 / 7.0
+
+−18% / +13% El Niño cuts cane yields
+
+US ending stocks to use
+
+13.5%
+
+17.7% in 2025/26 Mexico imports cut to 0.94m short tons
+
+Sources: USDA Foreign Agricultural Service, ‘Sugar: World Markets and Trade’, November 2026 (world, Brazil, India, Thailand); USDA
+WASDE-678, 10 December 2026 (US, in short tons raw value). Marketing years vary by country.
+
+Exhibit 4. Soybean oil, crude oil and raw sugar in 2026 (front month, 31 December 2025 = 100), with the soybean-tocorn price ratio below
+
+WTI CRUDE (R1) 142
+
+SOYBEAN OIL (R1) 120
+
+RAW SUGAR (R1) 118
+200
+175
+150
+
+142
+
+125
+120
+118
+100
+
+Soybean price ÷ corn price
+2.0
+
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance (ZL=F, CL=F, SB=F, ZS=F, ZC=F), daily closes, 31 December 2025 to 23 December 2026; continuous frontmonth futures on CBOT, NYMEX and ICE US. Lower panel: soybean price divided by corn price, Andra Markets arithmetic.
+
+soy/corn
+2.87: plant
+soybeans
+
+Exhibit 5. Money managers’ net positions in corn, Chicago and Kansas City wheat and raw sugar, weekly since
+January 2025 (thousand contracts)
+Corn
+
+Chicago wheat
+
+Kansas City wheat
+
+Raw sugar
+
+corn and
+wheat short,
+sugar long
+
+400
+300
+200
+128
+
+100
+0
+
+−45
+−79
+
+−100
+−200
+
+−206
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: CFTC, disaggregated Commitments of Traders, futures only, managed money long minus short, 7 January 2025 to 21 December
+2026 (reports dated 14, 16 and 21 December in the final weeks). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHEAT, CORN AND SUGAR IN 2026
+
+4 OF 6
+
+5.0 Fertiliser and the Funds
+urea $414,
+peak $857
+
+Costs stay up, conviction goes down
+
+The farmer’s problem is the gap between a $4.60 corn price and a bill set by the war. Urea averaged
+$414 a tonne in November on the World Bank’s benchmark, less than half its April peak, but phosphate
+still costs 10% more than a year ago and US farm spending on fertiliser rose 16.3% this year, so net
+farm income falls 11.8% to $143.6 billion (Andra Markets 2026-351 and 2026-336). With a soybeanto-corn price ratio of 2.87, near the top of its range, the arithmetic for 2027 favours soybeans, which
+need no nitrogen. The speculators have read the same balance sheets. Money managers were net long
+414,460 corn contracts on 15 September and net short 205,852 on 21 December, a swing of 620,000
+contracts and the shortest of the year; they are short 78,648 Chicago wheat and 45,221 Kansas City
+wheat, their most bearish Kansas position of 2026. Sugar is the exception: they went from short
+238,217 in March to long 264,530 in October and are still long 128,215. A crowded short is fuel for a
+rally on any Black Sea strike or South American drought.
+
+HRW funds
+−45k, 2026 low
+
+Exhibit 6. Price return of grains, sugar and the farm-supply shares in 2026, to 23 December (%)
+
+CF Industries
+
++41.7%
+
+Crude oil, WTI*
+
++41.6%
++37.1%
+
+Deere
++24.7%
+
+Soybeans*
++17.7%
+
+Raw sugar No. 11*
+
++16.0%
+
+Kansas City wheat*
++9.1%
+
+Chicago wheat*
+
++7.8%
+
+S&P 500
+
++6.7%
+
+Archer-Daniels-Midland
++1.5%
+
+Corn*
+−1.9%
+
+Bunge
+Mosaic
+
+inputs and
+machines beat
+the crops
+
+−6.5%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. *Continuous front-month futures on CBOT, KCBT, ICE
+US and NYMEX; rolls between contracts affect the change. Price returns, dividends excluded.
+
+6.0 Our Reading: 2027
+WASDE
+12 Jan 2027
+
+ADM +6.7%,
+Bunge −1.9%
+
+Heavy grain, firm sugar
+
+What is new since our December review of the farm markets (Andra Markets 2026-188) is that the
+funds have finished selling grain and Congress has given ethanol its year-round market, while sugar’s
+deficit is now the consensus. We expect Chicago wheat at 500-620 cents in the first half of 2027:
+Russian and Ukrainian stocks of 29 million tonnes cap it while the ports work at all, and an attack on
+Novorossiysk sends it back above 650 in a week. Corn should hold 420-500 cents; South America’s
+harvest and a likely shift of US acres to soybeans pull in opposite directions, and E15 adds demand
+only gradually. Sugar we put at 15.5-20 cents: Brazil’s April crop, the monsoon and India’s export
+decision decide whether the deficit lasts. The risk to grain is upward, because the short is large and the
+war is not over; the risk to sugar is a normal Brazilian season, which would erase the deficit in one
+crush.
+For equity investors the farm year paid the suppliers, not the merchants. CF Industries is up 41.7% on
+the nitrogen squeeze and Deere 37.1% on hopes for the bottom of the equipment cycle, while the grain
+traders that should profit from disrupted trade flows have not: Archer-Daniels-Midland is up 6.7%,
+30% below its September high, and Bunge is down 1.9%. Mosaic, down 6.5%, and Nutrien, up 8.2%,
+sit between, with phosphate dear and potash flat (Andra Markets 2026-351), while Deere, at about 35
+times the earnings of a trough year (2026-336), already prices a recovery that grain at these levels does
+not yet pay for. Cheap, plentiful corn and record biofuel mandates favour the processors in 2027, as
+crush and ethanol margins widen when grain is heavy, so we prefer ADM to the nitrogen makers after
+their rally; a Black Sea shock would reverse that order in a day.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHEAT, CORN AND SUGAR IN 2026
+
+5 OF 6
+
+Brazil soy
+186 Mt
+
+CF +41.7%,
+Deere +37.1%
+
+Exhibit C. Three cases for the first half of 2027 (front-month averages)
+
+Case
+
+Chicago wheat (¢/bu)
+
+Corn (¢/bu)
+
+Sugar (¢/lb)
+
+Odds What it takes
+
+Heavy
+
+450-500
+
+380-420
+
+13-15.5
+
+25% ports work, big South American crops
+
+Central
+
+500-620
+
+420-500
+
+15.5-20
+
+55% stocks cap, biofuels floor
+
+Shock
+
+620-800
+
+500-580
+
+20-24
+
+20% Black Sea strikes; El Niño hits Brazil
+
+Source: Andra Markets estimates. Ranges are for front-month averages over the half, not single days.
+
+Exhibit D. The exporters: USDA forecasts of 2026/27 exports against 2025/26 (million tonnes)
+
+Exporter
+
+Wheat 2025/26
+
+Wheat 2026/27
+
+Corn 2025/26
+
+Corn 2026/27
+
+Russia
+
+48.0
+
+38.0
+
+4.0
+
+3.2
+
+Ukraine
+
+14.1
+
+10.5
+
+22.2
+
+19.0
+
+Argentina
+
+19.1
+
+17.5
+
+46.0
+
+40.0
+
+Brazil
+
+n.s.
+
+n.s.
+
+38.0
+
+43.0
+
+United States
+
+24.7
+
+20.4
+
+87.1
+
+80.7
+
+World trade
+
+226.4
+
+208.5
+
+216.2
+
+204.8
+
+Source: USDA, WASDE-678, 10 December 2026, world wheat and corn tables; local marketing years, US in million tonnes. n.s.: not a
+significant exporter of that grain.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Late Dec
+
+Farm bill signature; E15 rules
+
+a year-round ethanol market
+
+12 Jan 2027
+
+WASDE, final 2026 crops, grain stocks
+
+corn stocks at 1.858bn bu
+
+Jan-Mar
+
+Brazil’s soybean and safrinha corn
+
+export competition
+
+Weekly
+
+CFTC positions; Black Sea shipping
+
+a short squeeze in grain
+
+Feb 2027
+
+USDA Outlook Forum acreage
+
+corn against soybeans
+
+Apr 2027
+
+Brazil centre-south crush begins
+
+sugar mix against ethanol
+
+Sources: USDA WASDE 2027 calendar (WASDE-678); Congress.gov and press reports for the farm bill; company and agency calendars.
+The Outlook Forum date for 2027 had not been published when this report went to press.
+
+reading: the war trapped grain instead of destroying it, and the funds
+now own the short. wheat 500-620¢, corn 420-500¢, sugar 15.5-20¢.
+biofuels are the floor, the black sea the spark
+Methodology and Source Notes
+Method. Futures and share prices are Yahoo Finance daily closes to 23 December 2026, price only; continuous front-month futures
+roll between contracts. US and world grain balances are from the USDA’s WASDE-678 of 10 December 2026, read in its text tables
+and highlights; the world sugar balance is from the USDA FAS ‘Sugar: World Markets and Trade’ of November 2026. Positions are
+from the CFTC’s disaggregated futures-only file for 2025 and 2026. Biofuel volumes are from the EPA’s final rule of 27 March 2026
+as summarised by DTN; the farm bill votes are from S&P Global and Reuters via Kitco; E15 sales from the Renewable Fuels
+Association. Secondary and not checked against a primary source: Russia’s August exports (S&P Global), the StoneX deficit, ISMA’s
+and Brazil’s ministry’s production to date and India’s export ban (Trading Economics, Business Standard). Fertiliser and farm-income
+figures are from Andra Markets 2026-351 and 2026-336. Ranges and odds are the desk’s. Data as of 24 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; USDA (WASDE-678; FAS Sugar: World Markets and Trade); CFTC; EPA via DTN; S&P Global;
+Reuters via Kitco; Renewable Fuels Association; Trading Economics; Business Standard; Andra Markets 2026-188, 2026-336, 2026350 and 2026-351.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WHEAT, CORN AND SUGAR IN 2026
+
+6 OF 6

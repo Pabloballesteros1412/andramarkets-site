@@ -1,0 +1,990 @@
+Andra Markets · Global Markets Research
+Equities · Building Products
+
+Thematic Research
+Report No. 2026-430 · Thursday, 24 December 2026
+
+Sector Review · HVAC and housing products, closes of Wednesday 23 December
+
+Building Products in 2026:
+Cooling the Data Centres,
+Waiting for the Houses
+The companies that cool buildings and the companies that build houses had opposite years.
+Trane and Carrier booked record orders from data centres while single-family starts fell to
+their lowest since 2020 and the mortgage rate stayed above 7%. This report covers housing
+starts, repair and remodel, mortgage rates, data-centre cooling, the cost of materials and
+tariffs, the third-quarter results and what the shares now price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Trane’s backlog rose 73% to $12.5 billion in the third quarter and Carrier’s data-
+
+SF starts
+786k, −15.4%
+
+centre orders rose about 300%; on Monday Trane agreed to pay $6.75 billion for Baltimore Aircoil, a
+maker of cooling towers and dry coolers, 61% of whose sales go to data centres. The housing side has
+no such buyer. Single-family starts fell to 786,000 in November, 15.4% fewer than a year earlier, newhome sales fell a quarter and Freddie Mac’s 30-year rate is back at 7.15%. Builders FirstSource, which
+sells lumber and trusses to builders, has lost 54.4% this year and its debt is 4.1 times earnings before
+interest and tax and depreciation. Repair and remodel held up better: Masco raised its guide and is up
+21.6%. Costs are the common problem, with steel up 29.7% on a year. Own Trane and Masco, which
+have pricing power and a buyer; avoid the volume names until starts stop falling.
+Trane–BAC deal, 21 Dec
+
+Single-family starts, Nov
+
+30-year mortgage rate
+
+Iron and steel PPI, Nov
+
+$6.75bn
+
+786k
+
+7.15%
+
++29.7%
+
+16.3x net of tax; 61% data
+centres
+
+−15.4% y/y; lowest since
+May 2020
+
+Freddie Mac, 17 Dec;
+6.21% a year ago
+
+on a year; HVAC
+equipment +5.6%
+
+Exhibit 1. HVAC makers and housing-products makers, equal-weighted, against the S&P 500 in 2026 (31 December
+2025 = 100), with the change in the 30-year mortgage rate (points)
+S&P 500 (R1) 108
+
+HOUSING PRODUCTS (R1) 94
+
+HVAC (R1) 90
+
+4 Nov: the data-centre vote
+
+130
+120
+110
+108
+100
+94
+90
+90
+
+80
+
+30-year mortgage rate, change since 31 Dec 2025 (pts)
+
+rate +1.00
+pts to 7.15%
+
+1.0
+
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, FRED, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; HVAC is Carrier, Trane and Lennox, housing products
+Builders FirstSource, Owens Corning, Masco and Fortune Brands; equal-weighted, Andra Markets arithmetic. Lower panel: Freddie
+Mac 30-year fixed rate via FRED (MORTGAGE30US), latest weekly survey on or before each date, less the 6.15% of 31 December 2025;
+the chart ends with the 7.15% of 17 December, the last survey before the data cut.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BUILDING PRODUCTS IN 2026
+
+1 OF 6
+
+TT backlog
+$12.5bn, +73%
+
+BLDR −54.4%
+MAS +21.6%
+
+HVAC peak
+25 Jun: 130
+
+1.0 A Year Split in Two
+orders +21%
+at Trane
+
+Cooling up, houses down
+
+Building products used to move as one group with the housing cycle. In 2026 they split. The three
+heating and cooling makers sell into offices, hospitals, factories and, above all, data centres, and their
+order books have never been fuller: Trane’s bookings rose 21% to $7.25 billion in the third quarter and
+Carrier’s 35%. The four housing-products makers sell lumber, roofing, insulation, doors, taps and paint
+into new homes and repairs, and their sales fell or barely grew: Builders FirstSource down 2.2%,
+Owens Corning 7.3%, Fortune Brands 3.1%, Masco up 3%. Exhibit 1 shows the shares did not split as
+neatly. The HVAC basket rose 30% to its peak on 25 June with the AI trade, then gave it all back when
+that trade broke and the 3 November votes went against data centres (Andra Markets 2026-374); it
+ends the year 9.9% down. The housing basket peaked on 10 February, as the mortgage rate fell toward
+its 5.98% low, and is 6.4% down. Both trail the S&P 500, up 7.8%.
+
+BLDR sales
+−2.2%
+
+Exhibit 2. Third quarter of 2026: change in sales and in adjusted earnings per share on a year earlier (%)
+Sales
+29.9
+
+30.0
+20.0
+
+cooling
+grows;
+housing
+shrinks
+
+Adjusted EPS
+25.3
+
+22.7
+
+17.7
+12.3
+
+10.0
+
+10.0
+
+4.6
+
+3.0
+
+0.0
+−10.0
+
+−2.2
+
+−3.1
+
+−7.3
+
+−7.3
+
+−20.0
+−24.5
+
+−30.0
+−40.0
+
+−33.5
+
+Carrier
+
+Trane
+
+Lennox
+
+Masco
+
+Fortune Br.
+
+Owens C.
+
+Builders FS
+
+Sources: third-quarter results releases (Forms 8-K, SEC EDGAR) of Carrier (29 October), Trane (29 October), Lennox (28 October),
+Masco (28 October), Fortune Brands (3 November; EPS before charges and gains), Builders FirstSource (29 October) and Owens
+Corning (4 November). Reported sales; Andra Markets arithmetic.
+
+Exhibit A. The third quarter side by side
+
+Company
+
+Sales
+
+Change
+
+Adj. margin
+
+Adj. EPS
+
+Change
+
+2026 adj. EPS guide
+
+Trane
+
+$6.76bn
+
++17.7%
+
+20.2%
+
+$4.86
+
++25.3%
+
+$15.20-15.30
+
+Carrier
+
+$6.26bn
+
++12.3%
+
+17.4%
+
+$0.87
+
++29.9%
+
+$2.85-2.90
+
+Lennox
+
+$1.57bn
+
++10%
+
+20.6%
+
+$6.84
+
+−7.3%
+
+$21.00-21.50 (cut)
+
+Masco
+
+$1.97bn
+
++3%
+
+17.9%
+
+$1.19
+
++22.7%
+
+$4.65-4.75 (raised)
+
+Fortune Brands
+
+$1.11bn
+
+−3.1%
+
+14.0%
+
+$1.14
+
++4.6%
+
+$3.20-3.30 (cut)
+
+Builders FirstSource
+
+$3.85bn
+
+−2.2%
+
+8.1%*
+
+$1.51
+
+−24.5%
+
+EBITDA $1.08-1.13bn
+
+Owens Corning
+
+$2.49bn
+
+−7.3%
+
+20%*
+
+$2.44
+
+−33.5%
+
+Q4 margin 10-12%*
+
+Sources: company releases as in Exhibit 2. Adjusted operating margin except *adjusted EBITDA margin; Lennox margin is total segment
+margin. Builders FirstSource and Owens Corning do not guide earnings per share. Lennox sales are $1,572m on its segment table;
+Builders FirstSource $3.85bn is Andra Markets arithmetic from the 2.2% fall.
+
+2.0 Data Centres: Trane Buys the Cooling Tower
+Carrier DC
+orders ≈ +300%
+
+$6.75 billion on Monday
+
+The money in this sector is in the plant room. Trane’s backlog reached $12.5 billion at the end of
+September, 73% more than a year earlier, and its Americas commercial HVAC backlog rose about
+80%; its revenue rose 18% and its adjusted earnings per share 25%. Carrier, which has been selling
+businesses to focus on HVAC, said orders rose about 35%, commercial HVAC orders about 60% and
+data-centre orders about 300%, for a record backlog above $8.5 billion, and that it has signed longterm agreements worth ‘multiple billions’ with minimum volumes. The chillers, air handlers and
+coolant distribution units these companies make are the half of a data centre that our electricalequipment report did not cover: Vertiv’s sales rose 61% and Eaton paid $9.55 billion for Boyd
+Thermal’s liquid cooling (2026-374). The new step came on 21 December, when Trane agreed to buy
+Baltimore Aircoil (BAC) from Amsted Industries.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BUILDING PRODUCTS IN 2026
+
+2 OF 6
+
+Americas
+commercial
+backlog ≈ +80%
+
+Exhibit B. Trane’s purchase of Baltimore Aircoil, announced 21 December
+
+Item
+
+Value Note
+
+Price
+
+$6.75bn $6.23bn net of tax benefits
+
+Multiple
+
+16.3x net price over BAC’s estimated adjusted EBITDA, year to
+Sep 2027
+
+BAC revenue, FY26 / FY27E
+
+~$1.2bn / ~50% growth expected
+~$1.8bn
+
+Adjusted EBITDA, FY26 /
+FY27E
+
+~$250m / ~21% margin
+~$380m
+
+Data centres share of FY27E
+sales
+
+61% commercial and industrial 28%, aftermarket 11%
+
+Backlog; funding
+Expected close
+
+~$1.5bn cash and debt; net debt ~1.9x EBITDA at close
+late Q2 2027 EPS accretive in 2028
+
+Sources: Trane Technologies Form 8-K of 21 December 2026, exhibits 99.1 (release) and 99.2 (investor presentation), SEC EDGAR.
+BAC’s fiscal year ends on 30 September; FY26 figures are unaudited, FY27 figures management projections.
+
+TT flat on
+the deal
+
+BAC makes the equipment that throws the heat out of the building: cooling towers, hybrid and fluid
+coolers and the dry and adiabatic coolers that use little or no water, which AI chips running at higher
+temperatures favour. Trane pays a full price for a business growing 50%, on top of LiquidStack, Stellar
+Energy and Cancoil earlier this year, and the market was neutral: the shares fell 0.1% and 0.8% on the
+first two days and rose 1.3% on Wednesday. The deal is a bet that cooling outlasts the votes and the AI
+financing worries that cut the HVAC shares by a third from June.
+
+3.0 Housing Starts and the Mortgage Rate
+7.15%:
+17 Dec survey
+
+Builders stop building
+
+For the housing names the year turned on one number. Freddie Mac’s 30-year rate fell to 5.98% on 26
+February, rose to 7.40% in October after the Federal Reserve began to hike and, in the survey of 17
+December, was 7.15%, as in our home-improvement and Lennar reports (2026-328, 2026-283) and
+0.94 points above the 6.21% of a year earlier. With half of all mortgages below 4%, owners neither
+move nor refinance (2026-250), so existing-home sales fell to 3.49 million in November, the fewest
+since 2010. Builders, sitting on unsold homes, have cut starts: total starts were 1.191 million, singlefamily starts 786,000, and single-family permits, revised this week to 752,000 from the 743,000 first
+published, are 17.2% below a year ago. Permits lead starts, so the volume decline has further to run
+into the spring.
+
+SF permits
+752k, revised
+
+Exhibit 3. US housing activity: change on a year earlier, latest month (%)
++4.7%
+
+Building-material store sales
+−6.2%
+
+Residential construction spending
+−9.7%
+
+Total housing starts
+Existing-home sales
+
+−14.7%
+
+Single-family starts
+
+−15.4%
+−17.2%
+
+Single-family permits
+New-home sales
+
+−25.8%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
+Sources: Census Bureau and HUD via FRED (HOUST, HOUST1F, PERMIT1, HSN1F, November; PRRESCONS, October; RSBMGESD,
+November, nominal); National Association of Realtors via FRED (EXHOSLUSM495S, November). Current vintages of 23 December.
+Andra Markets arithmetic.
+
+bought back
+at $81;
+now $46.90
+
+Builders FirstSource is the purest exposure to that decline. In the third quarter its single-family sales
+fell 6.2% while multi-family rose 2.0% and repair and remodel 0.3%; gross margin fell 2.6 points to
+27.8% and adjusted EBITDA 28.3% to $311 million. Its 2026 guide, narrowed in October to $14.214.6 billion of sales and $1.075-1.125 billion of EBITDA, assumes single-family starts down by a midto-high single digit, which November’s 15.4% fall already exceeds. Net debt is $4.6 billion, 4.1 times
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BUILDING PRODUCTS IN 2026
+
+3 OF 6
+
+only the
+stores grow,
+and that is
+price
+
+trailing EBITDA against 2.3 a year ago, partly because the company bought back half its shares since
+2021 at an average $81.26. The shares rose 12.8% on the results, relieved that nothing was cut, and
+then fell to a new low of $46.57 on Tuesday.
+
+4.0 Repair and Remodel: Masco Wins, Lennox Loses Share
+MAS guide
+raised to
+$4.65-4.75
+
+4.1x
+leverage
+
+Brands price
+
+Repair and remodel has been a slow market rather than a falling one: Builders FirstSource assumes a
+1% decline this year and Fortune Brands a low-single-digit one. In it, the companies with brands and
+pricing did well. Masco, which makes Delta taps and Behr paint, grew sales 3%, raised its gross
+margin 2.4 points to 36.6% and adjusted earnings per share 23%, and raised its guide to $4.65-4.75; its
+shares are the best in the group. Fortune Brands, owner of Moen and Therma-Tru, is starting again:
+Jesse Singh, formerly of AZEK, became chief executive on 29 June after an investor, Garden
+Investments, joined the board in March; he is selling the Fiberon decking business, leaving China and
+cut the guide to $3.20-3.30, which includes $0.35 of tax and tariff benefits. Lennox is the casualty in
+heating and cooling. Its home-comfort sales rose 3% but the margin fell 4.9 points as it cut prices ‘to
+defend and recapture share’, and it cut its guide by $2.25 at the midpoint; the shares fell 10.6% that
+day. Carrier’s Americas residential sales rose more than 30% in the same quarter.
+
+LII −10.6%
+on 28 Oct
+
+Exhibit C. Owens Corning by segment: no storms, no roofs
+
+Segment, Q3
+
+2026 sales
+
+2025 sales
+
+Change
+
+EBITDA margin 2026
+
+2025
+
+Roofing
+
+$1,042m
+
+$1,240m
+
+−16.0%
+
+29%
+
+34%
+
+Insulation
+
+$1,001m
+
+$941m
+
++6.4%
+
+21%
+
+23%
+
+Doors
+
+$483m
+
+$545m
+
+−11.4%
+
+5%
+
+10%
+
+Group
+
+$2,489m
+
+$2,684m
+
+−7.3%
+
+20%
+
+24%
+
+Source: Owens Corning third-quarter release, 4 November 2026 (Form 8-K, SEC EDGAR); changes are Andra Markets arithmetic.
+Group adjusted EBITDA margin; the doors business took $476 million of impairments in the quarter.
+
+Q4 margin
+10-12%
+
+Owens Corning had the hardest quarter and the warmest reception. A second year without big storms
+took 16% off roofing sales, distributors cut stock, doors lost $476 million in impairments, and the
+company guided a fourth-quarter margin of only 10-12% on ‘significantly higher’ input and transport
+costs. The shares rose 8.5% on the day and are up 16.4% this year, but from a low base: they are still
+23.5% below the end of 2024. Buybacks and $622 million of free cash flow in the quarter are doing the
+work that volume is not.
+
+5.0 Materials and Tariffs
+HVAC prices
++5.6%
+
+Steel up 30%, refunds one-off
+
+Costs rose faster than prices for almost everyone. Since the metals tariffs were overhauled on 6 April
+(2026-177), the producer price of iron and steel has risen 15.2% and is 29.7% above a year ago, the
+same 30% the machinery makers face (2026-336); copper and brass shapes are up 18.7% and the
+goods that go into a house 8.2%. Lumber is the exception, up only 4.8%, which helps nobody when the
+builders are not buying. The HVAC makers raised their own prices 5.6%, and Lennox put $45 million
+of cost inflation, including tariffs, against its quarter. The Supreme Court’s February ruling softened
+the blow with refunds of the emergency tariffs: about $130 million of operating profit at Carrier, $0.14
+a share at Fortune Brands. They are one-off. The next layer is not: the Section 301 proposal of 25
+November would put up to 35% on fourteen economies, with comments due on 5 January, and the
+China truce ends on 10 January (2026-328).
+Exhibit D. Input prices, November 2026
+
+Producer price index
+
+On a year
+
+Since Mar 2026 Note
+
+Iron and steel
+
++29.7%
+
++15.2% Section 232 at 50% since 6 Apr
+
+Copper and brass mill shapes
+
++18.7%
+
++6.9% coils, tubing, wiring
+
+HVAC equipment (makers’ prices)
+
++5.6%
+
++3.2% price trails cost
+
+Sources: BLS via FRED (WPU101, WPU102502, PCU333415333415); Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BUILDING PRODUCTS IN 2026
+
+4 OF 6
+
+refunds:
+Carrier ≈ $130m
+
+Exhibit 4. Producer prices for the sector’s inputs and its main product (December 2024 = 100), monthly to November
+2026
+Iron and steel
+
+Copper and brass
+
+Residential inputs
+
+HVAC equipment
+
+Softwood lumber
+
+140
+
+139
+
+130
+
+129
+
+steel +38.6%
+since Dec 2024
+
+120
+
+6 Apr: metals
+tariffs
+overhauled
+
+112
+111
+
+110
+
+100
+97
+
+90
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Bureau of Labor Statistics producer price indices via FRED: iron and steel (WPU101), copper and brass mill shapes
+(WPU102502), softwood lumber (WPU0811), net inputs to residential construction, goods (WPUIP2311001), and air-conditioning,
+refrigeration and forced-air heating equipment manufacturing (PCU333415333415). Rebased by Andra Markets.
+
+6.0 Shares, Valuation and Our Reading
+
+Pay for pricing power
+
+Exhibit 5. Price change in 2026 to 23 December: building products, distributors and the benchmarks (%)
++21.6%
+
+Masco
+
++19.1%
+
+Johnson Controls
+
+brands up,
+volume down
+
++16.4%
+
+Owens Corning
+
++15.9%
+
+AAON
++7.8%
+
+S&P 500
+
++2.1%
+
+Trane Technologies
+−4.3%
+
+Carrier
+Homebuilders fund (XHB)
+
+−7.3%
+
+Fortune Brands
+
+−9.0%
+−17.2%
+
+Watsco
+−27.5%
+
+Lennox
+−54.4%
+
+Builders FirstSource
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026; price only, in dollars. Andra Markets arithmetic.
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+From 2026 high
+
+Market value
+
+Multiple
+
+Trane
+
+$397.47
+
++2.1%
+
+−21.1%
+
+$87.0bn
+
+26.1x EPS guide
+
+Carrier
+
+$50.56
+
+−4.3%
+
+−33.5%
+
+$41.4bn
+
+17.6x EPS guide
+
+Lennox
+
+$352.25
+
+−27.5%
+
+−38.5%
+
+$12.1bn
+
+16.6x EPS guide
+
+Masco
+
+$77.17
+
++21.6%
+
+−12.2%
+
+$14.9bn
+
+16.4x EPS guide
+
+Fortune Brands
+
+$45.52
+
+−9.0%
+
+−29.4%
+
+$5.4bn
+
+14.0x EPS guide
+
+Owens Corning
+
+$130.22
+
++16.4%
+
+−18.1%
+
+$10.0bn
+
+≈ 8.4x EV/EBITDA
+
+Builders FirstSource
+
+$46.90
+
+−54.4%
+
+−63.6%
+
+$5.0bn
+
+≈ 8.8x EV/EBITDA
+
+Sources: Yahoo Finance closes; shares from third-quarter 10-Q covers (Trane 218.9m, Carrier 818.2m, Lennox 34.2m, Fortune Brands
+118.5m, Owens Corning 77.1m, Builders FirstSource 107.6m) and Masco’s balance sheet (192.8m). P/E on the midpoint of 2026 adjusted
+EPS guidance. EV/EBITDA uses end-September net debt and 2026 EBITDA (Builders FirstSource guide midpoint; Owens Corning nine
+months plus the fourth-quarter guide). Andra Markets arithmetic.
+
+own TT,
+MAS
+
+The market now pays for pricing power and a buyer with money. Trane, at 26.1 times its guide, is the
+most expensive name and the one we would own: its backlog equals about half a year of sales, its
+margins are the highest and BAC gives it the whole cooling loop. Carrier at 17.6 times is cheaper but
+carries a $3.1 billion goodwill charge on its European climate business and a residential recovery that
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BUILDING PRODUCTS IN 2026
+
+5 OF 6
+
+Lennox’s price cuts may end. Masco at 16.4 times is the best house in a slow street. Builders
+FirstSource and Owens Corning look cheap on EBITDA, but EBITDA is still falling and starts have
+not found a floor. Lennox and Fortune Brands are turnarounds with guides already cut once. What
+would change our view is the mortgage rate: back below 6.5% with permits rising, the volume names
+would lead.
+Exhibit F. Three outcomes for 2027
+
+Outcome
+
+Odds What it takes
+
+Who gains
+
+Rate relief
+
+25% mortgage < 6.5%, permits turn up by spring
+
+BLDR, OC, FBIN, LII
+
+Two-speed market
+
+50% starts flat to −5%; data-centre orders hold
+
+TT, CARR, MAS
+
+Double squeeze
+
+25% more hikes, Section 301 duties, AI capex cut
+
+none; MAS least hurt
+
+Source: Andra Markets judgments, not market-implied; the Fed outlook is from Andra Markets 2026-154.
+
+new since
+2026-374
+
+New since our earlier reports: the Trane–BAC deal of 21 December, which extends the data-centre
+story of 2026-374 from power to heat rejection; the 2026 mortgage-rate path, from 5.98% in February
+to 7.15% on 17 December; single-family permits revised to 752,000; and the cost squeeze read across
+seven suppliers rather than two retailers. None of the seven has reported since; all report from late
+January.
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+5-10 Jan
+
+Section 301 comments; China truce expires
+
+duties on imported materials
+
+Mid-Jan
+
+December housing starts and permits
+
+whether starts have a floor
+
+27 Jan
+
+FOMC decision
+
+the mortgage rate
+
+Late Jan-Feb
+
+Q4 results and 2027 guides for all seven
+
+orders, price, margins
+
+Late Q2 2027
+
+Trane–BAC closing
+
+regulatory approvals
+
+Sources: Andra Markets 2026-177, 2026-154 and 2026-328; Trane 8-K of 21 December. Results dates follow each company’s usual timing
+and are not yet announced.
+
+reading: cooling has a buyer and houses do not. own trane and masco
+for pricing power; avoid builders firstsource and lennox until permits and
+the rate turn
+Methodology and Source Notes
+Method. Company figures are from the third-quarter 2026 results releases and Forms 10-Q of Carrier, Trane Technologies, Lennox,
+Builders FirstSource, Owens Corning, Masco and Fortune Brands, and from their Forms 8-K on the Baltimore Aircoil deal (Trane, 21
+December), leadership and board changes (Fortune Brands, 16 March, 29 June, 9 November and 22 December) and the Fiberon sale
+(15 October), all on SEC EDGAR. Housing, construction and price data are Census, HUD, NAR, BLS and Freddie Mac series via
+FRED, vintages of 23 December; the 7.15% mortgage rate is Freddie Mac’s survey of 17 December, the last before the data cut. Share
+prices are Yahoo Finance closes to 23 December 2026, price only. Secondary: the tariff regime and calendar, carried from Andra
+Markets 2026-177 and 2026-328, and the Vertiv and Eaton figures from 2026-374. Owens Corning’s 2026 EBITDA, market values,
+multiples and growth rates are Andra Markets arithmetic. The fourth quarter has not been reported by any of the seven. Handwritten
+notes are informal desk commentary. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Carrier, Trane Technologies, Lennox, Builders FirstSource, Owens Corning, Masco and Fortune Brands (SEC
+EDGAR); Census Bureau, HUD, NAR, BLS and Freddie Mac via FRED; Yahoo Finance; Andra Markets 2026-154, 2026-177, 2026250, 2026-283, 2026-328, 2026-336 and 2026-374.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BUILDING PRODUCTS IN 2026
+
+6 OF 6
+
+avoid BLDR,
+LII until
+spring

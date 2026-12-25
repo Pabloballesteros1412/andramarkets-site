@@ -1,0 +1,978 @@
+Andra Markets · Global Markets Research
+Equities · Asset Managers and ETFs
+
+Thematic Research
+Report No. 2026-361 · Thursday, 24 December 2026
+
+Sector Review · BlackRock, Vanguard, State Street and Invesco after a record year for exchange-traded funds
+
+The ETF Industry in 2026: Two
+Trillion Dollars In, and the Price
+Still Falling
+American ETFs took in about $2 trillion in the first eleven months of 2026, more than in
+any full year, while mutual funds kept losing money to them. Active funds now make up
+most new launches, almost every large fund group has won the right to add an ETF class to
+its mutual funds, and Vanguard cut fees again. This report reads the flows, the four largest
+issuers, the new share classes, the fees and what the shares of the listed managers now
+assume.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. US-listed ETFs took in $2.0 trillion from January to November, according to
+
+iShares 9M:
+$444bn
+
+FactSet’s monthly counts, and November’s $229.8 billion was the biggest month of the year even as
+assets fell 4% with the market. BlackRock’s iShares took in $444 billion in nine months and State
+Street’s ETFs $159 billion; Invesco’s QQQ, converted into an open-ended fund a year ago, now pays it
+fees. Schwab’s clients bought $363 billion of ETFs and sold $94 billion of mutual funds. The SEC has
+granted about 87 fund groups the right to add ETF classes to mutual funds, and 84% of November’s
+launches were active. Yet State Street rose 22.1% this year and BlackRock only 5.5%, against 7.8% for
+the S&P 500. The money keeps coming; each dollar pays less. We prefer State Street at 12 times
+earnings to BlackRock at 20.
+US ETF net inflows, JanNov
+
+iShares net inflows, 9M
+
+SEC orders for ETF
+
+BlackRock (BLK), 2026
+
+2026
+
+classes
+
+$2.0tn
+
+$444bn
+
+≈ 87
+
++5.5%
+
+sum of FactSet monthly
+counts; Nov $229.8bn
+
+ETF assets $6.36tn; active
+ETFs $61bn
+
+fund groups on EDGAR;
+Dimensional first, Nov
+2025
+
+Jan-Nov flows
+≈ $2.0tn
+
+prefer STT
+
+$1,129.72; State Street
++22.1%; S&P +7.8%
+
+Exhibit 1. BlackRock, State Street, Invesco and the S&P 500 in 2026 (31 December 2025 = 100); the three
+managers’ equal-weighted average minus the S&P 500 in points below
+STT (R1) 122
+
+IVZ (R1) 107
+
+BLK (R1) 106
+
+4 Sep: STT
++50.6%
+
+S&P 500 (R1) 108
+140
+122
+
+120
+
+108
+107
+106
+
+100
+
+Three managers minus S&P 500 (pts)
+10
+
+26 Aug: ahead
+by 16.3 pts
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (BLK, STT, IVZ, ^GSPC), 31 December 2025 to 23 December 2026, price only. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ETF INDUSTRY IN 2026
+
+1 OF 6
+
+1.0 The Flows
+Q1 alone
+$488bn
+
+A record before December
+
+ETFs gathered money in every month of a difficult year. FactSet counts $174.1 billion of net inflows in
+January, $196.7 billion in February and $117.4 billion in March, when the war and the sell-off took
+assets down 7% to $13.3 trillion; the pace then held between $140 billion and $200 billion a month
+until November brought $229.8 billion. The monthly counts add up to about $2.0 trillion for eleven
+months, though FactSet revises earlier months; ICI, which counts net issuance, reported $141.7 billion
+for September and assets of $16.15 trillion. Equities took 85% of November’s money and bonds $41.7
+billion, half October’s amount, while crypto funds lost money (Andra Markets 2026-297). The fall in
+prices after October did not slow the flows; it accelerated them.
+Exhibit 2. Net inflows into US-listed ETFs by month, January to November 2026 ($ billion)
+250
+200
+
+230
+199
+
+197
+174
+
+196
+
+Sep: $140.9bn,
+the low
+
+204
+
+193
+
+183
+
+171
+
+Nov: equities
+85% of flows
+
+141
+
+150
+117
+
+100
+50
+0
+
+Jan
+
+Mar
+
+Feb
+
+Apr
+
+May
+
+Jun
+
+Aug
+
+Jul
+
+Sep
+
+Oct
+
+Nov
+
+Source: FactSet, ‘U.S. ETF Monthly Summary’ posts, January to November 2026, as first published each month; later revisions not
+applied. Andra Markets arithmetic for the total.
+
+2.0 From Funds to ETFs
+
+The wrapper keeps winning
+
+Exhibit 3. Charles Schwab clients’ net buying of ETFs and mutual funds by month, November 2025 to November 2026
+($ billion)
+ETFs
+
+40
+
+40
+30
+
+Mutual funds
+37
+
+35
+
+36
+
+34
+
+36
+
+28
+
+27
+
+25
+
+25
+
+37
+
+34
+
+32
+
+funds sold
+every month
+
+20
+10
+0
+−10
+
+−7
+
+−4
+
+−1
+
+−2
+−8
+
+−6
+
+−7
+
+−6
+−10
+
+−7
+−13
+
+−20
+
+−18
+
+Nov 25
+
+Dec
+
+Jan 26
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+−15
+
+Nov 26
+
+Sources: Charles Schwab monthly activity reports (Form 8-K, 15 October 2026, via SEC EDGAR; November report, 14 December, via
+Business Wire). Net buy (sell) activity as defined by Schwab.
+
+Schwab clients:
+ETFs +$362.6bn
+
+Much of the money is not new to markets but moving out of mutual funds. Schwab’s monthly reports
+show its clients bought a net $362.6 billion of ETFs from January to November and sold $94.1 billion
+of mutual funds, with fund selling at its heaviest in October ($18.0 billion) and November ($15.1
+billion). The tax advantage of ETFs, which rarely distribute capital gains, matters more after a strong
+run in markets, and model portfolios sold by advisers are built almost entirely from them. BlackRock’s
+non-ETF index funds lost $83.6 billion in nine months while its ETFs gained $444.1 billion. Every
+large manager now has to decide whether to fight the shift or put its funds inside it.
+
+3.0 BlackRock
+Q3 iShares
+$134.5bn
+
+The biggest, but not the cheapest
+
+BlackRock manages $15.5 trillion, of which $6.36 trillion is in iShares ETFs. In the third quarter
+iShares took in $134.5 billion, half of it into bond funds, and the firm’s revenue rose 19% to $7.75
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ETF INDUSTRY IN 2026
+
+2 OF 6
+
+Oct-Nov: funds
+−$33.1bn
+
+billion with adjusted earnings per share up 38% to $15.93 and an adjusted operating margin of 47.8%.
+The mix tells the fee story. Its cheapest funds, the ‘core’ equity ETFs, took in only $3 billion in the
+quarter after $117 billion in the first half, while active ETFs took $22 billion and its ‘precision’ and
+thematic funds $41 billion. Higher-fee products, private markets and the Aladdin software arm, up
+14%, carry the growth. The shares, at $1,129.72, are 5.5% higher this year and 7.9% below their 11
+November high. Investors pay for BlackRock’s mix, not its size.
+Exhibit A. iShares ETF net flows and assets by asset class, 2026 ($ billion)
+
+Asset class
+
+Q3 flows
+
+9M flows
+
+12M flows
+
+Assets, 30 Sep
+
+Equity
+
+50.9
+
+249.0
+
+371.8
+
+4,770.0
+
+Fixed income
+
+66.1
+
+177.9
+
+229.8
+
+1,327.2
+
+Digital assets
+
+7.9
+
+5.7
+
+6.3
+
+79.6
+
+Commodities
+
+6.9
+
+2.3
+
+7.4
+
+156.9
+
+Multi-asset
+
+2.8
+
+9.2
+
+10.3
+
+24.7
+
+Total iShares
+
+134.5
+
+444.1
+
+625.6
+
+6,358.5
+
+22
+
+61
+
+of which active ETFs
+
+core equity
+only $3bn
+
+Source: BlackRock third-quarter 2026 earnings release (Form 8-K, 14 October 2026, via SEC EDGAR). Twelve months to 30 September.
+Active ETF flows rounded to $ billion as published.
+
+4.0 Vanguard, State Street and Invesco
+
+Three routes to the same flows
+
+Exhibit B. Third-quarter 2026 results of the listed ETF issuers
+
+Company
+
+Revenue
+
+y/y
+
+EPS
+
+y/y
+
+ETF flows, Q3
+
+AUM
+
+BlackRock
+
+$7,752m
+
++19%
+
+$15.93 adj.
+
++38%
+
+$134.5bn
+
+$15.5tn
+
+State Street
+
+$4,004m
+
++13%
+
+$3.69
+
++33%
+
+$68bn
+
+$6.3tn
+
+$1,382m net
+
++16.5%
+
+$0.72 adj.
+
++18%
+
+$35.2bn*
+
+$2.54tn
+
+$7,171m
+
++17%
+
+$1.69 adj.
+
++29%
+
+n/a
+
+$13.33tn**
+
+Invesco
+Charles Schwab
+
+Sources: third-quarter earnings releases (Forms 8-K: BlackRock 14 October, State Street 14 October, Schwab 15 October, Invesco 27
+October 2026) via SEC EDGAR. *Invesco ETFs and Index plus QQQ net long-term flows. **Schwab client assets. Invesco revenue is
+adjusted net revenue.
+
+Exhibit 4. ETF net inflows by quarter, BlackRock’s iShares and State Street, fourth quarter of 2025 to third
+quarter of 2026 ($ billion)
+iShares
+200
+
+State Street ETFs
+
+182
+
+178
+
+150
+
+134
+
+132
+
+100
+
+0
+
+68
+
+66
+
+51
+
+50
+
+STT: Q1 $25bn,
+then $66-68bn
+
+25
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: BlackRock earnings releases (Forms 8-K, 14 April, 15 July and 14 October 2026; Q4 2025 is twelve-month less nine-month
+flows) and State Street third-quarter 2026 earnings presentation (Form 8-K, 14 October), via SEC EDGAR. Andra Markets arithmetic.
+
+STT ETF flows
+9M: $159bn
+
+Vanguard, which publishes no quarterly accounts, led the industry’s flows this year according to
+FactSet, though they amount to only about 11% of its ETF assets; with BlackRock and State Street it
+holds 60% of the market. It completed its purchase of Altruist, a custodian for independent advisers, on
+1 December, and launched an active small and mid-cap ETF at 0.17% on 10 December. State Street’s
+ETFs took in $159 billion in the first nine months, with $68 billion in the third quarter, lifting
+management fees 20% to $797 million and its assets to a record $6.3 trillion. Invesco gained most from
+a single change: since QQQ, its $462 billion Nasdaq-100 fund, became an open-ended ETF on 20
+December 2025, its fees accrue to Invesco rather than passing through, and its adjusted operating
+margin rose to 40.7%. Its November net long-term inflows were $24.5 billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ETF INDUSTRY IN 2026
+
+3 OF 6
+
+QQQ now
+pays fees
+
+5.0 ETF Classes of Mutual Funds
+first order:
+17 Nov 2025
+
+Vanguard’s structure, opened to all
+
+For two decades only Vanguard could sell an ETF as a share class of a mutual fund, under a patent that
+expired in 2023. The SEC granted the same relief to Dimensional Fund Advisors on
+17 November 2025, and orders have followed for about 87 fund groups, among them BlackRock,
+Fidelity, T. Rowe Price, PIMCO, J.P. Morgan, Franklin Templeton, Invesco, Schwab and State Street’s
+SPDR trust, by our count of the orders on EDGAR; Dodge & Cox applied on 2 October. Dimensional
+launched the first actively managed ETF class in March. The structure lets a fund group bring its
+mutual-fund track record and assets into an ETF without starting again, and lets taxable investors
+switch without selling. It removes the last reason a large active manager had not to be in ETFs, and it
+will sharpen competition for the same advisers’ model portfolios.
+
+Dodge & Cox
+applied 2 Oct
+
+Exhibit C. ETF classes of mutual funds: the steps
+
+Date
+
+Step
+
+Who
+
+2001-2023
+
+patented ETF share class; patent expired 2023
+
+Vanguard only
+
+17 Nov 2025
+
+first SEC order for an ETF class (Release IC-35786)
+
+Dimensional
+
+Jan-Jun 2026
+
+orders posted for most large fund families
+
+about 87 groups
+
+March 2026
+
+first active ETF class launched
+
+Dimensional
+
+2 Oct 2026
+
+application filed
+
+Dodge & Cox
+
+Nov 2026
+
+six mutual funds converted into ETFs in one month
+
+Lazard, Nomura, others
+
+Sources: SEC order, Investment Company Act Release No. 35786 (17 November 2025), and APP ORDR filings, via SEC EDGAR full-text
+search (Andra Markets count of fund groups); Dodge & Cox Form 40-APP; FactSet November 2026 summary; the March launch via ETF
+Database (secondary).
+
+6.0 Active and the Long Tail
+1,307 launches
+to November
+
+Most launches are active
+
+Issuers launched about 1,307 ETFs in the first eleven months, a record pace: 1,129 to September, then
+89 in October and 89 in November, with a record 228 in June. Most are active, 75% in September and
+84% in November, but the money is less adventurous: 60% of September’s inflows went to index
+funds. BlackRock’s active ETFs took in $61 billion in nine months, about 14% of iShares flows. Many
+of the new funds will not last. One insurer-backed issuer launched about 200 in seven months,, and
+Morningstar counts 63 closures of leveraged single-stock funds this year, against three in 2025. The
+shelf grows faster than the demand for it.
+
+6.5 Bonds, Gold and Crypto
+iShares bond
+ETFs 9M
+$177.9bn
+
+Bond ETFs were the year’s second engine. iShares fixed-income ETFs took in $177.9 billion in nine
+months, $66.1 billion of it in the third quarter, as investors locked in yields that rose with the Fed’s
+hikes; FactSet counts $41.7 billion of bond ETF inflows across the industry in November, half
+October’s pace. Commodity and crypto funds were the weak spots. iShares commodity ETFs took in
+only $2.3 billion in nine months and its digital-asset ETFs $5.7 billion, while bitcoin fell 46.3% this
+year and crypto funds lost money in November. State Street also acts as marketing agent for about
+$172 billion of SPDR gold and other products it does not manage. The flows went to what pays an
+income or tracks the broad market, not to the year’s themes.
+
+7.0 Fees
+Vanguard avg.
+0.06%
+
+Beyond equities
+
+Cut again, from very low
+
+Vanguard cut expense ratios again on 2 February, on 84 share classes of 53 funds, including its growth,
+value, emerging-market and dividend ETFs; the cuts average 27% and save investors about
+$250 million this year, and about $600 million with the 2025 round. Its average fund now costs 0.06%
+a year. The cuts were smaller in basis points than in 2025 because there is little left to cut, but they set
+the price every rival must meet on the core funds. That is why the listed issuers’ growth comes from
+elsewhere: BlackRock from active ETFs, private markets and technology; State Street from fixed
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ETF INDUSTRY IN 2026
+
+4 OF 6
+
+BTC −46.3%;
+digital ETFs
++$5.7bn
+
+income, gold and a $2.5 billion endowment-style ETF for the University of California; Invesco from
+QQQ. The core ETF is now a loss leader that brings the client in.
+
+$600m saved
+2025-26
+
+Exhibit 5. Change in share price in 2026 to 23 December, listed asset managers and benchmarks (%)
+
++70.7%
+
+Victory Capital
++46.8%
+
+WisdomTree
+AMG
+
++32.3%
+
+Franklin Templeton
+
++30.8%
+
+the ETF giant
+trailed
+
++22.1%
+
+State Street
+S&P 500
+
++7.8%
+
+Invesco
+
++6.6%
++5.5%
+
+BlackRock
+
++1.4%
+
+Financials (XLF)
+−4.6%
+
+Charles Schwab
+
+−8.2%
+
+T. Rowe Price
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. XLF is the Financial Select Sector SPDR ETF.
+Andra Markets arithmetic.
+
+7.5 Valuation
+
+Paying for the platform
+
+Exhibit 6. Price to earnings at the close of 23 December 2026 (times)
+
+BlackRock:
+double Invesco
+
+9.7x
+
+Invesco
+
+12.0x
+
+State Street
+
+15.1x
+
+Charles Schwab
+
+20.0x
+
+BlackRock
+0.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+Sources: Yahoo Finance closes of 23 December; nine-month 2026 EPS multiplied by 4/3 (Invesco: third-quarter adjusted EPS multiplied
+by 4), from Forms 8-K via SEC EDGAR. Andra Markets arithmetic.
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+2026 high
+
+P/E, 9M ann.
+
+Dividend yield
+
+BlackRock
+
+$1,129.72
+
++5.5%
+
+$1,226.31, 11 Nov
+
+20.0x adj.
+
+2.0%
+
+Charles Schwab
+
+$95.33
+
+−4.6%
+
+$113.65, 24 Aug
+
+15.1x adj.
+
+1.3%
+
+State Street
+
+$157.51
+
++22.1%
+
+$194.26, 4 Sep
+
+12.0x
+
+2.2%
+
+Invesco
+
+$28.00
+
++6.6%
+
+$33.31, 27 Aug
+
+9.7x (Q3 x4)
+
+3.1%
+
+Sources: Yahoo Finance closes and dividends paid in the past twelve months; nine-month 2026 EPS multiplied by 4/3 (BlackRock adjusted
+$42.37, Schwab adjusted $4.73, State Street diluted $9.82) and Invesco’s third-quarter adjusted EPS of $0.72 multiplied by 4, from Forms
+8-K via SEC EDGAR. Andra Markets arithmetic.
+
+BLK 20.0x;
+STT 12.0x
+
+On nine months of earnings annualised, BlackRock trades at 20.0 times, Schwab at 15.1, State Street at
+12.0 and Invesco at 9.7 on its third quarter. BlackRock’s premium buys the industry’s best organic
+growth, 10% in base fees over twelve months, and its technology revenue. State Street is cheaper
+because it is valued as a custody bank: its servicing fees rose 9.9% to $1.49 billion in the quarter,
+against 20% for management fees, though there too it gains from ETFs, whose assets it services rose
+17% to $20.9 trillion. Invesco is cheap because its active funds still lose money and it carries the cost
+of buying back MassMutual’s preferred stock, $1.5 billion of it in October funded by a term loan, with
+$1 billion left.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ETF INDUSTRY IN 2026
+
+5 OF 6
+
+7.6 What to Watch
+
+December flows, January results
+
+Exhibit E. The calendar for the ETF issuers
+
+Date
+
+Event
+
+Why it matters
+
+early January
+
+FactSet and ICI December flows
+
+whether 2026 ends above $2.1 trillion
+
+1 January 2027
+
+Sara Devereux becomes Vanguard’s CIO
+
+first new CIO since 2017
+
+mid-January
+
+BlackRock and State Street Q4 results
+
+fourth-quarter flows and fee rates
+
+26-27 January
+
+FOMC
+
+a third hike would test bond ETF demand
+
+late January
+
+Invesco Q4 results
+
+first full year of QQQ fees
+
+early 2027
+
+Vanguard’s annual fee announcement
+
+whether the cuts continue
+
+2027
+
+first ETF classes of large active fund groups
+
+whether advisers switch from funds
+
+Sources: Vanguard releases (2 February and 3 December 2026); Federal Reserve; company releases. Result dates follow each company’s
+usual schedule and are not yet announced.
+
+8.0 Our Reading
+prefer STT
+
+what would
+change it
+
+Own the toll, not the shelf
+
+2026 confirmed that the ETF has won the argument over the mutual fund: record flows in a falling
+market, fund selling every month at Schwab, and almost every large fund group preparing ETF classes.
+It did not make the business of selling ETFs more profitable per dollar, because the money flows to the
+cheapest funds and Vanguard keeps lowering the price. We prefer State Street at 12 times, which earns
+from ETFs twice, as manager and as custodian, and whose management fees rose 20%. BlackRock is
+the best business in the industry and is priced as such at 20 times. Invesco is the cheapest and the most
+dependent on one fund, QQQ, and so on the Nasdaq-100. Vanguard, owned by its funds, sets the price
+for all three and has just bought its way into adviser custody with Altruist, which puts it in competition
+with Schwab as well as with the listed managers.
+Two things would change this reading. A bear market long enough to stop the inflows would hit every
+manager whose fees track asset prices, State Street’s servicing arm included, and BlackRock’s
+premium would be the first to go. And if the new ETF classes let the large active managers win back
+advisers’ model portfolios at active fees, the higher-fee end of the market would grow faster than we
+expect. The flows are near certain; the fee per dollar is not.
+
+reading: the etf won, the fee lost. prefer state street at 12x; blackrock
+is the best business at a full price
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases of BlackRock, State Street, Invesco and Charles Schwab,
+Invesco’s monthly assets releases (10 November and 8 December) and its 8-K of 27 October, Schwab’s monthly activity report and the
+SEC’s exemptive orders for ETF classes (Release IC-35786 and APP ORDR filings, counted by full-text search), all via SEC EDGAR,
+and Vanguard’s press releases, all read for the figures cited. Monthly industry flows, launch counts and issuer shares are FactSet’s
+published monthly summaries, not checked against fund-level data, and its monthly figures are as first published. Share prices are
+Yahoo Finance closes to 23 December, price only. Secondary, not checked against the original: ICI’s September figures (as indexed by
+search), Schwab’s November report (Business Wire via Finviz), Dimensional’s March launch (ETF Database) and Morningstar’s
+closure count (via Finimize and Reuters) and figures carried from Andra Markets 2026-297. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. BlackRock, State Street, Invesco, Charles Schwab (SEC EDGAR); US Securities and Exchange Commission;
+Vanguard; FactSet; Investment Company Institute; Morningstar; ETF Database; Business Wire; Yahoo Finance; Andra Markets 2026297.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE ETF INDUSTRY IN 2026
+
+6 OF 6
+
+risk: fee
+cuts reach
+active ETFs

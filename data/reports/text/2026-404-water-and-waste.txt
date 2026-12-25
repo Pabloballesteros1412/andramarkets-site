@@ -1,0 +1,896 @@
+Andra Markets · Global Markets Research
+US Equities · Water and Waste
+
+Thematic Research
+Report No. 2026-404 · Thursday, 24 December 2026
+
+Sector Review · Waste Management, Republic Services, Waste Connections, Veolia, American Water Works and
+Xylem; rate cases to 21 December; closes of Wednesday 23 December
+
+Price Rises That Stick: Water
+and Waste in 2026
+The rubbish collectors raised prices by more than 5% again and lost a little volume, and
+their shares barely noticed a 10-year Treasury above 5%. The water utility rose on rate
+cases and a merger; the water-equipment maker fell by a third. This report reads pricing
+power, recycling and landfill gas, rate cases, how each name traded against rising yields,
+the latest results and what the shares now price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Water and waste have been a good place to hide from rising yields, as long as
+
+core price
++5.3% to +5.8%
+
+the company sets its own prices. Waste Management, Republic Services and Waste Connections raised
+core prices by 5.3% to 5.8% in the third quarter while their volumes fell by up to 1.2%, and an equalweighted basket of the three is up 7.8% this year, level with the S&P 500, while the 10-year Treasury
+yield rose 85 basis points to 5.03%. Their shares moved only about 0.2% for each 10 basis points on
+the 10-year, a third of the utilities fund’s sensitivity. American Water is up 16.7% on $284 million of
+new rates and a merger with Essential Utilities that is close to approval, and Veolia 21.0% in Paris.
+Xylem, which sells pumps and meters rather than a regulated service, is down 28.5% after cutting its
+guidance. Pricing power, not the yield, decided the year. We prefer Republic and American Water;
+Xylem at 17.9 times is cheap for a reason.
+Waste trio, 2026
+
++7.8%
+WM, RSG, WCN equalweighted; S&P 500
++7.8%
+
+10-year Treasury, 23
+Dec
+
+5.03%
+
+Q3 core price, haulers
+
+American Water, new
+
++5.3% to +5.8%
+
+rates
+
+volumes −0.4% to −1.2%
+
++85bp this year; high
+5.31% on 5 Oct
+
+$284m
+
+AWK (R1) 117
+
+RSG (R1) 116
+
+WM (R1) 109
+
+WCN (R1) 98
+
+XYL (R1) 71
+
+S&P 500 (R1)
+121
+120
+117
+116
+109
+108
+
+100
+98
+80
+71
+
+10-year Treasury yield (%)
+4.0
+
+yield peak
+5.31%, 5 Oct
+
+2.0
+0.0
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, US TREASURY, DAILY, 31DEC2025-23DEC2026
+
+XYL −28.5%:
+guide cut
+
+authorised in 2026 to 28
+Oct; three more since
+
+Exhibit 1. Waste Management, Republic Services, Waste Connections, Veolia, American Water, Xylem and the S&P
+500 in 2026 (31 December 2025 = 100), with the 10-year Treasury yield
+VIE (R1) 121
+
+waste trio +7.8%
+10-year +85bp
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency (Veolia in Paris); a missing close is
+carried forward. Lower panel: 10-year Treasury par yield, US Treasury daily yield curve and FRED (DGS10), %.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WATER AND WASTE IN 2026
+
+1 OF 6
+
+VIE +21.0%,
+AWK +16.7%
+
+1.0 Pricing Power
+WM core price
++5.8%
+
+Five per cent more, a little less rubbish
+
+The haulers’ business model held for another year: they charge more and accept a little less volume.
+Waste Management’s core price rose 5.8% in the third quarter and its collection and disposal yield
+3.4%, while volume fell 0.4%, partly because it is shedding low-margin residential routes. Republic’s
+core price added 5.3% to revenue, 7.6% in the open market and 4.1% in the restricted, contractindexed part of the business, against a 0.6% fall in volume. Waste Connections raised core prices 5.5%
+with a 1.2% fall in unit volume, though landfill volumes improved and its adjusted EBITDA margin
+reached 34.0% despite ‘a late quarter surge in diesel pricing’. With US inflation at 3.7% in November
+(Andra Markets 2026-370), price is running about two points ahead of costs; Waste Management says
+that spread added 40 basis points to its collection margin, more than offset by fuel and insurance costs.
+A landfill near a city is a franchise no new entrant can build.
+
+RSG open
+market +7.6%
+
+Exhibit 2. Price and volume in the third quarter of 2026 (% contribution to revenue growth, or % change)
++5.8%
+
+WM core price
+
+price up,
+volume down
+at all three
+
++5.5%
+
+WCN core price
+
++5.3%
+
+RSG core price
++4.3%
+
+WCN yield (solid waste)
++3.4%
+
+WM collection and disposal yield
+
++2.9%
+
+RSG average yield
+−0.4%
+
+WM volume
+
+−0.6%
+
+RSG volume
+
+−1.2%
+
+WCN unit volume
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
+Sources: Waste Management (8-K, 27 October), Republic Services (8-K, 29 October) and Waste Connections (8-K, 21 October 2026) via
+SEC EDGAR. Core price is each company’s own measure and is not computed on one basis: Republic’s is on total revenue, Waste
+Connections’ on solid-waste collection, transfer and disposal. Yield is average price per unit after churn.
+
+Exhibit A. The haulers: third-quarter results and full-year guidance
+
+Company (Q3
+2026)
+
+Adj. EBITDA
+2026 guidance
+margin
+
+Revenue
+
+Adj. EPS
+
+Waste Management
+
+$6,846m,
++6.3%
+
+$2.15,
++8.6%
+
+Republic Services
+
+$4,559m,
++8.2%
+
+$1.94,
++2.1%
+
+31.8% revenue $17.43-17.48bn, raised
+
+Waste Connections
+
+$2,638m,
++7.3%
+
+$1.58,
++9.7%
+
+34.0% revenue ≈ $10.09bn, raised
+twice
+
+31.0%, −0.1 pt revenue high end of $26.326.5bn
+
+Sources: company releases (8-K, 21, 27 and 29 October 2026) via SEC EDGAR. Waste Management’s margin is adjusted operating
+EBITDA; Republic’s 2025 quarter included a labour disruption. Republic’s board approved a $5 billion buyback for 2027-29; Waste
+Connections raised its dividend 10%. Andra Markets arithmetic for growth rates.
+
+2.0 Recycling and Landfill Gas
+WM bale
+$68 → $82/t
+
+Bales up, credits down
+
+The commodity side of the business, a drag in 2025, helped in 2026. Waste Management sold singlestream recycled material for about $82 a ton in the third quarter against $68 a year earlier, and
+Republic’s average recycled commodity price rose $16 to $142 a ton; Waste Connections called
+commodity-driven revenue a source of ‘further strength’. Landfill gas is the other lever. Waste
+Management opened its eighteenth renewable natural gas plant since 2022 in New York during the
+quarter, and higher volumes from finished recycling and gas projects lifted its revenue. The price of the
+gas did not help as much: the Renewable Fuel Standard credits it sells fetched $2.32 against $2.56,
+while natural gas rose only to $2.56 per million British thermal units and power to about $78 a
+megawatt-hour. The investment phase is ending; Waste Management’s free cash flow rose more than
+42% in nine months to $3.01 billion as spending on the plants fell away. The plants are built; now they
+have to earn on a lower credit price.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WATER AND WASTE IN 2026
+
+2 OF 6
+
+RIN
+$2.56 → $2.32
+
+Exhibit B. Commodity and energy prices received in the third quarter
+
+Item
+
+Company
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+Single-stream recycled commodities ($/ton)
+
+WM
+
+≈ 68
+
+≈ 82
+
++20.6%
+
+Average recycled commodity price ($/ton)
+
+RSG
+
+126
+
+142
+
++12.7%
+
+Renewable Fuel Standard credits ($)
+
+WM
+
+2.56
+
+2.32
+
+−9.4%
+
+Natural gas ($/MMBtu)
+
+WM
+
+2.46
+
+2.56
+
++4.1%
+
+Electricity ($/MWh)
+
+WM
+
+≈ 73
+
+≈ 78
+
++6.8%
+
+Sources: Waste Management third-quarter release, note (f), and Republic Services third-quarter release (8-K, 27 and 29 October 2026)
+via SEC EDGAR. Republic’s 2025 price is its stated 2026 price less the $16 increase. Changes are Andra Markets arithmetic on rounded
+prices.
+
+3.0 Rate Cases and a Merger
+ROE 9.67%
+to 10.20%
+
+The regulator sets the price
+
+American Water’s price is set by state commissions, and they kept granting increases. By 28 October it
+had been authorised $284 million of new annual revenue this year, $179 million from rate cases and
+$105 million from infrastructure surcharges, with $360 million more requested. Since then Illinois
+granted $75 million on a 9.67% return on equity, against about $104 million asked, California $24
+million for 2027 at 10.20%, and Kentucky $8 million at 9.75%. Those returns sit about five points
+above a 10-year Treasury at 5.03%. The all-stock merger with Essential Utilities, announced in
+October 2025, won its fifth state approval in New Jersey on 16 December, after Kentucky, Ohio,
+Virginia and Illinois; Pennsylvania, North Carolina and Texas have settlements awaiting approval, and
+the companies expect to close by the end of the first quarter. The company narrowed its 2026 guide to
+$6.07 to $6.12 a share and set a standalone 2027 guide of $6.53 to $6.63, 8% growth, on $4.1 billion of
+capital spending. Rate base grows 8-9% a year, whatever the bond market does.
+
+5 approvals;
+close by end Q1
+
+Exhibit C. American Water: rate decisions since October and the merger approvals
+
+Date
+
+Jurisdiction
+
+Decision
+
+Return on equity Note
+
+24 Nov
+
+Illinois rate case
+
++$75m a year
+
+9.67% asked ≈ $104m + $16m; from 1 Jan
+
+18 Dec
+
+California rate case
+
++$24m (2027)
+
+10.20% +$21m 2028, +$23m 2029
+
+21 Dec
+
+Kentucky rate case
+
++$8m a year
+
+5 Nov
+
+Illinois, merger
+
+approved
+
+fourth state approval
+
+16 Dec
+
+New Jersey, merger
+
+approved
+
+fifth; PA, NC, TX settled
+
+9.75% rate base $735m
+
+Sources: American Water 8-Ks of 30 November and 22 December 2026 and Rule 425 filings of 20 November and 16 December 2026, via
+SEC EDGAR. California’s 2028 and 2029 amounts are estimates in the decision.
+
+Exhibit 3. Water utilities against bonds and the utilities fund in 2026 (31 December 2025 = 100)
+AWK
+
+WTRG
+
+AWR
+
+XLU
+
+TLT
+
+130
+121
+121
+117
+
+120
+110
+
+102
+
+100
+
+92
+
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026: American Water (AWK), Essential Utilities (WTRG),
+American States Water (AWR), the Utilities Select Sector SPDR (XLU) and the iShares 20+ Year Treasury fund (TLT); price only.
+
+4.0 Defensive Against Rising Yields
+WM, RSG
+≈ −0.2% per
+10bp
+
+Not every defensive is a bond
+
+Utilities trade as bond substitutes (Andra Markets 2026-189); the haulers mostly do not. We regressed
+each stock’s daily return in 2026 on the daily change in the 10-year yield. For Waste Management and
+Republic a 10-basis-point rise in the yield came with a fall of only about 0.2%, the same as for the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WATER AND WASTE IN 2026
+
+3 OF 6
+
+water up,
+bonds down
+
+S&P 500, and the correlation was close to zero. Waste Connections was nearer 0.4%. The water
+utilities were three to four times as sensitive, 0.7% to 0.9%, much like the utilities fund at 0.6%, whose
+correlation with the yield over the whole year is −0.27, against −0.31 to 11 December in our earlier
+note. Xylem and Ecolab, industrial companies with long-dated earnings, were the most sensitive of all.
+The difference shows in the year: with the yield up 85 basis points, the utilities fund rose 1.5% in price,
+4.5% with dividends (Andra Markets 2026-362), the long Treasury fund fell 8.3% and the haulers rose
+7.8%. American Water outperformed its own sensitivity: its regulators raised its allowed revenue faster
+than the yield rose. A 1.1% dividend yield does not compete with bonds, so it does not suffer from
+them.
+Exhibit 4. Sensitivity to the 10-year yield in 2026: change in share price for a 10-basis-point rise (%), from daily data
+S&P 500
+Waste Management
+Republic Services
+Waste Connections
+Utilities fund (XLU)
+GFL Environmental
+Veralto
+Essential Utilities
+American States Water
+American Water
+California Water (CWT)
+Xylem
+Ecolab
+Casella Waste
+
+−0.17%
+−0.19%
+−0.20%
+−0.37%
+
+XLU −0.58%;
+corr. −0.27
+
+haulers
+like the
+market
+
+−0.58%
+−0.58%
+−0.62%
+−0.68%
+−0.70%
+−0.78%
+−0.86%
+−0.88%
+−0.94%
+−1.02%
+
+−1.00%
+
+−0.80%
+
+−0.60%
+
+−0.40%
+
+−0.20%
+
+0.00%
+
+Sources: Yahoo Finance daily closes; US Treasury 10-year par yield and FRED (DGS10). Slope of a regression of daily percentage
+returns on daily changes in the yield, 2 January to 23 December 2026 (US trading days), scaled to 10 basis points. Andra Markets
+arithmetic. A slope, not a forecast.
+
+5.0 Xylem and Veolia
+XYL −14.2%
+on 27 Oct
+
+Equipment hurts, services hold
+
+The two water names that are not regulated utilities went opposite ways. Xylem’s orders rose 10%
+organically in the third quarter, but revenue was flat as customers delayed projects, and it cut its 2026
+guide to $5.40 to $5.45 a share from $5.55 to $5.70 and organic growth to zero from 2% to 3%. It also
+said it would sell two businesses, Applied Water International and Specialty Flow Control, and move to
+three segments in January. The shares fell 14.2% that day and are 33.4% below their January high; a
+$1.5 billion buyback approved on 13 November has not turned them. Veolia, which runs water and
+waste services under long contracts, did the reverse: organic revenue growth excluding energy prices
+accelerated to 5.0% in the third quarter, nine-month EBITDA rose 5.1% to €5.40 billion, and it
+confirmed 5-6% organic EBITDA growth and at least 8% more current net income for 2026. Its debt
+rose to €25.4 billion after it paid €2.8 billion to buy out the US hazardous-waste business Clean Earth,
+and Water Technologies fell 2.5% on Middle East projects, the same project-timing problem as
+Xylem’s. Selling the pump is cyclical; running the plant is not.
+Exhibit D. Water and services: latest results and guidance
+
+Company (period)
+
+Revenue
+
+American Water
+(Q3)
+
+regulated
++$60m
+
+Xylem (Q3)
+Veolia (9 months)
+
+Organic Profit
+adj. EPS $2.00, +5.8%
+
+2026 guidance
+EPS $6.07-6.12, narrowed
+up
+
+$2.2bn, −3%
+
+0%; orders adj. EPS $1.44, +5%
++10%
+
+EPS $5.40-5.45, cut
+
+€33.31bn,
++3.1%
+
++2.6% ex EBITDA €5.40bn,
+energy +5.1%
+
+EBITDA +5-6% organic
+
+Sources: American Water and Xylem releases (8-K, 28 and 27 October 2026) via SEC EDGAR; Veolia’s nine-month release of 5
+November 2026 as reported by Idéal Investisseur and Securities.io (the release on veolia.com could not be retrieved). Veolia’s organic
+growth is at constant scope and exchange rates, excluding energy prices; EBITDA growth is organic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WATER AND WASTE IN 2026
+
+4 OF 6
+
+Veolia Q3
++5.0%
+
+6.0 The Shares and the Valuations
+
+Paying 30 times for price rises
+
+Exhibit 5. Change in 2026 to 23 December: waste, water and water equipment, and indices (%)
+United Utilities
+American States Water
+Veolia (Paris)
+Essential Utilities
+American Water
+Veralto
+Republic Services
+Ecolab
+Severn Trent
+Stoxx Europe 600
+Waste Management
+S&P 500
+Utilities fund (XLU)
+Casella Waste
+Waste Connections
+20+ year Treasuries (TLT)
+GFL Environmental
+Xylem
+Pentair
+
+−36.8%
+
+−40.0%
+
+−8.3%
+−9.4%
+
+−28.5%
+
+−30.0%
+
+−20.0%
+
+−0.9%
+−1.5%
+
+−10.0%
+
+0.0%
+
++1.5%
+
++27.3%
++21.5%
++21.0%
++20.5%
++16.7%
++16.6%
++16.3%
++16.0%
++14.3%
++10.8%
++8.7%
++7.8%
+
++10.0%
+
++20.0%
+
+equipment
+at the
+bottom
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, in local currency (Veolia in Paris, Severn Trent and
+United Utilities in London, the Stoxx Europe 600 from 30 December); price only. Andra Markets arithmetic.
+
+RSG 34.0x
+XYL 17.9x
+
+The market pays utility-like stability with growth-stock multiples. Republic trades at 34.0 times the
+middle of its 2026 guide of $7.20 to $7.28, Waste Connections at 30.8 times and Waste Management at
+30.2 times their last four quarters of adjusted earnings, all with dividend yields below 2%. Waste
+Connections, the most expensive in 2025, is the laggard: it fell 8.0% on 17 November after a reported
+methane incident at its Chiquita Canyon landfill in California, where the county ordered help for
+residents, and is 12.5% below that day’s high. Waste Management hands over to a new chief executive,
+John Morris, on 4 January. American Water, at 25.0 times this year’s guide and 23.1 times 2027’s with
+a 2.4% yield, is cheaper than the haulers for faster earnings growth. Veolia is the cheapest at 16.0 times
+2025 current earnings with a 4.2% yield, and Xylem at 17.9 times is the cheapest of the American
+names after its guide cut.
+
+WCN −8.0%
+on 17 Nov
+
+Exhibit E. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026 EPS basis
+
+P/E
+
+Dividend yield
+
+Waste Management
+
+$238.90
+
++8.7% $7.91, last 4 quarters adj.
+
+30.2x
+
+1.6%
+
+Republic Services
+
+$246.42
+
++16.3% $7.24, 2026 guide mid
+
+34.0x
+
+1.1%
+
+Waste Connections
+
+$172.65
+
+−1.5% $5.61, last 4 quarters adj.
+
+30.8x
+
+0.9%
+
+American Water
+
+$152.28
+
++16.7% $6.095, 2026 guide mid
+
+25.0x
+
+2.4%
+
+Xylem
+
+$97.35
+
+−28.5% $5.425, 2026 guide mid
+
+17.9x
+
+1.8%
+
+Veolia (Paris)
+
+€35.97
+
++21.0% €2.25, 2025 current EPS
+
+16.0x
+
+4.2%
+
+Sources: Yahoo Finance closes; company releases via SEC EDGAR; Veolia’s 2025 results (26 February 2026, Business Wire). Last four
+quarters: WM $1.93 + $1.81 + $2.02 + $2.15; WCN $1.29 + $4.32 for nine months. Yields annualise the latest quarterly dividend (WM
+$0.945, RSG $0.67, WCN about $0.385 after the 10% raise, AWK $0.895, XYL $0.43) and Veolia’s €1.50. Andra Markets arithmetic.
+
+6.5 Cash Returns
+WM returned
+> 90% of FCF
+
+The investment phase pays out
+
+The haulers are now handing back most of what they earn. Waste Management returned $2.72 billion
+in nine months, more than 90% of its free cash flow, and still plans $2 billion of buybacks this year
+while bringing leverage back to 2.5 to 3.0 times. Republic returned $1.43 billion and spent $1.12
+billion on acquisitions; Waste Connections bought back more than $1 billion of stock, 2.5% of its
+shares, and raised its dividend for the sixteenth year running. The water companies are on the other
+side of the ledger: American Water will spend $3.7 billion this year and $4.1 billion in 2027, which it
+must fund partly with debt at today’s yields, and Veolia’s net debt rose by €5.8 billion in nine months.
+For a hauler a higher yield is a cost of capital; for a water utility it is also a cost of building.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WATER AND WASTE IN 2026
+
+5 OF 6
+
+RSG $5bn
+for 2027-29
+
+7.0 Our Reading
+prefer RSG
+and AWK
+
+Own the price setters
+
+The year showed that ‘defensive’ means two different things. A regulated utility’s price is set by a
+commission and its shares trade on the bond market; a hauler sets its own price and its shares trade on
+that price. We prefer Republic Services, whose open-market pricing is the strongest of the three and
+which has raised its guidance and set a $5 billion buyback for the next three years, and American
+Water, which earns returns of 9.7% to 10.2% on a rate base growing 8% a year, trades below the
+haulers’ multiples and should close its merger in the spring. Waste Management is fairly priced into its
+change of chief executive, and Waste Connections needs Chiquita Canyon resolved first. Veolia is
+cheap but carries more debt after Clean Earth. Xylem’s orders are growing faster than its revenue, so
+the next guide could surprise upward, but we would wait for it. What would change our mind: hauler
+volumes falling more than 2%, which would mean a recession in the commercial customer, or a rate
+case cut below a 9.5% return. The risk to the whole group is a 10-year yield well above 5.3%, its
+October high, after the Fed meets on 26-27 January with a hike largely priced (Andra Markets 2026305).
+Exhibit F. The calendar into February
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+New Illinois and California water rates take effect
+
+$99m of annual revenue
+
+4 Jan 2027
+
+John Morris becomes Waste Management CEO
+
+pricing and buyback
+discipline
+
+13 Jan 2027
+
+US consumer prices, December
+
+price-to-cost spread
+
+26-27 Jan 2027
+
+FOMC meeting
+
+a third hike; the 10-year
+
+Late Jan to Feb
+2027
+
+Q4 results and 2027 guides: WM, RSG, WCN, AWK, XYL;
+Veolia’s full year
+
+price, volume and EPS for
+2027
+
+By end Q1 2027
+
+American Water and Essential Utilities close
+
+PA, NC and TX approvals
+
+Sources: American Water 8-Ks and Rule 425 filings; Waste Management 8-K of 26 August 2026; Andra Markets 2026-305 (FOMC).
+Results dates are expected from each company’s usual timing and are not yet announced.
+
+reading: the haulers set their own price and shrugged off a 5% bond.
+own republic and american water; wait on xylem until orders turn into
+revenue
+Methodology and Source Notes
+Method. This report is based on the third-quarter releases of Waste Management (27 October), Republic Services (29 October), Waste
+Connections (21 October), American Water (28 October) and Xylem (27 October), their fourth-quarter 2025 releases and Waste
+Management’s first- and second-quarter 2026 releases, American Water’s 8-Ks on rate decisions and the merger (5 and 30 November,
+22 December) and Rule 425 filings, Waste Management’s 8-K on its CEO succession (26 August) and Xylem’s buyback 8-K (13
+November), all via SEC EDGAR. Yields are the US Treasury daily par curve and FRED; share prices are Yahoo Finance closes, price
+only. The yield sensitivities are our regressions of daily returns. Secondary: Veolia’s nine-month figures (Idéal Investisseur,
+Securities.io) and 2025 results (Business Wire), as veolia.com could not be reached; the Chiquita Canyon incident behind Waste
+Connections’ fall of 17 November (Weiss Ratings, citing Los Angeles County), which the company has not addressed in a filing. New
+since Andra Markets 2026-189 (power and utilities, 11 December) and 2026-355 (European utilities), which covered neither water nor
+waste: the haulers’ pricing, three rate decisions and the New Jersey merger approval; 2026-362 and 2026-288 are cited for the
+dividend and staples context. Exhibit 2 mixes each company’s own definitions. Data as of 24 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Waste Management, Republic Services, Waste Connections, American Water Works, Xylem (8-K, 10-Q and Rule
+425 via SEC EDGAR); Veolia; US Treasury; FRED; Yahoo Finance; Weiss Ratings; Andra Markets 2026-189, 2026-288, 2026-305,
+2026-355, 2026-362 and 2026-370.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WATER AND WASTE IN 2026
+
+6 OF 6
+
+changes our
+mind: volume
+below −2%

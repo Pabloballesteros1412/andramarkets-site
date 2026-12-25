@@ -1,0 +1,1002 @@
+Andra Markets · Global Markets Research
+Equities · Social Media
+
+Thematic Research
+Report No. 2026-426 · Thursday, 24 December 2026
+
+Analysis · Social media beyond Meta in 2026, closes of Wednesday 23 December
+
+Growing Revenue, Shrinking
+Shares: Social Media Beyond
+Meta in 2026
+Snap, Pinterest and Reddit all grew revenue by double digits in 2026 and all three ended
+the year lower, while Meta rose. AI search took traffic from Reddit, brand budgets left
+Snap, Pinterest missed its own guide, and governments began to keep children off social
+apps altogether. TikTok, now a US joint venture, stayed the largest rival. This report reads
+the users, the advertising, AI, the rules on children, the results and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The three listed challengers to Meta are down between 21% and 50% this year
+
+META
++10.6%
+
+against a 10.6% rise for Meta and 7.8% for the S&P 500. The businesses did better than the shares.
+Reddit’s revenue rose 53% in the third quarter, at a 45% EBITDA margin, but it lost Google search
+traffic and warned that daily users could fall by a low double-digit percentage in the fourth quarter; the
+shares fell 29.2% the next day and closed at $115.46, down 49.8%. Snap grew 14% and returned to a
+quarterly profit, though advertising grew only 4% and subscriptions did the rest; it is down 27.9%.
+Pinterest grew 12%, missed its own range and is down 21.0% after buying back $2.0 billion of stock.
+TikTok’s US business now belongs to a venture in which Oracle, Silver Lake and MGX hold 15%
+each. Users are still growing; the value of each one is in question. Snap and Pinterest trade near 8 times
+EBITDA, Reddit 13 times; we prefer Pinterest.
+Reddit revenue, Q3
+
+Snap advertising, Q3
+
+Pinterest revenue, Q3
+
+Three shares, 2026
+
++53%
+
++4%
+
++12%
+
+−21% to −50%
+
+$895m; 45% EBITDA
+margin
+
+other revenue +84%
+
+below its $1.19-1.21bn
+guide
+
+S&P 500 +7.8%
+
+RDDT
+−29.2%
+on 30 Oct
+
+SNAP ads
+only +4%
+
+Exhibit 1. Snap, Pinterest and Reddit against Meta, Alphabet and the S&P 500 in 2026 (31 December 2025 = 100),
+with the three challengers’ gap to the S&P 500 in points
+SNAP 72
+
+PINS 79
+
+RDDT 50
+
+META 111
+
+GOOGL 92
+
+RDDT low
+20 Nov,
+−62.9%
+
+SPX 108
+120
+
+111
+108
+
+100
+
+92
+
+79
+80
+72
+
+60
+
+50
+
+40
+
+challengers
+−40.7 pts
+behind
+
+Challengers minus S&P 500 (pts)
+
+0
+−25
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, prices only. Lower panel: equal-weighted average of
+SNAP, PINS and RDDT, rebased, minus the S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOCIAL MEDIA BEYOND META
+
+1 OF 6
+
+1.0 Users: Still Growing, Less Valuable
+SNAP N. Am.
+98m → 92m
+
+Where the growth is
+
+Every platform added users in 2026; the question is where. Meta reached 3.64 billion daily users in
+September, 3% more than a year earlier (Andra Markets 2026-228). Pinterest had its best year, with
+661 million monthly users in the third quarter, up 10%, and growth in every region. Snap reached 495
+million daily and 977 million monthly users, both up 4%, but all of the gain came from the Rest of the
+World: daily users in North America fell 6% to 92 million and in Europe 1%, the regions where Snap
+earns $11.07 and $3.69 a user against $1.13 elsewhere. From 2027 Snap will report monthly users
+rather than daily ones. Reddit’s daily uniques rose 12% to 130.3 million, but only because of
+international readers; in the United States they fell 2%. TikTok says its US app serves more than 200
+million people. The new users are in the cheaper markets.
+
+PINS
+661m, +10%
+
+Exhibit 2. Users in the third quarter of 2026: change on a year earlier by company and region (%)
+
++13%
+
+Pinterest, Rest of World
+
++12%
+
+Reddit, all
+
++10%
+
+Pinterest, all
+
++9%
+
+Snap, Rest of World
++4%
+
+Pinterest, US & Canada
+
++4%
+
+Snap, all
+
++3%
+
+Meta, all apps
+−1%
+
+Snap, Europe
+
+−2%
+
+Reddit, US
+Snap, North America
+
+the US
+is shrinking
+for two
+
++24%
+
+Reddit, international
+
+−6%
+
+−10%
+
+−5%
+
+0%
+
++5%
+
++10%
+
++15%
+
++20%
+
++25%
+
+Sources: Snap, Pinterest and Reddit third-quarter 2026 releases and Reddit’s shareholder letter (8-Ks of 4 November, 29 October and 29
+October 2026) via SEC EDGAR; Meta from Andra Markets 2026-228. Snap DAU, Pinterest MAU, Reddit DAUq (daily active uniques)
+and Meta daily active people; definitions differ.
+
+Exhibit A. Users and revenue per user, third quarter of 2026
+
+Company
+
+Measure
+
+Users
+
+Change
+
+Revenue per user
+
+Change
+
+Snap
+
+daily users
+
+495m
+
++4%
+
+$3.48
+
++10%
+
+Snap, North America
+
+daily users
+
+92m
+
+−6%
+
+$11.07
+
++20%
+
+Pinterest
+
+monthly users
+
+661m
+
++10%
+
+$1.80
+
++1%
+
+Pinterest, US & Canada
+
+monthly users
+
+107m
+
++4%
+
+$8.38
+
++10%
+
+Reddit
+
+daily uniques
+
+130.3m
+
++12%
+
+$6.87
+
++36%
+
+Reddit, United States
+
+daily uniques
+
+50.7m
+
+−2%
+
+$13.82
+
++53%
+
+Meta
+
+daily people
+
+3.64bn
+
++3%
+
+Sources: company releases and letters via SEC EDGAR as in Exhibit 2; Meta from Andra Markets 2026-228. Revenue per user is
+quarterly revenue divided by average users in each company’s own definition.
+
+2.0 Advertising: Results Win, Brands Leave
+social ads
++21.5%
+in 2026
+
+Who took the budgets
+
+Advertising on social media grew about 21.5% this year, to $454 billion, more than a third of all
+advertising (WPP Media, in Andra Markets 2026-373). Meta took most of it, with ads up 26% to $63.1
+billion in the third quarter. Reddit was the fastest of the rest: advertising rose 54% to $847 million, on
+more impressions and higher prices, and revenue per American user rose 53%. Snap’s advertising grew
+only 4%, to $1.37 billion; it says direct-response campaigns grew strongly while brand advertising
+declined. Pinterest’s revenue rose 12% to $1.17 billion, below the $1.19 to $1.21 billion it had guided
+in August, with Europe flat; it guides to 8% to 12% for the fourth quarter, its slowest. TikTok’s US
+advertising is forecast by eMarketer at about $17 billion this year, more than Snap, Pinterest and
+Reddit together. Advertisers paid for sales they could measure; brand budgets were the first to go.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOCIAL MEDIA BEYOND META
+
+2 OF 6
+
+PINS missed
+its own
+range
+
+Exhibit 3. Revenue growth in the third quarter of 2026 on a year earlier, by company and line (%)
+
+SNAP: the
+growth is
+subscriptions
+
++84.3%
+
+Snap, other (subscriptions)
++54.2%
+
+Reddit, advertising
++26.0%
+
+Meta, advertising
++14.3%
+
+Snap, total
+
++11.9%
+
+Pinterest, total
+
++9.0%
+
+YouTube, advertising
+
++4.2%
+
+Snap, advertising
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Sources: Snap 10-Q and release (advertising $1,372.8m, other $349.7m), Pinterest release (total revenue, almost all advertising), Reddit
+10-Q (advertising $847.0m), via SEC EDGAR; Meta and YouTube from Andra Markets 2026-228 and 2026-373.
+
+3.0 AI Search and Licensing
+> 1m
+referrals a
+week lost
+
+Reddit’s traffic problem
+
+AI answers changed where social traffic comes from. Reddit’s pages ranked high in Google, and as
+Google answered more queries itself (Andra Markets 2026-266) the visits fell: Reddit says search
+referrals were down meaningfully in the third quarter and by more than a million a week in October,
+mostly from logged-out readers on the web. US daily uniques fell from 53.5 million in the first quarter
+to 50.7 million in the third; logged-in users, who bring over 80% of the money, still grew. Reddit’s
+answer is to require log-in, tested in some markets from the fourth quarter, which also protects the data
+it licenses to AI companies: other revenue, mostly licensing, rose 35% to $48 million, with $62.4
+million of long-term contracts still to recognise. Pinterest cut under 15% of its staff in January to move
+people to AI, and Snap cut 16% in April; AI is a cost saving for the apps and a traffic risk for Reddit.
+
+logged-in
+53.5m, +7%
+
+Exhibit 4. Reddit daily active uniques by quarter, United States and international (million)
+United States
+80.0
+60.0
+
+US −2.8m
+since Q1
+
+International
+
+52.5
+
+51.6
+
+77.1
+
+73.3
+
+68.9
+
+64.4
+
+53.5
+
+79.6
+
+53.2
+
+50.7
+
+40.0
+20.0
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Reddit shareholder letters for the third and fourth quarters of 2025 and the first three quarters of 2026 (8-K exhibits 99.2) via
+SEC EDGAR. Average daily active uniques in each quarter.
+
+4.0 TikTok’s American Joint Venture
+
+Same app, new owners
+
+Exhibit B. TikTok USDS Joint Venture: what changed and what did not
+
+Item
+
+Detail
+
+Source
+
+Managing investors
+
+Oracle, Silver Lake, MGX: 15% each
+
+press, Oracle 10-Q (15%)
+
+ByteDance
+
+19.9%; global entities keep ads and e-commerce
+
+press
+
+Algorithm and data
+
+retrained on US data, held in Oracle cloud
+
+press
+
+Users
+
+more than 200 million in the US
+
+company, at closing
+
+Value
+
+≈ $14bn (Vance); $30-35bn (analysts)
+
+press
+
+US advertising
+
+≈ $17bn in 2026 (eMarketer)
+
+Digiday
+
+Sources: Oracle 10-Q for the quarter to 30 November 2026 via SEC EDGAR (15% equity-method stake; $2.5 billion of non-marketable
+investments); MacRumors, Fortune, eMarketer and Digiday reports of January 2026. Not checked against the venture’s own documents,
+which are not public.
+
+ORCL 15%,
+$2.5bn of
+unlisted
+stakes
+
+The rival that does not trade is still the largest. In January ByteDance completed the sale of a majority
+of TikTok’s US business to a new company, TikTok USDS Joint Venture: Oracle, Silver Lake and Abu
+Dhabi’s MGX hold 15% each, affiliates of existing ByteDance investors just over 30% and ByteDance
+19.9%, under the 20% the 2024 law allows. The venture runs data, moderation and a copy of the
+algorithm retrained on American data in Oracle’s cloud, under Adam Presser; ByteDance’s global
+companies still sell the advertising and run the shop. The price was never disclosed. The Vice President
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOCIAL MEDIA BEYOND META
+
+3 OF 6
+
+put it at about $14 billion, against analysts’ $30 to $35 billion. Oracle’s 10-Q of 15 December says
+most of its $2.5 billion of unlisted investments is its 15% stake, which points to the lower figure. The
+ban is gone; the competitor is unchanged.
+
+5.0 Keeping Children Off
+4.7m
+accounts in
+Australia
+
+From fines to bans
+
+2026 was the year rules on children became bans. Australia’s minimum age of 16 took effect on 10
+December 2025, and platforms restricted 4.7 million accounts in its first weeks; Meta says it had
+removed 1.53 million by 30 November, yet the regulator found most teenagers still online in March,
+and Reddit is challenging the law in court. The United Kingdom announced in December a ban for
+under-16s from 26 May 2027, with fines of up to 10% of worldwide revenue; Greece and Indonesia
+have their own. In America the cost is in court. Meta paid $9.89 billion to settle with state attorneys
+general in August (2026-228), and Snap settled the first four bellwether trials over teen harm in Los
+Angeles and the first school-district case; more trials start in February and March 2027, and the
+European Commission is investigating Snap over minors. Snap, with the youngest users, has the most
+to lose. Teen users are becoming a liability, not an asset.
+
+UK ban
+26 May 2027
+
+Exhibit C. Rules and cases on children’s use of social media, as of December 2026
+
+Where
+
+Rule or case
+
+Status
+
+Australia
+
+no accounts under 16; fines to A$49.5m
+
+in force since 10 Dec 2025
+
+United Kingdom
+
+no accounts under 16; fines to 10% of revenue
+
+from 26 May 2027
+
+Greece, Indonesia
+
+under-15 and under-16 limits
+
+passed or in force
+
+European Union
+
+DSA proceedings on minors (Snap and others)
+
+under investigation
+
+US states
+
+Meta settlement with attorneys general
+
+$9.89bn, August 2026
+
+California courts
+
+teen-harm bellwether trials (JCCP)
+
+Snap settled four; next Mar 2027
+
+Sources: Snap and Reddit 10-Qs for the third quarter of 2026 via SEC EDGAR; Andra Markets 2026-228; eSafety Commissioner and
+Meta statements; Al Jazeera report of 9 December 2026 for the UK, Greek and Indonesian rules (not checked against the legislation).
+
+6.0 Results: Profitable, at Last
+SNAP net
++$56m
+
+Margins and buybacks
+
+Lower costs carried the profits. Snap made net income of $56 million in the third quarter, after a 16%
+headcount cut, and its adjusted EBITDA margin rose to 22% from 12%; it guides to $1.95 to $1.985
+billion of revenue and $490 to $525 million of EBITDA for the fourth quarter. Reddit earned $283
+million, 32% of revenue, and expects $1.00 to $1.03 billion of revenue, up about 40%. Pinterest’s
+margin held at 29% while net income fell to $22 million, but it shrank its share count: helped by a $1
+billion convertible bought by Elliott in March, it repurchased $2.0 billion of stock in nine months, and
+diluted shares fell 16% to 583 million. In September and November it widened the change-in-control
+terms of its executive severance plan. The market answered each quarter with a large move, mostly
+down. The results improved; the guides did not.
+Exhibit 5. Adjusted EBITDA margin, third quarter of 2025 and 2026 (%)
+Q3 2025
+
+SNAP +10
+points
+
+Q3 2026
+
+50.0%
+
+44.9%
+40.3%
+
+40.0%
+29.2%
+
+30.0%
+
+28.9%
+
+22.2%
+
+20.0%
+12.1%
+
+10.0%
+0.0%
+
+Snap
+
+Pinterest
+
+Reddit
+
+Sources: Snap, Pinterest and Reddit third-quarter 2026 releases via SEC EDGAR. Adjusted EBITDA as each company defines it, divided
+by revenue.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOCIAL MEDIA BEYOND META
+
+PINS shares
+695m →
+583m
+
+4 OF 6
+
+Exhibit 6. Share-price change on the trading day after each 2026 results release (%)
++14.9%
+
+Snap, Q2 (4 Aug)
+
++13.1%
+
+Reddit, Q1 (1 May)
+
+9 of 12
+lower
+
++2.8%
+
+Pinterest, Q1 (1 May)
+Snap, Q1 (7 May)
+
+−2.1%
+
+Pinterest, Q3 (30 Oct)
+
+−2.8%
+−7.4%
+
+Reddit, Q4 (6 Feb)
+
+−8.7%
+
+Pinterest, Q2 (5 Aug)
+Snap, Q4 (5 Feb)
+
+−13.4%
+
+Snap, Q3 (5 Nov)
+
+−14.0%
+−16.8%
+
+Pinterest, Q4 (13 Feb)
+
+−21.0%
+
+Reddit, Q2 (31 Jul)
+−29.2%
+
+Reddit, Q3 (30 Oct)
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, close of the release day to the next close. Andra Markets arithmetic. Q4 2025 results were released in
+February 2026.
+
+7.0 Valuation and Our Reading
+SNAP 7.8x,
+PINS 7.9x
+
+Eight times EBITDA
+
+At these prices the market values the three as if growth were ending. Snap, at $5.82, is worth $10.0
+billion, about 7.8 times our 2026 EBITDA of $1.37 billion with net debt; Pinterest, at $20.46, is worth
+$11.7 billion, 7.9 times $1.42 billion, after buying back a sixth of itself. Reddit, at $115.46 and $22.3
+billion, trades at 12.8 times $1.51 billion and 22 times trailing net income, with $3.0 billion of cash and
+no debt; it is the fastest grower and the most exposed to Google. Meta, at about 22 times earnings, is
+dearer than all three. We prefer Pinterest: users are growing everywhere, the share count is falling and
+the price assumes the fourth-quarter slowdown lasts. Snap is cheap but its advertising barely grows and
+its users are the ones the new laws target. Reddit is the best business and the hardest to value until login replaces search. The risks: a weak 2027 for advertising, and bans spreading from Australia and
+Britain to the United States.
+
+RDDT 12.8x
+EBITDA
+
+Exhibit D. Social media valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value
+
+EV / 2026 EBITDA
+
+2026 revenue
+
+Snap
+
+$5.82
+
+−27.9%
+
+$10.0bn
+
+7.8x
+
+$6.82bn, +15%
+
+Pinterest
+
+$20.46
+
+−21.0%
+
+$11.7bn
+
+7.9x
+
+$4.81bn, +14%
+
+Reddit
+
+$115.46
+
+−49.8%
+
+$22.3bn
+
+12.8x
+
+$3.38bn, +53%
+
+Meta
+
+$730.22
+
++10.6%
+
+≈ 22x LTM EPS ex charge
+
+Q3 +26%
+
+TikTok USDS JV
+
+unlisted
+
+≈ $14bn
+
+US ads ≈ $17bn
+
+Sources: Yahoo Finance closes; shares from 10-Q covers (Snap 1,726.6m, Pinterest 573.5m, Reddit 193.1m); 2026 EBITDA and revenue
+are nine months plus the midpoint of each fourth-quarter guide; Snap net debt $0.7bn, Pinterest net cash $0.5bn after its $1.0bn
+convertible, Reddit cash $3.0bn. Meta multiple from Andra Markets 2026-228 and 2026-373; TikTok figures as in Exhibit B. Andra
+Markets arithmetic.
+
+Exhibit 7. Change in 2026 to 23 December: social media and the market (%)
+
++31.4%
+
+Match Group
++10.6%
+
+Meta
+
++7.8%
+
+S&P 500
+−0.9%
+
+Comm. services (XLC)
+
+−7.5%
+
+Alphabet
+−21.0%
+
+Pinterest
+
+−27.9%
+
+Snap
+
+−39.6%
+
+Oracle
+
+−49.8%
+
+Reddit
+Trump Media
+
+dating apps
+beat the
+feeds
+
++68.6%
+
+Bumble
+
+−84.0%
+
+−100.0%
+
+−75.0%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, prices only. XLC is the Communication Services Select
+Sector fund; DJT is Trump Media & Technology Group. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOCIAL MEDIA BEYOND META
+
+5 OF 6
+
+8.0 2027: What Would Change Our View
+SNAP:
+MAU from
+Q1 2027
+
+Three tests
+
+Three things would change our reading. For Reddit, the number of logged-in users after the log-in
+tests: if they keep growing while search visits fall, 13 times EBITDA is cheap. For Snap, advertising
+growth above the 4% of the third quarter once Sponsored Snaps and the Map reach more advertisers,
+since subscriptions cannot carry the company. For Pinterest, a return to its own guide. Snap will also
+change its main measure to monthly users, which hides the North American decline the daily figure
+shows. The fourth-quarter guides already point to slower growth at Pinterest and Reddit, and Snap’s
+first-quarter guide in February left out revenue from a Perplexity integration that the two had not
+agreed, a reminder that AI partners pay only when they get distribution. In each case the test is revenue
+per user, not users.
+Exhibit 8. Revenue growth on a year earlier: third quarter of 2026 and the midpoint of the fourth-quarter guide
+(%)
+Q3 2026, actual
+
+Q4 2026, guide midpoint
+
+60.0%
+
+53.0%
+39.8%
+
+40.0%
+
+20.0%
+
+14.6%
+
+14.3%
+
+0.0%
+
+11.9%
+
+Snap
+
+9.9%
+
+Pinterest
+
+Reddit
+
+Sources: Snap (4 November), Pinterest (29 October) and Reddit (29 October) third-quarter releases and guidance via SEC EDGAR;
+fourth-quarter 2025 revenue of $1,716m, $1,319m and $726m. Andra Markets arithmetic.
+
+Exhibit E. What to watch in the first quarter of 2027
+
+When
+
+Event
+
+What to look for
+
+Late Jan
+
+Meta fourth-quarter results
+
+ad growth after the World Cup
+
+Early Feb
+
+Snap, Pinterest, Reddit Q4 results
+
+Reddit users after log-in; Snap ads; Pinterest guide
+
+Feb - Mar 2027
+
+school-district and JCCP trials
+
+Snap’s exposure in court
+
+Q1 2027
+
+Snap’s first report on monthly users
+
+North America no longer shown
+
+26 May 2027
+
+UK under-16 ban takes effect
+
+account losses in a large ad market
+
+Sources: company filings cited above; typical reporting dates, not all confirmed; UK date as reported.
+
+reading: the users grew, the value per user did not. prefer pinterest, own
+reddit only on proof of logged-in growth, avoid snap until its advertising
+grows
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: Snap’s 8-Ks of 4 February, 15 April, 8 September and 4
+November 2026 and its 10-Q for the third quarter; Pinterest’s 8-Ks of 27 January, 12 February, 3 March, 4 May, 4 August, 5 and 15
+October, 29 October and 23 November and its 10-Q; Reddit’s releases and shareholder letters for each quarter and its 10-Q; Oracle’s
+10-Q to 30 November. Meta, Alphabet and the WPP Media forecast are those of Andra Markets 2026-228, 2026-266 and 2026-373.
+Secondary: the TikTok joint venture’s terms, users and value, eMarketer’s TikTok advertising forecast, Australia’s account figures and
+the UK, Greek and Indonesian rules (press and regulator reports). 2026 EBITDA, multiples, market values and returns are Andra
+Markets arithmetic; share prices are Yahoo Finance closes, price only. Data as of 24 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Snap, Pinterest, Reddit, Oracle (8-K, 10-Q via SEC EDGAR); eSafety Commissioner; Meta; MacRumors, Fortune,
+Digiday, Al Jazeera; Yahoo Finance; Andra Markets 2026-228, 2026-266 and 2026-373.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOCIAL MEDIA BEYOND META
+
+6 OF 6
+
+RDDT
+53% → 40%

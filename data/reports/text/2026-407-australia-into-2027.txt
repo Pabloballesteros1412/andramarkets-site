@@ -1,0 +1,934 @@
+Andra Markets · Global Markets Research
+Macro · Australia
+
+Thematic Research
+Report No. 2026-407 · Thursday, 24 December 2026
+
+Outlook · The RBA, inflation, jobs, housing, China and iron ore, bonds, the Australian dollar and the ASX
+
+Australia into 2027: Restrictive
+for a Time, Then the First Cut
+The Reserve Bank has stopped at 4.85% with inflation near 5% and house prices falling
+faster than it expected. Its minutes show a board waiting, markets now price cuts, and
+Australian yields have fallen below US ones. This report reads what is new since our
+December note and sets out 2027.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Australia ends 2026 with the highest policy rate among the large commodity
+CPI 4.9%
+TM 3.8%
+
+economies and a market that expects it to fall. The minutes of the 8 December meeting, published on
+22 December, show a unanimous hold at 4.85%, a board judging policy ‘restrictive’ and markets
+pricing almost 50 basis points of cuts in 2027. Inflation is the obstacle: 4.9% in October, trimmed
+mean 3.8%, and the bank sees it above 3% for most of next year. Unemployment fell to 4.8% in
+November, but full-time jobs fell by 42,000. Home values are 8.5% below their April peak. The tenyear bond now yields less than the US Treasury, the Australian dollar is 2.9% weaker this year at
+US$0.6505 and the ASX 200 is up 2.9%. We expect a hold until the second half and one cut, to 4.60%,
+by the end of 2027.
+RBA cash rate
+
+CPI inflation, October
+
+Unemployment, November
+
+Australian dollar, 2026
+
+4.85%
+
+4.9%
+
+4.8%
+
+−2.9%
+
+held 8 Dec, unanimous;
++125 bp in 2026
+
+monthly; trimmed mean
+3.8%
+
+4.9% in October; 4.3% a
+year earlier
+
+US$0.6505, 23 Dec;
+−10.3% from May high
+
+Exhibit 1. The Australian dollar in US dollars since January 2025, with the RBA’s trade-weighted index below (%
+change from 31 December 2025)
+AUD/USD (R1) 0.650
+
+0.700
+
+0.650
+0.650
+
+0.600
+
+Trade-weighted index, % change from 31 Dec 2025
+
+TWI 67.3
+→ 61.0
+(−1.9% in
+2026)
+
+5%
+0%
+−5%
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO/RBA, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (AUDUSD=X), 2 January 2025 to 23 December 2026; Reserve Bank of Australia, statistical table
+F11.1, trade-weighted index at 4pm Sydney time (62.2 on 31 December 2025). Days on which both are published. Andra Markets
+arithmetic.
+
+1.0 Inflation Is Still the Problem
+TM 2.9%
+→ 3.7%
+
+Above 3% for most of 2027
+
+Unlike Canada, Australia has an inflation problem that is not only oil. The monthly index rose 4.9% in
+the year to October and the trimmed mean 3.8% (Andra Markets 2026-179); on the quarterly series the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUSTRALIA INTO 2027
+
+1 OF 6
+
+hold
+4.85%
+
+one cut
+in H2
+
+high 0.7255
+mid-May
+
+trimmed mean has risen in every quarter of 2026, from 2.9% a year earlier to 3.7% in the September
+quarter. The minutes add the detail. The board saw ‘greater-than-expected pass-through of conflictrelated costs’, especially to new dwellings, market services inflation still high, partly as firms reset
+prices when card surcharges were banned, and short-term inflation expectations rising with fuel. The
+staff’s annual review found that inflation had come in about a percentage point above their forecast of
+a year ago, half of it from the Middle East and most of the rest from domestic capacity pressure. That
+is the admission that matters: the bank tightened late, and it explains why it will not cut while the
+trimmed mean is near 4%.
+
+forecast miss
+~1 point
+
+Exhibit A. Australia in numbers: the latest reading against a year earlier
+
+Measure
+
+Latest Period
+
+A year earlier
+
+Change
+
+CPI inflation, quarterly series
+
+3.9% Q3 2026
+
+3.2%
+
++0.7pt
+
+Trimmed mean, quarterly series
+
+3.7% Q3 2026
+
+2.9%
+
++0.8pt
+
+CPI / trimmed mean, monthly
+
+4.9% / 3.8% Oct 2026
+
+n/a
+
+n/a
+
+Real GDP, on the quarter / year
+
+0.3% / 1.9% Q3 2026
+
+n/a
+
+n/a
+
+4.8% Nov 2026
+
+4.3%
+
++0.5pt
+
++108,600 Nov 2026
+
+n/a
+
++0.7%
+
+Cotality home values, on the year
+
+−5.8% Nov 2026
+
+n/a
+
+n/a
+
+RBA cash rate
+
+4.85% 23 Dec 2026
+
+3.60%
+
++125bp
+
+4.47% / 4.67% 16 Dec 2026
+
+4.06% / 4.74%
+
++41 / −7bp
+
+Unemployment rate
+Employment, on the year
+
+Two-year / ten-year AGS yield
+
+Sources: RBA statistical tables G1 (CPI, ABS data), H5 (labour force, ABS data), F1 and F2; ABS monthly CPI for October and national
+accounts for Q3 as reported in Andra Markets 2026-179; Cotality via news reports of 16 December. ‘A year earlier’ is Q3 2025,
+November 2025 or 31 December 2025 for market rates; F2 yields run to 16 December, the latest published.
+
+Exhibit 2. Consumer prices and the trimmed mean, through the year to each quarter, 2023 to the September quarter
+of 2026 (%)
+CPI
+
+Trimmed mean
+
+Q3: CPI 3.9%,
+trimmed
+mean 3.7%
+
+7.0%
+6.0%
+5.0%
+4.0%
+3.0%
+
+3.7%
+top of target band
+
+2.0%
+Q1 23
+
+Q3 23
+
+Q1 24
+
+Q3 24
+
+Q1 25
+
+Q3 25
+
+Q1 26
+
+Q3 26
+
+Source: Reserve Bank of Australia, statistical table G1 (ABS consumer price index; year-ended inflation and year-ended trimmed mean).
+
+2.0 The RBA Waits, Markets Price Cuts
+‘ready to
+adjust policy
+in either
+direction’
+
+Minutes of 22 December
+
+The December statement told us the board held; the minutes tell us how it thinks about 2027. Members
+judged the cash rate ‘clearly above’ every staff estimate of neutral and expressed ‘a degree of
+confidence’ that 4.85% ‘might be sufficient’, while noting that the September and November hikes
+have barely reached the economy. They also recorded that market pricing had swung from a possible
+hike in 2027 before the November meeting to ‘no further increases in the cash rate and almost 50 basis
+points of cuts over 2027’, a change they attributed to the three dissents in November and weaker jobs
+data. The bond market has moved further. The two-year government yield has fallen from 5.06% on 28
+September to 4.47% on 16 December, 38 basis points below the cash rate, and the ten-year from 5.41%
+to 4.67%. The board kept both doors open, promising to be ‘ready to adjust policy in either direction’,
+and it next meets in February with new forecasts and the December-quarter inflation figures in hand.
+Michele Bullock’s board has one more reason for patience: the staff’s annual review lists the lessons of
+2026, including the need to understand how global supply shocks reach domestic prices and how AI
+may change the economy’s supply capacity. A bank that has just been surprised by a point of inflation
+will want two quarters of evidence before it cuts, and the first of those, the December quarter, will not
+be published until late January.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUSTRALIA INTO 2027
+
+2 OF 6
+
+2y 5.06%
+(28 Sep)
+→ 4.47%
+
+Exhibit 3. The RBA cash rate and two- and ten-year Australian government bond yields since January 2025 (%)
+10-year AGS
+
+2-year AGS
+
+Cash rate
+
+5.50%
+5.00%
+
+4.85%
+4.67%
+4.47%
+
+4.50%
+
+2y below
+cash: −38bp
+
+4.00%
+3.50%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Reserve Bank of Australia, statistical tables F1 (cash rate target) and F2 (government bond yields), every second business day, 2
+January 2025 to 16 December 2026, the latest F2 observation published.
+
+3.0 Jobs: Fewer Full-Time, More Unemployed
+full-time
+−41,900
+
+4.1% in January, 4.8% now
+
+The labour market has turned faster than the bank expected. Unemployment rose from 4.1% in January
+to 4.9% in October, the highest since 2021, and the minutes concede it ‘had risen faster than expected’.
+November’s survey, released on 17 December, was better on the surface: unemployment fell to 4.8%
+against 4.9% expected and employment rose 17,900. Underneath, full-time jobs fell by about 42,000
+while part-time jobs rose, and employment has dropped in four of the past eight months. Employment
+is still 108,600 higher than a year ago, 0.7%, slower than the working-age population. Wages are the
+counterweight: the wage price index rose faster than the staff expected in the September quarter, and
+the board debated whether that reflects higher inflation expectations or a higher NAIRU. The
+government’s mid-year update expects unemployment of 5% by June 2027 and 5¼% by June 2028. A
+softening jobs market with firm wages is the mix that keeps the bank on hold rather than cutting.
+
+MYEFO: 5¼%
+by mid-2028
+
+Exhibit 4. Monthly change in employment, January to November 2026 (thousands)
+
+four falls
+in eight
+months
+
++75
+
+50
+
++31
+
++21
+
++32
+
++20
+
++23
+
++18
+
+0
+−24
+
+−50
+
+−43
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+−44
+
+−44
+
+Sep
+
+Oct
+
+Nov
+
+Source: Reserve Bank of Australia, statistical table H5 (ABS Labour Force, seasonally adjusted employment), to the November survey
+released on 17 December 2026. Andra Markets arithmetic.
+
+Exhibit B. The housing downturn in numbers
+
+Measure
+
+Latest Note
+
+National home values, November
+
+−1.7% eighth monthly fall; −8.5% from peak
+
+National, on the year
+
+−5.8% largest downturn since the mid-1980s
+
+Combined capitals / regions, on the year
+Total value of residential property
+
+−7.8% / +0.5% Sydney −11.7%
+A$11.7tn rents +4.7% on the year
+
+Major banks’ expected fall, 2026 / 2027
+
+−8.5% / −2.5% recovery from H2 2027
+
+Scheduled mortgage payments
+
+a little over 10% of disposable income; above 2024 peak
+
+Sources: Cotality home value index for November as reported by InDaily/AAP and others, 16 December 2026 (secondary); Australian
+Treasury, Mid-Year Economic and Fiscal Outlook 2026–27, Part 2; RBA minutes of the 8 December meeting.
+
+4.0 Housing: The Sharpest Fall in Decades
+Sydney
+−11.7% y/y
+
+−8.5% from the April peak
+
+Rates and tax have hit housing together. Cotality’s national index fell 1.7% in November, leaving
+values 5.8% lower than a year earlier and 8.5% below the April peak; the capitals are down 7.8% on
+the year and Sydney 11.7%, while regional Australia is still 0.5% higher. Brisbane and Perth fell 7.5%
+and 7.2% in three months, and Brisbane vendors are discounting by 6.5%. The second force is policy.
+The May budget limits negative gearing to new builds and replaces the 50% capital gains discount with
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUSTRALIA INTO 2027
+
+3 OF 6
+
+indexation and a 30% minimum tax from 1 July 2027, with existing investments grandfathered, and the
+minutes note that investor loan commitments have fallen ‘more significantly’ than in past tightening
+phases. Scheduled mortgage payments now take a little over 10% of disposable income, above the
+2024 peak, but about 40% of borrowers hold two or more years of buffers. Because most Australian
+mortgages are variable, the pain is fast and broad, and that is the strongest argument for a cut in 2027.
+The banks expect a further fall of 2.5% through 2027 and a recovery from the second half, according to
+the forecasts compiled in the mid-year update.
+
+5.0 China and Iron Ore
+steel
+67.88Mt
+−2.9%
+
+Less steel, more ore
+
+China is the other half of the outlook, and it is not helping. Its statistics bureau reported on 17
+December that crude steel output fell 2.9% on the year in November, to 67.88 million tonnes, and 3.1%
+in the first eleven months, while cement output fell 11.9%; industrial output overall rose 4.6%, with
+manufacturing up 4.8%: China is making more goods, not more buildings. Iron ore futures closed at
+$88.89 a tonne on Wednesday, 17.0% lower this year, and Rio Tinto’s Simandou adds tonnes through
+2027 (Andra Markets 2026-312). The Treasury’s mid-year update assumes ore falls to US$60 FOB by
+the end of 2027, far below our desk’s $78–92 range for the first half, and the Office of the Chief
+Economist sees $78 for 2027. Other exports are firmer: Brent is 49% higher this year at $90.65, while
+copper is 3.9% lower. Australia’s terms of trade are holding up on energy, but the ore that pays for the
+budget is falling.
+Exhibit C. Australia’s export prices and China’s demand
+
+Measure
+
+Latest
+
+Change Note
+
+Iron ore futures, $/t (23 Dec)
+
+88.89
+
+−17.0% in 2026; −20% from May high
+
+Brent crude, $/bbl (23 Dec)
+
+90.65
+
++49.0% in 2026
+
+COMEX copper, $/lb (23 Dec)
+
+5.41
+
+−3.9% in 2026
+
+China crude steel, Nov (Mt)
+
+67.88
+
+−2.9% Jan–Nov 864.0 Mt, −3.1%
+
+China industrial output, Nov
+
++4.6%
+
+n/a cement −11.9%
+
+MYEFO iron ore assumption
+
+US$60
+
+n/a FOB, by Q4 2027
+
+Sources: Yahoo Finance (TIO=F, BZ=F, HG=F), changes from 31 December 2025; National Bureau of Statistics of China, ‘Industrial
+Production Operation in November 2026’, 17 December; Australian Treasury, MYEFO 2026–27; Andra Markets 2026-312.
+
+5.5 Canberra Saves, Slowly
+net saves
+A$13.2bn
+
+tax change
+1 Jul 2027
+
+A$25.1bn deficit, 0.8% of GDP
+
+Fiscal policy is leaning against inflation, if gently. The mid-year update, published in December, cuts
+the 2026–27 deficit by A$6.5 billion to A$25.1 billion, or 0.8% of GDP, by banking higher tax receipts
+and A$13.2 billion of net savings, including pushing infrastructure spending beyond the forward
+estimates and freezing NDIS price caps. The later years are worse: deficits widen to A$46.6 billion in
+2028–29 as unemployment rises and income tax receipts are revised down by A$21.1 billion, and gross
+debt rises from 33.2% of GDP to 36.2%. Treasury expects growth of 1½% in 2026–27 and 1¾% in
+2027–28 and inflation of 3½% in the year to June 2027. Its exchange-rate assumption of 68 US cents is
+already three cents too high.
+Exhibit D. The mid-year update: fiscal path and forecasts
+
+Fiscal year
+
+2026–27
+
+2027–28
+
+2028–29
+
+2029–30
+
+Underlying cash balance (A$bn)
+
+−25.1
+
+−34.2
+
+−46.6
+
+−29.8
+
+Balance (% of GDP)
+
+−0.8
+
+−1.1
+
+−1.4
+
+−0.9
+
+Gross debt (% of GDP)
+
+33.2
+
+35.1
+
+36.3
+
+36.2
+
+Real GDP growth
+
+1½%
+
+1¾%
+
+2½%
+
+2½%
+
+CPI, year to June quarter
+
+3½%
+
+2½%
+
+2½%
+
+2½%
+
+5%
+
+5¼%
+
+5%
+
+4½%
+
+Unemployment rate, June quarter
+
+Source: Australian Treasury, Mid-Year Economic and Fiscal Outlook 2026–27, Tables 1.1 and 1.2.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUSTRALIA INTO 2027
+
+4 OF 6
+
+MYEFO: ore
+→ US$60 by
+end-2027
+
+6.0 Bonds, the Aussie and the ASX
+AU−US 10y
++56bp →
+−23bp
+
+Yields below Treasuries
+
+The most striking change of the year is in bonds. At the end of 2025 Australia’s ten-year yield was 56
+basis points above the US Treasury and its two-year 59 above; on 16 December both were below, by
+23 and 25 basis points, as the market priced cuts in Sydney and hikes in Washington (Andra Markets
+2026-305). The Australian dollar has followed the rate gap rather than the cash rate. It closed at
+US$0.6505 on Wednesday, 2.9% lower this year and 10.3% below its mid-May high, and the tradeweighted index has fallen from 67.3 in May to 61.0, about 6% since the November meeting;
+speculators are short 99,527 Australian dollar futures (Andra Markets 2026-364). The S&P/ASX 200
+closed at 8,968.5, up 2.9% this year and 3.3% below its August high, held back by banks in a housing
+slump: Westpac is down 12.6% and NAB 16.1%, while Commonwealth Bank is flat. Resources and
+energy carried the index: BHP is up 27.1% and Woodside 41.1%, while Fortescue has lost 38.6% with
+iron ore.
+
+banks split:
+CBA −0.1%
+NAB −16.1%
+
+Exhibit 5. The ASX in 2026: the index, two sector indices and selected large stocks, price change to 23 December
+(%)
+
++27.1%
+
+BHP
+CSL
+
++15.3%
+
+Macquarie
+
++14.6%
++6.6%
+
+S&P/ASX 200 Materials
+
++3.6%
+
+ANZ
+
++2.9%
+
+S&P/ASX 200
+
++0.5%
+
+S&P/ASX 200 Financials
+−0.1%
+
+Commonwealth Bank
+−7.4%
+
+Wesfarmers
+
+−12.6%
+
+Westpac
+
+−16.1%
+
+NAB
+Fortescue
+
+energy and
+BHP led;
+banks lagged
+
++41.1%
+
+Woodside
+
+−38.6%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes in Australian dollars, 31 December 2025 to 23 December 2026 (^AXJO, ^AXMJ, ^AXFJ and Sydney
+listings). Price returns, dividends excluded.
+
+7.0 2027: Our Outlook
+cash rate
+4.60% at
+end-2027
+
+Hold, then one cut
+
+Our central case is that the RBA holds at 4.85% through the first half and cuts once, to 4.60%, in the
+second half, after the June-quarter inflation figures show the trimmed mean back near 3%. That is less
+than the almost 50 basis points the market priced in early December, because inflation is broad, wages
+are firm and the bank has admitted it tightened late. We expect GDP growth of about 1.3% in 2027,
+unemployment rising to about 5.1% by mid-year and headline inflation near 3.6% in the year to June,
+falling towards 3% by December as fuel prices ease. House prices should fall another 3–5% before
+stabilising in the second half, when the tax change takes effect. In markets, a central bank that holds
+while the Fed hikes keeps the Australian dollar weak: we see a range of 0.63 to 0.68, with iron ore
+below $80 the main downside. The ten-year should trade between 4.3% and 4.9%, below Treasuries.
+We prefer Australian bonds to the currency, and resources and energy to the banks until the housing
+market stops falling.
+Exhibit E. Our 2027 forecasts against the Treasury and the RBA
+
+Measure
+
+Treasury (MYEFO)
+
+RBA (Nov–Dec)
+
+Andra Markets
+
+3½%
+
+above 3%
+
+3.6%
+
+5%
+
+rising
+
+5.1%
+
+Real GDP, 2026–27
+
+1½%
+
+below trend
+
+1.3%
+
+Cash rate, end-2027
+
+market path
+
+not published
+
+4.60%
+
+AUD/USD, end-2027
+
+0.68 (assumed)
+
+n/a
+
+0.65
+
+CPI, year to June 2027
+Unemployment, June quarter 2027
+
+Sources: Australian Treasury, MYEFO 2026–27; RBA statement of 8 December and minutes published 22 December 2026; Andra Markets
+forecasts (desk judgement).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUSTRALIA INTO 2027
+
+5 OF 6
+
+AUD
+0.63–0.68
+
+Exhibit F. Three paths for Australia in 2027
+
+Path
+
+Trigger
+
+Cash rate end-2027
+
+AUD/USD
+
+Odds
+
+Hold, then one cut
+
+trimmed mean near 3% by mid-year
+
+4.60%
+
+0.63–0.68
+
+50%
+
+Sticky inflation
+
+trimmed mean stays near 4%, wages firm
+
+4.85–5.10%
+
+0.66–0.71
+
+25%
+
+Hard landing
+
+unemployment above 5.5%, prices −10%
+
+3.85–4.10%
+
+0.59–0.63
+
+25%
+
+Source: Andra Markets judgement on the data in this report. Odds are the desk’s view.
+
+watch: TM,
+unemployment
+5%+, ore $80
+
+Three things would change this view. The first is the trimmed mean: if the December quarter shows it
+still near 4%, the board would hold through 2027, and a fourth-quarter rise in wages would bring a
+sixth hike back into play, lifting the currency. The second is the labour market: unemployment above
+5% by March, a year ahead of the Treasury’s path, would bring the first cut forward to May and make
+two cuts likely. The third is China and iron ore: a price below $80, as Simandou ramps up and steel
+output keeps falling, would cut national income and the budget’s tax take and push the Australian
+dollar below 0.63. The Federal Reserve sits over all three: futures price a US hike in January (Andra
+Markets 2026-305), and every quarter point it adds widens a gap that has already turned negative. For
+investors the asymmetry favours Australian duration, since both the labour market and China point to
+lower yields, while the currency needs the Fed to stop first.
+Exhibit G. The calendar into the first RBA meeting
+
+Date
+
+Event
+
+What to watch
+
+6 Jan
+
+Monthly CPI, November
+
+trimmed mean after 3.8%
+
+Early Jan
+
+Cotality home values, December
+
+a ninth monthly fall
+
+21 Jan
+
+Labour force, December
+
+unemployment after 4.8%
+
+Late Jan
+
+CPI, December quarter
+
+the trimmed mean the board waits for
+
+27 Jan
+
+FOMC decision
+
+a US hike widens the gap
+
+Early Feb
+
+RBA, first meeting of 2027
+
+a hold and new forecasts
+
+Sources: ABS release calendar as reported (21 January from the ABS November release; 6 January from Andra Markets 2026-179);
+Federal Reserve; RBA. Dates marked early or late are not confirmed.
+
+reading: the rba is done at 4.85% but cannot cut until the trimmed
+mean falls. one cut in the second half; australian yields stay below
+treasuries and the aussie stays weak
+Methodology and Source Notes
+Method. Inflation, labour force and policy-rate data are the RBA’s statistical tables G1, H5, F1, F2 and F11.1, which republish ABS
+data; the October monthly CPI, the September-quarter GDP figures and the Cotality November index are taken from Andra Markets
+2026-179 and news reports of 16 December because the ABS site could not be reached. The RBA statement of 8 December and the
+minutes published on 22 December were read on rba.gov.au. Fiscal figures and forecasts are from the Treasury’s MYEFO 2026–27;
+China data from the National Bureau of Statistics of China. The exchange rate, iron ore, Brent, copper and equity prices are Yahoo
+Finance closes to 23 December; the RBA’s 4pm rate on 23 December was 0.6487. Australian bond yields in F2 run to 16 December,
+the latest published, and US comparisons use the Treasury’s par curve on the same day. Secondary and not checked against the
+original: the Cotality figures, the 4.9% consensus for November unemployment (investingLive and others), the housing tax changes
+(Prime Minister’s release of 12 May as summarised in news reports) and futures positioning (Andra Markets 2026-364). Forecasts,
+odds and readings are the desk’s judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Reserve Bank of Australia (statistical tables; statement of 8 December and minutes published 22 December 2026);
+Australian Treasury (MYEFO 2026–27); National Bureau of Statistics of China; US Treasury; Yahoo Finance; Cotality via
+InDaily/AAP; investingLive; Andra Markets 2026-179, 2026-305, 2026-312 and 2026-364.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUSTRALIA INTO 2027
+
+6 OF 6

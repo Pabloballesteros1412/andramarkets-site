@@ -1,0 +1,921 @@
+Andra Markets · Global Markets Research
+Equities · US Banks
+
+Thematic Research
+Report No. 2026-384 · Thursday, 24 December 2026
+
+Sector Review · Margins, deposits, credit, capital and valuation at the four deposit giants
+
+The Megabanks in 2026:
+Deposits Up, Capital Spent,
+Shares Down
+JPMorgan, Bank of America, Citigroup and Wells Fargo took in more deposits, earned
+more interest and wrote off no more bad loans than a year earlier, and bought back up to
+7.5% of their shares. Their shares are lower for the year all the same. This report reads the
+four balance sheets after two Fed hikes, Wells Fargo’s year without its asset cap, Citi’s
+restructuring and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The four largest deposit banks closed on Wednesday with an average loss of
+
+NII +5% to
++14%
+in Q3
+
+9.5% for the year, against a 7.8% gain for the S&P 500. Bank of America is down 14.7% and Wells
+Fargo 14.8%; JPMorgan (−4.1%) and Citigroup (−4.5%) have held up better. The businesses did not
+cause it. Third-quarter net interest income rose 5% to 14%, deposits at the largest banks are 8.1%
+higher, and net charge-offs were flat or lower at all four. What changed is the price of the balance
+sheet: since the Fed’s first hike on 16 September the four have lost 11.5% to 21.2%, as a ten-year yield
+back above 5% marks down their bonds and a flat curve limits what each hike adds. The banks are paid
+for their deposits and marked on their bonds. We prefer the two with their own repair work under way,
+Citigroup and Wells Fargo.
+Four megabanks, 2026
+
+Deposits, largest banks
+
+CET1 ratio, one year
+
+−9.5%
+
++8.1%
+
+−0.5 to −1.0 pt 1.1x to 2.7x
+
+average; BAC −14.7%,
+WFC −14.8%; S&P
++7.8%
+
+$12.64tn, week to 9 Dec;
+Fed H.8
+
+all four lower; buybacks and
+growth
+
+4 banks −9.5%
+S&P +7.8%
+
+since 16 Sep:
+−11.5% to
+−21.2%
+
+Price to tangible book
+
+Citigroup lowest,
+JPMorgan highest
+
+Exhibit 1. The four megabanks against the S&P 500 in 2026 (31 December 2025 = 100), with the four banks’ average
+gap in points
+
+JPM (R1) 96
+
+C (R1) 96
+
+BAC (R1) 85
+
+WFC (R1) 85
+
+16 Sep: the
+Fed’s first hike
+
+S&P 500 (R1) 108
+
+Citi’s high, 22 Jun
+
+120
+110
+108
+100
+
+96
+
+90
+
+85
+
+15 Dec: the low
+Four megabanks minus S&P 500 (pts)
+
+gap now
+−17.3 pts
+
+80
+0
+−10
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (JPM, BAC, C, WFC, ^GSPC), 31 December 2025 to 23 December 2026, price only. Lower panel:
+equal-weighted average of the four, rebased, minus the S&P 500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US MEGABANKS IN 2026
+
+1 OF 6
+
+1.0 The Shares
+since 15 Sep:
+BAC −21.2%
+C −18.1%
+
+A summer high, a winter low
+
+The year splits at the end of the summer. JPMorgan and Bank of America set their highs on 12 August,
+Citigroup on 22 June after a 24.8% gain, and only Wells Fargo peaked in January. On 15 September,
+the day before the Fed’s first hike, the four were still close to the market. Since then Bank of America
+has lost 21.2%, Citigroup 18.1%, JPMorgan 12.3% and Wells Fargo 11.5%, against 2.7% for the S&P
+500. The worst came in the first half of December: the KBW Bank Index fell to 146.16 on 15
+December, below the March low of 147.06 that we named as the line to watch (Andra Markets 2026186), and three of the four closed at their lowest level of the year that day. The rebound since has been
+quick but not large: the four have gained 6.1% to 8.4% in six sessions, in line with the S&P 500’s
+7.0%, and the bank index closed at 154.35 on Wednesday, still 16.0% below 15 September and 20.4%
+below its August high.
+Exhibit 2. Change in share price in 2026 to 23 December: the megabanks, the trading houses and the benchmarks (%)
+Wells Fargo (WFC)
+
+−14.8%
+
+Bank of America (BAC)
+
+−14.7%
+−7.2%
+
+Goldman Sachs
+KBW Bank Index
+
+−6.0%
+
+Regional banks (KRE)
+
+−5.9%
+
+Morgan Stanley
+
+−5.5%
+
+Citigroup (C)
+
+−4.5%
+
+JPMorgan (JPM)
+
+−4.1%
+
+highs: JPM, BAC
+12 Aug
+
+the two
+consumer banks
+fell most
+
++1.4%
+
+Financials (XLF)
+
++7.8%
+
+S&P 500
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance closes, 31 December 2025 and 23 December 2026, price only. BKX is the KBW Bank Index; KRE the SPDR S&P
+Regional Banking ETF; XLF the Financial Select Sector SPDR, which also holds insurers, card networks and Berkshire Hathaway. Andra
+Markets arithmetic.
+
+2.0 The Margin
+JPM NII
+$27.1bn, +13%;
+ex-Markets +6%
+
+More interest, at a slowing pace
+
+Net interest income rose at all four in the third quarter. Citigroup’s grew 14% to $17.0 billion on
+deposits in its Services arm and card balances, JPMorgan’s 13% to $27.1 billion, Bank of America’s
+8% to $16.4 billion with its net interest yield up 15 basis points to 2.16%, and Wells Fargo’s 5% to
+$12.5 billion. Over nine months the gains were 13% at Citi, 11% at JPMorgan, 9% at Bank of America
+and 5% at Wells Fargo. Part of it is trading: interest earned in the Markets businesses grew fastest, and
+outside Markets JPMorgan’s rose 6% and Wells Fargo’s only 2%. The quarter also came before the
+hikes did much. Until September the Fed’s range was lower than a year earlier, and both JPMorgan and
+Wells Fargo said lower rates on floating assets held income back. The two hikes, to 4.00-4.25% on 9
+December, help from here, but less than they would with a steeper curve: the gap between two- and
+ten-year yields was 17 basis points on 22 December.
+
+WFC ex-Markets
++2%
+
+Exhibit 3. Net interest income, third quarter of 2025 against third quarter of 2026 (US$ bn)
+Q3 2025
+30.0
+25.0
+
+C +14%
+JPM +13%
+BAC +8%
+WFC +5%
+
+Q3 2026
+27.1
+
+24.1
+
+20.0
+
+17.0
+14.9
+
+15.0
+
+15.2
+
+16.4
+12.0
+
+12.5
+
+10.0
+5.0
+0.0
+
+JPMorgan
+
+Citigroup
+
+Bank of America
+
+Wells Fargo
+
+Sources: company third-quarter 2026 earnings releases and supplements (Form 8-K, Exhibits 99.1 and 99.2, 13-14 October 2026).
+JPMorgan managed basis; Bank of America and Wells Fargo GAAP; Citigroup as reported.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US MEGABANKS IN 2026
+
+2 OF 6
+
+2.5 The Deposits
+H.8: $12.64tn
++8.1% y/y
+
+Still coming in, and starting to cost more
+
+Higher rates have not drained the big banks of deposits. The Fed’s weekly H.8 data put deposits at
+large domestic banks at $12.64 trillion in the week to 9 December, 8.1% more than a year earlier and
+2.6% more than in the week of the first hike. At the quarter end Wells Fargo’s were 10% higher,
+JPMorgan’s and Citi’s 9%, mostly corporate money in payments and treasury services, and Bank of
+America’s 2%. The price is turning. The rate JPMorgan paid on interest-bearing deposits fell from
+2.41% to 2.09% between the third quarter of 2025 and the first of 2026 and was back at 2.18% in the
+third; Wells Fargo’s average deposit cost rose from 1.43% to 1.56% over the same two quarters.
+Deposit costs follow the Fed; loan and bond yields follow the ten-year, which is why each hike widens
+the margin less than the last (Andra Markets 2026-186).
+
+JPM deposit
+cost 2.09%
+→ 2.18%
+
+Exhibit 4. Deposits at large domestic US banks (US$ trillion, weekly) and the top of the Fed’s target range (%,
+right)
+Deposits, large banks, $tn (R1) 12.64
+
+Fed funds target, top (R2) 4.00
+
+hikes 16 Sep
+and 9 Dec
+
+12.64
+4.50%
+
+12.60
+
+4.40%
+
+12.40
+
+4.30%
+
+12.20
+
+4.20%
+
+12.00
+
+4.10%
+11.80
+
+4.00
+4.00%
+
+11.60
+
+3.90%
+
+11.40
+
+3.80%
+
+11.20
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED H.8, WEEKLY, 01JAN2025-09DEC2026
+
+Andra Markets
+
+Source: Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks, seasonally adjusted (DPSLCBW027SBOG), and the
+federal funds target range upper limit (DFEDTARU), via FRED; weeks to 9 December 2026.
+
+Exhibit 5. What the deposits cost: JPMorgan’s rate on interest-bearing deposits and Wells Fargo’s average deposit
+cost, by quarter (%)
+JPMorgan, interest-bearing (R1) 2.18
+
+the turn:
+Q1 2026
+
+Wells Fargo, all deposits (R1) 1.56
+2.60
+2.40
+2.20
+2.18
+2.00
+1.80
+1.60
+1.56
+1.40
+1.20
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Andra Markets
+
+Sources: JPMorgan Chase earnings release financial supplement, third quarter of 2026 (average rate on interest-bearing deposits); Wells
+Fargo financial supplement, third quarter of 2026 (average deposit cost). Quarterly averages.
+
+Exhibit A. The four megabanks in the third quarter of 2026
+
+Bank
+
+NII, y/y
+
+Deposits, y/y
+
+Net charge-offs
+
+Provision
+
+ROTCE
+
+EPS, y/y
+
+JPMorgan
+
+$27.1bn, +13%
+
+$2,781bn, +9%
+
+$2.2bn, −15%
+
+$2.7bn
+
+20%
+
+$5.57, +10%
+
+Bank of America
+
+$16.4bn, +8%
+
+$2,039bn, +2%
+
+$1.3bn, 0.44%
+
+$1.3bn
+
+12.6%
+
+$0.91, −13%
+
+Citigroup
+
+$17.0bn, +14%
+
+$1,505bn, +9%
+
+$2.2bn, flat
+
+$2.6bn
+
+11.5%
+
+$2.85, +53%
+
+Wells Fargo
+
+$12.5bn, +5%
+
+$1,503bn, +10%
+
+$1.0bn, 0.38%
+
+$1.0bn
+
+16.3%
+
+$1.87, +13%
+
+Sources: third-quarter 2026 earnings releases and supplements (Form 8-K, 13-14 October 2026). Deposits at period end. Bank of
+America’s results include a $1.2bn regulatory settlement charge ($1.08 a share and 14.9% ROTCE excluding it); Citigroup’s year-earlier
+quarter included a $726m Banamex goodwill impairment. Net charge-off ratios are annualised, where reported.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US MEGABANKS IN 2026
+
+3 OF 6
+
+3.0 The Credit
+JPM card
+NCO 2.91%
+
+Flat losses, small reserve builds
+
+The loan books did not cause the sell-off either. JPMorgan’s net charge-offs fell $389 million to $2.2
+billion, mostly in wholesale lending, and its card charge-off rate was 2.91%, down from 3.34% in the
+second quarter. Bank of America’s ratio fell to 0.44% from 0.47%, Wells Fargo’s to 0.38% from
+0.40%, and Citi’s losses were flat at $2.2 billion. Each bank still added to reserves, from $46 million at
+Wells Fargo to $539 million at JPMorgan, for loan growth and a weaker outlook rather than for losses
+already seen. The consumer is stretched at the bottom, in car loans and student debt, not in the cards
+these banks lend on (Andra Markets 2026-272). The credit risk for 2027 is political before it is
+economic: a 10% cap on card interest, which the President has backed and a Democratic Congress may
+take up in January, would hit JPMorgan’s and Citi’s card businesses first.
+
+3.5 The Capital
+shares y/y:
+C −7.5%
+BAC −5.5%
+
+the risk: a
+10% card cap
+
+Spent on buybacks, before the rules eased
+
+The banks ran their capital down this year, by choice. Common equity ratios fell at all four, by half a
+point at Citi and nearly a full point at JPMorgan and Wells Fargo, as loans grew and shares were
+bought back: Citigroup has 7.5% fewer shares than a year ago, Bank of America 5.5%, Wells Fargo
+4.7% and JPMorgan 2.4%. Leverage was looser too. The enhanced supplementary leverage ratio, final
+in November 2025, has applied since 1 April, and supplementary leverage ratios fell to between 5.0%
+and 5.7%. The rules have moved further the banks’ way since: the final Basel III endgame of 10
+December cuts requirements for the largest banks by 4.1% from 2028 (Andra Markets 2026-186 and
+2026-327), and the Fed has said that current stress-test requirements stay in place until 2027.
+JPMorgan is the exception in how it uses the room. It bought back a net $664 million in the third
+quarter, against $6.0 billion at Bank of America, because Jamie Dimon would rather lend it.
+
+SLR: C 5.0%
+from 5.5%
+
+Exhibit 6. Common equity tier 1 ratio, standardized, 30 September 2025 against 30 September 2026 (%)
+30 Sep 2025
+16.0%
+14.0%
+
+14.8%
+
+all four
+lower; WFC
+−1.0 pt
+
+30 Sep 2026
+
+13.9%
+
+13.3%
+
+12.8%
+11.6%
+
+12.0%
+
+10.9%
+
+11.0%
+
+10.0%
+
+10.0%
+
+8.0%
+6.0%
+4.0%
+2.0%
+0.0%
+
+JPMorgan
+
+Citigroup
+
+Bank of America
+
+Wells Fargo
+
+Sources: company third-quarter 2026 earnings releases and supplements (Form 8-K, 13-14 October 2026). Ratios at 30 September 2026
+are preliminary.
+
+Exhibit B. Capital and returns to shareholders
+
+Bank
+
+CET1, 2025 →
+2026
+
+SLR, 2025 →
+2026
+
+Shares,
+y/y
+
+JPMorgan
+
+14.8% → 13.9%
+
+5.8% → 5.5%
+
+Bank of
+America
+
+11.6% → 10.9%
+
+Citigroup
+Wells Fargo
+
+Dividend raised
+
+Q3 buybacks
+
+−2.4%
+
+$1.50 → $1.65,
++10%
+
+$1.06bn ($0.66bn
+net)
+
+5.8% → 5.5%
+
+−5.5%
+
+$0.28 → $0.32,
++14%
+
+$6.0bn
+
+13.3% → 12.8%
+
+5.5% → 5.0%
+
+−7.5%
+
+$0.60 → $0.67,
++12%
+
+$4.1bn with
+dividends
+
+11.0% → 10.0%
+
+6.4% → 5.7%
+
+−4.7%
+
+$0.45 → $0.50,
++11%
+
+$2.5bn
+
+Sources: third-quarter 2026 earnings releases and supplements (ratios and share counts at 30 September of each year); Yahoo Finance
+dividend history for the quarterly dividends. Shares outstanding at period end; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US MEGABANKS IN 2026
+
+4 OF 6
+
+4.0 Two Repair Jobs
+WFC assets
+$2.25tn, +9%;
+old cap $1.95tn
+
+Wells grows again, Citi sells Mexico
+
+Two of the four have work of their own under way, and both moved forward in 2026. Wells Fargo had
+its first full year without the cap on its assets that the Fed imposed in 2018 and lifted in June 2025. It
+used it: total assets reached $2.25 trillion at the end of September, 9% more than a year earlier and
+15% above the old $1.95 trillion limit, and average loans grew 11%, 19% in its corporate and
+investment bank. Headcount fell 8%, expenses fell 1% and its return on tangible equity rose to 16.3%.
+Citigroup is selling what it does not want. It reported its best third-quarter revenue in a decade, an
+11.5% return on tangible equity against 8.0% a year earlier, and expects to beat this year’s 10-11%
+target on the way to 11-13%. It has agreed to sell 49% of Banamex, its Mexican bank, to private
+buyers, and the listing of the rest is reportedly aimed at January. Neither story depends on the curve,
+which is why we prefer them.
+
+5.0 The Valuation
+P/TBV: C 1.10x
+JPM 2.74x
+
+C ROTCE 11.5%;
+goal 11-13%
+
+From book value to almost three times it
+
+On earnings the four look alike: 10.9 to 13.0 times the last four quarters, with dividend yields of 2.1%
+to 2.7%. On book value they do not. JPMorgan trades at 2.74 times its tangible book of $112.64 a
+share, the price of a 20% return. Citigroup trades at 1.10 times, for a bank that earns 11.5% and has
+promised more, Wells Fargo at 1.79 times for 16.3%, and Bank of America at 1.61 times for 12.6%, or
+14.9% before its settlement charge. Tangible book is also what higher yields erode: Wells Fargo’s fell
+3.6% in the third quarter, to $44.46. The market pays for returns, and Citi is the bank where the return
+is still rising; JPMorgan’s premium buys quality that its rising costs, $116-117 billion of expenses
+guided for 2027, will test. The spread between the four is wider than their returns justify: Citigroup
+earns more than half of JPMorgan’s return on tangible equity and is priced at two-fifths of its multiple
+of book.
+
+P/E 11-13x
+
+Exhibit 7. Price to tangible book value per share on 23 December 2026 (times), with each bank’s third-quarter return
+on tangible equity
+
+3.00x
+
+C: almost
+at book, for
+11.5%
+
+2.74x
+
+2.50x
+2.00x
+
+1.79x
+1.61x
+
+1.50x
+1.10x
+
+1.00x
+0.50x
+0.00x
+
+JPMorgan (ROTCE 20%)
+
+Wells Fargo (16.3%)
+
+Citigroup (11.5%)
+
+Bank of America (12.6%)
+
+Sources: Yahoo Finance closes of 23 December 2026; tangible book value per share at 30 September 2026 and third-quarter ROTCE from
+the companies’ releases (Bank of America’s ROTCE includes its settlement charge). Andra Markets arithmetic.
+
+Exhibit C. The megabanks’ valuation on 23 December 2026 (Andra Markets arithmetic)
+
+Price
+
+2026
+
+Tangible
+P/TBV
+book
+
+JPMorgan
+
+$308.99
+
+−4.1%
+
+$112.64
+
+2.74x
+
+$23.84 13.0x
+
+2.1%
+
+20%
+
+Bank of
+America
+
+$46.89 −14.7%
+
+$29.14
+
+1.61x
+
+$4.21
+
+11.1x
+
+2.7%
+
+12.6%
+
+Citigroup
+
+$111.48
+
+−4.5%
+
+$101.59
+
+1.10x
+
+$10.25 10.9x
+
+2.4%
+
+11.5%
+
+Wells Fargo
+
+$79.41 −14.8%
+
+$44.46
+
+1.79x
+
+$7.09
+
+2.5%
+
+16.3%
+
+Bank
+
+EPS, 4
+quarters
+
+P/E Yield
+
+11.2x
+
+ROTCE,
+Q3
+
+Sources: Yahoo Finance closes and dividend history; diluted EPS for the fourth quarter of 2025 to the third quarter of 2026 and tangible
+book value at 30 September 2026 from company releases. Yields annualise the latest quarterly dividend. Bank of America’s EPS includes
+the $0.17 settlement charge.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US MEGABANKS IN 2026
+
+5 OF 6
+
+6.0 What to Watch
+
+January sets the multiple
+
+Exhibit D. The calendar for the megabanks
+
+Date
+
+Event
+
+What it tells us
+
+Weekly
+
+Fed H.8 bank balance sheets
+
+whether deposits keep growing after the second hike
+
+3 Jan
+
+New Congress sits
+
+whether a 10% card-rate cap is taken up
+
+14 Jan
+
+JPMorgan, Citigroup, Wells Fargo Q4
+
+2027 NII, expenses and buyback plans
+
+15 Jan
+
+Bank of America Q4
+
+the NII path and its bond book
+
+January
+
+Banamex listing (reported target)
+
+Citi’s exit from Mexican retail
+
+26-27 Jan
+
+FOMC
+
+a third hike, and the curve’s reply
+
+Sources: company announcements and investor-events pages, as in Andra Markets 2026-186; Federal Reserve 2027 FOMC calendar;
+Bloomberg (Banamex timing, not confirmed by Citigroup); Andra Markets 2026-272 (card cap).
+
+7.0 Our Reading
+prefer C, WFC
+
+Own the repair, not the curve
+
+The megabanks end 2026 with more deposits, more interest income and no sign of bad loans, and with
+less capital and cheaper shares. That is a fair trade only if the curve steepens, and a Fed hiking into a
+ten-year near 5% is not a steepening. We prefer Citigroup and Wells Fargo, whose returns are rising for
+reasons of their own: Citi at book value with its targets moving up, Wells Fargo growing again with
+costs falling. JPMorgan is the best bank and is priced as one. Bank of America, the most sensitive to
+rates and the hardest hit, needs a steeper curve before it rerates. What would change our view is
+January’s guidance: a cut to 2027 buybacks or a rise in reserves would say the banks see what the
+market fears.
+Two things would make us more constructive on the whole group. The first is a steeper curve: the
+spread between two- and ten-year yields was 17 basis points on 22 December, and every widening lets
+loans and bonds reprice faster than deposits. The second is evidence that deposit costs have stopped
+rising after the December hike, which the first weeks of H.8 data in 2027 will show. What would make
+us more cautious is a card cap that passes as proposed, or reserve builds that grow faster than loans: so
+far, neither has happened.
+
+reading: the deposits came, the margin grew and the losses did not. the
+shares fell on the bond book and a flat curve. own the banks fixing
+themselves, citi and wells fargo; wait on the curve for the rest
+Methodology and Source Notes
+Method. Company figures are from the third-quarter 2026 earnings releases and financial supplements of JPMorgan Chase, Bank of
+America, Citigroup and Wells Fargo (Form 8-K, Exhibits 99.1 and 99.2, 13-14 October 2026, SEC EDGAR), read for the figures
+cited. Deposits at large banks and the Fed target are from the Federal Reserve’s H.8 release and DFEDTARU via FRED; the two- and
+ten-year yields from FRED (DGS2, DGS10). Share prices are Yahoo Finance daily closes to 23 December 2026, price only, with
+dividends from Yahoo’s dividend history. Multiples, rebased indices, share-count changes and dividend increases are Andra Markets
+arithmetic. The Fed’s statement that stress-test requirements stay until 2027 is from its press release of 24 June 2026. Not checked
+against a primary source: the Banamex listing timetable (Bloomberg reports; Citigroup has confirmed the 49% sale, not the date); the
+card-rate cap and the 2027 expense guidance (as reported in Andra Markets 2026-272 and 2026-186); the Basel III figures (Fed fact
+sheet, via Andra Markets 2026-186). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. JPMorgan Chase; Bank of America; Citigroup; Wells Fargo (all SEC EDGAR); Federal Reserve Board (H.8, stress
+test release, FOMC calendar); FRED; Yahoo Finance; Bloomberg; Andra Markets 2026-186, 2026-272, 2026-322, 2026-326 and
+2026-327.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US MEGABANKS IN 2026
+
+6 OF 6
+
+the risk: a
+flatter curve
+and a card cap
+
+what would
+change our view

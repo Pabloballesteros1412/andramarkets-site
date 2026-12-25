@@ -1,0 +1,943 @@
+Andra Markets · Global Markets Research
+Global Equities · Artificial Intelligence
+
+Thematic Research
+Report No. 2026-377 · Thursday, 24 December 2026
+
+Sector Review · OpenAI, xAI, Mistral, Databricks, Perplexity and the listed benchmarks
+
+AI Private Valuations in 2026:
+The Listed Price Overtakes the
+Private Mark
+For three years the highest prices in artificial intelligence were set in private rounds. Since
+Anthropic listed on 19 November they are set on Nasdaq: Anthropic is worth about $2.0
+trillion, more than twice OpenAI’s last priced round, and in the secondary market sellers of
+OpenAI shares now outnumber buyers thirty to one. This report sets the year’s funding
+rounds and secondary marks against revenue and against the listed AI stocks.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The private market for AI has lost its role as the price-setter. OpenAI’s last
+
+ANT ≈ 2.4x
+OpenAI’s mark
+
+priced round, $122 billion in March, valued it at $852 billion; its new round, cut from at least $30
+billion at $1.4 trillion to up to $20 billion at $1.25 trillion, had about $15 billion by mid-November,
+and Caplight estimates the secondary price at $1.1 trillion. Anthropic, which raised privately at $965
+billion in May, closed on Wednesday at $152.91, 84% above its $83 offer and about $2.04 trillion.
+Below the two leaders the rounds kept coming: Databricks at $236 billion on 16 December, Perplexity
+at $35 billion and Mistral at €21 billion. On revenue the private marks are no longer richer than the
+listed ones: OpenAI at 17–25 times its run-rate, Databricks at 29.5 and Anthropic at 25 against 54 for
+Palantir. The discount is now in the private shares, not the public ones. We would own the listed leader
+and treat private marks as stale until a round prices.
+Anthropic, 23 Dec
+
+OpenAI, last priced round
+
+OpenAI secondary,
+
+Databricks, 16 Dec
+
+$2.04tn
+
+$852bn
+
+sellers per buyer
+
+$236bn
+
+$152.91; +84.2% vs the
+$83 offer; 13.37bn shares
+
+Mar 2026; asks $1.25tn;
+secondary ≈ $1.1tn
+
+30 : 1
+since Anthropic’s IPO; 1.6
+buyers per seller Jan–Sep
+
+OpenAI: $852bn
+marked, $1.25tn
+asked
+
+sellers 30:1
+(Caplight)
+
+$4bn led by TPG; 29.5x an
+$8bn run-rate
+
+Exhibit 1. Anthropic against its $83 offer, and SpaceX, SoftBank, CoreWeave, Cerebras and the Nasdaq-100 since
+18 November 2026 (= 100); Anthropic relative to the Nasdaq-100 below (%)
+NASDAQ-100 103
+
+ANTHROPIC 184
+
+SOFTBANK 131
+
+SPACEX 108
+
+CEREBRAS 138
+
+COREWEAVE 116
+184
+
+175
+150
+
+138
+131
+
+125
+
+116
+108
+103
+100
+
+SoftBank +31%:
+the OpenAI proxy
+
+75
+
+Anthropic relative to the Nasdaq-100 (%)
+50
+
+0
+23 Nov
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+21 Dec
+
+YAHOO FINANCE, DAILY, 18NOV2026-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 18 November to 23 December 2026; Anthropic indexed to its offer price, the others to their 18
+November closes; SoftBank in Tokyo, carried forward on Japanese holidays. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AI PRIVATE VALUATIONS IN 2026
+
+1 OF 6
+
+the IPO reset
+the benchmark
+
+1.0 The Benchmark Moved to Nasdaq
+ANT +84.2%
+vs offer
+
+What is new since November
+
+Until November the most valuable AI companies were priced by their investors. The listings of SpaceX
+in June, which had absorbed xAI in February at a value of $125 billion (Andra Markets 2026-29), and
+of Anthropic in November ended that. Anthropic sold shares at $83 on 18 November, about $1.1
+trillion on the 13.37 billion shares outstanding and 15% above its $965 billion private round in May; it
+closed on Wednesday at $152.91, 84.2% above the offer, after a 7.2% fall on Tuesday and a 10.9% rise
+on Wednesday. Our report on its first five weeks (2026-285) put it at $1.99 trillion on 21 December.
+SpaceX is 14.7% above its $135 offer, while Cerebras is 29.6% below its $185. The stocks that trade
+on OpenAI’s fortunes have moved with the news: SoftBank, which owns about 13% of it (2026-243),
+is up 30.9% since 18 November and rose 11.2% on 17 December after reports that OpenAI was
+preparing a spring 2027 listing. For the first time, the private leader is valued below the public one.
+Exhibit 2. OpenAI and Anthropic: valuation at each round, tender, listing and mark ($ billion)
+
+ANT today ≈
+1.6x OpenAI’s ask
+
+300
+
+OpenAI round, Mar 2025
+
++10.9% on
+23 Dec
+
+500
+
+OpenAI secondary, Oct 2025
+
+852
+
+OpenAI round, Mar 2026
+
+1,100
+
+OpenAI, Caplight, Dec 2026
+
+1,250
+
+OpenAI round target, Dec 2026
+183
+
+Anthropic Series F, Sep 2025
+
+380
+
+Anthropic Series G, Feb 2026
+
+965
+
+Anthropic Series H, May 2026
+
+1,110
+
+Anthropic at the $83 offer
+
+2,044
+
+Anthropic, 23 Dec close
+0
+
+500
+
+1,000
+
+1,500
+
+2,000
+
+Sources: OpenAI and Anthropic announcements; Financial Times via Tech Funding News (OpenAI 2026 round); Caplight via BigGo
+Finance (secondary, 23 December); Andra Markets 2026-41, 2026-86, 2026-128 and 2026-285; Yahoo Finance close of 23 December.
+OpenAI in grey, Anthropic in blue.
+
+2.0 OpenAI: Marked at $852 Billion, Asking $1.25 Trillion
+
+A round cut
+twice
+
+≥$1.4tn →
+$1.25tn
+
+OpenAI is the clearest case of a private mark the market has not confirmed. Its last priced round closed
+on 31 March at $122 billion of commitments and $852 billion after the money; an employee tender of
+about $7 billion in August used the same price, and SoftBank, which paid in the last $10 billion of its
+$64.6 billion in October, still carries its stake at that level (2026-243). The next round has been harder.
+The Financial Times reported that OpenAI first sought at least $30 billion at $1.4 trillion or more, cut
+the price to $1.25 trillion on 23 October and the size to $20 billion by 31 October; Bloomberg reported
+a first close of about $11 billion on 6 November and CNBC $15 billion on 12 November. Investors
+questioned the run-rate figures, which on OpenAI’s own measure were about $50 billion in September
+against the $70 billion circulated earlier (2026-41), and an operating loss reported at about $13.5
+billion in the third quarter, against Anthropic’s $567 million. A Korean report on 4 December that
+growth had stalled cost Oracle 9.4% and CoreWeave 12.2% (2026-212). The listing, reported for the
+first half of 2027, would be the first price OpenAI does not set itself.
+Exhibit A. OpenAI’s 2026 fundraising, as reported
+
+Date
+
+Event
+
+Size
+
+Valuation
+
+31 Mar
+
+round closes (SoftBank, Nvidia, Amazon)
+
+$122bn
+
+$852bn post
+
+Aug
+
+employee tender
+
+≈ $7bn
+
+$852bn
+
+Sep
+
+new round sought
+
+≥ $30bn
+
+≥ $1.4tn
+
+23 Oct / 31 Oct
+
+price, then size cut
+
+$20bn
+
+$1.25tn
+
+6 / 12 Nov
+
+first close; total raised
+
+$11bn; $15bn
+
+$1.25tn
+
+11–17 Dec
+
+listing reported for H1 2027
+
+n/a
+
+undecided
+
+Sources: OpenAI (March round); Financial Times, Bloomberg and CNBC as summarised by Tech Funding News (1 December 2026);
+Business Insider (11 December) and The Information (17 December) as cited in Andra Markets 2026-197 and press reports. Nothing after
+March has been confirmed by OpenAI.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AI PRIVATE VALUATIONS IN 2026
+
+2 OF 6
+
+Q3 op. loss
+≈ $13.5bn
+
+3.0 The Second Tier: Databricks, Perplexity, Mistral
+Databricks
+$134bn →
+$236bn
+
+Rounds still price up
+
+Below the two leaders the private market is still working, at rising prices. Databricks raised $4 billion
+on 16 December at $236 billion, led by TPG with Clearlake, J.P. Morgan Asset Management and T.
+Rowe Price, after $5 billion at $190 billion in August and a Series L at $134 billion a year ago; it says
+its revenue run-rate has passed $8 billion, growing more than 70%. Perplexity’s chief executive told
+Bloomberg on 14 December that a new round values it at $35 billion, with Nvidia among the backers,
+against $20 billion in September 2025; the round size and current revenue were not disclosed. Mistral
+raised €3 billion in September at more than €21 billion after the money, about $24.4 billion, led by
+Samsung Electronics, EQT’s Scaleup Europe Fund and PSG; ASML, which led the €11.7 billion Series
+C a year earlier, remains a partner. Mistral told the Financial Times its run-rate was above $400 million
+in February and aims for $1 billion by the year end. xAI no longer has its own price: it is a segment of
+SpaceX, whose shares put the group at about $2.0 trillion. Every round this year priced higher than the
+one before; the question is what the next one can price against.
+
+Mistral: Samsung
+led €3bn
+
+Exhibit B. The large private AI marks at 23 December 2026
+
+Company
+
+Last priced
+
+Raised
+
+OpenAI
+
+Mar 2026
+
+$122bn
+
+Databricks
+
+16 Dec 2026
+
+$4bn
+
+xAI (in SpaceX)
+
+Feb 2026
+
+merger
+
+Perplexity
+
+14 Dec 2026
+
+Mistral
+Anthropic (listed)
+
+Valuation Lead or source
+
+Run-rate
+
+$852bn SoftBank, Nvidia, Amazon
+
+≈ $50bn (Sep)
+
+$236bn TPG
+
+> $8bn
+
+$125bn SpaceX shares
+
+n/a
+
+n/d
+
+$35bn CEO to Bloomberg
+
+n/d
+
+8 Sep 2026
+
+€3bn
+
+€21bn ($24.4bn) Samsung, EQT, PSG
+
+> $0.4bn (Feb)
+
+Series H, May
+
+$65bn
+
+$965bn now $2.04tn listed
+
+≈ $81bn (Oct)
+
+Sources: company announcements (Databricks via ValueAdd VC; Mistral via TechCrunch, 8 September); Bloomberg headline (Perplexity,
+14 December); Andra Markets 2026-29 (xAI), 2026-41 and 2026-243 (OpenAI) and 2026-285 (Anthropic). Run-rates are companydefined and not comparable: OpenAI excludes sales through cloud partners. n/d: not disclosed.
+
+Exhibit 3. Databricks: valuation at its last three rounds ($ billion) and revenue run-rate at each ($ billion, right)
+Valuation ($bn)
+250
+
+236
+
+190
+
+200
+150
+
+134
+
+100
+
+80
+
+70
+
+50
+0
+
+price up 76%,
+run-rate up 67%
+
+Run-rate × 10 ($bn)
+
+48
+
+Series L, Dec 2025
+
+Aug 2026
+
+16 Dec 2026
+
+Sources: Databricks announcements of December 2025 (Series L), 13 August 2026 and 16 December 2026, as reported by ValueAdd VC
+and others. Valuations as announced; run-rates are company figures.
+
+4.0 The Secondary Market Turns
+1.6 buyers per
+seller → 30
+sellers per buyer
+
+Sellers, then more sellers
+
+Secondary trading is where the private marks are tested between rounds, and this autumn it turned.
+Caplight, which tracks orders in unlisted shares, counted about 1.6 buyers for every seller of OpenAI
+stock from January to September, 2.3 sellers per buyer from 1 October and
+about thirty sellers per buyer since Anthropic’s listing, according to figures reported on 23 December;
+its estimate of OpenAI’s value is $1.1 trillion, 12% below the round’s target. The reason is substitution:
+a fund that wanted exposure to a frontier lab can now buy one in the open market, with daily liquidity
+and audited numbers, instead of paying a broker’s premium for a restricted share. Lock-ups work
+against the listed shares, though: up to 1.7 billion Anthropic shares become free two days after its first
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AI PRIVATE VALUATIONS IN 2026
+
+3 OF 6
+
+annual results, and 3.0 billion more by May (2026-285). The listed price carries a supply calendar; the
+private one carries no exit date.
+Exhibit C. OpenAI in the secondary market, 2026 (Caplight)
+
+Period
+
+Order balance
+
+What changed
+
+Jan–Sep
+
+≈ 1.6 buyers per seller
+
+$852bn round; ARR above $50bn
+
+From 1 Oct
+
+≈ 2.3 sellers per buyer
+
+round repriced to $1.25tn
+
+Since 19 Nov
+
+≈ 30 sellers per buyer
+
+Anthropic listed; OpenAI exposure substitutable
+
+23 Dec estimate
+
+$1.1tn implied
+
+12% below the round target
+
+Source: Caplight data as reported by BigGo Finance (23 December 2026), with comments from Rainmaker Securities. Order balances are
+indications of interest, not trades; Caplight’s valuation is an estimate.
+
+5.0 Multiples: Private Against Listed
+PLTR 54x,
+NVDA 7.3x
+
+No longer a premium
+
+On value to revenue the private marks now sit inside the range of listed AI stocks, not above it.
+Anthropic trades at 25.2 times its October run-rate and 30.1 times its third quarter annualized.
+OpenAI’s March price is 17.0 times its September run-rate on its own measure, the round target 25.0
+times and Caplight’s estimate 22.0; on the broader basis Anthropic uses, which counts sales through
+the clouds, the multiples would be lower still. Databricks is at 29.5 times against 15.0 for Snowflake,
+its closest listed rival, which has risen 33.5% this year. Mistral is at 24 times the run-rate it targets for
+the year end and about 61 times its February figure. Palantir, at 54.1 times its annualized third quarter,
+is the most expensive large AI stock, while Nvidia, which sells the chips, trades at 7.3 times and
+Oracle, which rents them to OpenAI, at 4.2. Growth rates differ by an order of magnitude: Anthropic’s
+revenue rose twelve-fold in a year, Databricks’s by about 70%, Palantir’s and Snowflake’s by less.
+Exhibit 4. The revenue behind the marks: latest run-rate or annualized quarter ($ billion)
+
+50.0
+
+OpenAI, Sep run-rate
+Palantir, Q3 annualized
+
+9.3
+
+Databricks, Dec run-rate
+
+8.0
+
+Snowflake, Q3 annualized
+
+6.9
+
+Mistral, Feb run-rate
+
+ANT bigger than
+OpenAI on these
+measures
+
+81.0
+
+Anthropic, Oct run-rate
+
+Databricks 29.5x,
+Snowflake 15.0x
+
+0.4
+
+0.0
+
+20.0
+
+40.0
+
+60.0
+
+80.0
+
+Sources: company figures as in Exhibits B and D. OpenAI on its own measure, which excludes sales through cloud partners; Anthropic’s
+includes them. Private in blue, listed in grey.
+
+Exhibit 5. Value as a multiple of revenue: private marks (blue) and listed AI stocks (grey) (x)
+54.1
+
+Palantir
+29.5
+
+Databricks ($236bn)
+25.2
+
+Anthropic (listed)
+OpenAI at $1.25tn target
+
+25.0
+
+Mistral (target run-rate)
+
+24.4
+22.0
+
+OpenAI at Caplight $1.1tn
+17.0
+
+OpenAI at $852bn
+
+15.0
+
+Snowflake
+9.3
+
+Microsoft
+7.3
+
+Nvidia
+Oracle
+0.0
+
+Palantir dearer
+than any lab
+
+4.2
+
+10.0
+
+20.0
+
+30.0
+
+40.0
+
+50.0
+
+60.0
+
+Sources: Exhibits B and D. Private: valuation over the latest company run-rate (Mistral: the year-end target; OpenAI: September, on its
+own measure). Listed: market value at 23 December over the latest quarter’s revenue annualized; Anthropic over its 31 October run-rate.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AI PRIVATE VALUATIONS IN 2026
+
+4 OF 6
+
+Exhibit D. Listed AI benchmarks at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+Revenue (ann.)
+
+Multiple
+
+Microsoft
+
+$460.21
+
+−4.8%
+
+$3,418bn
+
+$369.1bn
+
+9.3x
+
+Nvidia
+
+$140.81
+
+−24.5%
+
+$3,379bn
+
+$463.4bn
+
+7.3x
+
+Anthropic
+
+$152.91
+
++84.2%*
+
+$2,044bn
+
+$81bn run-rate
+
+25.2x
+
+Palantir
+
+$207.83
+
++16.9%
+
+$500bn
+
+$9.3bn
+
+54.1x
+
+Oracle
+
+$117.82
+
+−39.6%
+
+$370bn
+
+$88.4bn
+
+4.2x
+
+Snowflake
+
+$292.95
+
++33.5%
+
+$104bn
+
+$6.9bn
+
+15.0x
+
+Sources: Yahoo Finance closes; revenue from the latest 10-Q or 10-K via SEC EDGAR XBRL (Microsoft and Palantir to September,
+Nvidia to October, Oracle and Snowflake to November and October), annualized; share counts from 10-Q covers (Palantir 2,408m per
+2026-280; Anthropic 13.37bn). *Anthropic against its $83 offer. Andra Markets arithmetic.
+
+6.0 The Listed Proxies
+
+Where private news trades
+
+Until OpenAI lists, its price is set in the shares of the companies that own it or depend on it. SoftBank
+carries about 13% of OpenAI at its March valuation and fell 7.0% on the Korean growth report of 4
+December (2026-243); it has since risen 30.9% from 18 November on the listing reports. Oracle,
+whose cloud backlog leans on its OpenAI contract (2026-41), is down 39.6% this year and fell 9.4%
+the same day; CoreWeave, which names OpenAI as a significant customer, fell 12.2% (2026-239). A
+listing would replace these proxies with a price, and the proxies’ discounts would have to adjust to it in
+either direction.
+Exhibit 6. Listed proxies on the days of OpenAI news, autumn 2026 (% change on the day)
+
+SoftBank, 17 Dec (IPO report)
+
++11.2%
+
+Anthropic, 23 Dec
+
++10.9%
+−7.0%
+
+SoftBank, 4 Dec (growth report)
+−9.4%
+
+Oracle, 4 Dec
+−12.2%
+
+CoreWeave, 4 Dec
+SoftBank, 25 Nov (AI credit)
+
+−14.8%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Sources: Yahoo Finance closes; Andra Markets 2026-212 (4 December) and 2026-243 (SoftBank, 25 November and 4 December). 17
+December: reports of a spring 2027 OpenAI listing. 25 November: AI credit sell-off in Asia.
+
+6.2 What Is New Since Our Earlier Reports
+
+Eight reports, one direction
+
+Exhibit E. Our earlier reports and what has changed since
+
+Report
+
+What it found
+
+What is new to 23 December
+
+2026-41
+
+OpenAI ARR ≈ $50bn, not $70bn
+
+round cut to $1.25tn; secondary $1.1tn
+
+2026-137
+
+California sues OpenAI
+
+a risk any prospectus must describe
+
+2026-178
+
+hyperscaler free cash flow −$26.4bn
+
+the same buyers fund the labs
+
+2026-197
+
+Anthropic’s record $81.3bn IPO
+
++84.2% vs offer; OpenAI next
+
+2026-230
+
+Tesla–SpaceX talks end, 7 Dec
+
+SpaceX 14.7% above its offer
+
+2026-239
+
+CoreWeave debt $47.5bn
+
+−12.2% on 4 Dec; +16.5% since 18 Nov
+
+2026-243
+
+SoftBank ¥3,512, 14 Dec
+
+¥4,429 (+26.1%) on the IPO report
+
+2026-285
+
+Anthropic $1.99tn, 21 Dec
+
+$2.04tn after −7.2% and +10.9%
+
+Sources: Andra Markets reports as listed; Yahoo Finance closes of 23 December 2026; reports cited in Sections 1.0 to 6.0. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AI PRIVATE VALUATIONS IN 2026
+
+5 OF 6
+
+4 Dec: ORCL
+−9.4%, CRWV
+−12.2%
+
+SoftBank trades
+OpenAI’s mark
+
+6.5 What to Watch
+
+A price for OpenAI
+
+Exhibit F. The calendar for AI valuations
+
+Date
+
+Event
+
+Why it matters
+
+5 Jan, 19 Jan, 2 Feb
+
+Anthropic lock-up tranches
+
+303–353m shares each (2026-285)
+
+Q1 2027
+
+OpenAI round final close
+
+whether $1.25tn holds
+
+Early 2027
+
+Anthropic first annual results
+
+then up to 1.7bn shares freed
+
+H1 2027
+
+OpenAI listing (reported)
+
+the first market price for OpenAI
+
+17 May 2027
+
+Anthropic 180th day
+
+up to 3.0bn more shares
+
+2027
+
+Databricks, Mistral listings?
+
+no filing yet (EDGAR, 10 Dec)
+
+Sources: Anthropic final prospectus via 2026-285; Business Insider and The Information on OpenAI’s listing; ValueAdd VC on
+Databricks’s EDGAR status. Dates other than Anthropic’s lock-ups are reports or Andra Markets expectations, not announced.
+
+7.0 Our Reading
+listed >
+private now
+
+two risks
+
+Own the listed leader
+
+The private market set the price of AI for three years; since 19 November the public market sets it, and
+it has priced the listed leader at more than twice the private one. We read OpenAI’s $852 billion as
+stale in both directions: too low against Anthropic’s $2.04 trillion if its revenue is close to its rival’s,
+too high against a secondary market where sellers outnumber buyers thirty to one. The marks below it,
+Databricks, Mistral and Perplexity, rest on the same comparison: their multiples look reasonable only
+because Anthropic and Palantir trade higher. We would own the listed exposure, which can be sold, and
+wait for a price before paying for the private one.
+
+OpenAI mark:
+stale
+
+Two things could change this. An OpenAI listing near $1.25 trillion would confirm the private mark
+and, at the same time, add hundreds of billions of supply to a sector already absorbing Anthropic’s
+lock-ups. And a correction in the listed stocks would pull every private mark down with it, because the
+comparison now runs from public to private. The next private round to price below its predecessor will
+tell us which way the benchmark is moving.
+We would pay a private price again after a round clears below its predecessor and still fills. Until then
+the listed share is the cheaper way to own the theme.
+
+reading: the listed price now leads the private mark. anthropic at $2.04
+trillion, openai marked at $852 billion and asking $1.25 trillion; treat
+private marks as stale until a round prices
+Methodology and Source Notes
+Method. This report uses Yahoo Finance closes of 23 December 2026; revenue and share counts from SEC EDGAR XBRL filings
+(Microsoft, Nvidia, Oracle, Palantir, Snowflake); Anthropic’s final prospectus and 8-K as summarised in Andra Markets 2026-285;
+and company announcements for the private rounds. Multiples are Andra Markets arithmetic on company-defined run-rates, which are
+not audited or comparable. Secondary: OpenAI’s 2026 round history and third-quarter loss (Financial Times, Bloomberg and CNBC
+via Tech Funding News), Caplight’s order balances and $1.1 trillion estimate (BigGo Finance), Perplexity’s $35 billion (Bloomberg
+headline only), Databricks’s round (ValueAdd VC, citing the company), Mistral’s round (TechCrunch) and run-rate (Financial Times
+via secondary reports), SpaceX’s implied value (scaled from 2026-29) and OpenAI’s listing timing (Business Insider, The
+Information). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Anthropic, Microsoft, Nvidia, Oracle, Palantir, Snowflake (SEC EDGAR); Databricks; Mistral AI; Financial
+Times; Bloomberg; CNBC; TechCrunch; Tech Funding News; BigGo Finance; ValueAdd VC; Yahoo Finance; Andra Markets 202629, 2026-41, 2026-86, 2026-128, 2026-197, 2026-212, 2026-239, 2026-243, 2026-280 and 2026-285.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AI PRIVATE VALUATIONS IN 2026
+
+6 OF 6
+
+what would
+change our mind

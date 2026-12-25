@@ -1,0 +1,878 @@
+Andra Markets · Global Markets Research
+Commodities · Precious Metals
+
+Thematic Research
+Report No. 2026-292 · Tuesday, 22 December 2026
+
+Commodities · Silver, platinum and palladium, closes of Monday 21 December
+
+Deficits on Paper, Sellers in the
+Market: Silver, Platinum and
+Palladium After the January
+Bubble
+All three metals set records on 26 January and have lost 54% to 64% since. The supply
+forecasts say deficit, but investors sold more metal than the deficits were short. We read
+prices, the gold/silver ratio, the balances, Russia and South Africa, cars, solar, ETFs, US
+trade decisions and positioning.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. COMEX silver settled at $41.93 an ounce on Monday, 40.2% lower this year
+
+ratio 44 → 87
+
+and 63.6% below its record close of $115.08 on 26 January; platinum is 35.3% lower at $1,316 and
+palladium 44.5% at $904, both more than half below the same day’s highs. One ounce of gold buys
+86.7 ounces of silver, against 44 in January. The fundamentals look better than the prices: the Silver
+Institute expects a sixth annual deficit, of 35 million ounces, and the WPIC a platinum deficit of
+279,000 ounces in 2027. But ETFs are set to release 45 million ounces of silver, more than its shortfall,
+and 490,000 ounces of platinum, enough to turn it to surplus, and speculators hold a near-record net
+short in palladium. Washington imposed no duty on any of the three. The supply case is intact but
+needs the dollar to turn; we prefer platinum, at a $412 premium to palladium, to silver.
+Silver (COMEX), 21 Dec
+
+$41.93
+−40.2% in 2026; −63.6%
+from $115.08 (26 Jan)
+
+Platinum (NYMEX), 21
+Dec
+
+Palladium (NYMEX), 21
+Dec
+
+$1,316
+
+$904
+
+−35.3% in 2026; −53.9%
+from 26 Jan
+
+−44.5% in 2026; −58.3%
+from 26 Jan
+
+silver
+−63.6% from
+26 Jan
+
+ETF sales >
+the deficits
+
+Gold/silver ratio, 21 Dec
+
+86.7
+44.2 on 26 Jan; 88.4 on 14
+Dec
+
+Exhibit 1. Silver, platinum, palladium and gold since January 2025 (2 January 2025 = 100), with the gold/silver ratio
+below
+
+SILVER (R1) 142
+
+PLATINUM (R1) 145
+
+PALLADIUM (R1) 100
+
+26 Jan:
+all three
+at records
+
+GOLD (R1) 136
+
+silver $115.08, 26 Jan 2026
+a 2025 rally on tariffs and a tight London
+
+400
+300
+200
+145
+142
+136
+100
+100
+
+100
+
+Gold/silver ratio (ounces of silver per ounce of gold)
+
+50
+
+ratio back
+near 87
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 02JAN2025-21DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance front-month futures settlements (SI=F, PL=F, PA=F, GC=F), 2 January 2025 to 21 December 2026, dates in New
+York time; continuous series include contract rolls. Lower panel: gold settlement divided by silver settlement, Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SILVER AND THE PGMS IN 2026
+
+1 OF 6
+
+1.0 The Prices: One Peak, Eleven Months Down
+30 Jan:
+Ag −31.3%
+Pt −19.0%
+Pd −15.6%
+
+26 January to 21 December
+
+The three metals made their highs on the same day. After a 2025 driven by tariff fears, a squeeze in
+London and the rise in gold, silver closed at a record $115.08 on 26 January, having traded at $121.65
+in the spot market, the Silver Institute reports; platinum closed at $2,852.40 and palladium at
+$2,169.90. On 30 January, when Kevin Warsh was named to lead the Fed and CME had raised
+margins, silver lost 31.3% in a session, platinum 19.0% and palladium 15.6% (Andra Markets 2026174). A rebound to $92.68 at the end of February did not last. The fall then came in steps with the Fed
+and the dollar: silver lost 19.4% in March, 21.3% in June and 18.3% in October, and all three made
+their lowest closes of the year on 25 November, at $40.05, $1,241 and $831. December has been flat to
+slightly higher for the platinum metals and lower for silver, which settled at $41.93 on Monday, 63.6%
+below its record. Gold, down 16.2%, fell far less, so the ratio of the two has doubled from 44.2 in
+January to 86.7, close to its high for the year of 88.4 on 14 December (Andra Markets 2026-268). In
+South Africa a weaker rand has cushioned producers: platinum is down 30.7% in rand against 35.3% in
+dollars.
+
+low closes
+25 Nov
+
+Exhibit A. The white metals in 2026 (front-month settlements, $ per ounce)
+
+Metal
+
+21 Dec 31 Dec 2025
+
+Silver
+
+41.93
+
+Platinum
+
+1,316.20
+
+Palladium
+
+903.90
+
+2026 high close From high
+
+2026 low close
+
+115.08 (26 Jan)
+
+−63.6%
+
+40.05 (25 Nov)
+
+−35.3%
+
+2,852.40 (26 Jan)
+
+−53.9%
+
+1,241.40 (25 Nov)
+
+1,629.20 −44.5%
+
+2,169.90 (26 Jan)
+
+−58.3%
+
+831.10 (25 Nov)
+
+3,635.90
+
+4,341.10
+
+5,318.40 (29 Jan)
+
+−31.6%
+
+3,515.40 (20 Nov)
+
+Gold/silver ratio
+
+86.7
+
+61.9
+
+Platinum less palladium
+
+412
+
+405
+
+Gold
+
+2026
+
+70.13 −40.2%
+2,034.50
+
+−16.2%
+
+88.4 (14 Dec)
+
+44.2 (26 Jan)
+
+Source: Yahoo Finance front-month futures (SI=F, PL=F, PA=F, GC=F), daily settlements; Silver Institute (spot record of $121.65). Andra
+Markets arithmetic. The ratio row shows its high and low, not price closes.
+
+2.0 Silver: A Sixth Deficit, and a Surplus After ETF Selling
+
+Silver Institute
+and Metals
+Focus
+
+Exhibit 2. The 2026 silver market balance as the Silver Institute has forecast it (million ounces; a minus sign is a
+deficit)
+20
+
+10
+
+ETF sales
+turn it into
+a surplus
+
+0
+−20
+−35
+
+−40
+−46
+
+−60
+−67
+
+−80
+
+Feb forecast
+
+Apr forecast
+
+Nov forecast
+
+Nov, after ETP outflows
+
+Sources: Silver Institute press releases of 10 February, 15 April and 12 November 2026 (research by Metals Focus). Last bar: the
+November deficit less the 45 million ounces of forecast ETP outflows, Andra Markets arithmetic.
+
+deficit cut
+67 → 46 → 35
+Moz
+
+Silver’s supply story has weakened during the year but not reversed. In February the Silver Institute
+expected a 2026 deficit of 67 million ounces; in April, 46.3 million; on 12 November, 35 million, the
+sixth deficit in a row and a cumulative 746 million ounces since 2021. Demand is forecast to fall 5% to
+1.08 billion ounces: jewellery by 22% and silverware by 17% as Indian buyers balked at the price, and
+bars and coins by 2%, with US retail buying at its lowest since 2010. Supply barely moves: mine
+output edges down 0.5% to 834 million ounces and recycling rises 6% to 210 million, the most since
+2012. The deficit is now smaller than the metal investors returned. Global ETP holdings were 1.25
+billion ounces on 3 November, 55 million lower on the year, and Metals Focus expects net outflows of
+45 million for 2026, so after ETF selling the market has a surplus of about 10 million ounces on our
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SILVER AND THE PGMS IN 2026
+
+2 OF 6
+
+2021-26:
+746 Moz short
+
+arithmetic. The largest fund, iShares Silver Trust, held 502.2 million ounces on 21 December; its
+shares outstanding are 4.5% lower than at the end of 2025, though it has added about 22 million ounces
+since 30 June. Margins remain wide: primary silver mines’ all-in sustaining cost was $16.27 an ounce
+in the first half, less than half the price today.
+
+2.5 Solar: The Largest Buyer Uses Less
+China solar
+−51% Jan-Oct
+
+thrifting and fewer panels
+
+The solar industry, which made silver an industrial growth story, is now the main drag. Industrial
+demand is forecast to fall 3% to 640 million ounces; outside photovoltaics it rises 4.5% to 492 million,
+on cars, charging, the grid and data centres, which leaves solar at roughly 148 million ounces on our
+arithmetic. Two things cut it. Record prices in January accelerated the thrifting of silver paste and
+substitution by other metals, and installations fell short, above all in China: the country added 123.7
+gigawatts of solar in the first ten months, 51% less than a year earlier, after a record 2025, the National
+Energy Administration’s data show. Every gigawatt installed now uses less silver than the last, so a
+recovery in installations in 2027 would lift demand by less than it would have two years ago.
+Exhibit B. The silver market in 2026, as forecast on 12 November (million ounces unless stated)
+
+2026 forecast
+Total demand
+
+Change on 2025 Note
+
+1,080
+
+Industrial demand
+
+640
+
+of which outside photovoltaics
+
+492
+
+photovoltaics (derived)
+
+ex-PV
+industrial
++4.5%
+
+−5% jewellery −22%, silverware −17%
+−3% fourth-highest on record
++4.5% autos, grid, brazing
+
+≈ 148
+
+Andra Markets arithmetic
+
+Bars and coins
+
+215
+
+−2% US retail lowest since 2010
+
+Mine supply
+
+834
+
+−0.5% Peru, China, Argentina lower
+
+Recycling
+
+210
+
+Market balance
+
+−35
+
++6% highest since 2012
+sixth deficit; ETPs −45 Moz
+
+Source: Silver Institute, ‘Silver Market Set for Sixth Consecutive Annual Deficit in 2026’, 12 November 2026 (Metals Focus). Totals are
+rounded as published.
+
+3.0 Platinum: A Surplus This Year, a Deficit Next
+
+WPIC, 18 November
+
+Exhibit 3. Platinum and palladium market balances, 2024 to 2026 (thousand ounces; a minus sign is a deficit)
+Platinum (WPIC)
+
+Palladium (Johnson Matthey)
+
+both turn
+to surplus
+in 2026
+
+468
+
+500
+
+214
+
+0
+−218
+
+−500
+
+−416
+
+−1,000
+−1,113
+
+−1,500
+
+−1,547
+
+2024
+
+2025
+
+2026f
+
+Sources: WPIC Platinum Quarterly Q3 2026 (18 November 2026, Metals Focus) for platinum, 2026 forecast; Johnson Matthey PGM
+market report (May 2026) for palladium, 2026 forecast. The two use different methods and are not strictly comparable.
+
+surplus
+265 → 468 koz
+
+Platinum ran three years of deficit, 813,000 ounces in 2023, 1.11 million in 2024 and 1.55 million in
+2025, and the price doubled. In 2026 the buyers became sellers. The World Platinum Investment
+Council’s quarterly of 18 November raised its 2026 surplus to 468,000 ounces from 265,000, because
+investment swung to a net sale of 398,000 ounces: ETFs sold 490,000 ounces and exchange stocks fell
+300,000 as fears of a US tariff faded. Jewellery fell 20% on collapsing Chinese fabrication, while
+industrial use rose 9%, with glass up 30% and electrical demand up 35% on crucibles for the optical
+crystals in data-centre interconnects. Supply is fragile: South African output fell 20% in the third
+quarter, to 827,000 ounces, on processing maintenance and safety stoppages, including at Amandelbult,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SILVER AND THE PGMS IN 2026
+
+3 OF 6
+
+while Sibanye-Stillwater’s US operations were disrupted and Impala Canada is tapering. For 2027 the
+council expects demand to rise 12% and mine supply to fall 1%, a deficit of 279,000 ounces that would
+leave above-ground stocks of 1.81 million ounces, under three months of demand. Most of the swing is
+investment returning, which is a forecast, not a fact.
+
+4.0 Palladium: Russia Ships Less, Cars Use Less
+Russia
+2,950 → 2,450
+koz
+
+SA Q3
+−20%
+
+and no US duty
+
+Palladium is the metal the electric car was always going to hurt, and in 2026 it did. Johnson Matthey
+expects demand to fall 9% to 9.25 million ounces, with automotive use down 5% as battery-electric
+cars reach 37% of Chinese light-vehicle output and about 20% of Europe’s, and light gasoline vehicle
+production falls 4%. The market would have been in a large surplus but for Russia. Russia, which
+mined about 45% of the world’s palladium in 2025, is expected to ship 17% less, 2.45 million ounces
+against 2.95 million, after selling most of its inventory in the past three years, and South African
+supply slips to 2.24 million. Recycling from scrapped cars rises 11%. The result is a surplus of 214,000
+ounces, after deficits of 218,000 and 416,000 in 2024 and 2025. Washington considered and then
+dropped the one measure that could have tightened the US market: Commerce found Russian
+palladium dumped at 132.83% and subsidised at 109.1% in the spring, but on 15 June the International
+Trade Commission found no injury to the US industry, which ended the case with no duty. Speculators
+have taken the other side of the deficit story: their net short on NYMEX was 13,202 contracts on 16
+December, close to the record of 13,914 in June 2024.
+
+ITC: no injury,
+15 Jun
+
+Exhibit C. Platinum and palladium balances: the main lines (thousand ounces)
+
+Pt 2025
+
+Pt 2026f
+
+Pt 2027f
+
+Pd 2025
+
+Pd 2026f
+
+3,957
+
+4,073
+
+4,014
+
+2,246
+
+2,235
+
+677
+
+646
+
+644
+
+2,950
+
+2,450
+
+Recycling
+
+1,669
+
+1,764
+
+1,847
+
+3,135
+
+3,427
+
+Automotive demand
+
+3,054
+
+2,964
+
+2,813
+
+8,227
+
+7,829
+
+Investment (incl. ETFs, stocks)
+
+1,152
+
+−398
+
+513
+
+382
+
+−115
+
+Total demand
+
+8,777
+
+6,898
+
+7,696
+
+10,140
+
+9,245
+
+Balance
+
+−1,547
+
++468
+
+−279
+
+−416
+
++214
+
+Mine supply, South Africa
+Mine supply, Russia
+
+Sources: WPIC Platinum Quarterly Q3 2026, Table 1 (Metals Focus); Johnson Matthey PGM market report, May 2026, palladium supply
+and demand in troy ounces. Johnson Matthey’s palladium investment is net of ETF and bar movements.
+
+5.0 Washington: Critical, but Not Taxed
+14 Jan:
+no tariff,
+negotiate
+
+Section 232 and the ITC
+
+Trade policy built these markets’ 2025 and unwound them in 2026. Silver joined platinum and
+palladium on the US critical minerals list in November 2025, and metal flowed into New York vaults
+in case processed critical minerals were taxed. On 14 January the president’s Section 232 proclamation
+on processed critical minerals imposed no tariff and ordered negotiations with trading partners instead,
+with price floors as a possible tool; silver fell on the news, Kitco reported, and bullion kept its
+exemption from the reciprocal tariffs. As the premium on US metal faded, the stocks left: NYMEX
+platinum stocks were back to a normal 252,000 ounces on 2 November, the WPIC says, after the
+300,000-ounce outflow that helped turn this year’s balance into a surplus. The palladium case, brought
+by Stillwater Mining and the United Steelworkers, ended with no duty in June, which leaves the only
+US palladium mines competing with Russian metal on price. No new tariff decision on any of the three
+has been published since, so the policy risk for 2027 is the same as copper’s: a surprise from
+Washington would lift the US premium and pull metal back across the Atlantic (Andra Markets 2026271). The tariff trade is now fully unwound in platinum: exchanges released 300,000 ounces this year
+after taking in 384,000 in 2025, and ETFs sold 490,000 ounces after buying 200,000. The WPIC
+expects exchange stocks to rebuild by 110,000 ounces in 2027 while ETFs sell another 150,000, so its
+deficit rests on bars, coins and industry, not on a return of the funds. The ITC’s vote came seven weeks
+after Commerce’s final dumping finding of 28 April, and Russian metal has kept entering the US duty-
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SILVER AND THE PGMS IN 2026
+
+4 OF 6
+
+NYMEX Pt
+252 koz,
+2 Nov
+
+free since; holders of the US-listed abrdn platinum and palladium trusts have lost 35.8% and 42.9%
+this year.
+Exhibit 4. Non-commercial net positions in COMEX silver and NYMEX platinum and palladium futures, weekly,
+2025-2026 (thousand contracts)
+SILVER (R1) 14
+
+PLATINUM (R1) 2
+
+PALLADIUM (R1) −13
+70
+
+silver net long 67.2k, Jun 2025
+
+60
+50
+40
+30
+20
+14
+
+10
+
+2
+
+Pd net short
+near record
+
+0
+−10
+
+−13
+
+Apr 2025
+
+Jul 2025
+
+CFTC COT, WEEKLY, 07JAN2025-16DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: CFTC Commitments of Traders, legacy futures-only report (Silver, COMEX; Platinum and Palladium, NYMEX), 7 January 2025
+to 16 December 2026. Andra Markets arithmetic: non-commercial longs less shorts. Contract sizes differ: 5,000 oz silver, 50 oz platinum,
+100 oz palladium.
+
+6.0 Positioning and the Miners
+silver net long
+smallest since
+Feb 2024
+
+Sellers still in charge
+
+The futures market shows few buyers left. In the CFTC’s weekly report, non-commercial traders held a
+net long of 13,527 COMEX silver contracts on 16 December, against 30,063 at the end of 2025 and
+67,174 in June 2025; the 12,627 of 8 December was the smallest since February 2024. In platinum the
+net long has fallen from 20,712 in May to 1,979, the smallest since April 2025, and in palladium the
+speculators are short. Positions that small cut both ways: there is little left to sell, and a short squeeze
+in palladium is possible if Russian supply disappoints. The miners have followed the metals with less
+leverage than usual. Sibanye-Stillwater is down 43.5% in Johannesburg and Hecla 39.9%, but Valterra
+Platinum is down only 18.6% and Northam 24.7%, helped by the rand, and Wheaton Precious Metals,
+which buys metal streams rather than digging, is up 14.1%. The best-run producers still earn a margin
+at these prices; the high-cost shafts in South Africa and the US do not, which is where supply will be
+cut if prices stay here.
+
+Wheaton +14%:
+streams beat
+mines
+
+Exhibit 5. Price return of the white metals and their producers in 2026, to 21 December (%)
+Wheaton Precious Metals
+Gold (COMEX)
+Valterra Platinum (JSE)
+Northam Platinum (JSE)
+Impala Platinum (JSE)
+Coeur Mining
+First Majestic
+Fresnillo (London)
+Pan American Silver
+Platinum (NYMEX)
+Hecla Mining
+Silver (COMEX)
+Sibanye-Stillwater (JSE)
+Palladium (NYMEX)
+
++14.1%
+−16.2%
+−18.6%
+−24.7%
+−29.3%
+−29.9%
+−31.0%
+−31.6%
+−35.1%
+−35.3%
+−39.9%
+−40.2%
+−43.5%
+−44.5%
+
+−50.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Sources: Yahoo Finance daily closes in local currency (Johannesburg in rand, London in pence, others in US dollars) and front-month
+futures settlements, 31 December 2025 to 21 December 2026. Price returns, dividends excluded.
+
+7.0 Our Reading
+silver range
+$38-50
+
+Platinum over silver, silver over palladium
+
+The white metals were priced in January for a shortage and in December for a strong dollar. Neither is
+the whole story. The balances are close to even once investment flows are counted, and the flows
+follow the Fed: with two hikes this autumn, the second on 9 December, and the dollar index at 106.16,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SILVER AND THE PGMS IN 2026
+
+5 OF 6
+
+palladium
+and silver
+at the bottom
+
+investors are paid to hold Treasuries, not metal (Andra Markets 2026-268).
+We expect silver to trade between $38 and $50 into the first quarter, platinum between $1,150 and
+$1,500 and palladium between $780 and $1,050. Of the three we prefer platinum: its 2027 deficit rests
+partly on mine supply that is already falling in South Africa, NYMEX stocks are normal again and
+speculators are nearly flat. Silver needs the solar recovery it is unlikely to get in 2027, and palladium’s
+support is Russian supply discipline in a market where cars use less every year. What would change
+our view is the dollar turning and ETF holdings rising for several weeks. Platinum’s cushion is thin:
+the WPIC puts above-ground stocks at about three and a half months of demand at the end of 2026.
+The risks are a third Fed hike on 27 January and a US tariff surprise; the upside risk is a Russian
+supply cut.
+Exhibit D. Silver into the first quarter of 2027: the desk’s scenarios
+
+Scenario
+
+Silver ($/oz)
+
+Platinum ($/oz)
+
+Odds What it needs
+
+Fed pauses, dollar steady
+
+38-50
+
+1,150-1,500
+
+55% ETF outflows stop
+
+Dollar turns, ETFs buy again
+
+50-62
+
+1,500-1,800
+
+20% a Fed pause and a weaker dollar
+
+Third hike, stronger dollar
+
+32-38
+
+1,000-1,150
+
+25% 27 January hike; ETF selling resumes
+
+Source: Andra Markets Commodities Desk. Ranges and odds are the desk’s judgement, not market pricing.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Weekly, Fridays
+
+CFTC positioning; ETF holdings
+
+whether investors return
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike; the dollar
+
+Mid-Jan 2027
+
+China’s December solar installations (NEA)
+
+the size of the solar slump
+
+Feb 2027
+
+Silver Institute 2027 outlook
+
+the first 2027 balance
+
+Mar 2027
+
+WPIC Platinum Quarterly Q4 2026
+
+the 2027 deficit, revised
+
+Apr 2027
+
+World Silver Survey 2027
+
+the 2026 balance, as recorded
+
+May 2027
+
+Johnson Matthey PGM report
+
+Russian palladium and cars
+
+Sources: Federal Reserve calendar; the publishers’ usual timetables (Silver Institute outlook in February, World Silver Survey in April,
+WPIC quarterly in March, Johnson Matthey in May). Months are expected, not announced.
+
+reading: deficits on paper, sellers in the market. the supply case survives
+but needs a weaker dollar; prefer platinum to silver, and silver to
+palladium
+Methodology and Source Notes
+Method. Prices are Yahoo Finance front-month futures settlements (SI=F, PL=F, PA=F, GC=F), dated in New York time and corrected
+for Yahoo’s one-day-early stamps before November; continuous series include contract rolls. Supply and demand figures are from the
+publishers’ own documents: the Silver Institute’s press releases (Metals Focus), the WPIC Platinum Quarterly Q3 2026 and Johnson
+Matthey’s May 2026 PGM report; the solar share of silver demand is our arithmetic. Positions are from the CFTC; iShares Silver Trust
+holdings from iShares and its SEC filings; the palladium case from the Federal Register and the ITC. The Section 232 proclamation’s
+terms, China’s solar installations (NEA via Mercom), Russia’s share of supply (from Johnson Matthey’s table), the CME margin
+change and Kitco’s account of the January price reaction are from press and trade reports and are secondary. Positions use the CFTC’s
+legacy non-commercial category; the latest report used is dated 16 December. Returns are price returns in local currency, dividends
+excluded. Ranges are the desk’s judgement. Data as of 22 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. CME Group and NYMEX via Yahoo Finance; Silver Institute and Metals Focus; World Platinum Investment
+Council; Johnson Matthey; CFTC; iShares and SEC EDGAR; US International Trade Commission and Federal Register; Kitco;
+Mercom; White & Case; Andra Markets 2026-174, 2026-253, 2026-268 and 2026-271.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SILVER AND THE PGMS IN 2026
+
+6 OF 6
+
+risk: a third
+Fed hike

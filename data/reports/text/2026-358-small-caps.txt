@@ -1,0 +1,1009 @@
+Andra Markets · Global Markets Research
+Equities · US Small Caps
+
+Thematic Research
+Report No. 2026-358 · Thursday, 24 December 2026
+
+Equities · US Small Caps, closes of Wednesday 23 December
+
+Half a Point Ahead: Small Caps
+End 2026 Level With the S&P
+500, the Rate Bill Unpaid
+A week ago the Russell 2000 led the S&P 500 by 3.5 points; the chip rally has cut that to
+half a point. What is new since our 16 December note: small caps in forty years of hiking
+cycles, the interest bills in the companies’ filings, how the loss-makers have traded since
+the first hike, and valuation.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Russell 2000 closed at 2,688.78 on 23 December, up 8.3% in 2026 against
+lead 3.5 → 0.5
+in six sessions
+
+7.8% for the S&P 500. Since 15 December it has gained 4.0% and the S&P 500 7.0%, as the chip rally
+of 17 December lifted the largest companies most, so a lead of 3.5 points is down to 0.5. History gives
+no rule for hiking cycles: small caps beat the S&P 500 in two of the last five and lagged in three, and
+they have lagged by 3.6 points in this one. The rate bill has not yet arrived. SOFR averaged 3.65% in
+the first nine months against 4.33% a year earlier, so the interest bills of Russell 2000 companies were
+flat, but 47% of the non-financial members we could measure did not earn their interest from operating
+profit, against 5% in the S&P 500. Since the first hike the median loss-maker has fallen 17.3%. Small
+caps are cheap at 16.2 times earnings; we still prefer the profitable S&P SmallCap 600, which is up
+11.0%.
+Russell 2000, 23 Dec
+
+Lead over the S&P 500
+
+2,688.78
+
++0.5 pts
+
++8.3% in 2026; +4.0%
+since 15 Dec
+
++3.5 pts on 15 Dec; +13.9
+on 26 Jun
+
+Not covering interest, 9M
+2026
+
+Median loss-maker since
+15 Sep
+
+47%
+
+−17.3%
+
+non-financial R2000 vs
+20% S&P 600, 5% S&P
+500
+
+profitable members
+−10.8%
+
+R2000 +8.3%
+S&P +7.8%
+
+SOFR 3.65%
+vs 4.33%
+
+Exhibit 1. The Russell 2000 relative to the S&P 500 since 1989 (31 December 1987 = 100), with the 12-month
+difference in their returns below
+
+RUSSELL 2000 / S&P 500 (R1) 75
+
+2013 high: 131
+
+near the 1999
+low, not at it
+
+140
+120
+100
+80
+75
+60
+
+1999 low: 63
+12-month return gap (pts)
+
+2026: first
+year ahead
+since 2020?
+
+25
+0
+−25
+
+1989
+
+1994
+
+1999
+
+2004
+
+2009
+
+2014
+
+2019
+
+2024
+
+YAHOO FINANCE, MONTH-END, JAN1989-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of ^RUT and ^GSPC, month-ends from January 1989 to 23 December 2026. Upper panel: ratio of
+the two price indices, rebased. Lower panel: Russell 2000 12-month price return minus the S&P 500’s (percentage points). Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SMALL CAPS IN 2026
+
+1 OF 6
+
+1.0 The Race: Six Sessions Took the Lead Away
+17 Dec:
+S&P +3.19%
+R2000 +2.34%
+
+What is new since 16 December
+
+When we last wrote on small caps (Andra Markets 2026-270), the Russell 2000 had just closed at its
+lowest since 20 November, 4.2% up for the year against 0.7% for the S&P 500. It has risen in five of
+the six sessions since, by 4.0% in all, and it has still lost ground. On 17 December, when Micron’s
+results set off a chip rally that lifted Nvidia 11.8% (Andra Markets 2026-286), the S&P 500 rose 3.19%
+and the Russell 2000 2.34%; by 23 December the Nasdaq-100 had gained 8.3% and the S&P 500 7.0%
+from their 15 December closes, while the S&P SmallCap 600 gained 4.3%. The rally belonged to the
+largest companies, the ones that cost the S&P 500 most in the autumn (Andra Markets 2026-202).
+The lead shrank in every one of the six sessions, from 3.5 points to 0.5, and the Russell 2000 is still
+12.4% below its 14 August record. If it holds for five more sessions, 2026 will be the first year since
+2020 in which small caps beat the S&P 500, and only the sixth since 2010.
+
+Nasdaq-100
++8.3% since
+15 Dec
+
+Exhibit A. The week since our last note: closes and returns in 2026
+
+Date
+
+Russell 2000
+
+2026
+
+S&P 500, 2026
+
+Lead (pts)
+
+S&P 600, 2026
+
+15 Dec
+
+2,585.55
+
++4.18%
+
++0.70%
+
++3.48
+
++6.51%
+
+16 Dec
+
+2,606.77
+
++5.03%
+
++1.88%
+
++3.15
+
++7.54%
+
+17 Dec
+
+2,667.86
+
++7.49%
+
++5.13%
+
++2.36
+
++9.62%
+
+18 Dec
+
+2,687.17
+
++8.27%
+
++6.66%
+
++1.61
+
++10.73%
+
+21 Dec
+
+2,695.66
+
++8.61%
+
++7.36%
+
++1.25
+
++11.02%
+
+22 Dec
+
+2,676.87
+
++7.86%
+
++6.90%
+
++0.95
+
++10.52%
+
+23 Dec
+
+2,688.78
+
++8.34%
+
++7.79%
+
++0.55
+
++11.04%
+
+Sources: Yahoo Finance closes of ^RUT, ^GSPC and ^SP600; price returns from 31 December 2025. Andra Markets arithmetic.
+
+Exhibit 2. Russell 2000 price return minus the S&P 500’s, by calendar year, 2006 to 2026 (percentage points)
+15.0
+
++12.5
++9.9
+
+10.0
+5.0
+
+five years
+behind, then
+a tie
+
++7.4
++3.7
+
++3.4
+
++1.8
+
++2.1
+
++1.2
+
++0.5
+
+0.0
+−2.1
+
+−5.0
+
+−5.0
+
+−5.4
+
+−6.3
+
+−6.3
+
+−7.9
+
+−10.0
+
+−5.1
+
+−5.9 −5.2
+−9.1
+−13.2
+
+−15.0
+
+06
+
+07
+
+08
+
+09
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+−13.3
+
+22
+
+23
+
+24
+
+25 26*
+
+Sources: Yahoo Finance year-end closes of ^RUT and ^GSPC; *2026 to 23 December. Price returns, dividends excluded. Andra Markets
+arithmetic.
+
+2.0 Forty Years of Fed Hiking Cycles
+ahead in 2 of
+the last 5
+cycles
+
+No rule, only a pattern
+
+The common view is that small caps suffer when the Fed raises rates, because they borrow short and at
+floating rates. The record since the Russell 2000 began is less tidy. Exhibit B measures each of the last
+five hiking cycles from the close before the first hike to the day of the last. Small caps lost to the S&P
+500 in 1994, in 2015-18 and in 2022-23, by between 3.4 and 6.6 points, but won in 1999-2000, when
+the technology bubble was bursting at the top of the market, and in 2004-06, when the Fed moved a
+quarter point at each meeting and the economy was strong. What decided the race was what the largest
+companies were doing, not the Fed alone. In this cycle, which began on 16 September,
+the Russell 2000 has lost 6.3% and the S&P 500 2.7%. The twelve months after the last hike were good
+for both in four cycles of five, but the large companies did better in four of them, so waiting for the last
+hike has not been enough to make small caps win.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SMALL CAPS IN 2026
+
+2 OF 6
+
+this cycle:
+R2000 −6.3%
+S&P −2.7%
+
+Exhibit B. The Russell 2000 and the S&P 500 in Fed hiking cycles since 1994 (price returns)
+
+Cycle (first to last hike)
+
+Russell 2000
+
+S&P 500
+
+Difference
+
+12 months after: R2000 / S&P
+
+4 Feb 1994 - 1 Feb 1995
+
+−7.5%
+
+−2.1%
+
+−5.4 pts
+
++28.2% / +35.7%
+
+30 Jun 1999 - 16 May 2000
+
++11.4%
+
++8.5%
+
++3.0 pts
+
+−1.7% / −12.3%
+
+30 Jun 2004 - 29 Jun 2006
+
++21.5%
+
++12.0%
+
++9.5 pts
+
++16.7% / +18.1%
+
+16 Dec 2015 - 19 Dec 2018
+
++19.2%
+
++22.7%
+
+−3.4 pts
+
++23.6% / +27.9%
+
+16 Mar 2022 - 26 Jul 2023
+
++0.6%
+
++7.1%
+
+−6.6 pts
+
++12.3% / +18.2%
+
+16 Sep 2026 - (23 Dec)
+
+−6.3%
+
+−2.7%
+
+−3.6 pts
+
+cycle not over
+
+Sources: Yahoo Finance daily closes of ^RUT and ^GSPC, from the close before the first hike to the close on the day of the last; Federal
+Reserve (hike dates). Andra Markets arithmetic.
+
+3.0 Floating-Rate Debt: What the Filings Show
+R2000 interest
+bill: +3.9%
+(median −1.2%)
+
+The bill is still in the post
+
+Our earlier note used published estimates that about a third of small-company debt floats. This time we
+looked at the bills. For the 644 non-financial Russell 2000 members that report quarterly interest
+expense to the SEC, the total for the first nine months of 2026 was 3.9% higher than a year earlier, and
+the median company paid 1.2% less; only 48% paid more. In the S&P SmallCap 600 the total rose
+5.1%, and in the S&P 500, where the largest companies borrowed to build data centres, 12.8%. The
+reason is the calendar. The Fed cut rates in late 2025 and first raised them on 16 September, two weeks
+before the third quarter ended, so SOFR, the base for most floating loans, averaged 3.65% in the first
+nine months of 2026 against 4.33% a year before. It is 4.19% now, still below last year’s average.
+Floating-rate debt has so far been cheaper in 2026, not dearer; the cost arrives in the fourth quarter and
+in 2027, if the futures are right that the funds rate reaches about 4.76% by August (Andra Markets
+2026-305).
+
+S&P 500
+bill: +12.8%
+
+The level is the real problem. Of the 620 Russell 2000 non-financials that report both interest and
+operating profit, 292, or 47%, did not earn their interest bill in the first nine months, many because
+they had an operating loss; they are 32% of that group by weight. The S&P SmallCap 600 figure is
+20% and the S&P 500’s 5%. Among companies with an operating profit, the median Russell 2000
+member pays 24% of it in interest, against 19% in the S&P 600 and 10% in the S&P 500. A quarter
+point on the funds rate matters little to a company paying a tenth of its profit in interest, and a great
+deal to one paying all of it.
+Exhibit 3. Non-financial members whose operating profit did not cover interest expense, and median interest as a
+share of operating profit, first nine months of 2026 (%)
+
+Did not cover interest
+50.0%
+
+R2000: 10x the
+S&P 500 share
+
+Median interest / operating profit
+
+47.1%
+
+40.0%
+
+30.0%
+24.0%
+19.9%
+
+20.0%
+
+19.2%
+
+10.5%
+
+10.0%
+4.6%
+
+0.0%
+
+Russell 2000 (IWM)
+
+S&P SmallCap 600 (IJR)
+
+S&P 500 (SPY)
+
+Sources: SEC EDGAR XBRL frames (InterestExpense or its variants; OperatingIncomeLoss) for calendar quarters 2026 Q1 to Q3;
+members from the N-PORT holdings of IWM and IJR (30 September 2026) and SPY holdings (State Street, 18 December 2026).
+Financials and REITs (SIC 6000-6799) excluded. Samples: 620 IWM, 206 IJR, 175 SPY companies. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SMALL CAPS IN 2026
+
+3 OF 6
+
+Exhibit C. Rates and credit at the bottom of the market: what has moved since our last note
+
+Measure
+
+31 Dec 2025
+
+15 Sep 2026
+
+15 Dec 2026
+
+23 Dec 2026
+
+Fed funds target, upper bound
+
+3.75%
+
+3.75%
+
+4.25%
+
+4.25%
+
+SOFR
+
+3.87%
+
+3.64%
+
+4.20%
+
+4.19%
+
+Two-year Treasury yield
+
+3.47%
+
+4.67%
+
+4.67%
+
+4.86%
+
+High-yield spread (pts)
+
+2.81
+
+2.76
+
+3.91
+
+3.55
+
+CCC spread (pts)
+
+8.85
+
+10.85
+
+13.70
+
+13.32
+
+KRE regional banks ($)
+
+64.81
+
+74.05
+
+60.24
+
+61.01
+
+Sources: FRED (DFEDTARU, SOFR, DGS2, BAMLH0A0HYM2, BAMLH0A3HYC); US Treasury par yield curve (two-year, 23
+December); Yahoo Finance (KRE).
+
+4.0 The Loss-Makers Since the First Hike
+median member
+−1.2% in 2026;
+index +8.3%
+
+How the market priced them
+
+We counted the loss-makers in our last note: 42% of members lost money in their latest fiscal year. The
+new question is what the market did with them. We priced 1,836 of the stocks IWM held on 30
+September. The median member is down 1.2% this year while the index is up 8.3%, and only 48.8% of
+members are higher, because a few large winners carry the index. The split by profit is sharp. In the
+first half, when money was cheap and the market was rising, the loss-makers did better than the
+profitable members on a weighted basis, 19.3% against 16.6%. Since the day before the first hike the
+median loss-maker has fallen 17.3% and the median profitable member 10.8%; weighted, 8.3% against
+5.1%. Biotech loss-makers, which must keep selling shares to fund their trials, are down a median
+21.2%. The rally of the last week ran the other way: the loss-makers rose 4.7%, weighted, and the
+profitable members 3.5%. The market has punished losses when rates rose and forgiven them when
+stocks rose, which is what a factor driven by the cost of capital should do.
+
+biotech
+loss-makers
+−21.2%
+
+The banks are the exception to the profit rule. Only 9 of the 207 banks in the index lost money last
+year, yet the median bank has fallen 15.6% since 15 September, almost as much as the loss-makers,
+because deposit costs rise with every hike and their property loans are the market’s worry after United
+Fidelity’s failure (Andra Markets 2026-171). The regional-bank fund KRE ended its run of twelve
+straight falls on 16 December and has risen 1.3% since 15 December, to $61.01, against 4.0% for the
+index; it is still 5.9% lower this year. Profits protect a small company from the Fed only if its profits do
+not depend on the Fed.
+Exhibit 4. Price return from 15 September to 23 December 2026, Russell 2000 members by group and the indices (%)
+
+Biotech loss-makers (median)
+
+−21.2%
+
+losses cost
+about 6.5 pts
+
+−17.3%
+
+All loss-makers (median)
+
+−15.6%
+
+Banks (median)
+
+−12.6%
+
+All members (median)
+
+−10.8%
+
+Profitable members (median)
+
+−6.3%
+
+Russell 2000 index
+
+−4.4%
+
+S&P SmallCap 600 index
+
+−2.7%
+
+S&P 500 index
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Sources: Yahoo Finance daily closes of 1,836 stocks held by IWM on 30 September 2026 (N-PORT) and of ^RUT, ^SP600 and ^GSPC;
+profit status from SEC EDGAR XBRL net income for the latest fiscal year (Andra Markets 2026-270); banks are SIC codes 6020-6036.
+Medians of member returns. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SMALL CAPS IN 2026
+
+4 OF 6
+
+Exhibit D. Russell 2000 members by profit in their latest fiscal year: returns over the phases of 2026
+
+Members
+
+Up in
+2026
+
+Median,
+2026
+
+Weighted, to 26
+Jun
+
+Loss-makers
+
+755
+
+43.4%
+
+−10.8%
+
++19.3%
+
+−8.3%
+
++4.7%
+
+Profitable
+
+1,040
+
+53.5%
+
++2.2%
+
++16.6%
+
+−5.1%
+
++3.5%
+
+All priced
+members
+
+1,836
+
+48.8%
+
+−1.2%
+
++17.5%
+
+−6.4%
+
++4.0%
+
++8.3%
+
++21.3%
+
+−6.3%
+
++4.0%
+
+Group
+
+Russell 2000
+index
+
+Weighted, 15 Sep- Weighted, 15-23
+23 Dec
+Dec
+
+Sources: as Exhibit 4. Weighted returns use IWM’s 30 September weights rolled back by each stock’s price to the start of the period;
+members that left before 30 September are missing, so the 2026 figures understate the index. 41 members lacked a usable profit figure.
+
+5.0 Earnings and Valuation
+sales +9.1%
+(median, 9M)
+
+Sales grow, losses persist
+
+The companies themselves had a reasonable year. The median Russell 2000 member grew revenue
+9.1% in the first nine months, faster than the median S&P 500 member at 8.6% and the S&P 600’s
+7.9%, and 58.4% earned more, or lost less, than a year earlier. Losses did not shrink as a share: 42.5%
+of members with nine-month figures lost money, against 17.3% in the S&P 600 and 4.0% in the S&P
+500. The valuation gap is as wide as it was a week ago, because the rally lifted prices on both sides.
+iShares puts IWM at 16.2 times trailing earnings and 1.9 times book on 23 December, IJR at 17.9 and
+1.8, the S&P 500 fund IVV at 27.2 and 5.4, and the Russell 1000 fund IWB at 26.8; those multiples
+leave out the loss-makers, which is why IWM looks cheaper than IJR. Investors have stopped selling:
+IWM’s shares outstanding rose to 278.55 million from 276.25 million on 15 December, about $0.6
+billion of creations after a year of redemptions. Cheapness is real, but it has been there for five years.
+
+IWM 16.2x
+IVV 27.2x
+
+Exhibit 5. Nine months to September 2026: median revenue growth, members with better net income and members with
+a loss (%)
+Russell 2000 (IWM)
+
+S&P SmallCap 600 (IJR)
+
+growth alike,
+losses not
+
+S&P 500 (SPY)
+
+90.0%
+79.0%
+
+80.0%
+70.0%
+
+66.6%
+58.4%
+
+60.0%
+50.0%
+
+42.5%
+
+40.0%
+30.0%
+17.3%
+
+20.0%
+10.0%
+0.0%
+
+9.1%
+
+7.9%
+
+8.6%
+
+Median revenue growth
+
+4.0%
+
+Net income up (or loss smaller)
+
+Lost money in 9M 2026
+
+Sources: SEC EDGAR XBRL frames (Revenues or RevenueFromContractWithCustomerExcludingAssessedTax; NetIncomeLoss or
+ProfitLoss), calendar quarters 2025 and 2026 Q1 to Q3, all members including financials; members as in Exhibit 3. Andra Markets
+arithmetic.
+
+Exhibit E. Valuation of the main US equity funds, 23 December 2026
+
+Fund
+
+Index
+
+P/E (trailing)
+
+P/B
+
+Net assets
+
+2026 price return
+
+IWM
+
+Russell 2000
+
+16.16
+
+1.93
+
+$74.3bn
+
++8.4%
+
+IJR
+
+S&P SmallCap 600
+
+17.86
+
+1.79
+
+$100.8bn
+
++11.2%
+
+IWB
+
+Russell 1000
+
+26.84
+
+5.08
+
+$49.3bn
+
++7.7%
+
+IVV
+
+S&P 500
+
+27.16
+
+5.36
+
+$871.7bn
+
++7.6%
+
+Sources: iShares (BlackRock) fund pages, data as of 23 December 2026; P/E excludes companies with negative earnings. Yahoo Finance
+closes for price returns.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SMALL CAPS IN 2026
+
+5 OF 6
+
+6.0 Our Reading
+S&P 600 over
+Russell 2000
+
+Still the profitable half
+
+Two things are new since our last note, and neither changes the view. The lead over the S&P 500 is
+almost gone, taken by a rally in the largest companies rather than by a fall in small caps, and the filings
+show that higher rates have not yet reached small companies’ income statements: they will in the
+fourth quarter and next year, with futures pricing two or three more hikes. History says the end of the
+cycle does not by itself hand small caps the lead. We keep our preference for the S&P SmallCap 600,
+up 11.0% this year against 8.3% for the Russell 2000, because its profit screen removes most of the
+companies that cannot pay their interest; since we made that call on 16 December the S&P 600 has
+risen 4.3% and the Russell 2000 4.0%, a small gain in a week that favoured loss-makers. Small caps
+are cheap; the cheap half is cheap for a reason.
+The risks to this view run both ways. If December’s inflation figures are soft and the Fed pauses on 27
+January, the companies with the most floating debt and the weakest cover would gain most, and the
+Russell 2000’s loss-makers rallied hardest in the last week for exactly that reason. If instead the futures
+are right and the funds rate reaches 4.75% by the summer, the fourth-quarter and first-quarter filings
+will show the interest bills we could not yet find, and half the index’s non-financials already fail to
+cover theirs. The valuation gap, 16 times against 27, is a cushion against the second case and not a
+reason to bet on the first. We would add to the whole index only after a pause, and would buy the
+regional banks only after their fourth-quarter results.
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+31 Dec
+
+Last close of 2026
+
+whether small caps finish ahead
+
+13 Jan 2027
+
+US CPI for December
+
+the size of the next hikes
+
+Mid-Jan 2027
+
+Fourth-quarter bank results
+
+the first quarter with higher funding costs
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike or a pause
+
+Feb-Mar 2027
+
+Fourth-quarter 10-Ks
+
+the first interest bills after the hikes
+
+Late Feb 2027
+
+IWM N-PORT for the December quarter
+
+whether the redemptions stopped
+
+June 2027
+
+Russell reconstitution
+
+membership and the loss-maker share
+
+Sources: Federal Reserve and BLS calendars; SEC filing deadlines. Dates marked mid are Andra Markets expectations.
+
+reading: level with the s&p 500, and the rate bill not yet paid. own the
+profitable half; cheap is not the same as early
+Methodology and Source Notes
+Method. Index and fund returns are price returns from Yahoo Finance closes to 23 December 2026. Rates and spreads are from FRED
+and the US Treasury. Hiking cycles run from the close before the first hike to the close on the day of the last. Interest, operating profit,
+revenue and net income are Andra Markets arithmetic on SEC EDGAR XBRL frames for calendar quarters, which cover only
+companies that tag those items each quarter (about 44% of Russell 2000 non-financials for interest); members come from the IWM
+and IJR N-PORT filings for 30 September 2026 and State Street’s SPY holdings of 18 December. Member returns use Yahoo Finance
+closes; companies that left the index before 30 September are missing. Profit status is from Andra Markets 2026-270. The reason for
+the 17 December rally and the futures path are from Andra Markets 2026-286 and 2026-305 and rest on secondary reports. Interest
+cover compares nine-month operating income with nine-month interest expense; a company with an operating loss counts as not
+covering its interest. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note
+is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED; US Treasury; SEC EDGAR (XBRL frames, Form N-PORT, company SIC codes); State
+Street (SPY holdings); iShares (BlackRock) fund pages; Federal Reserve; Andra Markets 2026-171, 2026-202, 2026-270, 2026-286
+and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SMALL CAPS IN 2026
+
+6 OF 6
+
+next FOMC
+27 Jan

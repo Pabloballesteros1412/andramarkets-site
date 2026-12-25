@@ -6,6 +6,9 @@
    movement, and what is held is worked out from them, at average cost. A movement that moves shares and is not
    understood marks its holding ("o"), so the reader is asked to check it instead of being shown a guess.
 
+   Ledger's app and Trezor Suite write every coin in and out. They know what is held, not what was paid. In Ledger's
+   file the amount of a payment includes its fee (its own exporter, @ledgerhq/live-common); in Trezor's the fee is apart.
+
    A book: {base, asof, cash: [[currency, amount]], pos: [{i ISIN, s symbol, n name, a kind, u currency,
    q quantity, p last price in the file, on its day, c paid a share, d first bought, y the site's symbol}]} */
 (function (root) {
@@ -162,7 +165,55 @@
   function most(list) { var n = {}; list.forEach(function (x) { if (x) n[x] = (n[x] || 0) + 1; }); return Object.keys(n).sort(function (a, b) { return n[b] - n[a]; })[0] || ""; }
   function round(v) { return Math.round(v * 100) / 100; }
 
+  /* From a wallet's coins in and out. What was paid is never in the file, so it is left for the reader. */
+  function wallet(list, base, day) {
+    var at = {};
+    list.forEach(function (m) {
+      if (!m.s || (!m.q && !m.odd)) return;
+      var h = at[m.s] || (at[m.s] = { q: 0, in: 0, p: null, on: null, o: 0 });
+      h.q += m.q || 0; h.in += Math.abs(m.q || 0);
+      if (m.odd) h.o = 1;
+      if (m.p > 0 && (!h.on || m.on >= h.on)) { h.p = m.p; h.on = m.on; }
+    });
+    return { base: base || "EUR", asof: day, cash: [], pos: Object.keys(at).filter(function (s) { return at[s].o || Math.abs(at[s].q) > at[s].in * 1e-9; }).map(function (s) {
+      var h = at[s], short = h.q <= 0, r = { i: "", s: s.slice(0, 40), n: s, a: "CRYPTO", u: base || "EUR", q: short ? null : +h.q.toFixed(8), p: h.p, on: h.on, c: null, d: null };
+      if (h.o || short) r.o = short ? 2 : 1;
+      return r;
+    }).filter(function (r) { return r.q !== 0; }) };
+  }
+  // Ledger's own lists of what adds, what takes away and what costs only its fee (ledger-wallet-framework, operation.ts).
+  var LIN = /^(IN|REWARD|REWARD_PAYOUT|WITHDRAW|SHIELDED_TX_\w+_IN)$/,
+      LOUT = /^(OUT|REVEAL|CREATE|FEES|DELEGATE|REDELEGATE|UNDELEGATE|OPT_IN|OPT_OUT|OPT_EDIT|SLASH|LOCK|BURN|ASSOCIATE_TOKEN|CONTRACT_CALL|UPDATE_ACCOUNT|SHIELDED_TX_\w+_OUT|STAKE_NEURON|TOP_UP_NEURON)$/,
+      LFEE = /^(FREEZE|UNFREEZE|UNDELEGATE_RESOURCE|WITHDRAW_EXPIRE_UNFREEZE|LEGACY_UNFREEZE|VOTE|BOND|UNBOND|WITHDRAW_UNBONDED|SET_CONTROLLER|NOMINATE|CHILL|REVOKE|APPROVE|ACTIVATE|UNLOCK|STAKE|UNSTAKE|WITHDRAW_UNSTAKED)$/;
+
   var READ = {
+    "Ledger": function (rows, meta) {
+      var t = under(rows, ["operation date", "currency ticker", "operation type", "operation amount", "operation fees"]);
+      if (!t) return null;
+      var base = most(t.map(function (r) { return /^[A-Z]{3}$/.test(r["countervalue ticker"]) ? r["countervalue ticker"] : ""; }));
+      return wallet(t.map(function (r) {
+        var y = r["operation type"].toUpperCase(), v = Math.abs(number(r["operation amount"]) || 0), fee = Math.abs(number(r["operation fees"]) || 0), now = number(r["countervalue at csv export"]);
+        if (/^(NFT|NONE|OPERATION TYPE)/.test(y)) return {};   // a second file brings its headings again
+        // A payment that failed moved nothing and still cost its fee.
+        var bad = r.status && r.status.toLowerCase() !== "confirmed", q = bad ? (LIN.test(y) ? 0 : -fee) : LIN.test(y) ? v : LOUT.test(y) ? -v : LFEE.test(y) ? -fee : 0;
+        // Its value on the day of the file, rounded to cents: only from an amount large enough to tell the price.
+        return { s: r["currency ticker"].toUpperCase(), q: q, p: base && now >= 1 && v ? now / v : null, on: meta.day, odd: !bad && !LIN.test(y) && !LOUT.test(y) && !LFEE.test(y) };
+      }), base, meta.day);
+    },
+    "Trezor": function (rows, meta) {
+      var t = under(rows, ["timestamp", "type", "transaction id", "fee", "fee unit", "amount", "amount unit"]);
+      if (!t) return null;
+      var fiat = Object.keys(t[0] || {}).filter(function (k) { return /^fiat \([a-z]{3}\)$/.test(k); })[0], base = fiat ? fiat.slice(6, 9).toUpperCase() : "", paid = {}, out = [];
+      t.forEach(function (r) {
+        var y = r.type.toUpperCase(), v = Math.abs(number(r.amount) || 0), fee = Math.abs(number(r.fee) || 0), s = r["amount unit"].toUpperCase(), fs = (r["fee unit"] || s).toUpperCase(), worth = fiat ? number(r[fiat]) : null;
+        var ms = +r.timestamp * (+r.timestamp < 1e11 ? 1000 : 1), on = ms > 0 ? new Date(ms).toISOString().slice(0, 10) : meta.day, k = r["transaction id"] + " " + fs, ours = /^(SENT|SELF|FAILED)$/.test(y);
+        if (y === "TYPE") return;   // the headings of a second file
+        out.push({ s: s, q: y === "RECV" ? v : y === "SENT" ? -v : 0, on: on, p: worth >= 1 && v ? worth / v : null, odd: y !== "RECV" && !ours });
+        // One payment to several addresses is several rows, and one fee. The fee of what arrives was the sender's.
+        if (ours && fee && !paid[k]) { paid[k] = 1; out.push({ s: fs, q: -fee, on: on }); }
+      });
+      return wallet(out, base, meta.day);
+    },
     // Portfolio: product, ISIN, quantity, close, currency, value in it, value in the account's currency. By place, as
     // the headings come in the reader's language. The account's own movements have the currency elsewhere.
     "DEGIRO": function (rows, meta) {
@@ -252,7 +303,7 @@
     var seen = {}, rows = [], other = "";
     files.forEach(function (f) {
       var mine = {};
-      f.rows.forEach(function (r) { var k = r.join("\u0001"); if (seen[k] && ISODAY.test(k)) return; mine[k] = 1; rows.push(r); });
+      f.rows.forEach(function (r) { var k = r.join("\u0001"); if (seen[k] && (ISODAY.test(k) || /^\d{9,13}\u0001/.test(k))) return; mine[k] = 1; rows.push(r); });
       Object.keys(mine).forEach(function (k) { seen[k] = 1; });
     });
     var meta = { name: files[0].name, day: files[0].day }, book = READ[broker](broker === "DEGIRO" ? files[files.length - 1].rows : rows, meta);

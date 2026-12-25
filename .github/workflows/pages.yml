@@ -238,6 +238,24 @@ jobs:
         with:
           path: .cache/companies
           key: companies-${{ github.run_id }}-${{ github.run_attempt }}
+      # The Portfolio monitor's own figures of the same companies (tools/monitor_data.py): dividends, ex-dates,
+      # past results, analysts and past crises. Fills in over the first runs; each company keeps its last good ones.
+      - name: Restore portfolio monitor figures
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .cache/monitor
+          key: monitor-${{ github.run_id }}
+          restore-keys: monitor-
+      - name: Fetch portfolio monitor figures
+        if: ${{ !inputs.strip_only }}
+        continue-on-error: true
+        run: python3 tools/monitor_data.py
+      - name: Save portfolio monitor figures
+        if: ${{ !inputs.strip_only }}
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .cache/monitor
+          key: monitor-${{ github.run_id }}-${{ github.run_attempt }}
       # Fed & Rates (tools/fedrates_data.py): every block on a full deploy; on a
       # market strip refresh only the futures and intraday yields (--fast).
       # Each block keeps its last good copy and date when a source fails.
@@ -433,7 +451,7 @@ jobs:
           cp -r learn _site/
           cp -r world _site/
           cp -r fx _site/
-          cp -r lab simulators tools-map research-map markets live-markets _site/
+          cp -r lab simulators tools-map research-map markets live-markets split-screen _site/
           cp -r research interview-prep sources legal privacy contact account leagues forum analyzer portfolio-monitor _site/
           cp -r fed-rates careers break-into-wall-street _site/
           cp -r recruiting-calendar interview-simulator firms application-tracker division-test cv-builder _site/

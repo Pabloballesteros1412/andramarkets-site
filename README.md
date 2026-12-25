@@ -43,8 +43,10 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `tools/page_market_history.py`, `assets/market-history.js`, `tools/history_data.py`: Market history (`market-history/`), its S&P 500 history fetched at deploy (below).
 - `data/interview_simulator.json`, `assets/interview-sim.js`, `tools/page_interview_simulator.py`: the Interview simulator (`interview-simulator/`) and Your interviews (`account/interviews/`), with `assets/interview-core.js` (reports kept in the account, table `interview_reports` in `docs/interviews.sql`, or in the browser; the share card), `assets/your-interviews.js` and `assets/interview.css`: divisions (tracks) and their topics, lengths, same-question groups and the key points of each model answer, kept by hand. The build drops any key point whose words or figures are not in its answer and prints it, as it does key points for a question whose wording changed.
 - `tools/legal_content.py`: the legal notice (`legal/`) and the privacy and cookies policy (`privacy/`).
-- `assets/lab.js`: ten of the eleven Lab tools (`lab/`), which run entirely in the browser. The inputs that differ from a tool's defaults are kept in the URL fragment (`#yld=5&freq=1`), never sent to the server, so a link shares a setup.
-- `assets/portfolio.js`: the eleventh, the portfolio analyser (`lab/portfolio-analyser/`): holdings entered as weights or dollar amounts, measured in US dollars in the browser. A setup that differs from the opening one is kept in the URL fragment (`#p=AAPL~18,MSFT~16&m=a`).
+- `assets/lab.js`: nine of the eleven Lab tools (`lab/`), which run entirely in the browser. The inputs that differ from a tool's defaults are kept in the URL fragment (`#yld=5&freq=1`), never sent to the server, so a link shares a setup.
+- `assets/portfolio.js`: the tenth, the portfolio analyser (the eleventh is the Portfolio monitor, below) (`lab/portfolio-analyser/`): holdings entered as weights or dollar amounts, measured in US dollars in the browser. A setup that differs from the opening one is kept in the URL fragment (`#p=AAPL~18,MSFT~16&m=a`).
+- `tools/page_split_screen.py`, `assets/split.js`, `assets/split.css`: Split screen (`split-screen/`): two to four whole sites at once, each in a frame that opens on the homepage. A page in one is marked `html.in-pane` by `THEME_BOOT`: its gear tells the page around it how many panes to show (`postMessage`, `assets/lang.js`), and it neither asks for cookies nor counts a visit. The number and sizes are kept in `localStorage` (`andra-split`), the pages in `sessionStorage` (`andra-split-pages`).
+- `assets/gear.css`, `gear_menu()` in `tools/build_site.py`, `assets/lang.js`: the gear at the end of every bar, with the account, Contact, the languages and Split screen.
 - `assets/fund.js`, `assets/fund.css`: Your fund (`simulators/your-fund/`): a paper long-short fund the reader runs, marked from the Lab's daily returns (below, Lab data). Its ledger is kept by the `store` object at the top of `fund.js`, today in the browser (`localStorage`, `andra-fund`); that object is the one place to change when funds move into accounts. A ledger from before 2 Dec 2026 still opens: the new fields (a stop, a target and a thesis on a position; a trigger on an order; the fund's own limits and the fees shown) are filled in with their defaults. The page shows each company with the logo its company page publishes (`co_logo()` in `build_site.py`).
 - `assets/fed-night.js`, `assets/us-night.jpg`: the United States at night on Fed & Rates. A fragment
   shader casts each pixel's ray at the sphere from an orbit over the Gulf and reads the night lights
@@ -313,7 +315,8 @@ pages show "Data pending".
 
 ## Lab data
 
-Nine of the eleven Lab tools are calculators with no data. The other two, the
+Eight of the eleven Lab tools are calculators with no data. The Portfolio monitor has its
+own section. The other two, the
 portfolio analyser (`lab/portfolio-analyser/`) and risk and correlation
 (`lab/risk-correlation/`), offer every company in the calendar's
 earnings universe (`universe` in `.cache/calendar/calendar.json`, written by
@@ -727,15 +730,20 @@ sign-in, Streamable HTTP, stateless. Its address once deployed:
 
 ## Portfolio monitor
 
-`portfolio-monitor/` shows a reader their own brokers as one portfolio, read only. It is a closed preview:
-nothing links to it, search engines are told to leave it, and only the accounts in `monitor_testers` get an
-answer (`docs/monitor.sql` says how to add one). No paid service is used.
+`portfolio-monitor/` shows a reader their own brokers as one portfolio, read only. It is open to
+every account since 25 Dec 2026, from "Your account" and, since the same day, Tools (`MONITOR` in `tools/build_site.py`); search engines are told to leave it, as there is nothing to
+see without signing in. An account may try ten Interactive Brokers keys an hour (`docs/monitor.sql`). No paid service is used.
 
 - **Three ways in.** (1) Interactive Brokers: the Edge Function `monitor` (`supabase/functions/monitor/`) uses its
   Flex Web Service: the reader defines a report there (Activity Flex Query: Account Information, Cash Report, Open
   Positions) and gives a token and the Query ID. The service returns reports; it takes no orders. (2) A broker's own
   download (DEGIRO's positions; every movement from Revolut, Scalable Capital, Trade Republic, Trading 212 and XTB),
   read in the browser by `assets/monitor-files.js` and checked by the reader before it is kept. (3) By hand.
+- **Crypto wallets** (25 Dec 2026). Ledger's app (Export operation history) and Trezor Suite (one CSV per account) are read
+  the same way: every coin in and out, never a key or a recovery phrase. Their files do not say what was paid. The columns come
+  from Ledger's own exporter (`@ledgerhq/live-common`) and BittyTax's reader of Trezor's; neither was tried with a real wallet.
+  Coins held anywhere are priced from Crypto's hundred largest (`coin_returns()`: `.cache/crypto/`, and Yahoo by the minute),
+  matched by their letters; any other coin is worth what the file or the reader says, or is named and left out of the total.
 - **With no broker yet** the page opens on a simulated one: a made-up list of shares (`MADE` in `assets/monitor.js`)
   bought at the real closes of past days. It is made in the browser and never kept, the first real broker takes its
   place, and the page says it is not a real account.
@@ -746,9 +754,16 @@ answer (`docs/monitor.sql` says how to add one). No paid service is used.
 - **What is kept.** The Flex token, encrypted in Supabase Vault, the last report's holdings without the account's
   number or name (`monitor_links`), and the other brokers' holdings (`monitor_books`). The files are never sent.
   Delete, or deleting the account, removes them. The browser keeps nothing.
-- **Prices.** Interactive Brokers sends its own. The rest take the site's last close and dollar rates, written into
-  the page by the build; a fund on the MSCI World or the S&P 500 moves on with its index; anything else stays at the
-  last price in the file or the price paid, and the page names it.
+- **Prices.** A share the site follows is worth its price of the minute (`assets/live-core.js`), or else its last close,
+  at the dollar rates written into the page by the build. A fund on the MSCI World or the S&P 500 moves on with its index;
+  anything else stays at Interactive Brokers' own value, the last price in the file or the price paid, and the page names it.
+- **What it says of each company** comes from `assets/monitor-facts/<n>.js`, 60 files written by the build (`monitor_facts()`),
+  of which the page loads only those of the shares held. They join the company pages' figures, the US insiders' trades
+  and `.cache/monitor/monitor.json`, which `tools/monitor_data.py` fills from Yahoo on every full deploy, the largest
+  companies first: dividends, ex-dates, next and past results, analysts and the falls of past crises.
+- **What is estimated.** Dividends ahead repeat the last twelve months'; unannounced dates are marked. "What if" uses the
+  portfolio's five-day moves over up to three years against the MSCI World, the Nasdaq 100, oil and the US 10-year yield
+  (`FACTORS` in `tools/lab_data.py`), and the weight in dollars. Past crises use only the shares already listed then.
 - **ISINs.** `data/isin.json`, written by `tools/isin_map.py` from Wikidata (CC0). A company it lacks is matched by name.
 - **When it updates.** On opening the page, if the last report is over six hours old, or with Update. Interactive
   Brokers' tokens expire; the page then asks for a new one.
@@ -919,7 +934,7 @@ in all five.
   `python3 tools/i18n_translate.py auto` translates whatever is new into
   `.cache/i18n/` and the build uses it; a translation in `data/i18n/` always
   wins, so a correction is made there.
-- **Switcher:** the language code in the header and the five names in the
+- **Switcher:** the five names in the header's gear, in the
   footer and the phone menu (`assets/lang.js`). The site never redirects by
   browser language; a choice is remembered and offered once on the English
   homepage.

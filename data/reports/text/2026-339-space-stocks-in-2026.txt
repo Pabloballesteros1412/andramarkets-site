@@ -1,0 +1,891 @@
+Andra Markets · Global Markets Research
+Global Equities · Space and Satellites
+
+Thematic Research
+Report No. 2026-339 · Thursday, 24 December 2026
+
+Sector Analysis · SpaceX after the listing, Rocket Lab, Firefly, AST SpaceMobile, Planet, Intuitive Machines,
+Golden Dome
+
+Space Stocks in 2026: SpaceX
+Took the Money
+SpaceX is 14.7% above its $135 offer price and caught a whole orbital rocket for the first
+time on 22 December. Investors paid for it by selling the rest of the sector: the five smaller
+listed space companies have lost between 48% and 71% since the day before SpaceX listed,
+although each has grown its revenue and backlog. This report reads launch cadence,
+Starlink, Golden Dome, the results and the valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. SpaceX closed Wednesday 23 December at $154.91, 14.7% above the $135 at
+
+ASTS −70.7%
+since 11 Jun
+
+which it listed on 12 June and worth about $2.1 trillion. The smaller space stocks did much worse.
+Since the close of 11 June, the day before SpaceX began trading, Rocket Lab has halved, Firefly is
+down 48%, Planet 62%, Intuitive Machines 67% and AST SpaceMobile 71%, while the Nasdaq is
+down 3.0%. The fall did not come from the businesses. Rocket Lab’s third-quarter revenue rose 73%
+and its backlog to $3.57 billion; Firefly’s revenue more than tripled; Intuitive Machines turned free
+cash flow positive; Planet’s backlog reached $778 million. It came from a change in what investors pay
+for: until June the small stocks were the only listed way to own the space economy, and from 12 June
+the largest company in it could be bought directly. The months since have added Neutron’s delay to
+2027, AST’s wait for launches and a SpaceX lock-up expiry. The small stocks now trade on their own
+numbers, and several look cheap against them.
+SpaceX, vs $135 offer
+
+Rocket Lab since 11 Jun
+
+Starlink consumer subs
+
+Starship Flight 16
+
++14.7%
+
+−50.0%
+
+13.6m
+
+Caught
+
+$154.91; ≈ $2.1tn; 2026
+closing high $211.39
+
+$57.40; Q3 revenue +73%;
+backlog $3.57bn
+
+7.2m a year ago; ARPU
+$69 from $83
+
+booster 21 Dec, ship 22
+Dec; first full recovery
+
+SPCX +14.7%
+vs $135 offer
+
+growth intact,
+prices not
+
+Exhibit 1. Space stocks since SpaceX listed (SpaceX: $135 offer = 100; others: 11 June 2026 close = 100)
+SPCX (R1) 114.8
+
+RKLB (R1) 50.0
+
+FLY (R1) 52.0
+
+PL (R1) 37.5
+
+LUNR (R1) 33.0
+
+SPCX high
+$211.39, 16 Jun
+
+ASTS (R1) 29.3
+160.0
+
+Neutron slips to 2027, 14 Oct
+
+140.0
+120.0
+
+114.8
+
+100.0
+
+Starship Flight 16, 21 Dec
+
+the others never
+recovered
+
+80.0
+60.0
+
+52.0
+50.0
+
+40.0
+37.5
+33.0
+29.3
+20.0
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+YAHOO FINANCE, DAILY, 11JUN2026-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 11 June to 23 December 2026. SpaceX (SPCX) is indexed to its offer price and starts trading on 12
+June. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACE STOCKS IN 2026
+
+1 OF 6
+
+1.0 The Listing That Drained the Sector
+12 Jun: FLY
+−19.1%
+
+One stock to own the theme
+
+The day SpaceX began trading, the rest of the sector fell hard: Firefly 19.1%, AST SpaceMobile
+15.5%, Intuitive Machines 13.1%, Rocket Lab 10.8% and Planet 8.8%. Funds that had bought the
+small names as a stand-in for SpaceX sold them to buy the real thing (Andra Markets 2026-197).
+Rocket Lab and AST still reached their 2026 closing highs in late May, at $150.23 and $133.09, and
+have fallen 62% and 79% from there. SpaceX had its own fall, from a closing high of $211.39 on 16
+June to $108.27 on 5 August, and a second one in December, when its talks with Tesla ended and the
+first lock-up released up to 797.6 million shares: it closed at $128.20 on 7 December (Andra Markets
+2026-230). It has since risen 20.8%, helped on 21 December by the first distribution to children’s
+Trump Accounts, two shares each for about 9.2 million children, one from SpaceX and one from Elon
+Musk. SpaceX recovers on its own news; the small stocks fall on theirs and on SpaceX’s.
+
+2.0 SpaceX: Launches, Starlink and the AI Segment
+SI 52% of
+Q3 revenue
+
+lock-up 8 Dec:
+797.6m shares
+
+Three businesses
+
+SpaceX’s third quarter, read in detail in Andra Markets 2026-117, showed revenue of $14.6 billion, up
+161%, and the shape of the company now matters for the rest of the sector. The Super Intelligence
+segment, the former AI business, brought in $7.6 billion, more than half the total, and took $16.4
+billion of the $19.6 billion of capital spending. Connectivity, mainly Starlink, earned $5.2 billion of
+revenue and $3.5 billion of adjusted EBITDA: consumer subscribers reached 13.6 million, from 7.2
+million a year earlier, while average revenue per user fell to $69 from $83 as cheaper plans and poorer
+countries made up more of the base. Space, the launch and Starship business, had revenue of $1.8
+billion and adjusted EBITDA of only $357 million, half its level a year ago, because Starship is being
+paid for. SpaceX launched 113 times in nine months, against 128 a year earlier, as its Falcon fleet
+shifted toward internal Starlink and the Starship programme. Since then it has signed a lease of up to
+$51.3 billion for graphics processors with Apollo, over about five years.
+
+ARPU $69,
+from $83
+
+Exhibit 2. SpaceX by segment, third quarter of 2026 ($ billion)
+Revenue
+
+Adjusted EBITDA
+
+Capital spending
+16.4
+
+launch earns
+least
+
+15.0
+10.0
+
+7.6
+5.2
+
+5.0
+1.8
+
+0.0
+
+5.0
+
+3.5
+1.6
+
+1.5
+
+Space (launch, Starship)
+
+Connectivity (Starlink)
+
+0.4
+
+Super Intelligence
+
+Source: Space Exploration Technologies Corp., third-quarter 2026 results (Form 8-K, 20 October 2026). Adjusted EBITDA is the
+company’s segment measure. Super Intelligence was previously reported as Artificial Intelligence.
+
+enterprise and
+gov’t +91%
+
+Starlink is the part of SpaceX that most resembles the listed satellite companies, and its numbers
+explain why investors find them hard to own beside it. Consumer revenue was $3.1 billion in the third
+quarter and enterprise and government revenue $2.1 billion, up 91%, with more than 3,800 aircraft
+now fitted. Connectivity’s operating income roughly doubled to $2.4 billion. The falling price per user
+is the cost of that growth: subscribers rose 89% in a year while revenue per user fell 17%. Starlink is
+growing by selling cheaper service to more people, and with EchoStar’s spectrum it is moving into
+phones, the market AST is building for.
+
+3.0 Launch Cadence and the Rockets to Come
+Electron: 23
+launches, 0 fails
+
+Starship caught; Neutron late
+
+The most important event of the month happened on Monday. Starship’s 16th flight lifted off from
+Texas on 21 December; the Super Heavy booster was caught on the tower, the ship deployed 24
+Starlink V3 satellites and on 22 December it was caught too, the first full recovery of an orbital rocket.
+Musk said both would fly again, and the first launch from Florida could come in January. A reusable
+Starship lowers SpaceX’s cost to orbit and raises the bar for every competitor. Rocket Lab flew
+Electron 23 times in 2026 to 15 December, all successfully, against 21 in 2025, but its larger Neutron
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACE STOCKS IN 2026
+
+2 OF 6
+
+Neutron
+→ 2027
+
+rocket, the one meant to compete for constellation and defence launches, slipped to 2027 on 14
+October; the shares fell 7.8% that day and AST 10.5%. Rocket Lab holds 16 Neutron missions at a
+base price of $70 million. Firefly is moving its Alpha rocket to Block II and has more than $1.3 billion
+of contracts with AST. The launch gap between SpaceX and everyone else widened this year, and
+Monday widened it again.
+Exhibit 3. Starlink consumer subscribers and monthly revenue per user
+Subscribers (m)
+
+ARPU ($ ÷ 10)
+
+15.0
+
++89% subs,
+−17% ARPU
+
+13.6
+12.0
+
+10.0
+
+8.3
+
+7.2
+
+6.9
+
+6.6
+
+5.0
+0.0
+
+Q3 2025
+
+Q2 2026
+
+Q3 2026
+
+Source: Space Exploration Technologies Corp., third-quarter 2026 results (Form 8-K) and second-quarter 2026 results. Subscribers at the
+end of each quarter; average revenue per user (ARPU) in dollars a month.
+
+4.0 The Smaller Companies: Results
+RKLB buys
+Iridium ≈ $8bn
+
+Growth did not save the shares
+
+Rocket Lab reported third-quarter revenue of $267.8 million, up 73%, a backlog of $3.57 billion, up
+52% in the quarter, and positive operating cash flow of $7.2 million; it guided to $270 million to $290
+million for the fourth quarter. On 17 December it closed its purchase of Iridium, the satellite phone
+operator, paying $27 in cash and 0.4 Rocket Lab shares for each Iridium share, about $8 billion, which
+adds 2.62 million subscribers and a cash-generating business to a company that still loses money
+(Andra Markets 2026-263). Firefly’s revenue rose 259% to $110.7 million and it guides to $440
+million to $450 million for the year. Intuitive Machines, enlarged by the Lanteris acquisition, had
+revenue of $269.3 million and positive adjusted EBITDA and free cash flow, and guides to $920
+million to $950 million. Planet grew 32% with positive adjusted EBITDA and a backlog of $778
+million, excluding a €450.8 million European defence expansion. AST had $42.3 million of revenue
+and $3.2 billion of cash.
+Exhibit A. The latest quarter and guidance
+
+Company
+
+Quarter
+
+Revenue Change
+
+Adj.
+EBITDA
+
+SpaceX
+
+Q3 2026
+
+$14,575m
+
++161%
+
+$8,809m
+
+Rocket Lab
+
+Q3 2026
+
+$267.8m
+
++73%
+
+−$18.0m
+
+$3.57bn
+
+$4.45bn Q4 rev. $270-290m
+
+Firefly
+
+Q3 2026
+
+$110.7m
+
++259%
+
+−$69.5m
+
+$1.7bn
+
+$0.53bn 2026 rev. $440450m
+
+Intuitive
+Machines
+
+Q3 2026
+
+$269.3m
+
++414%
+
++$8.3m
+
+$1.9bn
+
+n/a 2026 rev. $920950m
+
+Planet Labs
+
+Q3
+FY27
+
+$107.1m
+
++32%
+
++$9.3m $778.1m
+
+$784.6m FY27 rev. $430435m
+
+AST
+SpaceMobile
+
+Q3 2026
+
+$42.3m
+
+n/a
+
+n/a
+
+Backlog
+
+Cash Guidance
+
+n/a $89.9bn* none published
+
+n/a
+
+≈ $3.2bn 2026 rev. $150200m
+
+Sources: company third-quarter releases and Forms 10-Q (SEC EDGAR); Planet’s quarter ended 31 October 2026. *SpaceX cash of
+$51.3bn plus $38.6bn of marketable securities, against $36.1bn of long-term debt. Intuitive Machines’ growth includes the Lanteris
+acquisition. Firefly cash includes short-term investments.
+
+5.0 AST SpaceMobile and the Wait for Rockets
+BlueBirds 14-16
+at the Cape
+
+Satellites built, not launched
+
+AST is the clearest case of a business that has not changed while its price has. The company builds
+large satellites that connect directly to ordinary phones, and its plan depends on getting them into orbit.
+BlueBirds 11 to 13 are working; 14 to 16 have been at Cape Canaveral since September awaiting a
+SpaceX launch; 17 to 19 are to fly on Blue Origin early in 2027, and 20 to 25 are shipping between
+December and January. AST aims for about 45 satellites in orbit by mid-2027, building six a month,
+and has started work on its own rocket for late 2028. In Japan, a venture with Rakuten has about $1
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACE STOCKS IN 2026
+
+3 OF 6
+
+LUNR: FCF
++$33m
+
+billion of government funding. But each month without a launch pushes revenue back, and the stock
+fell to $22.98 on 15 December, 82.7% below its May high, before rising 24.3% by Wednesday. Its
+biggest supplier of launches is also its competitor: SpaceX’s Starlink sells phone service from space
+too, and has bought EchoStar’s spectrum to do it (Andra Markets 2026-263).
+
+6.0 Golden Dome and Defence Space
+$185bn
+official cost
+
+≈ 45 in orbit
+by mid-2027
+
+Large budget, slow awards
+
+The missile-defence shield the administration calls Golden Dome is the largest new budget line in
+defence space, with an official cost of $185 billion (Andra Markets 2026-314) and a Congressional
+Budget Office estimate of up to $542 billion. The money is arriving slowly and mostly to large
+companies. In April, twelve firms, including SpaceX, shared $3.2 billion of prototype awards for
+space-based interceptors; in July the Space Development Agency gave $1.75 billion for 36 tracking
+satellites to L3Harris and Sierra Space. Rocket Lab is the only one of the smaller listed names with a
+prime role, on the tracking layer awarded in December 2025 alongside Lockheed Martin, Northrop
+Grumman and L3Harris. The request for the 2027 fiscal year is about $17.5 billion, and the
+programme’s head, General Michael Guetlein, has said space-based interceptors may not be in the first
+architecture. Golden Dome helps the sector’s story more than its revenue so far; none of the five
+smaller companies has won a Golden Dome award of its own this year.
+
+CBO: up to
+$542bn
+
+Exhibit B. Defence space awards that matter for the listed companies
+
+Listed
+names
+
+Date
+
+Programme
+
+Value Winners
+
+Dec
+2025
+
+SDA Tranche 3 tracking layer
+
+$3.5bn Lockheed, Rocket Lab, Northrop,
+L3Harris
+
+Rocket Lab
+
+Apr
+2026
+
+Space-based interceptor
+prototypes
+
+$3.2bn 12 firms incl. SpaceX
+
+SpaceX
+
+Jul 2026
+
+SDA tracking (36 satellites)
+
+$1.75bn L3Harris, Sierra Space
+
+none of the
+six
+
+2026
+
+NSSL Phase 3 missions
+
+18 SpaceX
+missions
+
+SpaceX
+
+H2 2026
+
+European defence imaging
+
+€450.8m Planet
+
+Planet
+
+FY2027
+
+Golden Dome request
+
+≈ $17.5bn to be awarded
+
+all
+
+Sources: Andra Markets 2026-314; SpaceX third-quarter Form 10-Q; Planet third-quarter FY27 release; Breaking Defense, Air & Space
+Forces Magazine and Space.com for the Golden Dome and SDA awards (secondary).
+
+7.0 What Moved the Stocks
+6-9 Nov: FLY
++60.2%
+
+Sector days, not company days
+
+The small stocks moved together, which shows how much of their price is the theme rather than the
+company. Their worst days were the SpaceX listing and the Neutron delay. Their best came in a twoday rebound from the 5 November lows, on 6 and 9 November, when Firefly rose 60.2%, Intuitive
+Machines 39.7%, Rocket Lab 28.0%, Planet 26.4% and AST 22.2%, with the Nasdaq up 2.7% on the
+second day, the day Rocket Lab and AST reported. The gains did not last: by 20 November Rocket Lab
+and Planet had made new lows. From its 15 December low to Wednesday AST rose 24.3%, and Firefly
+gained 12% on 18 December alone, as the Starship flight approached. When one rocket flies well, the
+market buys everything that goes to space.
+Exhibit 4. Change since 11 June 2026, the day before SpaceX listed (%)
+SpaceX (vs offer)
+Nasdaq Composite
+Firefly
+Rocket Lab
+Planet Labs
+Intuitive Machines
+AST SpaceMobile
+
+only SpaceX
+is up
+
++14.7%
+−3.0%
+−48.0%
+−50.0%
+−62.5%
+−67.0%
+−70.7%
+
+−80.0%
+−60.0%
+−40.0%
+−20.0%
+0.0%
++20.0%
+Source: Yahoo Finance closes to 23 December 2026. SpaceX is measured from its $135 offer price; the others and the Nasdaq Composite
+from their 11 June 2026 closes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACE STOCKS IN 2026
+
+4 OF 6
+
+Exhibit 5. The sector’s biggest days in 2026 (% change on the day)
+Firefly, 12 Jun, SpaceX lists
+AST, 12 Jun, SpaceX lists
+Rocket Lab, 12 Jun, SpaceX lists
+AST, 14 Oct, Neutron delay
+Rocket Lab, 14 Oct, Neutron delay
+AST, 6-9 Nov rebound
+Rocket Lab, 6-9 Nov rebound
+Firefly, 6-9 Nov rebound
+
+the theme
+moves them
+together
+
+−19.1%
+−15.5%
+−10.8%
+−10.5%
+−7.8%
++22.2%
++28.0%
++60.2%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes. 12 June: SpaceX begins trading. 14 October: Rocket Lab moves Neutron’s first launch to 2027. 6 and
+9 November: two-day rebound from the 5 November lows (Rocket Lab and AST reported on 9 November). The rebound is shown over the
+two days.
+
+8.0 Valuation
+SPCX 36x
+Q3 run-rate
+
+SpaceX dear, the rest repriced
+
+At $154.91 SpaceX is worth about $2.1 trillion, 36 times its third-quarter revenue at an annual rate and
+60 times its adjusted EBITDA on the same basis; on nine-month revenue of $27.1 billion the multiple
+is 58. The price assumes that Super Intelligence keeps growing and that one customer, which provided
+34.5% of third-quarter revenue (Andra Markets 2026-117), stays. The smaller companies are now
+valued on their own results. Intuitive Machines trades at 2.5 times its 2026 revenue guide and Firefly at
+7.9 times, both with backlogs larger than a year of sales. Planet is at 10.9 times this year’s revenue.
+Rocket Lab, even after halving, is worth about $39 billion including the shares issued for Iridium, and
+AST about $11 billion against $3.2 billion of cash and revenue that has barely begun. The cheapest
+names on sales are the ones with the least to do with SpaceX.
+A simple test shows how much growth the SpaceX price contains. At 20 times adjusted EBITDA, a
+multiple that large, fast-growing technology companies often command, $2.1 trillion would need about
+$105 billion of EBITDA a year, three times the third quarter’s annual rate of $35.2 billion and almost
+eight times the $13.5 billion earned in the first nine months. Connectivity alone earned $8.2 billion of
+that in nine months, so most of the gap must come from Super Intelligence, which lost money a year
+ago. For the small stocks the test runs the other way: Intuitive Machines would need only to hold its
+2026 revenue and margin to look cheap, and Planet to keep its backlog growing. SpaceX’s price is a
+bet on AI as much as on space, and investors who want space alone can now buy it more cheaply
+elsewhere.
+Exhibit C. Space stocks at the close of 23 December 2026
+
+Measure
+
+SpaceX
+
+Rocket Lab
+
+Firefly
+
+AST
+
+Planet
+
+Intuitive M.
+
+Close
+
+$154.91
+
+$57.40
+
+$20.46
+
+$28.56
+
+$12.82
+
+$10.11
+
+Change in 2026
+
++14.7%*
+
+−17.7%
+
+−8.5%
+
+−60.7%
+
+−35.0%
+
+−37.7%
+
+From 2026
+closing high
+
+−26.7%
+
+−61.8%
+
+−65.2%
+
+−78.5%
+
+−75.1%
+
+−77.9%
+
+Shares (m)
+
+13,581
+
+≈ 675
+
+172
+
+400
+
+367
+
+232
+
+Market value
+
+≈ $2,104bn
+
+≈ $38.8bn
+
+$3.5bn
+
+$11.4bn
+
+$4.7bn
+
+$2.3bn
+
+Revenue used
+
+Q3 × 4:
+$58.3bn
+
+Q3 × 4:
+$1.07bn
+
+2026 guide:
+$445m
+
+2026 target:
+$175m
+
+FY27 guide:
+$433m
+
+2026 guide:
+$935m
+
+Market value /
+revenue
+
+36x
+
+36x†
+
+7.9x
+
+65x
+
+10.9x
+
+2.5x
+
+Sources: Yahoo Finance closes; share counts from Forms 10-Q cover pages (all classes) and filings after them: Rocket Lab includes ≈
+43.5m shares issued for Iridium, AST the 10m shares issued to Firefly. *SpaceX from its $135 offer price. †Rocket Lab before Iridium’s
+revenue; including it the multiple would be lower. Multiples are Andra Markets arithmetic on midpoints and do not adjust for cash or
+debt.
+
+9.0 What to Watch, and Our Reading
+351.9m SPCX
+shares unlock
+
+Launches decide the year
+
+The first months of 2027 will be decided by launches and by supply of SpaceX shares. Starship could
+fly from Florida in January; AST needs BlueBirds 14 to 16 to go up on a Falcon and 17 to 19 on New
+Glenn; Intuitive Machines flies IM-3 and Altus-1 in March or April. About 351.9 million more SpaceX
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACE STOCKS IN 2026
+
+5 OF 6
+
+LUNR 2.5x
+sales
+
+needs ≈ 3x
+Q3 EBITDA
+
+shares unlock after its fourth-quarter results. We prefer the smaller companies with revenue and cash to
+SpaceX at 36 times sales. Intuitive Machines, at 2.5 times revenue with positive cash flow, and Planet,
+with a defence backlog and positive EBITDA, are the best value; Rocket Lab is the best business of the
+small group, now with Iridium’s cash flow, but Neutron must fly in 2027. SpaceX remains the
+company that sets the sector’s costs, and the Starship catch is a reason to own the business, not yet the
+share at this price. We would wait on AST until satellites are in orbit, and on Firefly until Alpha flies
+again regularly. Our view would change if SpaceX traded closer to 25 times run-rate revenue.
+
+risks: one
+customer, AI
+
+The risks run in both directions. For SpaceX, the largest is concentration: one customer provided a
+third of revenue in the third quarter, and Super Intelligence spent $40.0 billion of capital in nine
+months, so a slower AI market would hit both its growth and its cash. A failed Starship flight would
+hurt it less than it would help the rest of the sector. For the smaller companies, the risk is funding:
+Firefly and AST still burn cash, AST has issued shares this year, including 10 million to Firefly, and
+any delay to launches means more spending before revenue. The upside is that a working Starship and
+a busy Golden Dome create more work than SpaceX can take alone, and the smaller names are now
+priced as if they will get little of it.
+Exhibit D. The calendar for space stocks
+
+Date
+
+Event
+
+Why it matters
+
+Jan 2027
+
+First Starship flight from Florida (possible)
+
+cadence and cost to orbit
+
+Q1 2027
+
+BlueBirds 14-16 (Falcon) and 17-19 (New Glenn)
+
+AST’s first revenue at scale
+
+Feb 2027
+
+Rocket Lab, Firefly, AST, Intuitive Machines Q4
+results
+
+first Rocket Lab quarter with Iridium
+
+After Q4
+results
+
+SpaceX results; ≈ 351.9m shares unlock
+
+SpaceX share supply
+
+Mar-Apr 2027
+
+Intuitive Machines IM-3 and Altus-1
+
+lunar delivery record
+
+2027
+
+Neutron first launch; Golden Dome FY27 awards
+
+Rocket Lab’s next leg; defence
+revenue
+
+12 Jun 2027
+
+Elon Musk’s lock-up ends
+
+largest holder free to sell
+
+Sources: company releases and Forms 8-K; SpaceX statements on Starship; 24/7 Wall St for the SpaceX unlock schedule (secondary).
+Results dates follow the usual timetables and are not yet confirmed.
+
+reading: SpaceX took the money, not the business. small caps −48% to
+−71% since 11 Jun with revenue up. prefer Intuitive Machines, Planet,
+Rocket Lab; SpaceX at 36x sales waits
+Methodology and Source Notes
+Method. This report is based on the Forms 8-K and 10-Q filed with the SEC by Space Exploration Technologies Corp. (third-quarter
+results, 20 October 2026; GPU lease, 26 October and 1 December; end of Tesla evaluation, 7 December), Rocket Lab (third quarter;
+Neutron, 14 October; Iridium closing, 17 December), Firefly Aerospace, AST SpaceMobile, Planet Labs (third quarter of fiscal 2027)
+and Intuitive Machines, and on Iridium’s third-quarter filing. Secondary sources: Beinsure and press reports (Trump Accounts
+distribution, Starship Flight 16); 24/7 Wall St (SpaceX unlock schedule); Tikr (Iridium deal value); Breaking Defense, Air & Space
+Forces Magazine and Space.com (Golden Dome, SDA). Share prices are Yahoo Finance closes to 23 December 2026. Market values
+and multiples are Andra Markets arithmetic. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SEC EDGAR (Space Exploration Technologies, Rocket Lab, Firefly Aerospace, AST SpaceMobile, Planet Labs,
+Intuitive Machines, Iridium); Yahoo Finance; Breaking Defense; Air & Space Forces Magazine; Space.com; Andra Markets 2026-29,
+2026-117, 2026-197, 2026-230, 2026-263 and 2026-314.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SPACE STOCKS IN 2026
+
+6 OF 6
+
+prefer LUNR,
+Planet, RKLB

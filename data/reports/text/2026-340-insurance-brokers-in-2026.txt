@@ -1,0 +1,843 @@
+Andra Markets · Global Markets Research
+Equities · Insurance Brokers
+
+Thematic Research
+Report No. 2026-340 · Thursday, 24 December 2026
+
+Sector Review · Marsh, Aon, Gallagher, WTW and Brown & Brown after a year of softer prices
+
+Insurance Brokers in 2026:
+Selling Advice Into a Soft
+Market
+Brokers earn a share of every premium they place, so cheaper commercial cover means
+cheaper work. In 2026 the five largest lived with a ninth quarter of falling prices, an AI
+scare and a $17 billion takeover, and still grew earnings by double digits. This report reads
+organic growth, pricing, client money, deals, AI, margins and valuation.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of Marsh, Aon, Gallagher, WTW and Brown &
+
+Marsh index:
+−5% in Q3
+
+Brown closed on Wednesday 2.7% higher this year, behind the S&P 500’s 7.8%, after falling 22.0% to
+its low of 13 May. Marsh is up 14.1% and Gallagher 9.2%; Aon and Brown & Brown are down about
+8%. The gap is organic growth. Commercial insurance prices fell for a ninth straight quarter in the
+third, by 5% worldwide on Marsh’s index and by 10% in property, yet the global brokers still grew 56% organically by winning clients and selling advice; Brown & Brown, a middle-market broker heavy
+in property, grew 1.2%. The soft market is a slow squeeze, not a collapse. Interest on client money
+turns from a drag into a help if the Fed keeps hiking. We prefer Marsh and Gallagher to Brown &
+Brown, and see Aon as the cheapest way to own the rebound, with a takeover to digest.
+Five brokers, 2026
+
+Global commercial rates,
+Q3
+
++2.7%
+equal-weighted; −22.0% at
+13 May low; S&P +7.8%
+
+−5%
+Marsh index; ninth falling
+quarter; property −10%
+
+Organic growth, Q3
+
+Aon buys USI
+
+1-6%
+
+$17.0bn
+
+Aon 6%, Marsh Risk 5%,
+AJG 5%, WTW R&B 5%,
+BRO 1.2%
+
+closed 16 Nov; 14.5x
+synergised EBITDA
+
+basket +2.7%;
+S&P +7.8%
+
+BRO organic
++1.2%
+
+Exhibit 1. Five insurance brokers (equal-weighted), the S&P 500 and the KBW Nasdaq Insurance Index in 2026 (31
+December 2025 = 100); brokers minus S&P 500 in points below
+FIVE BROKERS (R1) 103
+
+S&P 500 (R1) 108
+
+9 Feb: AI app,
+basket −9.2%
+
+KBW INSURANCE (R1) 108
+110
+108
+103
+100
+90
+80
+
+13 May low:
+−22.0%
+
+0
+
+Brokers minus S&P 500 (pts)
+
+−20
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of MRSH, AON, AJG, WTW and BRO (equal-weighted average of rebased prices), ^GSPC and ^KIX,
+31 December 2025 to 23 December 2026, price only. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INSURANCE BROKERS IN 2026
+
+1 OF 6
+
+1.0 The Shares
+9 Feb: WTW
+−12.1%
+AJG −9.8%, AON
+−9.3%
+
+From AI loser to safe haven, and back to even
+
+After a poor 2025, when Brown & Brown fell 21.9% and Marsh 12.7% while the S&P 500 rose 16.4%,
+2026 gave brokers two shocks. On 9 February Insurify, an online insurance shop, launched an app
+inside ChatGPT, and the market sold anything that looked like a middleman: the basket lost 9.2% in a
+session, WTW 12.1%, Gallagher 9.8% and Aon 9.3%. The slide ran on through weak first-quarter
+organic growth to a low on 13 May, 22.0% down on the year. The recovery came when investors began
+to treat brokers as a defensive holding against the AI trade rather than its victim; on 28 July,
+Bloomberg reported, a measure of the brokers rose 4.6% in a day. The basket has risen 31.6% from the
+low. The second shock was Aon’s own: it fell 9.5% on 31 August, the day it agreed to buy USI. The
+market now pays for growth that holds up and punishes growth that has to be bought.
+
++31.6% from
+the May low
+
+Exhibit 2. Change in share price in 2026 to 23 December, the five brokers, Ryan Specialty and benchmarks (%)
++14.1%
+
+Marsh
++8.0%
+
+KBW Insurance
+
++7.8%
+
+S&P 500
+
++6.5%
+
+WTW
++2.7%
+
+Five brokers
+
++1.4%
+
+Financials (XLF)
+Aon
+
+−8.2%
+
+Brown & Brown
+
+−8.3%
+
+Ryan Specialty
+
+growth that holds
+up was paid
+
++9.2%
+
+Gallagher
+
+−10.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. KBW Insurance is the KBW Nasdaq
+Insurance Index (^KIX); five brokers is the equal-weighted average. Andra Markets arithmetic.
+
+2.0 Organic Growth
+Aon 6%,
+Marsh Risk 5%
+
+Global brokers hold, the middle market slips
+
+Organic growth, revenue growth without acquisitions, disposals or currency, is the number brokers are
+valued on, and the third quarter split the group. Aon grew 6%, with 7% in commercial risk and 7% in
+reinsurance. Marsh’s risk broking business grew 5%, its best quarter this year, with 7% in Europe and
+4% in the United States, but its reinsurance arm fell 6%, so the whole risk and insurance segment grew
+3%; consulting, at 8%, carried the group to 5%. Gallagher’s brokerage segment grew 5% for the fourth
+quarter running, and WTW’s risk and broking 5% after 2% in the first quarter. Brown & Brown grew
+1.2%, after a fall of 2.8% in the fourth quarter of 2025, nothing in the first and a fall of 0.7% in the
+second; in nine months it has grown 0.3%. At the start of 2025 all five were growing 5-10%; now only
+scale and advice are keeping them there.
+
+BRO 9M:
++0.3%
+
+Exhibit 3. Organic revenue growth by quarter in each broker’s broking business, first quarter 2025 to third quarter
+2026 (%)
+Aon
+
+Marsh Risk
+
+Gallagher
+
+WTW R&B
+
+Brown & Brown
+
+10%
+8%
+
+BRO: below
+zero twice
+
+6%
+5%
+
+6%
+4%
+2%
+
+1%
+
+0%
+−2%
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: quarterly earnings releases (Form 8-K, Exhibit 99.1) via SEC EDGAR. Marsh: Risk (formerly Marsh) underlying growth; Aon:
+total organic; Gallagher: Brokerage segment total organic; WTW: Risk & Broking; Brown & Brown: Organic Revenue (without
+contingents).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INSURANCE BROKERS IN 2026
+
+2 OF 6
+
+Exhibit A. The third quarter of 2026 at the five brokers
+
+Broker
+
+Revenue
+
+Organic Adjusted margin
+
+Adjusted EPS Reported
+
+Marsh
+
+$6.86bn, +8%
+
+5% op. 22.7% (22.7%)
+
+$2.03, +10% 15 Oct
+
+Aon
+
+$4.10bn, +3%
+
+6% op. 27.0% (26.3%)
+
+$3.36, +10% 28 Oct
+
+Gallagher
+
+$3.93bn, +18%
+
+5% EBITDAC 35.3% (33.3%)
+
+$3.00, +30% 29 Oct
+
+WTW
+
+$2.46bn, +8%
+
+4% op. 21.9% (20.4%)
+
+$3.63, +18% 29 Oct
+
+Brown & Brown
+
+$1.7bn, +7.4%
+
+1.2% EBITDAC 34.6% (36.6%)
+
+$1.07, +1.9% 26 Oct
+
+Sources: third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1) via SEC EDGAR. Organic growth is for the whole company;
+prior-year quarter in brackets. Gallagher’s margin is its Brokerage segment; its revenue and EPS are total company, adjusted. Margins as
+each company defines them and not comparable across companies.
+
+3.0 The Price of Cover
+property:
+−9, −12, −10
+
+Nine quarters down, property most
+
+A broker is paid mostly as a share of the premium it places, so its revenue moves with the price of
+insurance as well as with the number of clients. That price is falling. Marsh’s Global Insurance Market
+Index, published by the largest broker from its own placements, fell 5% in the third quarter after 6% in
+the second, the ninth fall in a row. Property, where a quiet catastrophe year and cheaper reinsurance
+brought new capacity (Andra Markets 2026-200), fell 10% after 12% and 9%, and financial and
+professional lines fell for a seventeenth quarter. The United States is firmer than the world: its
+composite fell only 1%, because casualty prices are still rising, 6% in the quarter after 9% at the start
+of the year, as liability claims grow (2026-300), while its property fell 10%. Brokers whose books lean
+on US property, like Brown & Brown in Florida and Texas, feel the soft market first. The slower fall in
+the third quarter may be the first sign of a floor; the 1 January reinsurance renewals, expected to be
+cheaper again, argue against it.
+Exhibit 4. Marsh Global Insurance Market Index: change in global commercial insurance prices by quarter,
+composite (%)
+
+US casualty
++6%
+
+ninth fall
+in a row
+
+0%
+
+−2%
+−3%
+
+−4%
+
+−4%
+
+−4%
+
+−4%
+−5%
+
+−6%
+
+−5%
+−6%
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Marsh Global Insurance Market Index releases (22 April 2026 for the first quarter, 21 October 2026 for the third, and earlier
+quarterly releases). Year-on-year change in renewal pricing across Marsh’s placements.
+
+4.0 Client Money and Rates
+SOFR avg:
+4.24% → 3.72%
+
+A headwind this year, a help next
+
+Brokers hold their clients’ premiums for a few weeks before passing them to insurers, and keep the
+interest. This fiduciary income is small but almost pure profit. It fell this year because the Fed’s cuts of
+late 2025 left the overnight rate lower for most of 2026: SOFR averaged 3.72% against 4.24% in 2025.
+Marsh’s fiduciary interest was $273 million in nine months against $311 million and Aon’s $182
+million against $208 million; Gallagher’s third quarter of 2025 also carried $76 million of interest on
+cash raised for its AssuredPartners purchase, which flatters its margin comparison now. The direction
+has turned. The Fed raised rates in September and December to 4.00-4.25%, SOFR closed at 4.19% on
+Tuesday and futures price two and a half more hikes by August (Andra Markets 2026-305). For
+brokers the hiking Fed is a quiet tailwind, worth a few tenths of a point of margin, at the same time as
+it raises the cost of the debt they took on to buy rivals.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INSURANCE BROKERS IN 2026
+
+3 OF 6
+
+Aon FII
+$182m vs $208m
+
+Exhibit B. Interest on client money at the two brokers that report it separately ($ millions)
+
+Broker
+
+Q3
+2026
+
+Q3
+2025
+
+Nine months
+2026
+
+Nine months
+2025
+
+Change,
+9M
+
+Marsh (fiduciary interest income)
+
+100
+
+109
+
+273
+
+311
+
+−12.2%
+
+Aon (fiduciary investment
+income)
+
+69
+
+75
+
+182
+
+208
+
+−12.5%
+
+Sources: Marsh third-quarter 2026 release, revenue analysis; Aon Form 10-Q for the third quarter of 2026, segment note. Andra Markets
+arithmetic.
+
+5.0 Buying Growth
+14.5x EBITDA;
+$395m synergies
+
+Aon’s $17 billion bet on the middle market
+
+When organic growth slows, brokers buy it. On 31 August Aon agreed to buy USI, the tenth-largest US
+broker with about $3 billion of revenue and 10,500 staff, from KKR for $17.0 billion, 14.5 times USI’s
+trailing adjusted EBITDA after $395 million of expected synergies. It completed on 16 November,
+funded with new bonds and $4.0 billion of term loans; Aon expects the deal to add to earnings per
+share only in 2028, will buy back no shares while it repays debt and aims to bring leverage back to 2.83.0 times in about two years. USI follows Aon’s NFP purchase of 2024 and the large deals of 2025,
+Gallagher’s AssuredPartners and Brown & Brown’s Accession, which explain most of their revenue
+growth of 18% and 7.4% this quarter. The pace of small deals has slowed: Gallagher closed 19
+brokerage acquisitions with $209 million of annual revenue in nine months, against 25 and $3.39
+billion a year earlier. Organic growth is what the market pays for; acquired growth it discounts, as
+Aon’s fall on the day showed.
+
+AJG 9M: 19 deals,
+$209m revenue
+
+Exhibit C. The large broker acquisitions behind this year’s revenue
+
+Buyer
+
+Target
+
+Price Status
+
+What it brings
+
+Aon
+
+USI
+
+$17.0bn closed 16 Nov
+2026
+
+US middle market, wholesale (E&S)
+
+Gallagher
+
+AssuredPartners
+
+$13.45bn closed Aug 2025
+
+US middle market, roll-in this year
+
+Brown &
+Brown
+
+Accession
+
+$9.83bn closed Aug 2025
+
+about 5,000 staff; wholesale,
+programs
+
+WTW
+
+Newfront
+
+n/a closed early 2026
+
+~$250m revenue in 2026; tech-led
+broker
+
+Marsh
+
+Deasterra (remaining
+60%)
+
+n/a Q3 2026
+
+$126m gain on consolidation
+
+Sources: Aon 8-Ks of 31 August and 16 November 2026; Gallagher, Brown & Brown, WTW and Marsh third-quarter 2026 releases (SEC
+EDGAR). AssuredPartners and Accession prices are from the companies’ announcements of 2024 and 2025 and were not re-checked.
+
+6.0 AI and Margins
+WTW Propel:
+$400m run-rate
+
+The threat in February, the savings plan by July
+
+The February scare treated AI as a rival that would sell cover directly to customers. The brokers’
+answer has been to use it on their own costs. WTW’s board approved Propel, an AI plan, on 28 July:
+about $625 million of cash spending to 2028 for $400 million of run-rate savings, $350 million after
+reinvestment, and an adjusted operating margin of about 30% in 2028, against 21.9% in the third
+quarter. Marsh’s three-year Thrive programme cost $182 million of restructuring in nine months, and
+Aon’s restructuring spending nearly tripled to $93 million in the quarter. Margins are still rising at four
+of the five: WTW’s by 1.5 points, Gallagher’s brokerage margin by 2.0 points and Aon’s by 0.7. Brown
+& Brown’s fell 2.0 points to 34.6%, because with organic growth near zero there is no operating
+leverage. Revenue is the easy test of AI: none of the five has yet lost growth to an app, and large clients
+still buy advice. The risk is to the smallest accounts, which are Brown & Brown’s and Gallagher’s, not
+Aon’s or Marsh’s. Small commercial and personal policies are already sold online, and they are where
+an AI agent that compares quotes would bite first; a multinational’s casualty tower or a pension
+scheme’s actuarial work is not.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INSURANCE BROKERS IN 2026
+
+4 OF 6
+
+BRO margin
+−2.0 pts
+
+Exhibit 5. Change in adjusted margin, third quarter 2026 against third quarter 2025 (percentage points)
++2.0 pts
+
+2.0 pts
+
++1.5 pts
+
+no growth,
+no leverage
+
++0.7 pts
+
+1.0 pts
+
+0.0 pts
+
+0.0 pts
+−1.0 pts
+−2.0 pts
+
+−2.0 pts
+
+WTW
+
+Gallagher
+
+Aon
+
+Brown & Brown
+
+Marsh
+
+Sources: third-quarter 2026 releases (SEC EDGAR). Marsh, Aon, WTW: adjusted operating margin; Gallagher: Brokerage adjusted
+EBITDAC margin; Brown & Brown: EBITDAC margin, adjusted. Gallagher’s 2025 quarter included $76 million of interest on acquisition
+cash.
+
+MRSH: $2.0bn
+bought back, 9M
+
+Earnings per share have grown faster than revenue for a third reason: buybacks. Marsh repurchased
+11.4 million shares for $2.0 billion in nine months and has 475 million shares out, 3% fewer than a
+year ago; WTW expects to buy back more than $1.0 billion this year. Marsh’s $569 million of
+Greensill litigation costs in nine months are excluded from adjusted earnings.
+
+7.0 Valuation
+AJG 22.3x,
+MRSH 20.3x
+
+From 16 to 22 times trailing earnings
+
+On trailing adjusted earnings, the sum of the last four quarters, the market pays most for growth it
+trusts. Gallagher trades at 22.3 times and Marsh at 20.3, the two whose organic growth has held at 45% all year. WTW is at 18.6, Aon at 17.5 and Brown & Brown at 16.4, its lowest multiple of the group
+after a quarter at 1.2%. Aon is cheap for a reason: USI adds debt, integration risk and no buybacks for
+two years, and its earnings will be dented by the purchase accounting. But it is also growing fastest, at
+6%. Most multiples are lower than at the end of 2025, on that year’s adjusted earnings: Aon’s has
+fallen from 20.7 to 17.5, Gallagher’s from 24.2 to 22.3 and WTW’s from 19.2 to 18.6, because
+earnings grew faster than prices. Marsh’s rose from 19.0, the only one the market has re-rated. For a
+business that grows earnings at about 10% a year without a hard market, 18 to 20 times is not
+demanding.
+
+AON 17.5x
+with USI to digest
+
+Exhibit 6. Price to trailing adjusted earnings per share at the close of 23 December 2026 (x)
+
+20.3x
+
+Marsh
+18.6x
+
+WTW
+
+17.5x
+
+Aon
+
+16.4x
+
+Brown & Brown
+0.0x
+
+growth that
+holds is dear
+
+22.3x
+
+Gallagher
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+Sources: Yahoo Finance closes of 23 December 2026; adjusted diluted EPS for the fourth quarter of 2025 and the first nine months of
+2026 from company releases (SEC EDGAR). Gallagher uses total-company adjusted EPS. Andra Markets arithmetic.
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Broker
+
+Price
+
+Adj. EPS, 4 qtrs
+
+P/E
+
+2026 price
+
+2025 price
+
+Gallagher (AJG)
+
+$282.68
+
+$12.70
+
+22.3x
+
++9.2%
+
+−8.8%
+
+Marsh (MRSH)
+
+$211.73
+
+$10.41
+
+20.3x
+
++14.1%
+
+−12.7%
+
+WTW
+
+$350.10
+
+$18.82
+
+18.6x
+
++6.5%
+
++4.9%
+
+Aon (AON)
+
+$324.00
+
+$18.51
+
+17.5x
+
+−8.2%
+
+−1.7%
+
+Brown & Brown (BRO)
+
+$73.06
+
+$4.45
+
+16.4x
+
+−8.3%
+
+−21.9%
+
+Sources: Yahoo Finance closes; adjusted diluted EPS from the companies’ releases (SEC EDGAR), fourth quarter 2025 plus nine months
+2026. Adjustments differ by company. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INSURANCE BROKERS IN 2026
+
+5 OF 6
+
+7.5 What to Watch
+
+Renewals, the Fed, fourth-quarter organic growth
+
+Exhibit E. The calendar for the insurance brokers
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Reinsurance and January renewals
+
+a third year of cheaper property cover
+
+late Jan
+
+Marsh index, fourth quarter
+
+does the fall in prices keep slowing?
+
+27-28 Jan
+
+FOMC
+
+another hike adds to fiduciary income
+
+late Jan-early Feb
+
+Q4 results and 2027 organic outlooks
+
+Brown & Brown back above 2%? Aon with USI
+
+2027
+
+USI integration; WTW Propel savings
+
+synergies of $395m; margin path to 30%
+
+Sources: Federal Reserve; company releases; Andra Markets 2026-200 and 2026-305. Results dates follow each company’s usual
+schedule and are not yet announced.
+
+8.0 Our Reading
+prefer MRSH,
+AJG
+
+what would
+change it
+
+Own the advice, not the premium
+
+Brokers have shown in 2026 that a soft insurance market slows them but does not stop them. The
+global brokers, with consulting, reinsurance and large clients who pay for advice, held organic growth
+at 5-6% through prices falling 5% a year; the middle-market broker most tied to US property did not.
+We prefer Marsh and Gallagher, whose growth has been steadiest and whose margins are still rising,
+and would wait on Brown & Brown until its organic growth is back above 2%, which its cheap
+multiple already assumes it will be. Aon is the value case: the fastest organic grower at 17.5 times, with
+the USI integration and two years of debt repayment as the price of entry. WTW sits between, with a
+credible savings plan and organic growth guided to mid-single digits. For the group as a whole we
+expect organic growth of 4-5% in 2027, a little below 2026, with margins and buybacks turning it into
+earnings growth near 10%.
+Three things would change this view. A large catastrophe in 2027 would end the fall in property prices
+and help every broker at once, the worst-placed most. Rates falling faster than the 5% of 2026, for
+example if casualty prices also turn down, would push organic growth below 3% even at the best. And
+a real loss of small accounts to AI-driven sellers, which has not shown in any results so far, would
+reprice the whole group. Until then, the hiking Fed and the buybacks do some of the work, and fourthquarter results will show whether the third quarter’s steadier growth was a turn or a pause.
+
+reading: a soft market slows the brokers, it does not break them. prefer
+marsh and gallagher; aon is the cheap grower with a deal to digest;
+wait on brown & brown
+Methodology and Source Notes
+Method. This report is based on the quarterly earnings releases of Marsh (formerly Marsh McLennan), Aon, Arthur J. Gallagher,
+WTW and Brown & Brown from the first quarter of 2025 to the third quarter of 2026 (Form 8-K, Exhibit 99.1), their third-quarter
+Forms 10-Q, Aon’s 8-Ks on the USI agreement (31 August) and completion (16 November) and Brown & Brown’s company overview
+(8-K, 10 September), all via SEC EDGAR and read for the figures cited. Prices are Yahoo Finance closes to 23 December 2026, price
+only; SOFR is from FRED. Marsh’s Global Insurance Market Index comes from Marsh’s own releases, which are company
+publications outside SEC filings. Secondary, not checked against the original: the cause of the 9 February sell-off (Insurance Journal)
+and of the 28 July rally (Bloomberg), the first- and second-quarter 2025 index readings, and the AssuredPartners and Accession prices.
+Organic growth is each company’s own non-GAAP measure and definitions differ; price to earnings uses adjusted EPS, which
+excludes amortisation and other items. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. Marsh, Aon, Arthur J. Gallagher, WTW, Brown & Brown (SEC EDGAR); Marsh Global Insurance Market Index;
+FRED; Yahoo Finance; Insurance Journal; Bloomberg; Andra Markets 2026-200, 2026-300 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INSURANCE BROKERS IN 2026
+
+6 OF 6
+
+risk: rates
+fall faster

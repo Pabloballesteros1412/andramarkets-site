@@ -1,0 +1,910 @@
+Andra Markets · Global Markets Research
+Commodities · Coffee and Cocoa
+
+Thematic Research
+Report No. 2026-350 · Thursday, 24 December 2026
+
+Commodities · Coffee, cocoa and the companies that buy them, closes of Wednesday 23 December
+
+Record Beans, Dry Pods: Coffee
+and Cocoa Leave 2026 Far
+Below Their Peaks
+Brazil grew its largest coffee crop and arabica ended the year 15% lower, while cocoa fell
+to a third of its 2024 peak in February and then doubled on a West African drought. This
+report covers arabica and robusta, Brazil’s and Vietnam’s crops, US tariffs on Brazil, the
+EU deforestation rules, cocoa’s crops, stocks and grindings, and what both mean for
+Nestlé, Hershey, Mondelez, Starbucks and Barry Callebaut.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Arabica’s March contract closed at 295.45 cents a pound on 23 December,
+Brazil
+72.5m bags,
++15%
+
+15.3% lower this year and 33% below its February 2025 record, after jumping 5.4% on the day on dry
+weather in Brazil. The USDA puts Brazil’s 2026/27 crop at a record 72.5 million bags and the world’s
+at 191.6 million, and robusta touched a three-year low of $2,564 a tonne in mid-December. Cocoa
+closed at $5,730 a tonne, 5.5% lower on the year but double its February low, because Ivory Coast’s
+port arrivals are 43% behind last season after an El Niño drought; StoneX now expects a small deficit
+in 2026/27. The chocolate makers have kept most of the cocoa windfall: Hershey’s adjusted gross
+margin rose 10.9 points in the third quarter and Mondelez’s 3.8. We expect arabica at 240-320 cents
+and cocoa at $4,500-7,000 in the first half of 2027, and prefer Mondelez and Nestlé to Hershey and
+Starbucks.
+Arabica, March contract,
+23 Dec
+
+295.45¢
++5.4% on the day; −15.3%
+in 2026
+
+Cocoa, New York, 23 Dec
+
+$5,730
+−54% from Dec 2024;
+×2.0 from Feb low
+
+Brazil coffee crop,
+2026/27
+
+Ivory Coast arrivals, to 6
+Dec
+
+72.5m
+
+−43%
+
+60-kg bags, +15.1%
+(USDA, December)
+
+454,466 tonnes since 1
+October
+
+arabica
+−15.3%,
+cocoa −5.5%
+
+CIV arrivals
+−43%
+
+Exhibit 1. Arabica coffee, ICE New York front-month futures since January 2025 (US cents a pound), with the
+dollar’s price in Brazilian reais below
+
+Feb 2025:
+438.9¢
+record close
+
+ARABICA, FRONT MONTH (R1) 295
+
+438.9¢, 13 Feb 2025
+400
+350
+300
+295
+
+244.4¢ on 9 June 2026
+
+250
+
+Brazilian real against the dollar, % change since 2 January 2025
+20%
+
+real weaker
+in Q4
+
+0%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+ICE US VIA YAHOO FINANCE, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (KC=F, BRL=X), daily closes, 2 January 2025 to 23 December 2026. The continuous front month rolls between
+contracts. Lower panel: the real’s change against the dollar, Andra Markets arithmetic; a fall is a weaker real.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COFFEE AND COCOA IN 2026
+
+1 OF 6
+
+1.0 Coffee: The Record Crop Arrived
+Jun 9: 244.4¢,
+Aug 24: 377.8¢
+
+Arabica down, robusta at a three-year low
+
+Coffee spent 2026 coming down from the 2025 squeeze. Arabica began the year at 348.75 cents a
+pound, fell to 244.40 cents on 9 June as Brazil’s harvest began, and rose again to
+377.75 cents on 24 August when rain delayed picking and hurt quality and traders worried that El Niño
+would disturb the flowering. Then the crop arrived. Arabica was back at 272.70 cents at the end of
+November, and the International Coffee Organization’s composite price averaged 246.00 cents in
+November, its third monthly fall, with robusta down 8.3% in the month to 150.56 cents. On ICE
+London robusta touched $2,564 a tonne in mid-December, a three-year low, partly because cheap lowgrade Brazilian arabica is replacing it in blends. The year ends with a rebound: arabica rose 5.4% on 23
+December on dry weather in Brazil while the beans fill and a firmer real, closing at 295.45 cents, and
+robusta was about $2,860 for January.
+
+ICO composite
+246.00¢ Nov,
+−5.8% m/m
+
+Exhibit A. The world coffee balance: USDA estimates for 2025/26 and forecasts for 2026/27 (million 60-kg bags)
+
+2025/26
+
+2026/27 (Jul)
+
+2026/27 (Dec)
+
+Change on year
+
+World production
+
+180.6
+
+189.7
+
+191.6
+
++11.0
+
+of which arabica
+
+95.8
+
+105.9
+
+107.8
+
++12.0
+
+of which robusta
+
+84.9
+
+83.8
+
+83.8
+
+−1.0
+
+Brazil
+
+63.0
+
+71.9
+
+72.5
+
++9.5
+
+Vietnam
+
+31.7
+
+32.5
+
+33.2
+
++1.5
+
+World bean exports
+
+123.6
+
+131.4
+
+133.0
+
++9.4
+
+World consumption
+
+171.1
+
+179.7
+
+179.3
+
++8.2
+
+World ending stocks
+
+22.3
+
+26.3
+
+25.4
+
++3.1
+
+Source: USDA Foreign Agricultural Service, ‘Coffee: World Markets and Trade’, December 2026 (and the July 2026 edition for the
+middle column). Marketing years differ by country; Brazil’s begins in July. Totals may not add because of rounding.
+
+2.0 Brazil and Vietnam: More of Both
+Conab: 67.6m,
+arabica
++34.8%
+
+Arabica rebounds, robusta holds
+
+The supply story is Brazilian arabica. The USDA raised its estimate of Brazil’s 2026/27 crop to 72.5
+million bags in December, 9.5 million more than last season, with arabica up 11.2 million to 49.2
+million and robusta, which Brazilians call conilon, down 1.7 million to 23.3 million. Conab, the
+Brazilian agency, is more cautious at 67.6 million in its September survey, but agrees on the shape:
+arabica up 34.8% on an on-year of the biennial cycle and new area, conilon down 6.6%. Brazil is
+expected to export a record 45.0 million bags of beans, and its November shipments rose 22% on a
+year, Safras & Mercado reported. Vietnam adds a further record, 33.2 million bags, as new area
+matures, but carries in fewer stocks and should export only 26.8 million. The world’s ending stocks
+rise to 25.4 million bags, the first rebuild in four seasons. The risk has moved to next year: 2027/28 is
+an off-year in Brazil, and Sucafina expects 66.95 million bags, 11.2% fewer, with arabica down 20%
+after pruning and excess rain in Minas Gerais.
+
+2027/28:
+66.95m bags
+(Sucafina)
+
+Exhibit 2. Where the extra coffee comes from: change in 2026/27 production against 2025/26, largest producers
+(million 60-kg bags)
+
++1.5m
++0.8m
+
+Colombia
+
++0.5m
+
+Ethiopia
+−0.5m
+
+India
+Indonesia
+Brazil robusta
+
+Brazil’s
+arabica is
+the story
+
++11.2m
+
+Brazil arabica
+Vietnam robusta
+
+−1.0m
+−1.7m
+
+−2.0m
+
+0.0m
+
++2.0m
+
++4.0m
+
++6.0m
+
++8.0m
+
++10.0m
+
++12.0m
+
+Source: USDA Foreign Agricultural Service, ‘Coffee: World Markets and Trade’, December 2026, production tables by species. World
+production rises 11.0 million bags, to 191.6 million.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COFFEE AND COCOA IN 2026
+
+2 OF 6
+
+3.0 Tariffs and the Deforestation Rule
+Sec. 301 on
+Brazil: 25%,
+coffee exempt
+
+Coffee was spared; Europe was not
+
+Washington’s tariffs on Brazil have mostly missed coffee. The emergency tariffs of 2025, which had
+added 40% on Brazilian goods, fell with the Supreme Court’s ruling of 20 February (Andra Markets
+2026-177), and the 25% duty that the Trade Representative imposed on Brazil under Section 301 from
+22 July exempts coffee, beef, orange juice and aircraft parts. The US also imported less: the USDA cut
+its 2025/26 estimate of US bean imports by 1.2 million bags to 21.9 million on lower consumption.
+The open question is Vietnam, for which the Section 301 proposal of 25 November sets a rate of up to
+35%, with hearings from 25 January. Europe has its own rule. The EU deforestation regulation applies
+to large operators from 30 December, so green and roasted coffee, cocoa and chocolate entering the EU
+must be traced to a plot cleared before 2021. Roasters and traders have shipped and stockpiled ahead of
+the date, Reuters reported on 14 December, and ICE will accept only compliant stocks at its European
+warehouses from next year, which matters because about 90% of ICE’s coffee stocks sit in Europe.
+
+EUDR from
+30 Dec 2026
+
+Exhibit 3. Cocoa, ICE New York front-month futures since January 2024 ($ a tonne), with the distance from the
+running high below (%)
+COCOA, FRONT MONTH (R1) 5,730
+
+$12,565, 18 Dec 2024
+
+12,000
+10,000
+8,000
+6,000
+5,730
+
+$2,798, 27 Feb 2026
+
+4,000
+
+Feb 2026:
+−77.7%
+from peak
+
+0%
+
+% below the running high
+
+−50%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+ICE US VIA YAHOO FINANCE, DAILY, 02JAN2024-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (CC=F), daily closes, 2 January 2024 to 23 December 2026; Andra Markets arithmetic for the lower panel. The
+record close was $12,565 on 18 December 2024.
+
+4.0 Cocoa: From Glut to Drought
+farmgate
+1,200 CFA,
+−57%
+
+Cocoa’s year had two halves. A surplus, weak chocolate sales and heavy forward selling took the New
+York price to $2,798 a tonne on 27 February, 78% below the record of December 2024, and Ivory
+Coast cut its farmgate price for the mid-crop in March to 1,200 CFA francs a kilo from the record
+2,800, then kept it for the main crop in October. Then the weather turned. An El Niño drought has cut
+the main crop: only 215,000 tonnes reached Abidjan and San Pedro in November against 414,000 a
+year earlier, arrivals from 1 October to 6 December were 454,466 tonnes, down 43%, and exporters
+warn that the season to February may not reach a million tonnes, Reuters reported on 9 December.
+Ghana’s board expects 650,000 tonnes, 13% less. StoneX now sees world output down 9.6% to 4.74
+million tonnes in 2026/27 and a 64,000-tonne deficit, after a 494,000-tonne surplus last season. What
+holds the price down is stock: ICE-certified cocoa reached 4.08 million bags on 17 December, the most
+in two and three-quarter years, and the price closed at $5,730.
+
+5.0 Grindings: Demand Has Turned
+Q3 grind
+≈ 903 kt,
++14%
+
+Two years in one, again
+
+Asia leads, Europe steadies
+
+Cheaper cocoa has brought buyers back. Third-quarter grindings, the industry’s measure of demand,
+rose about 14% to roughly 903,000 tonnes across the reporting regions, StoneX estimates: Asia
+up 29.2%, Ivory Coast’s own grinders about 40%, Europe 3.2% to 348,215 tonnes, its first rise since
+2024, and North America down 2.5%. Barry Callebaut’s volume returned to growth in its fourth
+quarter, up 5.7% while the chocolate market shrank 4.3%. The shelf has not followed the bean. US
+prices of candy and chewing gum rose 5.0% in the year to November, the BLS index shows, and
+Hershey raised its prices 11% in the third quarter. Coffee shows the same lag: arabica futures are 33%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ICE stocks
+4.08m bags,
+2¾-yr high
+
+COFFEE AND COCOA IN 2026
+
+3 OF 6
+
+US candy CPI
++5.0% y/y
+
+below their 2025 record, yet US retail ground coffee averaged $9.33 a pound in November, 0.8% more
+than a year earlier, and the coffee CPI rose 2.5% (Andra Markets 2026-319).
+Exhibit 4. US consumer prices for coffee and for candy and chewing gum, change on a year earlier (%)
+Coffee
+
+Candy and chewing gum
+
+coffee CPI
++20.9% → +2.5%
+
+20.0%
+15.0%
+10.0%
+5.0%
+
+5.0%
+
+2.5%
+
+0.0%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: FRED (BLS CPI-U, not seasonally adjusted: CUUR0000SEFP01 and CUUR0000SEFR02), January 2024 to November 2026.
+October 2025 and October 2026 are blank because the BLS collected no October 2025 prices. Andra Markets arithmetic.
+
+Exhibit B. Cocoa’s supply and demand signals at the end of 2026
+
+Indicator
+
+Latest
+
+Ivory Coast arrivals, 1 Oct-6 Dec
+
+454,466 t
+
+Ivory Coast arrivals, November
+
+215,000 t
+
+A year earlier or prior Source
+−43% exporters via Barchart
+414,000 t Reuters
+
+Ivory Coast farmgate price
+
+1,200 CFA/kg
+
+Europe grindings, Q3 2026
+
+348,215 t
+
+Asia grindings, Q3 2026
+
++29.2%
+
+−17% in Q3 2025 Cocoa Association of Asia
+
+North America grindings, Q3 2026
+
+−2.5%
+
++3.2% in Q3 2025 National Confectioners Ass.
+
+4.08m bags
+
+2¾-year high ICE via Trading Economics
+
+ICE-certified stocks, 17 Dec
+
+2,800 CFA/kg Coffee-Cocoa Council
++3.2% European Cocoa Association
+
+Sources: Reuters via TimesLive (9 December), Barchart and Nasdaq, Trading Economics, StoneX (23 October), ECA, CAA and NCA
+releases as reported. All secondary; the Asian and North American changes were published without tonnages in the reports we could read.
+
+6.0 The Companies: Margin Now, Volume Later
+
+Nestlé, Hershey, Mondelez,
+Starbucks, Barry Callebaut
+
+Exhibit 5. Nestlé, Hershey, Mondelez, Starbucks, Barry Callebaut and the S&P 500 in 2026 (31 December 2025 =
+100, local currency), with arabica’s change below (%)
+SBUX (R1) 125
+
+MDLZ (R1) 118
+
+NESTLÉ (R1) 110
+
+S&P (R1) 108
+
+BARRY C. (R1) 102
+
+HSY (R1) 94
+130
+
+125
+
+120
+118
+110
+110
+108
+102
+
+HSY high
+27 Feb, with
+cocoa’s low
+
+100
+
+94
+
+90
+80
+
+Arabica, % change since 31 December 2025
+
+0%
+−20%
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (NESN.SW, HSY, MDLZ, SBUX, BARN.SW, ^GSPC, KC=F), 31 December 2025 to 23 December
+2026; Zurich closes of the same or previous day, and 30 December 2025 as the Zurich base. Price returns, dividends excluded.
+
+HSY: price
++11%, volume
+−10%
+
+The buyers split by how they used the fall in cocoa. Hershey kept its prices: in the third quarter they
+rose 11% while volume fell 10%, and its adjusted gross margin jumped 10.9 points to 42.7%, so it
+raised its 2026 guide to adjusted earnings of $8.58-8.74 a share, up 36-38.5%, including about $0.25 of
+tariff refunds. On 3 December it agreed to buy BUILT Brands, a protein-bar maker, for $2.8 billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COFFEE AND COCOA IN 2026
+
+4 OF 6
+
+MDLZ adj GM
+34.2%, +3.8 pts
+
+Mondelez chose volume: organic revenue rose 2.1% in the third quarter with 1.8 points of volume and
+mix, and its adjusted gross margin rose 3.8 points to 34.2% on lower raw-material costs. Nestlé’s
+coffee grew 3.4% organically in the third quarter, with pricing easing to 2.0%, and the group expects 34% growth this year. Starbucks’ US comparable sales rose 7.7% in its fourth quarter and it guides to
+$3.15-3.25 a share for fiscal 2027, when its hedges roll onto cheaper beans. Barry Callebaut lost on the
+price fall: sales fell 15.2% to CHF 12.2 billion and recurring operating profit 14.1%, and Hershey,
+about 4% of its volume, will leave by the end of 2027.
+Exhibit C. The five buyers: latest results, guidance and valuation
+
+Nestlé (9M)
+
+Hershey (Q3)
+
+Mondelez
+(Q3)
+
+Starbucks
+(FQ4)
+
+Organic growth
+
++3.7%
+
++0.8%
+
++2.1%
+
+US comps
++7.7%
+
+volume −0.7%
+
+Price / volume
+
++1.8 / +1.9
+
++11 / −10
+
++0.3 / +1.8
+
+ticket +5.2%
+
+sales −15.2%
+
+Margin signal
+
+coffee pricing
+2.0%
+
+adj GM 42.7%
+
+adj GM 34.2%
+
+op. margin
+14.0%
+
+rec. EBIT
+−14.1%
+
+OG 3-4% (2026)
+
+EPS $8.588.74
+
+EPS flat to
++5%
+
+EPS $3.15-3.25
+
+EBIT +3-5%
+
+Share price, 23
+Dec
+
+CHF 86.81
+
+$172.00
+
+$63.27
+
+$105.40
+
+CHF 1,339
+
+Change in 2026
+
++10.2%
+
+−5.5%
+
++17.5%
+
++25.2%
+
++2.5%
+
+P/E on guide
+
+n.a.
+
+19.9x
+
+20.9x
+
+32.9x
+
+n.a.
+
+Dividend yield
+
+3.6%
+
+3.4%
+
+3.3%
+
+2.4%
+
+2.2%
+
+Guidance
+
+Barry C. (FY)
+
+Sources: Nestlé nine-month sales release (22 October); Hershey, Mondelez and Starbucks results 8-K exhibits of 29 October 2026 via
+SEC EDGAR; Barry Callebaut full-year results (4 November) as reported by FoodNavigator; Yahoo Finance prices and dividends. P/E
+uses the guidance midpoint; Mondelez’s ≈ $3.03 is 2025’s $2.92 plus the guide midpoint and currency (Andra Markets 2026-288). Nestlé’s
+and Barry Callebaut’s yields use the last annual dividend.
+
+Exhibit 6. Price return of the softs and their buyers in 2026, to 23 December (%)
++25.2%
+
+Starbucks
+Raw sugar No. 11*
+
++17.7%
+
+Mondelez
+
++17.5%
++10.2%
+
+Nestlé (Zurich)
+
++7.8%
+
+S&P 500
++2.5%
+
+Barry Callebaut (Zurich)
+−3.2%
+
+Brazilian real v dollar
+
+−5.5%
+
+Hershey
+
+−5.5%
+
+Cocoa, New York*
+Arabica coffee*
+
+coffee buyers
+up, cocoa
+buyers mixed
+
+−15.3%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes in local currency, 31 December 2025 to 23 December 2026 (Zurich from 30 December 2025). *ICE
+US continuous front-month futures. The real’s change is against the dollar (a fall is a weaker real). Price returns, dividends excluded.
+
+7.0 Our Reading: 2027
+StoneX:
+surplus 13.9m
+→ 5.8m bags
+
+Coffee capped, cocoa contested
+
+For coffee the big crop is in the price and the next one is the risk. StoneX expects the world surplus to
+shrink from 13.9 million bags this season to 5.8 million in 2027/28, and Brazil’s off-year, El Niño and
+the real will set the spring. Against that sit ICE stocks, more than doubled from a 27-year low in midNovember to 467,411 bags on 18 December, and EU stockpiles built before 30 December.
+We expect arabica at 240-320 cents in the first half of 2027 and robusta at $2,500-3,300. Cocoa is
+harder. West Africa’s main crop is short, but 4 million bags of exchange stocks and forward sales cover
+the first months; the mid-crop from April is the test. We expect $4,500-7,000, with the top of the range
+if Ivory Coast arrivals stay a third behind into February and exporters default. For the companies the
+windfall peaks in 2027, as cheap cocoa and coffee pass through hedges; after that it depends on the
+weather.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COFFEE AND COCOA IN 2026
+
+5 OF 6
+
+cocoa:
+weather v
+stocks
+
+MDLZ 20.9x,
+volume-led
+
+We prefer Mondelez, at 20.9 times this year’s earnings, which has used cheaper cocoa to win volume
+and has the most to gain from lower hedge costs in 2027, and Nestlé, whose coffee pricing is easing
+while volumes recover. Hershey at 19.9 times looks cheaper, but its earnings growth this year rests on
+an 11% price rise that cost 10% of volume, a margin that cocoa at $7,000 would squeeze, and a $2.8
+billion move into protein bars. Starbucks benefits from cheaper beans, but at
+32.9 times its fiscal 2027 guide the shares already discount its recovery. Barry Callebaut guides to 35% profit growth as volume returns, but a higher cocoa price would raise its working capital again. The
+risk to our view is a second failed West African crop, which would take cocoa back above $8,000 and
+hit Hershey and Barry Callebaut first.
+Exhibit D. Three cases for the first half of 2027
+
+Case
+
+Arabica (¢/lb)
+
+Cocoa ($/t)
+
+Odds What it takes
+
+Ample
+
+200-240
+
+3,500-4,500
+
+25% good Brazil rains; mid-crop recovers
+
+Central
+
+240-320
+
+4,500-7,000
+
+55% stocks cover the short main crop
+
+Short
+
+320-400
+
+7,000-9,000
+
+20% El Niño hits flowering and the mid-crop
+
+Source: Andra Markets estimates. Ranges are for front-month averages over the half, not single days.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+30 Dec
+
+EU deforestation regulation applies
+
+compliant supply and premiums
+
+Weekly
+
+Ivory Coast port arrivals; ICE stocks
+
+how short the main crop is
+
+Mid-Jan 2027
+
+Q4 grindings: Europe, Asia, North America
+
+whether demand keeps recovering
+
+25 Jan 2027
+
+Section 301 hearings (Vietnam up to 35%)
+
+a duty on robusta?
+
+Late Jan-Feb
+
+Starbucks, Hershey, Mondelez, Nestlé results
+
+2027 guides and cocoa hedges
+
+Jan-Feb 2027
+
+Brazil’s rains; Conab’s first 2027 survey
+
+the off-year’s size
+
+Late Feb 2027
+
+ICCO quarterly bulletin
+
+the first official 2026/27 balance
+
+Sources: European Commission; USTR notice of 25 November 2026 (Andra Markets 2026-177); company calendars. Exact January dates
+for the grindings and Conab had not been published when this report went to press.
+
+reading: brazil’s record crop is priced; coffee’s next risk is the 2027 offyear. cocoa is short in the field and long in the warehouse, $4,5007,000. own mondelez and nestlé, not starbucks at 33x
+Methodology and Source Notes
+Method. Futures, share and currency prices are Yahoo Finance daily closes to 23 December 2026, price only; continuous front-month
+futures roll between contracts. The world and country coffee balances are from the USDA’s December 2026 ‘Coffee: World Markets
+and Trade’, Conab’s September 2026 survey and the ICO’s November 2026 Coffee Market Report. US prices are BLS series on FRED
+(CUUR0000SEFP01, CUUR0000SEFR02, APU0000717311). Company figures are from results releases on SEC EDGAR (Hershey,
+Mondelez, Starbucks) and from Nestlé’s and Barry Callebaut’s releases as reported by the trade press. The robusta prices of December,
+ICE stocks, Brazil’s November exports, Sucafina’s and StoneX’s forecasts, Ivory Coast arrivals and farmgate prices, Ghana’s forecast
+and the grindings are from Reuters, Barchart, Nasdaq, Finimize, Trading Economics, StoneX and the trade press, and are secondary.
+The Brazilian tariff exemption is from Al Jazeera’s report of the USTR action of 15 July; the EUDR date from the European
+Commission. Ranges and odds are the desk’s. Data as of 24 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; USDA FAS; Conab; International Coffee Organization; FRED (BLS); Hershey, Mondelez and
+Starbucks (SEC EDGAR); Nestlé; Barry Callebaut via FoodNavigator; European Commission; USTR via Al Jazeera; Reuters via
+TimesLive and bdnews24; Barchart; Nasdaq; Finimize; Trading Economics; StoneX; Andra Markets 2026-177, 2026-188, 2026-288
+and 2026-319.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COFFEE AND COCOA IN 2026
+
+6 OF 6
+
+SBUX 32.9x:
+no discount

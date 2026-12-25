@@ -1,0 +1,907 @@
+Andra Markets · Global Markets Research
+Equities · US Card Lenders
+
+Thematic Research
+Report No. 2026-401 · Thursday, 24 December 2026
+
+Company Research · The Discover integration, the network, card credit, the rules, capital and valuation
+
+Capital One After Discover:
+Better Credit, Bigger Network,
+Smaller Price
+Nineteen months after it closed the purchase of Discover, Capital One earns more, writes
+off less and runs its own card network. Its shares are down 29.5% this year, more than
+American Express and Synchrony, and sit near their lowest since the deal. This report
+reads the integration, the network migration, card credit, the rules on fees and rates,
+capital and buybacks, and what the price now assumes.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Capital One closed at $170.83 on Wednesday, 29.5% lower this year and 13.4%
+
+card NCO
+3.98% from
+4.63%
+
+below its price before the Discover deal closed in May 2025, while the S&P 500 rose 7.8%. American
+Express is down 18.2% and Synchrony 23.9%. The accounts point the other way. Third-quarter
+earnings were $5.61 a share, $6.69 adjusted, the net interest margin 8.41%, and the domestic card
+charge-off rate fell to 3.98% from 4.63%; in November it was 4.64% against 5.02%. Volume on the
+Discover network rose 25% as Capital One moved its debit cards onto it, and debit interchange in
+consumer banking doubled. The company bought back $7.9 billion of stock in nine months and still
+holds a 13.8% CET1 ratio. The market is pricing the politics of the card, not its losses. At 1.7 times
+tangible book and about 8 times earnings for a 21% return, we think Capital One is the cheapest way to
+own the card cycle.
+Capital One shares, 2026
+
+−29.5%
+$170.83; −33.8% from the
+6 Jan high; AXP −18.2%,
+SYF −23.9%
+
+12 Jan: −6.4%
+on the 10%
+cap post
+
+Domestic card chargeoffs, Nov
+
+Global Payment Network
+volume, Q3
+
+Buybacks, first nine
+
+4.64%
+
+$190.9bn
+
+$7.9bn
+
+5.02% in Nov 2025; 30+
+days 3.94% vs 4.01%
+
++25% y/y as debit cards
+moved onto it
+
+CET1 13.8%; $6.2bn left
+under the $16bn plan
+
+COF −29.5%;
+S&P +7.8%
+
+network
+volume +25%
+
+months
+
+Exhibit 1. Capital One, American Express, Synchrony and the S&P 500 in 2026 (31 December 2025 = 100); Capital
+One minus the S&P 500 in points below
+COF (R1) 70
+
+AXP (R1) 82
+
+SYF (R1) 76
+
+S&P 500 (R1) 108
+110
+108
+100
+90
+82
+80
+76
+70
+70
+
+Capital One minus S&P 500 (pts)
+
+gap now
+−37 pts:
+its widest
+
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (COF, AXP, SYF, ^GSPC), 31 December 2025 to 23 December 2026, price only. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CAPITAL ONE AFTER DISCOVER
+
+1 OF 6
+
+1.0 The Shares
+23 Jan: −7.6%
+after Q4
+and Brex
+
+A year of political discounts
+
+Capital One’s year was set in its first three weeks. It closed at a high of $257.94 on 6 January; on 12
+January it fell 6.4% after the President called for a one-year 10% cap on card interest (Andra Markets
+2026-272), and on 23 January it lost 7.6% the day after its fourth-quarter results and its agreement to
+buy Brex. It never recovered the level. Since the Fed’s first hike in September it has lost a further
+17.4%, against 6.7% for American Express and 16.5% for Synchrony, and it touched $163.51 on 16
+December, its low of the year, before closing Wednesday at $170.83. That is 37.3 points behind the
+S&P 500 since January, the widest gap of the year. Since the Discover purchase closed on 18 May
+2025 the shares are down 13.4%. The fall since our consumer-credit report of 16 December (2026272), when Capital One stood 32.4% down, has partly reversed: the stock has risen 4.2% from that
+close. The discount has grown while the results improved.
+
+since 15 Sep:
+COF −17.4%,
+AXP −6.7%
+
+Exhibit 2. Change in share price in 2026 to 23 December: card lenders, networks, banks and benchmarks (%)
+Visa
+Mastercard
+Bread Financial
+S&P 500
+Financials (XLF)
+JPMorgan
+KBW Bank Index
+Ally Financial
+American Express
+Synchrony
+Capital One
+
++25.7%
++18.0%
++17.2%
++7.8%
++1.4%
+−4.1%
+−6.0%
+−16.5%
+−18.2%
+−23.9%
+−29.5%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+networks up,
+card lenders
+down
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. XLF is the financial sector fund; KBW Bank
+is ^BKX. Andra Markets arithmetic.
+
+2.0 The Integration
+integration:
+$2.4bn so far
+
+Costs falling, deals continuing
+
+The Discover deal, announced in February 2024 at $35.3 billion, promised $2.7 billion of pre-tax
+synergies in 2027: $1.5 billion of costs and $1.2 billion from moving Capital One’s cards onto
+Discover’s network. The costs are coming through. Total non-interest expense fell 2% in the third
+quarter, the efficiency ratio was 54.2% (48.8% adjusted), and integration spending was $338 million,
+$10 million less than a year earlier; Capital One has spent $2.4 billion on it since the announcement.
+Pre-provision earnings rose 10% in the quarter to $7.5 billion. Management has kept buying as it
+integrates. Brex, the corporate-card and expense company, closed on 7 April for about $4.5 billion,
+$2.6 billion in cash and 10.6 million shares, and costs $47 million a quarter to fold in. On Monday, 21
+December, Capital One agreed to buy Cars.com for $17 a share in cash, about $993 million, to tie its
+car-loan business to a marketplace that 24 million people visit each month; it expects to close in the
+first quarter. Each deal is small against a $103 billion market value, but together they show a bank
+buying growth, not only cutting costs.
+Exhibit A. Capital One by quarter since the third quarter of 2025
+
+Quarter
+
+Revenue
+
+NIM
+
+Provision
+
+Card NCO*
+
+Adj. EPS
+
+CET1
+
+TBV / share
+
+Shares
+
+Q3 2025
+
+$15.36bn
+
+8.36%
+
+$2.71bn
+
+4.63%
+
+$5.95
+
+14.4%
+
+$105.18
+
+635.7m
+
+Q4 2025
+
+$15.58bn
+
+8.26%
+
+$4.14bn
+
+4.93%
+
+$3.86
+
+14.3%
+
+$107.72
+
+625.1m
+
+Q1 2026
+
+$15.23bn
+
+7.87%
+
+$4.07bn
+
+5.10%
+
+$4.42
+
+14.4%
+
+$107.76
+
+615.9m
+
+Q2 2026
+
+$15.85bn
+
+8.01%
+
+$2.99bn
+
+4.71%
+
+$5.81
+
+13.7%
+
+$105.21
+
+613.5m
+
+Q3 2026
+
+$16.34bn
+
+8.41%
+
+$2.92bn
+
+3.98%
+
+$6.69
+
+13.8%
+
+$102.72
+
+601.5m
+
+Source: Capital One third-quarter 2026 financial supplement (8-K, Exhibit 99.2, 20 October 2026), Tables 1, 2, 10 and 15, via SEC
+EDGAR. *Domestic card net charge-off rate. Shares are period-end common shares; CET1 under the Basel III standardised approach.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CAPITAL ONE AFTER DISCOVER
+
+2 OF 6
+
+Cars.com:
+$993m, cash
+
+3.0 The Network
+
+Debit first, credit later
+
+Exhibit 3. Global Payment Network volume by quarter ($ billion) and consumer banking discount and interchange
+fees
+
+Network volume, $bn
+200.0
+153.1
+
+150.0
+
+174.6
+
+174.3
+
+Q4 25
+
+Q1 26
+
+189.6
+
+190.9
+
+Q2 26
+
+Q3 26
+
++25% in a
+year
+
+100.0
+50.0
+0.0
+
+Q3 25
+
+Source: Capital One financial supplement, Table 11 (Global Payment Network volume), third quarter of 2025 to third quarter of 2026;
+consumer banking discount and interchange fees from the third-quarter 10-Q (revenue by segment), $268m in Q3 2025 and $532m in Q3
+2026. Discover was acquired on 18 May 2025.
+
+The network half of the synergies has started with debit. Capital One has been reissuing its own
+debit
+e
+ng
+ha
+customers’ debit cards onto what it now calls the Global Payment Network, the Discover and PULSE
+interc
+$268m → $532m rails, and the 10-Q names that as a main reason for higher fees. Volume on the network was $190.9
+billion in the third quarter, up 25% from a year earlier, and discount and interchange fees in consumer
+banking rose to $532 million from $268 million. Every dollar that moves from Visa or Mastercard to
+its own rails keeps the network fee inside the group. Credit cards are the larger prize and the slower
+one: Capital One’s cards still run mostly on Visa and Mastercard, and the Discover card portfolio itself
+is being converted onto Capital One’s systems. The network carries $2.7 billion of indefinite-lived
+intangible value on the balance sheet. A second network on credit cards is also what the Credit Card
+Competition Act would require of large banks; Capital One would be on both sides of that bill (Andra
+Markets 2026-240).
+
+4.0 Card Credit
+Sep 3.66%
+→ Nov 4.64%
+
+Lower than a year ago, rising into winter
+
+Credit is the strongest part of the story, with one caveat. Exhibit 4 tracks the combined domestic card
+book since July 2025, the first month that included Discover. The charge-off rate fell from 5.17% in
+February to 3.66% in September and has risen since, to 4.02% in October and 4.64% in November.
+Some of that is the season; some, the company says, is ‘policy alignment and other temporary effects’
+of converting the Discover card platform. The gap to a year earlier has narrowed from 69 basis points
+in September to 38 in November. Delinquencies lead charge-offs, and the 30-day rate of 3.94% is still
+below the 4.01% of November 2025. Car loans are steadier than the national picture (Andra Markets
+2026-272): 4.88% were 30 days late against 5.02%. The allowance covers 4.92% of loans. A bank
+reserved for 5% losses that is writing off 4% does not need to add much.
+Exhibit 4. Capital One domestic card: monthly net charge-off rate and 30+ day delinquency rate, July 2025 to
+November 2026 (%)
+Net charge-off rate
+5.00%
+4.75%
+
+4.64%
+
+4.50%
+4.25%
+4.00%
+
+3.94%
+
+3.75%
+3.50%
+Jul 25
+
+Sep 25
+
+Nov 25
+
+Jan 26
+
+Mar 26
+
+May 26
+
+Jul 26
+
+Sep 26
+
+Nov 26
+
+Source: Capital One monthly charge-off and delinquency metrics (8-K, Exhibit 99.1), July 2025 to November 2026, via SEC EDGAR.
+Domestic card including Discover from July 2025; charge-off rates annualised. The November 2026 release attributes part of the rise to
+the Discover card platform conversion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CAPITAL ONE AFTER DISCOVER
+
+gap to 2025:
+−69 bp in Sep,
+−38 bp in Nov
+conversion
+adds chargeoffs
+
+30+ day delinquency rate
+
+5.25%
+
+3.25%
+
+network
+worth $2.7bn
+on the books
+
+3 OF 6
+
+4.5 Deposits and Rates
+consumer
+deposits 2.78%,
+from 3.07%
+
+A bank the hikes barely touch
+
+Capital One is funded the way the fintechs want to be (Andra Markets 2026-298). Deposits were
+$480.7 billion at the end of September, and the average rate on consumer banking deposits was 2.78%,
+29 basis points less than a year earlier; the rate on all interest-bearing deposits rose only 3 basis points
+in the quarter, to 2.94%. On the other side most card loans float with the prime rate, which went from
+6.75% to 7.25% with the Fed’s two hikes, so card yields reprice as fast as deposits or faster. The bank’s
+own estimate shows how balanced it is: a 100 basis-point rise in rates would change net interest
+income by −0.1%, against +0.6% at the end of 2025, after swaps that fix part of the card book. The rate
+risk is in the value of its bonds and its equity, which a 100-point rise would cut by 3.5%. For Capital
+One the Fed is close to neutral; for the shares it is not.
+
++100 bp:
+NII −0.1%
+
+Exhibit B. Funding and rate sensitivity, third quarter of 2026 against a year earlier
+
+Measure
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+Total deposits, period-end
+
+$468.8bn
+
+$480.7bn
+
++2.5%
+
+Consumer banking deposit rate, average
+
+3.07%
+
+2.78%
+
+−29 bp
+
+Domestic card yield
+
+17.99%
+
+17.66%
+
+−33 bp
+
+Net interest margin
+
+8.36%
+
+8.41%
+
++5 bp
+
+NII change for +100 bp (vs end-2025)
+
++0.6%
+
+−0.1%
+
+−0.7 pts
+
+Economic value of equity for +100 bp (vs end-2025)
+
+−2.0%
+
+−3.5%
+
+−1.5 pts
+
+Sources: Capital One third-quarter 2026 financial supplement (Tables 1, 2, 10 and 11) and 10-Q (interest rate sensitivity, 30 September
+2026 against 31 December 2025), via SEC EDGAR. Prime rate from FRED (PRIME).
+
+5.0 Fees, Rates and the Rules
+SYF: PPPCs
+still paying
+
+The late-fee rule is gone; the cap is not
+
+The regulatory risk has changed shape. The Consumer Financial Protection Bureau’s rule capping most
+card late fees at $8 never took effect: a federal court vacated it in April 2025 with the bureau’s consent,
+and Capital One’s latest 10-K no longer discusses it. Lenders kept the price changes they made in
+readiness. Synchrony says its ‘product, pricing and policy changes’ are still lifting interest and fees,
+even as ‘lower late fee incidence’ from better credit trims its loan yield. The live threat is a rate cap.
+The President backed a one-year 10% limit on card interest on 9 January and repeated it in November,
+and Senator Warren, who takes the Banking Committee chair in January, has a bill ready (Andra
+Markets 2026-272). On Capital One’s 17.7% card yield a 10% cap would remove roughly two-fifths of
+card interest before any change in behaviour. The Credit Card Competition Act, reintroduced on 13
+January, is the other bill. We think neither passes as written in 2027, but both keep the multiple down.
+Exhibit C. The rules that bear on Capital One’s card business
+
+Matter
+
+Where it stands
+
+What is at stake
+
+CFPB $8 late-fee rule
+
+vacated April 2025
+
+late fees; pricing changes kept
+
+10% card interest cap
+
+backed by the President 9 Jan; Warren
+bill
+
+up to ≈ 40% of card interest at 17.7%
+yields
+
+Credit Card Competition Act
+
+reintroduced 13 Jan 2026
+
+network choice on cards; COF on both
+sides
+
+Regulation II (debit cap)
+
+Fed review; conflicting court rulings
+
+debit fees on the Global Payment
+Network
+
+Capital rule, Categories III-IV
+
+final 10 Dec; AOCI from 2028
+
+≈ 5% lower CET1 requirement (Fed
+staff)
+
+Stress capital buffer
+
+4.5% until 1 Jan 2028
+
+room for buybacks
+
+Swipe-fee settlement (MDL
+1720)
+
+final hearing set for Nov 2026
+
+−10 bp credit interchange for 5 years
+
+Sources: Capital One 10-K for 2025 and third-quarter 10-Q; Synchrony third-quarter release and presentation; Andra Markets 2026-240,
+2026-272 and 2026-326. Secondary: the April 2025 vacatur of the late-fee rule (court records as reported). The 40% is Andra Markets
+arithmetic: (17.66% − 10%) / 17.66% on the domestic card yield.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CAPITAL ONE AFTER DISCOVER
+
+4 OF 6
+
+Warren chairs
+Banking from
+January
+
+6.0 Capital and Buybacks
+shares
+−5.4% y/y
+
+Five per cent of the shares in a year
+
+Capital One is returning capital fast. It bought back $2.6 billion of stock in the third quarter and $7.9
+billion in nine months, at an average of $209.63 a share in the third quarter, and pays $0.80 a quarter,
+up from $0.60 a year ago. Period-end shares fell to 601.5 million from 635.7 million a year earlier,
+5.4% fewer, even after issuing 10.6 million for Brex. $6.2 billion remained under the $16 billion
+programme authorised in October 2025, about 6% of today’s market value. The CET1 ratio of 13.8%
+sits well above the requirement, with a stress buffer of 4.5% fixed until January 2028, and the final
+capital rule of 10 December lowers requirements for banks of its size (Andra Markets 2026-326). The
+cost is book value: tangible book per share fell to $102.72 from $107.76 in March, as buybacks above
+book and the Brex goodwill offset earnings. At today’s price each billion of buybacks retires 1% of the
+company.
+
+$6.2bn
+left
+
+Exhibit 5. Capital One common shares outstanding at quarter-end (million)
+Shares outstanding, m
+640.0
+
+−34m in
+a year
+
+635.7
+625.1
+615.9
+
+620.0
+
+613.5
+601.5
+
+600.0
+580.0
+560.0
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Capital One financial supplement, Table 1, third quarter 2025 to third quarter 2026. The second quarter includes 10.6 million
+shares issued for Brex on 7 April 2026.
+
+7.0 Valuation
+COF 8.2x;
+SYF 6.7x;
+AXP 17.0x
+
+The cheapest of three
+
+Against its two closest peers Capital One looks cheap for what it earns. It trades at 8.2 times its last
+four quarters of adjusted earnings and 1.66 times tangible book for a 21.1% return on tangible equity in
+the third quarter. Synchrony, a private-label lender with a 25.2% return, trades at 6.7 times its own
+2026 guide of about $9.50 and 1.48 times tangible book. American Express, whose customers pay in
+full more often and whose credit losses are 1.7%, trades at 17.0 times its adjusted 2026 guide and 5.9
+times book. On our reading the market charges the two revolving lenders for the cap risk and not
+American Express, whose revenue depends less on interest. Capital One also has a network and a
+lower charge-off path than a year ago, neither of which Synchrony has. If the cap fails, Capital One has
+the most to regain.
+Exhibit D. Capital One, American Express and Synchrony at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Since 15 Sep
+
+P/E
+
+P / TBV
+
+Return
+
+CET1
+
+Div. yield
+
+Capital One
+
+$170.83
+
+−29.5%
+
+−17.4%
+
+8.2x
+
+1.66x
+
+21.1% ROTCE
+
+13.8%
+
+1.9%
+
+American Express
+
+$302.54
+
+−18.2%
+
+−6.7%
+
+17.0x
+
+5.9x*
+
+42.4% ROE
+
+10.9%
+
+1.2%
+
+Synchrony
+
+$63.49
+
+−23.9%
+
+−16.5%
+
+6.7x
+
+1.48x
+
+25.2% ROTCE
+
+12.9%
+
+2.0%
+
+Sources: Yahoo Finance closes and dividends paid in the past twelve months; Capital One trailing adjusted EPS of $20.78 (Q4 2025 to
+Q3 2026, supplement Table 15); American Express adjusted 2026 EPS guide of $17.60-17.90 and *book value per share of $51.02
+(supplement, Q3); Synchrony 2026 EPS outlook of ≈ $9.50 and TBV of $42.79. Returns are third-quarter figures; AXP’s ROE includes the
+GBTG gain. Andra Markets arithmetic.
+
+7.5 What to Watch
+Dec NCO
+vs 5.01%
+
+January answers three questions
+
+The December credit release and fourth-quarter results in the second half of January will show whether
+the conversion effects fade, what Capital One says about 2027 synergies, and how fast it buys back
+stock with $6.2 billion left. The new Congress will show whether a cap bill gets a hearing, and the
+Fed’s 26-27 January meeting, where futures price a third hike with a probability of about 86% (Andra
+Markets 2026-305), would lift the prime rate to 7.50% and card yields with it.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CAPITAL ONE AFTER DISCOVER
+
+5 OF 6
+
+1.66x TBV
+for 21% ROTCE
+
+Exhibit E. The calendar for Capital One
+
+Date
+
+Event
+
+Why it matters
+
+early Jan
+
+New Congress; Senate Banking under Warren
+
+a 10% cap bill and hearings
+
+8 Jan
+
+Fed G.19, November consumer credit
+
+revolving balances after the holidays
+
+mid-Jan
+
+December monthly credit 8-K
+
+charge-offs against 5.01% a year ago
+
+late Jan
+
+Fourth-quarter results
+
+2027 synergies, buybacks, conversion costs
+
+26-27 Jan
+
+FOMC
+
+a third hike lifts the prime rate and card yields
+
+early Feb
+
+New York Fed household debt, Q4
+
+card flow into serious delinquency
+
+Q1 2027
+
+Cars.com tender offer closes
+
+the auto marketplace joins Capital One Auto
+
+Sources: Capital One 8-Ks of 15 and 21 December 2026; Federal Reserve FOMC calendar; Andra Markets 2026-272 and 2026-305.
+Results date follows the company’s usual schedule and is not announced.
+
+8.0 Our Reading
+prefer COF
+to peers
+
+what would
+change it
+
+Paid to wait for Congress
+
+Capital One has done most of what it said it would with Discover. Costs are falling, the network is
+gaining volume, credit is better than a year ago and capital is being returned at about 5% of the shares
+a year. The shares have fallen anyway, because the 10% cap and the swipe-fee bill both aim at the
+business it has just bought. We think the price already assumes a good part of that risk: at about eight
+times earnings, Capital One is cheaper than Synchrony on book value returns and far cheaper than
+American Express, and it has the buyback to keep lowering its share count while Congress argues. We
+prefer it to both peers for 2027, and would add on any fall toward the December low of $163.51. The
+2027 test is whether the $1.2 billion of network synergies starts to show in credit cards, not only in
+debit, as the Discover card platform conversion ends.
+Two things would change this reading. A cap bill with Republican co-sponsors in the Senate would
+make the political discount a fair one. And if the domestic card charge-off rate rose above its yearearlier level in the December or January data, the conversion would be hiding real deterioration, not a
+one-off. Credit is improving; the risk is in Washington.
+
+reading: the integration works and the credit is better; the discount is
+political. at eight times earnings capital one is the card lender we would
+own into a congress that probably cannot pass a cap
+Methodology and Source Notes
+Method. This report is based on Capital One’s third-quarter 2026 release and financial supplement (8-K of 20 October), its thirdquarter 10-Q, its 2025 10-K, its monthly charge-off and delinquency 8-Ks from July 2025 to November 2026, its 8-Ks on the
+Cars.com agreement (21 December) and the euro notes (15 September), and the Discover announcement of 20 February 2024 for the
+synergy targets; American Express and Synchrony third-quarter releases and supplements and their latest monthly credit 8-Ks; all via
+SEC EDGAR. Prices are Yahoo Finance closes to 23 December, price only. Multiples, yields and the cap arithmetic are Andra Markets
+calculations. Not verified against a primary source: the April 2025 vacatur of the CFPB late-fee rule (as reported), the President’s
+statements and Senator Warren’s plans (carried from Andra Markets 2026-272), and the reasons for single-day share moves, which are
+matched by date to filings. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Capital One, Discover, American Express and Synchrony filings (SEC EDGAR); Federal Reserve; Yahoo Finance;
+Andra Markets 2026-240, 2026-272, 2026-298, 2026-305, 2026-326.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CAPITAL ONE AFTER DISCOVER
+
+6 OF 6
+
+risk: a cap
+with GOP
+votes

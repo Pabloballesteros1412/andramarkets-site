@@ -1,0 +1,1010 @@
+Andra Markets · Global Markets Research
+Commodities · Natural Gas and LNG
+
+Thematic Research
+Report No. 2026-417 · Thursday, 24 December 2026
+
+Sector Review · Henry Hub, storage, LNG exports and new trains, Europe and Asia, results and valuation
+
+US Gas in 2026: The Exporters
+Won, the Producers Paid
+American LNG terminals shipped more gas than ever this year and sold it to a Europe and
+Asia that lost Qatar’s cargoes to the war. At home the gas stayed cheap: Henry Hub ends
+the year lower than it began and storage is fuller than normal. Cheniere and Venture
+Global rose by 59–67%; EQT and Expand Energy fell. This report covers prices, storage,
+exports and new trains, the buyers, the third quarter and valuation.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The January Henry Hub contract closed at $3.54 on Wednesday, 3.9% lower
+storage +227
+vs 5-yr
+
+than at the start of the year and 10.1% below its level of 14 December, when we last wrote (Andra
+Markets 2026-251): a mild December has turned the cold scare into a glut. Storage stood at 3,655
+billion cubic feet on 18 December, 227 above the five-year average and the widest surplus of the
+winter, and the spot price fell to $2.70 on Tuesday. Exports have never been higher: terminal intake
+averaged about 20 billion cubic feet a day in December, a record, and Dutch gas sells at $20.86, 5.9
+times Henry Hub. That spread is the year’s trade. Cheniere rose 59.2% and Venture Global 66.9%;
+EQT fell 10.0% and Expand Energy 22.8%. The exporters sell the spread; the producers sell the gas.
+We prefer Cheniere, and would buy the producers only on a cold January.
+Henry Hub, Jan future, 23
+Dec
+
+$3.54
+−3.9% in 2026; −10.1%
+since 14 Dec
+
+US storage, 18 Dec (EIA)
+
+Cheniere, 2026 to 23 Dec
+
+3,655 Bcf
+
++59.2%
+
++227 vs 5-year average
+(+6.6%)
+
+$309.48; Venture Global
++66.9%
+
+Jan HH $3.94
+→ $3.54
+
+TTF 5.9x
+Henry Hub
+
+Dutch TTF in dollars, 23
+Dec
+
+$20.86
+per MMBtu; €66.51/MWh,
++136% in 2026
+
+Exhibit 1. Cheniere, Venture Global, EQT, Expand Energy, Range Resources and the S&P 500 in 2026 (31 December
+2025 = 100); Henry Hub front-month futures below ($ per MMBtu)
+S&P 500 108
+
+CHENIERE 159
+
+VENTURE GLOBAL 167
+
+EQT 90
+
+EXPAND 77
+
+exporters up,
+producers down
+
+RANGE 134
+250
+200
+167
+159
+
+150
+
+134
+
+108
+100
+90
+77
+
+Fern: $7.46,
+28 Jan
+
+7.5
+
+Henry Hub front month ($/MMBtu)
+
+5.0
+2.5
+0.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. Lower panel: NYMEX Henry Hub front month
+(NG=F); before 1 November Yahoo dates futures one day early and the series is not adjusted; it jumps at each contract roll.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US GAS AND LNG IN 2026
+
+1 OF 6
+
+1.0 Henry Hub: The Cold Scare Undone
+spot avg
+$3.38 in 2026
+
+Spot $2.70 two days before Christmas
+
+Ten days ago the market was paying for a cold January. The January contract had jumped to $3.97 on
+10 December and stood at $3.94 on 14 December, when we argued in 2026-251 that it priced cold that
+had not yet come. It has not come: forecasts turned warm for the holidays, and the contract fell to
+$3.54 on Wednesday, 3.9% below its level at the end of 2025. Spot gas at the Henry Hub, which trades
+in the physical market, fell further, to $2.70 on Tuesday; it averaged $3.01 in December and $3.38 for
+the year to 22 December, against $3.52 in 2025. The year was one week of panic in January, when
+Winter Storm Fern took spot to $30.72 on 23 January, and eleven months of plenty. Output is the
+reason: dry gas production averaged 115.1 billion cubic feet a day in the third quarter, 5.5 more than a
+year earlier, on EIA data, and LSEG counted a record of about 115.4 in early December. Supply grew
+faster than the new export demand, and the price shows it.
+
+Dec spot
+avg $3.01
+
+Exhibit A. US gas prices at the dates that matter ($ per MMBtu)
+
+Measure
+
+31 Dec 2025
+
+14 Dec 2026
+
+23 Dec 2026
+
+Change in 2026
+
+Henry Hub, front month (January)
+
+3.69
+
+3.94
+
+3.54
+
+−3.9%
+
+Henry Hub, March 2027 future
+
+—
+
+2.47
+
+2.37
+
+—
+
+Henry Hub, January 2028 future
+
+—
+
+4.54
+
+4.58
+
+—
+
+Calendar 2027 average (futures)
+
+—
+
+3.05
+
+2.97
+
+—
+
+4.00
+
+3.16
+
+2.70
+
+−32.5%
+
+3.52 (2025)
+
+3.38
+
+3.38
+
+−4.0%
+
+Henry Hub spot (22 Dec for 23 Dec)
+Spot average, year to date
+
+Sources: Yahoo Finance NYMEX settlements (NG=F and NGF27–NGF28.NYM); EIA Henry Hub spot price (RNGWHHD), daily to 22
+December 2026. Calendar 2027 is the average of the twelve monthly contracts. Andra Markets arithmetic.
+
+2.0 Storage: The Surplus Widens
+−101 Bcf,
+first 3-digit draw
+
++169 on 4 Dec, +227 on 18 Dec
+
+The storage report confirms the price. The EIA said on Wednesday that working gas in the Lower 48
+fell by 101 billion cubic feet in the week to 18 December, the first draw of more than 100 this winter,
+to 3,655 Bcf. That is 6.3% more than a year earlier and 227 Bcf, or 6.6%, above the 2021–2025
+average for the week; the surplus was 169 on 4 December (2026-251), because mild weather has kept
+withdrawals below normal. Inventories peaked at 3,882 Bcf on 13 November. A surplus of this size
+going into January means the market can lose a cold month without running short, which is why the
+March contract, the last of the winter, trades at $2.37. Only a long freeze, not a cold week, would now
+take the surplus away.
+Exhibit 2. Lower 48 working gas in storage in 2026, against 2025 and the 2021–2025 average (billion cubic feet)
+2026
+
+2025
+
+Five-year average
+
+4,000
+3,655
+
+3,500
+3,000
+2,500
+2,000
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Source: EIA Weekly Natural Gas Storage Report (NW2_EPG0_SWO_R48_BCF), weekly to 18 December 2026. The 2025 and five-year
+lines are matched to 2026 report weeks by Andra Markets and differ from EIA’s published comparisons (3,437 and 3,428 for 18
+December) by up to 36 Bcf.
+
+3.0 The Curve: Cheap Spring, Dear 2028
+Cal-27
+$2.97
+
+Paying for the trains
+
+The futures curve tells a two-year story. The front of it fell in the past ten days: February to $3.18 and
+March to $2.37, and calendar 2027 averages $2.97, close to the EIA’s forecast of $2.91 (2026-251).
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US GAS AND LNG IN 2026
+
+2 OF 6
+
+−55 Bcf the
+week before
+3,655, above
+the average
+
+The back of it did not: January 2028 rose to $4.58 from $4.54, because by then Golden Pass, CP2, Rio
+Grande and Plaquemines Phase 2 should be taking gas. The shape is the same argument we made a
+week ago, with a lower start: production that is still growing caps 2027, and the export trains due
+through 2027 take the surplus away only from the winter of 2027–28. The market now prices a cheap
+2027 and pays for the trains a year later.
+Exhibit 3. NYMEX Henry Hub futures curve, settlements of 14 and 23 December 2026 ($ per MMBtu)
+14 December
+
+4.00
+
+front down,
+back up
+
+23 December
+
+5.00
+
+Jan 28 $4.58,
+up on the week
+
+4.54 4.58
+3.99 4.02
+
+3.94
+3.54
+
+3.37
+
+3.18
+
+3.00
+
+2.47 2.37
+
+2.43 2.35
+
+2.48 2.41
+
+Mar
+
+Apr
+
+May
+
+2.65 2.59
+
+2.89 2.88
+
+2.98 2.96
+
+2.97 2.96
+
+3.05 3.04
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+3.33 3.33
+
+2.00
+1.00
+0.00
+
+Jan 27
+
+Feb
+
+Jun
+
+Nov
+
+Dec
+
+Jan 28
+
+Source: Yahoo Finance, NYMEX natural gas futures (NGF27.NYM to NGF28.NYM), settlements of 14 and 23 December 2026.
+
+4.0 LNG: Record Exports, New Trains
+exports +21%
+Jan–Sep
+
+≈ 20 Bcf/d in December
+
+Exports are the one part of demand that grew in a straight line. US LNG exports averaged 17.4 billion
+cubic feet a day from January to September, 21% more than in the same months of 2025, on EIA data,
+and gas delivered to the nine large terminals averaged about 20 Bcf/d in the first half of December, on
+LSEG figures reported by Reuters, a monthly record above November’s 19.6. Two plants did most of
+the work: Venture Global’s Plaquemines, which began commercial operation of its first phase on 31
+October, and Cheniere’s Corpus Christi, whose seventh midscale train was completed in August. The
+next wave is now financed. Cheniere took a final investment decision on the first phase of its Sabine
+Pass expansion, 6.5–7.0 million tonnes a year, on 30 November, after 2026-251 went to press; and on
+17 December NextDecade agreed with TotalEnergies that the French major will take 25% of its sixth
+Rio Grande train and buy 1.5 million tonnes a year from it. Exports grow by a step each year to 2029,
+whatever Henry Hub does.
+Exhibit B. US LNG capacity: what started in 2026 and what comes next
+
+Project
+
+Owner
+
+Status, December 2026
+
+Next step
+
+Plaquemines Phase 1
+
+Venture Global
+
+commercial operation 31
+Oct
+
+Phase 2 COD mid-2027
+
+Corpus Christi Stage 3
+
+Cheniere
+
+train 7 completed Aug
+
+trains 8–9 (5 mtpa) 2H
+2028
+
+Golden Pass Train 1
+
+QatarEnergy,
+ExxonMobil
+
+first cargo 22 April
+
+Train 2 in H1 2027
+
+CP2 Phase 1
+
+Venture Global
+
+24 of 36 modules on site
+
+first LNG mid-2027
+
+Rio Grande Trains 1–5
+
+NextDecade
+
+under construction
+
+Train 1 LNG in Q2 2027
+
+Sabine Pass expansion Ph.
+1
+
+Cheniere
+
+FID 30 Nov (6.5–7 mtpa)
+
+construction (Bechtel)
+
+Rio Grande Train 6
+
+NextDecade,
+TotalEnergies
+
+framework and SPA, 17
+Dec
+
+FID targeted 2H 2027
+
+Sources: Cheniere (8-Ks, 29 October and 30 November 2026), Venture Global (8-K, 10 November), NextDecade (8-K, 17 December);
+Golden Pass and Rio Grande Train 1 timing from Andra Markets 2026-251 (EIA, S&P Global), secondary.
+
+five starts
+in 2027
+
+The table is also the demand forecast. In 2027 five projects should take their first gas or reach full
+operation: Golden Pass Train 2, CP2, Rio Grande Train 1, the second phase of Plaquemines and, late in
+the year, Port Arthur. The EIA expects exports to average 19.2 Bcf/d in 2027 against 17.7 this year
+(2026-251). That is the gas the January 2028 contract is paying for. The risk runs the other way in the
+short term: the monthly chart below shows how a single maintenance season, as in May, can take 1.7
+Bcf/d out of demand. Until the new trains start, a mild winter has no outlet.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US GAS AND LNG IN 2026
+
+3 OF 6
+
+SPL Phase 1:
+FID 30 Nov
+
+Exhibit 4. US LNG exports by month, January 2025 to September 2026 (billion cubic feet a day)
+20.0
+17.5
+
+18.4
+17.4
+
+17.6
+
+18.5
+
+17.9
+
+16.2
+
+15.0
+
+14.6
+
+14.8
+
+14.9
+
+13.4
+
+14.0
+
+13.5
+
+14.1
+
+14.6
+
+17.4
+16.2
+
+17.8
+16.7
+
+16.6
+
+J
+
+A
+
+dip in May:
+maintenance
+
+15.1
+
+10.0
+
+5.0
+
+0.0
+
+J 25
+
+F
+
+M
+
+A
+
+M
+
+J
+
+J
+
+A
+
+S
+
+O
+
+N
+
+D
+
+J 26
+
+F
+
+M
+
+A
+
+M
+
+J
+
+S
+
+Source: EIA, US liquefied natural gas exports (N9133US2), monthly volumes divided by days in the month; data to September 2026.
+Grey: 2025; blue: 2026. Andra Markets arithmetic.
+
+5.0 Europe and Asia: The Buyers
+EU storage
+≈ 56% full
+
+The premium narrows, the gap stays
+
+The buyers pay several times the American price because the war took supply out of their market. In
+March the war with Iran disrupted the Strait of Hormuz and cut about a fifth of the world’s LNG
+supply, most of it Qatari (2026-251), and Asia and Europe have competed for Atlantic cargoes since.
+Dutch TTF closed at €66.51 a megawatt-hour on Wednesday, up 136.2% this year but 36% below its
+30 October high, the close used in 2026-354 and 2026-355; in dollars it is $20.86 per MMBtu. The
+Asian JKM future traded at $20.93, level with Europe, after a premium of $4.10 on 14 December.
+Europe’s tanks are the reason the bid will last: EU storage was about 56% full on 19 December against
+about 68% a year earlier, on Gas Infrastructure Europe data reported by trackers, and the ban on
+Russian LNG under long-term contracts starts on 1 January. A gap of $17 per MMBtu over Henry Hub
+pays for liquefaction and shipping several times over.
+
+Russian LNG
+ban 1 Jan
+
+Exhibit 5. Gas prices in the United States, Europe and Asia at three dates ($ per MMBtu)
+Henry Hub
+
+Dutch TTF
+
+Asia and
+Europe level
+
+Asian JKM
+34.07
+
+32.84
+
+30.00
+20.86
+
+20.93
+
+20.00
+9.70
+
+10.00
+
+9.61
+
+3.69
+
+0.00
+
+3.54
+
+2.90
+
+31 Dec 2025
+
+30 Oct 2026 (peak)
+
+23 Dec 2026
+
+Sources: Yahoo Finance closes: NYMEX Henry Hub front month (NG=F), ICE Endex TTF front month (TTF=F) converted at the day’s
+EUR/USD (1.1747, 1.1183, 1.0703) and 3.412 MMBtu per MWh, NYMEX JKM front month (JKM=F). Andra Markets arithmetic.
+
+6.0 The Third Quarter
+VG EBITDA
++69%
+
+Record exporters, shrinking producers
+
+The results show the same split. Cheniere loaded 188 cargoes in the third quarter, 15% more than a
+year earlier, earned $1.90 billion of adjusted EBITDA, up 18%, raised its 2026 guidance to $8.75–9.25
+billion and its dividend by more than 12%. Venture Global, which sells most of a new plant’s output
+outside its long-term contracts until it reaches commercial operation, did better still: adjusted EBITDA
+rose 69% to $2.6 billion and it raised its 2026 guidance to $10.0–10.3 billion, assuming a liquefaction
+fee of $21–22 per MMBtu on its unsold cargoes. The producers sold less gas at lower prices. EQT’s
+volumes fell 8% to 583 billion cubic feet equivalent, 21 of it curtailed, at $2.72 per Mcfe, and its free
+cash flow fell by two-fifths; Expand Energy produced 7.54 Bcfe a day and lifted EBITDAX 14%,
+helped by liquids, and spent $305 million on buybacks. Hedges soften 2027: EQT has hedged about a
+quarter of its gas for the middle of the year, its swaps at $3.13–3.16, above the curve’s $2.35–2.96 for
+those months. The exporter is paid for the spread; the producer only for the molecule.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US GAS AND LNG IN 2026
+
+4 OF 6
+
+EQT curtailed
+21 Bcfe
+
+Exhibit C. Third-quarter 2026 results
+
+Company
+
+Volume
+
+Q3 2025
+
+Adj. EBITDA
+
+Q3 2025 2026 guidance / note
+
+Cheniere
+
+188 cargoes
+
+163
+
+$1,900m
+
+$1,608m EBITDA $8.75–9.25bn
+
+Venture Global
+
+124 cargoes
+
+100
+
+≈ $2.6bn
+
+≈ $1.5bn EBITDA $10.0–10.3bn
+
+583 Bcfe
+
+634
+
+$1,143m
+
+$1,328m realised $2.72/Mcfe
+
+7.54 Bcfe/d
+
+n.a.
+
+$1,229m*
+
+$1,082m* capex ≈ $3bn
+
+EQT
+Expand Energy
+
+Sources: third-quarter releases (8-Ks of 27 October, EQT and Expand Energy; 29 October, Cheniere; 10 November, Venture Global).
+Adjusted measures are the companies’ own. *Adjusted EBITDAX. Venture Global’s Q3 2025 figure is implied by its reported +69%.
+
+7.0 Shares and Valuation
+VG 5.5x
+trailing
+
+The spread is priced; the volumes less so
+
+The market has paid for the exporters and marked down the producers, and since our last report it has
+done more of both. Cheniere is up 59.2% this year at $309.48 and trades at about 10 times the midpoint
+of its 2026 distributable cash flow guidance, about $31 a share, and 10–11 times the $27–30 it expects
+to earn every year once the Sabine Pass expansion runs. Venture Global, up 66.9% but 35.1% below its
+March high, trades at 5.5 times trailing earnings, a discount for its arbitration disputes and for selling
+spot cargoes whose price will fall as supply grows. The producers are cheaper on paper, EQT at 11.4
+and Expand at 7.4 times, but their earnings follow Henry Hub. Range is a merger arbitrage (2026-320):
+EQT’s offer of 0.987 shares is worth $47.61, 0.4% above Range’s price, with votes due in the first
+quarter. The producers will need a cold winter or 2028 to rerate.
+
+LNG ≈ 10x
+2026 DCF
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Since 14 Dec
+
+Market value
+
+Multiple
+
+Yield
+
+Cheniere
+
+$309.48
+
++59.2%
+
+−1.4%
+
+$63.2bn
+
+≈ 10x 2026 DCF
+
+0.8%
+
+Venture Global
+
+$11.38
+
++66.9%
+
++8.1%
+
+$28.7bn
+
+5.5x P/E
+
+1.4%
+
+EQT
+
+$48.24
+
+−10.0%
+
+−0.8%
+
+$30.2bn
+
+11.4x P/E
+
+1.4%
+
+Expand Energy
+
+$85.20
+
+−22.8%
+
++4.3%
+
+$19.7bn
+
+7.4x P/E
+
+2.7%
+
+Range Resources
+
+$47.42
+
++34.5%
+
+−0.5%
+
+$11.1bn
+
+12.6x P/E
+
+0.8%
+
+NextDecade
+
+$6.58
+
++24.9%
+
++14.6%
+
+$1.8bn
+
+loss-making
+
+—
+
+Sources: Yahoo Finance closes; shares from 10-Q cover pages (Venture Global Class A plus Class B); P/E on GAAP diluted EPS for the
+four quarters to September (SEC XBRL), which includes hedging gains and losses; Cheniere on its 2026 DCF guidance midpoint ($6.3bn)
+per share. Yield: latest dividend × 4. Andra Markets arithmetic, not consensus.
+
+Exhibit 6. Price return in 2026 to 23 December: LNG exporters, gas producers, pipelines and gas itself (%)
+
+Dutch TTF gas
+Venture Global
+Cheniere
+Excelerate Energy
+Range Resources
+NextDecade
+Williams
+Kinder Morgan
+Golar LNG
+Cheniere Partners
+S&P 500
+Antero Resources
+Henry Hub gas
+CNX Resources
+EQT
+Sempra
+US Natural Gas Fund
+Expand Energy
+
++136.2%
++66.9%
++59.2%
++48.7%
++34.5%
++24.9%
++22.8%
++22.2%
++18.4%
++14.6%
++7.8%
+−1.2%
+−3.9%
+−6.5%
+−10.0%
+−10.8%
+−15.6%
+−22.8%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only; UNG is the US Natural Gas Fund; futures are
+continuous front months. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US GAS AND LNG IN 2026
+
+5 OF 6
+
+sellers of
+the spread up
+
+8.0 What to Watch
+
+January decides the winter
+
+Exhibit E. The calendar for US gas and LNG
+
+Date
+
+Event
+
+Why it matters
+
+Thursdays (holiday
+shifts)
+
+EIA storage report
+
+surplus above 227 Bcf caps the
+winter
+
+1 Jan 2027
+
+EU ban on Russian LNG under long-term
+contracts
+
+more demand for US cargoes
+
+Mid-Jan 2027
+
+EIA Short-Term Energy Outlook
+
+2027 Henry Hub ($2.91 in
+December)
+
+Q1 2027
+
+EQT and Range shareholder votes and closing
+
+the largest US gas producer
+
+Q1 2027
+
+TotalEnergies buys $121m of NextDecade stock
+
+Train 6 financing
+
+Mid-2027
+
+First LNG at CP2; Plaquemines Phase 2 COD
+
+the next step in feedgas
+
+Sources: EIA release schedule; Venture Global, NextDecade and EQT filings (SEC EDGAR); Andra Markets 2026-251.
+
+9.0 Our Reading
+prefer LNG;
+producers on cold
+
+what would
+change our view
+
+Own the spread
+
+What is new since 2026-251 is that the winter premium has gone. A week ago the January contract
+paid for a cold snap; now it is 10% lower, spot is $2.70 and the surplus is the widest of the season. We
+move our range into March to $2.50–4.25 from $2.75–4.50, and still expect $2.50–3.00 in the spring.
+The long view has not changed: exports rise by a step in each of the next three years and the curve
+already pays $4.58 for January 2028. We prefer Cheniere, whose cash flow is mostly fixed fees, is
+financed for its next train and is buying back stock, to Venture Global, which earns more on short-term
+sales and so loses more when the spread narrows. Among the producers we would wait: EQT and
+Expand are cheaper, but a cold January is their only catalyst before 2028. A peace that reopens Qatar’s
+exports is the risk to all of them.
+Two things would make us buy the producers sooner: a withdrawal above 200 Bcf in a January week,
+which would take the surplus back towards normal, or a pause in output growth from the Haynesville.
+Either would lift the 2027 strip, now $2.97, back above $3. Neither is in the forecasts today.
+
+reading: the exporters sell a $17 spread, the producers sell $3.50 gas.
+the cold scare is gone and the tanks are full; own cheniere, buy the
+producers only on a freeze
+Methodology and Source Notes
+Method. This report uses EIA data (Henry Hub spot to 22 December, the Weekly Natural Gas Storage Report of 23 December,
+monthly LNG exports and dry gas production to September), NYMEX, ICE Endex and JKM futures and equity closes from Yahoo
+Finance to 23 December, the third-quarter releases of Cheniere, Venture Global, EQT and Expand Energy, Cheniere’s FID release (30
+November), NextDecade’s TotalEnergies release (17 December), and SEC XBRL company facts for EPS and share counts. TTF is
+converted at 3.412 MMBtu per MWh. The five-year storage line in Exhibit 2 is our matching of report weeks. Secondary: December
+terminal feedgas and production (LSEG via Reuters), EU storage (Gas Infrastructure Europe data via trackers), Golden Pass and Rio
+Grande timing and the EIA forecast as cited in Andra Markets 2026-251, and the Qatari outage as reported in 2026-251. Our price
+range is Andra Markets judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. U.S. Energy Information Administration; CME Group NYMEX and ICE Endex via Yahoo Finance; Cheniere,
+Venture Global, EQT, Expand Energy, Range Resources and NextDecade (SEC EDGAR); LSEG via Reuters; Gas Infrastructure
+Europe; Andra Markets 2026-251, 2026-320, 2026-354 and 2026-355.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US GAS AND LNG IN 2026
+
+6 OF 6
+
+range $2.50
+to $4.25

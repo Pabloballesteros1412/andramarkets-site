@@ -1,0 +1,1070 @@
+Andra Markets · Global Markets Research
+Equities · Diversified Miners
+
+Thematic Research
+Report No. 2026-415 · Thursday, 24 December 2026
+
+Equities · Diversified miners, closes of Wednesday 23 December
+
+The Diversified Miners in 2026:
+Copper Carried Them, Iron Ore
+Did Not
+BHP rose 27% this year and Vale fell 23%. Between them lies the year’s whole story:
+copper averaged a record, coal rose with the Gulf war, and iron ore, still the largest earner
+for three of the five, ended the year near a four-year low. This report covers iron ore,
+copper and coal, China’s demand, results, the deals and the Anglo-Teck merger, capital
+returns and valuation for BHP, Rio Tinto, Glencore, Anglo American and Vale.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The five largest diversified miners ended 2026 50 points apart. On Wednesday’s
+copper > half
+of BHP’s
+EBITDA
+
+closes BHP is up 27.1% in Sydney and Glencore 19.3% in London, while Anglo American is up 2.3%,
+Rio Tinto 1.5% and Vale down 23.4% in São Paulo. The order follows the copper in each: copper made
+up more than half of BHP’s EBITDA for the first time, and Glencore’s trading arm more than doubled
+its profit, while Vale earns about 69% of its EBITDA from iron ore, which averaged $103 to
+November, flat on 2025, then fell to $85.75 on Singapore’s January contract. Coal helped too:
+Australian thermal coal averaged 27% more than in 2025. The deals changed the map: Anglo and Teck
+wait only on China, Rio dropped Glencore and is selling $12 billion of assets, and Anglo’s Los
+Bronces has been shut since 19 December. Our reading: BHP has earned its premium and Glencore is
+the cheapest copper on offer; Rio’s self-help is underpriced; Anglo is a call on Teck and Vale a call on
+iron ore, which we expect at $78-92 in the first half.
+BHP v Vale, 2026
+
+Iron ore, SGX January
+
++27.1%
+
+$85.75
+
+against −23.4%; localcurrency closes to 23 Dec
+
+a tonne on 23 Dec; JanNov average ≈ $103, flat
+on 2025
+
+Glencore H1 adjusted
+EBITDA
+
+$10.1bn
++86%; Marketing EBIT
+$3.3bn, +142%
+
+GLENCORE (R1) 113
+
+RIO TINTO (R1) 98
+
+≈ $12bn
+power, borates and other
+sales; 14 Dec update
+
+ANGLO AMERICAN (R1) 97
+
+VALE (R1) 75
+
+in dollars: BHP +26%, Vale −25%
+
+150
+126
+125
+113
+
+100
+98
+97
+75
+75
+
+20
+
+LME copper, % since 31 Dec 2025
+
+copper −5.3%
+in 2026, but
++19% at the
+August peak
+
+10
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE; LME VIA WESTMETALL, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of the New York ADRs of BHP, Rio Tinto and Vale, and of Glencore and Anglo American in London
+converted at the day’s sterling rate; LME official cash copper via Westmetall. Price only.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Rio: $12bn
+for sale
+
+Rio Tinto capital release
+
+Exhibit 1. The five diversified miners in dollars since the end of 2025 (31 December 2025 = 100; lower panel: LME
+copper since the end of 2025, %)
+BHP (R1) 126
+
+BHP +27.1%,
+Vale −23.4%
+
+DIVERSIFIED MINERS IN 2026
+
+1 OF 6
+
+BHP 126
+Glencore 113
+Rio 98
+Anglo 97
+Vale 75
+
+1.0 The Year in Shares
+FTSE +9.8%,
+ASX 200 +2.9%
+
+Sorted by their copper
+
+All five rose with copper into the summer and gave much of it back in the autumn: each closed
+Wednesday between 14.6% (BHP in Sydney) and 38.8% (Vale in São Paulo) below its 2026 high. The
+ranking for the year still follows what each digs. BHP is up 27.1% in Sydney and 26.4% in New York,
+beating the ASX 200’s 2.9%, as Escondida and Spence sold copper at records. Glencore is up 19.3% in
+London, with copper, coal and a trading arm that thrives on volatility. Anglo American and Rio Tinto
+rose 2.3% and 1.5%, short of the FTSE 100’s 9.8%: Anglo’s copper gains went to Teck holders through
+the merger terms, and Rio still earned 46% of its first-half EBITDA from iron ore. Vale is down 23.4%,
+and Fortescue, the pure iron ore producer, 38.6% (Andra Markets 2026-312). The currencies took a
+little more from dollar holders: sterling is down 5.0% this year and the Australian dollar 2.9%.
+
+all five
+14-45% below
+their highs
+
+Exhibit A. The diversified miners and their markets: closes and returns (local currency; price change only)
+
+Security
+
+23 Dec
+
+2025
+
+2026
+
+2026 high (date)
+
+From high
+
+BHP Group (Sydney, A$)
+
+57.81
+
++15.0%
+
++27.1%
+
+67.67 (25 Aug)
+
+−14.6%
+
+Glencore (London, pence)
+
+485.2
+
++15.0%
+
++19.3%
+
+629.0 (8 Sep)
+
+−22.9%
+
+Anglo American (London, pence)
+
+3,157
+
++33.0%
+
++2.3%
+
+4,306 (8 Sep)
+
+−26.7%
+
+Rio Tinto (London, pence)
+
+6,086
+
++26.9%
+
++1.5%
+
+8,308 (2 Jun)
+
+−26.7%
+
+Rio Tinto (Sydney, A$)
+
+147.82
+
++25.0%
+
++0.7%
+
+194.47 (3 Jun)
+
+−24.0%
+
+Vale (São Paulo, R$)
+
+55.10
+
++31.9%
+
+−23.4%
+
+90.09 (11 Feb)
+
+−38.8%
+
+Fortescue (Sydney, A$)
+
+13.52
+
++20.6%
+
+−38.6%
+
+22.99 (14 May)
+
+−41.2%
+
+FTSE 100
+
+10,907
+
++21.5%
+
++9.8%
+
+10,978 (9 Dec)
+
+−0.6%
+
+S&P/ASX 200
+
+8,969
+
++6.8%
+
++2.9%
+
+9,272 (6 Aug)
+
+−3.3%
+
+Sources: Yahoo Finance daily closes to 23 December 2026 (highs are 2026 closing highs); Vale’s 2025 close is 30 December. Andra
+Markets arithmetic.
+
+Exhibit 2. Price return in 2026 to 23 December, diversified miners and benchmarks (%, local currency unless
+marked)
+BHP (Sydney)
+BHP (ADR, $)
+Glencore (London)
+FTSE 100
+S&P/ASX 200
+Anglo American (London)
+Rio Tinto (London)
+Rio Tinto (ADR, $)
+Vale (São Paulo)
+Vale (ADR, $)
+Fortescue (Sydney)
+
++27.1%
++26.4%
++19.3%
++9.8%
+
+iron ore
+at the
+bottom
+
++2.9%
++2.3%
++1.5%
+−2.2%
+−23.4%
+−25.3%
+−38.6%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. ADRs are in dollars. Price returns, dividends excluded.
+
+2.0 Iron Ore, Copper, Coal and China
+iron ore Nov
+$93.42,
+−12.1% y/y
+
+Three prices, three directions
+
+The three prices that matter to this group went three ways. Iron ore averaged about $103 a tonne from
+January to November, the same as in 2025, but fell to $93.42 in November and to $85.75 on
+Singapore’s January contract on Wednesday, the lowest since November 2022. China made 3.1% less
+steel in eleven months, property investment fell 22.1%, port stocks reached 176.7 million tonnes, and
+Rio’s Simandou began shipping (Andra Markets 2026-312). Copper averaged a record, 38% above
+2025 in the IMF’s monthly series to November, before its fourth-quarter fall (Andra Markets 2026271). Coal was the surprise: the Gulf war lifted Australian thermal coal to $157.66 in November, 37%
+above a year earlier, and BHP sold steelmaking coal at $242.82 a tonne in the September quarter, 34%
+more than a year before. China’s economy grew on exports, not on building: growth was 4.6% in nine
+months while home prices kept falling (Andra Markets 2026-379), which is good for copper wire and
+bad for iron ore.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVERSIFIED MINERS IN 2026
+
+2 OF 6
+
+China steel
+−3.1%, port
+stocks 176.7Mt
+
+Exhibit 3. Iron ore, copper and Australian thermal coal, monthly averages since January 2025 (January 2025 = 100)
+Copper
+
+Thermal coal, Australia
+
+Iron ore
+
+160
+
+coal and
+copper up,
+iron ore
+down
+
+146
+
+140
+126
+
+120
+100
+
+90
+
+80
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: IMF primary commodity prices via FRED: iron ore, 62% Fe CFR China (PIORECRUSDM); copper, LME grade A
+(PCOPPUSDM); coal, Australian thermal (PCOALAUUSDM). Monthly averages to November 2026.
+
+Exhibit B. The three prices: November 2026 against a year earlier, and the year’s average
+
+Commodity ($ per
+tonne)
+
+Nov
+2025
+
+Nov
+Change
+2026
+
+Jan-Nov 2026
+avg
+
+On Jan-Nov
+2025
+
+Iron ore, 62% Fe
+
+106.23
+
+93.42
+
+−12.1%
+
+102.74
+
+−0.6%
+
+85.75 (SGX
+Jan)
+
+Copper, LME
+
+10,812
+
+13,109
+
++21.2%
+
+13,490
+
++37.9%
+
+11,843 (cash)
+
+Thermal coal, Australia
+
+115.44
+
+157.66
+
++36.6%
+
+142.11
+
++26.7%
+
+n.a.
+
+Latest
+
+Sources: IMF via FRED, monthly averages; latest iron ore is SGX’s January contract on 23 December (Andra Markets 2026-312); latest
+copper is LME cash on 23 December via Westmetall. Andra Markets arithmetic.
+
+3.0 Results
+BHP FY26
+profit $13.2bn
+
+Copper paid, iron ore held
+
+The results followed the prices. BHP’s year to June produced underlying attributable profit of $13.2
+billion, up 30%, and EBITDA of $32.9 billion, and copper made up more than half of it for the first
+time; it then sold its September-quarter copper at $7.01 a pound, 53% more than a year earlier, and its
+iron ore at $76.27 a wet tonne, 9% less. Rio Tinto’s first-half underlying earnings rose 43% to $6.85
+billion, and its interim dividend by the same. Glencore’s first-half adjusted EBITDA rose 86% to $10.1
+billion, with its marketing arm earning $3.3 billion. Anglo American made underlying EBITDA of $4.0
+billion in the half, $2.9 billion of it from copper, but a loss of $0.9 billion after writing down the coal
+mines it is selling. Vale went the other way: its third-quarter EBITDA fell 24% to $3.3 billion and net
+income by 53%, as it realised $85.1 a tonne for fines, while its base metals arm earned 61% more.
+Debt is low everywhere: BHP cut net debt to $8.7 billion, and only Vale carries more than $15 billion
+once its Brumadinho and Samarco provisions are counted.
+Exhibit C. The latest reported period ($ billions)
+
+Company
+
+Period
+
+EBITDA*
+
+Change
+
+Earnings*
+
+Change
+
+Net debt
+
+Dividend
+
+BHP
+
+FY to Jun 26
+
+32.9
+
++27%
+
+13.2
+
++30%
+
+8.7
+
+172¢ (66%)
+
+Rio Tinto
+
+H1 2026
+
+14.8
+
++28%
+
+6.85
+
++43%
+
+14.1
+
+211¢ (50%)
+
+Glencore
+
+H1 2026
+
+10.1
+
++86%
+
+3.7
+
+n.a.
+
+10.2
+
+8.5¢ top-up
+
+Anglo American
+
+H1 2026
+
+4.0
+
++35%
+
+0.8
+
++112%
+
+8.2
+
+23¢ (40%)
+
+Vale
+
+Q3 2026
+
+3.3
+
+−24%
+
+1.3 (net)
+
+−53%
+
+16.4 (exp.)
+
+$4.4bn paid, 9M
+
+Sources: BHP FY26 results and annual report; Rio Tinto H1 2026 results (6-K); Glencore and Anglo American H1 2026 results; Vale Q3
+2026 results (6-K, 29 October). *Underlying or adjusted EBITDA and underlying earnings as each reports them; Glencore’s earnings are
+net income before significant items, Anglo’s are from continuing operations. Vale’s net debt is expanded net debt.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVERSIFIED MINERS IN 2026
+
+3 OF 6
+
+Vale Q3
+EBITDA −24%
+
+Exhibit 4. Net debt at the latest balance sheet and EBITDA for the latest twelve months or annualised half ($
+billions)
+EBITDA, annual
+
+Net debt
+
+40.0
+32.9
+
+29.6
+
+30.0
+
+20.2
+
+20.0
+
+14.1
+
+BHP
+
+Rio Tinto
+
+16.4
+
+13.3
+
+10.2
+
+8.7
+
+10.0
+0.0
+
+leverage
+0.3x to 1.2x
+
+8.0
+
+Glencore
+
+8.2
+
+Anglo American
+
+Vale
+
+Sources: as Exhibit C. BHP at 30 June; Rio Tinto, Glencore and Anglo American at 30 June with first-half EBITDA doubled; Vale at 30
+September (expanded net debt) with third-quarter EBITDA times four. Andra Markets arithmetic.
+
+4.0 Copper Growth, and the Mines That Slipped
+Rio 2027:
+890-980kt
+
+Everyone wants a million tonnes
+
+Each of the five is spending to grow in copper, and most lost tonnes this year. BHP’s Septemberquarter copper fell 19% to 401,000 tonnes on lower grades at Escondida, where a worker died in
+September, but it kept its guide of 1.65-1.80 million tonnes for the year to June 2027 and on 3
+December approved the first stage of Vicuña in Argentina, $4.3 billion for its half. Rio Tinto expects
+the upper end of 800,000-870,000 tonnes this year and 890,000-980,000 next, and on 9 December
+approved $2.9 billion to keep Kennecott open to 2041. Glencore will be at the low end of 810,000870,000 tonnes and still targets about a million by the end of 2028. Anglo lost output to snow in Chile,
+and its Los Bronces mine has been closed since an acid spill on 19 December; Chile’s mining regulator
+ordered it to stay shut on 23 December, and press reports put the loss at 14,000-21,000 tonnes with a
+restart from mid-January. Vale expects about 380,000 tonnes this year and 385,000-405,000 next. In
+iron ore the direction is reversed: Vale guides lower for 2027, and Rio’s growth comes from Simandou.
+
+Los Bronces
+shut since
+19 Dec
+
+Exhibit D. Production guidance: copper and iron ore
+
+Copper
+2027
+
+Company
+
+Copper 2026
+
+BHP (years to
+June)
+
+FY27: 1,6501,800kt
+
+n.a.
+
+FY27: 260272Mt
+
+n.a. Vicuña, Jansen (mid2027)
+
+Rio Tinto
+
+800-870kt, upper
+end
+
+890-980kt
+
+343-366Mt
+sales
+
+358-383Mt Simandou: 20-30Mt in
+sales 2027
+
+Glencore
+
+810-870kt, low
+end
+
+n.a.
+
+nil
+
+nil ≈ 1Mt Cu by end-2028
+
+700-760kt
+
+n.a.
+
+Kumba, MinasRio
+
+≈ 380kt
+
+385-405kt
+
+≈ 335Mt
+
+Anglo American
+Vale
+
+Iron ore 2026 Iron ore 2027 Growth project
+
+n.a. Teck merger; Los
+Bronces
+325-340Mt C1 $22.0-23.5 in 2027
+
+Sources: BHP operational review for the quarter to 30 September (20 October); Rio Tinto Q3 production report and 14 December
+investor update (6-Ks); Anglo American Q3 production report (20 October); Vale guidance of 1 December (6-K). Glencore’s guidance and
+Los Bronces losses are from press reports and are secondary. Rio’s iron ore is global sales on a 100% basis.
+
+5.0 Deals: Anglo-Teck, Rio’s Sales, Glencore’s Retreat
+Rio–Glencore
+off, 5 Feb
+
+The map moved, slowly
+
+The year’s deals were mostly about getting smaller first. Rio Tinto said on 5 February that it was no
+longer considering a merger with Glencore, and under its new chief executive, Simon Trott, it set out
+on 14 December to release about $12 billion: Pilbara power to IFM for about $3.5 billion, British
+Columbia power to GIP for about $2.5 billion, 60% of its borates business and, separately, a $2.75
+billion silver stream on Kennecott; of about $10 billion of extra cash in 2027, about 20% goes to
+shareholders. Anglo American agreed to sell its steelmaking coal to Dhilmar for up to $3.875 billion
+and is selling nickel and De Beers, while it waits for China’s SAMR to clear its merger with Teck. The
+market treats the merger as done: Teck trades 1.0% above the value of its exchange terms. BHP spent
+on Vicuña instead. Glencore added a secondary listing in Sydney in October. Measured from January
+2025, BHP’s ADR stood 9.9% behind Rio’s when 2026 began and is 16.4% ahead now.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVERSIFIED MINERS IN 2026
+
+4 OF 6
+
+Teck ≈ Anglo
+terms, +1.0%
+
+Exhibit 5. BHP against Rio Tinto, New York ADRs since January 2025 (2 January 2025 = 100; lower panel: BHP
+relative to Rio, %)
+BHP, ADR (R1) 155
+
+RIO TINTO, ADR (R1) 133
+200
+155
+
+150
+
+133
+
+100
+
+BHP relative to Rio Tinto (%)
+
+BHP behind
+by 11.8%,
+21 Jan
+
+10
+0
+−10
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-23DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of the BHP and Rio Tinto ADRs, 2 January 2025 to 23 December 2026, price only. Lower panel:
+Andra Markets arithmetic.
+
+6.0 Capital Returns and Valuation
+Rio 9.3x,
+BHP 14.7x
+
+Paid to wait
+
+The market pays most for the copper and least for the iron ore. BHP trades at 14.7 times its last year’s
+underlying earnings and 6.1 times EBITDA, Rio at 9.3 times its first-half earnings annualised and 5.0
+times EBITDA, with a dividend yield of about 5% if the interim rate holds. Glencore is on 9.9 times
+and 4.1 times EBITDA, the cheapest copper exposure in the group, and returns about $3.5 billion this
+year. Vale is on 8.3 times, the cheapest on earnings, but earns them mostly from iron ore. Anglo
+American, on 26 times its continuing earnings, is priced on the combined company it is about to
+become rather than on what it earns now. Payouts are falling with profits: BHP paid 66% of its
+earnings last year and Rio 50%, and Rio now promises only about $2 billion of extra returns from the
+$10 billion its sales and savings free up in 2027.
+
+Anglo 26x:
+the Teck
+premium
+
+Exhibit E. The five on today’s prices
+
+Company
+
+Market value
+
+EV/EBITDA
+
+P/E
+
+Dividend yield
+
+Iron ore share of EBITDA
+
+BHP
+
+$191bn
+
+6.1x
+
+14.7x
+
+4.5%
+
+under half; copper over half
+
+Rio Tinto
+
+$133bn
+
+5.0x
+
+9.3x
+
+5.4%
+
+46%; copper 39%
+
+Glencore
+
+$73bn
+
+4.1x
+
+9.9x
+
+≈ 4.8%*
+
+nil
+
+Anglo American
+
+$43bn
+
+6.4x
+
+26.2x
+
+1.1%
+
+Kumba, Minas-Rio
+
+Vale
+
+$42bn
+
+4.4x
+
+8.3x
+
+n.m.
+
+≈ 69%
+
+Sources: Yahoo Finance closes of 23 December; earnings, EBITDA and net debt as Exhibit C, with halves doubled and Vale’s quarter
+times four; share counts from the companies’ filings (BHP 5,081m; Rio 1,255m plc and about 371m Ltd), Glencore’s about 11.8bn, Anglo’s
+about 1.07bn and Vale’s about 4.27bn are our estimates. Yields: BHP’s last full year, Rio’s and Anglo’s interim doubled; *Glencore’s total
+2026 distributions. Vale’s share of EBITDA is its 2026 guide; BHP’s and Rio’s are from their latest results.
+
+7.0 Our Reading
+prefer BHP,
+GLEN; RIO
+self-help
+
+new since
+16 Dec
+
+Copper with a cushion
+
+Next year turns on iron ore more than on copper. We expect iron ore at $78-92 in the first half, as
+Simandou adds tonnes and China makes less steel (Andra Markets 2026-312), and copper at $11,00012,800, below this year’s average but above every one of these miners’ costs. On that basis we prefer
+BHP and Glencore: BHP has the lowest costs in iron ore and earns most of its profit from copper, and
+Glencore is the cheapest route into copper and coal, with a trading arm that earns most when prices
+swing. Rio Tinto is the one to watch: at 9.3 times earnings, its sales and power deals could release
+more than the market credits, but its dividend falls with iron ore. Anglo is a call on Teck, best held
+through Teck while the shares trade at par to the terms. Vale is cheap for a reason and we would wait
+for its February results. The risk is iron ore below $80, which would hit Vale and Rio hardest.
+What is new since our copper report of 16 December (Andra Markets 2026-271): LME copper has
+recovered 2.9% from its low, Rio Tinto has set out its asset sales, and Los Bronces has been shut. Our
+iron ore report of today (Andra Markets 2026-312) covers the price, Simandou and Fortescue’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVERSIFIED MINERS IN 2026
+
+5 OF 6
+
+risk: iron ore
+below $80
+
+settlement with China’s state buyer. Two more facts frame 2027. China’s ten-year yield set a record
+low of 1.491% on 17 December while its loan rates were held for a 19th month (Andra Markets 2026379): Beijing is not yet paying for more building. And the currencies of the producing countries have
+weakened: the rand has lost 6.7% against the dollar this year and the Australian dollar 2.9%, which
+lowers dollar costs at Kumba and in the Pilbara just as prices fall. The FTSE 100 set its record on 9
+December with little help from Rio or Anglo (Andra Markets 2026-254).
+Exhibit F. Three cases for the first half of 2027
+
+Case
+
+Iron ore $/t
+
+Copper $/t
+
+Odds Who gains
+
+Who loses
+
+China cuts steel, Simandou ramps
+
+70-78
+
+10,000-11,000
+
+25% Glencore (coal, trading)
+
+Vale, Rio
+
+Range trade
+
+78-92
+
+11,000-12,800
+
+55% BHP, Glencore
+
+Vale
+
+China stimulus in March
+
+92-105
+
+12,800-14,500
+
+20% Vale, Rio
+
+none
+
+Sources: Andra Markets estimates, consistent with the iron ore range of 2026-312 and the copper range of 2026-271; not forecasts.
+
+Exhibit G. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+By 1 Jan 2027
+
+US decision on a 15% duty on refined copper
+
+COMEX premium; US copper prices
+
+Late Dec-Jan
+
+Los Bronces remediation and restart
+
+Anglo’s 2026 copper guide
+
+January
+
+China’s December steel output and port stocks
+
+whether the iron ore slide has run its course
+
+January
+
+Q4 production reports, 2027 guidance
+
+Glencore and Anglo copper; Rio iron ore
+
+Mid-Feb 2027
+
+BHP half-year results; new CFO from 17 Feb
+
+dividend payout with iron ore lower
+
+18 Feb 2027
+
+Vale full-year results
+
+dividends; 2027 iron ore costs
+
+Q1 2027
+
+SAMR decision on Anglo-Teck
+
+completion; concentrate commitments to China
+
+March 2027
+
+China’s National People’s Congress
+
+steel output and property support
+
+Sources: company releases and calendars; the duty recommendation as reported by CNBC and ING; BHP’s CFO change (Adrian Wood
+from 17 February 2027); Vale’s results date. BHP’s results date is not yet confirmed.
+
+reading: copper carried the year and iron ore will set the next one.
+prefer bhp and glencore; rio’s asset sales are underpriced; anglo is a call
+on teck and vale a call on iron ore at $78-92
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to 23 December 2026, price only, in local currency unless stated; Exhibit 1 converts
+London prices to dollars at the day’s sterling rate. Commodity prices are IMF monthly averages via FRED, LME cash via Westmetall
+and the SGX iron ore contract as reported in Andra Markets 2026-312. Results, production, guidance and deals are from BHP’s, Rio
+Tinto’s and Vale’s filings on SEC EDGAR and from Glencore’s and Anglo American’s half-year reports. Glencore’s third-quarter
+production and guidance, Los Bronces (SMM, Sernageomin), SAMR’s position (Reuters), De Beers and Rio Tinto’s Glencore
+background are from press reports and are secondary. Valuations annualise the latest half or quarter, which flatters companies whose
+prices have since fallen; Glencore’s, Anglo’s and Vale’s share counts are estimates. BHP’s February results date is not yet confirmed.
+Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Yahoo Finance; London Metal Exchange via Westmetall; IMF via FRED; BHP, Rio Tinto and Vale (SEC
+EDGAR); Glencore and Anglo American (company reports); Reuters; SMM; Mining Weekly; Andra Markets 2026-254, 2026-271,
+2026-312, 2026-353 and 2026-379.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DIVERSIFIED MINERS IN 2026
+
+6 OF 6
+
+rand −6.7%
+helps Kumba

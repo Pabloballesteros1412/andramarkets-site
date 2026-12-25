@@ -1,0 +1,891 @@
+Andra Markets · Global Markets Research
+
+Thematic Research
+
+Global Equities · Aerospace Engines and Aftermarket
+
+Report No. 2026-338 · Thursday, 24 December 2026
+
+Sector Analysis · Third-quarter results, LEAP and GTF, shop visits, spare parts, Melrose and the price
+
+Aircraft Engines in 2026: The
+Old Fleet Pays the Bills
+Every engine maker raised or held its 2026 targets, because airlines that cannot get new
+jets keep old ones flying and pay for their overhauls. The new engines are the cost: LEAP
+durability kits, the GTF powder-metal bill and a GE9X seal that failed its test. Rolls-Royce
+is up 29.9% this year, MTU down 7.4%. This report reads deliveries, durability, shop visits,
+spare-parts pricing, the results, Melrose and the valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Rolls-Royce at 1,494.4p leads the engine makers this year, followed by GE
+
+aftermarket
+≈ +20% in Q3
+
+Aerospace (+15.6%), RTX (+14.2%) and Safran (+10.6%), against 7.8% for the S&P 500; MTU, Pratt
+& Whitney’s partner on the geared turbofan, is the only one down. The business is split in two. The
+aftermarket, the overhauls and spare parts that earn most of the profit, grew about 20% at every
+company in the third quarter, because airlines are flying older jets longer. The new engines are late and
+less durable than promised: Safran delivered 1,565 LEAPs in nine months, 26% more but only 5%
+more in the third quarter, Pratt still expects grounded A320neos to stay elevated through 2026, and
+GE’s fix for the GE9X failed its test on 13 December. The one bad day for the group came when
+Safran’s spare-parts growth slowed to 17%: Safran fell 10.0% on 23 October and Rolls-Royce 7.6%.
+The market pays for the aftermarket and fears only that it slows.
+Rolls-Royce, 2026 to 23
+Dec
+
++29.9%
+1,494.4p; GE +15.6%,
+Safran +10.6%, MTU
+−7.4%
+
+LEAP deliveries, 9 months
+
+GE operating profit guide
+
+Safran spare parts, Q3
+
+1,565
+
+$10.9-11.0bn
+
++17.0%
+
++26%; Q3 535, +5%;
+2026 above 2,100
+
+raised 20 Oct; 2025
+$9.1bn; EPS $8.00-8.10
+
+in dollars; Q1 +29.3%, Q2
++26.7%
+
+RR +29.9%
+MTU −7.4%
+
+23 Oct:
+Safran −10.0%
+
+Exhibit 1. The five engine makers in 2026 (31 December 2025 = 100)
+ROLLS-ROYCE (R1) 129.9
+
+GE AEROSPACE (R1) 115.6
+
+RTX (R1) 114.2
+
+SAFRAN (R1) 110.6
+
+MTU (R1) 92.6
+
+MTU eyes Melrose: −8.8%
+
+140.0
+129.9
+130.0
+
+120.0
+115.6
+114.2
+110.6
+110.0
+
+all five fell on
+the Safran update
+
+100.0
+92.6
+
+90.0
+
+Safran Q3, 23 Oct: −10.0%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+80.0
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency (GE and RTX in dollars, Rolls-Royce in
+pence, Safran and MTU in euros), carried forward on Paris trading days. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRCRAFT ENGINES IN 2026
+
+1 OF 6
+
+RR high
+1,570.4p, 5 Aug
+
+1.0 New Engines: More, but Not Enough
+LEAP 2026:
+> 2,100
+
+LEAP up 26%, GTF still rationed
+
+CFM, the 50-50 venture of GE Aerospace and Safran, delivered 1,565 LEAP engines in the first nine
+months, 26% more than a year earlier, and Safran expects more than 2,100 for the year. The pace
+slowed in the third quarter, when deliveries rose only 5% to 535, and 5% on the second quarter,
+because castings and forgings from a handful of suppliers set the ceiling; GE said material from its
+priority suppliers rose by double digits. GE’s own engine deliveries rose 8% in the quarter. Pratt &
+Whitney, which owns 51% of the PW1100 geared turbofan on the A320neo, raised its output by about
+35% in the quarter, RTX said, but its commercial original-equipment sales fell 5% on the mix of large
+engines, and Airbus still calls Pratt ‘the main so-called pacing item’ for its 870-aircraft target (Andra
+Markets 2026-295). Both engine makers ration new engines between the assembly lines and the
+overhaul shops, because the same parts go into a new engine and a spare. That choice is what keeps the
+aftermarket tight.
+
+Q3 LEAP
+only +5%
+
+Exhibit A. The new engines and their durability problems, December 2026
+
+Engine
+
+Aircraft
+
+Problem
+
+Fix and status
+
+Who pays
+
+LEAP-1A
+
+A320neo
+
+turbine blades wear early in
+hot, dusty air
+
+kit since Dec 2024; ≈ 40% of
+fleet by Jul
+
+CFM; shop
+visits
+
+LEAP-1B
+
+737 MAX
+
+same turbine wear
+
+kit certified Jul 2026; switch Q1
+2027
+
+CFM; shop
+visits
+
+PW1100
+GTF
+
+A320neo,
+A220
+
+powder-metal parts; 648 jets
+grounded at peak
+
+output +35% in Q3; AOG
+‘elevated’ through 2026
+
+Pratt 51%,
+MTU, JAEC
+
+GE9X
+
+777X
+
+mid-seal durability
+
+fix failed test 13 Dec; new
+approach
+
+GE; Boeing
+schedule
+
+Trent 1000
+
+787
+
+blade durability
+
+≈ 60% upgraded to XE standard
+
+Rolls-Royce
+
+Trent
+XWB-97
+
+A350-1000
+
+time on wing
+
+improvements to certify by end2027
+
+Rolls-Royce
+
+Sources: CFM and Safran (LEAP kits, July 2026); RTX Form 10-Q for the third quarter of 2026 and call (GTF); IATA release of 24 June
+2026 (648 GTF aircraft grounded at the March 2025 peak, 28% of the fleet); GE Aerospace statement as reported in Andra Markets 2026242 (GE9X); Rolls-Royce trading update of 12 November 2026 (Trent).
+
+2.0 Durability and Shop Visits
+LEAP visits
++40% at GE
+
+The fix is the business
+
+An engine that comes off the wing early is a cost to its maker under a fixed-price service contract and
+revenue in every other case, which is why durability has become the aftermarket’s main source of
+work. GE’s internal shop visit revenue rose 12% in the third quarter, with LEAP visits up
+more than 40% and heavier workscopes, another quarter of record output. IATA expects 600 to 800
+LEAP shop visits in 2025 rising to more than 5,000 a year by 2040, and about 1,000 GTF visits rising
+above 2,000. The GTF is the costlier case: Pratt still expects aircraft on the ground to stay elevated
+through 2026, estimates the powder-metal cash cost at about $0.7 billion this year, and has cut its
+accrual for customer compensation to $0.2 billion from $0.7 billion as credits were paid. Groundings
+fell 25% in the first half and repair output rose 43% in the second quarter, Reuters reported in August,
+yet JetBlue said some Pratt shop visits still take 200 to 300 days. The fixes lengthen time on wing for
+the fleet of 2030, but they fill the shops now.
+
+3.0 The Aftermarket Boom, and Its First Wobble
+EFH 114%
+of 2019
+
+Old jets, dear parts
+
+The demand behind the boom is simple. Airbus and Boeing deliver fewer jets than airlines ordered, so
+older aircraft fly longer and need heavier overhauls, while fewer engines are scrapped for used parts.
+Rolls-Royce counted large-engine flying hours at 114% of 2019 in the first ten months, toward the
+bottom of its 115% to 120% range because fuel costs cut capacity (Andra Markets 2026-196). In the
+third quarter Pratt’s commercial aftermarket grew 21%, GE’s commercial services 17% with spare
+parts above 20%, Safran’s spare parts 17.0% in dollars and MTU’s commercial maintenance 19% over
+nine months. The airlines are paying: Reuters found engine spending at six large US airline operations
+up 68% from 2019 to 2025 while hours flown rose about 10%, and up 17% in the first quarter of 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRCRAFT ENGINES IN 2026
+
+$0.7bn GTF
+cash in 2026
+
+2 OF 6
+
+airline engine
+spend +17%
+
+United’s Scott Kirby said in June that the engine makers had too much pricing power; Safran’s Olivier
+Andriès answered that price rises should be moderate. The slowdown at Safran in the third quarter
+came from volume, not from price: spare-parts growth fell from 29.3% in the first quarter to 17.0%,
+and the shares lost 10.0% in a day.
+Exhibit 2. Safran’s civil aftermarket growth by quarter in 2026, in dollars (%, year on year)
+50.0%
+
+the slowdown
+that cost 10%
+
++43.1%
++37.7%
+
+40.0%
++29.3%
+
+30.0%
+
++26.7%
++19.0%
+
++17.0%
+
+20.0%
+10.0%
+0.0%
+
+Spare parts Q1
+
+Spare parts Q2
+
+Spare parts Q3
+
+Services Q1
+
+Services Q2
+
+Services Q3
+
+Source: Safran third-quarter 2026 revenue release (23 October 2026) as reported by Idéal Investisseur. Nine months: spare parts +23.9%,
+services +32.5%; the 2026 assumption is about +25% for each.
+
+Exhibit 3. Aftermarket growth in the third quarter of 2026, by company (%, year on year)
+25%
+
+Collins the
+slowest
+
++21%
++19%
+
+20%
+
++19%
++17%
+
++17%
+
+15%
++9%
+
+10%
+5%
+0%
+
+Pratt & Whitney
+
+MTU (9m)
+
+Safran services
+
+GE services
+
+Safran spares
+
+Collins
+
+Sources: GE Aerospace, RTX and MTU releases; Safran third-quarter release. GE: Commercial Engines & Services services revenue.
+Pratt and Collins: commercial aftermarket sales. Safran: in dollars. MTU: commercial maintenance, nine months, adjusted. Rolls-Royce
+does not report quarterly revenue.
+
+4.0 Results and Guidance
+GE: guide
+raised in Oct
+
+Raised at GE, RTX and Rolls-Royce
+
+The third-quarter numbers were strong almost everywhere. GE Aerospace’s orders rose 49% to $19.0
+billion, adjusted revenue 18% and adjusted earnings per share 36%, and it raised 2026 guidance to
+operating profit of $10.9 billion to $11.0 billion, earnings of $8.00 to $8.10 a share and free cash flow
+of $9.1 billion to $9.4 billion; it expects commercial services to grow by low double digits in 2027 on a
+services backlog of more than $170 billion. RTX raised its outlook for the second time, to adjusted
+earnings of $7.65 to $7.75, on a $340 billion backlog. Rolls-Royce raised its 2026 range in July to £4.7
+billion to £4.9 billion of underlying operating profit, from £4.0 billion to £4.2 billion, after a first half
+up 46%, and confirmed it on 12 November with a £1.5 billion interim buyback. Safran confirmed
+revenue growth of about 15% and €6.4 billion to €6.5 billion of operating income. MTU raised
+revenue to €9.5 billion to €9.7 billion but held its profit range, because the growth is in low-margin
+maintenance. The profit is in the parts; the revenue growth is in the labour.
+Exhibit B. The latest results and 2026 guidance
+
+Company
+
+Period
+
+Revenue
+
+Change Profit measure
+
+Change 2026 guidance
+
+GE Aerospace
+
+Q3
+
+$13.3bn
+
++18% op. profit $3.0bn
+
++30% op. profit $10.9-11.0bn
+
+RTX (all)
+
+Q3
+
+$25.0bn
+
++11% adj. EPS $2.26
+
++33% adj. EPS $7.65-7.75
+
+of which Pratt
+
+Q3
+
+$9.2bn
+
++10% adj. op. profit $968m
+
++29% aftermarket +21% in Q3
+
+Safran
+
+9 months
+
+€26.6bn
+
++17.5% Q3 revenue €9.0bn
+
+Rolls-Royce
+
+H1
+
+n/a
+
+n/a op. profit £2.53bn
+
+MTU
+
+9 months
+
+€7.12bn
+
++13% adj. EBIT €1.04bn
+
++14.7% op. income €6.4-6.5bn
++46% op. profit £4.7-4.9bn
++5% adj. EBIT €1.35-1.45bn
+
+Sources: GE Aerospace and RTX third-quarter 2026 releases (Forms 8-K, 20 October 2026); Safran third-quarter revenue release (23
+October); Rolls-Royce half-year results (30 July) and trading update (12 November); MTU nine-month release (October) as reported by
+Travel Extra and esut.de. Revenue is adjusted where the company reports an adjusted figure.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRCRAFT ENGINES IN 2026
+
+3 OF 6
+
+RR profit
++46% in H1
+
+5.0 MTU, Melrose and the GTF Bill
+last GTF hit
+≈ $250m
+
+The cheapest, and the one bidding
+
+MTU is the only engine maker down this year, and the GTF explains most of it. The German company
+overhauls engines as much as it builds parts for them, and GTF shop visits made up 45% of its
+commercial maintenance revenue in nine months, work that grows revenue 19% but earns a thin
+margin, so adjusted EBIT rose only 5%. At its capital markets day on 30 November MTU said the GTF
+burden was nearing its end, with a final free-cash hit of about $250 million in 2026, and set a target of
+€1.3 billion to €1.5 billion of free cash flow by 2030; the shares fell 5.1% on targets that only matched
+expectations. Then came Melrose. On 18 December MTU confirmed that it had approached the board
+of the owner of GKN Aerospace about a possible offer, in competition with a conditional proposal
+from Advent and Bain Capital of up to 705.4p a share, about £8.8 billion. MTU fell 8.8% that day, its
+lowest close since June, and rose 7.0% on Monday. Under the UK Takeover Code it has until 15
+January to make a firm offer or walk away. A bid would double MTU’s size with a company whose
+own GTF share comes with the same bill.
+
+6.0 The Shares, and What Moves Them
+since 23 Oct:
+RR +28.4%
+
+Melrose bid
+705.4p, £8.8bn
+
+Bought on services, sold on spares
+
+The year had three phases. All five fell with the market in March and rallied on 8 April, when RollsRoyce rose 11.9% and Safran 10.6%. Four of them peaked in August after the half-year results, which
+lifted Rolls-Royce 6.0% on 30 July and RTX 7.3% on 23 July. The third phase began with Safran’s
+update: the group fell for two days in late October, GE even though it had raised guidance on 20
+October. Since the 23 October close Rolls-Royce has risen 28.4%, GE 24.7% and Safran 21.0%. The
+GE9X news cost GE 7.5% over three sessions to 16 December, and it has recovered all of it since. The
+currency matters for the Europeans: the euro has fallen 8.9% this year to $1.07 and sterling 5.0%,
+which raises the value of dollar aftermarket sales once hedges roll off.
+
+GE −7.5% in
+three days
+
+Exhibit 4. The largest moves on company and sector news in 2026 (% change on the day)
+Safran, 23 Oct, Q3 spares slow
+MTU, 18 Dec, Melrose approach
+
+one update
+cost two
+companies
+
+−10.0%
+−8.8%
+
+Rolls-Royce, 23 Oct, on Safran
+
+−7.6%
+
+GE, 20 Oct, Q3 despite raised guide
+
+−3.7%
++6.0%
+
+Rolls-Royce, 30 Jul, H1 and guide
+
++7.0%
+
+MTU, 21 Dec, rebound
+
++7.3%
+
+RTX, 23 Jul, Q2 and outlook
+−12.5% −10.0% −7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
+Source: Yahoo Finance daily closes. Triggers: Rolls-Royce half-year results and raised guidance (30 July); RTX second-quarter results
+and raised outlook (23 July); GE third-quarter results and raised guidance (20 October); Safran third-quarter revenue, spare parts
++17.0% (23 October, Safran and Rolls-Royce); MTU confirms possible offer for Melrose (18 December) and rebounds (21 December).
+
+6.5 The Suppliers Around the Engines
+CPP: $11.75bn
+for castings
+
+Castings are the bottleneck
+
+The bottleneck is a few hundred kilograms of metal. Turbine blades and structural castings come from
+a handful of suppliers, and on 8 September GE agreed to buy one of them, Consolidated Precision
+Products, for $11.75 billion in cash, to close in the second half of 2027. Howmet, the largest
+independent maker of engine castings, fell 10.7% that day, a week after it lost 7.5% when Elon Musk
+said SpaceX would make its own turbine blades; its chief executive said he was ‘fine’ with the deal.
+Howmet is still up 20.8% this year, because GE will keep buying from it for years and every new
+LEAP or GTF needs its parts. The planemakers are the other side: Boeing is down 25.8% and Airbus
+up 6.0%, and the suppliers of the engines have beaten the builders of the aircraft, because the engines
+earn again after delivery. The independents that live off the old fleet have had a rougher ride. FTAI
+Aviation, which overhauls and leases CFM56 and V2500 engines, the generation before LEAP and
+GTF, reached $310.04 on 26 February, fell to $150.02 on 20 November and is back at $199.61, 1.4%
+up on the year. HEICO, the largest maker of approved alternative parts, which airlines buy to avoid the
+original makers’ prices, is up 7.0%. If airlines push back on prices, these are the companies that should
+gain; so far their shares have lagged the engine makers’.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRCRAFT ENGINES IN 2026
+
+4 OF 6
+
+Howmet −10.7%
+on 8 Sep
+
+Exhibit 5. Engine makers, suppliers and planemakers: share price change in 2026 (%)
+Rolls-Royce
+Howmet
+GE Aerospace
+RTX
+Safran
+S&P 500
+HEICO
+Airbus
+FTAI Aviation
+MTU
+Boeing
+
+engines beat
+airframes
+
++29.9%
++20.8%
++15.6%
++14.2%
++10.6%
++7.8%
++7.0%
++6.0%
++1.4%
+−7.4%
+−25.8%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 23 December 2026, prices only, in local currency. HEICO and FTAI Aviation are US
+aftermarket parts and engine-overhaul specialists; Howmet makes castings and fasteners.
+
+7.0 Valuation
+GE 44x
+2026 EPS
+
+GE is the dearest, MTU the cheapest
+
+GE Aerospace is worth about $368 billion, 44 times the midpoint of its 2026 earnings guide and 2.5%
+in free cash flow, the highest multiple in the group, paid for the largest installed base of narrow-body
+engines and the cleanest durability record. RTX, at 27 times its earnings guide and a 3.2% cash yield,
+is half defence, and its Raytheon arm is priced with the primes (Andra Markets 2026-314). RollsRoyce is worth about £123 billion, 25.6 times its operating profit guide, with a cash yield of 3.2% and
+a buyback of £7 billion to £9 billion for 2026 to 2028. Safran trades at 21 times operating income and
+yields 3.5% in cash. MTU is the cheapest at about 12.6 times its adjusted EBIT guide, a discount that
+reflects its maintenance mix, the GTF and now the Melrose risk. The market is paying the most for the
+cleanest engines, not for the fastest growth.
+
+MTU ≈ 12.6x
+adj. EBIT
+
+Exhibit C. The engine makers at the close of 23 December 2026
+
+GE
+Aerospace
+
+RTX
+
+Rolls-Royce
+
+Safran
+
+MTU
+
+Close
+
+$356.07
+
+$209.39
+
+1,494.4p
+
+€328.90
+
+€329.10
+
+Change in 2026
+
++15.6%
+
++14.2%
+
++29.9%
+
++10.6%
+
+−7.4%
+
+From 2026 closing high
+
+−6.6% (5
+Aug)
+
+−7.1% (18
+Aug)
+
+−4.8% (5 Aug)
+
+−9.5% (12
+Aug)
+
+−18.1% (20
+Feb)
+
+Market value
+
+≈ $368bn
+
+≈ $283bn
+
+≈ £123bn
+
+≈ €136bn
+
+≈ €18bn
+
+Multiple of 2026 guide
+
+44x EPS
+
+27x EPS
+
+25.6x op.
+profit
+
+21x op. income
+
+12.6x adj. EBIT
+
+Free cash flow yield,
+guide
+
+2.5%
+
+3.2%
+
+3.2%
+
+3.5%
+
+n/a
+
+Shares used (m)
+
+1,033
+
+1,349
+
+8,240
+
+414
+
+≈ 54
+
+Measure
+
+Sources: Yahoo Finance closes; share counts from GE and RTX Forms 10-Q (SEC EDGAR), Rolls-Royce total voting rights at 30
+November, Safran share capital at 7 December 2026; MTU share count is approximate. Multiples use guidance midpoints and are Andra
+Markets arithmetic; they do not adjust for net debt or cash.
+
+8.0 What to Watch, and Our Reading
+spares < 15%:
+the risk
+
+Guides for 2027, and a bid
+
+The next tests are close together. MTU must decide on Melrose by 15 January. GE, RTX and Safran
+report in late January and February with their 2027 guides, where we will look for spare-parts growth,
+LEAP output above 2,100, the end of GTF groundings and a new date for the GE9X. Rolls-Royce
+revisits its mid-term targets on 25 February. We prefer Rolls-Royce and Safran to GE. Rolls-Royce has
+the cash and the buyback and its wide-body hours still have room to recover as fuel falls; Safran is the
+cheapest way to own LEAP after a 10% fall that came from one quarter of slower spares. GE is the
+best business of the five but at 44 times earnings the price assumes the aftermarket keeps growing at
+20%. We are neutral on RTX and would wait on MTU until the Melrose question is settled. Our view
+would turn negative on the group if spare-parts growth fell below about 15% for two quarters, the sign
+that airlines have found the limit.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRCRAFT ENGINES IN 2026
+
+5 OF 6
+
+prefer RR
+and Safran
+
+risks: price
+caps, tariffs
+
+The risks are outside the order books. IATA has said it may take legal action over restrictive practices
+on spare parts and repair data, and a regulator that forced parts makers to license repairs would cut into
+the margin. New tariffs would raise costs that the IEEPA recoveries in RTX’s third quarter show can
+move profit both ways. Rolls-Royce is the most exposed to long-haul flying, so a new rise in jet fuel or
+a cut in wide-body capacity would reach its flying hours, and so its cash, first; GE, Safran and MTU
+depend more on narrow-body hours, which have held up better this year. A faster recovery in deliveries
+would, over time, cut the work on older engines, but it is not close: Airbus needed a record 161
+deliveries in December to reach its target of about 870 (Andra Markets 2026-295). The GE9X is a
+smaller risk for GE than for Boeing: GE already delivers the engines and books their revenue once the
+mid-seal is certified, so a later fix moves profit from one year to the next, while Boeing’s 777X cash
+plan depends on the date. The upside is the other side of the same coin: every year that Airbus and
+Boeing miss their targets adds a year to the life of the old fleet, and the engine makers are paid for it.
+Exhibit D. The calendar for the engine makers
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan 2027
+
+Airbus and Boeing 2026 deliveries
+
+how many new engines were installed
+
+15 Jan 2027
+
+MTU deadline on Melrose
+
+firm offer or walk away (Takeover Code)
+
+Late Jan 2027
+
+GE Aerospace and RTX Q4 and 2027 guides
+
+services growth, GTF, GE9X date
+
+Feb 2027
+
+Safran FY 2026 results
+
+LEAP output and spares for 2027
+
+25 Feb 2027
+
+Rolls-Royce FY results
+
+new mid-term targets; £1.5bn buyback ends
+
+Feb-Mar 2027
+
+MTU FY 2026 results
+
+GTF cash, 2027 guide, Melrose outcome
+
+Q1 2027
+
+LEAP-1B durability kit becomes standard
+
+time on wing for the 737 MAX fleet
+
+Mid-2027
+
+777-9 certification target
+
+depends on the GE9X mid-seal fix
+
+H2 2027
+
+GE closes CPP ($11.75bn)
+
+castings capacity for engines and spares
+
+End-2027
+
+Trent XWB-97 improvements certified
+
+time on wing for the A350-1000
+
+Sources: company releases and calendars; UK Takeover Code deadline as reported by Reuters and Börsen-Zeitung; Andra Markets 2026242 and 2026-295. January and February dates for GE, RTX and Safran follow the usual timetables and are not yet confirmed.
+
+reading: the old fleet pays for the new engines. aftermarket ≈ +20%,
+LEAP late, GTF still costly. prefer Rolls-Royce and Safran; GE best
+business, dearest price; MTU after Melrose
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 releases of GE Aerospace and RTX and RTX’s Form 10-Q (SEC EDGAR),
+GE’s Form 8-K on the CPP acquisition (8 September 2026), Rolls-Royce’s half-year results (30 July) and trading update (12
+November), Safran’s third-quarter revenue release (23 October) and share-capital notice (9 December), Rolls-Royce’s total voting
+rights notice (1 December), IATA’s release of 24 June 2026 and CFM statements on LEAP durability. Secondary sources: Idéal
+Investisseur and Securities.io (Safran quarterly growth rates); Travel Extra and esut.de (MTU nine months); Deutsche Börse,
+aktiencheck.de, Reuters and Börsen-Zeitung (MTU capital markets day and Melrose); AJ Bell (Rolls-Royce half year); Reuters via
+BNN Bloomberg (airline engine costs, GTF groundings); Leeham News. Share prices are Yahoo Finance closes to 23 December 2026.
+Market values, multiples and yields are Andra Markets arithmetic on guidance midpoints. Data as of 24 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. GE Aerospace and RTX Corporation (SEC EDGAR: Forms 8-K and 10-Q); Rolls-Royce Holdings; Safran; MTU
+Aero Engines; CFM International; IATA; Yahoo Finance; Reuters; Idéal Investisseur; Travel Extra; Deutsche Börse; Börsen-Zeitung;
+Andra Markets 2026-196, 2026-242, 2026-295 and 2026-314.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRCRAFT ENGINES IN 2026
+
+6 OF 6

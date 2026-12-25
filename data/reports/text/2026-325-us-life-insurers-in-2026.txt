@@ -1,0 +1,800 @@
+Andra Markets · Global Markets Research
+Equities · US Life Insurance
+
+Thematic Research
+Report No. 2026-325 · Thursday, 24 December 2026
+
+Sector Review · MetLife, Prudential, Corebridge, Lincoln, Apollo’s Athene and the annuity boom
+
+US Life Insurers in 2026:
+Record Annuities, Doubted
+Balance Sheets
+Americans bought more annuities than ever this year, and a 5% Treasury made the
+products easy to sell. Yet the companies that write them have trailed the market, and the
+ones most tied to private credit and offshore reinsurance have fallen hardest: Brighthouse’s
+sale collapsed in December and regulators are drafting a charge on reserves sent offshore.
+This report reads sales, rates, Bermuda, credit, results and valuation.
+Global Markets Research · Financials Desk
+
+Prepared by Andra Markets
+
+Coverage summary. US individual annuity sales reached a record $128.4 billion in the third quarter
+
+BHF −56.6%;
+APO −20.1%
+
+on LIMRA’s count, 6% more than a year earlier, and LIMRA’s early indicators point to about $150
+billion in the fourth. The shares have not followed. An equal-weighted basket of seven life and annuity
+writers is 3.8% higher this year against 7.8% for the S&P 500, Apollo, Athene’s owner, is down 20.1%,
+and Brighthouse has lost 56.6% since its $70-a-share sale to Aquarian, a private-credit-backed buyer,
+failed on 7 December. Higher rates sell annuities but raise what insurers must credit: Athene’s cost of
+funds rose to 3.97% and its spread fell 11 basis points. The market is paying for diversified books and
+discounting the spread model. We prefer MetLife and Prudential to the pure annuity writers until the
+offshore rules are set.
+US annuity sales, Q3 2026
+
+Life basket, 2026
+
+Ten-year Treasury
+
+Proposed offshore charge
+
+$128.4bn
+
++3.8%
+
+5.02%
+
+4.81%
+
+record; +6% y/y; LIMRA,
+nine months $357.6bn
+
+seven writers, equal
+weight; S&P 500 +7.8%
+
+4.18% at end-2025; 5.31%
+peak, 5 Oct
+
+pre-tax RBC on ceded
+reserves; NAIC, from 2027
+
+Exhibit 1. Seven US life and annuity writers (equal weight), Apollo Global Management and the S&P 500 in 2026
+(31 December 2025 = 100); basket minus S&P 500 in points below
+LIFE BASKET (R1) 104
+
+S&P 500 (R1) 108
+
+APOLLO (R1) 80
+120
+110
+108
+104
+100
+90
+80
+80
+
+70
+10
+
+Basket minus S&P 500 (pts)
+
+0
+
+3 Jun: behind
+by 17.6 pts
+
+−10
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only. Basket: MetLife, Prudential, Corebridge,
+Lincoln, Principal, Jackson and Equitable, equally weighted. Lower panel: basket minus S&P 500, rebased points. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US LIFE INSURERS IN 2026
+
+1 OF 6
+
+Q3 sales
+$128.4bn;
++6% y/y
+
+Athene spread
+1.57% → 1.46%
+
+27 Nov: ahead
+by 9.1 pts
+
+1.0 The Shares
+MET +15.6%;
+CNO +21.5%
+
+Diversified books up, spread writers down
+
+Life insurers fell with the market into March, when the private-credit redemption scare hit Apollo and
+KKR hardest (Andra Markets 2026-262), recovered with rates through the autumn, and led the S&P
+500 by 9.1 points on 27 November. December undid most of it. The basket is down 13.1% from its 4
+November high, and the split inside the sector is wide. MetLife is up 15.6% and Principal 11.0%,
+companies whose earnings come from group benefits, asset management and Asia as much as from
+annuities. The writers most tied to spread products and private credit are down: Lincoln 12.2%, Apollo
+20.1%, KKR, which owns Global Atlantic, 27.0%, F&G 37.8% and Brighthouse 56.6%. Prudential,
+held back by a sales suspension in Japan, is down 2.5%. The market is grading balance sheets, not
+sales, and the KBW insurance index, made mostly of property and casualty companies, is up 8.0%
+(Andra Markets 2026-300).
+
+FG −37.8%;
+KKR −27.0%
+
+Exhibit 2. Change in share price in 2026 to 23 December, US life and annuity insurers, their private-capital owners
+and benchmarks (%)
+CNO Financial
+MetLife
+Principal
+KBW Insurance
+S&P 500
+Corebridge
+Jackson
+Aflac
+Equitable
+Prudential
+AIG
+Lincoln
+Apollo
+KKR
+F&G
+Brighthouse
+
++21.5%
++15.6%
++11.0%
++8.0%
++7.8%
++5.6%
++4.8%
++4.5%
++4.1%
+−2.5%
+−10.6%
+−12.2%
+−20.1%
+−27.0%
+−37.8%
+
+Aquarian deal
+failed 7 Dec
+
+−56.6%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. KBW Insurance is the KBW Nasdaq
+Insurance Index (^KIX). Andra Markets arithmetic.
+
+2.0 Record Annuity Sales
+RILA $25.3bn,
++22%
+
+A 5% Treasury sells itself
+
+Annuity sales have topped $100 billion a quarter for three years, and the third quarter set a record of
+$128.4 billion, LIMRA reported, with $357.6 billion in nine months, 3% more than in 2025. The mix
+tells where the demand is. Fixed-rate deferred annuities, the closest thing to a bank deposit, sold $46.1
+billion, up 6%, as five-year Treasuries rose toward 5%. Registered index-linked annuities, which cap
+gains and buffer losses, set another record at $25.3 billion, up 22%, and traditional variable annuities
+rose 11% with the stock market. Fixed indexed annuities, the core product of Athene, F&G and
+Corebridge, fell 6% to $31.2 billion, because their caps lag when rates jump. The companies’ own
+figures match. Jackson sold a record $6.5 billion of retail annuities, up 22%, Prudential its most since
+2013 and F&G a record $2.1 billion; Corebridge’s individual retirement deposits fell 19% on fewer
+index annuities. Volume is not the problem; the price of the money is.
+
+FIA −6%:
+the spread lag
+
+Exhibit 3. US individual annuity sales by product, third quarter 2026 against third quarter 2025 ($ billion)
+Q3 2026
+50.0
+
+46.1
+
+Q3 2025
+
+Q4 tracking
+≈ $150bn
+
+43.5
+
+40.0
+31.2
+
+33.2
+
+30.0
+
+25.3
+20.7
+
+20.0
+
+18.2
+
+16.4
+
+10.0
+0.0
+
+Fixed-rate deferred
+
+Fixed indexed
+
+Registered index-linked
+
+Traditional variable
+
+Source: LIMRA third-quarter 2026 annuity sales survey as reported by InvestmentNews (22 December 2026); secondary. 2025 figures
+derived from the reported year-on-year changes. Income annuities and other products, about $7.6 billion in 2026, are not shown.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US LIFE INSURERS IN 2026
+
+2 OF 6
+
+3.0 Rates: Help and Hurt
+MET book
+−22%; adj. +5%
+
+Sales up, book values down, funding dearer
+
+The ten-year Treasury yield, 4.18% at the end of 2025, touched 5.31% on 5 October and is 5.02% now,
+with the Fed’s range at 4.00-4.25% after two hikes (Andra Markets 2026-154). For a life insurer that
+cuts three ways. It sells products: a guaranteed 5% is an easy pitch. It lifts portfolio yields slowly, as
+old bonds mature; Athene’s fixed-income book earned 5.16% in the third quarter against 5.12% a year
+earlier. And it marks existing bonds down at once. MetLife’s reported book value per share fell 22% in
+a year, to $30.73, while its book excluding those marks rose 5% to $59.41; Prudential’s fell to $84.88
+while the adjusted figure rose to $102.39; Corebridge’s reported book is a third of its adjusted book.
+Credit spreads have widened from very tight: the BBB option-adjusted spread has risen from 0.92
+points in June to 1.21, still narrow by history. The pressure is on funding, not on defaults.
+Exhibit 4. Ten-year Treasury yield (left) and the ICE BofA BBB US corporate option-adjusted spread (right),
+January 2025 to December 2026 (%)
+10-year Treasury (left)
+
+BBB spread
+0.92 → 1.21
+10y peak 5.31%,
+5 Oct
+
+BBB spread (right)
+
+5.25%
+1.40
+
+5.00%
+4.75%
+
+1.20
+
+4.50%
+4.25%
+
+1.00
+
+4.00%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve Bank of St. Louis (FRED), series DGS10 and BAMLC0A4CBBB (ICE BofA, used under licence), daily, 2
+January 2025 to 22 December 2026.
+
+4.0 Apollo, Athene and the Private-Credit Model
+RS inflows
+$19bn, Q3
+
+Record inflows, a thinner spread
+
+The model that private-capital firms built over the past decade is simple: buy or start an annuity writer,
+invest its liabilities in loans that the manager originates, reinsure part of the book to an affiliate in
+Bermuda, and earn both a spread and a fee. Apollo’s Athene is the largest. It took in $19 billion of
+annuities and funding agreements in the third quarter and $75 billion of gross inflows in twelve
+months, but the spread is narrowing. Its cost of funds rose to 3.97% from 3.80% a year earlier while its
+fixed-income yield rose only 4 basis points, so the net investment spread fell to 1.46% from 1.57% and
+spread-related earnings fell 3.1% to $844 million (Andra Markets 2026-262). Higher rates also
+produced $3.4 billion of investment-related losses and a GAAP net loss for Apollo in the quarter.
+Apollo says 98% of Athene’s fixed income is investment grade and its credit losses have averaged 11
+basis points a year over five years. Those are benign-cycle numbers, and investors now ask what the
+privately rated part of the book would show in a harder one, with Fitch’s private-credit default rate at a
+record 6.3% (Andra Markets 2026-180). KKR’s Global Atlantic, $223 billion of assets, faces the same
+question. The spread matters because it is the whole business: on $318 billion of average assets, each
+10 basis points is about $320 million a year before tax, and the new money Athene raises at higher
+crediting rates keeps lifting the cost of funds as older, cheaper policies run off.
+Exhibit A. Athene’s spread, third quarter 2026 against a year earlier (% of average net invested assets)
+
+Measure
+
+Q3 2025
+
+Q2 2026
+
+Q3 2026
+
+Change on a year
+
+Fixed income and other earned rate
+
+5.12%
+
+5.05%
+
+5.16%
+
++4bp
+
+Alternative investments earned rate
+
+9.88%
+
+9.04%
+
+9.65%
+
+−23bp
+
+Cost of funds, ex notable items
+
+3.80%
+
+3.83%
+
+3.97%
+
++17bp
+
+Net investment spread, ex notable items
+
+1.57%
+
+1.47%
+
+1.46%
+
+−11bp
+
+$280.6bn
+
+$307.2bn
+
+$318.3bn
+
++13.4%
+
+Average net invested assets
+
+Source: Apollo Global Management third-quarter 2026 earnings presentation (Form 8-K, 3 November 2026), Retirement Services
+segment, via SEC EDGAR.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US LIFE INSURERS IN 2026
+
+3 OF 6
+
+98% investment
+grade, says APO
+
+5.0 Bermuda and the Regulators
+Apollo: $1.7bn
+Bermuda tax
+
+Tax first, capital next
+
+Offshore reinsurance is how the model frees capital: a US writer cedes annuity reserves to an affiliated
+reinsurer in Bermuda or the Cayman Islands, where capital rules differ. 2026 made that dearer on two
+fronts. Bermuda’s new corporate income tax cost Apollo a one-time $1.7 billion in the first quarter,
+when updated guidance led Athene’s reinsurer to revoke its election under the act and write off its
+Bermuda deferred tax assets. And US regulators moved from disclosure to capital. The NAIC’s AG 55
+filings, the first asset-adequacy tests of offshore treaties, led regulators to write on 26 October that
+about 70% of insurers ceding to non-reciprocal jurisdictions back annuity guarantees with riskier
+assets, some holding surplus of only 2% to 5% of reserves. At the November meeting the NAIC
+exposed a 4.81% pre-tax risk-based capital charge on reserves ceded to non-reciprocal jurisdictions,
+about $135 billion, almost all in the Cayman Islands and Barbados, from the end of 2027 with no
+grandfathering. Bermuda, which has reciprocal status, is outside it, but a second, ratings-based
+counterparty charge is to be developed in 2027, and on 14 December the NAIC adopted powers to test
+and override the credit ratings used to set capital. The cheapest capital in the sector is being repriced.
+
+70% of cedents:
+riskier assets
+
+Exhibit B. The rules being written for offshore reinsurance and private credit
+
+Date
+
+Measure
+
+Who is affected
+
+Q1 2026
+
+Bermuda corporate tax guidance
+
+Athene: $1.7bn one-time charge
+
+26 Oct 2026
+
+AG 55 findings letter
+
+cedents to Cayman, Barbados
+
+Nov 2026
+
+4.81% RBC charge exposed
+
+$135bn non-reciprocal reserves
+
+14 Dec 2026
+
+Rating override framework adopted
+
+privately rated securities
+
+Year-end 2026
+
+New CLO capital factors
+
+11.77% surcharge on some tranches
+
+Year-end 2027
+
+4.81% charge, ABS test start
+
+no grandfathering proposed
+
+Sources: Apollo third-quarter 2026 release (Bermuda tax); NAIC Fall National Meeting, as summarised by Simpson Thacher (secondary).
+Proposals may change after comments closed on 15 December.
+
+6.0 Credit Exposure
+$1.21tn private
+credit, YE 2025
+
+13% of assets in private credit
+
+The NAIC estimates insurers held about $1.21 trillion of private credit at the end of 2025, 13% of their
+cash and invested assets, and privately owned insurers, most backed by private-capital firms, now hold
+close to a fifth of the life industry’s assets. So far the reported losses are small: F&G’s credit
+impairments have averaged 6 basis points a year over five years and MetLife called its credit
+environment stable. The test came instead through a deal. Aquarian, a private-capital buyer, agreed in
+November 2025 to pay $70 a share, $4.1 billion, for Brighthouse, a MetLife spin-off with $4.8 billion
+of statutory capital. Regulators in Delaware, New York and Massachusetts had not approved it by the 6
+December deadline, and Aquarian could not deliver binding financing; Brighthouse ended the
+agreement on 7 December and the shares fell 18.3% that day. State regulators and lenders have become
+the gatekeepers of the model, and that is now a discount on every annuity book for sale. Brighthouse’s
+own risk-based capital ratio was 415% to 435% in September, inside its target: the weak link was the
+buyer’s financing, not the seller’s solvency.
+
+Brighthouse RBC
+415-435%
+
+Exhibit 5. Brighthouse Financial share price against Aquarian’s $70 cash offer, October 2025 to December 2026 ($)
+Brighthouse (BHF)
+70
+
+$70 offer
+
+60
+50
+
+7 Dec: −18.3%;
+now $28.09
+
+40
+30
+Oct 2025
+
+28
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 1 October 2025 to 23 December 2026; offer terms and termination from Brighthouse releases (Form
+8-K) via SEC EDGAR.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US LIFE INSURERS IN 2026
+
+4 OF 6
+
+7.0 Third-Quarter Results
+MET record
+EPS $2.78
+
+Earnings up where books are mixed
+
+MetLife had its best quarter, adjusted earnings per share of $2.78, up 17%, on group benefits, Asia and
+$394 million of pension risk transfer premiums, and on 21 December guided its fourth-quarter variable
+investment income to $375 million to $425 million, against full-year guidance of about $1.6 billion.
+Prudential’s adjusted earnings fell to $3.77 a share from $4.05 because Prudential of Japan suspended
+sales after misconduct by sales staff and was given business improvement orders on 9 October; it filed
+plans on 30 November and is selling its Brazilian and Mexican businesses for $4.03 billion.
+Corebridge’s operating earnings per share rose 27% after it retired 17% of its shares, and its all-stock
+merger with Equitable, valuing the pair at about $22 billion in March, closes on 1 January as Equitable
+Financial. Lincoln earned $1.72 a share after a $0.48 charge from its assumption review, closed its
+reinsurance deal with Talcott and restarted buybacks; Jackson earned $7.55. At F&G adjusted earnings
+fell to $0.74 from $1.22.
+
+EQF from
+4 Jan 2027
+
+Exhibit C. Third-quarter 2026 results
+
+Company
+
+Operating EPS
+
+A year earlier
+
+Book ex-AOCI/share Note
+
+MetLife
+
+$2.78
+
+$2.37
+
+$59.41 record; buybacks $650m
+
+Prudential
+
+$3.77
+
+$4.05
+
+$102.39 Japan sales suspension
+
+Corebridge
+
+$1.22
+
+$0.96
+
+$41.37 deposits −29%; merger 1 Jan
+
+Lincoln
+
+$1.72
+
+Jackson
+
+$7.55
+
+$6.16
+
+$164.47 record retail annuities
+
+F&G
+
+$0.74
+
+$1.22
+
+$51.37 record core retail sales
+
+Apollo (ANI)
+
+$2.07
+
+$84.05 incl. −$0.48 assumption review
+
+SRE $844m, −3.1%
+
+Sources: third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1) via SEC EDGAR. Operating EPS is each company’s adjusted or
+operating measure, after tax, per diluted share; book value excludes accumulated other comprehensive income (Prudential and MetLife
+adjusted book; Jackson adjusted book). Measures are not strictly comparable.
+
+8.0 Valuation
+MET 1.54x;
+FG 0.37x
+
+Half of book for the spread writers
+
+Measured on book value excluding the bond marks, the market ranks the sector by the quality of its
+earnings. MetLife trades at 1.54 times and about 8 times annualised third-quarter earnings; Prudential
+at 1.07 times and 7 times, with a dividend yield above 5%. Corebridge, at 0.77 times, carries a merger
+and a fixed-annuity book; Jackson trades at 0.68 times and under 4 times earnings, Lincoln at 0.46
+times and F&G at 0.37 times. Brighthouse, at $28.09, is priced at 40% of the failed bid. Low multiples
+say the market does not trust the book: reserves set on assumptions and capital that regulators may
+reprice. Cheap is not the same as mispriced here, but the gap between MetLife and the rest is now as
+wide as the business difference justifies. Apollo, valued on earnings rather than book, trades at about
+14 times annualised adjusted net income of $2.07 a share, and its shares are down 20.1% in a year
+when fee earnings rose 23%: the market now prices Athene’s spread as a drag on the fee business
+rather than a second engine.
+Exhibit 6. Price to book value per share excluding accumulated other comprehensive income, at the close of 23
+December 2026 (times)
+
+1.07x
+
+Prudential
+0.77x
+
+Corebridge
+
+0.68x
+
+Jackson
+0.46x
+
+Lincoln
+
+0.37x
+
+F&G
+0.00x
+
+group benefits
+earn a premium
+
+1.54x
+
+MetLife
+
+0.20x
+
+0.40x
+
+0.60x
+
+0.80x
+
+1.00x
+
+1.20x
+
+1.40x
+
+1.60x
+
+Sources: Yahoo Finance closes, 23 December 2026; book value per share excluding AOCI at 30 September 2026 from third-quarter
+releases via SEC EDGAR (MetLife and Prudential adjusted book value; Jackson adjusted book value). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US LIFE INSURERS IN 2026
+
+≈ 4x to 8x
+Q3 earnings
+
+5 OF 6
+
+Exhibit D. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+1 and 4 Jan 2027
+
+Corebridge-Equitable closes; EQF trades
+
+the largest annuity merger of the cycle
+
+Jan 2027
+
+NAIC discusses the 4.81% charge
+
+capital cost of offshore treaties
+
+27 Jan 2027
+
+FOMC decision
+
+rates drive sales and the cost of funds
+
+3 Feb 2027
+
+MetLife Q4 results
+
+first read on group benefits and VII
+
+Feb 2027
+
+Athene, Q4 spread; Brighthouse sale
+
+whether the spread stabilises; who bids
+
+Sources: Corebridge release of 21 December 2026; MetLife 8-K of 21 December 2026; Federal Reserve; NAIC (via Simpson Thacher).
+Other dates follow the companies’ usual calendar and are not yet announced.
+
+9.0 Our Reading
+prefer MET,
+PRU
+
+what would
+change it
+
+Own the mix, wait on the spread
+
+2026 proved that Americans want guaranteed income at 5% and that the industry can sell it. It did not
+prove that the spread model earns more as rates rise: Athene’s spread narrowed, F&G’s earnings fell
+and the one private-capital takeover of the year failed at the regulators. We prefer the diversified
+writers, MetLife and Prudential, whose group, asset-management and Asian earnings carry the annuity
+cycle and whose capital does not depend on offshore treaties. Prudential has the extra recovery when
+sales resume in Japan. We would wait on Apollo, Lincoln and F&G until the NAIC settles the capital
+charge and Athene’s cost of funds stops rising. Corebridge becomes part of Equitable on 1 January, and
+the combined company will be the test of whether scale, rather than private credit, is the better answer
+to thinner annuity margins.
+Two things would change this reading. If long yields fall back toward 4.5%, the bond marks reverse,
+the cost of new money falls and the cheapest stocks, Lincoln, Jackson and F&G, would rerate fastest.
+And a credible bid for Brighthouse would show that annuity books still clear at a premium to their
+market value. The risk runs the other way: a large default in a privately rated portfolio at an offshore
+sidecar, where Morningstar DBRS estimates $375 billion of liabilities now sit, would hit the whole
+sector, because nobody outside can see what backs those reserves.
+
+reading: record annuity sales, shrinking spreads and offshore capital
+being repriced. prefer metlife and prudential; wait on athene’s owner,
+lincoln and f&g
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1) of MetLife, Prudential, Corebridge,
+Lincoln, Jackson, F&G and Apollo Global Management, Apollo’s Retirement Services presentation, MetLife’s 8-Ks of 15 and 21
+December, Prudential’s 8-Ks of 20 October and 30 November, Corebridge’s 8-Ks of 9 November and 21 December, and Brighthouse’s
+release of 7 December, all via SEC EDGAR and read for the figures cited. Prices are Yahoo Finance closes to 23 December; the tenyear yield and BBB spread are FRED. Secondary, not checked against the original: LIMRA’s sales figures (InvestmentNews, 22
+December), the NAIC’s AG 55 letter, 4.81% proposal, rating framework and $1.21 trillion estimate (Simpson Thacher’s meeting
+summary), the Corebridge-Equitable deal value, the share of life assets held by privately owned insurers (ALIRT via Insurance
+Business) and the sidecar estimate (Morningstar DBRS via Insurance Business). Price to book uses each company’s book excluding
+AOCI at 30 September; earnings multiples annualise the third quarter. Data as of 24 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. MetLife, Prudential, Corebridge, Lincoln, Jackson, F&G, Apollo, Brighthouse (SEC EDGAR); FRED; ICE BofA;
+LIMRA; NAIC; Simpson Thacher; InvestmentNews; Insurance Business; Morningstar DBRS; Yahoo Finance; Andra Markets 2026154, 2026-180, 2026-262 and 2026-300.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US LIFE INSURERS IN 2026
+
+6 OF 6
+
+risk: a credit
+event at a sidecar

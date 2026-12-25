@@ -55,6 +55,7 @@ import page_chart_of_the_day  # noqa: E402
 import page_central_banks  # noqa: E402
 import live_page_data  # noqa: E402
 import page_live_markets  # noqa: E402
+import page_split_screen  # noqa: E402
 import page_recession_watch  # noqa: E402
 import page_market_history  # noqa: E402
 import page_crypto  # noqa: E402
@@ -1136,11 +1137,13 @@ THEME_BOOT = (
     "var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#000000'})();"
     # a signed-in reader (assets/account.js keeps the session): the header says Account, not Sign in
     "try{if(localStorage.getItem('andra-session'))document.documentElement.classList.add('signed')}catch(e){}"
+    # inside a pane of Split screen (split-screen/): its gear changes the panes (assets/gear.css, assets/lang.js). Another site's frame throws.
+    "try{if(self!==top&&/\\/split-screen\\/$/.test(top.location.pathname))document.documentElement.classList.add('in-pane')}catch(e){}"
 )
 
 # The space in three depths (assets/space.js) under the same conditions as that script: motion allowed.
-SPACE_BOOT = ("try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches)"
-              "document.documentElement.classList.add('has-space')}catch(e){}")
+SPACE_BOOT = ("try{if(window.requestAnimationFrame&&!matchMedia('(prefers-reduced-motion: reduce)').matches"
+              ")document.documentElement.classList.add('has-space')}catch(e){}")
 SPACE_HTML = ('<div class="space" aria-hidden="true"><i class="space__cloud"></i>'
               '<i class="space__far"></i><i class="space__near"></i></div>\n')
 
@@ -1216,7 +1219,7 @@ PROFILE_REDIRECT_JS = ("var t=new URLSearchParams(location.search).get('t');"
 
 # How many tools and simulators there are, in words (kept in step with LAB_N and SIM_N below, which the build checks).
 NUM_WORD = {5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 16: "Sixteen", 17: "Seventeen", 18: "Eighteen", 19: "Nineteen", 20: "Twenty", 21: "Twenty-one"}
-LAB_N, SIM_N = 11, 10
+LAB_N, SIM_N = 11, 10   # the Lab's ten and the Portfolio monitor, which has its own page
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
 HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
              "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
@@ -1260,7 +1263,7 @@ def page(notes, cal):
         desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a><a href="contact/">Contact</a><a href="account/">{ACCOUNT_WORDS}</a></nav>{lang_menu()}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a></nav>{gear_menu("")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#forum" aria-label="Forum"></a><a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
@@ -1486,8 +1489,8 @@ NAV_GROUPS = (
     ("tools", "Tools", f"{TOOLS_N} tools and simulators that run in your browser.", (
         ("Options", "lab/options/", "The payoff at expiry and Black-Scholes with its Greeks."),
         ("Bonds", "lab/bonds/", "Price, duration and convexity; yield to maturity."),
-        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Correlation, the efficient frontier, position size and VaR."),
-        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow, compound growth, real return."),
+        ("Risk &amp; portfolio", "lab/risk-and-portfolio/", "Your own portfolio, correlation, the efficient frontier, position size and VaR."),
+        ("Valuation &amp; growth", "lab/valuation-and-growth/", "Discounted cash flow and compound growth."),
         ("Market replays", "simulators/market-replays/", "The Trading Simulator, Trade the History and the Panic Test, on real markets."),
         ("Strategy games", "simulators/strategy-games/", "Guess the Fed and the Portfolio Builder."))),
     # A fifth group (owner, 27 Nov 2026). One section so far: where the day's trading is registered, and the hundred largest coins.
@@ -1608,10 +1611,6 @@ def nav_menu(base):
 # Beside the date of what stays in English in every language (a close note, an FX analysis, the
 # week's block of Interview Prep): hidden in English, translated in the others (theme.css).
 IN_ENGLISH = '<span class="in-en">In English</span>'
-LANG_CARET = ('<svg class="lang__caret" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0'
-              'l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg>')
-
-
 def lang_row(cls="langs"):
     """The five languages in a row, each named in its own language: the footer, the foot of the
     phone menu, the homepage's closing screen."""
@@ -1620,13 +1619,25 @@ def lang_row(cls="langs"):
     return f'<nav class="{cls}" aria-label="Language" translate="no">{links}</nav>'
 
 
-def lang_menu():
-    """The language's code in the bar, which opens the list (assets/site.js, assets/home.js)."""
-    items = "".join(f'<li><a href="{{{{lang:{c}}}}}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == "en" else ""}>{n}</a></li>'
+# The gear at the right end of every bar (owner-approved mock, 24 Dec 2026: docs/proposals/split-screen-gear.html):
+# Settings, with no word. It holds the account, Contact, the five languages and Split screen (assets/gear.css, assets/lang.js).
+GEAR = ('<svg class="gear__i" viewBox="0 0 256 256" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A112.1,112.1,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.62a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.08,8.08,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8.08,8.08,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z"/></svg>')
+SPLIT_ICONS = {1: '<path d="M.5.5h19v13H.5z"/>', 2: '<path d="M.5.5h19v13H.5zM10 .5v13"/>',
+               3: '<path d="M.5.5h19v13H.5zM10 .5v13M10 7h9.5"/>', 4: '<path d="M.5.5h19v13H.5zM10 .5v13M.5 7h19"/>'}
+
+
+def gear_menu(base, here=""):
+    """here: the address of the page itself when it is one of the menu's own ("account/", "contact/")."""
+    langs = "".join(f'<a href="{{{{lang:{c}}}}}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == "en" else ""}>{n}</a>'
                     for c, n, *_ in i18n.LANGS)
-    return (f'<div class="lang" translate="no"><button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-list" '
-            f'aria-label="Language"><span data-lang-code>EN</span>{LANG_CARET}</button>'
-            f'<ul class="lang__list" id="lang-list">{items}</ul></div>')
+    page = lambda path, words: f'<a href="{base}{path}"{" aria-current=\"page\"" if here == path else ""}>{words}</a>'
+    split = "".join(f'<a href="{base}split-screen/?n={n}" data-split="{n}"{" aria-current=\"true\"" if n == 1 else ""}>'
+                    f'<svg viewBox="0 0 20 14" aria-hidden="true">{SPLIT_ICONS[n]}</svg><span>{word}</span></a>'
+                    for n, word in ((1, "Off"), (2, "Two"), (3, "Three"), (4, "Four")))
+    return (f'<div class="gear"><button class="gear__btn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="gear-menu">{GEAR}</button>'
+            f'<div class="gear__menu" id="gear-menu">{page("account/", ACCOUNT_WORDS)}{page("contact/", "Contact")}'
+            f'<div class="gear__part"><p>Language</p><nav class="gear__langs" aria-label="Language" translate="no">{langs}</nav></div>'
+            f'<div class="gear__part gear__part--split"><p>Split screen</p><nav class="gear__split" aria-label="Split screen">{split}</nav></div></div></div>')
 
 
 def site_header(home, base, nav=True):
@@ -1642,12 +1653,9 @@ def site_header(home, base, nav=True):
     legal = "" if nav else (f'<p class="site-header__legal"><a href="{base}legal/"><span>For information only.</span> '
                             f'<span>Not investment advice.</span></a>'
                             f'<a href="{base}privacy/">Privacy and cookies</a></p>')
-    # Contact us (owner, 8 Nov 2026): at the right end of the bar, after the search or the legal
-    # line, as plain words: no line beside it, and no shortcut hint beside the search (owner,
-    # 11 Nov 2026). Phones (520px and below) hide it with every header button: there it sits
-    # at the foot instead: in the footer and, on the homepage, on the closing screen.
+    # Contact us, the account and the languages are in the gear (owner, 24 Dec 2026). Phones (520px and below) have
+    # no gear: there they sit at the foot, in the footer and the menu.
     # The forum is a group of the menu (NAV_LINKS), not a word here.
-    contact = f'<a class="btn btn--sm btn--ghost contact-btn" href="{base}contact/">Contact us</a>'
     # The mark beside the name; the name is the link home. (The mark was the theme switch
     # until the site became one dark theme, 11 Nov 2026.)
     return f"""<header class="site-header{'' if nav else ' site-header--home'}">
@@ -1659,9 +1667,7 @@ def site_header(home, base, nav=True):
     {menu}
     {search}
     {legal}
-    {lang_menu()}
-    {contact}
-    <a class="btn btn--sm btn--ghost contact-btn" href="{base}account/">{ACCOUNT_WORDS}</a>
+    {gear_menu(base)}
     {menu_btn}
   </div>
 </header>"""
@@ -1815,7 +1821,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
 <meta property="og:image:alt" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="{base}assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-{"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")))}{head}
+{"".join(f'<link rel="stylesheet" href="{base}assets/{c}?v={ver(c)}">' for c in (bare or ("site.css", "theme.css")) + ("gear.css",))}{head}
 {SPECULATION}
 </head>
 <body data-base="{base}"{' data-daily' if daily else ""}{f' data-ga="{GA_ID}"' if GA_ID else ""}{' class="has-scene"' if scene else ""}>
@@ -1900,12 +1906,11 @@ TOOL_THEMES = (
      "Two bond calculators: a fixed-coupon bond's price, duration and convexity from its yield, and its yield to "
      "maturity from its price.", ("bond-calculator", "yield-to-maturity")),
     ("risk", "lab/risk-and-portfolio/", "Risk &amp; portfolio",
-     "How companies move together, how two assets mix into a frontier of risk and return, and how large a position "
+     "Your own portfolio in one place, how companies move together, how two assets mix into a frontier of risk and return, and how large a position "
      "can be for the loss you accept, and what a whole portfolio adds up to.",
-     ("portfolio-analyser", "risk-correlation", "efficient-frontier", "position-sizing")),
+     ("portfolio-monitor", "portfolio-analyser", "risk-correlation", "efficient-frontier", "position-sizing")),
     ("valuation", "lab/valuation-and-growth/", "Valuation &amp; growth",
-     "A business valued from its cash flows, a sum compounding at a steady return, and what a return is worth after "
-     "inflation and tax.", ("dcf", "compound-growth", "real-return")),
+     "A business valued from its cash flows, and a sum compounding at a steady return.", ("dcf", "compound-growth")),
     ("replays", "simulators/market-replays/", "Market replays",
      "Real markets, replayed: a hidden session to day-trade, hidden years of history to trade through, and one of the great crashes to sit through.",
      ("trading-simulator", "trade-the-history", "panic-test", "name-the-crash")),
@@ -1913,6 +1918,9 @@ TOOL_THEMES = (
      "Run a paper long-short fund of your own, call the Fed's next move from the figures it had, and take a "
      "portfolio of stocks, bonds and cash through ten hidden years.", ("your-fund", "guess-the-fed", "portfolio-builder", "recession-call", "higher-or-lower", "lump-sum-or-drip")),
 )
+# Among the Lab's tools with a page of its own at portfolio-monitor/ (owner, 25 Dec 2026): (slug, name, description).
+MONITOR = ("portfolio-monitor", "Portfolio monitor", "Your brokers and your crypto wallets as one portfolio, at today's prices: what moved it, "
+           "what it pays you, how far it could fall and what is coming.")
 LAB_GROUPS = tuple((key, name, slugs) for key, page, name, _, slugs in TOOL_THEMES if page.startswith("lab/"))
 SIM_GROUPS = tuple((key, name, slugs) for key, page, name, _, slugs in TOOL_THEMES if page.startswith("simulators/"))
 # Each tool's theme page, from its own folder (lab/<slug>/ or simulators/<slug>/): (link, name).
@@ -1940,6 +1948,8 @@ def tools_map_page():
     assets/front-planet.js draws the planet and assets/tools-front.js the frontier; without it the page is the two lists. Each theme's
     list carries the name the old section addresses arrive at (tools-map/#options)."""
     def tool(slug):
+        if slug == MONITOR[0]:
+            return f'<li><a href="../{slug}/">{MONITOR[1]}</a></li>'
         if any(t[0] == slug for t in LAB_TOOLS):
             return f'<li><a href="../lab/{slug}/">{next(t for t in LAB_TOOLS if t[0] == slug)[2]}</a></li>'
         return f'<li><a href="../simulators/{slug}/">{next(x for x in SIMULATORS if x[0] == slug)[1]}</a></li>'
@@ -2233,14 +2243,6 @@ LAB_TOOLS = [
      "Parametric VaR assumes normally distributed returns with no drift; real returns have fatter tails, so large losses "
      "are more frequent than the model says. A stop is not guaranteed: prices can gap through it. Whole shares only, no "
      "fees or slippage. For learning, not for managing a portfolio."),
-    ("real-return", "real", "Real return after inflation",
-     "See what a return is worth once inflation, and tax if you set one, have taken their share.",
-     "The real return is the nominal return deflated by inflation: (1 + nominal) / (1 + inflation) \u2212 1, which is "
-     "slightly less than the simple difference. Tax, if set, is taken from each year's gain before inflation. The solid line "
-     "is the value in money of the day; the dashed line the same value in today's money, which is what it can buy. "
-     "Purchasing power lost is how much of the nominal end value inflation has eaten.",
-     "Constant return, inflation and tax rate every year, tax paid yearly on the gain, no fees. Figures are in whatever "
-     "currency you think in. An illustration, not a forecast."),
 ]
 
 
@@ -2327,14 +2329,6 @@ def lab_inputs(kind):
                 + lab_field("v-vol", "Volatility", 30, 1, 300, 1, "% a year")
                 + lab_field("v-days", "Holding period", 1, 1, 250, 1, "trading days")
                 + "</div>")
-    if kind == "real":
-        return ('<div class="lt-fields">'
-                + lab_field("r-start", "Starting sum", 10000, 0, 1e10, 100, "")
-                + lab_field("r-nom", "Nominal return", 6, -20, 40, 0.1, "% a year")
-                + lab_field("r-inf", "Inflation", 3, -5, 50, 0.1, "% a year")
-                + lab_field("r-tax", "Tax on gains", 0, 0, 60, 1, "% of each year's gain")
-                + lab_field("r-yrs", "Years", 20, 1, 60, 1, "years")
-                + "</div>")
     return ('<div class="lt-fields">'
             + lab_field("g-start", "Starting sum", 10000, 0, 100000000, 100, "")
             + lab_field("g-add", "Added each month", 200, 0, 1000000, 10, "")
@@ -2345,6 +2339,45 @@ def lab_inputs(kind):
 
 LAB_CLOSES = ROOT / ".cache" / "lab" / "closes.json"
 RISK_MARKETS = [("us", "US"), ("europe", "Europe"), ("asia", "Asia")]
+
+
+def coin_returns(risk):
+    """The coins the Portfolio monitor prices (Crypto's hundred largest), and their daily returns in assets/lab-risk-coins.js,
+    on the weekday axis and in the form of risk_data()'s files: a Monday's carries the weekend. Read from tools/crypto_data.py's files."""
+    folder = ROOT / ".cache" / "crypto"
+
+    def read(p):
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return {}
+    listed = read(folder / "crypto.json").get("coins") or []
+    if not (CRYPTO_PUBLIC and risk and listed):
+        return [], None
+    match, out, series = live_page_data.load(sys.modules[__name__])[1].get("coins") or {}, [], {}
+    for c in listed:
+        if not c.get("price"):
+            continue
+        past = read(folder / ("btc.json" if c["id"] == "bitcoin" else f"coins/{c['id']}.json"))
+        if past.get("p"):
+            d0, p, prev, moves = dt.date.fromisoformat(past["start"]), past["p"], None, []
+            for day in risk["_axis"]:
+                i = (dt.date.fromisoformat(day) - d0).days
+                v = p[i] if 0 <= i < len(p) else None
+                moves.append("" if not v or not prev else str(round(math.log(v / prev) * 1e4)))
+                prev = v or prev
+            text = ",".join(moves).rstrip(",")
+            if text:
+                series[c["id"]] = text
+        out.append({"s": c["symbol"].upper(), "n": c["name"], "id": c["id"], "p": c["price"], **({"y": match[c["id"]]} if match.get(c["id"]) else {}),
+                    **({"h": 1} if c["id"] in series else {}), **({"st": 1} if c.get("stable") and c["symbol"].lower() not in ("xaut", "paxg", "eurc") else {})})
+    if not series:
+        return out, None
+    name = "lab-risk-coins.js"
+    payload = json.dumps({"start": risk["_axis"][0], "series": series}, separators=(",", ":"))
+    (OUT / "assets" / name).write_text(f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_RISK=window.ANDRA_RISK||{{}})"
+                                       f'["coins"]={payload};\n', encoding="utf-8")
+    return out, f"{name}?v={ver(name)}"
 
 
 def risk_data():
@@ -2419,10 +2452,11 @@ def risk_data():
         (OUT / "assets" / "lab-risk-fx.js").write_text(
             f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_RISK=window.ANDRA_RISK||{{}})"
             f'["fx"]={payload};\n', encoding="utf-8")
-    return {"companies": companies, "files": files, "asof": last,
+    return {"companies": companies, "files": files, "asof": last, "_axis": axis,
             "_cur": {s: c for s, c in curs.items() if c == "USD" or c in fx}, "_extra": extra,
             # each company's latest close, from which the forum's chart maker rebuilds its prices from the returns
             "_last": {c["s"]: closes[c["s"]]["closes"][-1][1] for c in companies},
+            "_yield": closes["^TNX"]["closes"][-1][1] if "^TNX" in extra else None,
             "_rates": {cur: closes[fx_symbol(cur)]["closes"][-1][1] for cur in fx}}   # units of each currency per dollar
 
 
@@ -2554,8 +2588,7 @@ LAB_KEYS = {"options": [("k-solid", "Profit or loss today"), ("k-dash", "At expi
             "ytm": [("k-solid", "Price at each yield")],
             "frontier": [("k-solid", "Mixes of A and B"), ("k-dash", "Capital market line")],
             "dcf": [("k-solid", "Free cash flow"), ("k-dash", "Value today")],
-            "var": [("k-solid", "Value at risk"), ("k-dash", "Expected shortfall"), ("k-ref", "Loss at the stop")],
-            "real": [("k-solid", "Value, money of the day"), ("k-dash", "Value, today's money")]}
+            "var": [("k-solid", "Value at risk"), ("k-dash", "Expected shortfall"), ("k-ref", "Loss at the stop")]}
 
 
 def lab_page(i, risk=None):
@@ -2821,6 +2854,9 @@ def fund_page(risk):
 
 def lab_row(slug, to=""):
     """A Lab tool's row in a ruled list; to is the way from the page to lab/."""
+    if slug == MONITOR[0]:
+        return (f'<li><a href="{to}../{slug}/"><span class="learn-list__title">{MONITOR[1]}</span>'
+                f'<span class="learn-list__desc">{MONITOR[2]}</span><span class="learn-list__time">Live prices, needs a free account</span></a></li>')
     _, kind, title, desc = next(t for t in LAB_TOOLS if t[0] == slug)[:4]
     meta = "Yahoo Finance closes, calculated in your browser" if kind in ("risk", "pf") else "Calculator, runs in your browser"
     return (f'<li><a href="{to}{slug}/"><span class="learn-list__title">{title}</span>'
@@ -2833,13 +2869,13 @@ def lab_index():
   <div class="wrap">
     <header class="page__head">
       <h1 class="page__title">Lab</h1>
-      <p class="lede">Interactive quant tools. Change the inputs, watch the result move. Every tool runs in your browser: nothing you enter is sent or stored.</p>
+      <p class="lede">Interactive quant tools. Change the inputs, watch the result move. Nothing you enter is sent or stored, except in the Portfolio monitor, which keeps your holdings in your account.</p>
     </header>
     {rows}
     <p class="lab-index__next">A momentum regime backtest is in development. New tools are announced in the daily note.</p>
   </div>
 </main>"""
-    return shell(title="Lab: Andra Markets", desc="Eleven interactive quant tools that run in your browser: a portfolio analyser, risk and correlation, options payoff and Black-Scholes Greeks, bond price, yield to maturity, efficient frontier, DCF, value at risk, real return, compound growth.",
+    return shell(title="Lab: Andra Markets", desc="Eleven interactive quant tools: a portfolio monitor, a portfolio analyser, risk and correlation, options payoff and Black-Scholes Greeks, bond price, yield to maturity, efficient frontier, DCF, value at risk, compound growth.",
                  body=body, home="../", base="../", path="lab/", scripts=("tools-figure.js",))
 
 
@@ -3707,7 +3743,7 @@ def sim_fed_page(sim):
     return sim_shell_page(slug, name, desc, inner, ("fed-game.js",), bool(fed))
 
 
-assert len(LAB_TOOLS) == LAB_N and len(SIMULATORS) == SIM_N, "update LAB_N and SIM_N: the pages say how many tools there are"
+assert len(LAB_TOOLS) + 1 == LAB_N and len(SIMULATORS) == SIM_N, "update LAB_N and SIM_N: the pages say how many tools there are"
 
 
 # The question games (assets/quiz-game.js): ten rounds, one question each, in Guess the Fed's layout.
@@ -4726,11 +4762,127 @@ def analyzer_summary_page():
                  nav=False, footer=False, scene=False, index=False, bare=("analyzer-summary.css",))
 
 
-def monitor_page(risk, cal, docs, paged=()):
-    """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 Dec 2026:
-    docs/proposals/portfolio-monitor.html and portfolio-brokers.html). assets/monitor.js asks the Edge Function
+MONITOR_DATA = ROOT / ".cache" / "monitor" / "monitor.json"
+FACT_FILES = 60  # assets/monitor-facts/<n>.js: a portfolio loads only the files its companies are in
+
+
+def fact_file(sym):
+    """The file a company's facts are in; assets/monitor.js works it out the same way."""
+    h = 0
+    for ch in sym:
+        h = (h * 31 + ord(ch)) % 9973
+    return h % FACT_FILES
+
+
+def monitor_facts(companies, cal):
+    """What the Portfolio monitor says of a holding beyond its price: its valuation against its own past and its
+    sector, its business, dividends, analysts, results and falls (tools/company_data.py, tools/monitor_data.py),
+    written to assets/monitor-facts/, and the same figures for all the companies together, weighted by size.
+    ({what the page needs of them}, None without company figures.)"""
+    if not companies:
+        return None
+    from lab_data import WORLD
+    from monitor_data import CRISES
+    from statistics import median
+    try:
+        more = json.loads(MONITOR_DATA.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        more = {}
+    try:
+        trades = json.loads((ROOT / ".cache" / "hf" / "insiders.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        trades = {}
+    deals, seen = {}, (trades.get("fetched") or "")[:10]
+    for t in trades.get("trades") or []:
+        if t.get("value") and t.get("ticker") and t["date"] <= seen:
+            d = deals.setdefault(t["ticker"], [0, 0, 0, 0])
+            k = 0 if t["code"] == "P" else 2
+            d[k] += 1
+            d[k + 1] += round(t["value"])
+    soon, today = {}, cal_today().isoformat()
+    for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
+        if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
+            soon.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
+    co, met = companies["co"], {}
+    for t in companies["order"]:
+        m = met[t] = co_metrics(co[t])
+        eps, fx, rec = co[t].get("ttm_eps"), m["fx"], co[t]
+        # Yahoo leaves the earnings per share of many companies out: then the profit over the shares there are, the last
+        # four quarters' where they follow each other, else the last year's.
+        if eps is None and m["mcap_usd"] and rec.get("shares"):
+            q = (rec.get("hist_q") or {}).get("NetIncomeCommonStockholders") or []
+            whole_year = len(q) >= 4 and (dt.date.fromisoformat(q[-1][0]) - dt.date.fromisoformat(q[-4][0])).days <= 300
+            ni = sum(v for _, v in q[-4:]) if whole_year else m["ni"]
+            eps = ni / rec["shares"] if ni is not None else None
+        # Earnings yield: earnings over price, which can be added up across holdings and is negative for a loss.
+        y = eps * fx / m["price"] * 100 if eps is not None and fx and m["price"] else None
+        m["ey"] = y if y is not None and -100 < y < 60 else None
+    rivals = {}
+    for t in companies["order"]:
+        if (met[t]["ey"] or 0) > 0.5:
+            rivals.setdefault((co[t]["market"], co[t]["sector"]), []).append(100 / met[t]["ey"])
+    r1 = lambda v: None if v is None else round(v, 1)  # noqa: E731
+    clock = lambda s: None if not s else dt.datetime.fromtimestamp(s, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")  # noqa: E731
+    files = {}
+    for t in companies["order"]:
+        rec, m, x = co[t], met[t], more.get(t) or {}
+        h, q = x.get("h") or {}, x.get("q") or {}
+        pes = [v for _, v in co_pe_hist(rec) or [] if 0 < v < 400]
+        mates = rivals.get((rec["market"], rec["sector"])) or []
+        f = {"ey": None if m["ey"] is None else round(m["ey"], 2), "rg": r1(m["revg"]), "om": r1(m["om"]), "dy": round(m["dy"], 2),
+             "ng": r1((m["ni"] / m["ni0"] - 1) * 100) if m["ni"] and m["ni0"] and m["ni0"] > 0 else None,
+             "de": None if m["de"] is None or not rec.get("dcf") else round(m["de"] / 100, 2),
+             "fc": m["fcf"] if rec.get("dcf") else None, "nd": m["net_debt"] if rec.get("dcf") else None, "cu": rec.get("fin_currency"), "fy": rec["fy"],
+             "ps": [round(sum(pes) / len(pes), 1), min(pes), max(pes)] if len(pes) >= 12 else None,
+             "pm": round(median(mates), 1) if len(mates) >= 4 else None,
+             "dv": [d for d in h.get("div") or [] if d[0] >= f"{int(today[:4]) - 7}"], "fl": h.get("falls"),
+             "dt": rec.get("div_ttm") or 0,
+             "ex": (clock(q.get("ex")) or "")[:10], "py": (clock(q.get("pay")) or "")[:10], "vo": q.get("votes"), "tg": q.get("target"),
+             "rs": x.get("e"), "cl": clock(q.get("call")), "in": deals.get(t) if rec["market"] == "us" else None}
+        nxt = soon.get(t) or ([clock(q["next"])[:10], int(q.get("est") or 0)] if q.get("next") and clock(q["next"])[:10] >= today else None)
+        f["nx"] = nxt
+        files.setdefault(fact_file(t), {})[t] = {k: v for k, v in f.items() if v not in (None, "", [])}
+    out = OUT / "assets" / "monitor-facts"
+    out.mkdir(exist_ok=True)
+    for old in out.glob("*.js"):
+        old.unlink()
+    stamp = hashlib.sha256()
+    for n in range(FACT_FILES):
+        text = json.dumps(files.get(n) or {}, separators=(",", ":"), ensure_ascii=False)
+        stamp.update(text.encode())
+        (out / f"{n}.js").write_text(f"// Generated by tools/build_site.py. Do not edit.\n(window.ANDRA_FACTS=window.ANDRA_FACTS||{{}})[{n}]={text};\n", encoding="utf-8")
+    # All of them together, weighted by size, in dollars.
+    whole = [(m["mcap_usd"], m) for m in met.values() if m["mcap_usd"]]
+    def mean(k):  # noqa: E306
+        have = [(w, m[k]) for w, m in whole if m.get(k) is not None]
+        return sum(w * v for w, v in have) / sum(w for w, _ in have) if have else None
+    def grown(now, was):  # noqa: E306
+        a = b = 0
+        for t, m in met.items():
+            r = m["fx"] and co[t].get("_usd") and m["fx"] * co[t]["_usd"]  # dollars for one of the currency it reports in
+            n, p = co[t]["annual"][now]["fy"], co[t]["annual"][was]["prev"]
+            if r and n is not None and p is not None:
+                a, b = a + n * r, b + p * r
+        return (a / b - 1) * 100 if b > 0 else None
+    ey = mean("ey")
+    # A lender has no operating margin: the companies that report one, their profits over their sales.
+    sales = profit = 0
+    for t, m in met.items():
+        r = m["fx"] and co[t].get("_usd") and m["fx"] * co[t]["_usd"]
+        op = co[t]["annual"]["OperatingIncome"]["fy"]
+        if r and op is not None and m["rev"]:
+            sales, profit = sales + m["rev"] * r, profit + op * r
+    return {"v": stamp.hexdigest()[:8], "files": FACT_FILES, "n": len(met), "insiders": seen,
+            "crises": [c[0] for c in CRISES], "worldFalls": ((more.get(WORLD) or {}).get("h") or {}).get("falls"),
+            "world": {"pe": round(100 / ey, 1) if ey and ey > 0 else None, "dy": round(mean("dy") or 0, 2), "om": r1(profit / sales * 100) if sales else None,
+                      "ng": r1(grown("NetIncomeCommonStockholders", "NetIncomeCommonStockholders")), "rg": r1(grown("TotalRevenue", "TotalRevenue"))}}
+
+
+def monitor_page(risk, cal, docs, paged=(), facts=None):
+    """portfolio-monitor/: the reader's own brokers, read only (owner-approved mocks, 22 and 24 Dec 2026:
+    docs/proposals/portfolio-brokers.html and portfolio-monitor-site.html). assets/monitor.js asks the Edge Function
     "monitor" (supabase/functions/monitor, docs/monitor.sql) for the holdings, and assets/monitor-files.js reads a
-    broker's file in the browser; the function answers only the accounts in monitor_testers. Nothing links here while it is a closed preview, and search engines are told to leave it."""
+    broker's file in the browser; the function answers any signed-in reader. Linked from "Your account"; search engines are told to leave it, as it is empty without an account. facts: monitor_facts()."""
     from lab_data import WORLD
     data = pf_data(risk) or {"companies": [], "files": {}}
     last, isins = (risk or {}).get("_last") or {}, json.loads((ROOT / "data" / "isin.json").read_text(encoding="utf-8"))
@@ -4741,7 +4893,7 @@ def monitor_page(risk, cal, docs, paged=()):
         px = last.get(c["s"])
         if px and c["u"] == "GBP" and c["s"].endswith(".L"):
             px /= 100
-        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or co_short(c["n"]), **({"g": logo.suffix[1:]} if logo else {}),
+        companies.append(dict(c, d=CO_NAMES.get(c["s"]) or re.split(r" - |, ", co_short(c["n"]))[0], **({"g": logo.suffix[1:]} if logo else {}),
                               **({"p": round(px, 4)} if px else {}), **({"i": isins[c["s"]]} if c["s"] in isins else {}),
                               **({"x": 1} if paged and (c["s"] not in paged or co_slug(c["s"]) == "live") else {})))  # no page of its own
     today = cal_today().isoformat()
@@ -4749,34 +4901,43 @@ def monitor_page(risk, cal, docs, paged=()):
     for e in sorted((cal.get("events") or {}).values(), key=lambda e: e["date"]):
         if e.get("kind") == "earnings" and e.get("ticker") and e["date"] >= today:
             reports.setdefault(e["ticker"], [e["date"], int(e.get("status") == "estimated")])
-    cfg = {"companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
+    # The economy's and the central banks' dates that matter most; monitor.js keeps those of the currencies held.
+    region = {"US": "US", "Euro area": "EA", "UK": "UK"}
+    econ = [[e["date"], e["title"], region[e["country"]], int("rate decision" in e["title"])]
+            for e in sorted((cal.get("events") or {}).values(), key=lambda e: (e["date"], e.get("utc") or ""))
+            if e.get("kind") == "macro" and e.get("imp") == "High" and e["country"] in region and e["date"] >= today and "press conference" not in e["title"]]
+    coins, coin_file = coin_returns(risk)
+    if coin_file:
+        data["files"] = dict(data["files"], coins=coin_file)
+    cfg = {"coins": coins, "econ": econ, "facts": facts, "yield": (risk or {}).get("_yield"),
+           "companies": companies, "files": data["files"], "bench": PF_BENCH, "world": WORLD if risk and WORLD in risk["_extra"] else "",
            "asof": data.get("asof") or "", "rates": dict((risk or {}).get("_rates") or {}, USD=1),
            "reports": reports, "docs": [{"t": d["t"], "s": d["s"], "d": d["d"], "u": d["u"], **({"x": d["x"]} if d.get("x") else {})} for d in docs[:250]]}
     payload = json.dumps(cfg, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
-    return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="pm-page">
-<div class="pm" data-pm data-base="../" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
-  <section class="gate" id="gate" aria-live="polite"><h1>Portfolio monitor</h1><p>Loading your portfolio.</p></section>
-  <div class="app" id="app" hidden>
-    <div class="bar"><h1>Portfolio monitor</h1><span id="st" class="m" role="status"></span><button type="button" class="pbtn" id="re" hidden>Connect again</button><span class="g"></span><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Brokers</button></div>
-    <dl class="kpi" id="kpi"></dl>
-    <div class="l">
-      <section aria-label="Chart"><div class="ph"><span id="ct" style="display:flex;gap:14px;align-items:center"></span><span class="lgd" id="key"></span><span class="g"></span><div class="seg" id="rg" role="group" aria-label="Range"></div></div><div class="pos" id="pos" hidden></div><div id="plot"></div></section>
-      <section class="hold" aria-label="Holdings"><div class="ph"><h2>Holdings</h2><span class="m">Choose a name for its company page, or the rest of the row for the chart</span></div><table><thead><tr id="hd"></tr></thead><tbody id="tb" translate="no"></tbody></table></section>
-    </div>
-    <div class="rt">
-      <section><div class="ph"><h2>Allocation</h2><span class="g"></span><div class="seg" id="al" role="group" aria-label="Allocation by"></div></div><ul class="bars" id="ab"></ul></section>
-      <section class="risk"><div class="ph"><h2>Where the risk is</h2><span class="g"></span><span class="m"><span class="sq w"></span>Weight</span><span class="m"><span class="sq"></span>Risk</span></div><ul class="bars" id="rb"></ul></section>
-      <section><div class="ph"><h2>Next reports</h2><span class="g"></span><span class="m">Weight</span></div><ul class="ev" id="ev"></ul></section>
-      <section><div class="ph"><h2>Published on your holdings</h2></div><ul class="ev" id="nw"></ul></section>
+    tabs = "".join(f'<button type="button" role="tab" id="pm-t-{k}" aria-controls="pane" aria-selected="{str(k == "overview").lower()}" data-v="{k}">{k.capitalize()}</button>'
+                   for k in ("overview", "dividends", "risk", "calendar"))
+    return shell("Portfolio monitor", "Your own portfolio beside Andra Markets' data. For information only, not investment advice.", f"""<main id="main" class="page dd pgtabs pf pm" data-pm data-base="../" data-live-api="{esc(PROFILE_API)}" data-league-api="{esc(SUPABASE_URL)}" data-league-key="{esc(SUPABASE_KEY)}">
+  <div class="wrap dd__grid">
+    <header class="page__head dd__head">
+      <h1 class="page__title">Portfolio monitor</h1>
+      <p class="lede" id="lede" role="status">Loading your portfolio.</p>
+      <p class="note__meta" id="meta"></p>
+      <p class="acts" id="acts" hidden><button type="button" class="lnk" id="re" hidden>Connect again</button><button type="button" class="lnk" id="up">Update</button><button type="button" class="lnk" id="hide">Hide amounts</button><button type="button" class="lnk" id="cn">Brokers</button></p>
+    </header>
+    <div class="dd__main">
+      <div class="gate" id="gate"></div>
+      <div id="app" hidden>
+        <nav class="pg-tabs" id="tabs" role="tablist" aria-label="Sections of your portfolio">{tabs}</nav>
+        <div id="pane" role="tabpanel"></div>
+        <p class="note" id="note"></p>
+      </div>
     </div>
   </div>
-  <p class="note" id="note" hidden></p>
   <dialog id="dg" aria-labelledby="dt"><div class="dg" id="db"></div></dialog>
-</div>
 <script type="application/json" id="pm-data">{payload}</script>
 </main>""",
-                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "monitor-files.js", "monitor.js"),
-                 footer=False, scene=False, index=False,
+                 home="../", base="../", path="portfolio-monitor/", scripts=("league-api.js", "live-core.js", "monitor-files.js", "monitor.js"),
+                 index=False,
                  head=f'\n<link rel="stylesheet" href="../assets/monitor.css?v={ver("monitor.css")}">')
 
 
@@ -4788,8 +4949,7 @@ def account_page():
     # each group goes straight to its map, as in the site header, not back to its screen on the homepage (owner, 7 Dec 2026)
     menu = "".join(f'<a href="../{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
     # "Your account" (owner-approved mock, 24 Dec 2026: docs/proposals/your-account-ribbon.html): everything the site
-    # keeps for a reader, in two columns around a ribbon of light (assets/account-ribbon.js). The Portfolio monitor is a
-    # closed preview: account.js shows its name only to the accounts its function answers.
+    # keeps for a reader, in two columns around a ribbon of light (assets/account-ribbon.js).
     def side(key, items):
         return f'<ul class="ya__col ya__col--{key}">' + "".join(f'<li><a class="ya__name" href="../{href}">{name}</a></li>' for name, href in items)
     things = (side("l", (("Your fund", "simulators/your-fund/"), ("Trading account", "simulators/trading-simulator/"), ("Leagues", "leagues/")))
@@ -4804,7 +4964,7 @@ def account_page():
         desc="Sign in to your Andra Markets account, or create one.",
         body=f"""<canvas id="scene" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="../" aria-label="Andra Markets, home"><img src="../assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
-<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact</a><a href="./" aria-current="page">{ACCOUNT_WORDS}</a></nav>{lang_menu()}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
+<nav class="nav" aria-label="Sections">{menu}<a href="../forum/">Forum</a></nav>{gear_menu("../", "account/")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="../forum/">Forum</a><a href="../contact/">Contact us</a><a href="./">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <main id="main">
 <section class="sec sec--hero"><div class="sec__in acct" id="acct" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}">
@@ -4838,7 +4998,7 @@ def account_page():
 <p class="acct-note" role="status">At least 8 characters.</p></div>
 <div data-view="account" hidden><p class="ya__who"><span data-email translate="no"></span><button type="button" data-act="out">Sign out</button></p>
 <canvas class="ya__ribbon" id="ya-ribbon" aria-hidden="true"></canvas>
-<nav class="ya" aria-label="Your account"><ul class="ya__col ya__col--c" data-monitor hidden><li><a class="ya__name" href="../portfolio-monitor/">Portfolio monitor</a></li></ul>{things}</nav></div>
+<nav class="ya" aria-label="Your account"><ul class="ya__col ya__col--c"><li><a class="ya__name" href="../portfolio-monitor/">Portfolio monitor</a></li></ul>{things}</nav></div>
 <div data-view="settings" hidden>
 <div class="acct-parts" role="group" aria-label="Settings" data-parts><button type="button" data-part="profile" aria-pressed="true">Profile</button><button type="button" data-part="signin" aria-pressed="false">Sign-in</button><button type="button" data-part="privacy" aria-pressed="false">Privacy</button><button type="button" data-part="data" aria-pressed="false">Your data</button></div>
 <section class="acct-pc" data-part-view="profile"><form data-form="profile" novalidate>
@@ -7418,6 +7578,7 @@ def moved_redirect(path, to, title, text):
 # section that shows its subject live. The careers guide was renamed.
 _LEARNT = "Learn was removed. This subject is now covered in"
 MOVED = {
+    "lab/real-return/": ("lab/compound-growth/", "Compound growth", "Real return after inflation was removed. The closest tool is"),
     "learn/": ("", "Andra Markets", "Learn was removed. Go to the home page of"),
     "learn/yield-curve/": ("fed-rates/", "Fed &amp; Rates", _LEARNT),
     "learn/fed-rates/": ("fed-rates/", "Fed &amp; Rates", _LEARNT),
@@ -7962,8 +8123,7 @@ SEARCH_PAGE_TERMS = {
     "lab/bonds/": "bonds price yield duration modified Macaulay convexity DV01 coupon yield to maturity",
     "lab/risk-and-portfolio/": "risk correlation volatility beta efficient frontier diversification Sharpe position size "
                                "stop loss value at risk VaR expected shortfall",
-    "lab/valuation-and-growth/": "valuation DCF discounted cash flow terminal value compound growth interest inflation "
-                                 "real return tax",
+    "lab/valuation-and-growth/": "valuation DCF discounted cash flow terminal value compound growth interest",
     "simulators/market-replays/": "trading simulator panic test crash bear market replay market history game",
     "simulators/strategy-games/": "guess the Fed rate decision cut hold hike portfolio builder 60/40 stocks bonds cash game",
 }
@@ -8213,6 +8373,8 @@ def search_index(notes, companies=None, library=()):
     for r in library:
         items.append({"g": "Reports", "t": r["title"], "m": f"{LIB_TYPE_NAME[r['type']]}, {day_med(r['day'])}",
                       "u": f"research/pdf/{r['slug']}.pdf", "k": r["summary"] + " " + " ".join(r["tags"])})
+    items.append({"g": "Pages", "t": MONITOR[1], "m": "Lab", "u": f"{MONITOR[0]}/",
+                  "k": MONITOR[2] + " my portfolio holdings brokers Interactive Brokers DEGIRO Trade Republic Trading 212 XTB Revolut Scalable Ledger Trezor wallet crypto dividends"})
     for slug, _, title, desc, _, _ in LAB_TOOLS:
         # the slug carries the short names readers type ("dcf"); a few more by hand
         extra = {"yield-to-maturity": "ytm", "position-sizing": "var", "black-scholes": "greeks"}.get(slug, "")
@@ -8311,7 +8473,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
 
 
 def main():
@@ -8417,7 +8579,7 @@ def main():
     (OUT / "analyzer" / "index.html").write_text(analyzer_page())
     (OUT / "analyzer" / "summary" / "index.html").write_text(analyzer_summary_page())
     (OUT / "portfolio-monitor").mkdir(exist_ok=True)
-    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe, set(companies["order"]) if companies else ()))
+    (OUT / "portfolio-monitor" / "index.html").write_text(monitor_page(risk, cal, universe, set(companies["order"]) if companies else (), monitor_facts(companies, cal)))
     for i, rec in enumerate(notes):
         newer = notes[i - 1] if i > 0 else None
         older = notes[i + 1] if i + 1 < len(notes) else None
@@ -8483,7 +8645,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets",
+             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "split-screen",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.

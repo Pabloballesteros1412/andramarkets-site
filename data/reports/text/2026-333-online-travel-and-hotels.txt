@@ -1,0 +1,1033 @@
+Andra Markets · Global Markets Research
+Equities · Online Travel and Hotels
+
+Thematic Research
+Report No. 2026-333 · Thursday, 24 December 2026
+
+Analysis · Booking, Airbnb, Expedia, Trip.com, Marriott, Hilton and Hyatt in 2026, closes of Wednesday 23
+December
+
+Brands Over Brokers: The
+Hotels Rose, the Agencies Fell,
+and AI Was Blamed
+Travellers kept booking in 2026, through a war in the Gulf, dearer flights and fewer
+overseas visitors to America. The hotel companies rose, Airbnb rose, and the online
+agencies fell on fear that AI assistants will take their customers. This report reads room
+nights, RevPAR, inbound travel to the United States, the World Cup, AI search, the results,
+the buybacks and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Demand held. Booking sold 345 million room nights in the third quarter, 6.7%
+overseas
+visitors −11.8%
+
+more than a year earlier, Expedia 6.9% more and Airbnb 16% more; RevPAR in the United States rose
+about 7% at Marriott, Hilton and Hyatt, helped by the World Cup. Overseas visitors to America did not
+come: their numbers fell 11.8% in August. The shares split by model. Marriott is up 28.6% this year,
+Hilton 22.5% and Airbnb 35.3%; Booking is down 29.4%, Expedia 17.7% and Trip.com 40.3%, after a
+February sell-off on AI fears, a $900 million charge at Priceline and a Chinese antitrust fine. Investors
+paid for owned brands and loyalty, and marked down the middlemen. Booking at about 15 times
+earnings, retiring about 7.5% of its shares a year, is the cheapest quality in travel; the hotel brands at 33
+to 39 times need 2027 to be as good as 2026.
+Booking room nights, Q3
+
+US RevPAR, Q3 (Hilton)
+
++6.7%
+
++7.0%
+
+345m; Q4 guide +1% to
++3%
+
+Marriott US & Canada
++7.4%; Hyatt US +8.2%
+
+Overseas visitors to US,
+Aug
+
+−11.8%
+
+room nights
++6.7%
+
+MAR +28.6%,
+BKNG −29.4%
+
+Booking Holdings, 2026
+
+−29.4%
+$151.22; Marriott +28.6%
+
+3.08m; Canada +8.8%,
+Mexico +9.9%
+
+Exhibit 1. Booking, Airbnb, Expedia, Trip.com, Marriott, Hilton, Hyatt and the S&P 500 in 2026 (31 December 2025
+= 100), with Booking’s gap to Marriott in points
+BKNG 71
+
+ABNB 135
+
+EXPE 82
+
+TCOM 60
+
+MAR 129
+
+HLT 123
+
+H 111
+
+Feb: the AI
+sell-off
+
+SPX 108
+140
+
+135
+129
+123
+
+120
+
+111
+108
+
+100
+82
+80
+71
+
+60
+60
+
+gap now
+−58.0 pts
+
+0
+
+Booking minus Marriott (pts)
+
+−50
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026; Booking adjusted for its 25-for-1 split of 2 April 2026;
+Trip.com is the Nasdaq ADS. Lower panel: Booking minus Marriott, index points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONLINE TRAVEL AND HOTELS IN 2026
+
+1 OF 6
+
+1.0 Room Nights: Demand Held, Then Slowed
+ABNB nights
++16%
+
+The third quarter and the guides
+
+Travel demand outlasted the war in the Gulf that began in February (Andra Markets 2026-196).
+Booking sold 345 million room nights in the third quarter, 6.7% more than a year earlier, and its gross
+bookings rose 10% to $54.5 billion; Expedia sold 7% more nights and its bookings rose 11% to $34.0
+billion, led by its business-to-business arm, up 19%. Airbnb had its best quarter in years: nights and
+seats booked rose 16% to 155 million, North America grew at a low-double-digit rate, the fastest in
+four years, and revenue rose 19% to $4.9 billion. The fourth quarter is softer. Booking says
+international travel weakened late in the quarter and that disruption to and from the Middle East, dearer
+airfares and unrest in some European cities weighed on October; it guides room nights up only 1% to
+3%. Expedia expects bookings up 3% to 5%, and its shares fell 13.7% the day after it raised the full
+year. Airbnb is the exception: it still guides nights up at least low double digits.
+
+BKNG Q4
+guide +1-3%
+
+Exhibit 2. Room nights booked, change on a year earlier, first to third quarter of 2026 (%)
+Booking
+
+Expedia
+
+Airbnb
+accelerated
+
+Airbnb
+16.0%
+
+15.0%
+10.0%
+
+9.0%
+
+10.0%
+5.9%
+
+5.8%
+
+5.3%
+
+6.7%
+
+5.7%
+
+6.9%
+
+5.0%
+
+0.0%
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Booking Holdings, Expedia Group and Airbnb quarterly releases via SEC EDGAR. Airbnb: nights and seats booked (seats are
+experiences and services); Expedia: booked room nights, Andra Markets arithmetic from its trended metrics.
+
+Exhibit A. The online agencies in the third quarter of 2026
+
+Company
+
+Nights
+
+Change
+
+Bookings
+
+Change
+
+Revenue / bookings
+
+Booking Holdings
+
+345m
+
++6.7%
+
+$54.5bn
+
++10%
+
+18.0% (adjusted)
+
+Expedia Group
+
+115.7m
+
++6.9%
+
+$34.0bn
+
++11%
+
+14.5%
+
+Airbnb
+
+155.0m
+
++16%
+
+$27.7bn
+
++21%
+
+17.6%
+
+Trip.com (RMB)
+
+revenue 19.3bn, +5%
+
+Sources: company releases via SEC EDGAR (Booking 3 November, Expedia and Airbnb 4 and 5 November, Trip.com 1 December 2026).
+Booking’s ratio uses adjusted revenue of $9.8 billion, which excludes the $900 million FTC reduction; Airbnb’s is its implied take rate.
+Andra Markets arithmetic for Booking and Expedia.
+
+Exhibit B. What the companies expect for the fourth quarter of 2026
+
+Company Volume
+
+Revenue
+
+Profit
+
+Booking
+
+room nights +1% to +3%
+
+adjusted +0% to +2%
+
+adj. EBITDA about flat
+
+Expedia
+
+bookings $27.9-28.4bn, +3% to
++5%
+
+$3.69-3.75bn, +4% to +6%
+
+adj. EBITDA $830-880m
+
+Airbnb
+
+nights at least low double digits
+
+$3.22-3.28bn, +16% to
++18%
+
+margin down slightly
+
+Marriott
+
+net rooms low end of 4.5-5%
+
+gross fees $1.60-1.61bn
+
+adj. EPS $3.14-3.21
+
+Hilton
+
+RevPAR +4.0-4.5% for the year
+
+2026 adj. EBITDA $4.064.08bn
+
+Sources: third-quarter releases via SEC EDGAR. Booking assumes the direct and indirect effects of the Middle East conflict last to the end
+of the year; Airbnb’s revenue range includes about two points of currency benefit. Expedia’s and Airbnb’s growth rates are rounded.
+
+2.0 Airbnb: The Outlier
+take rate
+17.6%, lower
+
+Faster growth, lower take
+
+Airbnb is the only large travel platform that sped up this year. Its nights and seats booked grew 7% to
+10% a quarter in 2025 and the first half of 2026, then 16% in the third quarter, and its gross booking
+value rose 21%. Three things drove it. North America recovered, with inbound travel improving and
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONLINE TRAVEL AND HOTELS IN 2026
+
+2 OF 6
+
+larger homes in demand; Latin America grew more than 20%, led by Brazil; and new lines, hotels,
+experiences and services such as car rental, added seats and new guests, 35% of whom go on to book a
+home. The price of that growth shows in the take rate, which slipped to 17.6% of bookings as more
+guests reserved early and paid later and as incentives for the new businesses rose, and in a simpler
+single host fee of 15.5% that hosts can pass on. Profit kept up: adjusted EBITDA rose 22% to $2.5
+billion, a 52% margin, and trailing free cash flow reached $4.9 billion. Guest travel insurance revenue
+rose almost 70%. Airbnb is growing like a younger company and earning like an older one, which is
+why its shares rose 35.3% while Booking’s fell.
+Exhibit 3. Airbnb nights and seats booked and gross booking value, change on a year earlier, first quarter 2024 to
+third quarter 2026 (%)
+Nights and seats
+
+Gross booking value
+21%
+
+insurance
+revenue +70%
+
+Q3 2026:
++16%, +21%
+
+19%
+
+20%
+16%
+
+15%
+
+12%
+9%
+
+10%
+
+12%
+
+11%
+9%
+
+11%
+
+10%
+8%
+
+16%
+
+16%
+
+14%
+
+13%
+8%
+
+10%
+
+9%
+7%
+
+10%
+
+9%
+
+7%
+
+5%
+0%
+
+Q1 24
+
+Q2 24
+
+Q3 24
+
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Airbnb shareholder letter for the third quarter of 2026, quarterly summary (8-K exhibit 99.1 via SEC EDGAR). Growth rates as
+published, rounded to whole percentages.
+
+3.0 Hotels: RevPAR Up, Rooms Up, Fees Up
+Hilton MEA
+−5.6%
+
+An American summer
+
+The hotel companies had their best quarter of the year in America. Revenue per available room rose
+7.4% in the United States and Canada at Marriott, 7.0% in the United States at Hilton and 8.2% at
+Hyatt, which credits the World Cup and the timing of the Jewish holidays. Abroad the picture is mixed:
+Hilton’s Europe rose 6.5%, while its Middle East and Africa fell 5.6% and Asia Pacific 0.5%;
+Marriott’s Asia Pacific excluding China rose more than 9% on inbound travel. The business model
+turns that into fees. Marriott’s franchise and base fees rose 13% to $1.34 billion, helped by its cobranded credit cards, and incentive fees 22%; Hilton’s management and franchise fees rose 9.5%;
+Hyatt’s gross fees 15.2%. Rooms grow on top: 4.6% net at Marriott, 6.0% at Hilton. RevPAR, rooms
+and card fees compound; that is what investors paid for. Marriott raised its full-year RevPAR outlook
+to 4.5% to 5%, though Hilton expects the mid-term elections and the Middle East to weigh on the
+fourth quarter.
+
+Marriott
+fees +13%
+
+Exhibit 4. Third-quarter 2026 RevPAR, change on a year earlier, by company and region (%, constant currency)
+Hyatt, United States
+Marriott, US & Canada
+Hilton, United States
+Hilton, Europe
+Hilton, Americas ex US
+Hilton, system-wide
+Marriott, international
+Hilton, Asia Pacific
+Hilton, Middle East & Africa
+
++8.2%
++7.4%
++7.0%
++6.5%
++6.3%
++5.8%
++4.4%
+−0.5%
+−5.6%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
++10.0%
+
+Sources: Marriott (2 November), Hilton (27 October) and Hyatt (29 October 2026) releases via SEC EDGAR. Comparable system-wide
+hotels; Marriott’s ‘US & Canada’ and ‘international’ are its own regions.
+
+Exhibit C. The hotel companies: third quarter and full-year outlooks
+
+Company
+
+Q3 RevPAR
+
+Net rooms
+
+Q3 adj. EBITDA
+
+2026 RevPAR guide
+
+2026 adj. EPS guide
+
+Marriott
+
++6.5%
+
++4.6%
+
+$1,512m
+
++4.5% to +5%
+
+$12.07-12.14
+
+Hilton
+
++5.8%
+
++6.0%
+
+$1,058m (+8%)
+
++4.0% to +4.5%
+
+$9.07-9.13
+
+Hyatt
+
++7.2%
+
++3.8%
+
+$295m (+6%)
+
++5.0% to +5.5%
+
+EBITDA $1.17-1.20bn
+
+Sources: company releases via SEC EDGAR. RevPAR is comparable system-wide in constant currency; Hyatt’s net rooms growth is
+trailing twelve months. Hyatt guides adjusted EBITDA, not EPS.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONLINE TRAVEL AND HOTELS IN 2026
+
+3 OF 6
+
+the Gulf
+still weighs
+
+4.0 Inbound to America and the World Cup
+overseas
+Jul −7.0%,
+Aug −11.8%
+
+Prices rose more than visitors
+
+The World Cup filled stadiums more than hotels. Overseas visitors to the United States fell 1.8% in
+June, when the tournament opened, 7.0% in July, when it ended, and 11.8% in August, the National
+Travel and Tourism Office reports; preliminary data put the fall at 5.7% for the first nine months. The
+neighbours made up the total: Canadian visits rose 7.6% in July and 8.8% in August against a weak
+2025, and Mexican visits 9.9% in August, so all arrivals fell only 1.4%. Inside the host cities, CoStar
+data reported by Skift showed record room rates but hotel demand down 1.1% from 11 June, while
+demand in other markets rose 2.3%. The hotel companies still gained, because rates carried RevPAR.
+Airfares up almost 30% on the year (Andra Markets 2026-196) and the war kept long-haul visitors
+away; Las Vegas, with 0.1% more visitors to October, tells the same story (Andra Markets 2026-318).
+America’s 2026 travel boom was domestic and North American.
+
+host cities:
+demand −1.1%
+
+Exhibit D. International visitors to the United States in 2026, change on a year earlier
+
+Month
+
+All arrivals
+
+Change
+
+Overseas
+
+Canada
+
+Mexico
+
+January
+
+5.41m
+
+−3.5%
+
+−4.2%
+
+March
+
+5.54m
+
++2.0%
+
++3.6%
+
+June (World Cup opens 11 June)
+
+5.42m
+
++2.7%
+
+−1.8%
+
++0.7%
+
++13.6%
+
+July (final 19 July)
+
+6.25m
+
+−0.1%
+
+−7.0%
+
++7.6%
+
++8.0%
+
+August
+
+6.75m
+
+−1.4%
+
+−11.8%
+
++8.8%
+
++9.9%
+
+January-September, overseas
+
+−5.7%
+
+Sources: National Travel and Tourism Office (NTTO) monthly travel volume releases on trade.gov; June as published by the International
+Inbound Travel Association. The nine-month overseas figure is preliminary NTTO data as reported by Travel Daily News. February, April
+and May releases could not be read.
+
+5.0 AI Search: Threat or Channel?
+EXPE −15.3%
+on 3 Feb
+
+The fear priced in February
+
+The agencies’ year was set in February. On 3 February Booking fell 9.3% and Expedia 15.3% in a
+broad sell-off of companies seen as exposed to AI agents, and over the month Booking lost 15.2% and
+Expedia 18.6%. The fear is simple: if travellers plan trips in a chatbot, the agencies pay to be found or
+are bypassed. The evidence so far is milder. Google’s AI Mode began booking hotels in America on 27
+August, and its first partners included Booking.com, Expedia, Hotels.com, Marriott, Hilton, IHG and
+Choice; the partner stays the merchant of record and handles the customer. Booking says it is working
+with ‘industry-leading AI platforms’, and its direct share of room nights held at a mid-fifties
+percentage, with marketing at 4.8% of bookings. Airbnb now resolves 40% of support cases without a
+person, cutting support cost per booking 17%. AI has so far been a cost cutter and a new shelf, not a
+toll. The clearest loser is Tripadvisor, a search-led site, down 50.1%.
+Exhibit E. AI and the travel agencies: the milestones
+
+Date
+
+Event
+
+Share move
+
+October 2025
+
+Booking.com and Expedia apps open inside ChatGPT
+
+3 February 2026
+
+AI sell-off: Booking −9.3%, Expedia −15.3% on the day
+
+27 August 2026
+
+Hotel booking opens in Google’s AI Mode in the US
+
+Q3 2026
+
+Airbnb: 40% of support resolved by AI; cost per booking −17%
+
+5 November 2026
+
+Tripadvisor falls 27.6% after its results
+
+Feb: BKNG −15.2%
+partners stay merchant
+ABNB +11.7% on 6 Nov
+TRIP −50.1% in 2026
+
+Sources: Yahoo Finance closes for share moves; Airbnb shareholder letter (SEC EDGAR); Google’s announcement of 27 August 2026 and
+Skift; OpenAI’s apps launch of October 2025 as reported by the press. Causes of daily moves are as reported, not established.
+
+6.0 Regulators: Priceline’s Bill, Trip.com’s Fine
+FTC: $900m
+revenue cut
+
+Two one-offs that hit the shares
+
+Two of the year’s falls came from regulators, not customers. In July, staff of the Federal Trade
+Commission told Priceline they would recommend a complaint over its disclosures, fees, customer
+support and billing; Booking booked a $900 million reduction in revenue and a $100 million loss in the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONLINE TRAVEL AND HOTELS IN 2026
+
+4 OF 6
+
+Google AI Mode
+books hotels
+since 27 Aug
+
+third quarter, expecting to pay the FTC and refund some customers, so reported revenue fell 1% while
+adjusted revenue rose 9%. Trip.com’s problem was in China. The market regulator opened an antitrust
+case on 14 January, when its Nasdaq shares fell 17.0%, and in July found that it had abused a dominant
+position: it confiscated RMB1.66 billion of gains, fined it RMB3.52 billion, 7.5% of its 2025 Chinese
+revenue, and ordered RMB122 million of hotel deposits returned. Its third quarter was otherwise solid:
+revenue up 5% to RMB19.3 billion, international bookings up about 50% and inbound travel to China
+at a high double-digit rate. Both penalties are paid; neither changes the business.
+
+7.0 Buybacks: Shrinking the Share Count
+BKNG: $9.6bn
+in 9 months
+
+SAMR fine
+RMB3.52bn
+
+Cash returned, mostly by the cheap
+
+Everyone in travel is buying its own shares, and Booking most of all. It spent $9.57 billion in nine
+months to retire 54 million shares at an average of about $177, 17% above today’s price, and has $12.4
+billion of authorisation left; its diluted share count fell 7.5% in a year. Marriott bought $1.3 billion in
+the third quarter and had returned about $4.0 billion including dividends by late October; Hilton
+bought 2.6 million shares at $320.05 and expects to return $3.5 billion this year; Expedia bought $576
+million and Airbnb $0.7 billion, mainly to offset dilution. The hotel companies fund part of it with
+debt: Marriott’s interest cost rose 13% and Hyatt sold new notes in November. Booking is buying
+cheaply; the hotel companies are buying at record prices.
+
+HLT bought
+at $320
+
+Exhibit 6. Share repurchases in the third quarter of 2026 ($ billion)
+
+1.30
+
+Marriott
+0.85
+
+Hilton
+0.70
+
+Airbnb
+0.58
+
+Expedia
+Hyatt
+0.00
+
+Booking ≈ 1.9%
+of its value
+in a quarter
+
+2.12
+
+Booking
+
+0.15
+
+0.50
+
+1.00
+
+1.50
+
+2.00
+
+Sources: company releases and 10-Qs via SEC EDGAR, quarter to 30 September 2026. Excludes dividends and excise tax.
+
+8.0 Valuation
+BKNG 14.8x;
+HLT 38.7x
+
+Paying for loyalty
+
+The gap between brands and brokers is now wide. Booking, at $151.22, is worth about $113 billion,
+14.8 times its adjusted earnings of the last four quarters; Expedia 11.2 times; Trip.com about 8 times
+annualised third-quarter earnings, a seasonal peak, with $14.8 billion of cash. Marriott, worth $103
+billion, trades at 33 times its 2026 earnings guide and Hilton at 38.7 times; Airbnb at 22 times its
+trailing free cash flow. Part of the hotels’ premium is fair: fees from franchising and credit cards are
+steadier than commissions, and their rooms grow 4% to 6% a year. But the Booking discount assumes
+that AI agents will take its customers, and nine months of data do not show it. We would own Booking:
+room nights still grow, adjusted earnings per share rose 17% in the third quarter, and at the third
+quarter’s pace the buyback retires about 7.5% of the shares a year. Airbnb is our second choice for
+growth. The risks are a longer war, a weak fourth quarter that Booking has already guided to, and an
+FTC settlement larger than the accrual. The fourth-quarter results arrive from February, NTTO’s
+autumn arrivals before them.
+Exhibit F. What would change the view in 2027
+
+Watch
+
+Signal for Booking
+
+Against
+
+When
+
+Booking Q4 results
+
+room nights above +1% to +3%
+
+below the guide
+
+February 2027
+
+FTC and Priceline
+
+settlement near $1.0bn
+
+wider remedies, more brands
+
+open
+
+AI agents
+
+agency stays merchant of record
+
+pay-per-booking toll to Google
+
+through 2027
+
+Overseas arrivals (NTTO)
+
+decline narrows
+
+falls deepen into 2027
+
+monthly
+
+Hotel 2027 guides
+
+RevPAR growth near 2026
+
+US slows after the World Cup
+
+February 2027
+
+Source: Andra Markets. The signals are our judgement of what would confirm or contradict the view in section 8; Booking reported its
+fourth quarter of 2025 in February 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONLINE TRAVEL AND HOTELS IN 2026
+
+5 OF 6
+
+Q4 results
+from February
+
+Exhibit 7. Change in 2026 to 23 December: travel shares and the S&P 500 (%)
+
++28.6%
+
+Marriott
+
++23.0%
+
+IHG
+
++22.5%
+
+Hilton
++11.3%
+
+Hyatt
+
++11.0%
+
+Royal Caribbean
+
++7.8%
+
+S&P 500
+
++3.3%
+
+Accor
+
++0.2%
+
+US Global Jets ETF
+−17.7%
+
+Expedia
+−29.4%
+
+Booking
+−40.3%
+
+Trip.com
+Tripadvisor
+
+brands up,
+brokers down
+
++35.3%
+
+Airbnb
+
+−50.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, local currency (Accor in euros, Trip.com Nasdaq ADS).
+Andra Markets arithmetic; price only.
+
+Exhibit G. Travel valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value Measure
+
+Multiple
+
+Booking
+
+$151.22
+
+−29.4%
+
+$113bn adj. EPS, last 4 quarters
+
+14.8x
+
+Expedia
+
+$233.08
+
+−17.7%
+
+$28bn adj. EPS, last 4 quarters
+
+11.2x
+
+Airbnb
+
+$183.60
+
++35.3%
+
+$108bn free cash flow, TTM
+
+22.0x
+
+Trip.com
+
+$42.96
+
+−40.3%
+
+≈ $27bn Q3 non-GAAP earnings × 4
+
+≈ 8.1x
+
+Marriott
+
+$399.05
+
++28.6%
+
+$103bn 2026 adj. EPS guide
+
+33.0x
+
+Hilton
+
+$351.93
+
++22.5%
+
+$78bn 2026 adj. EPS guide
+
+38.7x
+
+Hyatt
+
+$178.46
+
++11.3%
+
+$17bn 2026 adj. EBITDA guide
+
+14.1x
+
+Sources: Yahoo Finance closes; share counts from 10-Q covers and balance sheets (Booking 746m, Expedia 118.6m, Airbnb 587.5m class
+A and B, Marriott 257.5m, Hilton 222.5m, Hyatt 93.4m; Trip.com about 637m from its third-quarter earnings per share); earnings and
+cash flow from company releases. Booking’s Q4 2025 adjusted EPS restated for the split. Hyatt’s multiple is market value over EBITDA,
+before debt. Andra Markets arithmetic.
+
+reading: travellers kept travelling; investors paid for brands and sold
+the brokers. own booking at 15x with the buyback, airbnb for growth
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: the third-quarter releases of Booking Holdings, Airbnb, Expedia,
+Trip.com, Marriott, Hilton and Hyatt, Booking’s 10-Q and its fourth-quarter 2025 release, Trip.com’s 6-K on the SAMR decision,
+Hilton’s listing transfer and Hyatt’s note offering and lock-up disclosure; and on the National Travel and Tourism Office’s monthly
+arrival releases. Secondary: the nine-month overseas arrival figure (Travel Daily News), the June NTTO release (International
+Inbound Travel Association), host-city hotel demand during the World Cup (CoStar via Skift), the attribution of February’s fall to AI
+fears (Barron’s and other press reports), and the launch of hotel booking in Google’s AI Mode (Google’s blog and Skift). Take rates,
+share counts, market values and multiples are Andra Markets arithmetic; share returns are Yahoo Finance closes, price only. Booking’s
+per-share figures are restated for its 25-for-1 split; Trip.com’s share count is derived from its reported earnings per share and is
+approximate; growth in Exhibit 2 for Expedia is computed from its published room nights. Exhibit F is the desk’s judgement, not data.
+Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Booking Holdings, Airbnb, Expedia Group, Trip.com Group, Marriott, Hilton, Hyatt (8-K, 10-Q, 6-K via SEC
+EDGAR); National Travel and Tourism Office; International Inbound Travel Association; CoStar via Skift; Google; Yahoo Finance;
+Andra Markets 2026-196, 2026-289 and 2026-318.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ONLINE TRAVEL AND HOTELS IN 2026
+
+6 OF 6

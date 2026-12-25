@@ -1,0 +1,918 @@
+Andra Markets · Global Markets Research
+Equities · Construction and building materials
+
+Thematic Research
+Report No. 2026-437 · Thursday, 24 December 2026
+
+Sector Review · Heidelberg Materials, Holcim, Amrize, CRH, Vinci, Ferrovial, Saint-Gobain and Skanska, closes
+of Wednesday 23 December
+
+European Construction and
+Cement in 2026: The Builders
+Won, the Cement Makers Paid
+Skanska rose 31% on a record order book; CRH fell 30% and Heidelberg Materials 23%.
+Carbon rules, energy costs and a soft American market hit the materials makers, while
+Germany’s infrastructure money has been slow to arrive. This report covers Germany,
+Ukraine, carbon and CBAM, the United States, the latest results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The year paid the builders and charged the materials makers. Skanska is
+
+12 Feb:
+Heidelberg
+−11.0%
+
+up 30.9%, at a record high, with a record backlog of SEK 328 billion, two-thirds of it in the United
+States; Ferrovial is up 4.7% on its toll roads. The cement and building-products makers lost: CRH is
+down 29.7%, Heidelberg Materials 23.1%, Saint-Gobain 15.9% and Amrize 15.2%. Three things hurt
+them. Talk of keeping free carbon allowances for longer cut 11.0% off Heidelberg in one day in
+February; the oil shock raised kiln and freight costs; and American prices stalled, so CRH and Amrize
+cut their guidance. Germany’s €500 billion fund has barely moved building output: civil engineering
+was 1.9% higher in October than a year earlier. We prefer Heidelberg at 13 times earnings and SaintGobain at 11 to Skanska at 20 and Amrize at 21.
+Heidelberg Materials in
+2026
+
+Skanska order backlog,
+30 Sep
+
+German civil engineering
+output, Oct
+
+CRH 2026 diluted EPS
+
+−23.1%
+
+SEK 328bn
+
++1.9%
+
+$4.63-4.85
+
+€171.55; −28.2% from 27
+Jan high
+
+record; 65% in the USA
+
+on a year; buildings −1.8%
+(Eurostat)
+
+cut from $5.60-6.05 on 28
+Oct
+
+guide
+
+Exhibit 1. Heidelberg Materials, CRH, Amrize, Skanska and the STOXX Europe 600 in 2026 (31 Dec 2025 = 100);
+below, EU carbon (%)
+HEIDELBERG (R1) 77
+
+CRH (R1) 70
+
+AMRIZE (R1) 85
+
+SKANSKA (R1) 131
+
+STOXX 600 (R1) 111
+131
+
+120
+111
+
+100
+85
+80
+77
+70
+
+12 Feb: Merz on free allowances
+
+60
+
+EU carbon ETC, % change in 2026
+
+0%
+
+carbon
+−26.9% on
+19 Mar
+
+−20%
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (HEI.DE, CRH and AMRZ in dollars, SKA-B.ST, ^STOXX; CO2.L, the WisdomTree carbon ETC that
+tracks EU allowance futures), 31 December 2025 (30 December for Xetra, Zurich and Stockholm) to 23 December 2026. Price returns.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSTRUCTION AND CEMENT IN 2026
+
+1 OF 6
+
+Skanska
++30.9%
+
+Heidelberg 13x
+Skanska 20x
+
+builders up,
+cement down
+
+1.0 Germany: The Fund Has Not Reached the Sites
+ifo: 53%
+‘misallocated’
+
+Civil +1.9%
+
+Germany was meant to be the cement makers’ best market this year. In March 2025 the Bundestag
+created a €500 billion fund for infrastructure and climate neutrality over twelve years, and the 2027
+budget passed on 27 November is the first to show it at full scale (2026-247). The building sites have
+not noticed. Germany’s construction output was 0.9% lower in October than a year earlier, Eurostat’s
+seasonally adjusted index shows; civil engineering, where the fund’s roads, bridges and rail lines sit,
+was 1.9% higher, while buildings fell 1.8% and are 22% below their level of January 2022. The ifo
+institute estimates that 53% of what the fund borrowed in the first half of 2026 replaced spending that
+would have happened anyway: €21.6 billion borrowed, €10.1 billion more investment. Heidelberg
+Materials says Germany ‘shows signs of stabilisation’ and its Europe result rose 14% like-for-like in
+the third quarter, but it is closing its Paderborn cement plant by the end of 2026, and Hochtief, the
+German contractor, is 35.2% below its May high.
+
+Paderborn
+plant to
+close
+
+Exhibit 2. Germany’s construction output: buildings and civil engineering, monthly (2021 = 100)
+Civil engineering
+
+Total construction
+
+Buildings
+113
+
+110
+
+fund created, Mar 2025
+
+100
+
+90
+
+91
+
+80
+
+78
+
+2022
+
+a 35-point
+gap
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Eurostat, production in construction (sts_copr_m), Germany, seasonally and calendar adjusted, January 2022 to October 2026.
+Buildings is NACE F41, civil engineering F42 and total construction F.
+
+2.0 Ukraine: A $588 Billion Bill, Not Yet an Order
+transport
+$96bn
+
+RDNA5
+
+Ukraine is the other promise. The fifth damage assessment by the World Bank, the European
+Commission, the United Nations and Ukraine’s government put the cost of reconstruction and recovery
+at almost $588 billion over ten years as of the end of 2025, nearly three times Ukraine’s 2025 GDP,
+with direct damage of $195 billion. Transport needs $96 billion, energy $91 billion and housing $90
+billion, and 14% of homes have been damaged or destroyed. The money spent so far is small: at least
+$20 billion of needs have been met since 2022, and the government’s 2026 programme is just over $15
+billion. At the Gdańsk recovery conference in June the World Bank announced new financing that
+could mobilise up to $6 billion. While the war goes on, reconstruction is repair, not a building boom:
+none of the eight reports Ukraine as a source of orders, and CRH lists the conflict among its risks. The
+first to gain from a ceasefire would be cement plants in neighbouring Poland and Romania.
+Exhibit A. Germany and Ukraine: what has been promised and what has arrived
+
+Measure
+
+Figure Detail
+
+Source
+
+German infrastructure fund
+
+€500bn over 12 years, from 2025
+
+Bundestag (2026247)
+
+Fund borrowing, H1 2026
+
+€21.6bn investment up €10.1bn; 53%
+‘misallocated’
+
+ifo (2026-247)
+
+Ukraine reconstruction needs, 202635
+
+$588bn transport $96bn, energy $91bn
+
+RDNA5, 23 Feb
+
+Ukraine direct damage to end-2025
+
+$195bn up from $176bn in RDNA4
+
+RDNA5
+
+Ukraine 2026 recovery programme
+
+> $20bn of needs met since 2022
+$15bn
+
+RDNA5
+
+Sources: World Bank, Government of Ukraine, European Commission and United Nations, Fifth Rapid Damage and Needs Assessment
+(23 February 2026) and World Bank release of 29 June 2026; Andra Markets 2026-247 for the fund and the ifo estimate.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSTRUCTION AND CEMENT IN 2026
+
+2 OF 6
+
+2026 plan
+> $15bn
+
+3.0 Carbon and CBAM: The Cost That May Not Come
+free allocation
+97.5% → 51.5%
+by 2030
+
+EUA ≈ €87
+
+Carbon was the biggest single blow to the cement shares, and it came from a cost falling, not rising.
+The investment case for Heidelberg and Holcim rests on the EU’s plan to phase out free allowances for
+cement from 2026 to 2034 while the carbon border levy, CBAM, charges importers the same price: the
+makers that cut emissions fastest gain share and pricing. On 4 February a press report said the EU
+would extend free allowances, and on 12 February Chancellor Merz signalled a looser stance;
+Heidelberg fell 9.8% and 11.0% on those days and Holcim 7.9% and 8.5%. The allowance price fell to
+€59.97 on 19 March and is back near €87, flat on the year, but ministers failed to agree a reform on 12
+December (2026-354). For now the rules stand: free allocation is 97.5% of the benchmark this year and
+falls to 51.5% by 2030, and CBAM certificates cost €82.32 a tonne in the third quarter. The cost to a
+cement maker is the gap to the benchmark today and the whole price after 2034, which favours
+Heidelberg’s Padeswood capture plant, due for equipment in April 2027.
+
+CBAM Q3
+€82.32 a
+tonne
+
+Exhibit B. Carbon: the price, the rules and the market reaction
+
+Measure
+
+Figure Date or detail
+
+EU allowance price
+
+≈ €87 23 Dec; flat in 2026 (2026-354)
+
+EU allowance low of 2026
+
+€59.97 19 March
+
+Free allocation, share of benchmark
+
+97.5% 2026; 51.5% in 2030; nil after 2034
+
+CBAM certificate price, Q1 / Q2 / Q3
+
+€75.36 / 75.28 / 82.32 sales from Feb 2027
+
+Heidelberg / Holcim, 4 Feb
+
+−9.8% / −7.9% report of longer free allocation
+
+Heidelberg / Holcim, 12 Feb
+
+−11.0% / −8.5% Merz on carbon allowances
+
+Heidelberg / Holcim, 4 Nov / 23 Oct
+
++9.5% / +5.0% third-quarter results
+
+Sources: Andra Markets 2026-354 for the allowance price, the free-allocation path and CBAM prices; Yahoo Finance closes for the share
+moves; the reasons for the February falls are as reported by Bloomberg and MarketScreener at the time (secondary).
+
+4.0 America: The Growth Market Stalled
+
+Prices +1.8%
+
+Exhibit C. Exposure to the United States
+
+Company
+Amrize
+
+US
+Measure
+share
+
+Latest signal
+
+≈ 100% North America
+
+cement price +1.8%; guide cut
+
+CRH
+
+68% Q3 revenue, Americas
+
+Americas Materials +6%; Building Solutions
+−3%
+
+Skanska
+
+65% order backlog, USA
+
+SEK 212.7bn; book-to-build 160%
+
+Ferrovial
+
+51% construction order book, N.
+America
+
+407 ETR revenue per trip +20.7%
+
+Heidelberg
+Materials
+
+25% 9M revenue, North America
+
+31% of 9M operating result
+
+Saint-Gobain
+
+Americas
+
+like-for-like +0.6% in Q3; 9M −2.4%
+
+Sources: company reports as in Exhibit D; Andra Markets arithmetic for shares. US construction spending (Census) and cement producer
+prices (BLS) via FRED: TTLCONS, TLHWYCONS, PRMFGCONS, PRRESCONS, PCU327310327310.
+
+Amrize cut
+twice
+
+The United States was the market every European materials maker wanted, and in 2026 it let them
+down. American construction spending was 1.1% lower in October than a year earlier, the Census
+Bureau reports: highways and streets rose 4.2%, but factory building fell 17.5% after the boom of
+2023-24 and housing 6.2%. Producer prices of cement were flat on a year in November. Amrize, the
+North American business Holcim spun off in 2025, raised cement prices only 1.8% in the third quarter
+while ‘oil price driven cost inflation’ lifted costs, and cut its revenue guidance to $12.2-12.4 billion, its
+second cut since August. CRH cut its 2026 net income guidance to $3.1-3.3 billion from $3.9-4.1
+billion, with a $178 million impairment in the Philippines; its Americas Materials revenue still rose
+6%. Contractors fared better: Skanska booked SEK 68 billion of orders in the quarter, including an
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSTRUCTION AND CEMENT IN 2026
+
+3 OF 6
+
+highways
++4.2%
+
+SEK 11.2 billion data centre, and 65% of its backlog is now American; Ferrovial’s 407 ETR toll road
+raised revenue per trip 20.7%.
+Exhibit 3. US construction spending: highways, factories and housing, monthly (January 2022 = 100)
+Manufacturing
+
+Highways and streets
+
+Total
+
+factories
+−33% from
+Sep 2024
+
+Private residential
+
+250
+
+200
+171
+
+150
+
+142
+123
+
+100
+
+95
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: US Census Bureau construction spending, seasonally adjusted annual rates, nominal, via FRED (TLHWYCONS, PRMFGCONS,
+PRRESCONS, TTLCONS), January 2022 to October 2026. Andra Markets rebasing.
+
+5.0 Results and Guidance
+Holcim
+guide raised
+
+Builders beat
+
+The European results were better than the share prices. Heidelberg’s third-quarter operating result rose
+9% to €1.28 billion, it kept its full-year range of €3.40-3.65 billion and it expects more than €500
+million of savings this year; the shares rose 9.5% on the day. Holcim raised its guidance to 10-12%
+organic growth in recurring operating profit after a 17% rise in the quarter, and rose 5.0%. Skanska’s
+operating income rose 52% to SEK 2.1 billion. Ferrovial’s adjusted EBITDA rose 21.8% in nine
+months, its construction margin reached 4.1% and its order book a record €19.0 billion; the shares rose
+8.4%. Vinci’s third-quarter revenue rose 4.9% to €20.4 billion, with revenue outside France up 10%,
+and it confirmed its 2026 outlook, but a proposed French tax on motorway concessions could cost it
+about €450 million. Saint-Gobain’s like-for-like sales rose 2.5%, all of it price, and it is selling €3.3
+billion of businesses. CRH and Amrize were the two that cut.
+Exhibit D. Latest results and guidance
+
+Company
+
+Period
+
+Revenue
+
+Change Profit measure
+
+Heidelberg
+Materials
+
+Q3
+
+€6,413m
+
++10% RCO €1,281m, +9%
+
+RCO €3.40-3.65bn
+
+Holcim
+
+Q3
+
+CHF
+4.66bn
+
++16% rec. EBIT 976m, +17%
+
+org. rec. EBIT +10-12%
+(raised)
+
+Amrize
+
+Q3
+
+$3,771m
+
++2.2% adj. EBITDA $1,076m
+
+adj. EBITDA $2.95-3.05bn
+(cut)
+
+CRH
+
+Q3
+
+$11.4bn
+
++3% adj. EBITDA $2.7bn, flat
+
+NI $3.1-3.3bn (cut)
+
+Vinci
+
+Q3
+
+€20.36bn
+
++4.9% 9M order intake €49.6bn
+
+growth confirmed
+
+Ferrovial
+
+9M
+
+€7,402m +10.8%* adj. EBITDA €1,210m,
++21.8%
+
+order book €19.0bn
+
+Saint-Gobain
+
+Q3
+
+€11,624m
+
+EBITDA margin > 15%
+
+Skanska
+
+Q3
+
+SEK
+49.4bn
+
++2.5%* price +3.2%, volume
+−0.7%
++13% op. income SEK 2.1bn,
++52%
+
+Guidance
+
+backlog SEK 328bn
+
+Sources: Heidelberg Materials quarterly statement (4 November 2026); Amrize and CRH Form 8-K (28 October); Ferrovial nine-month
+report (27 October); Skanska interim report (5 November). Holcim (23 October) as reported by AWP, Saint-Gobain (27 October) as
+reported by Idéal Investisseur and Vinci (22 October) as reported by RTTNews: secondary. *Like-for-like. RCO: result from current
+operations.
+
+6.0 Shares and Valuation
+Saint-Gobain
+10.9x
+
+Cement cheap again
+
+After a bad year the materials makers are cheap and the contractors are not. Heidelberg trades at about
+13 times trailing adjusted earnings and Saint-Gobain at 11 times its 2025 recurring earnings; Vinci at
+13 with a 4.3% yield. CRH, 33.2% below its January high, trades at 16.5 times trailing earnings and
+18.5 on the midpoint of its cut guidance, and Amrize at 21. Skanska, at a record, trades at 20 times
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSTRUCTION AND CEMENT IN 2026
+
+4 OF 6
+
+Ferrovial
++8.4% on
+results
+
+rolling earnings, and Holcim at about 23 on its 2025 adjusted figure. Our CRH return of −29.7% uses
+Wednesday’s close; 2026-349 used Tuesday’s, −30.8%. We prefer Heidelberg and Saint-Gobain, whose
+earnings are growing and whose multiples already price in a weak Germany, to Skanska, whose record
+backlog is in the price, and to Amrize, whose American market has not turned.
+
+CRH −33.2%
+from January
+
+Exhibit 4. Price return of the eight, peers and indices in 2026, to 23 December (%, local currency)
+Eiffage
+Skanska
+STOXX Europe 600
+S&P 500
+DAX
+Hochtief
+Ferrovial
+Vulcan Materials
+Vinci
+Holcim (Swiss francs)
+Martin Marietta
+Buzzi
+Amrize
+Saint-Gobain
+Heidelberg Materials
+CRH
+
++58.9%
++30.9%
++10.8%
++7.8%
++7.4%
++5.6%
++4.7%
+
+contractors
+top, materials
+bottom
+
+−0.6%
+−3.2%
+−5.9%
+−9.5%
+−14.2%
+−15.2%
+−15.9%
+−23.1%
+−29.7%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December for Xetra, Zurich and Stockholm) to 23 December 2026. Price
+returns. Eiffage, Hochtief, Buzzi, Vulcan and Martin Marietta shown as peers.
+
+Exhibit E. Valuation, 23 December
+
+P/E Earnings basis
+
+Yield
+
+2026
+
+From 2026
+high
+
+€171.55
+
+≈ adj. EPS ≈ €13.3, 4 quarters
+12.9x
+
+2.1% −23.1%
+
+−28.2%
+
+Holcim
+
+CHF 73.14
+
+≈ 2025 adj. EPS CHF 3.22
+22.7x
+
+2.3%
+
+−5.9%
+
+−10.9%
+
+Amrize
+
+$45.85
+
+20.6x EPS $2.23, 4 quarters
+
+1.0% −15.2%
+
+−30.4%
+
+CRH
+
+$87.70
+
+16.5x EPS $5.31, 4 quarters
+
+1.8% −29.7%
+
+−33.2%
+
+Vinci
+
+€116.15
+
+13.4x 2025 EPS €8.65
+
+4.3%
+
+−3.2%
+
+−18.4%
+
+Ferrovial
+
+€57.92
+
+n.m. toll-road value
+
++4.7%
+
+−8.3%
+
+Saint-Gobain
+
+€73.16
+
+10.9x 2025 recurring EPS €6.70
+
+3.1% −15.9%
+
+−19.5%
+
+Skanska B
+
+SEK
+330.30
+
+19.7x EPS SEK 16.76, 12
+months*
+
+2.6% +30.9%
+
+0.0%
+
+Price
+Heidelberg
+Materials
+
+Sources: Yahoo Finance closes of 23 December 2026; SEC EDGAR XBRL diluted EPS for CRH and Amrize; company reports for
+Heidelberg (adjusted EPS derived from its nine-month figure, approximate), Vinci, Saint-Gobain and Skanska; Holcim’s 2025 figures as
+reported (secondary). *Segment reporting, rolling 12 months. Yields use the latest ordinary dividend; Skanska paid SEK 5.50 extra. Andra
+Markets arithmetic.
+
+7.0 Our Reading: 2027
+first CBAM
+declaration
+30 Sep 2027
+
+Buy the bad news
+
+Three things decide 2027 for the group. The first is the carbon rulebook: if the EU keeps its phase-out
+of free allowances, cement makers with low emissions gain pricing power as CBAM starts to bite, with
+certificate sales from February and the first declaration due on 30 September; if it delays,
+the February falls were the right call. The second is Germany: the 2027 budget borrows heavily for the
+fund, and civil engineering output should finally rise if the money goes to new projects rather than old
+bills. The third is America, where CRH and Amrize need a turn in housing and factory building and
+where highways are the one strong segment. Ukraine is the option the market does not price: a
+ceasefire would turn $588 billion of needs into tenders, led by transport, energy and housing, which
+means cement, steel and contractors. The nearest risk for the concession owners is French: the
+motorway tax still before Parliament would cost Vinci about €450 million. Heidelberg adds €300
+million of savings in 2027-28 and Saint-Gobain is selling weaker businesses, so both can grow
+earnings in a flat market. We would own Heidelberg and Saint-Gobain, hold Vinci and Ferrovial for
+their concessions, and wait on Skanska and Amrize.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSTRUCTION AND CEMENT IN 2026
+
+5 OF 6
+
+Heidelberg
+savings
+€300m more
+
+Exhibit 5. Price-to-earnings multiples on the basis in Exhibit E, 23 December (x)
+25.0
+
+materials
+makers cheapest
+
+22.7
+19.7
+
+20.0
+
+20.6
+
+16.5
+12.9
+
+13.4
+
+Heidelberg
+
+Vinci
+
+15.0
+10.9
+
+10.0
+5.0
+0.0
+
+Saint-Gobain
+
+CRH
+
+Skanska
+
+Amrize
+
+Holcim
+
+Sources: as Exhibit E. Ferrovial is not shown because its earnings are driven by revaluations of its concessions. Andra Markets
+arithmetic.
+
+Exhibit F. Three cases for 2027
+
+Case
+
+Odds What it takes
+
+For the group
+
+Weak
+
+25% free allowances extended; US housing falls again
+
+cement de-rates; contractors hold
+
+Central
+
+55% rules kept; German civil works +3-5%; US flat
+
+Heidelberg and Saint-Gobain re-rate
+
+Strong
+
+20% ceasefire in Ukraine; US rates fall
+
+cement leads; CRH recovers its January level
+
+Source: Andra Markets estimates. Reference points from Andra Markets 2026-247 and 2026-354 and company guidance.
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+4 Jan 2027
+
+CBAM certificate price for Q4
+
+the import cost that protects EU cement
+
+Feb 2027
+
+CBAM certificate sales begin
+
+the levy becomes cash
+
+Early Feb
+
+Vinci full-year results
+
+the motorway tax and 2027 outlook
+
+18 Feb 2027
+
+Saint-Gobain full-year results
+
+margin above 15% and disposals
+
+Late Feb
+
+Heidelberg, Holcim, CRH, Amrize results
+
+2027 guidance after the cuts
+
+2027
+
+EU decision on ETS reform
+
+how long free allowances last
+
+Sources: Andra Markets 2026-354 for CBAM dates; Saint-Gobain financial calendar. Other dates are the companies’ usual calendar and
+are not confirmed.
+
+reading: the builders had the year and the cement makers the bad
+news. own heidelberg at 13x and saint-gobain at 11x; skanska at a
+record and amrize at 21x have less to give
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes to 23 December 2026; returns are price returns in local currency from 31
+December 2025 (30 December for Xetra, Zurich and Stockholm). EU carbon is shown through the WisdomTree carbon ETC (CO2.L),
+which tracks allowance futures; the allowance price itself, the free-allocation path and CBAM prices follow Andra Markets 2026-354.
+Company figures are from results releases and, for CRH and Amrize, Forms 8-K and XBRL on SEC EDGAR. German output is
+Eurostat’s sts_copr_m; US spending and cement prices are Census and BLS series via FRED; Ukraine figures are from the RDNA5
+and the World Bank. Multiples are Andra Markets arithmetic, not consensus. Secondary and not verified against a primary source:
+Holcim’s and Saint-Gobain’s third-quarter figures, Vinci’s third-quarter revenue and its estimate of the motorway tax, Holcim’s 2025
+EPS and dividend, Heidelberg’s trailing adjusted EPS, and the reasons for the February falls. Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Heidelberg Materials, Holcim, Amrize, CRH, Vinci, Ferrovial, Saint-Gobain and Skanska; SEC
+EDGAR; Eurostat; FRED (Census Bureau, BLS); World Bank; Andra Markets 2026-247, 2026-349 and 2026-354.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONSTRUCTION AND CEMENT IN 2026
+
+6 OF 6

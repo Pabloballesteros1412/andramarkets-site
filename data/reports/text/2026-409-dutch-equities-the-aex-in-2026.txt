@@ -1,0 +1,872 @@
+Andra Markets · Global Markets Research
+European Equities · Netherlands
+
+Thematic Research
+Report No. 2026-409 · Thursday, 24 December 2026
+
+Equity Strategy · The AEX, its heavyweights, their results, the price and 2027, closes of Wednesday 23 December
+
+The AEX in 2026: Chips and Oil
+Up, Platforms Down, and a
+Quiet Switch Since September
+Amsterdam’s index is up 19% this year, eight points ahead of Europe, on two shares that
+make up almost a third of it: ASML and Shell. Prosus and Adyen took points away, and
+since the end of September the chipmakers have given back a fifth while information and
+staples carried the index. This report reads the year, the heavyweights, their results, the
+price and the outlook.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The AEX closed on Wednesday 23 December at 1,133.23, up 19.1% in 2026
+
+ASML + Shell
+= 31.7%
+
+and 1.0% below the record of 1,145.14 it set on 11 November, the last of 36 record closes this year.
+The STOXX Europe 600 is up 10.8%, the DAX 7.4% and the CAC 40 2.5%. Two companies did most
+of the work: ASML, 16.9% of the index at the end of September, is up 37.0%, and Shell, 14.8%, is up
+45.3% on oil and refining. Prosus fell 34.8% with Tencent and Adyen 38.6% on its margins. The year
+changed shape in the fourth quarter. Since 30 September ASML is down 21.0%, ASM International
+30.5% and ING 13.3%, while RELX rose 36.1%, Wolters Kluwer 44.2% and Unilever 13.6%, so the
+index gained 1.6%. Amsterdam is a chip and oil index that has been held up by its defensives. We
+would keep ASML and add ING for its payout, hold Shell, and not chase the information groups after
+their rally.
+AEX, 23 Dec close
+
+Lead over the STOXX 600
+
+ASML and Shell, index
+
+Amsterdam, forward P/E
+
+1,133.23
+
++8.3 pts
+
+weight
+
+14.4x
+
++19.1% in 2026; record
+1,145.14 on 11 Nov
+
+STOXX 600 +10.8%; CAC
+40 +2.5%
+
+31.7%
+30 Sep; up 37.0% and
+45.3% in 2026
+
+AEX +19.1%,
+Europe +10.8%
+
+since 30 Sep:
+ASML −21%
+
+mid-November; DAX
+14.3x, CAC 13.4x
+
+Exhibit 1. The AEX since January 2025, and its distance from the highest close to date below (%)
+
+11 Nov:
+1,145.14,
+36th record
+
+AEX (R1) 1,133
+1,133
+
+1,100
+1,000
+900
+800
+0
+
+Below the record close (%)
+
+−10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE ^AEX, DAILY, 02JAN2025-23DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the AEX index (^AEX), 2 January 2025 to 23 December 2026. Lower panel: Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DUTCH EQUITIES: THE AEX IN 2026
+
+1 OF 6
+
+31 Mar low
+959.80
+
+1.0 The Year: Ahead of Europe Again
+passed 1,000
+in January
+
+36 records, a war and a rate cycle
+
+The AEX began the year at 951.29, passed 1,000 in January and 1,100 in July, and set its 36th record
+close of the year on 11 November, Saxo counted. Its low was 959.80 on 31 March, a month into the
+war with Iran, when oil, gas and rate expectations all rose at once; its best day was 8 April, up 3.2%.
+The index has beaten the STOXX Europe 600 by 8.3 points, the DAX by 11.7 and the CAC 40 by
+16.6, whose year we read in Andra Markets 2026-313, and it is level with the S&P 500 measured in
+euros. The mid-caps did better still: the AMX is up 25.5%, at a record on Wednesday. The backdrop
+was not easy for a market of exporters and banks. The ECB raised its deposit rate three times, to 2.75%
+from 23 December, Dutch inflation was 2.9% in November, the euro fell 8.9% against the dollar, and
+the Dutch ten-year yield was 3.34% at the start of the month. The index rose on what it owns, not on
+where it is: a world chip monopoly and an oil major.
+
+AMX +25.5%,
+at a record
+
+Exhibit 2. The AEX against Europe’s other main indices in 2026 (31 December 2025 = 100)
+AEX
+
+STOXX Europe 600
+
+DAX
+
+CAC 40
+
+120
+
+119
+
+115
+
+AEX 119,
+CAC 103
+
+111
+
+110
+
+107
+
+105
+
+102
+
+100
+95
+90
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for ^AEX, ^STOXX, ^FCHI and ^GDAXI, 31 December 2025 (STOXX 600 and DAX from 30
+December) to 23 December 2026; rebased by Andra Markets. Price indices; the DAX is a total-return index.
+
+2.0 Who Moved the Index
+DSM-Firmenich
++71.6%
+
+Two up a lot, two down a lot
+
+Five companies are more than half of the AEX: ASML, 16.9% at Euronext’s count for 30 September,
+Shell 14.8%, Unilever 12.1%, ING 9.5% and RELX 5.5%. With ASML and Shell each near 15% of the
+index and up 37.0% and 45.3%, the two alone account for more than half of its 19.1% gain on our
+rough arithmetic. The best performer was DSM-Firmenich, up 71.6% after agreeing in February to sell
+its animal nutrition business to CVC and raising core earnings per share 14% in the first half;
+ArcelorMittal rose 45.9% as tariffs held steel prices up (Andra Markets 2026-353), and the insurers
+NN and ASR more than a quarter. Three shares fell: Adyen 38.6%, Prosus 34.8% and Universal Music
+16.8%, which lost a quarter of its value on 31 July. Prosus and Adyen were 7.6% of the index in
+September and together cost it about five points.
+Exhibit A. The heavyweights
+
+Company
+
+Weight, 30 Sep
+
+31 Dec 2025 (€)
+
+23 Dec 2026 (€)
+
+2026
+
+Since 30 Sep
+
+ASML
+
+16.91%
+
+921.40
+
+1,262.20
+
++37.0%
+
+−21.0%
+
+Shell
+
+14.81%
+
+31.48
+
+45.72
+
++45.3%
+
++9.1%
+
+Unilever
+
+12.12%
+
+55.70
+
+61.26
+
++10.0%
+
++13.6%
+
+ING
+
+9.46%
+
+24.01
+
+27.28
+
++13.6%
+
+−13.3%
+
+RELX
+
+5.52%
+
+34.68
+
+39.92
+
++15.1%
+
++36.1%
+
+Prosus
+
+4.79%
+
+52.85
+
+34.44
+
+−34.8%
+
+−3.1%
+
+Adyen
+
+2.84%
+
+1,375.00
+
+844.60
+
+−38.6%
+
+−3.7%
+
+Heineken
+
+2.07%
+
+69.74
+
+82.50
+
++18.3%
+
++18.2%
+
+Wolters Kluwer
+
+1.62%
+
+88.34
+
+97.62
+
++10.5%
+
++44.2%
+
+AEX index
+
+100%
+
+951.29
+
+1,133.23
+
++19.1%
+
++1.6%
+
+Sources: Euronext, AEX index composition at 30 September 2026 (weights); Yahoo Finance closes, Euronext Amsterdam. Price only.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DUTCH EQUITIES: THE AEX IN 2026
+
+2 OF 6
+
+Prosus, Adyen,
+UMG: the losers
+
+Exhibit 3. The twenty largest AEX members in 2026, with the index and the STOXX Europe 600 (% change, end2025 to 23 December)
+DSM-Firmenich
+ArcelorMittal
+Shell
+ASML
+ASR Nederland
+NN Group
+ABN Amro
+KPN
+ASM International
+AEX index
+Heineken
+Philips
+RELX
+ING
+STOXX Europe 600
+Wolters Kluwer
+Unilever
+Ahold Delhaize
+BE Semiconductor
+Universal Music
+Prosus
+Adyen
+
++71.6%
+
+Shell and
+ASML: 31.7%
+of the index
+
++45.9%
++45.3%
++37.0%
++35.0%
++28.1%
++27.9%
++21.1%
++19.2%
++19.1%
++18.3%
++16.1%
++15.1%
++13.6%
++10.8%
++10.5%
++10.0%
++3.9%
++3.3%
+−16.8%
+−34.8%
+−38.6%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance closes (Euronext Amsterdam), 31 December 2025 to 23 December 2026 (STOXX 600 from 30 December). Price
+only. Members are the twenty largest in Euronext’s composition of 30 September 2026. Andra Markets arithmetic.
+
+3.0 The Fourth-Quarter Switch
+ASML −3.5 pts,
+RELX +2.0
+
+From chips to information and staples
+
+Since the end of September the index has gained 1.6%, but almost everything inside it changed
+direction. ASML fell from €1,596.80 to €1,262.20, ASM International by 30.5% and BE
+Semiconductor by 27.9%, after a chip rout on 5 November, a 9.3% fall in ASML on 20 November on a
+report of an SEC inquiry into Nvidia’s accounting and the US export-control bill that Congress sent to
+the President on 21 December (Andra Markets 2026-237 and 2026-296). Weighted by Euronext’s
+September composition, ASML alone took 3.5 points off the index, and ASM and ING another 2.6.
+The gains came from the shares that had been sold on artificial intelligence in February. RELX rose
+36.1%, Wolters Kluwer 44.2% and Unilever 13.6%; Shell added another 9.1%. Investors sold the AI
+builders and bought back the businesses they had feared AI would replace. The index barely noticed,
+which is the advantage of owning both.
+
+20 Nov: −9.3%
+23 Nov: +8.9%
+
+Exhibit 4. Contribution of the twenty largest members to the AEX’s change since 30 September (percentage points
+of index return)
+
+RELX
+Unilever
+Shell
+Wolters Kluwer
+Universal Music
+DSM-Firmenich
+Philips
+Ahold Delhaize
+Heineken
+KPN
+NN Group
+ASR Nederland
+Adyen
+ArcelorMittal
+Prosus
+ABN Amro
+BE Semiconductor
+ING
+ASM International
+ASML
+
+chips out,
+information in
+
++1.99
++1.65
++1.35
++0.72
++0.48
++0.42
++0.42
++0.40
++0.38
++0.34
++0.17
++0.15
+−0.10
+−0.10
+−0.15
+−0.32
+−0.40
+−1.26
+−1.38
+−3.54
+
+−4.00
+
+−3.00
+
+−2.00
+
+−1.00
+
+0.00
+
++1.00
+
++2.00
+
+Sources: Euronext AEX composition at 30 September 2026 (weights) and Yahoo Finance closes, 30 September to 23 December 2026.
+Weight times price change; it ignores the December rebalancing. The twenty sum to +1.2 points against the index’s +1.6%. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DUTCH EQUITIES: THE AEX IN 2026
+
+3 OF 6
+
+4.0 ASML and Shell: The Two That Matter
+≈ 30x 2026
+earnings
+
+Sold out for 2027; paid by the war
+
+ASML’s business has not had a bad quarter this year. Third-quarter sales rose 55% to a record €11.7
+billion with a 57.5% gross margin, the 2026 forecast is €44 billion to €45 billion after three increases,
+and the company says its supply for 2027 and 2028 is short of demand (Andra Markets 2026-237). The
+price is set elsewhere. The MATCH Act, part of the package passed 331-0 by the House on 21
+December, would require foreign toolmakers to follow US limits on sales and servicing in China;
+ASML fell 3.2% in Amsterdam the next day, its second fall in a row. At €1,262.20 the shares trade near
+30 times this year’s earnings, a little higher than when we wrote on 14 December. Shell is the other
+half of the index’s year. Its third-quarter adjusted earnings were $10.8 billion, and it kept its quarterly
+buyback at $5 billion, with operating cash flow of $21.0 billion; Brent is up 49% this year at $90.65. In
+euros Shell is up 45.3%, helped by a dollar that is 8.9% stronger.
+
+5.0 Prosus, Adyen, ING, Heineken and Wolters Kluwer
+
+22 Dec:
+−3.2% on
+the bill
+
+Results that mostly
+held
+
+Exhibit B. The latest results of the heavyweights
+
+Company
+
+Period
+
+Headline
+
+Outlook or return
+
+ASML
+
+Q3 2026
+
+sales €11.7bn, +55%
+
+2026 €44-45bn
+
+Shell
+
+Q3 2026
+
+adj. earnings $10.8bn
+
+$5bn buyback
+
+ING
+
+Q3 2026
+
+net €1,850m, +3.5%; CET1 13.3%
+
+€1.9bn distribution
+
+Prosus
+
+H1 to Sep 2026
+
+adj. EPS +12%; aEBITDA $393m
+
+$5bn buyback in FY27
+
+Adyen
+
+Q3 2026
+
+net revenue €738m, +23%
+
+2026 margin ≈ 50%
+
+Heineken
+
+Q3 2026
+
+volume +4.8%; revenue +4.6%
+
+op. profit +2-6%
+
+Wolters Kluwer
+
+9M 2026
+
+organic growth 6%
+
+€500m buyback
+
+Sources: Prosus HY2027 summary financial statements; ING 3Q2026 press release; ASML and Shell as in Andra Markets 2026-237 and
+the Shell third-quarter release as reported by OGJ and AJ Bell; Adyen via Reuters on Euronext; Heineken via Vinetur and the Gleaner;
+Wolters Kluwer nine-month update via GlobeNewswire search results. Secondary where not a company document.
+
+Tencent −39.8%,
+Prosus −34.8%
+
+Prosus fell with Tencent, which is the asset behind most of its value and lost 39.8% in Hong Kong this
+year (Andra Markets 2026-244); Prosus did a little better because it keeps buying its own shares. In the
+half to September adjusted earnings per share rose 12% while group aEBITDA fell 7% to $393
+million, as iFood and Just Eat Takeaway spent on incentives, and Prosus still holds 22.5% of Tencent.
+Since June 2022 it has bought back 998 million shares for $35.3 billion and cut the combined Naspers
+and Prosus discount by 14 points; it plans $5 billion more this financial year. Adyen grew and fell. It
+lost 21.9% on 12 February on a cautious 2026 outlook, gained 16.4% on 13 August when it raised its
+revenue forecast to 21% to 23%, and lost 13.3% on 28 October when it cut its 2026 margin to about
+50% and dropped its medium-term target to fund more investment (Andra Markets 2026-298).
+Exhibit 5. Prosus in Amsterdam and Tencent in Hong Kong in 2026 (31 December 2025 = 100)
+Prosus
+
+same path,
+five points
+apart
+
+Tencent
+
+100
+90
+80
+70
+65
+60
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for PRX.AS (euros) and 0700.HK (Hong Kong dollars), 31 December 2025 to 23 December 2026;
+rebased by Andra Markets. Local currency; the euro fell 8.9% against the dollar, to which the Hong Kong dollar is pegged.
+
+ING: −13.3%
+since 30 Sep
+
+ING earned €1,850 million in the third quarter, 3.5% more than a year earlier, with a 16.3% return on
+tangible equity and fees up 9.3%, and it is 15.6% below its September high. It is returning €1.9 billion:
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DUTCH EQUITIES: THE AEX IN 2026
+
+4 OF 6
+
+$35.3bn of
+shares bought
+
+a buyback of up to €1.65 billion running to April and €0.25 billion in cash on 14 January. Heineken
+had a strong third quarter under its new chief executive, Rafa Oliveira: volume up 4.8% and the
+Heineken brand 9.7%, with guidance of 2% to 6% growth in operating profit kept. Its shares are up
+18.3%, in line with Europe’s brewers (Andra Markets 2026-370). Wolters Kluwer is the year’s round
+trip. It lost 12.7% on 3 February when Anthropic’s plug-ins for legal work set off the AI sell-off in
+information groups (Andra Markets 2026-185) and reached €55.82 in June, then rose 75% as organic
+growth held at 6% and cloud software grew 15%, and it bought back €264 million of shares at an
+average €67.97.
+
+6.0 Valuation
+
+Wolters Kluwer
++75% from June
+
+A premium that is mostly ASML
+
+Exhibit C. Forward price-to-earnings ratios of the main markets, late 2026 (times)
+
+Market
+
+Forward P/E Date
+
+Source
+
+Amsterdam (AEX)
+
+14.4x mid-Nov
+
+Beursgenoten
+
+DAX
+
+14.3x end-Nov
+
+Siblis Research
+
+CAC 40
+
+13.4x end-Nov
+
+Siblis Research
+
+IBEX 35
+
+12.2x end-Nov
+
+Siblis Research
+
+FTSE 100
+
+11.5x end-Nov
+
+Siblis Research
+
+US large caps
+
+17.6x end-Nov
+
+Siblis Research
+
+ASML, 2026 earnings
+
+≈ 30x 23 Dec
+
+Andra Markets 2026-237, updated
+
+Sources: Beursgenoten (8 December 2026); Siblis Research as reported in Andra Markets 2026-313; ASML’s multiple uses about €42 of
+2026 earnings per share from Andra Markets 2026-237 and Wednesday’s price. Measures differ in basis and date and are not directly
+comparable.
+
+ex-ASML:
+near Europe
+
+At about 14.4 times forward earnings Amsterdam trades level with Frankfurt, a point above Paris and
+three below Wall Street. The premium to Europe is mostly ASML, which at about 30 times this year’s
+earnings is a sixth of the index on twice the multiple; without it, the AEX is an oil major, two
+consumer groups, banks and insurers priced roughly like the rest of Europe. The cheap parts are the
+banks and Shell, which pay out most of what they earn, and the dear parts are the information groups
+after their fourth-quarter rally and ASML, whose multiple depends on Washington.
+
+7.0 Our Reading and the Outlook
+keep ASML,
+add ING
+
+Keep the chips, add the payouts
+
+We start 2027 where we ended our ASML report: sold out for 2027, priced for doubt (Andra Markets
+2026-237). A fifth off since September for a company whose order book has not weakened is a buying
+opportunity unless the MATCH Act is signed and enforced on servicing in China, which would reach
+its China service revenue; we would keep ASML and add on a signature. ING at a 13.3% capital ratio,
+returning €1.9 billion, is the cheapest way to own the higher ECB rate. Shell is the hedge the index
+already holds; with Brent at $90 it pays, but it is the share most exposed to a peace. We would not
+chase RELX and Wolters Kluwer after 36% and 44% in a quarter, and we would wait for Adyen’s 2027
+objectives in February. Prosus is a cheaper Tencent with a buyback, and it moves with Tencent’s
+results.
+What is new since our ASML report of 14 December is mostly Washington. The AEX has risen 2.7%
+since then and ASML 3.9%, after a 6.0% gain on Micron’s record quarter on 17 December and the
+3.2% fall on 22 December, when the House vote became known; Shell rose 6.1% with oil. The
+President has not said whether he will sign, and Dutch lawmakers have urged their own government to
+push back against the bill. For the rest of the index the year is closing quietly, at 1.0% below its record.
+In 2027 the AEX will again be a bet on a handful of names: ASML, Shell, Unilever and ING are
+almost half of it, and their results arrive within three weeks of each other from late January.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DUTCH EQUITIES: THE AEX IN 2026
+
+5 OF 6
+
+don’t chase
+RELX, WKL
+since 14 Dec:
+AEX +2.7%
+
+Exhibit D. The calendar for Dutch equities
+
+Date
+
+Event
+
+Why it matters
+
+Late Dec / Jan
+
+President’s decision on the MATCH Act
+
+ASML’s China servicing
+
+14 Jan
+
+ING cash distribution, €0.25bn
+
+part of €1.9bn
+
+Late Jan
+
+ASML Q4 results and 2027 view
+
+orders against the bill
+
+4 Feb
+
+Shell Q4 and capital markets day
+
+buyback pace with Brent at $90
+
+4 Feb
+
+ECB decision, Lagarde’s last
+
+deposit rate 2.75%
+
+February
+
+Adyen H2 results, 2027 objectives
+
+margin after investment
+
+Early Feb
+
+ING and Unilever Q4 results
+
+payouts for 2027
+
+February
+
+Heineken, Wolters Kluwer, RELX full year
+
+the AI question, again
+
+Mid-Mar
+
+AEX quarterly review
+
+weights and capping
+
+Sources: Shell (4 February); ING 3Q2026 release (14 January); Adyen (2027 objectives with H2 results); Andra Markets 2026-276
+(ECB). ASML’s date is an estimate based on its January 2026 timing; other dates marked late or by month are estimates.
+
+Three things would change our reading. A signed MATCH Act enforced on servicing, with no Dutch
+carve-out, would take ASML’s earnings for 2027 down and with them a sixth of the index. A peace that
+took Brent back below $70 would cost Shell, and the index, several points. And a second AI scare in
+February, when the information groups report, would reverse the fourth quarter’s switch. The first is
+the one to watch: in 2026 the AEX was decided by two companies, and in 2027 it may be decided by
+one signature.
+
+reading: two shares made the year, the defensives made the quarter.
+keep asml through the bill, add ing for the payout, hold shell, leave relx
+and wolters kluwer after their rally
+Methodology and Source Notes
+Method. Index and share prices are Yahoo Finance closes (Euronext Amsterdam) to Wednesday 23 December 2026, price only. Index
+weights are from Euronext’s AEX composition at 30 September 2026, read at source; contributions since 30 September are weight
+times price change and ignore the December rebalancing, and the full-year statement that ASML and Shell account for more than half
+the gain uses weights near 15% for each and is approximate, because the index caps and rebalances its weights each quarter. Prosus’s
+HY2027 statements and ING’s 3Q2026 press release were read at source; ASML is as read in Andra Markets 2026-237 and 2026-296.
+Secondary, not checked against the original: the record count and index milestones (Saxo), Shell’s third quarter (OGJ, AJ Bell, NS
+Energy), Adyen’s results and guidance (Reuters via Euronext), Heineken’s trading update (Vinetur, the Gleaner, Quartr), Wolters
+Kluwer’s nine-month update and buyback (company releases as indexed by search), DSM-Firmenich’s results and sale (company
+releases as indexed by search), ING’s miss the MATCH Act vote and the broker estimate (press reports), the Amsterdam valuation and
+Dutch ten-year yield (Beursgenoten) and the other forward multiples (Siblis Research via Andra Markets 2026-313). Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Euronext; Prosus; ING; ASML; Shell; Adyen; Heineken; Wolters Kluwer; dsm-firmenich; Reuters;
+Saxo; Beursgenoten; Siblis Research; Andra Markets 2026-185, 2026-237, 2026-244, 2026-296, 2026-298, 2026-313, 2026-353,
+2026-370 and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+DUTCH EQUITIES: THE AEX IN 2026
+
+6 OF 6
+
+what would
+change it

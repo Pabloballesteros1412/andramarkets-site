@@ -1,0 +1,890 @@
+Andra Markets · Global Markets Research
+Equities · Engineering and Construction
+
+Thematic Research
+Report No. 2026-442 · Thursday, 24 December 2026
+
+Sector Review · Quanta Services, EMCOR, Comfort Systems, MasTec, Sterling Infrastructure and Fluor, closes
+of Wednesday 23 December
+
+The Data-Centre Builders in
+2026: Record Backlogs, Half the
+Gains Given Back
+The contractors who wire, cool and level the ground for data centres have the largest order
+books in their history and have raised their profit forecasts all year. Their shares doubled
+by May and have since lost two-fifths. This report covers backlogs, the hyperscalers’
+spending, power and grid work, labour, results, valuation and what is new since our earlier
+reports.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of the six is up 19.0% in 2026, against 7.8% for the
+Quanta backlog
+$63.7bn
+
+S&P 500, after rising 96.9% to its peak on 6 May; it is 39.6% below that peak. The businesses kept
+growing through the fall. Quanta’s backlog reached $63.7 billion, up 62.7% on a year, Comfort
+Systems’ nearly doubled to $17.8 billion and EMCOR’s data-centre revenue rose 93% in the third
+quarter. Sterling has raised its 2026 earnings guide by 59% since February and Quanta by 39%. The
+shares fell on the customers, not the contractors: the 3 November vote against data centres, the doubts
+over who funds them and a ten-year yield near 5%. Wages in construction now rise 1.6 points faster
+than in the rest of the economy, the widest gap since 2021. The work is booked and the labour is
+scarce; the market prices the builders as if both could vanish together.
+Six-stock basket, 2026
+
+Quanta backlog, 30 Sep
+
+Comfort Systems backlog
+
+Construction wages, Nov
+
++19.0%
+
+$63.7bn
+
+$17.8bn
+
++4.6%
+
+equal-weighted; −39.6%
+from the 6 May peak
+
++62.7% on a year; 1.5
+years of 2026 revenue
+
++90% on a year;
+technology 61% of revenue
+
+on a year; all private jobs
++3.0% (BLS)
+
+basket +19.0%
+S&P +7.8%
+
+from 6 May peak
+−39.6%
+
+Exhibit 1. Quanta, Comfort Systems, Sterling and MasTec against the S&P 500 in 2026 (31 December 2025 = 100),
+with the six-stock basket’s distance from its high
+QUANTA (R1) 158
+
+COMFORT (R1) 129
+
+STERLING (R1) 97
+
+MASTEC (R1) 86
+
+4-5 Nov: the vote
+
+Sterling high $993.74, 4 Jun
+
+Sterling ×3.2
+by 4 June
+
+S&P 500 (R1) 108
+300
+250
+200
+158
+150
+129
+108
+97
+100
+86
+
+0
+
+Six-stock basket from its 2026 high (%)
+
+basket low
+−50.3%, 5 Nov
+
+−20
+−40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. The basket is the equal-weighted average of the six
+companies in this report, each rebased. Lower panel: basket against its running 2026 high (%). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DATA-CENTRE BUILDERS IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+STRL +52.2%
+on 5 May
+
+Doubled by May, two-fifths off since
+
+The builders were the year’s best way to own the data-centre boom until May. Sterling rose 52.2% on 5
+May on its first-quarter results and peaked on 4 June at $993.74, more than three times its opening
+price; the basket peaked on 6 May and held near its high into June, when Comfort Systems reached
+$2,066.51. The second-quarter results of 30 July added another leg, with EMCOR up 19.3% and
+Quanta 17.3% in a day. The autumn took it back. The group fell with the chip makers on 22 October,
+the day Comfort reported a 54% rise in revenue and lost 8.7%, then 9.3% the next day. On 4 and 5
+November, after the vote against data centres (Andra Markets 2026-189), Sterling lost 32.4% in two
+sessions, Comfort 24.9% and Quanta 22.5%, while the S&P 500 fell 2.9%. The basket bottomed on 5
+November, half off its high, and fell again on 10 December, the day of the Fed’s hike and Nscale’s
+paused campus (2026-155).
+
+4-5 Nov:
+STRL −32.4%
+FIX −24.9%
+
+Exhibit 2. Change in 2026 to 23 December: the six, other specialty contractors and the market (%)
+Quanta Services
+Tutor Perini
+Fluor
+Comfort Systems
+APi Group
+EMCOR
+Industrial SPDR (XLI)
+S&P 500
+Sterling
+MasTec
+Primoris
+Dycom
+
++57.5%
++52.2%
++30.7%
++29.4%
++21.2%
++13.1%
++8.7%
++7.8%
+
+power and grid
+beat the
+data hall
+
+−2.6%
+−13.9%
+−39.5%
+−46.8%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Tutor Perini builds civil and building projects; APi Group
+fire-safety systems; Dycom fibre networks; Primoris power and pipeline work. Andra Markets arithmetic.
+
+2.0 Backlogs at Records
+FIX: +$3.8bn
+in one quarter
+
+Every order book up by a fifth or more
+
+Each of the six ended September with the largest order book it has reported. Quanta’s backlog rose
+62.7% to $63.7 billion, of which $51.9 billion is in its Electric segment. Comfort Systems added $3.8
+billion in the quarter alone and now holds $17.8 billion, against $9.4 billion a year earlier. EMCOR’s
+remaining performance obligations rose 47.2% to $18.6 billion, MasTec’s 18-month backlog 46.3% to
+$24.5 billion and Sterling’s signed backlog 61% to $4.1 billion, or $6.1 billion with awards not yet
+signed. Fluor booked $10.9 billion of new work, a quarterly record, but $7.5 billion of it is the second
+phase of LNG Canada. Only Sterling’s signed book shrank in the quarter, at a book-to-burn of 0.9
+times, because customers sign phases later; with unsigned awards it was 1.4.
+
+Fluor: $10.9bn
+awards, a record
+
+Exhibit 3. Backlog or remaining performance obligations, 30 September 2025 and 2026 ($bn)
+30 Sep 2025
+
+30 Sep 2026
+
+Comfort
+×1.9
+
+63.7
+
+60.0
+40.0
+
+39.2
+28.2
+
+34.3
+24.5
+16.8
+
+20.0
+
+12.6
+
+18.6
+
+17.8
+9.4
+2.6
+
+0.0
+
+Quanta
+
+Fluor
+
+MasTec
+
+EMCOR
+
+Comfort
+
+4.1
+
+Sterling
+
+Sources: third-quarter 2026 releases (8-K exhibits 99.1 via SEC EDGAR): Quanta total backlog (non-GAAP; RPO $41.8bn); EMCOR
+remaining performance obligations; MasTec 18-month backlog; Sterling signed backlog (excludes $2.0bn of unsigned awards); Fluor and
+Comfort Systems backlog. Sterling’s year-earlier figure is Andra Markets arithmetic from its reported 61% increase.
+
+3.0 How Much Is Data Centres
+EMCOR network
+& comms +93%
+
+From a third to most of the work
+
+The exposure differs widely. Technology customers, mostly data centres, supplied 60.8% of Comfort
+Systems’ third-quarter revenue, $2.29 billion, double a year earlier. At EMCOR, network and
+communications work, which it says is ‘predominantly’ data centres, rose 93% to $2.03 billion, 36.7%
+of revenue, as cooling scopes grew. Sterling’s E-Infrastructure arm made 83% of its revenue, and it
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DATA-CENTRE BUILDERS IN 2026
+
+2 OF 6
+
+says data centres, chip plants and factories are about 95% of the $7 billion of work it has signed,
+awarded or in design. Quanta and MasTec reach the same customers through the grid: substations,
+transmission and the ‘large load’ connections that tie a campus to the network. Fluor discloses no datacentre figure; its growth is LNG, copper and nuclear. Data centres explain the shares better than the
+backlogs: Sterling and Comfort, the most exposed, are 70.0% and 41.5% below their highs.
+
+Q3 capex
+$201.9bn
+
+The customers’ budgets are intact. The four largest cloud companies spent $201.9 billion on property
+and equipment in the third quarter, twice a year earlier, and guide to roughly $720 to $740 billion for
+2026, against $376 billion in 2025; Alphabet and Amazon say 2027 will cost more (Andra Markets
+2026-178). The doubt is lower down the chain, among the builders who rent capacity to them: Nscale
+paused its West Virginia campus while it seeks financing and CoreWeave borrows at 18% unsecured
+(2026-155, 2026-239). The contractors’ exposure to that tier is not disclosed, and that is what the
+market has marked down.
+
+4.0 Power and the Grid
+Power Delivery
+backlog +74%
+
+The steadier half of the trade
+
+Power work carried the year. Quanta’s Electric segment grew 58.8% in the third quarter to $9.8 billion
+at a 12.6% operating margin, and MasTec’s Power Delivery revenue rose 65.2% with its backlog up
+74%, helped by Superior Group, the large-load electrical contractor it bought in July. US construction
+spending on power reached an annual rate of $194.4 billion in October, 12.6% more than a year earlier.
+PJM’s auction of 22 December fell 16,313 megawatts short of its reliability target (2026-374), which
+means more plants and lines to build. Utilities pay on regulated budgets, not on AI revenue, which is
+why Quanta, up 57.5%, has held up best of the data-centre names.
+
+5.0 Labour Is the Limit
+job openings
+310k in Sep
+
+Fluor: LNG,
+mining, none
+disclosed
+
+power building
++12.6% y/y
+
+Wages up 4.6%, workers up 1.1%
+
+The constraint is people. Construction employment was 8.37 million in November, only 93,000 or
+1.1% more than a year earlier, while average hourly earnings rose 4.6% to $42.11, against 3.0% for all
+private workers; the gap of 1.6 points is the widest since 2021. Job openings reached 310,000 in
+September, the most this year. The contractors manage it by moving crews: Quanta calls its craft
+workforce ‘fungible’ across markets, Sterling moved crews from roads to data centres and MasTec kept
+idle pipeline crews on payroll through permit delays, which cut that segment’s margin by 5 points.
+Scarce labour protects margins on work already won, and caps how fast backlog can turn into revenue.
+
++93k jobs
+in a year
+
+Exhibit 4. Average hourly earnings, construction against all private employees, January 2022 to November 2026 (%
+change on a year)
+Construction
+
+gap +1.6 pts,
+widest
+since 2021
+
+All private
+
+6.0
+5.0
+4.6
+
+4.0
+3.0
+2022
+
+3.0
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: US Bureau of Labor Statistics, Current Employment Statistics, via FRED (CES2000000003, CES0500000003), monthly,
+seasonally adjusted. Year-on-year changes by Andra Markets.
+
+deals buy
+crews
+
+Acquisitions are partly purchases of labour. Quanta closed five deals in the first nine months, including
+a Texas engineering and fabrication firm of about 320 people and a maker of steel poles with 270;
+MasTec bought Superior Group in July and Murphy Corporation, a mechanical contractor with about
+$775 million of revenue, in November; Sterling agreed on 18 December to buy Birdsong, a site
+contractor across Mississippi, Tennessee and Alabama, to add ‘execution capacity’. Comfort Systems
+says plainly that labour management and utilisation ‘have the most impact on our project
+performance’, and its 16.6% operating margin shows what a full crew on a data hall earns. A
+contractor’s backlog is only as good as the crews it can staff; those who own them can choose the
+work, and price it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DATA-CENTRE BUILDERS IN 2026
+
+3 OF 6
+
+6.0 Results and Guidance
+
+Raised all year, bar two
+
+Exhibit B. Third quarter 2026 and full-year guidance
+
+Company
+
+Revenue
+
+Change
+
+Margin
+
+EPS* 2026 guide
+
+Quanta Services
+
+$12.01bn
+
++57.4%
+
+8.5% op.
+
+$6.06 EPS $17.90-18.30
+
+EMCOR
+
+$5.54bn
+
++28.8%
+
+10.5% op.*
+
+$9.60 EPS $34.50-35.50
+
+Comfort Systems
+
+$3.77bn
+
++53.7%
+
+16.6% op.
+
+MasTec
+
+$5.15bn
+
++29.9%
+
+9.4% EBITDA*
+
+$2.96 EPS $8.92-9.30
+
+Sterling
+
+$1.56bn
+
++127%
+
+21.7% EBITDA*
+
+$7.58 EPS $21.70-21.96
+
+Fluor
+
+$3.72bn
+
++10%
+
+6.7% segment*
+
+$13.91 GAAP no guidance
+
+$0.77 EBITDA* $500-525m
+
+Sources: company releases and Forms 10-Q for the quarter to 30 September 2026 via SEC EDGAR: Comfort Systems (22 October),
+Sterling (28 October), Quanta, EMCOR and MasTec (29 October), Fluor (6 November). *Adjusted or non-GAAP, as each company
+defines it. Comfort’s revenue growth is Andra Markets arithmetic from its 10-Q sector table; organic growth was 25.5% at EMCOR and
+70% at Sterling.
+
+Exhibit 5. Change in the midpoint of 2026 guidance, February to October (%; adjusted EPS, Fluor adjusted
+EBITDA)
+60.0%
+
+Fluor: Mexico
+JV sold
+
++58.8%
++39.2%
+
+40.0%
+
++23.9%
+
+20.0%
+
++8.5%
+
+0.0%
+−7.7%
+
+Sterling
+
+Quanta
+
+EMCOR
+
+MasTec
+
+Fluor (EBITDA)
+
+Sources: fourth-quarter 2025 releases (February 2026) and third-quarter 2026 releases, 8-K exhibits via SEC EDGAR. EMCOR’s
+February guide was GAAP diluted EPS and its October guide excludes a $0.56 impairment. Comfort Systems gives no guidance. Andra
+Markets arithmetic.
+
+FIX buybacks
+$1.89bn
+
+The forecasts rose all year for the data-centre names and less for the rest. Quanta now expects revenue
+of $41.3 to $41.6 billion, against $33.25 to $33.75 billion in February, and sees ‘strong double-digit’
+earnings growth in 2027. Comfort Systems gives no guidance but bought back 1.55 million shares for
+$1.89 billion this year to 16 November, topping up its authorisation twice in the November fall.
+MasTec is the laggard: its communications revenue fell 11.8% as customers deferred spending, and its
+shares lost 18.9% on 31 July. Fluor cut its EBITDA guide after selling its Mexican joint venture and
+has bought back $1.1 billion of shares, funded by its NuScale stake.
+
+7.0 Valuation
+
+From 11 to 31 times next year
+
+Sterling
+13.7x guide
+
+The spread in multiples is wider than the spread in growth. On their own 2026 guidance Quanta trades
+at 36.7 times earnings, MasTec at 20.5, EMCOR at 19.8 and Sterling at 13.7, though Sterling grew
+fastest and raised its guide most. On analysts’ 2027 estimates the range is 10.8 times for Sterling to
+30.5 for Quanta, with Comfort at 17.9 and EMCOR at 16.9. The market pays for regulated grid
+customers and marks down the companies most tied to data-centre sites. Sterling’s discount prices a
+cliff in data-centre site work; its signed backlog covers less than a year of revenue, against 1.5 years at
+Quanta.
+
+Fluor cash
+≈ half its value
+
+Cash flow and balance sheets separate them further. Comfort Systems generated $2.54 billion of
+operating cash in nine months and held $2.16 billion of cash against $50 million of debt at September;
+EMCOR generated $1.09 billion and added $500 million to its buyback; Quanta expects $2.5 to $3.0
+billion of free cash flow this year, after $1.2 billion in the third quarter alone, and sold $2.0 billion of
+notes in August. Sterling carries almost no debt, so the $325 million of cash for Birdsong is easily
+financed. MasTec is the borrower: $4.2 billion of debt at September before the $1.25 billion Murphy
+loan, now refinanced with notes at 5.875% and 6.25%. Fluor holds $3.1 billion of cash, nearly half its
+market value, and is still buying back shares. The cheapest stocks are not the weakest balance sheets,
+which is part of our case for Sterling.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MTZ comms
+−11.8%
+
+THE DATA-CENTRE BUILDERS IN 2026
+
+4 OF 6
+
+Quanta
+36.7x guide
+
+MasTec debt
+$4.2bn +
+$1.25bn
+
+Exhibit C. The six at the close of 23 December 2026
+
+Company
+
+Close
+
+2026
+
+From high
+
+Market value
+
+P/E, guide
+
+P/E, 2027 cons.
+
+Quanta Services
+
+$664.85
+
++57.5%
+
+−15.3%
+
+$100bn
+
+36.7x
+
+30.5x
+
+Comfort Systems
+
+$1,207.88
+
++29.4%
+
+−41.5%
+
+$42bn
+
+23.7x (cons.)
+
+17.9x
+
+EMCOR
+
+$691.94
+
++13.1%
+
+−26.7%
+
+$30bn
+
+19.8x
+
+16.9x
+
+MasTec
+
+$187.12
+
+−13.9%
+
+−57.2%
+
+$15bn
+
+20.5x
+
+15.1x
+
+Sterling
+
+$298.25
+
+−2.6%
+
+−70.0%
+
+$9.1bn
+
+13.7x
+
+10.8x
+
+Fluor
+
+$51.78
+
++30.7%
+
+−9.9%
+
+$6.6bn
+
+19.1x (cons.)
+
+16.0x
+
+Sources: Yahoo Finance closes; ‘from high’ is from the highest close of 2026. P/E on guide: midpoint of 2026 adjusted EPS guidance
+(EMCOR non-GAAP); Comfort Systems and Fluor give no EPS guide, so 2026 consensus is used. Consensus EPS from Yahoo Finance
+(analysts’ estimates, secondary). Shares from the cover pages of the Q3 Forms 10-Q (Fluor: Yahoo Finance, after buybacks). Andra
+Markets arithmetic.
+
+8.0 What Is New Since Our Earlier Reports
+basket +10.2%
+since 10 Dec
+
+Since 11 December
+
+Our reports on the hyperscalers’ bill and on power (Andra Markets 2026-178 and 2026-189) set out the
+spending and the backlash; our report on electrical equipment (2026-374) covers the suppliers whose
+transformers and switchgear these contractors install. Since 10 December the basket has recovered
+10.2%, and the contractors have used the fall to buy capacity rather than to retreat.
+Exhibit D. What is new since our earlier reports
+
+Then
+
+Now
+
+Source
+
+Basket −50.3% from high (5 Nov)
+
+−39.6%; +10.2% since 10 Dec
+
+Yahoo Finance
+
+MasTec: no mechanical arm
+
+Murphy bought for $1.25bn, 20 Nov
+
+MasTec 8-K
+
+MasTec term loan due 2027
+
+$1.5bn notes, 5.875% and 6.25%
+
+MasTec, 30 Nov
+
+Sterling: site work in the South
+
+Birdsong, $405m, close Q1 2027
+
+Sterling, 18 Dec
+
+PJM 2029/30 auction pending
+
+16,313 MW short of target
+
+PJM, 22 Dec
+
+Comfort: CFO Bill George
+
+Julie Shaeff after the 10-K
+
+Comfort 8-K/A, 18 Dec
+
+Sources: Andra Markets 2026-155, 2026-178, 2026-189, 2026-239 and 2026-374; MasTec 8-Ks of 20 November and 1 and 7 December
+2026 and its release of 20 November on Murphy (Business Wire); Sterling 8-K of 18 December; Comfort Systems 8-Ks of 22 October, 5
+and 17 November and 18 December; PJM release of 22 December.
+
+9.0 Three Ways 2027 Can Go
+grid work:
+the cushion
+
+Who is exposed to whom
+
+Backlogs make most of 2027 revenue visible; the open question is margin and 2028. If the large cloud
+companies raise spending and their tenants keep borrowing, backlogs grow again and the most-sold
+names recover fastest. If independent builders stall, as Nscale did, site and mechanical work slows first
+and Sterling and Comfort feel it before Quanta. Only a cut in the hyperscalers’ own budgets would hit
+the whole group, and even then the utilities’ grid programmes would carry Quanta and MasTec.
+Exhibit E. Three cases for 2027
+
+Case
+
+What it takes
+
+Most exposed
+
+Shares
+
+Build-out holds
+
+budgets up; tenants funded
+
+none
+
+Sterling, Comfort lead
+
+Tenants stall
+
+Nscale-type pauses spread
+
+Sterling, Comfort
+
+Quanta, EMCOR hold
+
+Budgets cut
+
+hyperscalers cut 2027 capex
+
+all but Fluor
+
+grid work cushions
+
+Source: Andra Markets assumptions, not company or consensus forecasts; spending as in Andra Markets 2026-178, Nscale in 2026-155.
+
+10-year
+5.02%
+
+Two forces outside the order books will set the multiple. The ten-year Treasury yield was 5.02% on 22
+December, against 4.18% at the start of the year (Andra Markets 2026-293), which raises the cost of
+every campus financed with debt. And the politics of power prices, which turned the 3 November vote
+against data centres, now reach the permits and connection queues these contractors depend on.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DATA-CENTRE BUILDERS IN 2026
+
+5 OF 6
+
+Neither shows up in a backlog until a project is delayed, which is why we weight the grid work of
+utilities above the site work of developers.
+
+10.0 Our Reading
+prefer EMCOR
+and Sterling
+
+watch: signed
+backlog, wages
+
+Buy the backlog the market doubts
+
+We prefer EMCOR and Sterling. EMCOR at under 17 times next year’s earnings has the broadest
+book, a balance sheet with buybacks and data centres at about a third of revenue. Sterling at about 11
+times prices a collapse in its main market that its customers’ budgets do not show, and Birdsong adds
+capacity at the bottom. Quanta is the best business in the group and is priced for it. Comfort Systems is
+cheaper than its growth but the most concentrated. MasTec needs pipeline and communications to
+recover. The view breaks if the cloud companies cut 2027 budgets; it strengthens if February’s guides
+show backlogs still rising.
+Three things in the February results would change the view. First, whether Sterling converts its $2.0
+billion of unsigned awards into signed contracts, which would answer the market’s doubt in one
+number. Second, whether Comfort Systems and EMCOR still grow their technology work faster than
+revenue, which would show that the autumn sell-off was about financing, not demand. Third, margins:
+wages rising 4.6% a year are covered by pricing only while demand outruns crews. A contractor that
+starts to discount to keep its crews busy is the first sign of the cycle turning, and none has done so yet.
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+31 Dec 2026
+
+MasTec lead director Robert Dwyer retires
+
+board change
+
+Late Jan 2027 (est.)
+
+Cloud companies’ Q4 results and 2027 capex
+
+the customers’ budgets
+
+8 Jan 2027 (est.)
+
+December payrolls (BLS)
+
+construction jobs and wages
+
+Q1 2027
+
+Sterling closes Birdsong
+
+site capacity in the South
+
+18 Feb 2027
+
+Quanta and Comfort Systems Q4 (est.)
+
+first 2027 guides; FIX CFO hand-over
+
+19 Feb 2027
+
+Fluor Q4 (est.)
+
+2027 guide after LNG Canada
+
+24-25 Feb 2027
+
+Sterling, EMCOR, MasTec Q4 (est.)
+
+signed backlog; 2027 guides
+
+Sources: Yahoo Finance earnings calendar (dates marked est. are not confirmed by the companies); MasTec 8-K of 22 December 2026;
+Sterling release of 18 December 2026.
+
+reading: the backlogs are records and the shares are two-fifths off
+their highs. the market prices the customers’ financing, not the
+contractors’ work; prefer emcor and sterling, hold quanta
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 results releases and Forms 10-Q of Quanta Services, EMCOR, Comfort
+Systems USA, MasTec, Sterling Infrastructure and Fluor, their fourth-quarter 2025 releases for the February guidance, and their 8-Ks
+on acquisitions, financing, buybacks and management changes (SEC EDGAR), and on BLS employment, earnings and job-openings
+data and Census construction spending via FRED. The description of Murphy Corporation’s revenue and earnings is from MasTec’s
+announcement as reported by RTTNews and others; Sterling’s sector share is its own estimate. 2026 and 2027 consensus EPS and
+Fluor’s share count are from Yahoo Finance and are secondary. Hyperscaler spending is as compiled in Andra Markets 2026-178 and
+the PJM shortfall as in 2026-374. Share prices are Yahoo Finance closes to 23 December 2026. Multiples, the basket, drawdowns,
+rebased series and year-on-year changes are Andra Markets arithmetic; the three cases in Exhibit E are our assumptions, not forecasts
+by the companies or by analysts. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Quanta Services, EMCOR, Comfort Systems USA, MasTec, Sterling Infrastructure, Fluor (SEC EDGAR: 8-K, 10Q); US Bureau of Labor Statistics and US Census Bureau via FRED; Yahoo Finance; RTTNews; Andra Markets 2026-155, 2026-178,
+2026-189, 2026-239 and 2026-374.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DATA-CENTRE BUILDERS IN 2026
+
+6 OF 6
+
+Quanta:
+quality, priced

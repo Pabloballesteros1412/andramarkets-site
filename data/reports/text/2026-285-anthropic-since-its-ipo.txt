@@ -1,0 +1,917 @@
+Andra Markets · Global Markets Research
+US Equities · Artificial Intelligence
+
+Thematic Research
+Report No. 2026-285 · Tuesday, 22 December 2026
+
+Analysis · The final prospectus, the 25 November 8-K and five weeks of trading
+
+Anthropic Since Its IPO: Up
+79%, Worth $2 Trillion, and the
+Unlocks Have Begun
+Anthropic has traded for five weeks. The shares have been below the $83 offer price and
+close to twice it, the company is worth about as much as Broadcom, and the first of a long
+series of lock-up releases has passed. This report reads the price, the revenue, the losses,
+the compute bill, the money raised since the listing, the index funds and the valuation
+against Nvidia and the cloud giants.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Anthropic closed on Monday at $148.50, 78.9% above its $83 offer price and
+
+run-rate
+$71bn → $81bn
+in October
+
+the best performer of the year’s large technology listings; SpaceX is 12.4% above its offer and
+Cerebras 23.6% below. The road was not straight: the shares closed at $81.91 on 24 November, below
+the offer, and at a record $155.07 on Friday, the eve of their entry into the Nasdaq-100. The final
+prospectus shows revenue of $17.0 billion in the third quarter, 12 times a year earlier, and a run-rate of
+$81 billion at the end of October, but also an operating loss of $567 million and $900.9 billion of
+committed spending, mainly on compute. The listing raised $119.5 billion with the over-allotment and
+the chipmakers’ placement, and Anthropic is reported to be negotiating a $17 billion loan to buy Nvidia
+chips. At about $2.0 trillion, 24 times its October run-rate, the price assumes that revenue keeps
+compounding while 3 billion locked shares come free before the end of May.
+ANT against the $83 offer
+
+Revenue, Q3 2026
+
+Committed spending
+
+Market value, 21 Dec
+
++78.9%
+
+$17.0bn
+
+$900.9bn
+
+≈$1.99tn
+
+$148.50 on 21 Dec; record
+$155.07 on 18 Dec; low
+close $81.91 on 24 Nov
+
+×12.3 on a year; run-rate
+$81bn at 31 Oct
+
+$70.7bn due within 12
+months; $451.6bn by 2030
+
+13.37bn shares; 24.5x the
+October run-rate
+
+ANT +78.9%
+vs $83 offer
+
+$119.5bn
+raised
+
+Exhibit 1. Anthropic against its $83 offer, the Nasdaq-100, Nvidia and the S&P 500 (= 100), and ANT volume
+ANTHROPIC (R1) 179
+
+NASDAQ-100 (R1) 103
+
+NVIDIA (R1) 94
+
+record close $155.07
+
+S&P 500 (R1) 100
+
+24 Nov:
+$81.91, below
+the offer
+
+179
+
+175
+150
+125
+
+offer $83
+
+103
+100
+100
+94
+
+18 Dec:
++12.8% on
+566m shares
+
+75
+
+ANT volume (million shares)
+500
+
+23 Nov
+
+30 Nov
+
+YAHOO FINANCE, DAILY, 18NOV2026-21DEC2026
+
+7 Dec
+
+14 Dec
+
+0
+21 Dec
+
+Andra Markets
+
+Source: Yahoo Finance daily closes and volumes to 21 December 2026; Anthropic indexed to its offer price, the others to 18 November
+closes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC SINCE ITS IPO
+
+1 OF 6
+
+1.0 Five Weeks of Trading
+6 sessions,
++33%
+
+From $81.91 to $155.07
+
+Anthropic’s first trade on 19 November was at $111.50 and its first close $97.17 (Andra Markets 2026130). The rest of November was a test of the offer. The shares fell for three sessions with the AI trade,
+closed at $81.91 on 24 November and touched $73.85 the next day, then rose 11% in the half session
+after Thanksgiving and 16% on 30 November. December belonged to the buyers. The shares closed at
+$121.64 on 11 December, the last close our IPO review used (2026-197), rose on each of the next five
+sessions and closed at a record $155.07 on Friday 18 December, up 12.8% in a day on 566 million
+shares, four times the volume of the day before, as index funds prepared to buy. On Monday, the day
+the stock entered the Nasdaq-100, it fell 4.2% to $148.50. Over the five weeks Anthropic has risen
+79% from its offer while Nvidia, a supplier and shareholder, fell 6% from its 18 November close and
+the S&P 500 was flat. Since the first day the stock has moved by more than 10% in a session three
+times, all of them up, and 5.2 billion shares have changed hands in 22 sessions, more than four times
+the 1,127 million sold in the offering, a sign of how much of the trading is short-term and of how thin
+the free float still is.
+Exhibit 2. The year’s large technology listings: price on 21 December against the offer price (%)
++78.9%
+
+Anthropic (Nov 2026, $83)
++37.2%
+
+CoreWeave (Mar 2025, $40)
++12.4%
+
+SpaceX (Jun 2026, $135)
+
+the best
+of the
+year’s
+listings
+
++11.7%
+
+Quantinuum (Jun 2026, $60)
+−11.8%
+
+SK hynix US shares (Jul 2026, $149)
+Cerebras (May 2026, $185)
+
+21 Dec:
+−4.2% on
+entry day
+
+−23.6%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Sources: Yahoo Finance closes of 21 December 2026; offer prices from the Anthropic final prospectus and, for the others, Renaissance
+Capital and Seeking Alpha as listed in Andra Markets 2026-197. CoreWeave listed in March 2025 at $40 and is shown for comparison.
+
+Exhibit A. Anthropic and the other large 2026 listings at the close of 21 December
+
+Company
+
+Listed
+
+Offer ($)
+
+First close ($)
+
+21 Dec ($)
+
+vs offer
+
+vs first close
+
+Anthropic (ANT)
+
+19 Nov
+
+83
+
+97.17
+
+148.50
+
++78.9%
+
++52.8%
+
+SpaceX (SPCX)
+
+12 Jun
+
+135
+
+160.95
+
+151.77
+
++12.4%
+
+−5.7%
+
+SK hynix US shares (SKHY)
+
+10 Jul
+
+149
+
+168.01
+
+131.37
+
+−11.8%
+
+−21.8%
+
+Cerebras (CBRS)
+
+14 May
+
+185
+
+311.07
+
+141.38
+
+−23.6%
+
+−54.6%
+
+Quantinuum (QNT)
+
+4 Jun
+
+60
+
+60.38
+
+67.00
+
++11.7%
+
++11.0%
+
+Sources: Yahoo Finance daily closes; offer prices as in Exhibit 2. Andra Markets arithmetic.
+
+2.0 Revenue: Twelve Times a Year Earlier
+Q3 2026
+$16,956m
+
+$81bn run-rate
+
+The final prospectus of 18 November carries the numbers investors bought. Revenue was
+$16.96 billion in the third quarter, up from $1.38 billion a year earlier, and $33.2 billion in nine
+months, seven times all of 2025. Revenue rose by $2.7 billion in the first quarter of 2026, $6.8 billion
+in the second and $5.4 billion in the third. The company’s own run-rate, the last 28 days of usage fees
+plus monthly subscriptions, multiplied to a year, was about $71 billion on 30 September and $81
+billion on 31 October. That is the last figure Anthropic has published. An expert call relayed by a sellside analyst put it near $90 billion at the end of November, and The Information has written of $100
+billion by the year end; neither is a company figure. The quality of the base matters as much as its size:
+about 80% is usage paid by the token, about half is sold through the Amazon, Google and Microsoft
+clouds, and the top five customers bought about a quarter of it (Andra Markets 2026-86). Anthropic
+reports for the first time as a public company early next year, and the date matters to every holder of
+locked shares.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC SINCE ITS IPO
+
+2 OF 6
+
++$10bn of
+run-rate in
+one month
+
+Exhibit 3. Anthropic’s revenue by quarter ($ million)
+
+x12.3
+in a year
+
+16,956
+
+15,000
+11,555
+
+10,000
+4,731
+
+5,000
+0
+
+376
+
+787
+
+1,382
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+2,040
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Anthropic final prospectus (Form 424B4, 18 November 2026), quarterly consolidated statements of operations, via SEC EDGAR.
+
+Exhibit B. Anthropic’s run-rate revenue: what the company has said and what has been reported
+
+Date
+
+Run-rate Source
+
+Status
+
+Early May 2026
+
+> $47bn company post
+
+company figure
+
+End of July 2026
+
+> $65bn Bloomberg, one source
+
+reported
+
+30 Sep 2026
+
+≈ $71bn final prospectus
+
+company figure
+
+31 Oct 2026
+
+≈ $81bn final prospectus
+
+company figure
+
+End of Nov 2026
+
+≈ $89-91bn expert call via an analyst
+
+unconfirmed
+
+Sources: Anthropic final prospectus (Form 424B4); Bloomberg and Axios (August); Crypto Briefing (November estimate). Run-rate is an
+operating metric, not GAAP revenue or a forecast.
+
+3.0 Losses and the Compute Bill
+compute =
+58% of Q3
+revenue
+
+$900.9bn committed
+
+Anthropic has made an operating profit in one quarter of the past seven: $974 million in the second.
+The third returned to a loss of $567 million as compute and infrastructure costs rose to $9.9 billion,
+58% of revenue, and other operating costs to $3.6 billion, which include about $2 billion of non-cash
+charges for its donation-matching programme (2026-86). Net losses are far larger and almost all
+accounting: $23.3 billion in the third quarter, of which $21.9 billion was the rising fair value of
+convertible notes, derivatives and SAFEs, instruments that converted into shares at the listing. The
+cash side is better: operations generated $6.6 billion in nine months. The obligation that matters is
+compute. The final prospectus puts committed spending at $900.9 billion, up from $895.4 billion in the
+2 November amendment, with $70.7 billion due in the next twelve months and $451.6 billion before
+the end of 2030. Against that Anthropic held $131.9 billion of cash and short-term investments on 30
+September and $14.8 billion of undrawn credit, before the listing. It also warns that a growing share of
+compute will be bought as capital spending paid in advance, and that net cash used in operating and
+investing activities will be ‘significant’ for the foreseeable future.
+
+net loss 4Q
+−$120.9bn,
+mostly
+non-cash
+
+Exhibit 4. Anthropic’s GAAP operating income or loss by quarter ($ million)
+
+one profitable
+quarter in
+seven
+
++974
+
+1,000
+0
+−1,000
+
+−935
+
+−567
+−1,200
+−1,667
+
+−2,000
+−3,000
+
+−3,089
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+−2,836
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Anthropic final prospectus (Form 424B4), quarterly consolidated statements of operations. Q3 2025 includes the $1.5 billion
+Bartz copyright settlement.
+
+4.0 The Money Raised Since the Listing
+greenshoe:
+147m shares,
+$12.2bn
+
+Equity, then debt
+
+The listing turned out bigger than first reported. The 8-K of 25 November shows the underwriters
+bought all 147 million shares of their option, so the IPO sold 1,127 million shares at $83, 1,103 million
+of them new, and with 313 million non-voting Class N shares sold to AMD, Broadcom, Google,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC SINCE ITS IPO
+
+3 OF 6
+
+Micron, Microsoft, Nvidia and TSMC raised about $119.5 billion before fees, against $107.3 billion
+before the option (2026-130). About $4.3 billion goes to pay tax on employee share units that settled at
+the listing. Equity is now being followed by debt. Bloomberg reported on 16 December that Anthropic
+is in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and
+Blackstone arranging, the first deal under the $500 billion financing framework Nvidia has built with
+Wall Street; Semafor added that Nvidia would support a quarter of it by backing the chips’ value.
+Nothing has been signed. The same week showed why such support is needed: Nscale paused work on
+a West Virginia campus built for Anthropic until it can finance it (2026-155). Anthropic has cash; its
+builders need credit, and the chipmakers are lending theirs.
+
+$17bn loan:
+25% backed
+by Nvidia?
+
+Exhibit C. Capital raised at and since the listing
+
+Date
+
+Instrument
+
+Amount Note
+
+18 Nov
+
+IPO, 980m Class A shares at $83
+
+$81.3bn 956m new, 24m from sellers
+
+20 Nov
+
+Over-allotment, 147m shares
+
+$12.2bn exercised in full
+
+20 Nov
+
+Class N placement, 313m shares
+
+$26.0bn seven chip and cloud companies
+
+Total at the listing
+
+$119.5bn before fees; 8-K of 25 Nov
+
+Since 16 Dec
+
+Loan to buy Nvidia chips (talks)
+
+≈ $17bn reported; Nvidia backs 25%
+
+Available
+
+Revolving credit facility
+
+$14.8bn undrawn at 30 Sep
+
+Sources: Anthropic final prospectus and Form 8-K of 25 November 2026 via SEC EDGAR; Bloomberg (16 December) and Semafor (17
+December) for the loan talks, as reported by ValueAdd VC and others.
+
+5.0 Index Funds: In Everywhere but the S&P 500
+≈$12.7bn of
+Nasdaq-100
+buying (JPM)
+
+Nasdaq-100 from 21 Dec
+
+Rules written for giant listings brought Anthropic into the main index families within five weeks.
+MSCI added it to its large-cap indexes at the close of 30 November, Russell to its US indexes on 14
+December, and FTSE’s All-World series and the Nasdaq-100 on 21 December, the latter through the
+fast-entry rule Nasdaq adopted in May, which waives the usual three-month wait and caps a low-float
+company’s weight at three times the value of its free float. J.P. Morgan estimated about $12.7 billion of
+buying by funds that track the Nasdaq-100, and Friday’s volume shows much of it was done before the
+open on Monday. The S&P 500 is different. S&P kept its rules in June, so a company needs about
+twelve months of trading, a float of at least 10% and positive GAAP earnings over the last four
+quarters combined and in the latest one. Anthropic meets none of the three yet: it has traded for five
+weeks, the Class A shares sold in the offering are 8.4% of the 13.37 billion outstanding, and its net loss
+over the four quarters to September was $120.9 billion. The earliest date on which all three tests could
+be met is around November 2027, after the fair-value charges have dropped out of four quarters of
+results.
+
+6.0 The Lock-Up Calendar
+15 Dec:
+303m freed,
+shares +4.9%
+
+Staged, not a cliff
+
+Our IPO review estimated the first large release of shares in May 2027 (2026-197). The final
+prospectus shows a staged calendar instead. Non-founder staff and directors could sell up to 10% of
+their locked shares, up to 315 million, from the first day. Other holders get tranches on fixed dates: up
+to 303 million shares on 15 December and again on 5 January, and 353 million on 19 January and 2
+February. The large step comes two trading days after Anthropic publishes its 2026 annual results, up
+to 1.7 billion shares, followed by five tranches of 480 million every two weeks. Up to 3.0 billion more
+come free after first-quarter 2027 results or on 17 May 2027, whichever is first, and the founders and
+the largest holders stay largely locked until the third-quarter results or 18 November 2027. The 313
+million placement shares sit outside the lock-ups but are restricted securities. The first test passed well:
+on 15 December the shares rose 4.9% to a record, as SpaceX’s had risen 5.4% when its main release
+freed up to 797.6 million shares on 8 December (2026-197). Most of the supply is tied to results dates,
+so each early report is also a release date.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+S&P 500:
+not before
+Nov 2027
+
+ANTHROPIC SINCE ITS IPO
+
+4 OF 6
+
+17 May 2027:
+180th day
+
+Exhibit 5. Shares that become eligible for sale under the lock-up schedule, up to the 180th day (million, Class A and
+Class N)
+3,000
+
+3,000
+2,400
+
+2,000
+
+the big
+step: the
+first annual
+results
+
+1,700
+
+1,000
+
+0
+
+315
+
+303
+
+303
+
+353
+
+353
+
+19 Nov
+
+15 Dec
+
+5 Jan
+
+19 Jan
+
+2 Feb
+
+FY26 + 2
+
++13 to +69
+
+Q1 or 180th day
+
+Source: Anthropic final prospectus (Form 424B4), ‘Shares Eligible for Future Sale’. Maximum amounts; ‘FY26 + 2’ is the second trading
+day after the 2026 annual results, not yet dated; ‘+13 to +69’ is five tranches of 480 million each; ‘Q1 or 180th day’ is the earlier of the
+first-quarter 2027 results and 17 May 2027.
+
+7.0 Valuation Against Nvidia and the Cloud Giants
+ANT 29.3x
+NVDA 7.3x
+
+29 times revenue
+
+At $148.50 Anthropic is worth about $1.99 trillion on the 13.37 billion shares outstanding after the
+listing, more than Broadcom or Meta and about 58% of Nvidia. That is 29 times its third-quarter
+revenue annualised and 24.5 times the October run-rate. Nvidia, which sells the chips and earned a
+67% operating margin on them, trades at 7.3 times its annualised third quarter; Microsoft at 9.2 times,
+Alphabet at 7.0, Meta at 7.2 and Amazon at 3.6. The comparison flatters no one: Anthropic is the only
+company in the group growing twelve-fold, and the only one losing money on operations. Its value
+now sits on its shareholders’ books. Amazon’s 1.92 billion shares are worth about $285 billion and
+Alphabet’s 1.79 billion about $266 billion, on reported share counts, which will flatter both companies’
+fourth-quarter profits. The premium buys growth, not profit: if the run-rate reached $100 billion at the
+year end, the multiple would fall to 20 times, still more than twice Microsoft’s.
+Exhibit 6. Market value as a multiple of the latest quarter’s revenue, annualised (x)
+
+13.5x
+
+Broadcom
+9.2x
+
+Microsoft
+Nvidia
+
+7.3x
+
+Meta
+
+7.2x
+
+Alphabet
+
+7.0x
+
+Amazon
+0.0x
+
+twice
+Broadcom’s
+multiple
+
+29.3x
+
+Anthropic
+
+3.6x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+30.0x
+
+Sources: Yahoo Finance closes of 21 December 2026; latest quarterly revenue and share counts from each company’s filings via SEC
+EDGAR (Anthropic 424B4 and 8-K; Nvidia, Microsoft, Amazon and Broadcom 10-Q covers; Alphabet and Meta as in Andra Markets
+2026-266 and 2026-228). Andra Markets arithmetic.
+
+Exhibit D. Anthropic against Nvidia and the largest cloud companies, 21 December 2026
+
+Company
+
+Price ($)
+
+2026 change
+
+Value ($bn)
+
+Last-quarter revenue
+
+Value / revenue (x)
+
+Anthropic
+
+148.50
+
++78.9% on offer
+
+1,985
+
+$17.0bn, ×12.3
+
+29.3
+
+Nvidia
+
+141.44
+
+−24.2%
+
+3,395
+
+$115.8bn, +103%
+
+7.3
+
+Microsoft
+
+458.76
+
+−5.1%
+
+3,407
+
+$92.3bn, +19%
+
+9.2
+
+Alphabet
+
+290.16
+
+−7.3%
+
+3,567
+
+$127.6bn, +25%
+
+7.0
+
+Amazon
+
+269.62
+
++16.8%
+
+2,915
+
+$201.9bn, +12%
+
+3.6
+
+Meta
+
+722.49
+
++9.5%
+
+1,863
+
+$64.6bn, +26%
+
+7.2
+
+Broadcom
+
+399.79
+
++15.5%
+
+1,913
+
+$35.4bn, +97%
+
+13.5
+
+Sources: Yahoo Finance; company filings via SEC EDGAR; Andra Markets 2026-224, 2026-227, 2026-228, 2026-229 and 2026-266 for
+the quarters. Price change since 31 December 2025, except Anthropic. Values use the latest reported share counts; Alphabet is priced on
+the Class A shares.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC SINCE ITS IPO
+
+Amazon’s
+stake ≈$285bn
+
+5 OF 6
+
+8.0 What to Watch
+5 Jan:
+303m more
+
+Unlocks, the loan, the first results
+
+Three things will set the price in the first months of 2027. The first is supply: tranches of 303 and 353
+million shares fall due on 5 and 19 January and 2 February, and the large release follows the annual
+results, whose date Anthropic has not set. The second is financing: whether the $17 billion loan is
+signed, on what terms and with how much of Nvidia’s support, and whether Nscale closes the funding
+for its campus in the first quarter as it expects. The third is the first report as a public company: a runrate above $90 billion at the end of December, with the operating margin back above zero, would
+answer the question the valuation asks. We would not chase the stock into the unlocks. Anthropic is the
+strongest business among the year’s listings and its revenue still compounds, but at 24 times run-rate,
+with most of its shares still locked up and about $70 billion of compute due in a year, we would rather
+buy after the annual results and the release that follows them. Disclosure: Andra Markets prepares its
+research with the assistance of Claude, developed by Anthropic, the subject of this report.
+Exhibit E. The calendar for Anthropic shares
+
+Date
+
+Event
+
+Why it matters
+
+5 Jan 2027
+
+up to 303m shares released
+
+the second fixed tranche
+
+19 Jan and 2 Feb
+2027
+
+up to 353m shares each
+
+supply before the results
+
+Q1 2027 (date not set)
+
+first annual results as a public
+company
+
+growth, margin, cash; 1.7bn shares two days
+later
+
+Q1 2027
+
+Nscale financing; $17bn chip loan
+
+whether the builders can borrow
+
+17 May 2027
+
+180th day; up to 3.0bn shares
+
+unless Q1 results come first
+
+≈ Nov 2027
+
+365th day; S&P 500 eligibility
+
+founders’ shares; the last index
+
+Sources: Anthropic final prospectus (lock-up schedule); Bloomberg (Nscale, the loan talks); S&P Dow Jones Indices rules. Results dates
+are not yet announced.
+
+reading: the best listing of the year and a business still compounding,
+priced at 24 times run-rate with the supply still to come. hold, and buy
+after the first results and the release that follows
+Methodology and Source Notes
+Method. This report is based on Anthropic’s final prospectus (Form 424B4 dated 18 November 2026) and Form 8-K of 25 November
+2026 via SEC EDGAR, for revenue, operating income, net loss, cash, committed spending, the run-rate at 30 September and 31
+October, share counts, the over-allotment, the Class N placement and the lock-up schedule. Share prices and volumes are Yahoo
+Finance daily closes to Monday 21 December 2026. Peers’ revenue and share counts are from their SEC filings; multiples use the
+latest quarter times four. Secondary sources, not checked against primary documents: the $17 billion loan talks and Nvidia’s 25%
+support (Bloomberg, Semafor, via ValueAdd VC and others); run-rate figures other than the prospectus’s (Bloomberg, Axios, Crypto
+Briefing, The Information); index inclusion dates and rules and J.P. Morgan’s passive-buying estimate (Bloomberg, StockAnalysis,
+Bit.com); Amazon’s and Alphabet’s share counts in Anthropic (Forbes, via Andra Markets 2026-130); offer prices of the other listings
+(Andra Markets 2026-197). The market value uses 13.37 billion Class A and Class N shares outstanding after the offering, the
+placement and the over-allotment, and excludes options and unvested awards; fully diluted values are higher. Disclosure: Andra
+Markets prepares its research with the assistance of Claude, developed by Anthropic, the subject of this report; readers should weigh
+this potential conflict of interest. Data as of 22 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. Anthropic, PBC (424B4 and 8-K via SEC EDGAR); NVIDIA, Microsoft, Amazon, Broadcom (10-Q via SEC
+EDGAR); Yahoo Finance; Bloomberg; Semafor; ValueAdd VC; StockAnalysis; Bit.com; Crypto Briefing; Axios; Andra Markets
+2026-86, 2026-128, 2026-130, 2026-155, 2026-197, 2026-224, 2026-227, 2026-228, 2026-229 and 2026-266.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ANTHROPIC SINCE ITS IPO
+
+6 OF 6
+
+$90bn+ by
+year end?

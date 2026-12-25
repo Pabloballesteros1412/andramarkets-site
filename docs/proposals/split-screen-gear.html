@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Proposal: the gear in the header</title>
+<!-- Design proposal, 24 Dec 2026. Mock only: a page of the built site whose Contact, Your account and language move into a gear (gear.js), with Split screen.
+     The homepage by default; ?p=live-markets/ for an inner page. -->
+<!-- For the build: the bar of the homepage must not keep its opening animation (fill "both" on opacity) or the glass cannot blur the page. -->
+<style>html,body{margin:0;height:100%;background:#000}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Andra Markets"></iframe><script src="gear.js"></script><script>
+var u=document.querySelector("iframe"),p=new URLSearchParams(location.search).get("p")||"";
+u.onload=function(){var d=u.contentDocument,s=d.createElement("style"),h=d.querySelector("header.bar,.site-header .wrap");if(!h||h.querySelector(".gear"))return;
+ s.textContent="header .lang,header .contact-btn,.bar .nav a[href$='contact/'],.bar .nav a[href$='account/'],.ck{display:none!important}html.opening.is-live .bar{opacity:1;animation-fill-mode:backwards}";d.head.appendChild(s);
+ d.querySelectorAll("a").forEach(function(a){a.target="_self"});
+ h.insertBefore(gearMenu(d,1,function(n){if(n===1)return;var k="andra-split-mock",S;try{S=JSON.parse(localStorage.getItem(k))}catch(x){}S=S||{x:50,y:50,p:["live-markets/","calendar/","fed-rates/","reports/"]};S.n=n;localStorage.setItem(k,JSON.stringify(S));location.href="split-screen.html"}),h.querySelector(".menu-btn"))};
+u.src="../../"+(/^[a-z0-9\/-]*$/.test(p)?p:"");
+</script></body></html>

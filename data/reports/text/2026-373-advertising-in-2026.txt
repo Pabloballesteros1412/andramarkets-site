@@ -1,0 +1,954 @@
+Andra Markets · Global Markets Research
+Equities · Advertising
+
+Thematic Research
+Report No. 2026-373 · Thursday, 24 December 2026
+
+Analysis · Advertising in 2026, closes of Wednesday 23 December
+
+A Record Year for Ads, a Bad
+Year for the Middlemen:
+Advertising in 2026
+Advertisers spent 11% more in 2026, the fastest growth outside a rebound year, and most of
+the new money went to platforms that sell results: Meta, Google, Amazon and AppLovin.
+The Trade Desk, the independent buyer of the open web, did not grow at all, and its shares
+lost 60%. The agencies, written off in February as AI’s first victims, ended the year higher.
+This report reads spending, AI in buying and creative, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. WPP Media now expects world advertising to grow 11.0% in 2026 to $1.31
+
+TTD
+−60.4%
+
+trillion and 8.5% in 2027, with social up 21.5% and linear television down 6.9%. The growth went to
+whoever can prove a sale. Meta’s advertising rose 26% in the third quarter and AppLovin’s revenue
+55%, at an 84% EBITDA margin; Google Search grew 12% and Amazon’s ads 11%. The Trade Desk’s
+revenue fell 0.5%, its first decline, it cut 15% of its staff and guides to a fourth quarter about 11%
+lower; its shares are down 60.4% at $15.02. The agencies fell 9% to 12% in a day on 3 February on
+fears that AI would do their work, then recovered: Omnicom, with Interpublic since November 2025,
+grew 7.2% organically in the third quarter and is up 10.9% this year, Publicis 18.3% and WPP 21.8%,
+against 7.8% for the S&P 500. AI helped whoever owns the data and the outcome. We would own
+Omnicom and Publicis at 9 to 15 times earnings; AppLovin is the growth, at 23 times EBITDA.
+World advertising, 2026
+
+AppLovin revenue, Q3
+
+Trade Desk revenue, Q3
+
+Omnicom organic, Q3
+
++11.0%
+
++55%
+
+−0.5%
+
++7.2%
+
+$1.31trn; 2027 +8.5%
+(WPP Media)
+
+$2.18bn; 84% EBITDA
+margin
+
+$736m; Q4 guide ≈ −11%
+
+first year with IPG
+
+world ads
++11.0%,
+$1.31trn
+
+agencies
+up 11-22%
+
+Exhibit 1. Ad-tech, agency and platform shares against the S&P 500 in 2026 (31 December 2025 = 100), with the
+three agencies’ gap to the S&P 500 in points
+TTD 40
+
+APP 74
+
+OMC 111
+
+WPP 122
+
+PUB 118
+
+META 111
+
+3 Feb:
+OMC −11.1%
+WPP −11.8%
+
+SPX 108
+122
+120
+118
+111
+108
+
+100
+80
+
+74
+
+60
+40
+40
+
+agencies
++9.2 pts
+ahead now
+
+Agencies minus S&P 500 (pts)
+0
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, in local currency (WPP in London, Publicis in Paris),
+prices only, carried forward on local holidays. Lower panel: equal-weighted average of OMC, WPP and PUB, rebased, minus the S&P
+500. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADVERTISING IN 2026
+
+1 OF 6
+
+1.0 Spending: An 11% Year
+June call
++8.9%,
+now +11.0%
+
+Where the money went
+
+2026 was a big year for advertising. In its December forecast WPP Media raised world growth to
+11.0%, from 8.9% in June, for $1,314 billion before American political spending, and expects 8.5% in
+2027; the United States grew 14.8%. A World Cup, a midterm election and AI-driven tools for small
+advertisers all helped, but the mix matters more than the total. Social media took $454 billion, up
+21.5% and more than a third of the whole; search $280 billion, up 10.8%; retail media $196 billion, up
+11.8%. Television was flat, because streaming grew 16.5% while linear fell 6.9%. The newest line is
+advertising inside AI answers, $9.8 billion this year and, on WPP Media’s numbers, $22.9 billion next.
+That is still under 4% of search, which is why Google’s problem in 2026 was price per query rather
+than queries (Andra Markets 2026-266). The money follows whoever can measure a sale.
+Exhibit 2. World advertising revenue in 2026 by channel: forecast change on 2025 (%)
++21.5%
+
+Social
++16.5%
+
+Streaming TV
+
++14.8%
+
+United States
++11.8%
+
+Retail media
+World total
+
++11.0%
+
+Search
+
++10.8%
++0.1%
+
+Total TV
+Linear TV
+
+AI answers
+$9.8bn →
+$22.9bn
+social is
+34.5% of
+all ads
+
+−6.9%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
+Source: WPP Media, This Year Next Year, December 2026 global forecast, as reported by PPC Land, Exchange4media and Adweek;
+excludes US political advertising. Not checked against the report itself. Social $453.9bn, search $279.5bn, retail media $196.3bn,
+streaming TV $61.1bn, linear TV $113.6bn.
+
+Exhibit A. WPP Media’s December forecast: 2026 and 2027 by channel
+
+Channel
+
+2026, $bn
+
+2026 change
+
+2027, $bn
+
+2027 change
+
+1,314.4
+
++11.0%
+
+1,426.7
+
++8.5%
+
+United States
+
+506.0
+
++14.8%
+
+558.5
+
++10.4%
+
+Social
+
+453.9
+
++21.5%
+
+≈ 508
+
++12.0%
+
+Search
+
+279.5
+
++10.8%
+
+Retail media
+
+196.3
+
++11.8%
+
+213.5
+
++8.8%
+
+Streaming TV
+
+61.1
+
++16.5%
+
+70.1
+
++14.8%
+
+Linear TV
+
+113.6
+
+−6.9%
+
+111.9
+
+−1.5%
+
+World, ex US political
+
+Ads in AI answers
+
+9.8
+
+22.9
+
+Source: WPP Media, This Year Next Year, December 2026, as reported by PPC Land and Exchange4media; 2027 social is PPC Land’s
+arithmetic. Not checked against the report itself.
+
+Exhibit 3. The third quarter of 2026: growth on a year earlier by company (%)
++55.0%
+
+AppLovin, revenue
++26.0%
+
+Meta, advertising
++20.0%
+
+Magnite, contribution ex-TAC
+Google Search & other
+
++12.0%
+
+Amazon, advertising
+
++11.0%
++9.0%
+
+YouTube ads
+
++7.2%
+
+Omnicom, organic
+
++5.0%
+
+Publicis, organic
+−0.5%
+
+Trade Desk, revenue
+WPP, LFL net revenue
+
+−2.1%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
++60.0%
+
+Sources: Meta, Alphabet, Amazon, AppLovin, The Trade Desk, Magnite and Omnicom third-quarter 2026 releases via SEC EDGAR, as in
+Andra Markets 2026-228, 2026-266 and 2026-229 for the first three; Publicis (13 October) and WPP (29 October) trading updates.
+Measures differ: advertising revenue, revenue, contribution ex-TAC, or organic and like-for-like net revenue.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADVERTISING IN 2026
+
+2 OF 6
+
+results
+sellers won
+
+2.0 The Platforms: Still the Winners
+META +10.8%
+since 14 Dec
+
+What is new since our reports
+
+Our December reports covered the large platforms. Meta’s advertising rose 26% to $63.1 billion in the
+third quarter, with the price per ad up 14%, which Meta credits to AI ranking (Andra Markets 2026228). Google Search grew 12% to $63.4 billion and YouTube’s ads 9%, as AI answers took queries that
+earn less (2026-266), and Amazon’s advertising rose 11% to $19.6 billion (2026-229). Netflix cut its
+2026 ad-revenue goal to about $2.7 billion (2026-231). What is new is the price. Meta has risen 10.8%
+since 14 December to $730.22, up 10.6% on the year, and Alphabet 10.2% since 15 December to
+$289.42, still 7.5% lower. Neither has reported since; the moves are a market that had sold the
+spenders now buying them back. The spending case is unchanged: these three took most of the growth
+in Exhibit 2, and the Search question is still open. The platforms win the budget; the question is the bill
+for AI.
+
+3.0 The Trade Desk: The Open Web Shrinks
+options
+repriced
+to $12.26
+
+Piper: Search
++1% in 2027
+
+A first decline
+
+The Trade Desk sells software to buy ads on the open internet and on streaming television, outside the
+walled gardens, and in 2026 that market stopped growing for it. Revenue rose 11.8% in the first
+quarter, 3.0% in the second and fell 0.5% to $736 million in the third, its first decline as a listed
+company; the fourth-quarter guide of at least $755 million is about 11% below the $847 million of a
+year earlier. Adjusted EBITDA margin fell to 36% from 43%. In September the company cut about
+15% of its staff, and on 19 October shareholders approved repricing employee options to $12.26 a
+share. The shares fell 21.9% on 7 August after the second quarter, touched $11.92 on 6 October and
+closed at $15.02. Jeff Green says Kokai Zuma, its agentic AI release, and Netflix data now usable
+through the platform will restore growth; the board added $731 million of buybacks. Customer
+retention, it says, is still above 95%, so the clients have stayed; they are spending less through it while
+Meta, Google and Amazon take more of their budgets. Revenue that does not grow in an 11% year is a
+share loss, not a cycle.
+
+−21.9% on
+7 Aug
+
+Exhibit 4. The Trade Desk: revenue by quarter, 2025 and 2026 ($ million)
+2025
+
+Q4 guide
+≈ −11%
+
+2026 (Q4 guide floor)
+
+1,000
+847
+
+800
+
+689
+
+616
+
+715
+
+694
+
+739
+
+755
+
+736
+
+600
+400
+200
+0
+
+Q1
+
+Q2
+
+Q3
+
+Q4
+
+Sources: The Trade Desk quarterly results and Forms 10-Q and 10-K via SEC EDGAR (XBRL). October-December 2025 is the full year
+less nine months; October-December 2026 is the floor of the guide of 9 November 2026.
+
+4.0 AppLovin: Growth at 84% Margins
+low $228.50
+on 30 Oct,
++117% since
+
+Axon, then everyone
+
+AppLovin is the opposite case: a machine-learning engine, Axon, that places ads inside mobile games
+and now for consumer brands, sold on results. Revenue rose 59%, 53% and 55% in the first three
+quarters, to $2.18 billion in the third, with net income of $1.44 billion and adjusted EBITDA of $1.84
+billion, an 84% margin; the fourth-quarter guide of $2.37 to $2.40 billion is about 43% above a year
+earlier. The shares had a worse year than the business. They fell 19.7% on both 12 February and 6
+August, slid in October after a court refused AppLovin a temporary restraining order in a dispute with
+a rival, as reported, and closed at $228.50 on 30 October, then rose 31.0% on 5 November after the
+results and a $3.2 billion increase in buybacks. On 16 December AppLovin offered $27.50 a share in
+cash for Criteo, about $1.5 billion, to take its self-serve ads to Europe; on 18 December it moved its
+incorporation to Nevada. Over the first nine months it turned $5.95 billion of revenue into $3.91 billion
+of net income, and it bought back $1.4 billion of shares in the third quarter alone. AppLovin sells
+outcomes, and advertisers pay for them.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADVERTISING IN 2026
+
+3 OF 6
+
+Criteo at
+$27.50, ≈ $1.5bn
+
+Exhibit 5. AppLovin: revenue by quarter, 2025 and 2026 ($ million)
+2025
+2,500
+
+2,380
+
+2,185
+1,924
+
+1,842
+
+2,000
+1,500
+
++52%
+for 2026
+
+2026 (Q4 guide)
+
+1,658
+1,405
+
+1,259
+
+1,159
+
+1,000
+500
+0
+
+Q1
+
+Q2
+
+Q3
+
+Q4
+
+Sources: AppLovin quarterly results and Forms 10-Q and 10-K via SEC EDGAR (XBRL). October-December 2025 is the full year less
+nine months; October-December 2026 is the midpoint of the $2,365-2,395 million guide of 4 November 2026.
+
+5.0 The Agencies: Written Off, Then Not
+$900m of
+synergies
+in 2026
+
+Omnicom, Publicis, WPP
+
+On 3 February, the day Publicis guided to 4% to 5% growth, Omnicom fell 11.1%, WPP 11.8% and
+Publicis 9.2% on fears that AI tools would plan and make advertising without them. The year answered
+differently. Omnicom closed its purchase of Interpublic on 26 November 2025, sold or marked for sale
+the weaker units, and grew its core business organically by 3.9%, 6.1% and 7.2% in the first three
+quarters, with an adjusted EBITA margin of 18.2% against 16.2% and $900 million of cost synergies
+due this year; its diluted share count fell to 275 million in the third quarter from 299 million in the first,
+on buybacks. Publicis grew 5.0% in the third quarter and raised its 2026 range to 4.5% to 5.0%. WPP
+is still shrinking, with like-for-like net revenue down 2.1% in the quarter and 3.9% this year, but its
+new chief executive’s plan, Elevate28, and a profit beat lifted the shares 28.6% on 6 August; on 22
+December it named Dentsu’s finance chief as CFO. Scale and data won the pitches, not headcount.
+
+WPP +28.6%
+on 6 Aug
+
+Exhibit 6. Omnicom core operations: organic revenue growth by quarter of 2026 (%)
+8.0%
+
+faster each
+quarter
+
++7.2%
++6.1%
+
+6.0%
++3.9%
+
+4.0%
+2.0%
+0.0%
+
+Jan-Mar 2026
+
+Apr-Jun 2026
+
+Jul-Sep 2026
+
+Source: Omnicom quarterly results releases (8-Ks of 28 April, 28 July and 22 October 2026) via SEC EDGAR. Core operations exclude
+businesses disposed of or held for sale; 2025 on a combined Omnicom and IPG basis.
+
+Exhibit B. The three largest agency groups: growth, margins and outlook
+
+Group
+
+Q3 2026
+organic
+
+Year to date 2026 outlook
+
+Margin
+
+Omnicom (with IPG)
+
++7.2%
+
+Q1 +3.9%, Q2 $900m synergies in 2026
++6.1%
+
+18.2% adj. EBITA,
+Q3
+
+Publicis
+
++5.0%
+
+H1 +4.7% +4.5% to +5.0%, raised in
+July
+
+17.5% headline, H1
+
+WPP (LFL net
+revenue)
+
+−2.1%
+
+−3.9% H2 down low to mid single
+digits
+
+12-13% for the year
+
+Sources: Omnicom quarterly releases (8-Ks of 28 April, 28 July and 22 October 2026) via SEC EDGAR; WPP third-quarter trading
+update (6-K of 29 October 2026) via SEC EDGAR; Publicis first-half results of 16 July and third-quarter revenue of 13 October 2026 as
+reported. Omnicom core operations exclude disposals and businesses held for sale.
+
+6.0 AI in Buying and Creative
+Meta: price
+per ad +14%
+
+Who captures the saving
+
+AI changed advertising in two places this year. In buying, the platforms’ own models now choose the
+audience, the bid and increasingly the ad: Meta says AI ranking is why advertisers paid 14% more per
+ad, and AppLovin’s Axon is why a mobile-game network became a $164 billion company. The
+independents answered with agents: The Trade Desk released Kokai Zuma, and third parties now run
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADVERTISING IN 2026
+
+4 OF 6
+
+buying agents across its platform. In creative, the cost of making an ad is falling, which is what
+frightened agency investors in February. The agencies’ answer has been to sell the tools: WPP
+describes Open as an agentic marketing platform, and Omnicom says it is investing in agentic
+technology to drive measurable outcomes. Cheaper creative has so far meant more ads, not fewer
+agencies; the risk to 2027 is that clients start paying for output rather than hours.
+
+agentic
+buying,
+everyone
+
+Exhibit 7. Change in 2026 to 23 December: advertising shares and the market (%)
++170.0%
+
+PubMatic
++94.1%
+
+Magnite
++29.1%
+
+Criteo
+WPP
+
++21.8%
+
+Publicis
+
++18.3%
++18.4%
+
+Amazon
+
++10.9%
+
+Omnicom
+Meta
+
++10.6%
+
+Havas
+
++8.5%
+
+S&P 500
+
++7.8%
+
+Dentsu
+
++4.3%
+−7.5%
+
+Alphabet
+−26.3%
+
+AppLovin
+The Trade Desk
+
+sell-side
+ad tech led
+
+−60.4%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
++200.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December in Tokyo) and 23 December 2026, in local currency, prices only.
+Andra Markets arithmetic. Criteo is under offer from AppLovin at $27.50.
+
+7.0 Valuation and Our Reading
+OMC 9.1x,
+PUB ≈ 15x
+
+Paying for outcomes
+
+The prices now rank the business models. AppLovin, at $496.49, is worth $164 billion, about 23 times
+its 2026 adjusted EBITDA on the guide; it is the only fast grower here and is priced as one. The Trade
+Desk, worth $7.1 billion with $1.65 billion of cash and investments, trades at about 5.5 times this
+year’s EBITDA, a value price for a company that has not yet shown it can grow again. Omnicom, at
+9.1 times trailing adjusted earnings with $6.2 billion of net debt, is the cheapest way to own the
+agencies’ recovery; Publicis is dearer at about 15 times and steadier. WPP’s £4.4 billion market value
+is about five times the £0.8 to £0.9 billion of operating cash flow it guides for 2026, before working
+capital. We would own Omnicom and Publicis, hold AppLovin and wait on The Trade Desk until
+revenue grows. The margins say why: AppLovin keeps 84% of revenue as EBITDA, Magnite 42% of
+its net revenue and The Trade Desk 36%, against 18% at Omnicom and 12% to 13% at WPP, so
+software is priced on growth and agencies on cash. The risks: an advertising slowdown in 2027
+without the World Cup, and clients that pay agencies for output.
+Exhibit C. Advertising valuations at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Mkt value Valuation
+
+Results (expected)
+
+AppLovin
+
+$496.49
+
+−26.3%
+
+$164bn ≈ 23x 2026 adj. EBITDA guide
+
+mid-Feb
+
+The Trade Desk
+
+$15.02
+
+−60.4%
+
+$7.1bn ≈ 5.5x 2026 EBITDA (EV)
+
+mid-Feb
+
+Omnicom
+
+$89.52
+
++10.9%
+
+$24.7bn 9.1x LTM adj. EPS
+
+mid-Feb
+
+Publicis
+
+€104.85
+
++18.3%
+
+WPP
+
+411.1p
+
++21.8%
+
+Magnite
+
+$31.50
+
++94.1%
+
+CTV contribution ex-TAC +39%
+
+late Feb
+
+Criteo
+
+$26.60
+
++29.1%
+
+AppLovin offer $27.50 cash
+
+deal pending
+
+Meta
+
+$730.22
+
++10.6%
+
+≈ 22x LTM EPS ex charge
+
+late Jan
+
+Alphabet
+
+$289.42
+
+−7.5%
+
+≈ 26x underlying EPS
+
+early Feb
+
+≈ 15x annualised H1 headline EPS
+£4.4bn ≈ 5x guided op. cash flow
+
+early Feb
+late Feb
+
+Sources: Yahoo Finance closes; shares from AppLovin (331m), Trade Desk 10-Q (472.9m), Omnicom Q3 diluted (275.4m), WPP 20-F
+(1,078.8m); 2026 EBITDA is nine months plus the Q4 guide; Omnicom LTM adjusted EPS $9.87; Publicis H1 headline EPS €3.52 as
+reported; Meta and Alphabet multiples from Andra Markets 2026-228 and 2026-266 at Wednesday’s prices. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADVERTISING IN 2026
+
+5 OF 6
+
+TTD 5.5x
+EBITDA
+
+8.0 2027: What Would Change Our View
+2027 +8.5%
+after +11.0%
+
+Without a World Cup
+
+The forecasters already expect a slower 2027, at 8.5% rather than 11.0%, because there is no World
+Cup and no American election. Three things would change our reading. A Trade Desk guide for the
+first quarter that returns to growth would make 5.5 times EBITDA look cheap rather than fair. A fall in
+Omnicom’s organic growth once the merger comparisons end would tell us the synergies, not the
+market, carried 2026. And ads in AI answers, $22.9 billion next year on WPP Media’s numbers, will
+show whether the chat assistants become a fourth large platform or a channel that Google and Meta
+keep for themselves. Since the scare of 3 February the agencies have risen 32% to 54% and the sellside platforms, Magnite and PubMatic, have more than doubled on streaming television, while The
+Trade Desk has lost another 45%. In every case, the test is whether the buyer can prove a sale.
+
+watch TTD’s
+Q1 guide
+
+Exhibit 8. Since the AI scare: change from the close of 3 February to 23 December 2026 (%)
+PubMatic
+Magnite
+WPP
+Publicis
+Omnicom
+Dentsu
+Havas
+AppLovin
+S&P 500
+Meta
+Alphabet
+The Trade Desk
+
++258.0%
++173.9%
++54.0%
++33.7%
++31.7%
++16.5%
++13.5%
++7.5%
++6.7%
++5.6%
+−14.8%
+−44.7%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
++200.0%
+
++250.0%
+
++300.0%
+
+Source: Yahoo Finance daily closes, 3 February and 23 December 2026, in local currency, prices only. Andra Markets arithmetic.
+
+Exhibit D. What to watch in the first quarter of 2027
+
+When
+
+Event
+
+What to look for
+
+Late Jan - Feb
+
+Meta, Alphabet, Amazon Q4 results
+
+ad growth after the World Cup; ads in AI Mode
+
+Early Feb
+
+Publicis full year; 2027 guide
+
+growth above 5% without the World Cup?
+
+Mid-Feb
+
+Trade Desk, AppLovin, Omnicom Q4
+
+TTD back to growth; AppLovin’s 2027; Omnicom guide
+
+Late Feb
+
+WPP full year
+
+the return to growth promised for 2027
+
+2027
+
+AppLovin’s purchase of Criteo
+
+the European launch of its self-serve ads
+
+Sources: company releases and guidance cited above; typical reporting dates, not all confirmed.
+
+reading: the record year went to whoever sells results. own omnicom and
+publicis, hold applovin, wait on the trade desk until revenue grows
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: The Trade Desk’s 8-K of 9 November 2026, its 10-Q and its 8-K
+of 19 October; AppLovin’s release of 4 November and 8-Ks of 16 and 18 December; Omnicom’s releases of 18 February, 28 April, 28
+July and 22 October 2026 and its 10-Q; WPP’s 6-Ks of 29 October and 22 December and its 20-F; Magnite’s release of 4 November;
+XBRL revenue data for The Trade Desk and AppLovin. Meta, Alphabet, Amazon and Netflix figures are those of Andra Markets
+2026-228, 2026-266, 2026-229 and 2026-231. Secondary: the WPP Media December forecast, Publicis’ first-half and third-quarter
+figures, the reasons for the moves of 3 February, 6 August and October (press accounts) and Piper Sandler’s Search view. Multiples,
+market values and returns are Andra Markets arithmetic; share prices are Yahoo Finance closes, price only. Data as of 24 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. The Trade Desk, AppLovin, Omnicom, WPP, Magnite, Criteo (8-K, 10-Q, 6-K, 20-F via SEC EDGAR); Publicis
+Groupe and WPP Media (as reported); Yahoo Finance; Andra Markets 2026-228, 2026-229, 2026-231 and 2026-266.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ADVERTISING IN 2026
+
+6 OF 6
+
+agencies
++32% to +54%

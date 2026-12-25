@@ -1,0 +1,910 @@
+Andra Markets · Global Markets Research
+US Equities · Digital Assets
+
+Thematic Research
+Report No. 2026-297 · Tuesday, 22 December 2026
+
+Sector Review · Exchanges, Strategy, the miners turned landlords and the index calendar
+
+Crypto Stocks in 2026: The
+Exchanges Fell With Bitcoin, the
+Landlords Did Not
+Bitcoin has lost almost half its value this year and the shares built on it have lost more:
+Coinbase is down 57%, Strategy 62% and Circle 42%. Robinhood held up because
+prediction markets replaced its crypto revenue, and two former miners rose because they
+leased their power to AI labs. This report reads the volumes, the results, Strategy’s
+discount, the index changes and the valuations.
+Global Markets Research · Equity Strategy Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Bitcoin closed Monday at $44,984, down 48.6% in 2026, and the listed crypto
+
+MSTR equity
+= 0.68x its coins
+
+companies amplified the fall. Coinbase is down 57.2% as consumer spot volume fell 59% on a year in
+the third quarter; Strategy is down 61.8% and its equity is worth only 0.68 times its 855,000 bitcoin;
+Circle is down 41.8%. Robinhood, down 33.6%, shows the way out: crypto fell to 8.5% of its revenue
+while event contracts and equities grew. The miners split on one question, who pays for the data
+centres. Riot and Hut 8, which signed long leases with AI developers, are up 38.5% and 32.4%; IREN,
+which sold $3.7 billion of new shares to buy GPUs, is down 64.3%. The market now prices these
+stocks on contracts and balance sheets, not on the coin. We prefer the landlords with funded leases and
+Robinhood over the pure bitcoin proxies into 2027.
+Bitcoin, 2026 to 21 Dec
+
+Coinbase consumer spot
+
+Strategy equity ÷ its
+
+Robinhood crypto share
+
+−48.6%
+
+volume
+
+bitcoin
+
+of revenue
+
+−59%
+
+0.68x
+
+8.5%
+
+Q3 2026 $23.4bn vs
+$57.4bn a year earlier
+
+855,000 BTC worth
+$38.5bn; cap $26.1bn
+
+Q3 2026, from 21.1% a
+year earlier
+
+$44,984; 5 Dec close
+$43,018
+
+Exhibit 1. Bitcoin, Coinbase, Strategy, Robinhood and the Nasdaq Composite in 2026 (31 December 2025 = 100);
+bitcoin’s drawdown from its 2026 high below (%)
+NASDAQ COMP 108
+
+ROBINHOOD 66
+
+BITCOIN 51
+
+COINBASE 43
+
+STRATEGY 38
+120
+108
+
+100
+80
+
+66
+
+60
+
+51
+43
+40
+38
+
+0
+
+Bitcoin from its 2026 high (%)
+
+trough −54.6%;
+now −53.6%
+
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-21DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 21 December 2026, on Nasdaq trading days; bitcoin is the UTC daily close
+(BTC-USD). Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRYPTO STOCKS IN 2026
+
+1 OF 6
+
+BTC −48.6%;
+COIN −57.2%
+
+Riot +38.5%,
+IREN −64.3%
+
+only the Nasdaq
+is up: +7.6%
+
+1.0 A Bear Market With Leverage
+COIN −39.7%
+since results
+
+The shares fell further than the coin
+
+Andra Markets has followed bitcoin’s fall in detail (2026-120 and 2026-162): from a high of $96,929
+on 14 January to a close of $43,018 on 5 December, with a weekend low near $40,864, and $44,984 on
+Monday. The shares built on it have done worse. Coinbase is down 57.2%, Strategy 61.8%, Galaxy
+Digital 53.4% and Circle 41.8%, while the Nasdaq Composite is up 7.6%. The link is tight: in 2026 the
+daily returns of Strategy have a correlation of 0.81 with bitcoin’s and Coinbase’s 0.75, against 0.48 for
+the Nasdaq. Since Coinbase’s results on 29 October the stock has lost a further 39.7%, as bitcoin fell
+from $77,775 to below $45,000. The exceptions are the companies whose income no longer depends
+on the coin: Robinhood, which lost a third, and the miners that became landlords to AI.
+
+correlation with
+BTC: MSTR 0.81
+
+Exhibit 2. Change in share price in 2026 to 21 December: crypto-related stocks, bitcoin and the Nasdaq Composite
+(%)
+Riot Platforms
+Hut 8
+Nasdaq Composite
+TeraWulf
+Core Scientific
+Robinhood
+Circle
+Bitcoin
+MARA Holdings
+Cipher Digital
+Galaxy Digital
+Coinbase
+Strategy
+IREN
+
+two landlords up,
+every coin proxy
+down
+
++38.5%
++32.4%
++7.6%
+−9.7%
+−22.3%
+−33.6%
+−41.8%
+−48.6%
+−49.1%
+−50.2%
+−53.4%
+−57.2%
+−61.8%
+−64.3%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 21 December 2026 (bitcoin on UTC days), price only. Andra Markets
+arithmetic.
+
+2.0 Coinbase: Volume Is the Business
+transaction rev.
+−44% y/y
+
+Consumers stopped trading
+
+Coinbase earns most of its money when retail customers trade, and in 2026 they stopped. In the third
+quarter consumer spot volume was $23.4 billion, down 59% on a year and 9% below the second
+quarter, and institutional spot volume fell 53% to $111.1 billion. Transaction revenue fell 44% to $590
+million and total revenue 35% to $1.22 billion. Two things cushioned it. Derivatives volume rose 17%
+to $986 billion after the Deribit purchase, and Coinbase’s share of global crypto volume reached
+10.7%, from 5.6%; prediction markets passed $200 million of annualized revenue. Subscriptions and
+services, mostly its share of the interest on USDC reserves, were 49% of net revenue. Adjusted
+EBITDA was $333 million, down 58% on a year. Coinbase is gaining share of a market that is
+shrinking, and its fourth-quarter guide, $165 million of transaction revenue in the 25 days to 25
+October, came before bitcoin’s November and December slide.
+
+share of global
+volume 10.7%
+
+Exhibit 3. Coinbase crypto spot trading volume by quarter, consumer and institutional ($ billion)
+Consumer
+250.0
+
+consumer volume
+57.4 → 23.4
+
+Institutional
+236.9
+207.8
+
+200.0
+158.7
+
+150.0
+120.6
+
+111.1
+
+100.0
+57.4
+
+53.7
+
+50.0
+0.0
+
+33.8
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+25.8
+
+Q2 2026
+
+23.4
+
+Q3 2026
+
+Source: Coinbase Global, third-quarter 2026 shareholder presentation (Form 8-K, 29 October 2026), supplemental trading volume table.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRYPTO STOCKS IN 2026
+
+2 OF 6
+
+Exhibit A. Coinbase in the third quarter ($ million unless stated)
+
+Item
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+Transaction revenue
+
+1,046.3
+
+590.2
+
+−44%
+
+716.6
+
+570.2
+
+−20%
+
+1,868.7
+
+1,215.6
+
+−35%
+
+Adjusted EBITDA
+
+800.7
+
+332.9
+
+−58%
+
+Crypto derivatives volume ($bn)
+
+843.8
+
+963.0
+
++14%
+
+Share of global crypto volume
+
+5.6%
+
+10.7%
+
++5.1 pts
+
+Subscription and services revenue
+Total revenue
+
+Source: Coinbase Global, third-quarter 2026 shareholder presentation and financial summary (Form 8-K, 29 October 2026). Net income
+was $718.7 million against adjusted net income of $77.7 million.
+
+3.0 Robinhood: The Crypto Revenue Was Replaced
+
+Event contracts beat crypto
+
+Robinhood shows how a broker can leave a crypto bear market behind. Its crypto revenue fell from
+crypto rev.
+m
+20
+$1
+$268 million in the third quarter of 2025 to $120 million, 55% lower, and from 21.1% of net revenue
+$268m →
+to 8.5%. Yet total revenue rose 12% to a record $1.42 billion, because event contracts brought in $173
+million, more than crypto, options $399 million and equities $121 million. The monthly data show no
+turn: crypto notional volume was $14.9 billion in November, 48% less than a year earlier and 12% less
+than in October, while equity volume rose 73% to $348 billion. The stock, down 33.6%, peaked at
+$124.72 on 3 September and has risen 20.7% since its 20 November low of $62.17. Crypto is now a
+small, volatile line in a growing brokerage, which is why its daily moves track the Nasdaq as closely as
+bitcoin (a correlation of 0.61 with each).
+
+Nov crypto volume
+−48% y/y
+
+Exhibit 4. Robinhood: cryptocurrency revenue by quarter ($ million) and its share of total net revenue
+
+21% → 8.5%
+of revenue
+
+300
+268
+
+250
+221
+
+200
+150
+
+134
+
+120
+100
+
+100
+50
+0
+
+Q3 2025 (21.1%)
+
+Q4 2025 (17.3%)
+
+Q1 2026 (12.5%)
+
+Q2 2026 (7.6%)
+
+Q3 2026 (8.5%)
+
+Sources: Robinhood Markets, quarterly results releases (Forms 8-K, 5 November 2025 to 27 October 2026); shares of revenue are Andra
+Markets arithmetic on the rounded totals ($1.27bn, $1.28bn, $1.07bn, $1.31bn, $1.42bn).
+
+4.0 Strategy: From Premium to Discount
+855,000 BTC
+@ $75,340
+
+The engine runs in reverse
+
+Strategy, formerly MicroStrategy, holds 855,000 bitcoin bought at an average of $75,340, after adding
+1,500 last week at $45,551 (8-K of 21 December). At Monday’s price they are worth $38.5 billion; its
+450.7 million shares are worth $26.1 billion, so the equity alone trades at 0.68 times the coins.
+Strategy’s own mNAV, which adds its debt and preferred stock to the market value, was about 1.08 in
+mid-November (Andra Markets 2026-120); on our estimate, with $6.7 billion of convertible notes,
+roughly $12 billion of preferred and $4.7 billion of dollar reserves, it is now close to 1.0. That matters
+because the model depended on a premium: selling shares above the value of the coins made each new
+bitcoin accretive. Without it, the company is selling common stock to buy back its STRC preferred, on
+which it pays 12%: in the eight weeks to 20 December it raised $2.21 billion from shares, spent $1.99
+billion on STRC and $398 million on 6,484 bitcoin. Strategy has become a buyer of its own debt-like
+paper, not of bitcoin.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRYPTO STOCKS IN 2026
+
+3 OF 6
+
+STRC buybacks
+$2.0bn in 8 weeks
+
+Exhibit 5. Strategy: market value of the common equity divided by the value of its bitcoin (x)
+1.00
+
+0.95
+
+0.90
+
+below 1x
+all year
+
+0.90
+
+0.80
+
+0.68
+
+0.65
+
+0.60
+0.40
+0.20
+0.00
+
+13 Feb
+
+24 Apr
+
+24 Jul
+
+23 Oct
+
+21 Dec
+
+Sources: Strategy Inc, Forms 10-K and 10-Q (cover-page share counts, class A and B, and bitcoin held at 13 Feb, 26 Apr, 24 Jul and 25
+Oct 2026) and 8-Ks of 2 Nov to 21 Dec 2026 (28.3m class A shares sold since; 855,000 BTC); Yahoo Finance closes of MSTR and BTCUSD on the nearest trading day. Excludes debt and preferred stock.
+
+Exhibit B. Strategy’s weekly filings since its results: where the money went ($ million)
+
+Week to
+
+Common sold
+
+STRC bought back
+
+Bitcoin bought
+
+BTC price ($)
+
+1 Nov
+
+164.0
+
+208.2
+
+65.5
+
+80,846
+
+8 Nov
+
+283.8
+
+188.3
+
+81.9
+
+79,012
+
+15 Nov
+
+244.7
+
+228.1
+
+33.4
+
+68,887
+
+22 Nov
+
+176.7
+
+211.8
+
+29.6
+
+64,898
+
+29 Nov
+
+22.8
+
+227.1
+
+71.5
+
+59,842
+
+6 Dec
+
+319.7
+
+292.7
+
+24.1
+
+48,270
+
+13 Dec
+
+364.9
+
+307.2
+
+23.8
+
+47,590
+
+20 Dec
+
+629.5
+
+328.3
+
+68.3
+
+45,551
+
+Source: Strategy Inc, Forms 8-K of 2, 9, 16, 23 and 30 November and 7, 14 and 21 December 2026 (net proceeds; weeks ending
+Saturday). STRC’s dividend stays at 12.00% for January (8-K of 16 December). The USD Reserve was $3.66bn and USD Cash $1.08bn
+on 20 December.
+
+5.0 The Miners That Became Landlords
+Riot: $38bn
+contracted
+
+Who pays for the build
+
+Bitcoin miners own what AI needs most, grid connections and land, and most of them have spent the
+year turning that into leases. The market sorted them by who carries the cost. Riot signed a 15-year
+lease of its whole Corsicana campus, 910 megawatts, with a frontier AI lab on 4 November, taking its
+contracted data-centre revenue to about $38 billion; the tenant buys and owns the computers and Riot
+expects to need no new equity. Hut 8 signed an 18-year, $7.2 billion lease on 1 December and rose
+15.2% that day. IREN went the other way: it buys the GPUs and rents them out, so its $20.3 billion
+backlog came with $15 billion of planned capital spending this fiscal year, 76.8 million new shares
+sold for $3.7 billion and a delay of its $4 billion revenue run-rate target to January or February. Core
+Scientific, billing 485 megawatts, took a $1.125 billion one-year bridge loan at SOFR plus 3.5%.
+MARA sold bitcoin to buy a 505-megawatt gas plant. A lease paid by an investment-grade tenant is
+worth more than a mining fleet, and more than a GPU fleet funded with shares (Andra Markets 202681 and 2026-193).
+Exhibit C. Miners turned AI hosts: contracts, funding and shares
+
+Company
+
+2026
+
+Market value AI contracts
+
+Funding
+
+Riot Platforms
+
++38.5%
+
+$6.6bn 1,151 MW; ≈ $38bn
+
+tenant buys the computers
+
+Hut 8
+
++32.4%
+
+$7.3bn $7.2bn, 18 years (1 Dec)
+
+200 MW already energized
+
+Core Scientific
+
+−22.3%
+
+$3.6bn 485 MW billing; > $700m a year
+
+$1.125bn bridge, SOFR + 3.5%
+
+Cipher Digital
+
+−50.2%
+
+$3.4bn Barber Lake ≈ $9.1bn, 20 years
+
+$850m 0% notes due 2032
+
+IREN
+
+−64.3%
+
+$5.7bn backlog $20.3bn
+
+$3.7bn of new shares (ATM)
+
+Sources: third-quarter results releases (8-K exhibits via SEC EDGAR) of Riot (4 Nov), Core Scientific (5 Nov), Cipher (2 Nov) and IREN
+(5 Nov 2026); Hut 8 8-K of 1 Dec; Core Scientific 8-Ks of 30 Nov and 21 Dec; IREN 10-Q. Market values use the latest cover-page share
+counts and Monday’s closes.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRYPTO STOCKS IN 2026
+
+4 OF 6
+
+IREN: 76.8m
+new shares
+
+6.0 Index Exits and Inclusions
+MSCI out,
+Nasdaq-100 in
+
+Passive money moved both ways
+
+Index providers drew the same line as the market. MSCI deleted Strategy from its USA, World and
+ACWI indexes on 30 November under a new rule for companies whose main business is holding
+assets, with estimates of $1.6 to $2.8 billion of forced selling (Andra Markets 2026-120); in February it
+had added IREN to the MSCI USA index. Nasdaq’s annual reconstitution, effective on Monday, kept
+Strategy in the Nasdaq-100 and removed CoreWeave, the AI cloud provider. S&P’s December
+rebalance left Coinbase and Robinhood in the S&P 500, which they joined in 2025, and added no
+crypto company. For Strategy the MSCI exit is done; the risk is that other providers copy the rule.
+Exhibit D. Index changes affecting crypto-related stocks in 2026
+
+Effective
+
+Index
+
+Change
+
+27 Feb
+
+MSCI USA
+
+IREN added
+
+30 Nov
+
+MSCI USA, World and ACWI
+
+Strategy deleted (asset-holding companies rule)
+
+21 Dec
+
+Nasdaq-100
+
+CoreWeave removed; Strategy stays; Anthropic added
+
+21 Dec
+
+S&P 500
+
+Cheniere and Roivant added; no crypto change
+
+Sources: IREN announcement of 12 February 2026; Andra Markets 2026-120 (MSCI); Nasdaq release of 11 December 2026 (Mondo
+Visione copy); S&P Dow Jones Indices release of 4 December 2026.
+
+7.0 Valuation
+HOOD 34x
+earnings
+
+Paying for contracts, discounting coins
+
+The multiples tell the same story. Robinhood, worth $67.6 billion, trades at 34 times its trailing net
+income of $2.0 billion, a growth multiple for a broker whose crypto line has shrunk. Coinbase, at $25.6
+billion, trades at 4.6 times trailing revenue and 18 times trailing adjusted EBITDA, which has fallen
+for a year; it holds $8.6 billion of cash. Circle is worth $11.8 billion, 6.5 times its annualized revenue
+less distribution costs (Andra Markets 2026-256). Strategy trades below its coins. The landlords are
+priced as if their contracts were at risk: Riot’s market value is 0.17 times its contracted revenue and
+IREN’s 0.28 times its backlog. Those discounts reflect execution and funding risk, and they are where
+the upside is if the leases are delivered.
+
+Riot cap = 0.17x
+its contracts
+
+Exhibit E. Valuation at the close of 21 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value Measure
+
+Robinhood
+
+$75.05
+
+−33.6%
+
+$67.6bn 33.8x trailing net income
+
+Strategy
+
+$57.98
+
+−61.8%
+
+$26.1bn 0.68x its bitcoin ($38.5bn)
+
+Coinbase
+
+$96.83
+
+−57.2%
+
+$25.6bn 4.6x revenue; 18.2x adj. EBITDA
+
+Circle
+
+$46.18
+
+−41.8%
+
+$11.8bn 6.5x revenue less distribution
+
+Riot Platforms
+
+$17.55
+
++38.5%
+
+$6.6bn 0.17x contracted revenue
+
+IREN
+
+$13.50
+
+−64.3%
+
+$5.7bn 0.28x revenue backlog
+
+Sources: Yahoo Finance closes; cover-page share counts from the latest 10-Q of each company (Strategy adjusted for shares sold since);
+trailing four quarters to September 2026 from results releases via SEC EDGAR. Circle: third-quarter revenue less distribution costs
+($453m) annualized. Andra Markets arithmetic.
+
+Exhibit 6. Change in share price from the close on the day of each company’s third-quarter results to 21 December
+(%)
+Hut 8
+Riot Platforms
+Cipher Digital
+Core Scientific
+Nasdaq Composite
+Robinhood
+IREN
+MARA Holdings
+Circle
+Coinbase
+Bitcoin
+Strategy
+
++24.3%
++14.2%
++7.1%
+−0.5%
+−4.5%
+−20.6%
+−25.1%
+−31.2%
+−39.3%
+−39.7%
+−42.2%
+−59.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Sources: Yahoo Finance closes; results dates from 8-Ks (HOOD 27 Oct; COIN, MSTR 29 Oct; CIFR 2 Nov; RIOT, HUT, CRCL 4 Nov;
+IREN, CORZ 5 Nov; MARA 9 Nov). Bitcoin and Nasdaq from 29 Oct.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRYPTO STOCKS IN 2026
+
+5 OF 6
+
+since the results:
+leases up, coins
+down
+
+7.5 What to Watch
+
+Rates, rules and the February results
+
+Exhibit F. The calendar for crypto stocks
+
+Date
+
+Event
+
+Why it matters
+
+Every Monday
+
+Strategy’s 8-K
+
+bitcoin bought against STRC bought back
+
+13 Jan 2027
+
+December CPI
+
+the path of Fed hikes, which bitcoin trades on
+
+18 Jan 2027
+
+GENIUS Act rules in force
+
+Circle’s and Coinbase’s USDC income
+
+Jan to Feb 2027
+
+IREN’s $4bn run-rate target
+
+whether the delayed capacity is delivered
+
+Feb 2027
+
+Q4 results and 2027 guides
+
+first quarter fully below $60,000
+
+Sources: Strategy Inc; Andra Markets 2026-162 and 2026-256; IREN release of 5 November 2026. Fourth-quarter results dates follow
+each company’s usual schedule and are not yet announced.
+
+8.0 Our Reading
+prefer Riot,
+Hut 8, HOOD
+
+two ways
+to be wrong
+
+Own the contracts, not the coin
+
+Crypto stocks fell further than bitcoin because their earnings and funding move with its price, and we
+see no sign of a turn: November’s volumes were lower again and Strategy’s weekly filings still show
+more money going into its preferred than into the coin. Since the third-quarter results the landlords
+have risen and the coin proxies have fallen (Exhibit 6). We would own the businesses that have made
+themselves less dependent on it: Riot and Hut 8, whose long leases with AI developers are signed and,
+in Riot’s case, need no new equity, and Robinhood, where crypto is now under a tenth of revenue.
+Coinbase is the best-placed exchange and is gaining share, but its earnings follow retail volume, which
+has not stabilized. Strategy at 0.68 times its coins is cheap only if bitcoin recovers; it is the purest bet
+on the price, with a 12% preferred to service.
+Two things would change this. A turn in bitcoin, after the December inflation figure or a pause by the
+Fed, would lift the most leveraged names first, Strategy, Coinbase and Galaxy, and a return of Strategy
+to a premium would restart its buying. And the landlords carry construction risk: a delayed delivery or
+a tenant that cuts its AI spending would hit stocks priced on contracts years out, as IREN’s delay has
+shown. A break below the 5 December low would test Coinbase’s profits and Strategy’s funding
+together.
+
+reading: the coin halved and its proxies did worse. own the landlords
+with funded leases and robinhood; treat strategy and coinbase as
+bitcoin calls
+Methodology and Source Notes
+Method. This report is based on third-quarter 2026 results releases and presentations (8-K exhibits via SEC EDGAR) of Coinbase,
+Robinhood, Riot, Core Scientific, Cipher Digital and IREN; Robinhood’s releases for the four previous quarters and its November
+operating data (GlobeNewswire, 10 December); Strategy’s 10-K, 10-Qs and weekly 8-Ks to 21 December; Hut 8’s and MARA’s 8-Ks
+of 1 December and 30 November; and the index providers’ releases. Prices are Yahoo Finance closes; bitcoin is the UTC daily close.
+Market values use the latest cover-page share counts; Strategy’s ratio excludes debt and preferred, and the EV-based figure near 1.0 is
+our estimate. Secondary: the Nasdaq-100 changes (Mondo Visione copy of Nasdaq’s release), IREN’s MSCI inclusion (Yahoo
+Finance) and the MSCI selling estimates (2026-120). Contract values are as the companies report them. Data as of 22 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Coinbase, Robinhood, Strategy, Circle, Riot, Hut 8, Core Scientific, Cipher Digital, IREN, MARA (SEC EDGAR);
+GlobeNewswire; Nasdaq; S&P Dow Jones Indices; MSCI; Yahoo Finance; Andra Markets 2026-81, 2026-120, 2026-162, 2026-193
+and 2026-256.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CRYPTO STOCKS IN 2026
+
+6 OF 6
+
+risk: BTC
+below $40,864

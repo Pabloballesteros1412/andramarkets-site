@@ -1,0 +1,845 @@
+Andra Markets · Global Markets Research
+Credit · European High Yield and Loans
+
+Thematic Research
+Report No. 2026-421 · Thursday, 24 December 2026
+
+Credit · European leveraged finance, closes of Wednesday 23 December
+
+European High Yield and Loans
+in 2026: Paid to Wait, Not to
+Reach
+Three ECB hikes, an energy shock and a weaker France took the yield on euro high yield
+from 5.1% to 6.6% and left investors with almost nothing for the year. The market split by
+rating: BB borrowers refinanced, CCC borrowers were shut out, and the defaults came as
+distressed exchanges and in loans. We read spreads, issuance, defaults, ratings, sectors,
+CLOs and 2027.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ICE BofA euro high-yield index paid an option-adjusted spread of
+total return
++0.1% in 2026
+
+352 basis points on Wednesday, against 270 at the end of 2025, and yielded 6.64%, against 5.09%. Its
+total return for the year is 0.1%: the coupons were spent on losses in March, when the Iran war lifted
+energy prices, and in September and October, as the ECB hiked for the second time and French spreads
+widened. The ECB’s deposit rate went from 2.00% to 2.75% in three steps. The pain was concentrated
+in the weakest credits: to the end of September, Bloomberg’s CCC spreads widened by 232 basis
+points and BB by 14, the widest gap between the two since 2009, and BB borrowers raised two-thirds
+of the €96 billion issued. Fitch counts a 2.7% default rate on bonds and 4.1% on loans, more than half
+of it distressed exchanges, and expects 3.5-4.0% and 4.5-5.0% in 2027. We would own BB and shortdated B bonds at 6-7% and avoid CCC and loan-heavy CLO equity until defaults peak.
+Euro HY spread, 23 Dec
+
+Euro HY yield, 23 Dec
+
+CCC minus BB, to end-Sep
+
+Fitch European loan
+
+352bp
+
+6.64%
+
++217bp
+
+defaults
+
+270bp at end-2025; 2026
+range 248-375bp
+
+5.09% at end-2025; total
+return +0.1% in 2026
+
+Bloomberg indices via
+Aranca; widest since 2009
+
+OAS 270 →
+352bp
+
+CCC +232bp,
+BB +14bp
+(to Sep)
+
+4.1%
+to October; 4.5-5.0%
+forecast for 2027
+
+Exhibit 1. Euro and US high-yield spreads since January 2024 (option-adjusted, bp), with euro minus US below (bp)
+US HY OAS (R1) 355
+
+EUR HY OAS (R1) 352
+
+Apr 2025:
+tariffs, 429bp
+
+375bp, 16 Dec
+248bp, 22 Jul 2026
+
+450
+400
+355
+352
+350
+
+300
+250
+
+Euro minus US (bp)
+
+50
+
+Europe no
+longer cheaper:
+−3bp
+
+0
+−50
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+ICE BOFA VIA FRED, DAILY, 02JAN2024-23DEC2026
+
+Andra Markets
+
+Source: ICE BofA Euro High Yield Index and ICE BofA US High Yield Index option-adjusted spreads via FRED (BAMLHE00EHYIOAS,
+BAMLH0A0HYM2), daily, 2 January 2024 to 23 December 2026, on dates both are published. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN HIGH YIELD AND LOANS
+
+1 OF 6
+
+1.0 Spreads and Yields
+yield 5.09%
+→ 6.64%
+
+Europe minus
+US: −11 → −3bp
+
+6.83%,
+26 Oct
+
+Two shocks and three hikes
+
+The euro high-yield market began 2026 at 270 basis points, close to its 2025 low of 261, and ends it 82
+basis points wider, at 352. The year had three phases. In March the Iran war sent oil and gas prices up
+and the index lost 2.7% in the month, its worst since 2022. From April to July spreads fell back,
+reaching 248 basis points on 22 July, as the ECB’s June hike was read as a single precaution. From
+September the ECB hiked again, French politics widened the gap between French and German debt to
+about 160 basis points in early November, and the index lost 1.8% in September and 1.0% in October;
+the spread reached 375 basis points on 16 December, the day before the third hike. About half the rise
+in yield is the rate underneath: the yield minus the spread, roughly the Bund and swap rate, went from
+2.39% to 3.12%. Investors were paid 6.6% to hold the index and earned 0.1%, because a 155-basispoint rise in yield on a three-year duration costs about four and a half points of price.
+
+Bund part
+2.39% → 3.12%
+
+Europe ends the year no cheaper than America. The US high-yield spread widened from 281 to 355
+basis points, almost as much, on AI-linked software credits and the rise in CCC distress we described
+last week (Andra Markets 2026-223), so the extra spread the euro market paid, 72 basis points at its
+widest in November 2024, has gone: the gap is −3 basis points. In bank capital, by contrast, spreads
+barely moved (Andra Markets 2026-327). What separated European high yield from other credit was
+the rate cycle: it is the only large junk market whose central bank hiked three times this year.
+Exhibit 2. Euro high-yield yield, its rate component (yield minus spread) and the ECB deposit rate since January 2024
+(%), with the spread below (%)
+Euro HY yield
+
+Yield minus spread
+
+ECB deposit rate
+
+7.0%
+
+6.6%
+
+6.0%
+5.0%
+4.0%
+3.1%
+2.8%
+
+3.0%
+2.0%
+Option-adjusted spread (%)
+
+4.0
+2.0
+0.0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: ICE BofA Euro High Yield Index effective yield and option-adjusted spread via FRED (BAMLHE00EHYIEY,
+BAMLHE00EHYIOAS); ECB deposit facility rate via FRED (ECBDFR), daily, to 23 December 2026. Yield minus spread is Andra
+Markets arithmetic and approximates the government and swap rate underneath.
+
+Exhibit A. European high-yield and loan scoreboard
+
+Measure
+
+End-2025
+
+Latest Date
+
+Euro HY option-adjusted spread
+
+270bp
+
+352bp 23 Dec
+
+Euro HY effective yield
+
+5.09%
+
+6.64% 23 Dec
+
+Euro HY total return, 2026
+
++0.1% to 23 Dec
+
+US HY option-adjusted spread
+
+281bp
+
+355bp 23 Dec
+
+ECB deposit rate
+
+2.00%
+
+2.75% since 23 Dec
+
+Euro HY issuance, 9M (€bn)
+
+118 (9M25)
+
+96 end-Sep
+
+European loan index yield to maturity
+
+7.37% end-Sep
+
+Fitch European HY default rate
+
+2.7% Oct, trailing 12m
+
+Fitch European loan default rate
+
+4.1% Oct, trailing 12m
+
+European CLO new issue (€bn)
+
+58.6 early Dec
+
+Sources: ICE BofA indices and ECB rate via FRED; Aranca Research on Bloomberg data (issuance, EUR bonds above €100m);
+Morningstar Leveraged Loan Index Monitor Q3 2026 (loan yield); Fitch Ratings 2027 default outlook as reported (6 December 2026);
+Andra Markets 2026-341 (CLO issuance).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN HIGH YIELD AND LOANS
+
+2 OF 6
+
+deposit rate
+2.00 → 2.75%:
+Jun, Sep, Dec
+
+2.0 CCC Against BB
+
+The widest gap since 2009
+
+Exhibit 3. Change in option-adjusted spread by rating, 31 December 2025 to 30 September 2026, Europe and the US
+(bp)
+
++232bp
+
+Europe CCC and lower
+
++294bp
+
+US CCC and lower
++58bp
+
+Europe B
+
+Europe’s B
+worse than
+the US’s
+
+CCC: the
+widening on
+both sides
+
+US B
+
++15bp
+
+Europe BB
+
++14bp
++25bp
+
+US BB
+0bp
+
++50bp
+
++100bp
+
++150bp
+
++200bp
+
++250bp
+
++300bp
+
+Sources: Europe: Aranca Research, ‘Euro High Yield 9M 2026’, on Bloomberg euro high-yield rating indices; US: ICE BofA US High
+Yield BB, B and CCC & lower indices via FRED (BAMLH0A1HYBB, BAMLH0A2HYB, BAMLH0A3HYC). The two families differ in
+construction; the comparison is of direction and size.
+
+BB 1H avg
+175bp (198
+in 2025)
+
+The spread on the index hides a market that split in two. Bloomberg’s BB index averaged 175 basis
+points in the first half, tighter than its 2025 average of 198, while its CCC index averaged 1,054; by the
+end of September CCC spreads had widened by 232 basis points this year, single-B by 58 and BB by
+14, and the CCC-BB gap by 217, Aranca’s figures on Bloomberg data show. By late October the gap
+between the best and worst-rated junk bonds in Europe was the widest since 2009, Bloomberg
+reported, and deals were being pulled: Net Zero Properties postponed a €500 million bond, Circet a
+refinancing of about €3 billion and Team.Blue its own. Investors were avoiding telecoms, technology
+borrowers exposed to AI, real estate and leveraged credits tied to France. The same thing happened in
+America, but Europe’s single-B fared worse: US B spreads widened by 15 basis points to September
+and Europe’s by 58, as the ECB’s hikes reached the private-equity-owned borrowers that dominate it.
+CCC bonds were the year’s losers on both sides.
+
+pulled: Net
+Zero Properties,
+Circet, Team.Blue
+
+Exhibit B. Spreads by rating: Europe and the US (option-adjusted, bp)
+
+Europe 2025
+avg
+
+Europe 1H26
+avg
+
+Europe to
+Sep
+
+US end2025
+
+US 30
+Sep
+
+US 23
+Dec
+
+BB
+
+198
+
+175
+
++14
+
+169
+
+194
+
+208
+
+B
+
+332
+
+350
+
++58
+
+301
+
+316
+
+396
+
+CCC and
+lower
+
+1,097
+
+1,054
+
++232
+
+885
+
+1,179
+
+1,332
+
+CCC minus
+BB
+
+899
+
+879
+
++217
+
+716
+
+985
+
+1,124
+
+Rating
+
+Sources: Europe: Aranca Research on Bloomberg euro high-yield rating indices (Euro High Yield 1H 2026 and 9M 2026); US: ICE BofA
+rating indices via FRED. FRED does not publish the ICE euro rating indices, so Europe’s December levels are not shown. CCC minus BB
+is Andra Markets arithmetic, except Europe’s change, which is Aranca’s.
+
+3.0 Issuance
+9M: €96bn,
+−18.5%;
+BB €65bn
+
+BB refinanced; the rest waited
+
+In the first nine months companies issued €96 billion of euro high-yield bonds, 18.5% less than a year
+earlier, in 171 deals, 22.3% fewer, Aranca counts; the whole of 2025 had €155 billion. BB borrowers
+raised €65 billion and single-B €31 billion, so almost nothing came from CCC issuers, and financials’
+share fell to 22% from 28%. The pattern was set by the rate cycle: a strong spring of refinancing stalled
+in August as the second hike approached, and September’s rebound, which included a record day of
+euro high-yield issuance, went to the best names. Leveraged loans followed the same path. New
+issuance in Morningstar’s European loan index was €62 billion in the second quarter and €53 billion in
+the third, led by capital goods and materials, and its yield to maturity rose 19 basis points to 7.37%.
+The maturity wall is still ahead: Aranca puts the heaviest high-yield maturities in 2028-30, so the
+borrowers who could not refinance this year have one or two more years to try.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN HIGH YIELD AND LOANS
+
+3 OF 6
+
+loans: €62bn
+Q2, €53bn Q3
+
+4.0 Defaults and Distressed Exchanges
+
+Counted two ways
+
+Exhibit 4. European speculative-grade default rates: latest and 2027 forecasts (trailing 12 months, %)
+
+5.00
+
+4.50
+
+S&P downside
+4.5% by
+Jun 2027
+
+4.75
+
+4.10
+
+4.00
+
+3.75
+3.00
+
+3.00
+
+2.60
+
+2.70
+
+S&P spec-grade,
+Jun 2026
+
+Fitch HY,
+Oct
+
+2.00
+1.00
+0.00
+
+0.65
+
+Morningstar
+loans, Sep
+
+S&P base,
+Jun 2027
+
+Fitch HY,
+2027
+
+Fitch loans,
+Oct
+
+S&P downside,
+Jun 2027
+
+Fitch loans,
+2027
+
+Sources: Fitch Ratings 2027 default outlook, as reported (6 December 2026), forecasts shown at the midpoint of the ranges 3.5-4.0% and
+4.5-5.0%; S&P Global Ratings European speculative-grade default forecast, as charted by Aranca Research (Euro High Yield 9M 2026);
+Morningstar Leveraged Loan Index Monitor Q3 2026 (European loan index default rate).
+
+54% of
+defaults were
+exchanges
+
+How many companies defaulted depends on who counts. Morningstar’s loan index, a narrower count,
+shows 0.65% in September, above its twelve-month average after defaults at Ingenico, Cerba European
+Lab and Novocap. Fitch, which also counts distressed exchanges, where lenders accept less than they
+were owed to avoid a bankruptcy, puts the European loan rate at 4.1% and the high-yield bond rate at
+2.7% to October; exchanges were 54% of European defaults. Fitch expects 4.5-5.0% for loans and 3.54.0% for bonds in 2027, with healthcare and industrial borrowers most at risk, and its list of loans of
+most concern has risen to 4.9% of the market, 43% of it French. S&P’s European speculative-grade
+rate was 2.6% in June; its base case is 3.0% by June 2027 and its downside 4.5%. The default cycle is
+real but slow, and most of it will not be a missed coupon: it will be an amend-and-extend at a lower
+price, which leaves the bond in the index and the loss in the price. One large case can move the
+numbers: Fitch says the conclusion of Thames Water’s restructuring could lower its 2027 bond rate by
+about a point.
+
+France: 43%
+of Fitch’s
+loan watch-list
+
+Exhibit C. What each default rate counts
+
+Counts
+exchanges?
+
+Measure
+
+Latest
+
+2027 view
+
+Fitch European HY
+
+2.7%
+
+3.5-4.0% yes
+
+European HY bonds
+
+Fitch European loans
+
+4.1%
+
+4.5-5.0% yes
+
+European leveraged
+loans
+
+S&P European spec-grade
+
+2.6% (Jun)
+
+3.0%; 4.5% yes
+downside
+
+rated issuers, by count
+
+Morningstar European loan
+index
+
+0.65%
+(Sep)
+
+n/a narrower
+
+Universe
+
+loans in the index
+
+Sources: Fitch Ratings (6 December 2026, as reported); S&P Global Ratings forecast as charted by Aranca Research; Morningstar
+Leveraged Loan Index Monitor Q3 2026. Fitch counts one default per issuer from year-end. ‘Narrower’: by Morningstar’s index
+definition, which captures fewer out-of-court exchanges than Fitch’s.
+
+5.0 Sectors, CLOs and Returns
+CLO AAA
+127-130bp;
+equity −8.4%
+in Oct
+
+Who bought, who was sold
+
+Collateralised loan obligations, the largest buyers of Europe’s leveraged loans, kept the loan market
+open. European CLO new issuance reached €58.6 billion by early December, level with 2025 (Andra
+Markets 2026-341), and managers reset or refinanced older deals at AAA spreads of about 127-130
+basis points in October, Volta Finance reports. The pressure is at the bottom of the structure. CLO
+equity lost 8.4% in October as loan prices fell, and BB CLO tranches pay about 550 basis points;
+Morningstar’s CCC loans lost 4.3% in the third quarter while BB and B loans earned more than 1%.
+Fitch reckons 2.8% of the loans held by the 628 European CLOs it rates are from borrowers it expects
+to default in 2027. CLO demand is why BB and B loans held up, and CLO rules are why CCC loans
+did not: CCC assets above a limit, typically 7.5% of a portfolio, are marked down in the tests, so a
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN HIGH YIELD AND LOANS
+
+4 OF 6
+
+2.8% of CLO
+assets: likely
+2027 defaulters
+
+downgrade turns them into sellers. The stressed sectors are those with high costs and floating debt:
+chemicals, where Ineos was cut to BB-; car parts; healthcare services; French consumer and business
+services; and telecoms.
+Exhibit 5. Euro high-yield total return by month in 2026 (%)
+
+March: the
+Iran war
+
++1.9%
+
+2.0%
+
+Sep-Oct:
+the second
+hike, France
+
++1.1%
+
+1.0%
+
++0.7%
+
++0.6%
+
++0.3%
+
++0.3%
+
++0.6%
+
++0.5%
+
+Nov
+
+Dec*
+
+0.0%
+−0.3%
+
+−1.0%
+
+−1.0%
+
+−2.0%
+
+−1.8%
+−2.7%
+
+−3.0%
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Source: ICE BofA Euro High Yield Index total return index via FRED (BAMLHE00EHYITRIV), month-end to month-end; *December to
+23 December. Andra Markets arithmetic.
+
+1H +1.9%;
+year +0.1%
+
+The year’s return was made and lost in five months. The index earned 1.9% in the first half and gave it
+back in September and October; November and December have added 1.1% as spreads steadied
+around the third hike. The ECB’s staff now see inflation at 3.1% in 2027 and we expect one more
+increase, to 3.00%, on 18 March (Andra Markets 2026-276 and 2026-381). For 2027 the starting yield
+is the return: at 6.6% with a default rate near 4% and recoveries of about 40%, the loss is about 2.4
+points, which leaves 4% or so if spreads do not widen again.
+
+6.0 The Outlook for 2027
+loss ≈ default
+rate × 60%
+
+The yield is the return
+
+Three things decide 2027: how far the ECB goes, how many borrowers default and whether spreads
+move. Our base case follows our economists: one more hike to 3.00% in March, inflation easing to
+about 2.8% and growth near 1% (Andra Markets 2026-381). Spreads then hold between 325 and 375
+basis points and defaults rise to Fitch’s ranges. With recoveries near 40%, a 4% default rate costs about
+2.4 points, so the index returns roughly 4%. If the ECB stops at 2.75% and gas keeps falling, spreads
+could return to about 300 and the gain in price lifts the return towards 6-7%. If the ECB has to go to
+3.25% or beyond while France and Germany stall, spreads would widen to 450-550 as in April 2025
+and defaults would overshoot, which would cost the year. The asymmetry is in the lower ratings: BB
+bonds lose least in the bad case and gain least in the good one, and CCC bonds carry nearly all of the
+default loss in every case.
+Exhibit D. Scenarios for euro high yield in 2027
+
+Scenario
+
+Weight ECB deposit rate
+
+Spread, end-2027 HY defaults Total return
+
+Base: one more hike, then a hold
+
+55% 3.00% from March
+
+325-375bp
+
+3.5-4.0%
+
+about +4%
+
+Better: the ECB is done
+
+25% 2.75%
+
+275-325bp
+
+about 3%
+
++6 to +7%
+
+Worse: more hikes and a stall
+
+20% 3.25% or higher
+
+450-550bp
+
+about 5%
+
+−2 to 0%
+
+Source: Andra Markets estimates. Return = starting yield of 6.6%, less default rate × (1 − 40% recovery), plus or minus spread change ×
+duration of about 3. Default ranges for the base case are Fitch’s (6 December 2026, as reported); ECB path from Andra Markets 2026276.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN HIGH YIELD AND LOANS
+
+5 OF 6
+
+base 55%,
+better 25%,
+worse 20%
+
+7.0 What to Watch, and Our Reading
+
+Up in quality
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Early Jan
+
+Euro-area December inflation flash
+
+the 3.9% first-quarter peak the ECB expects
+
+Jan
+
+Fitch and S&P default updates
+
+Fitch’s switch to one default per issuer
+
+Jan
+
+January refinancing window
+
+whether B and CCC issuers can price
+
+4 Feb 2027
+
+ECB meeting, Lagarde’s last
+
+a hold, and the language on March
+
+Feb 2027
+
+AFME fourth-quarter issuance report
+
+the full-year bond and loan counts
+
+18 Mar 2027
+
+ECB meeting, new projections
+
+the hike to 3.00% we expect
+
+Sources: ECB Governing Council 2027 calendar; Andra Markets 2026-276; agencies’ and AFME’s usual publication timing, which is
+indicative.
+
+own BB and
+short B;
+avoid CCC
+
+Since our reports on US high yield, CLOs and bank capital this month (Andra Markets 2026-223,
+2026-341 and 2026-327), the ECB has made its third hike effective, the euro spread has narrowed from
+its 375 peak to 352 and the US market has caught up with Europe’s. Our reading is that European high
+yield pays for its risks at the top and not at the bottom. We would own BB and short-dated single-B
+bonds, where 6-7% yields come with refinancing already done, and avoid CCC bonds, loans of French
+and floating-rate borrowers with maturities in 2027-28, and CLO equity until defaults peak, which we
+expect in the second half of 2027. What would change our view is the ECB: a pause on 18 March
+would compress the yield component and make the lower tiers the better trade; a fourth and fifth hike
+would push Fitch’s loan rate towards the top of its range. The levels to watch are the CCC-BB gap,
+which has to narrow before the lower tiers are worth owning, and January’s new issues from single-B
+borrowers: if they price below 8%, the market has reopened to them; if they are pulled, as in October,
+the defaults of 2027 are already being made.
+
+reading: paid to wait, not to reach. own BB and short single-B at 67%; CCC, French floating-rate loans and CLO equity carry the 2027
+defaults
+Methodology and Source Notes
+Method. Spreads, yields and total returns are ICE BofA indices published on FRED, to 23 December 2026; the yield minus the spread
+is our approximation of the rate component. The ECB deposit rate is from FRED (ECBDFR), with the 17 December decision effective
+on 23 December. US rating-bucket spreads are ICE BofA via FRED; FRED does not publish euro rating buckets, so European BB, B
+and CCC spreads, issuance and the S&P forecast are from Aranca Research’s reports on Bloomberg data (1H and 9M 2026), and the
+two index families are not identical. Loan returns, yields, issuance and the loan default rate are from Morningstar’s Leveraged Loan
+Index Monitor for the third quarter. Secondary, not checked against a primary source: Fitch’s default rates, forecasts and CLO
+exposure (as reported, 6 December); the Bloomberg report on the CCC-BB gap and pulled deals (29 October, as reported); Volta
+Finance’s CLO spreads and returns for October; the French-German spread in early November; Ineos’s rating; the record issuance day.
+CLO new issuance is from Andra Markets 2026-341. The default-loss and return arithmetic for 2027 is ours, as are the scenario
+weights; the euro index’s duration of about three years is an approximation, not a published figure. Monthly returns are month-end to
+month-end on the ICE total return index; the Aranca returns, on Bloomberg’s index, differ by a few tenths of a point (+1.8% in the first
+half against our +1.9%). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. FRED (ICE BofA indices; ECB); Aranca Research on Bloomberg data; Morningstar; Fitch Ratings; S&P Global
+Ratings; Volta Finance; Bloomberg; Andra Markets 2026-223, 2026-276, 2026-327, 2026-341 and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN HIGH YIELD AND LOANS
+
+6 OF 6
+
+base: ~4%
+return in 2027

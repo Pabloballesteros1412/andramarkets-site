@@ -1,0 +1,908 @@
+Andra Markets · Global Markets Research
+Macro · Canada
+
+Thematic Research
+Report No. 2026-406 · Thursday, 24 December 2026
+
+Outlook · The Bank of Canada, inflation, jobs, housing, tariffs, the budget and markets
+
+Canada into 2027: A Central
+Bank at Neutral, a Trade Deal at
+the Five-Yard Line
+Two weeks after the Bank of Canada’s second hike, inflation is back at 2.4% and the
+economy is stalling, while the US threatens 50% duties on cars from 1 January. This report
+reads what is new since our December note and sets out what we expect for 2027.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Canada ends 2026 with its central bank at neutral and little reason to go further.
+trim 1.7%
+median 2.0%
+
+Prices rose 2.4% in the year to November, down from 3.1%, and the Bank’s core measures are 1.7%
+and 2.0%; the deliberations published on 23 December promise to ‘assess incoming information’
+before moving again. Growth is fading, with November’s advance GDP estimate at −0.1%, and house
+sales are 8.3% lower on the year. The swing factor is trade: 50% US duties still cover about US$27.6
+billion of goods and Washington threatens 50% on cars from 1 January. The loonie is 4.5% weaker this
+year; the TSX is up 11.2%. We expect a hold at 2.75% through 2027 and a weak loonie until a trade
+deal is signed.
+CPI inflation, November
+
+BoC overnight rate
+
+Unemployment, November
+
+Canadian dollar, 2026
+
+2.4%
+
+2.75%
+
+6.4%
+
+−4.5%
+
+3.1% in October; trim
+1.7%, median 2.0%
+
++25 bp on 9 Dec; Fed
+upper bound 4.25%
+
+6.7% in October; 6.6% a
+year earlier
+
+C$1.4343 per US$, 23
+Dec; low 1.4481 on 17 Dec
+
+Exhibit 1. US dollar in Canadian dollars since January 2025 (higher is a weaker loonie), with the gap between twoyear Canadian and US government yields below (basis points)
+USD/CAD (R1) 1.434
+1.450
+1.434
+
+1.400
+
+1.350
+0
+
+Canada 2y minus US 2y (bp)
+
+2y gap
+−89bp →
+−159bp
+
+−100
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO/BOC/UST, DAILY, 02JAN2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (CAD=X), 2 January 2025 to 23 December 2026; Bank of Canada benchmark two-year bond yield
+(BD.CDN.2YR.DQ.YLD); US Treasury daily par yield curve, two-year. Days on which both yields are published. Andra Markets
+arithmetic.
+
+1.0 Inflation Falls Back to Target
+gasoline
+−13.6% m/m
+
+Gasoline down, core below 2%
+
+Statistics Canada’s release of 14 December took most of the urgency out of the Bank’s hikes.
+Consumer prices rose 2.4% on the year in November, after 3.1% in October, and fell 0.6% in the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA INTO 2027
+
+1 OF 6
+
+CPI 3.1%
+→ 2.4%
+
+hold at
+2.75%
+
+17 Dec: 1.4481,
+weakest since
+March 2025
+
+month, the largest monthly drop since December 2022. Gasoline did it: its price fell 13.6% in the
+month and its annual rate slowed from 30.9% to 11.1%. Excluding gasoline, prices rose 2.0%, and the
+two core measures the Bank now relies on are lower still: CPI-trim rose 1.7%, the lowest since
+September 2020, and CPI-median 2.0%. Groceries are up 1.5%, shelter 1.4%. Air fares, up 26.0% on
+jet fuel, are the main exception. The Bank dropped CPI-common from its toolkit on 24 November, and
+Statistics Canada stopped publishing it with this release. Both core measures have been at or below 2%
+since June; the 3% readings of the summer were oil, not demand.
+
+ex-gasoline
+2.0%
+
+Exhibit A. Canada in numbers: the latest reading against a year earlier
+
+Measure
+
+Latest Period
+
+A year earlier
+
+Change
+
+CPI inflation
+
+2.4% Nov 2026
+
+2.2%
+
++0.2pt
+
+CPI-trim / CPI-median
+
+1.7% / 2.0% Nov 2026
+
+2.9% / 2.8%
+
+−1.2 / −0.8pt
+
+Real GDP, annualised
+
++2.2% Q3 2026
+
++1.3%
+
++0.9pt
+
+Real GDP by industry, month
+
++0.2% Oct 2026
+
+−0.2%
+
+advance Nov −0.1%
+
+Unemployment rate
+
+6.4% Nov 2026
+
+6.6%
+
+−0.2pt
+
+Population, quarterly growth
+
++0.1% Q3 2026
+
+n/a
+
+NPRs −2.4%
+
+MLS home price index, on the year
+
+−2.9% Nov 2026
+
+n/a
+
+sales −8.3%
+
+BoC overnight rate
+
+2.75% 23 Dec 2026
+
+2.25%
+
++50bp
+
+3.27% / 3.73% 23 Dec 2026
+
+2.58% / 3.42%
+
++69 / +31bp
+
+Two-year / ten-year GoC yield
+
+Sources: Statistics Canada (CPI, 14 December; Table 18-10-0256-01; GDP by industry, 23 December; national accounts, 28 November;
+Labour Force Survey, 4 December; population estimates, 16 December); CREA, 15 December (via GlobeNewswire); Bank of Canada
+Valet. ‘A year earlier’ is November 2025, Q3 2025 or 31 December 2025 for market rates.
+
+Exhibit 2. Consumer prices and the Bank of Canada’s core measures since January 2024 (% a year)
+CPI, all items
+
+CPI-trim
+
+CPI-median
+
+oil shock:
+3.2% in May
+
+3.5%
+3.0%
+2.5%
+2.0%
+
+2.4%
+2% target
+
+2.0%
+1.7%
+
+1.5%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: Statistics Canada, CPI all-items (vector v41690973, annual rate by Andra Markets) and Table 18-10-0256-01 (CPI-trim and CPImedian), January 2024 to November 2026.
+
+2.0 The Bank of Canada Stops at Neutral
+2y peak 3.45%
+3 Dec →
+3.27%
+
+‘Assess incoming information’
+
+The summary of deliberations published on 23 December adds two things to the decision we covered
+on 11 December (Andra Markets 2026-179). First, the case for the hike was capacity, not prices:
+growth averaged 2.4% over the first three quarters, above potential, and members judged that much of
+the slack had been absorbed, while worrying that producer prices excluding energy were up 5% and
+imported non-energy inputs 7%. Second, they did not commit to more: future moves ‘would depend on
+incoming data’. The bond market has listened. The two-year yield peaked at 3.45% on 3 December and
+was 3.27% on Wednesday, 52 basis points above the overnight rate, enough for one more hike at most;
+the ten-year is 3.73%, 26 points below its September high. The institution is also changing. The
+government and the Bank renewed the inflation-targeting agreement on 5 November, and on 16
+November the Bank announced that Governor Tiff Macklem will step down in June 2027, so his
+successor will set the second half of next year’s policy. The members also noted that headline inflation
+would fall below 3% in November, which it did, and that the Canadian dollar had lost about 2%
+against the US dollar between meetings while gaining against several others. A Bank that sees its own
+target met and its currency falling only against the dollar has no reason to chase the Fed. The next
+decision, with a new Monetary Policy Report, is on 27 January.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA INTO 2027
+
+2 OF 6
+
+Macklem
+leaves in
+June 2027
+
+Exhibit 3. The overnight rate and two- and ten-year Government of Canada yields since January 2025 (%)
+10-year GoC
+
+2-year GoC
+
+Overnight rate
+
+4.00%
+3.73%
+
+3.50%
+
+2y − policy:
++52bp
+
+3.27%
+
+3.00%
+2.75%
+
+2.50%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Bank of Canada Valet (V39079; BD.CDN.2YR.DQ.YLD; BD.CDN.10YR.DQ.YLD), every second business day, 2 January 2025 to
+23 December 2026.
+
+3.0 Jobs Steady, Growth Stalling
+Oct +0.2%
+Nov −0.1%
+(advance)
+
+Population growth near zero
+
+The fourth quarter is weak. GDP rose 0.2% in October as oil sands upgraders and a refinery returned
+from maintenance, but wholesale fell 1.9%, retail 1.3% and residential building 1.3%, and the advance
+estimate for November is −0.1%, led by mining and utilities. Retail sales fell 1.0% in October and the
+November flash is −0.2%. The labour market is holding better than output: employment rose 24,000 in
+November, all of it full-time, private-sector hiring rose 70,000 and the unemployment rate fell to 6.4%,
+but the public sector has shed 125,000 jobs since May and employment is flat on the year. Wages grew
+2.4%. What keeps unemployment from rising is population: Canada added only 61,529 people in the
+third quarter, the second-slowest third quarter since 1946, as non-permanent residents fell for a fourth
+quarter, to 2.71 million. Fewer workers arriving means a weak economy no longer shows up as
+joblessness, and potential growth is lower than the Bank’s models assumed a year ago.
+
+NPRs
+2.78m →
+2.71m
+
+Exhibit 4. Real GDP by industry, change on the previous month, December 2025 to November 2026 (%)
++0.6%
+
+0.5%
+0.2%
+
++0.4%
++0.1%
+
+0.0%
+
++0.2%
+0.0%
+
+0.0%
+
++0.2%
+
++0.1%
+
+−0.1%
+
+−0.2%
+Dec
+
+Jan
+
+Feb
+
+Mar
+
+Q2 strong,
+H2 flat
+
++0.5%
+
+−0.1%
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+−0.3%
+Sep
+
+Oct
+
+Nov*
+
+Source: Statistics Canada, Table 36-10-0434-01 (vector v65201210), chained 2017 dollars, seasonally adjusted, release of 23 December
+2026. *November is Statistics Canada’s advance estimate.
+
+Exhibit B. Housing and households: the latest data
+
+Measure
+
+Latest Period
+
+Note
+
+Home sales, on the year
+
+−8.3% Nov 2026
+
+−4.4% on the month
+
+MLS HPI, on the year
+
+−2.9% Nov 2026
+
+−0.5% on the month
+
+Housing starts, annual rate
+
+258,438 Nov 2026
+
+2026 average 248,100
+
+Household debt to disposable income
+
+177.2% Q3 2026
+
+debt-service ratio 14.45%
+
+Sources: CREA, 15 December 2026 (via GlobeNewswire); CMHC housing starts via Statistics Canada (vector v52300157); Statistics
+Canada national balance sheet (11 December, as reported in Andra Markets 2026-179).
+
+4.0 Housing: Rate Hikes Meet Renewals
+SNLR 47.1%
+(54.7% avg)
+
+Sales −8.3%, prices −2.9%
+
+The October hike reached housing quickly. CREA’s November figures show sales down 4.4% in the
+month and 8.3% on the year, the MLS home price index down 0.5% in the month and 2.9% on the
+year, and the average price at C$662,124. With a sales-to-new-listings ratio of 47.1% and 5.3 months
+of inventory, it is a buyers’ market. New-home prices fell 0.2% in November. Building is holding up:
+housing starts ran at an annual 258,000 in November, near their 2025 average. Rents are the clearest
+sign of the population slowdown: the average asking rent for a two-bedroom fell 4.1% on the year in
+the third quarter, to C$2,130, while rents paid by sitting tenants rose 5.6%. Households carry debt of
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA INTO 2027
+
+3 OF 6
+
+asking rent
+−4.1%
+
+177.2% of disposable income (Andra Markets 2026-179), and most of the mortgages written in 2021
+and 2022 renew in 2026 and 2027, so the hikes will keep biting long after the Bank stops.
+
+5.0 CUSMA and the Tariff Wall
+Greer: ‘on the
+five-yard line’
+
+50% on cars threatened for 1 January
+
+Trade is where 2027 will be decided. At the first joint review of the CUSMA on 1 July, the United
+States declined to extend the agreement for another 16 years, so it runs to 2036 with annual reviews,
+the next from 1 July 2027 (Andra Markets 2026-337). Since 22 August, Section 338 duties of 50%
+have covered about US$27.6 billion of Canadian goods, from furniture and machinery to dairy and
+alcohol, without the CUSMA exemption; energy, potash and critical minerals are excluded, and
+Canada’s counter-tariffs have applied since 8 September. Talks restarted in the autumn but have not
+closed. Dominic LeBlanc met the US Trade Representative at the G20 on 14 December without a deal;
+Jamieson Greer says the sides are ‘on the five-yard line’, with cars, steel and aluminium still open. The
+White House has threatened to raise the duty on Canadian cars and parts from 25% to 50% on 1
+January if there is no agreement, though no order had been drafted by 22 December. Most trade still
+crosses free: about 83% of goods entered the US duty-free in October because they meet CUSMA
+rules. A deal would lift the main weight on the currency; a 50% car tariff would hit Ontario’s factories
+in the first quarter.
+Exhibit C. The tariff map at the end of 2026
+
+Measure
+
+Rate Since
+
+Status
+
+Section 338 on selected Canadian goods
+
+50% 22 Aug 2026
+
+~US$27.6bn; no CUSMA exemption
+
+Section 232, cars (non-US content)
+
+25% 2025
+
+50% threatened from 1 Jan 2027
+
+Section 232, steel, aluminium, copper
+
+15–50% 6 Apr 2026
+
+part of the talks
+
+Canadian counter-tariffs
+
+15–50% 8 Sep 2026
+
+~C$27.6bn of US goods
+
+CUSMA-compliant goods
+
+0% 2020
+
+CUSMA term
+
+~83% of exports in October
+
+to 2036 1 Jul 2026
+
+annual reviews from 1 Jul 2027
+
+Sources: White House proclamations of 20 July 2026 as summarised by Holland & Knight and Financial Post (22 December 2026);
+Diplomacy & Law (20 November 2026); RBC Economics via Financial Post; Andra Markets 2026-179 and 2026-337. Secondary sources;
+not checked against the Federal Register.
+
+5.5 The Budget Leans Into the Slowdown
+C$142.1bn
+new measures,
+5 years
+
+C$62.3bn deficit, 1.8% of GDP
+
+Ottawa is not tightening. Budget 2026, tabled by François-Philippe Champagne on 5 November,
+projects a deficit of C$62.3 billion, or 1.8% of GDP, in 2026-27, up from C$39.3 billion in 2025-26,
+after a revenue windfall, and deficits above C$50 billion in every year to 2030-31. It adds C$142.1
+billion of measures over five years, led by a C$36.1 billion ‘productivity super-deduction’ for business
+investment, and about C$44 billion of tariff support has been announced in total. The fiscal anchors are
+a balanced operating budget by 2027-28 and a falling debt ratio; federal debt is 39.9% of GDP this year
+and stays near 40%. The private-sector survey behind the budget saw growth of 1.7% in 2027 and a
+ten-year yield averaging 3.8%. The Department of Finance estimates the measures will add 0.2
+percentage point a year to growth through 2030, and from 2027-28 the whole deficit is meant to be
+capital spending. Deficits near 1.5% of GDP do not change the Bank’s path, but they do mean that
+fiscal policy, not monetary policy, will be the first line of defence if the tariffs escalate.
+Exhibit D. Budget 2026: the federal fiscal path
+
+Fiscal year
+
+2025-26
+
+2026-27
+
+2027-28
+
+2028-29
+
+2029-30
+
+2030-31
+
+Budgetary balance (C$bn)
+
+−39.3
+
+−62.3
+
+−62.5
+
+−57.6
+
+−53.4
+
+−52.9
+
+Balance (% of GDP)
+
+−1.2
+
+−1.8
+
+−1.8
+
+−1.6
+
+−1.4
+
+−1.3
+
+Federal debt (% of GDP)
+
+40.2
+
+39.9
+
+40.2
+
+40.4
+
+40.3
+
+40.1
+
+Source: Department of Finance Canada, Budget 2026, ‘Economic and fiscal overview’, Table 1, 5 November 2026. The private-sector
+forecasts are from the same chapter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA INTO 2027
+
+4 OF 6
+
+USTR comments
+due 12 Jan
+
+6.0 Bonds, the Loonie and the TSX
+spec. short
+−138,684
+contracts
+
+Weak currency, strong index
+
+The currency has paid for the rate gap. The two-year Canadian yield is 159 basis points below the US
+two-year, against 89 at the end of 2025, and the US dollar reached C$1.4481 on 17 December, the most
+since March 2025, before easing to 1.4343 on Wednesday. Speculators hold the largest short in
+Canadian dollar futures among the major currencies, 138,684 contracts (Andra Markets 2026-364).
+Canadian bonds have done better than their US peers: the ten-year has risen 31 basis points this year to
+3.73%, while the US ten-year rose 85 to 5.03%. The equity market has priced the commodity cycle
+rather than the economy. The S&P/TSX Composite closed at 35,274.80 on Wednesday, up 11.2% this
+year and ahead of the S&P 500’s 7.8%, though 4.6% below its 25 August record. Energy, with Brent up
+49% this year, has risen 42.2%; Suncor is up 59.3% and Canadian Natural 41.4%. The banks are up
+14.3% as a group despite the housing slowdown, and the railroads CPKC and CN about 30% (Andra
+Markets 2026-337).
+
+energy +42.2%
+financials
++14.3%
+
+Exhibit 5. The TSX in 2026: the index, two sector indices and selected large stocks, price change to 23 December
+(%)
+
++42.2%
++41.4%
+
+Canadian Natural
++31.8%
+
+CPKC
++21.1%
+
+TD Bank
+
++15.9%
+
+Shopify
+
++14.3%
+
+S&P/TSX Financials
+
++12.0%
+
+Royal Bank
+
++11.2%
+
+S&P/TSX Composite
+
++7.1%
+
+Enbridge
+−15.7%
+
+Constellation Software
+Thomson Reuters
+
+oil and rails
+led
+
++59.3%
+
+Suncor
+S&P/TSX Energy
+
+−20.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes in Canadian dollars, 31 December 2025 to 23 December 2026 (^GSPTSE, ^SPTTEN, ^SPTTFS and
+Toronto listings). Price returns, dividends excluded.
+
+7.0 2027: Our Outlook
+GDP 1.2%
+CPI 2.1%
+BoC 2.75%
+
+A long hold and a trade deal by spring
+
+Our central case is a year in which the Bank of Canada does nothing. With core inflation at or below
+2%, gasoline falling and growth near zero in the fourth quarter, a third hike needs either a much weaker
+currency or a jump in core prices, and a cut needs a recession or a tariff shock. We expect GDP growth
+of about 1.2% in 2027, below the private-sector 1.7% in the budget, because the population is barely
+growing, and inflation of about 2.1%. We assume a framework deal with Washington by the spring that
+cuts the Section 338 duties and keeps cars at 25%, which is why we do not forecast a recession;
+without it, Ontario’s car industry would face the 50% tariff and the Bank would cut. Unemployment
+drifts to about 6.6%. We see the two-year yield between 2.9% and 3.3% and the ten-year between 3.5%
+and 4.0%, so Canadian bonds should keep outperforming Treasuries. The loonie should stay between
+C$1.40 and C$1.46 until a deal is signed and the Fed stops hiking; a deal is worth two to three cents.
+The risk is a 50% car tariff on 1 January followed by a summer of annual CUSMA reviews with no end
+in sight.
+Exhibit E. Our 2027 forecasts against the private-sector survey in Budget 2026
+
+Measure
+
+Private-sector survey
+
+Andra Markets
+
+1.7%
+
+1.2%
+
+CPI inflation, 2027 average
+
+not shown
+
+2.1%
+
+BoC overnight rate, end-2027
+
+not shown
+
+2.75%
+
+3.8%
+
+3.75%
+
+not shown
+
+1.41
+
+Real GDP growth, 2027
+
+Ten-year GoC yield, 2027 average
+USD/CAD, end-2027
+
+Sources: Department of Finance Canada, Budget 2026, survey of private-sector economists (September 2026) as published in the budget;
+Andra Markets forecasts (desk judgement).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA INTO 2027
+
+5 OF 6
+
+USD/CAD
+1.40–1.46
+
+Exhibit F. Three paths for Canada in 2027
+
+Path
+
+Trigger
+
+GDP 2027
+
+BoC end-2027
+
+USD/CAD
+
+Odds
+
+Deal by spring
+
+338 duties cut, cars stay at 25%
+
+1.2–1.6%
+
+2.75%
+
+1.38–1.43
+
+50%
+
+Stalemate
+
+duties stay, talks drag past July
+
+0.6–1.0%
+
+2.50%
+
+1.43–1.47
+
+30%
+
+Escalation
+
+50% car tariff, CUSMA notice
+
+−0.5–0.3%
+
+2.00–2.25%
+
+1.47–1.52
+
+20%
+
+Source: Andra Markets judgement on the data in this report. Odds are the desk’s view; ranges are year-end levels.
+
+watch: core
+above 2.5%,
+or a deal
+
+Three things would change this view. The first is core inflation: if CPI-trim and CPI-median climb
+back above 2.5% as producer costs pass through, the Bank would hike once more, probably in the
+spring, and the two-year yield would test its December high. The second is the trade deal: a signed
+framework that removes the Section 338 duties would lift growth towards 1.6% and the loonie towards
+C$1.38, while a 50% car tariff would push the Bank into cuts by mid-year. The third is the Fed, whose
+futures price a hike in January (Andra Markets 2026-305): every quarter point it adds without Canada
+following widens the gap that has driven the currency all year. For investors, the asymmetry favours
+Canadian bonds over the currency, and in equities energy and the railroads over the tariff-exposed
+industrials.
+Exhibit G. The calendar into the spring
+
+Date
+
+Event
+
+What to watch
+
+1 Jan
+
+Threatened 50% US tariff on cars
+
+an executive order, or a delay
+
+8 Jan
+
+Labour Force Survey, December
+
+unemployment at 6.4%
+
+12 Jan
+
+USTR comments due on the 2027 review
+
+US demands on dairy and cars
+
+19 Jan
+
+CREA, December
+
+prices after the second hike
+
+27 Jan
+
+Bank of Canada decision and MPR
+
+a hold at 2.75%
+
+29 Jan
+
+GDP by industry, November
+
+the −0.1% advance estimate
+
+Sources: Bank of Canada; Statistics Canada (29 January date from the 23 December release); CREA (19 January); Diplomacy & Law for
+the USTR deadline; Andra Markets 2026-179. The 8 January date is as given in 2026-179.
+
+reading: inflation is back at 2% and the bank of canada is done at
+2.75%. the economy is stalling, the trade deal is close but not signed;
+hold canadian bonds, not the loonie, until it is
+Methodology and Source Notes
+Method. Inflation is Statistics Canada’s CPI (release of 14 December; annual rates computed from the all-items index) and the Bank
+of Canada’s core measures from Table 18-10-0256-01. GDP is from Statistics Canada’s GDP by industry (23 December) and the
+national accounts (28 November); labour data from the Labour Force Survey of 4 December; population, rents, retail trade and newhousing prices from the releases of 16, 18 and 22 December. Policy and bond yields are from the Bank of Canada’s Valet service; US
+yields from the Treasury’s daily par curve. The exchange rate and equity prices are Yahoo Finance closes to 23 December. The
+Governing Council’s summary of deliberations (23 December) was read through a web summary because the Bank’s site refused
+direct access; quotations are as reported there. Budget figures are from the Department of Finance’s Budget 2026 documents.
+Secondary and not checked against the original: CREA’s November statistics (press release as republished), the tariff details, trade
+talks and RBC’s duty-free share (Financial Post of 22 December and Diplomacy & Law of 20 November), the household debt ratio
+(from Andra Markets 2026-179) and futures positioning (from 2026-364). Forecasts, odds and readings are the desk’s judgement. Data
+as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Statistics Canada; Bank of Canada (Valet; summary of deliberations, 23 December 2026; press releases of 5 and 16
+November 2026); Department of Finance Canada (Budget 2026); US Treasury; CREA; Yahoo Finance; Financial Post; Diplomacy &
+Law; Andra Markets 2026-179, 2026-337 and 2026-364.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CANADA INTO 2027
+
+6 OF 6

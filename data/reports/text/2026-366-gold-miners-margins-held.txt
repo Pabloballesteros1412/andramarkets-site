@@ -1,0 +1,1023 @@
+Andra Markets · Global Markets Research
+Equities · Gold Miners
+
+Thematic Research
+Report No. 2026-366 · Thursday, 24 December 2026
+
+Equities · Gold miners, closes of Wednesday 23 December
+
+Gold Miners in 2026: Margins
+Held, Buybacks Grew, and the
+Discount to Bullion Closed
+Gold is down 16.6% this year and the miners’ fund only 10.0%. The five largest producers
+sold their third-quarter ounces for about $4,270 against all-in costs of $1,450 to $1,970,
+and they spent the difference on buybacks, a Nevada settlement and a bid that failed. This
+report sets out costs, margins at today’s $3,619, capital returns, the deals and what the
+shares now pay for.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. COMEX gold settled at $3,618.60 on Wednesday 23 December, 16.6% lower
+
+margin at
+spot ≈ $1,830
+(5-miner avg)
+
+this year and 32.0% below its record close, yet the VanEck gold miners fund (GDX) is down only
+10.0%, and Newmont is up 8.0%. The reason is the margin. Newmont, Barrick, Agnico Eagle, Kinross
+and Gold Fields realised between $4,243 and $4,317 an ounce in the third quarter against all-in
+sustaining costs (AISC) of $1,454 to $1,965; at today’s price the margin is still $1,650 to $2,170 an
+ounce, about a quarter less than in the third quarter. The cash went back to shareholders: the five
+bought back $9.6 billion of stock this year to their latest reports, Newmont $5.2 billion of it. Two years
+of leverage have closed the discount to bullion: GDX buys 0.233 shares of the SPDR gold fund, above
+its median since 2007. Our reading: the miners are no longer cheap against the metal. At today’s price
+their earnings fall by about a third, so we would own only the lowest-cost producers, Newmont and
+Agnico Eagle, and wait for gold to turn before adding the rest.
+Gold miners (GDX), 2026
+
+Newmont AISC, Q3
+
+Buybacks, five miners
+
+GDX per GLD share
+
+−10.0%
+
+$1,454
+
+$9.6bn
+
+0.233
+
+$77.18; COMEX gold
+−16.6% to $3,618.60
+
+per ounce; realised $4,317;
+FY guide $1,520
+
+2026 to Q3 (Gold Fields to
+3 Nov); Newmont $5.2bn
+
+23 Dec; 0.140 end-2024;
+median since 2007 0.202
+
+GDX −10.0%
+gold −16.6%
+
+GDX/GLD
+0.140 → 0.233
+in two years
+
+Exhibit 1. The gold miners’ fund and the gold fund since the end of 2024 (31 December 2024 = 100; lower panel:
+GDX relative to GLD, %)
+GOLD MINERS, GDX (R1) 228
+
+miners peak
+27 Feb, a month
+after gold
+
+GOLD, GLD (R1) 137
+
+2026: −10% and −16%
+
+2025: GDX +153%, gold +64%
+
+300
+228
+
+200
+137
+
+100
+
+GDX relative to GLD (%)
+50
+
+relative:
++66% in
+two years
+
+0
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 31DEC2024-23DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes of VanEck Gold Miners (GDX) and SPDR Gold Shares (GLD), 31 December 2024 to 23 December
+2026, price only. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD MINERS IN 2026
+
+1 OF 6
+
+1.0 The Year in Prices
+Newmont +8.0%,
+Kinross −33.7%
+
+Leverage on the way down, but less of it
+
+Gold miners are a geared bet on the metal, and 2025 showed the gearing: GDX rose 152.9% against
+63.7% for the SPDR gold fund (GLD). In 2026 the gearing worked downwards only in part. The fund
+peaked on 27 February at $115.84, a month after gold’s record close, and fell 41% to its low of 20
+November, a steeper fall than bullion’s; but over the year it is down 10.0% against 16.4% for GLD,
+because the miners entered 2026 with a price that had not caught up with the metal and a year of cash
+on the way. The spread inside the group is wide. Newmont, the largest and among the cheapest
+producers to run, is up 8.0%; Agnico Eagle is flat; Gold Fields is down 15.5%, Barrick 18.6% and
+Kinross, among the highest-cost producers, 33.7%. Since our gold report of 15 December (Andra
+Markets 2026-268), gold has lost another 3.2% and Newmont has gained 4.6%. The royalty companies
+did best, Franco-Nevada up 22.8% and Wheaton 15.3%, because they own revenue without the costs.
+
+since 2026-268:
+gold −3.2%,
+NEM +4.6%
+
+Exhibit A. The gold miners, the funds and bullion: closes and returns (US dollars; price change only)
+
+Security
+
+23 Dec
+
+2025
+
+2026
+
+2026 high (date)
+
+From high
+
+Newmont (NEM)
+
+107.80
+
++168.3%
+
++8.0%
+
+135.14 (25 Aug)
+
+−20.2%
+
+Agnico Eagle (AEM)
+
+170.26
+
++116.8%
+
++0.4%
+
+252.19 (2 Mar)
+
+−32.5%
+
+Gold Fields (GFI, ADS)
+
+36.91
+
++230.8%
+
+−15.5%
+
+61.51 (28 Jan)
+
+−40.0%
+
+Barrick Mining (B)
+
+35.43
+
++181.0%
+
+−18.6%
+
+52.98 (28 Jan)
+
+−33.1%
+
+Kinross Gold (KGC)
+
+18.66
+
++203.8%
+
+−33.7%
+
+38.07 (28 Jan)
+
+−51.0%
+
+VanEck Gold Miners (GDX)
+
+77.18
+
++152.9%
+
+−10.0%
+
+115.84 (27 Feb)
+
+−33.4%
+
+VanEck Junior Gold Miners (GDXJ)
+
+94.21
+
++166.2%
+
+−17.2%
+
+156.19 (27 Feb)
+
+−39.7%
+
+SPDR Gold Shares (GLD)
+
+331.31
+
++63.7%
+
+−16.4%
+
+495.90 (29 Jan)
+
+−33.2%
+
+3,618.60
+
++64.4%
+
+−16.6%
+
+5,318.40 (29 Jan)
+
+−32.0%
+
+Franco-Nevada (FNV)
+
+254.54
+
++76.3%
+
++22.8%
+
+280.82 (26 Feb)
+
+−9.4%
+
+Wheaton Precious Metals (WPM)
+
+135.53
+
++109.0%
+
++15.3%
+
+165.72 (2 Mar)
+
+−18.2%
+
+COMEX gold, front month ($/oz)
+
+Source: Yahoo Finance daily closes to 23 December 2026; highs are 2026 closing highs. Gold Fields is its New York ADS. Andra Markets
+arithmetic.
+
+2.0 Costs: What an Ounce Costs to Keep
+royalties rise
+with the price
+
+NEM co-product
+AISC $1,963
+
+AISC up, prices up more
+
+All-in sustaining cost is the industry’s measure of what it costs to keep producing an ounce: the cash
+cost of the mine plus sustaining capital, exploration at the mine, overheads and the royalties that rise
+with the price. It rose almost everywhere this year. Barrick’s third-quarter AISC was $1,911 an ounce,
+against $1,538 a year earlier, on lower grades, higher royalties and diesel; Gold Fields’ rose 26% to
+$1,965, which it puts down to royalties, stronger producer currencies and input costs; Kinross reported
+$1,947. Newmont is the exception that proves the rule: its AISC fell to $1,454 on more ounces from
+Cadia after the second-quarter seismic event, higher copper and silver by-product credits, and it
+improved its full-year guide to $1,520. Agnico Eagle, at $1,648, expects to finish near the top of its
+$1,400-1,550 range after a rock movement in the Barnat pit at Canadian Malartic in July. The price
+rose more than the cost: realised prices were 22% to 23% above a year earlier for all five.
+Two caveats apply to the comparison. First, by-product accounting flatters the miners with other
+metals: Newmont deducts the copper, silver, lead and zinc it sells from its gold costs, and on a coproduct basis, which splits costs by revenue, its third-quarter AISC was $1,963, close to Barrick’s and
+Kinross’s. Its low headline cost is partly a bet on copper. Second, energy is a growing part of the bill.
+Barrick’s guidance assumes oil at $70 a barrel and Kinross revised its assumption to $100 in
+September as diesel rose; Agnico Eagle named diesel and consumables as its main cost pressures. A
+lower oil price would help in 2027, but none of the five has guided for it yet. Currencies cut the other
+way: Gold Fields paid its Australian costs at 71 US cents to the Australian dollar in the third quarter,
+against 65 cents a year earlier, and its South African costs at 16.29 rand to the dollar, against 17.63.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD MINERS IN 2026
+
+2 OF 6
+
+Barrick AISC
+$1,538 →
+$1,911
+in a year
+
+Kinross guide
+assumes $100
+oil
+
+Exhibit 2. What the five sold an ounce for and what it cost them in the third quarter of 2026 ($ per ounce)
+Realised gold price, Q3
+5,000
+
+AISC, Q3
+
+Q3 margin: $2,300 to $2,860 an ounce
+4,317
+
+4,278
+
+4,264
+
+spot now
+$3,619
+
+4,249
+
+4,243
+
+4,000
+3,000
+2,000
+
+1,965
+
+1,648
+
+1,454
+
+1,947
+
+1,911
+
+1,000
+0
+
+Newmont
+
+Agnico Eagle
+
+Gold Fields
+
+Barrick
+
+Kinross
+
+Sources: third-quarter 2026 releases and MD&A of Newmont (8-K, 22 Oct), Agnico Eagle (6-K, 28 Oct), Kinross (6-K, 28 Oct), Barrick
+(6-K, 9 Nov) and Gold Fields’ operational update (6-K, 5 Nov; revenue per ounce). AISC is by-product, as each company reports it.
+
+Exhibit B. Costs, guidance and the margin at today’s price ($ per ounce)
+
+Company
+
+Q3 realised
+
+Q3 AISC
+
+Q3 margin
+
+2026 AISC guide
+
+Margin at $3,619
+
+Change
+
+Newmont
+
+4,317
+
+1,454
+
+2,863
+
+1,520
+
+2,165
+
+−24.4%
+
+Agnico Eagle
+
+4,264
+
+1,648
+
+2,616
+
+1,400-1,550 (upper end)
+
+1,971
+
+−24.7%
+
+Barrick
+
+4,243
+
+1,911
+
+2,332
+
+1,760-1,950
+
+1,708
+
+−26.8%
+
+Gold Fields
+
+4,278
+
+1,965
+
+2,313
+
+1,800-2,000
+
+1,654
+
+−28.5%
+
+Kinross
+
+4,249
+
+1,947
+
+2,302
+
+1,850-1,900
+
+1,672
+
+−27.4%
+
+Sources: as Exhibit 2; Kinross 2026 guide is attributable, revised on 23 September. Margin at $3,619 is the 23 December COMEX
+settlement less third-quarter AISC, before tax; Andra Markets arithmetic.
+
+3.0 Margins at the Gold Price
+Q4 so far:
+$3,908 avg,
+−9% on Q3
+
+A 16% fall in gold is a 25-29% fall in margin
+
+The arithmetic of the next two quarters is simple and unkind. Gold averaged $4,301 on the front-month
+future in the third quarter; it has averaged $3,908 so far in the fourth, 9.1% less, and stands 15.9%
+below the third-quarter average today. Because costs barely move with the price, the margin falls
+faster: 24% to 29% at today’s price, about 1.6 times the fall in gold, and most for the highest-cost
+producers. Every one of the five still makes more than $1,650 an ounce before tax at $3,619, a price
+that would have been a record in any year before 2025. That is the floor under the shares; what it is not
+is growth. Barrick says each $100 on the gold price moves its AISC by about $5, through royalties, so
+the cost relief from a lower price is small.
+
+gearing
+≈ 1.6x
+
+Exhibit 3. Change in margin per ounce if gold stays at $3,618.60, against the third quarter of 2026 (%)
+−15.9%
+
+COMEX gold, spot vs Q3 average
+Newmont
+
+−24.4%
+
+Agnico Eagle
+
+−24.7%
+
+Barrick
+Kinross
+Gold Fields
+
+−26.8%
+−27.4%
+−28.5%
+
+−30.0%
+
+−25.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Sources: as Exhibit B; COMEX front-month average for the third quarter from Yahoo Finance (GC=F). Margin is realised price less
+AISC; we hold AISC at the third-quarter level. Andra Markets arithmetic.
+
+4.0 Buybacks and Dividends
+NEM: −10% of
+shares since
+Feb 2024
+
+The year the miners bought themselves
+
+The industry spent the windfall on itself. Newmont bought back $5.24 billion of stock in the first nine
+months and another $451 million in October, has $2.8 billion left of a $6 billion authorisation and says
+it will ask for more; its share count is about 10% lower than in February 2024. Barrick spent $1.97
+billion of a $3 billion programme approved in May; Kinross raised its return of capital to 50% of free
+cash flow and bought $710 million to September and $100 million in October; Gold Fields completed
+$854 million under its additional returns programme by 3 November; Agnico Eagle, the most cautious,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD MINERS IN 2026
+
+3 OF 6
+
+Barrick:
+$1.97bn of a
+$3bn plan
+
+bought $800 million and spent more on Finnish exploration ground. The balance sheets can carry it:
+Newmont ended September with $3.2 billion of net cash before its $1.95 billion Nevada payment to
+Barrick, Agnico Eagle $3.4 billion, Kinross $1.9 billion and Barrick $0.9 billion; Gold Fields’ net debt
+is 0.13 times EBITDA. At a lower gold price buybacks will shrink first, because the dividend policies
+are fixed or tied to free cash flow.
+Exhibit 4. Share buybacks in 2026 to the latest report, as a share of today’s market value (%)
+
+5.0%
+
+5.0%
+3.7%
+
+4.0%
+
+3.4%
+
+3.0%
+
+2.6%
+
+2.0%
+0.9%
+
+1.0%
+0.0%
+
+Newmont
+
+Kinross
+
+Barrick
+
+Gold Fields
+
+Agnico Eagle
+
+Sources: company releases and MD&A as Exhibit 2 (Newmont cash flow statement, nine months; Barrick and Agnico nine months;
+Kinross nine months plus October; Gold Fields to 3 November). Market value is the 23 December close times diluted shares (Barrick,
+Newmont, Agnico, Kinross) or shares in issue less repurchases (Gold Fields, about 881 million). Andra Markets arithmetic.
+
+Exhibit C. Capital returns and balance sheets
+
+Company
+
+Buybacks 2026 Authorisation
+
+Quarterly dividend
+
+Net cash, 30
+Sep
+
+Newmont
+
+$5.24bn (9M) + $0.45bn $2.8bn left of $6.0bn
+Oct
+
+$0.26; $1.1bn a year
+
+$3.2bn
+
+Barrick
+
+$1.97bn (9M) $3.0bn from May
+
+$0.175 + year-end topup
+
+$0.9bn
+
+Agnico
+Eagle
+
+$0.80bn (9M) $2.0bn NCIB to May
+2027
+
+$0.45
+
+$3.4bn
+
+$0.04
+
+$1.9bn
+
+Kinross
+Gold Fields
+
+$0.71bn (9M) + $0.10bn 50% of 2026 FCF
+Oct
+$0.85bn to 3 Nov $1.25bn programme
+
+35% of FCF, halfyearly
+
+−$0.98bn
+
+Sources: third-quarter releases and MD&A (SEC EDGAR); Gold Fields H1 2026 results (6-K, 26 August) and Q3 update. Gold Fields’
+figure is net debt including leases.
+
+5.0 Mergers, Settlements and a Listing
+NGM: $1.95bn
+to Barrick
+
+no premium
+for scale
+
+Nevada settled, Northern Star refused
+
+The year’s deals were about structure more than scale. In August Barrick and Newmont ended their
+disputes over Nevada Gold Mines: Barrick contributes its Fourmile discovery, Newmont its Fiberline
+and Mike projects, Newmont pays Barrick $1.95 billion in cash and consents to the listing of Barrick’s
+North American assets, with the joint venture staying 61.5% Barrick and 38.5% Newmont. That
+listing, American Barrick Gold, filed with the SEC on 10 November and amended on 11 December,
+still without a price range; Renaissance Capital puts it at up to $6 billion (Andra Markets 2026-197).
+On 21 December Barrick filed a preliminary assessment of Fourmile: an after-tax value of $4.2 billion
+at a 5% discount and $2,000 gold, but negative without inferred resources. Gold Fields tried to buy
+Australia’s Northern Star twice, the second time on 2 December for 0.3125 of its shares plus A$9.75 in
+cash, worth A$26.83 and a 9.2% premium; Northern Star refused to engage and Gold Fields withdrew
+on 8 December. Agnico Eagle bought the Central Lapland ground around its Kittilä mine in Finland,
+including $325 million in cash for B2Gold’s 70% of the FinGold venture.
+The deals say that nobody will pay for ounces at the top of the cycle. Northern Star held out for more
+even as gold fell 10% between the two proposals, and Gold Fields chose to keep buying back its own
+shares. Newmont paid for peace in Nevada, not for production, and Barrick is selling a minority of its
+best assets rather than buying anyone else’s. Consolidation waits for lower prices, and the buyers with
+the most cash, Newmont and Agnico Eagle, are the least likely to chase them now.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD MINERS IN 2026
+
+4 OF 6
+
+Fourmile:
+NPV $4.2bn
+at $2,000 gold
+
+Exhibit D. The gold miners’ deals and corporate events of 2026
+
+Date
+
+Company
+
+Event
+
+Status at 23 Dec
+
+Apr-Jun
+
+Agnico Eagle
+
+Rupert, Aurion and 70% of FinGold (Finland); $325m
+cash for FinGold
+
+completed June
+
+10 Aug
+
+Barrick,
+Newmont
+
+NGM settlement: Fourmile, Fiberline, Mike in;
+$1.95bn to Barrick
+
+contributions due Q4
+
+13 Sep-8
+Dec
+
+Gold Fields
+
+two proposals for Northern Star; improved 0.3125
+shares + A$9.75
+
+rejected; withdrawn 8
+Dec
+
+30 Oct
+
+Gold Fields
+
+environmental approval for Windfall, Quebec
+
+construction may proceed
+
+10 Nov
+
+Barrick
+
+S-1 for American Barrick Gold (NGM 61.5%, Pueblo
+Viejo 60%)
+
+amended 11 Dec; no
+price
+
+21 Dec
+
+Barrick (NGM)
+
+Fourmile PEA: NPV5 $4.2bn, IRR 17% at $2,000
+
+with inferred; −$0.4bn
+without
+
+Sources: Agnico Eagle Q3 MD&A; Barrick Q3 report and 6-Ks of 10 November, 11 December and 21 December; Newmont Q3 release;
+Gold Fields SENS announcements of 2 November, 2 December and 8 December (6-K); Renaissance Capital via Andra Markets 2026-197.
+
+6.0 Valuation Against Bullion
+0.129 in Sep
+2015, the low
+
+The discount has closed
+
+The cleanest test of whether the miners are cheap is to price them in gold. One GDX share bought
+0.140 shares of GLD at the end of 2024, near the lows of a decade in which miners spent their margins
+on acquisitions and write-downs. It buys 0.233 today, after two years in which the industry kept its
+costs below the price and paid the difference out. That is above the median of 0.202 since 2007 and
+well below the 0.35 to 0.64 of 2007 to 2011, when gold was half its price and investors still paid for
+growth. Earnings tell the same story. On the last nine months’ adjusted earnings, annualised, the five
+trade at 7 to 14 times; at today’s gold price, holding costs and assuming 30% tax on the lost revenue,
+their earnings fall by 30% to 50% and the multiples rise to 12 to 22 times. The cheap part of the trade
+is behind us; what is left is a fair price for a high but falling margin.
+
+2007-11:
+0.35-0.64
+
+Exhibit 5. Shares of the gold fund bought by one share of the gold miners’ fund (GDX/GLD, month-end, 2007 to 23
+December 2026)
+GDX/GLD
+0.70
+
+above the
+median again
+
+0.60
+0.50
+
+Sep 2015: 0.13
+
+0.40
+0.30
+0.20
+
+0.23
+
+median since 2007, 0.202
+
+0.10
+0.00
+
+2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Source: Yahoo Finance month-end closes of GDX and GLD, January 2007 to 23 December 2026 (last point). Price only; dividends
+excluded. Andra Markets arithmetic.
+
+Exhibit E. The five miners on today’s price: value and earnings multiples
+
+Company
+
+Market value
+
+Adj. EPS, annualised
+
+P/E
+
+EPS at $3,619*
+
+P/E at $3,619*
+
+Newmont
+
+$113bn
+
+$9.63 (9M)
+
+11.2x
+
+$6.63
+
+16.2x
+
+Agnico Eagle
+
+$86bn
+
+$12.12 (9M)
+
+14.0x
+
+$7.90
+
+21.5x
+
+Barrick
+
+$58bn
+
+$3.49 (9M)
+
+10.1x
+
+$2.33
+
+15.2x
+
+Gold Fields
+
+$33bn
+
+$4.16 (H1)
+
+8.9x
+
+$2.02
+
+18.2x
+
+Kinross
+
+$22bn
+
+$2.56 (9M)
+
+7.3x
+
+$1.55
+
+12.1x
+
+Sources: adjusted (headline for Gold Fields) earnings per share from the companies’ releases; Yahoo Finance closes of 23 December.
+*Desk estimate: annualised earnings less the gap between today’s gold price and the period’s realised price, times annualised gold sales,
+taxed at 30%, divided by diluted shares. Royalties, by-products and hedges are ignored.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD MINERS IN 2026
+
+5 OF 6
+
+7.0 Our Reading
+prefer NEM,
+AEM
+
+Own the low-cost producers, wait for the rest
+
+The miners did what investors asked of them in 2026: they kept their costs, returned their cash and
+stayed away from expensive deals, which is why they fell less than gold. That discipline is now in the
+price. With the discount to bullion gone and earnings set to fall by a third at today’s gold price, the
+shares need gold to stop falling more than they need anything the companies can do. Our gold view is
+unchanged from 2026-268: a floor near $3,500 from central-bank buying and no recovery until real
+yields turn, which we put in the second half of 2027. We would own Newmont, whose costs are the
+lowest, buyback the largest and copper the cushion, and Agnico Eagle, with net cash and mines in
+Canada, Australia and Finland. We would wait on Kinross and Gold Fields, whose margins fall most,
+and on Barrick until American Barrick is priced. The risk is a quick Fed pause, which would bring
+back the gearing that made 2025.
+Exhibit F. Three cases for 2027: the gold price and the margins of the lowest- and highest-cost producers ($ per ounce)
+
+Case
+
+Gold Odds Newmont margin Kinross margin For the shares
+
+Fed hikes twice
+
+3,200-3,600
+
+35%
+
+1,950 (−32%)
+
+1,450 (−37%) buybacks cut; juniors fall
+
+Fed pauses by mid-year 4,000-4,500
+
+50%
+
+2,800 (−2%)
+
+2,300 (0%) margins back to Q3
+
+US slowdown, cuts
+
+15%
+
+3,600 (+26%)
+
+3,100 (+35%) 2025’s gearing returns
+
+4,800-5,300
+
+Sources: gold cases and odds from Andra Markets 2026-268; margins at the middle of each range less third-quarter 2026 AISC, with the
+change from the third-quarter margin. Andra Markets arithmetic; not forecasts.
+
+Exhibit G. What to watch
+
+Date
+
+Event
+
+Why it matters
+
+27 Jan 2027
+
+FOMC decision
+
+a third hike or a pause; real yields
+
+Early 2027
+
+American Barrick Gold prices its IPO
+
+a value for Nevada and Pueblo Viejo
+
+Early 2027
+
+Newmont: Red Chris block cave investment decision
+
+capital for copper-gold growth
+
+February
+
+Fourth-quarter results and 2027 guidance
+
+AISC guides at a lower gold price
+
+February
+
+Newmont dividend reset; new buyback authorisation
+
+returns at $3,600 gold
+
+Sources: Federal Reserve calendar; Barrick and Newmont releases. Results dates follow the companies’ usual timetable and had not been
+announced at the time of writing.
+
+reading: margins held and the cash came back, but the discount to
+bullion has closed. own the low-cost producers, newmont and agnico;
+wait for gold to turn before adding the rest
+Methodology and Source Notes
+Method. Gold is the COMEX front-month future (GC=F) and the funds and shares are Yahoo Finance closes to 23 December 2026,
+price only. Realised prices, AISC, guidance, buybacks, dividends, net cash and deal terms are from the companies’ filings on SEC
+EDGAR: Newmont’s third-quarter 8-K, Barrick’s third-quarter report and later 6-Ks (including the American Barrick S-1 notices and
+the Fourmile PEA), Agnico Eagle’s and Kinross’s third-quarter MD&A and releases, and Gold Fields’ H1 2026 results, Q3 operational
+update and SENS announcements. Gold Fields reports half-yearly, so its earnings are for the first half and its third-quarter price is
+revenue per ounce. AISC definitions differ slightly between companies. Market values use diluted share counts from the third-quarter
+reports; Gold Fields’ count is our estimate. The size of the American Barrick IPO is Renaissance Capital’s estimate, which is
+secondary. Earnings at today’s price and the margin changes are desk arithmetic, not forecasts, and ignore by-products, royalties and
+hedges. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Yahoo Finance; Newmont, Barrick, Agnico Eagle, Kinross and Gold Fields (SEC EDGAR); Renaissance Capital;
+Andra Markets 2026-80, 2026-197, 2026-268 and 2026-303.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+GOLD MINERS IN 2026
+
+6 OF 6
+
+risk: a fast
+Fed pause

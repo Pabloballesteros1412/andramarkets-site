@@ -1,0 +1,914 @@
+Andra Markets · Global Markets Research
+US Equities · Solar
+
+Thematic Research
+Report No. 2026-357 · Thursday, 24 December 2026
+
+Sector Review · The 2025 law’s credit phase-outs, foreign-entity rules, tariffs, installations, results and valuation
+
+US Solar After the Tax-Credit
+Cuts: Fields Secured, Roofs
+Exposed
+The first year under the 2025 tax law has split US solar in two. Utility-scale developers
+rushed to start projects before the 4 July deadline and domestic factories still collect their
+credits; homeowners lost theirs on 1 January and installers are shrinking. The shares fell
+together anyway, by half since June, as ten-year yields reached 5%. This report reads the
+law, the tariffs, the installations, the third quarter and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The 2025 law ended the homeowner credit on 31 December 2025 and gave
+
+homes: −24%,
+lowest since 2020
+
+wind and solar projects until 4 July 2026 to start construction or until the end of 2027 to connect; it
+kept the manufacturing credit to 2032 and barred Chinese-linked supply. The market answered as
+written: about 240 GW of utility-scale projects were safe-harboured before the deadline, while
+residential installations fell 24% in the third quarter to their lowest since 2020. The shares did not
+separate the two. First Solar is down 42.3% this year and 52.6% below its June high, Nextpower
+13.6%, and Enphase, Sunrun and Array 33–58%, while the ten-year yield rose from 4.18% to 5.02%.
+The utility-scale pipeline is secured to 2030; the residential market has lost its subsidy and its cheap
+money. We prefer First Solar and Nextpower; we avoid the residential names.
+First Solar, 2026 to 23
+Dec
+
+US solar installed, Q3
+2026
+
+First Solar 45X credits,
+2026 guide
+
+−42.3%
+
+10.4 GWdc
+
+$2.07–2.19bn
+
+$150.71; −52.6% from 3
+Jun high
+
+−13% y/y; homes 870 MW,
+−24%
+
+vs gross profit of $2.4–
+2.6bn
+
+US 10-year yield, 22 Dec
+
+≈ 240 GW
+safe-harboured
+
+FSLR −52.6%
+from June
+
+5.02%
+4.18% at end-2025; 5.31%
+on 5 Oct
+
+Exhibit 1. First Solar, Nextpower, Enphase, Sunrun, SolarEdge and the S&P 500 in 2026 (31 December 2025 = 100);
+the change in the US ten-year Treasury yield since the end of 2025 below (basis points)
+S&P 500 108
+
+FIRST SOLAR 58
+
+NEXTPOWER 86
+
+ENPHASE 67
+
+SUNRUN 43
+
+SOLAREDGE 70
+
+war rally to June,
+then halved
+
+250
+200
+150
+108
+100
+86
+70
+67
+58
+50
+43
+
+10-year yield, change since end-2025 (bp)
+
+100
+
++113 bp at
+the 5 Oct peak
+
+50
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, FRED, DAILY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, price only; FRED, DGS10 (ten-year constant-maturity
+Treasury yield), to 22 December, carried to 23 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SOLAR AFTER THE TAX-CREDIT CUTS
+
+1 OF 6
+
+1.0 A Round Trip in Six Months
+SEDG +102.6%
+in H1
+
+Up on the war, down on rates
+
+Solar shares had two years in one. In the first half the war with Iran made energy security a theme and
+solar a way to own it: SolarEdge doubled (+102.6%), Enphase rose 53.6% and Nextpower 36.8% to 30
+June, and the Invesco Solar ETF 20.4%. Since then the group has fallen by a third to two-thirds.
+SolarEdge is down 65.4% since June, Enphase 56.4%, Array 48.0%, Sunrun 40.6%, Nextpower 36.9%
+and First Solar 36.1%, against a fall of 1.6% for the S&P 500. Three things turned it: the 4 July
+deadline for starting projects passed, the ten-year yield climbed to 5.31% on 5 October with the Fed
+hiking (Andra Markets 2026-154), and Enphase said in November that easing energy-security concerns
+had weighed on demand. Module makers with factories in China fared worst: Canadian Solar is down
+80.3% and JinkoSolar 71.3%. The market sold the whole sector, whatever each company’s exposure to
+the credits.
+
+China-based
+makers
+−71% and −80%
+
+Exhibit 2. Change in share price in 2026 to 23 December: US solar companies, the solar and clean-energy funds,
+utilities and the S&P 500 (%)
+GE Vernova
+S&P 500
+XLU utilities
+ICLN clean energy
+Nextpower
+Shoals
+TAN solar ETF
+SolarEdge
+Enphase
+First Solar
+Sunrun
+Array
+JinkoSolar
+Canadian Solar
+
+every solar
+name down
+
++24.7%
++7.8%
++1.5%
+−9.4%
+−13.6%
+−20.4%
+−22.2%
+−30.0%
+−33.0%
+−42.3%
+−56.8%
+−58.2%
+−71.3%
+−80.3%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, price only. TAN is the Invesco Solar ETF, ICLN the
+iShares Global Clean Energy ETF, XLU the utilities fund. Andra Markets arithmetic.
+
+2.0 The Law: Phase-Outs and Foreign Entities
+25D gone
+1 Jan 2026
+
+What changed on 1 January
+
+The One Big Beautiful Bill Act, signed on 4 July 2025, treats the three solar credits differently. The
+30% credit for homeowners who buy a system (Section 25D) ended for spending after
+31 December 2025. The project credits for wind and solar (48E and 45Y), which also cover systems
+leased to homeowners, survive only for projects that began construction by 4 July 2026 or are placed in
+service by the end of 2027; Treasury’s August 2025 guidance allowed construction to start only by
+physical work, except for small systems. The manufacturing credit (45X) keeps its original schedule,
+stepping down from 2030 and ending after 2032. All three carry the new foreign-entity rules: from
+2026, no credit for a project or component that relies on ‘material assistance’ from China-linked
+suppliers above a threshold that rises each year. The law punished the buyer of a home system and
+spared the factory that makes the panel.
+Exhibit 3. The foreign-entity test: minimum share of costs that must come from outside ‘prohibited foreign entities’,
+by year (%)
+Solar and wind projects (48E/45Y)
+
+Battery storage projects
+
+Solar components (45X)
+
+100
+
+55
+
+60
+40
+
+85
+
+80
+
+80
+
+40
+
+60
+50
+
+65
+
+60
+
+70
+60
+
+55
+
+50
+
+45
+
+70
+
+75
+
+20
+0
+
+2026
+
+2027
+
+2028
+
+2029
+
+2030
+
+Source: Public Law 119-21, material-assistance cost ratio thresholds: for 48E/45Y facilities and storage by year construction begins, for
+45X solar components by year of sale. A project or part below its threshold loses the credit.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SOLAR AFTER THE TAX-CREDIT CUTS
+
+2 OF 6
+
+FEOC: 40% rising
+to 60% (projects)
+
+panels: 85%
+non-Chinese by
+2030
+
+Exhibit A. The solar credits after the 2025 law
+
+Credit
+
+Who uses it
+
+Before
+
+After the 2025 law
+
+25D, residential
+
+homeowners who buy
+
+30% to 2032
+
+ended 31 Dec 2025
+
+48E / 45Y, projects
+
+utilities, leases (Sunrun)
+
+to 2032+, then
+phase-down
+
+start by 4 Jul 2026 or in service by end2027
+
+45X, manufacturing
+
+First Solar, Nextpower,
+Enphase
+
+phase-down 2030–32
+
+unchanged; wind parts end 2027
+
+Foreign-entity test
+
+all three
+
+none
+
+from 2026; project threshold 40% →
+60% by 2030
+
+Begin-construction
+test
+
+48E / 45Y
+
+5% safe harbour
+
+physical work only (Notice 2025-42)
+
+Sources: Public Law 119-21 (One Big Beautiful Bill Act, 4 July 2025), sections on 25D, 45Y, 48E and 45X; IRS Notice 2025-42 (15
+August 2025). The material-assistance thresholds differ by credit; the project threshold shown is for facilities starting construction in
+2026–2030.
+
+3.0 Tariffs: A Price Floor at the Border
+modules:
+$0.38 a watt
+
+Section 232 from 4 December
+
+Trade policy changed twice. The Supreme Court struck down the emergency tariffs in February and the
+refunds reached solar companies this year: SolarEdge booked a $36.0 million benefit in the third
+quarter and First Solar cited IEEPA refunds in its cash flow (Andra Markets 2026-177). In their place
+the president signed Proclamation 11052 on 6 August, a Section 232 action on polysilicon and
+everything made from it, in force since 4 December: a 15% duty plus minimum import prices of $21 a
+kilogram for polysilicon, $0.22 a watt for cells and $0.38 a watt for modules, with importers paying the
+gap below the floor. It replaces the Section 201 safeguard that expired in February. First Solar, which
+makes thin-film panels without polysilicon, called it ‘a structural change’; its shares rose 2.4% the day
+after. Developers paused ahead of it, which SEIA and Wood Mackenzie say slowed utility-scale
+building in the third quarter. Any module entered below $0.38 a watt now pays the difference, so the
+cheapest imports can no longer undercut US-made panels on price. A price floor protects the domestic
+maker’s margin, not its volume.
+
+FSLR +2.4%
+on 7 Aug
+
+Exhibit B. Proclamation 11052: Section 232 measures on polysilicon and its derivatives
+
+Product
+
+Minimum import price
+
+Additional duty Note
+
+Polysilicon
+
+$21 / kg
+
+15% below floor: pay the difference
+
+Ingots and wafers
+
+$100 / kg
+
+15% no certificate: duty = full floor
+
+Solar cells
+
+$0.22 / W
+
+15% EU, Japan, Korea, Taiwan, Swiss: 15% all-in
+
+Solar modules
+
+$0.38 / W
+
+15% UK: 10%; onshoring plans may import duty-free
+
+Source: The White House, Proclamation 11052, ‘Adjusting Imports of Polysilicon and Its Derivatives into the United States’, 6 August
+2026; effective 12:01 a.m. ET, 4 December 2026.
+
+4.0 Installations: Fields Up Front, Roofs Down
+resi 2026:
+3.8 GW, −20%
+
+The safe-harbour rush
+
+The industry installed 10.4 GWdc in the third quarter, 13% less than a year earlier, SEIA and Wood
+Mackenzie reported on 8 December. Utility-scale fell 12% to 8.7 GWdc, which the report puts down to
+caution before the Section 232 decision, not to the credits: developers safe-harboured nearly 240
+GWdc of utility-scale projects before 4 July, enough to keep building through the decade, and the
+forecast for 2026–2031 rose 5.4% to about 47 GW a year, peaking near 50 GW in 2028. Homes are the
+casualty. Residential installations fell 24% to 870 MW, the weakest quarter since 2020, and are
+expected to total 3.8 GWdc this year, 20% less than in 2025. Enphase’s US sell-through fell 35%. Solar
+and storage still made up 76% of new US generating capacity in the first nine months, and the EIA
+expects solar’s share of generation to reach 10% in 2027 (2026-189). Texas added 3 GW and Arizona a
+record 1.5 GW. Factories are not the constraint: 5 GW of module capacity was added in the quarter,
+taking the US total to nearly 71 GW, well above what will be installed. The credit cut moved the cliff
+for big projects to 2030 and brought it forward for homes to 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SOLAR AFTER THE TAX-CREDIT CUTS
+
+3 OF 6
+
+47 GW a year
+to 2031
+
+Exhibit 4. US solar installations in the third quarter of 2026: change on a year earlier by segment (%)
+
+−12%
+
+Utility-scale
+
+−13%
+
+Total
+Residential
+
+only commercial
+grew
+
++4%
+
+Commercial and industrial
+
+−24%
+
+−25%
+−20%
+−15%
+−10%
+−5%
+0%
++5%
+Source: SEIA and Wood Mackenzie, US Solar Market Insight Q4 2026 (8 December 2026), as reported by PV Tech and pv magazine; the
+full report is paid. Third-quarter levels: total 10.4 GWdc, utility 8.7 GWdc, residential 870 MWdc, commercial 598 MWdc.
+
+5.0 Results: Credits Hold Up the Margins
+45X ≈ 85% of
+FSLR gross profit
+
+And the homes business shrinks
+
+The utility-scale companies earned more and the residential ones less. First Solar’s third-quarter sales
+fell 23% to $1.23 billion on lower volumes sold to third parties, but net income rose 25% to $5.30 a
+share; it cut its 2026 volume guide to 16–17 GW and kept gross profit at $2.4–2.6 billion, of which
+$2.07–2.19 billion is 45X credits. It holds a 44.0 GW backlog and started a $500 million buyback.
+Nextpower’s revenue rose 22.5% to a record $1.11 billion, backlog passed $6 billion and it raised its
+year guide; about $99 million a quarter of its result is credits passed on by suppliers, net of tariffs.
+Enphase’s revenue fell 28.5% to $293 million; it guided $225–255 million for the fourth quarter and on
+20 November cut 12% of its workforce. SolarEdge’s sales fell 4.1% and it guided down. Sunrun’s
+revenue rose 52% because it now sells some new systems to a third party, but subscriber additions fell
+24%, and it cut its cash guide to about $200 million. Strip out the credits and the refunds and only
+Nextpower grew.
+Exhibit 5. Enphase and SolarEdge: quarterly revenue, first quarter 2025 to the fourth-quarter 2026 guide ($
+million)
+Enphase
+
+25D ends:
+ENPH −28.5%
+y/y
+
+SolarEdge
+410
+
+400
+
+363
+
+356
+
+340
+
+343
+
+300
+
+346
+
+335
+
+289
+
+283
+
+311
+
+326
+293
+
+292
+
+240
+
+220
+
+260
+
+200
+100
+0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Q4 26 guide
+
+Sources: Forms 10-Q and 10-K via SEC EDGAR XBRL; Q4 2025 is the year less nine months; Q4 2026 is the midpoint of each company’s
+guidance (8-Ks of 27 October and 4 November 2026).
+
+Exhibit C. Third-quarter 2026 results
+
+EPS (GAAP) Guidance
+
+Company
+
+Revenue
+
+Change
+
+First Solar
+
+$1,231m
+
+−22.8%
+
+$5.30 2026 sales $4.6–4.9bn (cut)
+
+−1.4%
+
+Nextpower (Q2 FY27)
+
+$1,109m
+
++22.5%
+
+$1.08 FY27 $4.2–4.45bn (raised)
+
+−2.7%
+
+Sunrun
+
+$1,100m
+
++51.7%
+
+$0.56 cash gen. ≈ $200m (cut)
+
++12.3%
+
+SolarEdge
+
+$326m
+
+−4.1%
+
+−$0.14 Q4 $245–275m
+
+−8.7%
+
+Enphase
+
+$293m
+
+−28.5%
+
+$0.17 Q4 $225–255m
+
+−16.0%
+
+Array
+
+$330m
+
+−16.1%
+
+−$0.05 merging with Shoals
+
++14.9%
+
+Day’s move
+
+Sources: company releases (8-Ks of 27, 28 and 29 October and 4 November 2026); Array Form 10-Q (9 November) via SEC XBRL.
+Nextpower’s quarter ended 2 October. Day’s move is the first session after the release (Yahoo Finance); Array’s is the day of the Shoals
+announcement.
+
+6.0 Consolidation and Cuts
+1.6931 Array
+per Shoals share
+
+Array and Shoals, Enphase’s plan
+
+The weaker companies are merging or cutting. On 4 November Array agreed to combine with Shoals,
+which makes the wiring for solar farms, in an all-stock deal: Shoals holders get 1.6931 Array shares
+each and will own about 65% of the group, Shoals’ chief executive will run it, and Array will redeem
+$317.5 million of preferred stock held by Blackstone and VP Helios; the two expect more than $100
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SOLAR AFTER THE TAX-CREDIT CUTS
+
+ENPH: 12% of
+staff cut
+
+4 OF 6
+
+million of annual synergies and to close in the first quarter. Array rose 14.9% that day. Enphase will cut
+operating costs from about $80 million a quarter to $60–65 million from 2027, and is betting on
+batteries and on solid-state transformers for data centres. The strong are investing: Nextpower bought
+Zimmermann for about €230 million and set a 2030 revenue target about 45% above last year’s $5.2
+billion, but fell 12.1% the next day on its margin outlook. Even the winners are being priced as
+cyclicals.
+
+ITC 43.4%,
+storage 75%
+
+Sunrun shows where the home market is going. With the homeowner credit gone, the only way for a
+household to get a federal credit is to lease, and Sunrun’s systems still carried an average investment
+tax credit of 43.4% in the third quarter, with batteries attached to 75% of them. Each new customer is
+worth less, though: net subscriber value fell 28% to $9,462 because Sunrun now discounts its contracts
+at 8.4%, against 7.3% a year ago. And the lease credit is itself on a clock, available only for systems
+started by 4 July 2026 or in service by the end of 2027, which is why Sunrun spent $50 million in the
+quarter buying equipment to safe-harbour.
+
+7.0 Valuation
+
+NXT −12.1%
+after its CMD
+
+$50m spent on
+safe harbour
+
+Credits in the price, or not
+
+First Solar trades at 8.7 times its past four quarters’ earnings and about 5.5 times this year’s EBITDA
+FSLR 8.7x,
+ex-45X much more guide after its $1.5 billion of net cash, the cheapest it has been in years. But 45X credits make up about
+four-fifths of that EBITDA; without them the multiple would be about 28 times, and the credits fall
+away from 2030. The price is therefore a bet on how much of the credit survives, and on the 232 floor
+lifting module prices. Nextpower, at 15.9 times the midpoint of its fiscal 2027 adjusted EPS guide with
+$1 billion of cash and no debt, is the cleaner growth story. Enphase, at $2.8 billion, holds $932 million
+of cash and investments; SolarEdge has $261 million net. Sunrun is worth $1.9 billion against $3.7
+billion of contracted net earning assets, about half, because those assets were valued at an 8.4%
+discount rate and rates are still rising. The discount in the residential names is for funding, not for the
+credit, and it closes only if yields fall.
+
+RUN at half
+its net assets
+
+Exhibit D. Valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value Measure
+
+First Solar
+
+$150.71
+
+−42.3%
+
+$16.2bn 8.7x past 4 qtrs EPS; net cash $1.5bn
+
+Nextpower
+
+$75.22
+
+−13.6%
+
+$11.3bn 15.9x FY27 adj. EPS guide; no debt
+
+Enphase
+
+$21.46
+
+−33.0%
+
+$2.8bn 13.1x Q3 non-GAAP EPS × 4
+
+Sunrun
+
+$7.95
+
+−56.8%
+
+$1.9bn 0.52x contracted net earning assets
+
+SolarEdge
+
+$20.20
+
+−30.0%
+
+$1.3bn GAAP loss; net cash $261m
+
+Array
+
+$3.85
+
+−58.2%
+
+$0.6bn GAAP loss; Shoals at 1.6931
+
+Sources: Yahoo Finance closes; share counts from 10-Q cover pages; EPS from SEC XBRL and company releases; Sunrun’s contracted
+net earning assets ($3.7bn, incl. $1.1bn cash) from its third-quarter release. Andra Markets arithmetic, not consensus.
+
+Exhibit 6. Share-price change on results and company news, autumn 2026 (%)
++14.9%
+
+Array, Shoals merger (4 Nov)
+
++12.3%
+
+Sunrun Q3 (5 Nov)
++2.4%
+
+First Solar, 232 (7 Aug)
+−1.4%
+
+First Solar Q3 (30 Oct)
+
+−2.7%
+
+Nextpower Q2 (29 Oct)
+−8.7%
+
+SolarEdge Q3 (4 Nov)
+
+−10.7%
+
+Enphase cuts (20 Nov)
+
+−12.1%
+
+Nextpower CMD (17 Nov)
+
+−13.6%
+
+First Solar guide (25 Feb)
+Enphase Q3 (28 Oct)
+
+−16.0%
+
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
+Source: Yahoo Finance closes, change on the day. Dates from the companies’ 8-K filings and Nextpower’s 17 November release.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SOLAR AFTER THE TAX-CREDIT CUTS
+
+5 OF 6
+
+guides cut,
+shares punished
+
+7.5 What to Watch
+
+Rates, floors and the 2027 guides
+
+Exhibit E. The calendar for US solar
+
+Date
+
+Event
+
+Why it matters
+
+Q1 2027
+
+Array–Shoals close
+
+the first merger of the cut
+
+Feb 2027
+
+First Solar, Enphase, Sunrun 2027 guides
+
+volume after the 232 floor; homes in year two
+
+Mar 2027
+
+SEIA/Wood Mackenzie 2026 review
+
+the full-year count for homes
+
+Every FOMC
+
+Fed decisions; ten-year at 5%
+
+the cost of leases and loans
+
+31 Dec 2027
+
+in-service deadline for unstarted projects
+
+the end of new 48E/45Y eligibility
+
+2030–2032
+
+45X steps down, then ends
+
+four-fifths of First Solar’s EBITDA
+
+Sources: Array and Shoals merger announcement (8-K, 4 November 2026); Public Law 119-21. Results and report months follow each
+company’s and SEIA’s usual schedules and are not confirmed.
+
+8.0 Our Reading
+prefer FSLR,
+NXT
+
+two risks
+
+Own the backlog, not the roof
+
+This is the first Andra Markets report on solar since the law took effect, and the year has shown which
+parts of the industry it hurt. Utility-scale demand is secured by the safe-harbour rush to about 2030,
+and the domestic makers keep their credits and now have a price floor at the border. We prefer First
+Solar, whose shares are back near the level of early 2024 with the credit and the tariff still in place, and
+Nextpower, which grows without needing either. The residential companies have lost the homeowner
+credit, face 5% yields and are cutting staff; their low prices reflect that. We would not buy the roof
+until rates fall.
+Two things could prove us wrong. Treasury could tighten the foreign-entity rules further or Congress
+could cut 45X early, which would hit First Solar first; and a peace in the Gulf that pulls yields down
+would lift the residential names fastest, as the first half showed. The February guides will show
+whether the 232 floor raises module prices or only cuts imports.
+What would change our mind on the residential names is a lower ten-year yield, not the policy:
+Sunrun’s 0.52 times its contracted assets is a bet on the discount rate, and a fall back toward 4.2%,
+where the year began, would close much of it. Until then we would rather own the companies whose
+customers are utilities.
+
+reading: the 2025 law moved the cliff for big projects to 2030 and
+brought it forward for homes. prefer first solar and nextpower; avoid
+the residential names
+Methodology and Source Notes
+Method. This report is based on Public Law 119-21 and IRS Notice 2025-42; Proclamation 11052 (White House, 6 August 2026);
+third-quarter 2026 releases of First Solar, Nextpower, Enphase, Sunrun and SolarEdge and Array’s 10-Q (SEC EDGAR); Enphase’s
+restructuring 8-K (20 November); First Solar’s buyback 8-Ks; and the Array–Shoals 8-K (4 November). Prices are Yahoo Finance
+closes; yields are FRED. Multiples are Andra Markets arithmetic; First Solar’s EBITDA multiple uses its guidance midpoint.
+Secondary: the SEIA and Wood Mackenzie installation figures (PV Tech, pv magazine; the report is behind a paywall and the SEIA
+site was not reachable), Nextpower’s 2030 target and the next-day reason (company release via Business Wire, BMO via press), and
+the EIA share forecast (2026-189). Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the
+desk. This note is analysis, not investment advice.
+Principal sources. First Solar, Nextpower, Enphase, Sunrun, SolarEdge, Array, Shoals (SEC EDGAR); The White House; US
+Congress; IRS; SEIA and Wood Mackenzie via PV Tech; FRED; Yahoo Finance; Andra Markets 2026-154, 2026-177 and 2026-189.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US SOLAR AFTER THE TAX-CREDIT CUTS
+
+6 OF 6
+
+avoid ENPH,
+SEDG, RUN

@@ -1,0 +1,902 @@
+Andra Markets · Global Markets Research
+Macro · Euro Area
+
+Thematic Research
+Report No. 2026-381 · Thursday, 24 December 2026
+
+Outlook · Growth, inflation after the gas shock, the ECB, jobs and German spending
+
+The Euro Area into 2027: Prices
+Past the Peak, Growth Still
+Waiting
+Euro-area inflation peaked at 4.0% in October and fell to 3.7% in November, but the gas
+shock is still reaching household bills. Growth held at 0.4% in the third quarter,
+unemployment has risen to 6.6% and the ECB has taken its deposit rate to 2.75%. This
+report reads the economy, the energy pass-through, the jobs market, Germany’s spending
+and what we expect for 2027.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The euro area ends 2026 with inflation falling from its peak and an economy
+power & gas
++14.2%
+
+that has not cracked. Prices rose 3.7% in the year to November, down from 4.0% in October, as fuel
+costs eased; core inflation is 2.4%, no higher than a year ago. The second leg of the shock is now in the
+bills: household electricity and gas prices rose 14.2%, from a fall of 3.9% in January, and they follow
+wholesale gas with a lag of months. GDP grew 0.4% in the third quarter and 1.3% on the year, carried
+by Spain while France shrank, and unemployment rose to 6.6% in October from 6.3%. The ECB’s
+deposit rate reached 2.75% on 23 December and its staff see inflation at 3.1% in 2027. Wholesale gas
+has fallen 20% since their cut-off. We expect inflation of about 2.8% next year, growth near 1%, one
+more hike in March and a long hold.
+HICP inflation, November
+
+GDP, third quarter
+
+Unemployment, October
+
+ECB deposit rate
+
+3.7%
+
++0.4%
+
+6.6%
+
+2.75%
+
+peak 4.0% in October; core
+2.4%
+
+on the quarter; +1.3% on
+the year
+
+6.3% a year earlier; euro
+area of 21
+
+from 23 December; 2-year
+Bund 3.07%
+
+Exhibit 1. Euro-area HICP inflation, core and services since January 2024 (% a year), with energy inflation below
+(% a year)
+HICP (R1) 3.7
+
+CORE (R1) 2.4
+
+SERVICES (R1) 3.1
+4.0
+3.7
+
+3.5
+
+3.1
+
+3.0
+
+2.5
+2.4
+2.0
+20
+
+Energy (% a year)
+
+energy
+−4.0% → +21.0%
+→ +17.9%
+
+10
+0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+EUROSTAT, MONTHLY, JAN2024-NOV2026
+
+Andra Markets
+
+Source: Eurostat, HICP (ECOICOP version 2), annual rates of change, euro area (changing composition), January 2024 to November
+2026, released 17 December 2026. Core excludes energy, food, alcohol and tobacco.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE EURO AREA INTO 2027
+
+1 OF 6
+
+HICP 4.0%
+→ 3.7%
+
+staff 3.1%;
+us ~2.8%
+
+peak 4.0%,
+October
+
+1.0 The Peak Has Passed
+2026 avg
+3.0%,
+2025: 2.1%
+
+Fuel down, power and gas up
+
+Eurostat’s final figure for November, published on 17 December, confirmed the flash: consumer prices
+rose 3.7% on the year, after 4.0% in October, the highest since 2023 (Andra Markets 2026-142 and
+2026-160). Inflation has averaged 3.0% in the first eleven months of 2026, against 2.1% in 2025, and
+the whole of the rise is energy. Energy prices were 17.9% higher than a year ago in November, from
+4.0% lower in January; food inflation has fallen to 1.6%, non-energy goods are at 1.1% and services at
+3.1%, slightly below their 2025 average of 3.4%. Core inflation, which excludes energy and food, was
+2.4% in November, the same as a year earlier. The shock has spread unevenly: Italy’s rate is 5.6%,
+Spain’s 4.1%, France’s 3.1%, the Netherlands’ 2.9% and Germany’s 2.7%. This is still an energy story,
+not yet a wage story, which is why the ECB has raised rates by 75 basis points rather than the two and
+a half points of 2022.
+
+Italy 5.6%,
+Germany 2.7%
+
+Exhibit A. The euro area in numbers: the latest reading against a year earlier
+
+Measure
+
+Latest Period
+
+A year earlier
+
+Change
+
+HICP inflation
+
+3.7% Nov 2026
+
+2.1%
+
++1.6pt
+
+Core inflation
+
+2.4% Nov 2026
+
+2.4%
+
+0.0pt
+
+Energy inflation
+
+17.9% Nov 2026
+
+−0.5%
+
++18.4pt
+
+Electricity, gas and heat
+
+14.2% Nov 2026
+
+−1.4%
+
++15.6pt
+
+Real GDP, on the year
+
+1.3% Q3 2026
+
+1.1%
+
++0.2pt
+
+Unemployment rate
+
+6.6% Oct 2026
+
+6.3%
+
++0.3pt
+
+Hourly labour costs, on the year
+
+3.4% Q3 2026
+
+3.6%
+
+−0.2pt
+
+Consumer confidence (balance)
+
+−16.9 Nov 2026
+
+−12.9
+
+−4.0
+
+ECB deposit rate
+
+2.75% 23 Dec 2026
+
+2.00%
+
++75bp
+
+Sources: Eurostat (HICP, ECOICOP version 2; quarterly national accounts, 23 December release; unemployment, 22 December release;
+labour cost index, euro area of 21); European Commission business and consumer surveys via Eurostat; ECB Data Portal. Andra Markets
+arithmetic.
+
+1.5 The Gas Shock Reaches the Bills
+TTF €27.6
+→ €87.5
+(monthly avg)
+
+Dec needs
+≥3.7%
+
+Wholesale down, retail up
+
+There were two shocks in 2026, and they are moving in opposite directions. The first came through oil
+after the Iran war began in March: motor and heating fuel prices rose 33.8% on the year by September
+and were still 22.5% higher in November, but Brent has fallen to $90.65 from $118.35 at the end of
+March and the fuel line is now easing. The second came through gas, more slowly. The front-month
+Dutch TTF contract averaged €27.6 per megawatt-hour in December 2025 and €87.5 in November
+2026, and the electricity, gas and heat that households pay for has followed with a lag: −3.9% on the
+year in January, 3.2% in June, 7.0% in September and 14.2% in November. Regulated tariffs and fixedprice contracts reset months after the wholesale market, so the bill keeps rising after the price has
+turned. TTF closed at €66.51 on Wednesday, 36% below its high of €103.94 at the end of October and
+20% below the €83.20 of 27 November, the ECB staff’s cut-off (Andra Markets 2026-172). The
+wholesale peak is behind us; the retail peak is probably still ahead. The cheaper gas has a cost:
+European storage was about 59% full on 10 December after the fastest early-winter draw on record,
+and Germany’s sites were below half full by 3 December, so next summer’s refill will keep a floor
+under prices (Andra Markets 2026-172).
+The arithmetic of the next three months is therefore less friendly than November suggests. A year ago
+energy prices were falling, by 1.9% in December 2025 and 4.0% in January, so the base effects push
+the annual rate up even if prices stand still. The staff’s average of 3.1% for 2026 implies a December
+reading of 3.7% or more, and their projected peak is 3.9% in the first quarter of 2027 (Andra Markets
+2026-276). Against that, energy prices had fallen by ‘a matter of 15%’ since the staff’s cut-off by the
+day of the meeting, Christine Lagarde said, and gas has fallen 20% to Wednesday. We expect the
+December flash in early January at 3.6% to 3.9% and a first-quarter peak a little below the staff’s.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE EURO AREA INTO 2027
+
+2 OF 6
+
+fuel peak
++33.8%, Sep
+
+Exhibit 2. Dutch TTF gas, monthly average (€ per MWh, left), and euro-area household electricity, gas and heat
+prices (% a year, right), January 2025 to November 2026
+TTF gas, € per MWh (left)
+
+Electricity, gas and heat, % a year (right)
+
+bills lag
+by months
+
+15%
+80
+10%
+60
+
+5%
+0%
+
+40
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance, front-month TTF future (TTF=F), daily closes averaged by month; Eurostat, HICP electricity, gas, solid fuels
+and heat energy, annual rate. December 2026 TTF average to 23 December: €74.8. Andra Markets arithmetic.
+
+2.0 Growth: Better Than Feared, Worse Than Needed
+
+0.4% in Q3, 1.3% on
+the year
+
+Q2 +0.7%:
+exports
++3.6%
+
+The economy absorbed the shock better than surveys feared. GDP was flat in the first quarter, rose
+0.7% in the second, when exports jumped 3.6%, and grew 0.4% in the third, for 1.3% on the year in
+Eurostat’s release of 23 December. Household consumption rose 0.3% in the third quarter and
+government consumption 0.3%, but investment fell 0.2% and exports 0.2%: the quarter was carried by
+spending at home, not by capital or trade. The countries split. Spain grew 0.7% for the second quarter
+running, Germany 0.1% and Italy 0.1%, while France shrank 0.2%, its second fall of the year, as its
+budget crisis weighed on spending (Andra Markets 2026-248). The surveys point to a slow fourth
+quarter: the Commission’s sentiment index fell to 95.8 in November from 99.3 in January, and
+industrial output was 0.2% lower on the year in October, while retail volumes were up only 0.1%.
+Growth is positive, narrow and dependent on Spain and on the state.
+
+France −0.2%
+Spain +0.7%
+
+Exhibit 3. Euro-area real GDP, change on the previous quarter, 2024 to the third quarter of 2026 (%)
+0.8%
+0.6%
+
++0.5%
+
++0.5%
++0.4%
+
+0.4%
+
++0.3%
+
++0.3%
+
++0.3%
++0.2%
+
+0.2%
+0.0%
+
+0.0%
+−0.2%
+
+flat, then
++0.7, +0.4
+
++0.7%
++0.6%
+
+2024 Q1
+
+2024 Q2
+
+2024 Q3
+
+2024 Q4
+
+2025 Q1
+
+0.0%
+
+2025 Q2
+
+2025 Q3
+
+2025 Q4
+
+2026 Q1
+
+2026 Q2
+
+2026 Q3
+
+Source: Eurostat, quarterly national accounts (namq_10_gdp), chain-linked volumes, seasonally and calendar adjusted, euro area of 21,
+release of 23 December 2026.
+
+Exhibit B. The four largest economies: growth, inflation and unemployment
+
+Country
+
+GDP Q1
+
+GDP Q2
+
+GDP Q3
+
+HICP Nov
+
+Unemployment Oct
+
+Year earlier
+
+Germany
+
++0.4%
+
++0.3%
+
++0.1%
+
+2.7%
+
+4.1%
+
+3.8%
+
+France
+
+−0.2%
+
+0.0%
+
+−0.2%
+
+3.1%
+
+8.3%
+
+8.0%
+
+Italy
+
++0.3%
+
++0.2%
+
++0.1%
+
+5.6%
+
+6.5%
+
+5.7%
+
+Spain
+
++0.6%
+
++0.7%
+
++0.7%
+
+4.1%
+
+10.3%
+
+10.2%
+
+Euro area
+
+0.0%
+
++0.7%
+
++0.4%
+
+3.7%
+
+6.6%
+
+6.3%
+
+Source: Eurostat (quarterly GDP, change on the previous quarter, seasonally and calendar adjusted; HICP annual rate; unemployment
+rate, seasonally adjusted).
+
+3.0 The Labour Market Turns
+6.3% → 6.6%
+
+Unemployment up 0.3 point
+
+The labour market, the economy’s strongest support since 2022, is softening. The unemployment rate
+rose from 6.3% in the autumn of 2025 to 6.4% in February, 6.5% in July and 6.6% in October, and
+employment did not grow in the third quarter, leaving it up only 0.4% on the year. Italy’s rate has risen
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE EURO AREA INTO 2027
+
+3 OF 6
+
+from 5.7% to 6.5%, Germany’s from 3.8% to 4.1% and France’s from 8.0% to 8.3%. That matters for
+inflation, because it limits the second round. Hourly labour costs rose 3.4% on the year in the third
+quarter, less than the 3.6% of a year earlier, and with prices up 3.3% on average in that quarter, real
+wages stopped growing. The ECB’s wage tracker, updated on 18 December, shows negotiated pay
+rising 2.7% in 2027 after 2.3% in 2026, with a monthly peak of 3.0% in March, though it covers only
+30.6% of employees for next year (Andra Markets 2026-276). Workers are losing purchasing power,
+not bargaining for it, and the first-quarter settlements that Lagarde wants to ‘cross-check’ will show
+whether that holds.
+
+wage tracker
+2.7% in 2027
+
+Exhibit 4. Unemployment rate by country, October 2025 and October 2026 (%)
+October 2025
+
+October 2026
+10.2
+
+10.0
+8.0
+
+8.3
+
+8.0
+6.3
+
+6.6
+
+6.5
+
+5.7
+
+6.0
+3.8
+
+4.0
+
+all five
+higher
+
+10.3
+
+4.1
+
+2.0
+0.0
+
+Euro area
+
+Germany
+
+France
+
+Italy
+
+Spain
+
+Source: Eurostat, unemployment by sex and age, monthly, seasonally adjusted (une_rt_m), release of 22 December 2026. Euro area of 21
+members.
+
+4.0 Germany Spends
+defence
+€82.7bn →
+€139.4bn
+
+Borrowing €210 billion in 2027
+
+The one large fiscal impulse in the area is German. The 2027 budget passed by the Bundestag on 27
+November spends €555.94 billion and borrows about €210.4 billion once the infrastructure and
+Bundeswehr funds are counted, second only to 2021; defence rises to €139.4 billion including the
+special fund, from €82.7 billion this year (Andra Markets 2026-191 and 2026-247). The money is
+slower than the headlines: ifo estimated that 53% of the infrastructure fund’s borrowing in the first half
+replaced spending rather than adding to it. The Bundesbank’s forecast of 18 December, published after
+the ECB’s, sees German growth of 1.0% in 2026 and 1.1% in 2027, driven by ‘higher government
+spending, rising exports and a gradual recovery in private domestic demand’, against potential growth
+of only 0.4%. It also sees German inflation rising to 3.2% next year, with core at 3.1%, because ‘rising
+labour costs and increasing aggregate capacity utilisation will generate perceptible domestic price
+pressures’, and a deficit of 4.1% of GDP this year rising to 5.2% by 2029. Berlin buys growth with
+borrowing, and the bill shows up in prices and in the Bund.
+Exhibit C. Germany’s fiscal turn and the Bundesbank’s December forecast
+
+Item
+
+2026
+
+Federal spending (€bn)
+
+524.5
+
+2027 Note
+555.94 budget passed 27 November
+
+New borrowing incl. special funds (€bn)
+
+n/a
+
+210.4 2021 record: 215.4
+
+Defence incl. Bundeswehr fund (€bn)
+
+82.7
+
+139.4 regular budget 109.7
+
+Real GDP, calendar adjusted
+
+1.0%
+
+1.1% potential growth 0.4%
+
+HICP inflation
+
+2.7%
+
+3.2% 2.6% in 2028, 2.1% in 2029
+
+HICP excl. energy and food
+
+2.5%
+
+3.1% 2.4% in 2028
+
+General government deficit
+
+4.1%
+
+n/a 5.2% of GDP by 2029
+
+Sources: Deutsche Bundesbank, ‘Forecast for Germany: German economy in an upswing’, press release, 18 December 2026; budget
+figures from the Bundestag as reported in Andra Markets 2026-191 and 2026-247 (secondary). n/a where no comparable figure was
+published.
+
+ifo 90.7
+
+German business is waiting for the money rather than spending ahead of it. The ifo index was 90.7 in
+December, barely changed from 90.6, with current conditions slightly better and expectations slightly
+worse, and manufacturers the most sceptical. Industrial output fell again in October. The fiscal impulse
+should lift German growth from the spring, when defence orders turn into production, but it will not by
+itself lift the euro area: Germany is a little under a third of its output, and France and Italy are
+tightening.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE EURO AREA INTO 2027
+
+4 OF 6
+
+Bundesbank:
+GDP 1.1%,
+HICP 3.2%
+
+5.0 The ECB and the Bund
+2y 2.11%
+→ 3.07%
+
+One more hike priced
+
+The ECB raised its deposit rate to 2.75% from 23 December, its third quarter-point increase after June
+and September, and refused to commit to a fourth (Andra Markets 2026-276). Since then the bond
+market has moved a little further its way. On the Bundesbank’s curve the two-year Bund yielded 3.07%
+on Wednesday, up from 3.03% on 18 December and 2.11% at the end of 2025, and the ten-year 3.32%,
+up from 3.25% and 2.94%. A two-year yield 32 basis points above the new deposit rate prices one
+more increase and not much beyond it; the gap between ten- and two-year yields has narrowed from 83
+basis points at the end of 2025 to 25. The euro has not been helped: the ECB’s fixing was $1.0678 on
+Wednesday, the lowest since 4 March 2025 and 9.1% weaker on the year, because the Federal
+Reserve’s rate is 150 basis points higher. Every cent below the staff’s assumption of $1.10 adds to
+imported inflation.
+
+EUR $1.0678,
+lowest since
+Mar 2025
+
+Exhibit 5. Two-year and ten-year Bund yields and the ECB deposit rate since January 2025 (%)
+10-year Bund
+
+2-year Bund
+
+ECB deposit rate
+
+3.50%
+
+3.32%
+3.07%
+
+3.00%
+
+2.75%
+
+2.50%
+2.00%
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Deutsche Bundesbank, term structure of listed Federal securities (Svensson method), daily, every second business day, 2 January
+2025 to 23 December 2026; ECB Data Portal, deposit facility rate.
+
+6.0 2027: Our Outlook
+HICP 2.8%
+GDP 1.0%
+DFR 3.00%
+
+Below the staff on inflation and growth
+
+Our central case for 2027 is an economy that grows about 1.0%, below the staff’s 1.4%, and inflation
+that averages about 2.8%, below their 3.1%. Inflation peaks between 3.5% and 3.9% in the first quarter
+as household energy bills catch up and the base effects bite, then falls through the year as fuel prices
+and, from the spring, gas tariffs reset lower; by the fourth quarter it is near 2.3%. Core inflation rises to
+about 2.7%, pushed by the weaker euro, French social contributions and German labour costs, but held
+back by a softening jobs market. Unemployment drifts to about 6.7%. The ECB raises its deposit rate
+once more, to 3.00% on 18 March, at Pablo Hernández de Cos’s first meeting with new projections,
+and then holds for the rest of the year; the case for a fifth hike needs core inflation above 2.8% and
+wage deals above 3%, which we do not expect. We see the ten-year between 3.0% and 3.5% through
+2027, with the curve steepening again once the hikes end. The risk to this view is a cold late winter that
+drains storage and sends gas back above €100.
+Exhibit D. Our 2027 forecasts against the ECB staff and the Bundesbank
+
+Measure
+
+ECB staff, Dec
+
+Bundesbank (Germany)
+
+Andra Markets
+
+Real GDP growth
+
+1.4%
+
+1.1%
+
+1.0%
+
+HICP inflation
+
+3.1%
+
+3.2%
+
+2.8%
+
+HICP excl. energy and food
+
+2.8%
+
+3.1%
+
+2.7%
+
+Unemployment rate, average
+
+6.4%
+
+n/a
+
+6.7%
+
+ECB deposit rate, end-2027
+
+not published
+
+n/a
+
+3.00%
+
+Sources: Eurosystem staff macroeconomic projections, December 2026, as reported in Andra Markets 2026-276; Deutsche Bundesbank,
+18 December 2026; Andra Markets forecasts (desk judgement).
+
+6.5 What It Means for Markets
+STOXX 600
++10.8%
+
+Front end capped, euro weak
+
+For bonds, the end of the hiking cycle is close enough to cap the front end: if the ECB stops at 3.00%,
+a two-year Bund at 3.07% already holds most of the remaining increase, and the next move in short
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE EURO AREA INTO 2027
+
+5 OF 6
+
+2y − DFR:
++32bp
+
+yields is more likely down than up by the summer. The long end is less certain, because German
+issuance rises with the budget and the ten-year has gained 38 basis points this year. For the euro, a
+central bank that stops while the Federal Reserve keeps hiking is not a support, and we expect the
+currency to stay between $1.05 and $1.10 until energy prices fall further. For equities the year has been
+better than the economy: the STOXX 600 is up 10.8% to Wednesday, Italy’s FTSE MIB 13.9% and the
+DAX 7.4%, while France’s CAC 40 has gained only 2.5%, in line with its contracting economy (Andra
+Markets 2026-168). Europe’s banks, which profit from higher rates, have given back part of their gains
+since September and are up 6.9%. A peak in inflation is good news for European assets only if growth
+survives it; we prefer the domestic and fiscal beneficiaries to the exporters.
+Exhibit E. Three paths for the euro area in 2027
+
+Path
+
+Trigger
+
+HICP 2027 ECB
+
+Our odds
+
+Energy fades
+
+TTF below €70, Brent $80–90
+
+2.5–3.0% one hike, to 3.00%
+
+50%
+
+Sticky core
+
+wage deals above 3%, euro below $1.05
+
+3.0–3.5% two hikes, to 3.25%
+
+30%
+
+Stall
+
+France and Italy contract, jobs fall
+
+2.3–2.6% hold at 2.75%, cut late
+
+20%
+
+Source: Andra Markets judgement on the data in this report and in Andra Markets 2026-276. Odds are the desk’s view.
+
+Exhibit F. The calendar into the March meeting
+
+Date
+
+Event
+
+What to watch
+
+Early Jan
+
+December inflation flash (Eurostat)
+
+3.6–3.9%; power and gas bills
+
+Mid-Jan
+
+German GDP for 2026, first estimate
+
+the fourth quarter after a 0.1% third
+
+Late Jan
+
+Fourth-quarter GDP flash, euro area
+
+growth near 0.2%
+
+4 Feb
+
+ECB meeting, Lagarde’s last
+
+a hold, and the language on March
+
+7 Feb
+
+Hernández de Cos takes over
+
+first Spanish president
+
+18 Mar
+
+ECB meeting, new projections
+
+the hike to 3.00% we expect
+
+Sources: ECB Governing Council meeting calendar for 2027 and Andra Markets 2026-276; Eurostat and Destatis release dates follow the
+usual timetable and are not confirmed.
+
+reading: inflation has peaked but the power and gas bills have not.
+growth near 1%, one more hike to 3.00% in march, then a long hold; we
+sit below the staff on both inflation and growth
+Methodology and Source Notes
+Method. Inflation is Eurostat’s HICP under the ECOICOP version 2 classification (dataset prc_hicp_minr), annual rates for the euro
+area of changing composition, to the final November figure of 17 December; the 2026 average is the mean of the eleven monthly
+rates. GDP, its components and employment are from Eurostat’s quarterly national accounts (release of 23 December), unemployment
+from une_rt_m (22 December), labour costs from lc_lci_r2_q, industry and retail from the short-term statistics, and sentiment from the
+European Commission surveys as published by Eurostat, all for the euro area of 21. Bund yields are the Bundesbank’s Svensson curve
+and the deposit rate and euro fixing come from the ECB Data Portal. TTF, Brent and the equity indices are Yahoo Finance closes to 23
+December; the TTF monthly averages are Andra Markets arithmetic. The Bundesbank forecast is from its press release of 18
+December. Secondary and not checked against the original: the German budget figures and the ifo misallocation estimate (taken from
+Andra Markets 2026-191 and 2026-247), the ifo index for December (news reports of 17 December), and the ECB staff projections
+and wage tracker as summarised in Andra Markets 2026-276. Forecasts, odds and readings are the desk’s judgement. Data as of 24
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Eurostat; European Central Bank (Data Portal; press conference of 17 December 2026); Deutsche Bundesbank
+(yield curve; Forecast for Germany, 18 December 2026); European Commission surveys; Yahoo Finance; ifo via news reports; Andra
+Markets 2026-142, 2026-160, 2026-172, 2026-191, 2026-247, 2026-248 and 2026-276.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE EURO AREA INTO 2027
+
+6 OF 6
+
+DAX +7.4%
+CAC +2.5%
+MIB +13.9%

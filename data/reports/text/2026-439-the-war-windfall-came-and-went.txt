@@ -1,0 +1,964 @@
+Andra Markets · Global Markets Research
+Equities · Chemicals
+
+Thematic Research
+Report No. 2026-439 · Thursday, 24 December 2026
+
+Equities · US chemical makers, feedstocks and trade, closes of Wednesday 23 December
+
+The War Windfall Came and
+Went: US Chemicals in 2026
+The war with Iran shut the Gulf’s plastics exports and handed America’s ethane crackers
+their best margins in years. Dow and LyondellBasell nearly doubled by the end of March,
+then gave most of it back as prices eased and China kept building. This report covers the
+ethane advantage, Chinese overcapacity, tariffs, the dividend cuts, DuPont after its split,
+Eastman, Celanese, Westlake and Air Products, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Brent averaged $96 a barrel this year and Henry Hub gas $3.38, so oil cost 32
+
+PPI petchem
++79% Dec-May
+
+times gas per unit of energy against 20 times in 2025: the gap that lets American crackers make plastics
+from cheap ethane widened again. The war closed the Strait of Hormuz to Gulf polyethylene and US
+petrochemical prices rose 79% from December to May. Dow and LyondellBasell peaked on 30 March
+at 79% and 90% above their 2025 closes; they now stand 10.1% and 8.1% higher, as prices fell back
+and China added another 7-8 million tonnes of ethylene capacity. The year’s winners were the least
+chemical: DuPont after its split, up 25.3%, and Air Products, 18.8%. We prefer LyondellBasell, at 7
+times next year’s expected earnings with a 5.9% yield, and Air Products; Westlake at 37 times is priced
+for a housing recovery we do not expect soon.
+Brent / Henry Hub, 2026
+average
+
+US petrochemical PPI,
+November
+
+32.1×
+
++44.5%
+
+$96.07 ÷ $3.38; 20.2× in
+2025
+
+on a year; +79% Dec-May
+at the peak
+
+Dow, 23 Dec
+
+LyondellBasell dividend
+
+$25.73
+
+$0.69
+
++10.1% in 2026; −38.5%
+from 30 Mar
+
+a quarter, from $1.37; cut
+20 Feb
+
+Exhibit 1. The ethane advantage: Brent crude divided by Henry Hub natural gas, daily since January 2024 (×), with
+Henry Hub below ($ per MMBtu)
+BRENT / HENRY HUB (R1) 34
+
+war from late Feb
+
+60
+
+40
+
+2024 39.8×
+2025 20.2×
+2026 32.1×
+
+34
+
+20
+
+Winter Storm Fern
+
+0
+30
+
+Henry Hub spot, $ per MMBtu
+
+20
+10
+0
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+FRED / EIA, DAILY, 02JAN2024-22DEC2026
+
+Andra Markets
+
+Source: FRED (EIA spot prices, DCOILBRENTEU and DHHNGSP), 2 January 2024 to 22 December 2026, days when both are quoted. A
+barrel of crude holds about 5.8 MMBtu, so a ratio near 6 would mean energy parity. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CHEMICALS IN 2026
+
+1 OF 6
+
+oil/gas 32×
+v 20× in 2025
+
+DOW +10.1%
+from +79%
+
+34.5× on
+22 Dec
+
+1.0 The Ethane Advantage Came Back
+Brent avg
+$96.07 v
+$69.14
+
+Cheap gas, dear oil
+
+America’s chemical industry rests on one price gap. Its crackers make ethylene from ethane, a byproduct of shale gas priced near the gas it comes with; Europe and Asia crack naphtha, priced off
+crude. When oil is dear and gas cheap, a Gulf Coast cracker earns more for the same plastic. In 2025
+the gap narrowed: Brent averaged $69 and Henry Hub $3.52, a ratio of 20. In 2026 it reopened.
+Brent averaged $96.07 on the EIA’s spot series, with the war, while gas averaged $3.38 because shale
+output kept growing (Andra Markets 2026-251 and 2026-320); the ratio averaged 32 and reached 51
+on 26 October. Only Winter Storm Fern broke it, when gas hit $30.72 in January. The advantage also
+travels: China bought about 9.2 million tonnes of US ethane in eleven months, almost 80% more than a
+year earlier, Bloomberg counts from customs data, and now relies on America for nearly all of it. The
+cheapest molecule in the world is still American, and the war made it cheaper relative to everyone
+else’s.
+
+US ethane to
+China 9.2 Mt,
+≈ +80%
+
+Exhibit A. Feedstocks and chemical prices at the end of 2026
+
+Series
+
+Unit
+
+Latest
+
+End-2025
+
+Change
+
+2026 peak
+
+Brent, front month (23 Dec)
+
+$/bbl
+
+90.65
+
+60.85
+
++49.0%
+
+118.35 (31 Mar)
+
+Henry Hub, front month (23 Dec)
+
+$/MMBtu
+
+3.54
+
+3.69
+
+−3.9%
+
+7.46 (28 Jan)
+
+Brent / Henry Hub, spot (22 Dec)
+
+×
+
+34.5
+
+n.a.
+
+avg 32.1 v 20.2
+
+50.8 (26 Oct)
+
+PPI, petrochemical manufacturing (Nov)
+
+index
+
+196.8
+
+132.4
+
++48.6%
+
+236.5 (May)
+
+PPI, plastics material and resins (Nov)
+
+index
+
+340.0
+
+302.5
+
++12.4%
+
+365.0 (May)
+
+US chemical output (Nov)
+
+2017 = 100
+
+110.5
+
+108.3
+
++2.0%
+
+110.5 (Nov)
+
+China ethylene output, Jan-Nov
+
+Mt
+
+38.36
+
+n.a.
+
++3.1% y/y
+
+n.a.
+
+Sources: Yahoo Finance front-month futures (BZ=F, NG=F); FRED (EIA spot DCOILBRENTEU and DHHNGSP; BLS PPI
+PCU325110325110 and PCU325211325211; Federal Reserve industrial production IPG325S); National Bureau of Statistics of China, 17
+December. PPI changes are on December 2025.
+
+2.0 The War Shock: Plastics Without the Gulf
+84% of Gulf
+PE needs
+Hormuz (ICIS)
+
+Up 79%, then back
+
+The war did for prices what a decade of plant closures could not. The Middle East supplied about 40%
+of the world’s traded polyethylene, and ICIS estimates that 84% of the region’s capacity ships through
+the Strait of Hormuz. When it closed, Dow says, polyethylene prices rose more than 40% from late
+February, and the US producer price index for petrochemicals rose 79% between December and May,
+and plastics resins 21%. Dow’s second-quarter operating earnings swung to $1.44 a share from a loss,
+and LyondellBasell earned $4.30 a share, its best quarter since 2022. Then the shock faded. Buyers
+drew down stocks, Chinese plants ran harder, and by July the petrochemical index was 22% below its
+May peak; Westlake’s average sales prices in its PVC and polyethylene segment fell 8% from the
+second quarter to the third. Prices turned up again in the autumn as attacks on tankers resumed, and
+LyondellBasell says integrated polyethylene margins ended September about 50% above 2025. The
+windfall was real but brief: one strong quarter, then a slow fade to a level still above 2025.
+
+LYB: margins
+≈ 50% above
+2025
+
+Exhibit 2. US producer prices for petrochemicals and for plastics resins, monthly since January 2024, December 2025
+= 100
+Petrochemicals
+180
+
+May peak
+178.6
+
+Plastics resins
+
+war shock
+
+160
+149
+
+140
+120
+112
+
+100
+
+December 2025
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: FRED (US Bureau of Labor Statistics producer price indices PCU325110325110, petrochemical manufacturing, and
+PCU325211325211, plastics material and resin manufacturing), January 2024 to November 2026. Andra Markets rebasing.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CHEMICALS IN 2026
+
+2 OF 6
+
+3.0 China’s Capacity and America’s Tariffs
+China +7-8
+Mt ethylene
+in 2026 (ADI)
+
+The glut did not stop
+
+Behind the war sits the problem the war only hid: China keeps building. Its statistics bureau counts
+38.36 million tonnes of ethylene made in the eleven months to November, 3.1% more than a year
+earlier, and consultants at ADI Analytics expect 7-8 million tonnes of new ethylene capacity and about
+6 million of polyethylene to start in 2026 alone. Beijing’s June efficiency campaign tells small naphtha
+crackers, below 800,000 tonnes a year, to upgrade by 2028, but the closures come slowly, and output
+fell only in November, by 4.1%. The new Chinese plants run partly on American ethane, which is why
+the trade truce matters to Gulf Coast exporters as much as to farmers. Tariffs cut both ways. The
+Supreme Court’s February ruling ended the emergency tariffs, and the Section 301 and 232 duties that
+replaced them collect about 7% of imports against 12.7% (Andra Markets 2026-177); duties on
+Chinese goods are capped near 20% while the truce runs to 10 January, and on 25 November the Trade
+Representative proposed duties of up to 35% on 14 other economies, a risk for imported intermediates
+more than for exports. That keeps cheap Chinese intermediates coming in, but also keeps China buying
+US ethane and polyethylene. Europe is where the glut bites hardest: Dow is shutting three European
+assets, LyondellBasell sold European plants in May and runs the rest at 60%, and Westlake is closing
+its Cologne PVC plant. Capacity leaves Europe first, which helps the American plants that stay.
+
+duties ≈ 7%
+of imports
+
+Exhibit 3. Price return of US chemical stocks in 2026, to 23 December (%)
+Qnity Electronics
+DuPont
+Air Products
+Linde
+Dow
+Materials Select Sector SPDR (XLB)
+LyondellBasell
+S&P 500
+Celanese
+Eastman
+Huntsman
+Westlake
+Olin
+
++33.8%
++25.3%
++18.8%
++18.4%
+
+gases and
+specialties
+led
+
++10.1%
++8.7%
++8.1%
++7.8%
++5.8%
+−12.7%
+−20.7%
+−25.3%
+−30.4%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, adjusted for DuPont’s 1-for-3 reverse split on 23 June.
+Price returns, dividends excluded.
+
+4.0 Dow, LyondellBasell and Westlake: Round Trips
+LYB 9M EPS
+$7.34 v
+$1.96
+
+Commodity names
+
+The three commodity producers entered 2026 having cut to the bone. Dow halved its dividend to 35
+cents in July 2025 and in January announced Transform to Outperform, 4,500 job cuts and a target of
+at least $2 billion more operating EBITDA. LyondellBasell halved its payout to 69 cents on 20
+February, ending fifteen years of increases, a week before the war began. The war then delivered the
+earnings the cuts were meant to wait for. Dow made $2.01 a share of operating earnings in nine
+months, against a loss a year earlier, and $887 million of operating EBIT in the third quarter, with $1.1
+billion of free cash flow; its nine-month operating EBITDA nearly doubled, to $4.74 billion, helped by
+no longer booking losses at Sadara, its Saudi joint venture, from the first quarter. LyondellBasell
+earned $7.34 a share before one-off items, against $1.96, It guides to North American operating rates
+of 85% in the fourth quarter. Westlake is the exception, because half its business is housing: its thirdquarter earnings fell to 45 cents a share from $2.01 in the second, its housing products sold 17% less
+than in the second quarter as home building slowed, and it has agreed to pay about $266 million to
+settle PVC pipe price-fixing suits. All three shares round-tripped: Dow is 38.5% below its 30 March
+high, LyondellBasell 43.2% and Westlake 55.3% below its April high. The smaller commodity names
+did worse still: Olin, the chlorine and caustic soda maker, fell 30.4% and Huntsman, which cut its
+dividend by 65% a year ago, 20.7%, because neither cracks ethane and both sell into construction, cars
+and furniture, where the war brought costs but no windfall.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CHEMICALS IN 2026
+
+3 OF 6
+
+WLK −55%
+from April
+high
+
+Exhibit B. Dividends: who cut, and what covers them now
+
+Quarterly now
+
+Before the cut
+
+Cut When
+
+Yield
+
+Payout of 2027 EPS
+
+Celanese
+
+$0.03
+
+$0.70
+
+−95.7% Feb 2025
+
+0.3%
+
+2%
+
+Dow
+
+$0.35
+
+$0.70
+
+−50.0% Aug 2025
+
+5.4%
+
+79%†
+
+$0.0875
+
+$0.25
+
+−65.0% Dec 2025
+
+n.a.
+
+n.a.
+
+LyondellBasell
+
+$0.69
+
+$1.37
+
+−49.6% Mar 2026
+
+5.9%
+
+44%†
+
+Westlake
+
+$0.533
+
+no cut
+
++0.6% in 2026 n.a.
+
+3.9%
+
+143%†
+
+Eastman
+
+$0.85
+
+no cut
+
++1.2% in Dec n.a.
+
+6.1%
+
+56%
+
+Air Products
+
+$1.81
+
+no cut
+
++1.1% in 2026 n.a.
+
+2.5%
+
+51%
+
+Huntsman
+
+Sources: Yahoo Finance dividend history (ex-dividend months), checked against LyondellBasell’s and Dow’s filings; Andra Markets 2026362. Payout: annualised dividend over 2027 EPS, using company guidance midpoints for Eastman, Celanese and Air Products (fiscal
+2027) and †Yahoo Finance consensus (secondary).
+
+Exhibit 4. Five chemical makers in 2026, share prices rebased to 100 at the end of 2025
+LYONDELLBASELL 108
+
+DOW 110
+
+WESTLAKE 75
+
+DUPONT 125
+
+AIR PRODUCTS 119
+
+30 Mar: LYB 190, Dow 179
+
+DD 125
+APD 119
+DOW 110
+LYB 108
+WLK 75
+
+180
+160
+140
+125
+120
+119
+110
+108
+
+100
+80
+
+75
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (New York), 31 December 2025 to 23 December 2026, adjusted for splits. Andra Markets arithmetic.
+
+5.0 DuPont, Eastman, Celanese and Air Products
+DD guide
+$7.47-7.52
+
+Less chemistry, more growth
+
+The winners did little chemistry. DuPont spun off its electronics arm as Qnity on 1 November 2025,
+merged its shares one for three in June, and is now a healthcare, water and industrial materials
+company: it guides to $7.47-7.52 of adjusted earnings a share, and with Chemours settled North
+Carolina’s PFAS claims for $455 million over 15 years, its own share of about $126 million already
+covered by accruals. Qnity, selling chip materials into the AI build-out, guides to $4.95-5.05 and is up
+33.8%, though 37.8% below its June high. Eastman sits in between: its intermediates gained from tight
+markets, it pushed through about $500 million of price rises, and it guides to $6.00-6.20, but cars and
+durables weakened and the shares are down 12.7%. Celanese is a balance-sheet story: it cut its
+dividend to 3 cents in 2025, expects $750-800 million of free cash flow and net debt of about 4.7 times
+EBITDA at year-end, repaid its 2027 notes early and on 9 December promised more than 15% a year
+of earnings growth for five years. Air Products, under Eduardo Menezes, exited projects including two
+Chinese coal gasification plants, cut capital spending by $1.8 billion and earned $13.45 a share in the
+year to September; it guides to $14.15-14.50, and gases, not plastics, became the safe end of the sector.
+Linde, the larger gas company, rose 18.4%, almost exactly as much. The specialty makers are also
+shrinking to pay down debt or fund growth: Celanese is selling 19% of its Nutrinova sweetener
+business to Mitsui for about $152 million and has closed its Lanaken plant in Belgium, and Eastman
+won back a $375 million Energy Department award for a planned molecular recycling plant. The
+market paid for earnings it could see two years out, and in chemicals in 2026 that meant gases, chip
+materials and water, not plastics.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CHEMICALS IN 2026
+
+4 OF 6
+
+APD FY27
+$14.15-14.50
+
+Exhibit 5. One strong quarter: operating earnings a share of the three commodity producers, third quarter of 2025
+and the first three quarters of 2026 ($)
+Q3 2025
+
+Q1 2026
+
+Q2 2026
+
+Q2: the
+war quarter
+
+Q3 2026
+
+5.00
+
+4.30
+
+4.00
+3.00
+
+2.54
+2.01
+
+2.00
+
+1.44
+
+0.00
+
+1.01
+
+0.71
+
+1.00
+
+0.50
+
+0.45
+
+−0.19 −0.14
+
+−0.29
+
+−1.00
+
+−0.77
+
+Dow
+
+LyondellBasell
+
+Westlake
+
+Sources: Dow, LyondellBasell and Westlake releases on SEC EDGAR (operating EPS for Dow; EPS excluding identified items for
+LyondellBasell and Westlake). First-quarter figures for LyondellBasell and Westlake are implied by nine-month totals less the second and
+third quarters. Andra Markets arithmetic.
+
+6.0 Results and Valuation
+LYB 7.4×
+DOW 14.5×
+2027E
+
+Commodity names priced for a fade
+
+The market expects the windfall to vanish. LyondellBasell’s nine months of earnings, annualised,
+would put it at under 5 times, but the consensus Yahoo Finance compiles for 2027 is $6.29 a share, so
+it trades at 7.4 times with a 5.9% yield. Dow’s 2027 consensus, $1.77, is below its nine-month result,
+so it trades at 14.5 times with a 5.4% yield and $13.4 billion of net debt. Eastman, at 9.1 times its own
+guidance and a 6.1% yield, and Celanese, at 7.3 times but with debt to match, are cheap for a reason
+each. Westlake trades below book value, 0.82 times, but at 37 times next year’s expected earnings.
+DuPont at 20.2 times, Qnity at 21.9 and Air Products at 20.5 times its fiscal 2027 guidance are priced
+as the steady end. The spread between the two ends is as wide as the oil-gas gap, and narrower
+dividends at Dow and LyondellBasell are now covered by earnings.
+
+yields
+5.4-6.1%
+
+Exhibit C. Results and valuation of eight US chemical makers
+
+Latest quarter
+
+Year ago
+
+2026 guide or 9M
+
+Price, 23 Dec
+
+2026
+
+P/E
+
+Yield
+
+Dow
+
+$0.71 Q3
+
+−$0.19
+
+9M $2.01
+
+$25.73
+
++10.1%
+
+14.5×†
+
+5.4%
+
+LyondellBasell
+
+$2.54 Q3
+
+$1.01
+
+9M $7.34
+
+$46.80
+
++8.1%
+
+7.4×†
+
+5.9%
+
+Westlake
+
+$0.45 Q3
+
+−$0.29
+
+9M $1.69
+
+$55.21
+
+−25.3%
+
+37.1×†
+
+3.9%
+
+DuPont
+
+$2.09 Q3
+
+$1.29
+
+$7.47-7.52
+
+$151.11
+
++25.3%
+
+20.2×
+
+1.6%
+
+Qnity
+
+$1.46 Q3
+
+$0.94
+
+$4.95-5.05
+
+$109.25
+
++33.8%
+
+21.9×
+
+0.3%
+
+Eastman
+
+$1.84 Q3
+
+$1.14
+
+$6.00-6.20
+
+$55.70
+
+−12.7%
+
+9.1×
+
+6.1%
+
+Celanese
+
+$1.65 Q3
+
+$1.34
+
+$6.00-6.25
+
+$44.73
+
++5.8%
+
+7.3×
+
+0.3%
+
+$3.61 Q4 FY
+
+$3.40
+
+FY27 $14.15-14.50
+
+$293.48
+
++18.8%
+
+20.5×
+
+2.5%
+
+Air Products
+
+Sources: company releases and Form 8-K filings on SEC EDGAR (Dow 22 October, LyondellBasell 30 October, Eastman 29 October,
+Celanese 2 November, DuPont 3 November, Qnity and Westlake 4 November, Air Products 5 November); Yahoo Finance closes and
+dividends. EPS is adjusted or operating. P/E on the midpoint of company guidance; †on 2027 consensus via Yahoo Finance (secondary):
+Dow $1.77, LyondellBasell $6.29, Westlake $1.49. Air Products’ year-ago quarter is implied by its stated 6% growth. Yield: latest
+quarterly dividend annualised.
+
+Dow net debt
+$13.4bn
+
+Balance sheets decide who can wait for the cycle. Dow carries $17.5 billion of debt against $4.1 billion
+of cash at the end of September, so $13.4 billion net, and has used the war quarters to cut its long-term
+debt by about $1.1 billion since December. LyondellBasell holds $3.2 billion of cash. Westlake’s $5.1
+billion of long-term debt is less than two-thirds of its equity, with $1.8 billion of cash. Celanese is the
+stretched one, at about 4.7 times net debt to EBITDA by its own year-end estimate, which is why it
+pays 3 cents and sells assets. Eastman borrowed $300 million at 5.5% in November, a sign that credit
+is open to the sector. Dow and LyondellBasell should not need to cut again on today’s consensus;
+Westlake’s payout would not be covered if 2027 earnings stay near $1.49.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CHEMICALS IN 2026
+
+5 OF 6
+
+CE 4.7×
+EBITDA
+
+7.0 Our Reading: 2027
+ratio 25-35×
+in 2027
+
+A narrower windfall
+
+We expect the windfall to narrow but not to close. Our central case is a Brent-to-gas ratio of 25-35 next
+year: gas stays near $3.50 as shale output grows and new LNG plants take more, and Brent eases
+towards $75-85 as the Gulf reopens in stages. That leaves US crackers the cheapest in the world with
+lower prices than this year’s. China’s new plants keep Asian margins thin, and Europe keeps closing
+capacity, which helps the Gulf Coast. The risks are a fast peace that refloods Asia with Gulf
+polyethylene, a lapse of the US-China truce on 10 January that puts ethane and polyethylene back in
+the trade war, and a weak housing year for Westlake and Dow’s construction chemicals. We prefer
+LyondellBasell, cheap even on consensus that assumes the windfall goes, with a covered 5.9% yield,
+and Air Products for its guided growth; we are neutral on Dow and DuPont and would avoid Westlake
+until housing turns.
+Exhibit D. Three cases for US chemicals in 2027
+
+Case
+
+Brent / gas
+
+Odds What it takes
+
+Best placed
+
+Fade
+
+below 20×
+
+25% fast peace, Gulf exports back, truce lapses
+
+Air Products, DuPont
+
+Central
+
+25-35×
+
+55% slow reopening, gas near $3.50
+
+LyondellBasell
+
+above 35×
+
+20% renewed closure of Hormuz
+
+Dow, LyondellBasell
+
+Second shock
+
+Source: Andra Markets estimates. Ratios are Brent spot in dollars a barrel over Henry Hub spot in dollars per MMBtu, as in Exhibit 1.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+10 Jan 2027
+
+US-China truce deadline
+
+ethane and polyethylene trade
+
+Mid-Jan
+
+December producer prices
+
+whether resin prices hold their autumn rise
+
+Late Jan-Feb
+
+Dow, LyondellBasell, Westlake results
+
+2027 outlooks; dividend cover
+
+Q1 2027
+
+Westlake Cologne closure; Dow European shutdowns
+
+capacity leaving Europe
+
+Weekly
+
+Hormuz tanker traffic
+
+the pace of Gulf plastics exports
+
+Sources: Andra Markets 2026-379; company filings. Result dates are the companies’ usual months, not confirmed.
+
+reading: the war widened the ethane gap and the shares already gave
+the windfall back. prefer lyondellbasell and air products; neutral dow
+and dupont; avoid westlake for now
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes, adjusted for splits; returns are price returns from 31 December 2025. Company
+figures are from releases and Form 8-K filings on SEC EDGAR. Brent and Henry Hub spot prices, producer price indices and
+industrial production are from FRED; the futures levels in Exhibit A are Yahoo Finance front months. Chinese ethylene output is from
+the National Bureau of Statistics. The Middle East share of polyethylene trade, ICIS estimates, the polyethylene price rise quoted from
+Dow’s finance chief, China’s US ethane imports (Bloomberg via Energy Connects), ADI Analytics’ capacity estimates, China’s June
+cracker campaign and the 2027 consensus earnings via Yahoo Finance are from trade and press reports and are secondary. Westlake’s
+settlement total adds its $67 million, $119.5 million and $79.5 million PVC pipe settlements. The Brent-to-gas ratio compares dollars
+per barrel with dollars per MMBtu and is a proxy for the ethane-naphtha gap, not a cracker margin. The cases in Exhibit D are our
+judgement. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED (EIA, BLS, Federal Reserve); SEC EDGAR (Dow, LyondellBasell, DuPont, Qnity,
+Eastman, Celanese, Westlake, Air Products); National Bureau of Statistics of China; Energy Connects; IOM3; ADI Analytics;
+Chemorbis; Bloomberg; Andra Markets 2026-177, 2026-251, 2026-320, 2026-362 and 2026-379.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US CHEMICALS IN 2026
+
+6 OF 6
+
+watch
+Hormuz and
+10 January

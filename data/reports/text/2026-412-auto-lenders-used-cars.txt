@@ -1,0 +1,902 @@
+Andra Markets · Global Markets Research
+Equities · Credit · US Auto Finance
+
+Thematic Research
+Report No. 2026-412 · Thursday, 24 December 2026
+
+Sector Review · Used Cars, Auto Lenders and Subprime ABS
+
+The Car Sellers Won, the
+Lenders Waited: Used Cars and
+Auto Credit in 2026
+CarMax is up 55% this year and Carvana sells 217,000 cars a quarter, while Ally trades
+below book, Credit Acceptance cut its own forecasts and a second buy-here-pay-here
+lender went bust. This report reads the year from the auction lane to the securitisation
+market: wholesale prices, delinquencies, the cost of funding after two Fed hikes, tariffs on
+new cars, and what each stock now prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Used cars had a steady year and the people who sell them had a good one. Cox
+
+KMX +54.7%
+CVNA −3.5%
+
+Automotive’s Manheim index of wholesale prices was 208.1 in the first half of December, 1.3% above
+a year earlier and 3.3% below its March peak of 215.3, while retail used-car prices in the consumer
+price index fell 4.9% in the year to November: dealers bought steady and sold cheaper. CarMax
+answered with price cuts that lifted comparable used units 13.5% in its quarter to November; its shares
+jumped 13.9% on 17 December and are up 54.7% this year, against −3.5% for Carvana, −16.5% for
+Ally and +4.1% for Credit Acceptance, with the S&P 500 up 7.8%. The credit side is where the strain
+sits. A record 5.66% of car-loan balances was 90 days late in September (New York Fed), America’s
+Car-Mart filed for Chapter 11 on 24 November, and Credit Acceptance’s latest securitisation cost 6.2%,
+against 5.5% in August. Subprime ABS have held up better than the borrowers: KBRA’s non-prime 60day delinquency index was 6.42% in November, below a year earlier. Our reading: the sellers have
+priced their recovery, the lenders a recession that the securitisation data do not yet show; Ally at 0.92
+times tangible book is the better value than Carvana at about 53 times earnings.
+Manheim index, midDecember
+
+208.1
++1.3% y/y; March peak
+215.3; 1997 = 100
+
+CarMax shares, 2026
+
+Non-prime auto ABS, 60+
+
+Credit Acceptance ABS
+
++54.7%
+
+days
+
+cost
+
+6.42%
+
+6.2%
+
+KBRA index, November;
+−6 bp y/y; losses 10.77%
+
+all-in, $800m deal of 24
+Nov; 5.5% in August
+
+$59.78 on 23 Dec; +13.9%
+on results day, 17 Dec
+
+1.0 Prices at the Auction
+March peak
+215.3
+
+funding
+5.5% → 6.2%
+
+Wholesale steady, retail cheaper
+
+The Manheim Used Vehicle Value Index, which tracks what dealers pay at wholesale auction adjusted
+for mix, mileage and season, rose from 205.5 in December 2025 to 215.3 in March, as buyers ran
+ahead of the tariffs and higher rates expected on new cars, then eased through the summer to 205.9 in
+September. It was 207.0 in November and 208.1 in the first half of December, up 0.5% on the month, a
+move against the usual winter softening, and 1.3% higher than a year earlier, Cox Automotive said on
+17 December. Supply is a little looser: wholesale days’ supply was 30.8 on 15 December, 1.5 days
+more than a year before. The level is what matters for lenders: at 208 the index is 12% below its 2022
+average but about 37% above its 2019 average, so the collateral behind a car loan is worth roughly
+what it was a year ago, and recoveries on repossessed cars have not been the problem.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+wholesale +1.3%,
+retail −4.9%
+
+AUTO LENDERS AND USED CARS IN 2026
+
+1 OF 6
+
+supply 30.8
+days, +1.5
+
+Exhibit 1. Carvana, CarMax, Ally and Credit Acceptance against the S&P 500 in 2026 (31 December 2025 = 100),
+with CarMax minus Carvana in points
+
+30 Oct: CACC
+−19.3% on a
+forecast cut
+
+CARMAX (R1) 155
+
+CREDIT ACCEPTANCE (R1) 104
+
+S&P 500 (R1) 108
+
+CARVANA (R1) 97
+
+ALLY (R1) 83
+155
+
+150
+
+108
+104
+100
+97
+83
+
+14 Apr: KMX −15.1%; 18 Jun: +13.1%
+
+50
+
+CarMax minus Carvana (pts)
+
+50
+
+KMX leads
+CVNA by 58 pts
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, CVNA, KMX, ALLY, CACC and the S&P 500, 31 December 2025 to 23 December 2026. Carvana
+adjusted for its 5-for-1 split of 8 May. Lower panel: CarMax rebased minus Carvana rebased, points. Andra Markets arithmetic.
+
+Exhibit 2. Manheim Used Vehicle Value Index, monthly, January 2019 to November 2026, and mid-December 2026
+(January 1997 = 100)
+Manheim index
+260
+240
+
+flat for
+three years
+
+Dec 2021 peak: 257.7
+
+220
+208
+
+200
+180
+160
+
+208.1 mid-Dec
+
+140
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Cox Automotive, Manheim Used Vehicle Value Index, historical data file of 7 December 2026 (seasonally and mix adjusted), and
+the mid-December release of 17 December 2026 (first 15 days of the month; not an official monthly reading).
+
+CPI used
+−4.9% y/y
+
+Shop-floor prices tell a different story. The used-car index in the consumer price index fell 4.9% in the
+year to November and 2.8% from September, while new-vehicle prices rose 0.8%, about the same as
+all year. With wholesale prices up and retail prices down, the squeeze has fallen on the dealers’ margin,
+and the dealers have chosen volume. That is the CarMax story in one line, and it is why the franchise
+groups with large used operations, AutoNation (−14.8%), Lithia (−14.7%) and Sonic (−7.6%), have
+lagged. Tariffs have kept new cars dear without making them much dearer: the Section 232 duty on
+imported cars is 25%, or 15% for the EU, Japan and Korea, and the Section 301 rates proposed on 25
+November are reported to exempt goods already under Section 232 (Andra Markets 2026-181). Dear
+new cars and 7.5% loans keep buyers in used ones, which supports auction prices and the collateral
+under every auto ABS deal.
+
+new cars
++0.8%
+
+Exhibit 3. Used cars at wholesale and retail, and new cars: change on a year earlier, January 2024 to November
+2026 (%)
+Manheim (wholesale)
+
+CPI used cars (retail)
+
+CPI new vehicles
+
+10%
+5%
+1%
+
+0%
+
+−5%
+
+−5%
+−10%
+−15%
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: Cox Automotive, Manheim index (seasonally adjusted); BLS consumer price index, used cars and trucks (CUSR0000SETA02)
+and new vehicles (CUSR0000SETA01), seasonally adjusted, via FRED. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUTO LENDERS AND USED CARS IN 2026
+
+2 OF 6
+
+the gap
+is the
+margin
+
+2.0 The Sellers
+comps +13.5%;
+GPU −$74
+
+CarMax cuts prices, Carvana takes share
+
+CarMax’s third quarter, to 30 November, was the strongest in years. Retail used units rose 14.4% and
+comparable-store units 13.5%, ‘driven primarily by more competitive pricing’; gross profit per retail
+unit fell $74 to $2,161, and the company now expects the full-year fall to be under $150 rather than
+$200. Revenue rose 15.3% to $6.7 billion and adjusted EPS 46% to $0.76, helped by extendedwarranty margins up $112 a unit and SG&A that grew 1%. The year had begun badly, with a new chief
+executive, Keith Barr, a goodwill write-down and a 15.1% fall on 14 April, so the stock’s rise is as
+much a recovery as a re-rating. Carvana kept doing what it has done for two years. It sold 217,385 cars
+in the third quarter, up 39% in a flat market, on revenue up 42% to $8.04 billion, and earned $483
+million; its adjusted EBITDA margin slipped to 10.0% from 11.3%, which it puts down to about $200
+a car of higher fuel costs and benchmark rates. From 2027 it will stop giving annual guidance and
+report against a goal of 3 million cars a year at a 12.5% operating margin between 2030 and 2035.
+
+Q3: 217,385
+units, +39%
+
+Exhibit A. The latest quarter at the four companies
+
+Company
+
+Quarter
+
+Volume
+
+Earnings
+
+Credit
+
+Funding
+
+CarMax (KMX)
+
+Q3 FY27, to
+30 Nov
+
+retail used +14.4%;
+comps +13.5%
+
+adj. EPS $0.76,
++46%
+
+allowance 3.15%
+of loans
+
+first Tier 2
+whole-loan sale
+
+Carvana
+(CVNA)
+
+Q3, to 30
+Sep
+
+217,385 retail,
++39%
+
+net income
+$483m; EBITDA
+10.0%
+
+loans sold, not
+held
+
+loan sales
+$14.7bn in 9
+months
+
+Ally (ALLY)
+
+Q3, to 30
+Sep
+
+originations
+$12.9bn, +10%
+
+adj. EPS $1.34,
++16%
+
+retail NCO
+1.89%; 30+
+4.96%
+
+deposits
+$142bn; 86%
+core
+
+Credit
+Acceptance
+(CACC)
+
+Q3, to 30
+Sep
+
+units 110,010,
++37.7%
+
+GAAP −$5.43;
+adj. $13.01
+
+cash flows
+forecast −2.5%
+
+ABS cost 5.5%
+→ 6.2%
+
+Sources: CarMax release of 17 December 2026; Carvana, Ally and Credit Acceptance releases of 28, 20 and 29 October 2026; Credit
+Acceptance 8-Ks of 25 August and 1 December 2026; all via SEC EDGAR. NCO: net charge-offs; 30+: retail auto loans 30 days or more
+past due, including non-accrual.
+
+2.5 The Lenders
+4.8m apps,
+a record
+
+Ally, the largest independent car lender, had a better quarter than its share price suggests. It originated
+$12.9 billion of consumer auto loans, up 10%, from a record 4.8 million applications, at an estimated
+yield of 9.44% with 44% in its best credit tier. Retail auto net charge-offs were 1.89%, one basis point
+more than a year earlier, and loans 30 days late 4.96%, six basis points more; adjusted EPS rose 16%
+to $1.34 and return on tangible equity was 13.1%. The shares fell to a 2026 low of $34.98 on 15
+December and closed at $37.81, below the $41.00 of adjusted tangible book value a share. Credit
+Acceptance, which lends to the weakest borrowers through used-car dealers, did the opposite of what
+investors wanted: volume grew 37.7% in units, but a change to its forecasting method cut the expected
+cash flows on its book by 2.5%, or $291 million, and pushed it to a GAAP loss of $56.6 million. The
+shares fell 19.3% the next day. On its own adjusted measure it earned $13.01 a share, 27% more than a
+year before.
+
+3.0 Late Payments
+5.66%: a
+series high
+
+Growth at Ally, a forecast cut at CACC
+
+Borrowers worse, bonds steady
+
+Measured by borrower, auto credit has never looked worse. The New York Fed reported in November
+that 5.66% of car-loan balances were 90 days or more past due in the third quarter, the highest since its
+series began in 2003, with 3.02% of balances moving into serious delinquency in a year (Andra
+Markets 2026-272). Fitch’s index of 60-day delinquencies in rated subprime auto ABS reached a
+record 6.90% in January, according to trade press. Since then the securitised pools have steadied.
+KBRA’s non-prime index for November, published on 14 December, put 60-day delinquencies at
+6.42%, six basis points below a year earlier, and annualised net losses at 10.77%, 22 basis points
+lower; prime pools were at 0.55% and 0.74%. The gap is selection: lenders that tightened in 2024 and
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CACC: $194m
+forecast
+provision
+
+AUTO LENDERS AND USED CARS IN 2026
+
+3 OF 6
+
+Fitch Jan:
+6.90%, record
+
+2025 are now securitising better loans than the market as a whole holds, and the worst loans sit with
+small dealers who never reached the ABS market, or reached it with forged numbers.
+Exhibit B. Auto credit by source: the latest readings
+
+Measure
+
+Latest
+
+A year earlier Period
+
+Source
+
+Car loans 90+ days late, % of balances
+
+5.66%
+
+5.02% Q3 2026
+
+New York Fed
+
+Non-prime auto ABS, 60+ days late
+
+6.42%
+
+6.48% Nov 2026
+
+KBRA
+
+Non-prime auto ABS, annualised net loss
+
+10.77%
+
+10.99% Nov 2026
+
+KBRA
+
+Prime auto ABS, 60+ days late
+
+0.55%
+
+0.56% Nov 2026
+
+KBRA
+
+Subprime auto ABS, 60+ days (Fitch)
+
+6.90%
+
+Ally retail auto net charge-offs
+
+1.89%
+
+1.88% Q3 2026
+
+Ally
+
+CarMax CAF allowance, % of loans
+
+3.15%
+
+3.07%* 30 Nov 2026
+
+CarMax
+
+n/a Jan 2026, record
+
+Fitch, via press
+
+Sources: Federal Reserve Bank of New York, Household Debt and Credit 2026 Q3; KBRA auto loan ABS indices for November 2026 (14
+December); Fitch Ratings index as reported by Auto Remarketing; company releases via SEC EDGAR. Year-earlier KBRA figures derived
+from the reported year-on-year changes. *31 August 2026, the previous quarter.
+
+3.5 After Tricolor
+$945m of
+notes unpaid
+
+Fraud first, then Car-Mart
+
+The two failures that shook subprime auto were different in kind. Tricolor, a Texas buy-here-pay-here
+lender, filed for Chapter 7 in September 2025; on 18 August this year the SEC charged three former
+executives with pledging the same loans to several ABS deals and lenders and dressing up defaulted
+loans as current, after raising more than $1.9 billion through securitisations, of which $945 million of
+principal was outstanding at the bankruptcy. That was fraud, and it hit investors in the deals, not the
+market’s view of borrowers. America’s Car-Mart is a credit failure. It filed for Chapter 11 in Texas on
+24 November with $311.6 million owed under its term loan and agreed to sell substantially all its
+assets to a stalking-horse buyer for $10 million in cash, $13.6 million for real estate and the value of its
+inventory, plus rolled-over debt. Car-Mart had borrowed about $2.5 billion through ABS in three years,
+press reports say, and its deals are the ones to watch in 2027.
+
+4.0 The Price of Funding
+A notes:
++70 bp in May,
++108 bp in Nov
+
+Base rates up, spreads back
+
+The cost of funding a car loan rose twice this year: once through the Fed and once through spreads.
+The two-year Treasury yield was 3.47% at the end of 2025 and 4.85% on 22 December, after the Fed’s
+hikes of 16 September and 9 December to 4.00-4.25% (Andra Markets 2026-154). Credit Acceptance’s
+term deals, which it reports in full, show the spread. Its senior A notes paid 70 basis points over a
+matching Treasury in May, the tightest in our table and what the company called its lowest spreads
+since late 2021, then 78 in August and 108 basis points in its $800 million deal of 24 November, back
+to where they were before Tricolor. The all-in cost went from 5.2% to 6.2% in six months. Carvana,
+which sold $14.7 billion of loans in nine months and booked $1.08 billion of gains on them, is the most
+exposed to that market; CarMax’s first sale of Tier 2 loans in November gives it a second outlet; Ally
+funds 86% of itself with deposits that cost 3.05%. A lender with deposits beats a lender with a shelf
+when spreads widen, which is the case for Ally.
+Exhibit C. Credit Acceptance term securitisations: size, coupons and cost
+
+Priced
+
+Car-Mart:
+Chapter 11,
+24 Nov
+
+Size
+
+A coupon
+
+C coupon
+
+A spread, bp
+
+C spread, bp
+
+All-in cost
+
+27 Mar 2025
+
+$400m
+
+5.02%
+
+5.71%
+
+104
+
+173
+
+5.6%
+
+13 Nov 2025
+
+$500m
+
+4.50%
+
+5.38%
+
+93
+
+181
+
+5.1%
+
+5 May 2026
+
+$450m
+
+4.65%
+
+5.28%
+
+70
+
+133
+
+5.2%
+
+20 Aug 2026
+
+$600m
+
+5.01%
+
+5.51%
+
+78
+
+128
+
+5.5%
+
+24 Nov 2026
+
+$800m
+
+5.73%
+
+6.27%
+
+108
+
+162
+
+6.2%
+
+Sources: Credit Acceptance 8-Ks via SEC EDGAR; FRED DGS2 and DGS3. Spreads are coupons less the Treasury yield interpolated to
+each class’s average life on the pricing date (A notes 2.48-2.58 years; C notes 3.52-3.70 years, measured against the A-note yield). All-in
+cost as stated by the company, including fees.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUTO LENDERS AND USED CARS IN 2026
+
+4 OF 6
+
+2-year 3.47%
+→ 4.85%
+
+5.0 Valuation
+CVNA ≈ $92bn;
+53x earnings
+
+Paying for growth, discounting credit
+
+The market pays for growth in the sellers and refuses to pay for the lenders’ book. Carvana is worth
+about $92 billion on its 1.127 billion fully exchanged shares, about 53 times its earnings of the past
+four quarters once the 2025 tax release is stripped out, and about 31 times the top of this year’s
+EBITDA guide before debt: a price for a company that doubles again. CarMax, at $59.78, trades at
+16.8 times its adjusted earnings of the past four quarters, a multiple that assumes its targets are met.
+Credit Acceptance trades at 9.8 times trailing adjusted EPS of $47.19 and has bought back 9% of its
+shares in a year. Ally is the cheapest: 0.92 times adjusted tangible book and about 7 times its thirdquarter earnings annualised, with a 3.7% dividend yield. The discount at Ally prices charge-offs that its
+own numbers do not show: a rise of a full point in its loss rate would still leave it profitable.
+
+ALLY 0.92x
+tangible book
+
+Exhibit D. Price and valuation at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value Measure
+
+Multiple
+
+Carvana
+
+$81.49
+
+−3.5%
+
+≈ $92bn trailing net income, ex tax item
+
+≈ 53x
+
+CarMax
+
+$59.78
+
++54.7%
+
+≈ $8.5bn trailing adjusted EPS $3.56
+
+16.8x
+
+Credit Acceptance
+
+$461.54
+
++4.1%
+
+≈ $4.8bn trailing adjusted EPS $47.19
+
+9.8x
+
+Ally Financial
+
+$37.81
+
+−16.5%
+
+≈ $11.6bn adjusted tangible book $41.00
+
+0.92x
+
+Sources: Yahoo Finance closes of 31 December 2025 and 23 December 2026; company releases via SEC EDGAR. Carvana: market value
+on 1.127 billion shares assuming full exchange; net income of Q4 2025 to Q3 2026 ($2.35bn) less the ~$685m tax benefit plus the ~$67m
+warrant loss in Q4 2025. Market values are price times diluted shares; Andra Markets arithmetic.
+
+Exhibit 4. Auto retailers, lenders and benchmarks: share price change in 2026 (%, to 23 December)
+CarMax
+General Motors
+S&P 500
+Credit Acceptance
+Financials (XLF)
+Carvana
+Ford
+Affirm
+Sonic Automotive
+Consumer Portfolio
+Lithia
+AutoNation
+Ally
+OneMain
+Capital One
+
++54.7%
++11.4%
++7.8%
++4.1%
++1.4%
+
+sellers up,
+lenders down
+
+−3.5%
+−4.0%
+−7.3%
+−7.6%
+−11.8%
+−14.7%
+−14.8%
+−16.5%
+−19.7%
+−29.5%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance closes, 31 December 2025 and 23 December 2026; price change excluding dividends. XLF is the financial sector
+fund. Andra Markets arithmetic.
+
+6.0 What to Watch
+
+January sets the price of money
+
+Exhibit E. The calendar for used cars and auto credit
+
+Date
+
+Event
+
+What to watch
+
+Late Dec
+
+Car-Mart sale hearing (within 35 days of filing)
+
+a higher bid or a credit bid
+
+8 Jan 2027
+
+Manheim index, full December
+
+first monthly-only release
+
+Mid-Jan
+
+KBRA and Fitch December indices
+
+seasonal rise in losses
+
+26-27 Jan
+
+FOMC
+
+a third hike would lift ABS coupons again
+
+Late Jan
+
+Ally and Credit Acceptance Q4 results
+
+2027 loss guidance; CACC forecasts
+
+Early Feb
+
+New York Fed, Q4 household debt
+
+car loans 90+ days late
+
+Late Feb
+
+Carvana Q4 results
+
+last quarter with an outlook
+
+13 Apr 2027
+
+CarMax Q4 FY27 results
+
+margin per unit, Tier 2 growth
+
+Sources: Car-Mart 8-K of 24 November 2026; Cox Automotive; Federal Reserve; CarMax release of 17 December 2026 (date
+announced). Other dates follow each company’s usual schedule and are not yet announced.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUTO LENDERS AND USED CARS IN 2026
+
+5 OF 6
+
+7.0 Our Reading
+prefer ALLY,
+KMX; avoid
+CVNA at 53x
+
+Own the deposits, not the multiple
+
+Nothing in the auction lane or the securitisation data says the car-loan cycle is breaking. Wholesale
+prices are 1.3% higher than a year ago, prime pools are clean and the non-prime index is a touch better
+than in 2025; the stress is real but concentrated in small dealer-lenders, and one of the two famous
+failures was fraud. What has changed is the price of money, up more than a point for every borrower in
+the chain. That favours lenders with deposits over lenders with shelves, and sellers that can move
+volume without holding the loans. We prefer Ally, at below tangible book, and CarMax, whose price
+cuts are paying off; Credit Acceptance is cheap but its own forecasts are the risk; Carvana is the best
+operator in the group and the most expensive, and at about 53 times earnings it needs the ABS market
+open and spreads near today’s. For bond investors the message is the same in another form: senior
+notes from lenders with long records are paying more than a point over Treasuries for pools whose
+losses have not risen in a year, while deals from small dealer-lenders that sell their own cars deserve
+the discount they now get after Tricolor and Car-Mart.
+
+7.5 What Would Change Our View
+losses above
+11%, spreads
+above 150 bp
+
+Three signals
+
+Exhibit F sets out the four signals. On the lenders, losses in the non-prime pools above 11% would
+mean the newer pools are failing too, and wider spreads would raise every lender’s cost of funding. On
+the sellers, CarMax’s comparable units falling back to single digits would mean its price cuts have run
+their course. A Fed that pauses in January would help every name here, Ally and Credit Acceptance
+most.
+Exhibit F. The signals we watch: where they are and where they would change our view
+
+Signal
+
+Latest
+
+KBRA non-prime annualised net loss
+
+10.77%
+
+CACC senior A-note spread over Treasuries
+
+108 bp
+
+Manheim index
+
+208.1
+
+CarMax comparable used units
+
++13.5%
+
+Trigger Who it hurts
+> 11% for two months CACC, ABS investors
+> 150 bp CVNA, CACC
+< 200 all lenders, via recoveries
+< +10% KMX
+
+Sources: KBRA; Credit Acceptance 8-K of 1 December 2026 and FRED; Cox Automotive; CarMax release of 17 December 2026.
+Triggers are Andra Markets judgements.
+
+reading: the cars held their value and the sellers won the year; the
+lenders pay more for money but their pools are holding. ally below book
+is the value, carvana at 53x is the bet
+Methodology and Source Notes
+Method. Wholesale prices are Cox Automotive’s Manheim Used Vehicle Value Index from its historical data file of 7 December and
+the mid-December release; consumer prices are BLS series via FRED. Company figures are from results releases and 8-Ks on SEC
+EDGAR; securitisation terms are Credit Acceptance’s own 8-Ks, and spreads are Andra Markets arithmetic against FRED two- and
+three-year Treasury yields interpolated to average life, so they are spreads to Treasuries, not to the swap curve dealers quote. Valuation
+multiples use trailing four quarters of company-defined adjusted earnings; Carvana’s excludes the one-off tax benefit and warrant loss
+it disclosed for the fourth quarter of 2025. Share prices are Yahoo Finance closes to 23 December. Not verified against a primary
+source: Fitch’s January delinquency record (Auto Remarketing); the KBRA index values (KBRA publication summary); Car-Mart’s
+$2.5 billion of ABS borrowing and its share price history (press reports; the stock left Nasdaq data after 11 December); the reading of
+the Section 301 proposal on autos (law-firm notes); the Tricolor criminal case (SEC release). Data as of 24 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Cox Automotive; Federal Reserve Bank of New York; BLS and Federal Reserve via FRED; CarMax, Carvana,
+Ally Financial, Credit Acceptance and America’s Car-Mart filings via SEC EDGAR; U.S. Securities and Exchange Commission;
+KBRA; Fitch Ratings via Auto Remarketing; Yahoo Finance; Andra Markets 2026-154, 2026-181 and 2026-272.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AUTO LENDERS AND USED CARS IN 2026
+
+6 OF 6
+
+risk: losses
+in 2027 pools

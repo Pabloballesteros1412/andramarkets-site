@@ -1,0 +1,871 @@
+Andra Markets · Global Markets Research
+European Equities · Enterprise Software
+
+Thematic Research
+Report No. 2026-398 · Thursday, 24 December 2026
+
+Equity Research · SAP, Dassault Systèmes, Nemetschek, Sage, with Capgemini and Atos, to the closes of 23
+December
+
+SAP and European Software in
+2026: The Backlog Held, the
+Multiple Did Not
+Europe’s software companies grew about as fast in 2026 as they promised, and their shares
+still fell 11% while the STOXX 600 rose 11%. This report reads SAP’s cloud backlog, the
+move to pricing AI by use, the results of Dassault, Nemetschek and Sage, the services
+companies beside them, and what the fall in multiples leaves to pay for.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. SAP, Dassault Systèmes, Nemetschek and Sage, equal-weighted in local
+
+SAP P/E
+33.9 → 27.8
+
+currency, closed on 23 December 11.1% lower in 2026, 21.9 points behind the STOXX Europe 600.
+The numbers did not break. SAP’s current cloud backlog grew 26% at constant currencies in the third
+quarter, its cloud revenue 25%, and it crossed €10 billion of quarterly revenue for the first time; Sage
+grew 11% and Nemetschek 14.6% organically. What broke was the price. SAP traded at 33.9 times its
+non-IFRS earnings at the start of the year and trades at 27.8 now; Nemetschek went from 43 to 21. The
+market no longer pays a premium for a European software name until AI shows up in its revenue rather
+than its costs. SAP is the one we would own; Nemetschek is the cheapest it has been in years and the
+most exposed to the doubt.
+European software basket,
+2026
+
+SAP current cloud
+backlog, Q3
+
+−11.1%
+
++26%
+
+SAP, DSY, NEM, SGE;
+STOXX 600 +10.8%
+
+€24.1bn, constant
+currencies
+
+SAP shares, 2026
+
+−8.9%
+€189.72; NY ADR −16.6%
+in dollars
+
+SAP P/E, trailing nonIFRS
+
+software −11.1%
+STOXX +10.8%
+
+trough
+23 Jul
+
+27.8x
+33.9x at the start of 2026
+
+Exhibit 1. SAP and three European software peers against the STOXX Europe 600 and the US software ETF in 2026
+(31 December 2025 = 100), with the gap between the software basket and the STOXX 600 in points
+SAP (R1) 91.1
+
+DSY, NEM, SGE (R1) 88.2
+
+STOXX 600 (R1) 110.8
+
+SAP low
+23 Jul: 61.6
+
+US SOFTWARE ETF IGV (R1) 98.0
+120.0
+110.8
+
+100.0
+98.0
+91.1
+88.2
+80.0
+60.0
+0
+
+Software basket minus STOXX 600 (pts)
+
+gap now
+−21.9 pts
+
+−20
+−40
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026, local currency (IGV in dollars). Peers: Dassault
+Systèmes, Nemetschek and Sage, equal weights. Lower panel: SAP, Dassault, Nemetschek and Sage equal-weighted, minus the STOXX
+600. Last close carried on local holidays. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAP AND EUROPEAN SOFTWARE IN 2026
+
+1 OF 6
+
+1.0 A Year in Three Legs
+29 Jan
+SAP −16.1%
+
+January, July, November
+
+European software went through the year in three legs. The first was a fall. On 29 January SAP lost
+16.1% in a session, its worst day since 2020, when its current cloud backlog grew 25% at constant
+currencies but only 16% in euros and it guided to slightly slower growth; on 3 February the Claude
+Cowork plug-ins that Andra Markets 2026-185 dated the seat sell-off to took Sage down 9.8% and
+Capgemini 9.2%; on 11 February Dassault Systèmes fell 20.8%, its worst day on record, on a 2026
+guide of 3% to 5%. By 23 July SAP was 38.4% down on the year. The second leg was a rebound: SAP
+rose 9.3% on its second-quarter results the next day and 68% from the low to a high of €215.75 on 5
+November, above where it began the year, and Dassault and Sage set their highs the same day. The
+third leg is the one since: the November sell-off in AI shares took SAP back 12.1%. The basket ends
+the year 11.1% down while the STOXX 600 is up 10.8%; Table A shows that the averages hide a
+spread from Sage, up 7.5%, to Atos, down 47.6%.
+
+23 Jul → 5 Nov
+SAP +68%
+
+Exhibit A. European software and IT services at 23 December 2026
+
+Company
+
+Close
+
+2026 2026 high
+
+From high 2026 low
+
+Latest growth
+
+SAP
+
+€189.72
+
+−8.9% 5 Nov
+
+−12.1% 23 Jul
+
+Q3 cloud +25% cc
+
+Dassault Systèmes
+
+€23.46
+
+−1.6% 5 Nov
+
+−10.4% 16 Feb
+
+Q3 revenue +5% cc
+
+Nemetschek
+
+€54.45
+
+−41.3% 5 Jan
+
+−41.2% 23 Nov
+
+Q3 +12.5% organic cc
+
+Sage
+
+1,164.5p
+
++7.5% 5 Nov
+
+−3.2% 23 Feb
+
+FY26 +11% underlying
+
+Capgemini
+
+€128.95
+
+−9.3% 9 Jan
+
+−14.5% 23 Jul
+
+Q3 +11.7% cc
+
+Atos
+
+€26.28
+
+−47.6% 26 Jan
+
+−56.3% 25 Nov
+
+Q3 −2.4% organic
+
+Sources: Yahoo Finance closes in local currency (Xetra, Euronext Paris, London); growth from SAP’s Form 6-K exhibit 99.1 (21 Oct),
+Dassault Systèmes (28 Oct), Nemetschek (5 Nov), Sage (19 Nov), Capgemini (30 Oct) and Atos (21 Oct, as reported) releases. cc =
+constant currencies. Andra Markets arithmetic.
+
+2.0 SAP: The Backlog Held
+first €10bn
+quarter
+
+Four quarters at 25% to 26%
+
+The fear in January was that SAP’s growth had peaked. The year answered it. Current cloud backlog,
+the contracted cloud revenue due in the next twelve months, grew 25% at constant currencies in the
+first quarter and 26% in each of the next two, to €24.1 billion in September. Cloud revenue grew 27%,
+24% and 25%, and Cloud ERP Suite, the core of it, 30%, 27% and 28%. In the third quarter total
+revenue passed €10 billion and non-IFRS operating profit €3 billion for the first time, and the margin
+rose 1.2 points to 29.5%. SAP now expects cloud revenue at the upper end of €25.8 to 26.2 billion,
+23% to 25% growth at constant currencies. Two cautions came with it. Some of the third quarter’s
+cloud growth was a catch-up from customers returning from financial distress, which will not repeat.
+And in July SAP cut its operating profit outlook by €100 million, to €11.8 to 12.2 billion, for the cost
+of buying Dremio and Prior Labs. The old business is shrinking on schedule: licences and support fell
+from €2.94 billion in the first quarter of 2025 to €2.58 billion, and SAP says support will decline faster
+as customers move to the cloud.
+
+support −5%
+in Q3
+
+Exhibit 2. SAP revenue by quarter: cloud against software licences and support (€ billion)
+Cloud revenue
+7.00
+
+cloud 2.6x
+the old book
+
+Licences and support
+
+€6.67bn against €2.58bn in Q3
+
+6.67
+
+6.00
+5.00
+4.00
+3.00
+2.00
+
+2.58
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: SAP quarterly statements, Form 6-K exhibits 99.1 of 29 January, 23 April, 23 July and 21 October 2026, via SEC EDGAR
+(prior-year columns for 2025). Fourth-quarter 2025 licences and support derived as cloud and software revenue less cloud revenue.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAP AND EUROPEAN SOFTWARE IN 2026
+
+2 OF 6
+
+Exhibit B. SAP’s last four quarters and the share price the day after (growth at constant currencies)
+
+Measure
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Current cloud backlog (€bn)
+
+21.05
+
+21.93
+
+22.93
+
+24.14
+
+Current cloud backlog growth
+
++25%
+
++25%
+
++26%
+
++26%
+
+Cloud revenue growth
+
++26%
+
++27%
+
++24%
+
++25%
+
+Total revenue growth
+
++9%
+
++12%
+
++11%
+
++12%
+
+Non-IFRS operating margin
+
+29.2%
+
+30.0%
+
+27.8%
+
+29.5%
+
+Free cash flow (€m)
+
+1,034
+
+3,248
+
+3,002
+
+1,718
+
+−16.1%
+
++4.7%
+
++9.3%
+
++3.2%
+
+Shares, first session after (%)
+
+Sources: SAP quarterly statements (6-K exhibits 99.1) via SEC EDGAR; Yahoo Finance closes on Xetra (29 Jan, 24 Apr, 24 Jul, 22 Oct).
+The fourth-quarter release came before the session of 29 January; the others after the close. Andra Markets arithmetic.
+
+3.0 AI Pricing: From the Seat to the Unit
+0.02 AI Units
+per agent action
+
+The question Andra Markets 2026-185 put to American software applies here: if an agent does the
+work of several users, who pays for the seats it replaces? European companies answered by moving the
+price from the person to the work. SAP sells Premium AI in AI Units, a currency customers buy in
+advance: its delivered agents cost 0.02 AI Units an action, Joule for Consultants 35 units a user a
+month, units expire after twelve months, and its price page says the model will move further toward
+the work the AI does. SAP said Business AI was in two-thirds of its fourth-quarter 2025 cloud order
+entry and now sells Joule Work as ‘the new UI for AI’. Sage, which sells to small companies, charges
+for Copilot and agents inside its subscriptions, and its net revenue retention rose from 101% to 103%
+on ‘AI-powered features’. Nemetschek launched paid ‘Max’ tiers of Archicad, Allplan and Bluebeam;
+Dassault calls 3DEXPERIENCE an ‘agentic platform’ and began reporting annual run-rate revenue
+this year. None of them yet reports AI revenue on its own, which is the number the market wants and
+the one Salesforce stopped publishing (Andra Markets 2026-238).
+
+4.0 Dassault, Nemetschek and Sage
+DSY 3DX +25%
+total +5%
+
+Charging for the work
+
+Three answers to one fear
+
+The three mid-sized companies show the range. Dassault Systèmes, which sells design software to car,
+aircraft and drug makers, guided 2026 revenue growth of 3% to 5% in February, blaming car and
+pharmaceutical clients, and replaced its chairman on 23 February after a quarter of its value had gone.
+It then delivered: third-quarter revenue rose 5%, 3DEXPERIENCE software 25% and cloud 14%, the
+margin 150 basis points to 31.6%, and the guide rose to 4% to 5% including ArisGlobal, a $1.8 billion
+life-sciences purchase. The shares are back to where they began. Nemetschek, the building-software
+company, did the reverse. It grew 12.5% organically in the third quarter at constant currencies, kept its
+14% to 15% organic guide and bought HCSS, which added 26% reported growth and a 35% rise in
+annual recurring revenue, but it fell 13.7% on 30 July and 10.2% on 5 November as organic growth
+slowed and it cut the outlook for two segments. −41.3% is the worst year of the four. Sage grew
+underlying revenue 11% in the year to September, lifted its margin to 24.5% and its earnings per share
+16%, guided about 10% for 2027 and is the only one of the four up on the year.
+Exhibit C. The latest reported period and guidance of the other five
+
+Company
+
+Period
+
+Revenue (growth)
+
+Margin
+
+Guidance
+
+Dassault Systèmes
+
+Q3 2026
+
+€1.55bn (+5% cc)
+
+31.6% non-IFRS
+
+2026: +4-5%, EPS €1.35-1.36
+
+Nemetschek
+
+Q3 2026
+
+€371m (+25.9% cc)
+
+31.2% EBITDA
+
+2026: +14-15% organic
+
+Sage
+
+FY to Sep 2026
+
+£2,783m (+11%)
+
+24.5% underlying
+
+FY27: ≈ +10% organic
+
+Capgemini
+
+Q3 2026
+
+€6,073m (+11.7% cc)
+
+13.6-13.8% (2026)
+
+2026: +9.0-9.5% cc
+
+Atos
+
+Q3 2026
+
+€1,642m (−2.4% org.)
+
+n.d.
+
+2026 targets confirmed
+
+Sources: releases of Dassault Systèmes (3ds.com, 28 Oct), Nemetschek (EQS, 5 Nov), Sage (RNS 7692D, 19 Nov), Capgemini
+(capgemini.com, 30 Oct) and Atos (21 Oct, as reported by Idéal Investisseur, secondary). cc = constant currencies; Nemetschek’s growth
+includes HCSS from 1 July. n.d. = not disclosed in the quarter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Sage NRR
+101% → 103%
+
+SAP AND EUROPEAN SOFTWARE IN 2026
+
+3 OF 6
+
+NEM organic
+ARR +16.6%
+
+5.0 Capgemini and Atos: AI on the Cost Line
+Q3 bookings
++3.4% cc
+
+Services deflate
+
+For the services companies AI is a price cut before it is a product. Capgemini grew 11.7% at constant
+currencies in the third quarter and raised its 2026 guide to 9.0% to 9.5%, but about five points of that
+come from buying WNS, its order intake rose only 3.4%, and it plans about €700 million of
+restructuring over two years to retrain a workforce that grew to 423,400 with the acquisition. The
+shares fell 9.2% on 3 February and touched €86.06 in July, and at 10 times its 2025 normalised
+earnings of €12.95 they are priced like the Indian companies in Andra Markets 2026-345, whose
+clients now ask for the AI savings in the contract. Atos is the far end of the same trade: after its 2025
+restructuring its organic decline narrowed from 11.0% in the first quarter to 2.4% in the third, with its
+first positive cash quarter, and the shares rose 13.8% that day, but they are still 47.6% down on the
+year. The services margin is where the AI savings show up first, and they show up as lower prices.
+
+Atos: first
+cash-positive Q
+
+Exhibit 3. Change in 2026 to 23 December, European and US software and IT services (%, local currency)
+
+Sopra Steria
+PTC
+STOXX Europe 600
+Sage
+Dassault Systèmes
+Software ETF (IGV)
+Microsoft
+SAP
+Capgemini
+Workday
+Autodesk
+Oracle
+Nemetschek
+Adobe
+Salesforce
+Atos
+ServiceNow
+
++31.3%
+
+Europe sits
+between the
+US extremes
+
++12.8%
++10.8%
++7.5%
+−1.6%
+−2.0%
+−4.8%
+−8.9%
+−9.3%
+−24.2%
+−27.1%
+−39.6%
+−41.3%
+−41.4%
+−41.9%
+−47.6%
+−49.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026, in local currency; price returns. Andra Markets
+arithmetic.
+
+6.0 The Fall in Multiples
+NEM
+43x → 21x
+
+since 11 Dec
+SAP +3.6%
+
+Growth kept, rating lost
+
+Most of the year’s loss is a lower price for the same earnings. SAP’s non-IFRS earnings per share rose
+from €6.15 in 2025 to €6.82 over the last four quarters, but the multiple fell from 33.9 times to 27.8.
+Nemetschek’s halved, from 43 to 21 times, on adjusted earnings that rose about a quarter in the nine
+months. Sage went from 25.0 to 23.2 times while its earnings grew 16%, and Dassault from 18.2 to
+17.3. Two forces did it. The first is the AI doubt in Section 3: a premium for recurring revenue assumes
+the seats recur. The second is the discount rate. The ECB raised its deposit rate three times, to 2.75%
+(Andra Markets 2026-276), and the US ten-year yield went back above 5% on 22 December. A third
+matters only to dollar investors: the euro fell 9.1% to $1.0678 (Andra Markets 2026-365), which is
+why SAP’s New York shares are down 16.6% against 8.9% in Frankfurt. European software is still
+dearer than American applications, where Adobe trades at 7.3 times its guide (Andra Markets 2026315), but the gap has narrowed.
+What is new since Andra Markets 2026-185, written on 11 December when SAP’s New York shares
+were 19.1% down on the year? Less than the moves suggest. The US software fund has risen 6.7%
+since then and SAP 3.6% in Frankfurt, Nemetschek 5.6% and Dassault 4.2%, against 2.1% for the
+STOXX 600; Atos rose 16.7%, 9.4% of it on 21 December. No company in this report has published
+results since then, so the bounce is a re-rating of the whole group, not news. Between the two dates the
+ECB raised its rate a third time, on 17 December (Andra Markets 2026-276), and the euro fell. The
+year’s low multiples are still in place: SAP’s bounce has taken back a fifth of its fall from the
+November high.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAP AND EUROPEAN SOFTWARE IN 2026
+
+4 OF 6
+
+euro −9.1%:
+ADR −16.6%
+
+Exhibit 4. Price-earnings ratios at the start of 2026 and at 23 December (times)
+Start of 2026
+
+every one
+lower
+
+23 December
+
+50.0x
+43.2x
+
+40.0x
+
+33.9x
+27.8x
+
+30.0x
+
+25.0x
+21.4x
+
+23.2x
+18.2x
+
+20.0x
+
+17.3x
+11.0x
+
+10.0x
+0.0x
+
+SAP
+
+Nemetschek
+
+Sage
+
+Dassault
+
+10.0x
+
+Capgemini
+
+Sources: Yahoo Finance closes; SAP non-IFRS EPS €6.15 (2025) and €6.82 (four quarters to Q3 2026); Dassault non-IFRS EPS €1.31
+(2025) and the €1.355 midpoint of its 2026 guide; Nemetschek EPS before purchase-price allocation €2.15 (2025, secondary) and €2.55
+(four quarters to Q3 2026, our derivation); Sage underlying EPS 43.3p (FY25) and 50.1p (FY26); Capgemini normalised EPS €12.95
+(2025) at both dates. Andra Markets arithmetic.
+
+Exhibit 5. SAP in Frankfurt and in New York, and the euro against the dollar, in 2026 (31 December 2025 = 100)
+SAP XETRA, EUR (R1) 91.1
+
+SAP ADR, USD (R1) 83.4
+
+EUR/USD (R1) 91.1
+
+same company,
+7.7 points apart
+
+120.0
+110.0
+100.0
+91.1
+90.0
+83.4
+
+80.0
+70.0
+60.0
+50.0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes of SAP on Xetra (euros) and of its New York ADR (dollars), and Yahoo’s EUR/USD daily rate, 31
+December 2025 to 23 December 2026. The ECB reference rate fell 9.1% to $1.0678 (Andra Markets 2026-365); Yahoo’s rate shows 8.9%.
+Andra Markets arithmetic.
+
+7.0 Results Days Set the Year
+largest falls
+all on guides
+
+One bad guide, a quarter gone
+
+As in America (Andra Markets 2026-331), the guide moved the shares more than the quarter. The three
+worst single days of the year for these companies were all reports: SAP’s backlog guide on 29 January
+(−16.1%), Dassault’s revenue guide on 11 February (−20.8%) and Nemetschek’s half-year report on 30
+July (−13.7%). The best days followed results that showed the guide was too cautious: SAP’s second
+quarter (+9.3%), Atos’s third (+13.8%), Dassault’s third (+6.3%). After the summer the reaction to
+good news shrank. SAP rose only 3.2% on a quarter it called outstanding, and Sage only 0.7% on a
+year of 16% earnings growth. Investors are paying for proof of AI revenue, not for beats, and until a
+company shows it, each report is a test the shares can only fail badly.
+Exhibit D. The largest results-day moves of 2026 (%, first full session)
+
+Date
+
+Company
+
+Report
+
+Move What moved it
+
+11 Feb
+
+Dassault Systèmes
+
+2025, 2026 guide
+
+−20.8% 3-5% revenue guide
+
+29 Jan
+
+SAP
+
+Q4 2025
+
+−16.1% backlog +16% in euros
+
+30 Jul
+
+Nemetschek
+
+First half
+
+−13.7% margin, HCSS costs
+
+5 Nov
+
+Nemetschek
+
+Q3
+
+−10.2% organic growth, segment cuts
+
+24 Jul
+
+SAP
+
+Q2
+
++9.3% backlog +26%
+
+21 Oct
+
+Atos
+
+Q3 revenue
+
++13.8% decline narrows to 2.4%
+
+29 Oct
+
+Dassault Systèmes
+
+Q3
+
++6.3% guide raised
+
+Sources: Yahoo Finance daily closes; release dates from the companies. Causes as given in the releases and in reports of the day (IG,
+Bloomberg, Reuters, Börsen-Zeitung; secondary). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAP AND EUROPEAN SOFTWARE IN 2026
+
+5 OF 6
+
+8.0 Valuation and Our Reading
+SAP: own
+
+what would
+change it
+
+Own the backlog
+
+The year did not show that AI hurts European software. It showed that the market will not pay in
+advance for it to help. SAP has the best case: a backlog growing 26% for four quarters, a buyback of
+up to €10 billion of which €4.2 billion was spent by September at €164.79 a share, and guidance that
+total revenue growth will accelerate in 2027 with costs growing at 80% to 90% of revenue. At 27.8
+times trailing earnings it is no longer priced as a scarcity. We would own SAP into its fourth-quarter
+report in January, the same report that broke it this year. Nemetschek at 21 times is the cheapest growth
+in the group, but its organic growth is slowing and HCSS has to prove itself; we would wait for the
+2027 guide. Sage at 23 times is fairly priced for 10% growth. Dassault at 17 times is cheap for a
+reason, with 4% to 5% growth. Capgemini at 10 times prices in deflation; Atos is a recovery, not an
+investment.
+Three things would change this reading. A slower current cloud backlog in SAP’s January report,
+below the mid-20s at constant currencies, would say the 2027 acceleration is at risk and would cost
+SAP the rating it has left. A first disclosure of AI revenue by any of the four, with numbers rather than
+adjectives, would do the opposite, and SAP’s move to price agents by the action makes it the likeliest
+to give one. And a fourth ECB hike with a stronger dollar would keep European multiples low
+whatever the companies report. We would add to Nemetschek only after its 2027 guide, and to
+Capgemini only if bookings grow faster than revenue.
+Exhibit E. The calendar for European software
+
+Date
+
+Event
+
+Why it matters
+
+Late Jan 2027
+
+SAP Q4 and 2027 outlook
+
+backlog and the 2027 acceleration
+
+Feb 2027
+
+Dassault and Capgemini 2026 results
+
+2027 guides; Capgemini restructuring
+
+4 Feb 2027
+
+ECB decision
+
+a fourth hike to 3.00%?
+
+Mar 2027
+
+Nemetschek 2026 results
+
+organic growth without HCSS
+
+May 2027
+
+Sage first half
+
+AI in net revenue retention
+
+Sources: company financial calendars and usual timetables (dates for 2027 results not all confirmed); ECB meeting calendar; Andra
+Markets 2026-381 for the ECB expectation.
+
+reading: the growth held and the rating fell. own sap for its backlog;
+wait on nemetschek's 2027 guide; sage is fair, dassault cheap for a
+reason, capgemini priced for deflation
+Methodology and Source Notes
+Method. This report is based on SAP’s quarterly statements for the fourth quarter of 2025 and the first three quarters of 2026 (Form 6K exhibits 99.1 via SEC EDGAR) and its 2026 AGM results; Dassault Systèmes’ releases of 11 February and 28 October (3ds.com);
+Nemetschek’s release of 5 November (EQS); Sage’s full-year results (RNS 7692D, 19 November); Capgemini’s 2025 results and
+third-quarter release (capgemini.com); and SAP’s AI pricing pages (sap.com, undated). Atos’s third-quarter figures, Nemetschek’s
+2025 EPS before purchase-price allocation, Dassault’s chairman change and the causes of share moves are from secondary sources
+(Idéal Investisseur, Bloomberg, IG, Reuters as carried by others, Börsen-Zeitung). Prices are Yahoo Finance closes in local currency;
+the basket is an equal-weighted price return. Price-earnings ratios mix bases by company (trailing, guided or annual) and are
+comparable over time for each company, less so across companies. Nemetschek’s trailing EPS adds nine-month 2026 adjusted EPS to
+a fourth quarter of 2025 derived from the secondary annual figure. Data as of 24 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SAP (6-K via SEC EDGAR, sap.com); Dassault Systèmes; Nemetschek; Sage; Capgemini; Atos; Yahoo Finance;
+Idéal Investisseur; Bloomberg; IG; Börsen-Zeitung; Andra Markets 2026-185, 2026-238, 2026-276, 2026-315, 2026-331, 2026-345,
+2026-365 and 2026-381.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAP AND EUROPEAN SOFTWARE IN 2026
+
+6 OF 6
+
+NEM: cheap,
+not yet safe

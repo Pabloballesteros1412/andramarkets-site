@@ -1,0 +1,1041 @@
+Andra Markets · Global Markets Research
+Commodities · Coal
+
+Thematic Research
+Report No. 2026-418 · Thursday, 24 December 2026
+
+Commodities · Coal prices, Asia, US power and six producers, closes of 23 December
+
+The War Paid Newcastle, Not
+Appalachia: Coal’s Best Year
+Since 2022
+Dear gas after the Gulf war sent Asia and Europe back to coal: Newcastle thermal coal
+ended at $157 a tonne, 44% higher on the year, and the world will burn a record 8.9 billion
+tonnes. America, with cheap gas, burned 7% less. This report covers prices, China, India
+and Indonesia, US power and retirements, and six producers, their results and valuation.
+Global Markets Research · Commodities Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Coal had its best year since 2022 outside America. Newcastle thermal coal fell
+
+US coal use
+−7%, exports
++12%
+
+to $157.05 a tonne on 23 December, still 44% above a year earlier and near a three-year high, because
+the war in the Gulf made liquefied gas scarce and dear; the IEA expects a record 8.9 billion tonnes of
+demand. China mined 4.2% less, Indonesia plans to cap 2027 output at 650-700 million tonnes and
+India burned 7% more. Metallurgical coal rose less, to about $255. In America, with Henry Hub at
+$3.42, the EIA expects coal use to fall 7% to 420 million short tons even as exports rise 12%.
+The American producers lost money and value: Peabody is down 43.2%, Alpha 23.5% and Core 8.8%,
+while Whitehaven rose 10.1% and Glencore 19.3%. We expect Newcastle at $130-170 in the first half
+of 2027 and prefer Warrior Met Coal and Whitehaven to Peabody and Alpha.
+Newcastle thermal coal,
+23 Dec
+
+Premium hard coking
+coal, 23 Dec
+
+Global coal demand, 2026
+(IEA)
+
+US coal consumption,
+2026 (EIA)
+
+$157.05
+
+$255
+
+8.9 bn t
+
+420 Mst
+
+a tonne; +44.1% on a year
+
+a tonne, FOB Australia;
++17.0% on a year
+
+a record, +65 Mt; India
++93 Mt
+
+−6.8%; exports 104 Mst,
++12.3%
+
+Exhibit 1. Australian thermal coal (Newcastle, 6,000 kcal), monthly average, January 2021 to November 2026 ($ a
+tonne), with the change on a year earlier below (%)
+NEWCASTLE THERMAL COAL, MONTHLY (R1) 158
+
+400
+
+$468, Sep 2022
+
+300
+
+$101, Apr 2025
+
+war from
+March: gas
+up, coal up
+
+200
+158
+
+100
+
+Change on a year earlier, %
+200
+
++37% on
+a year
+
+0
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+IMF VIA FRED, MONTHLY, JAN2021-NOV2026
+
+Andra Markets
+
+Source: IMF Primary Commodity Prices via FRED (PCOALAUUSDM), monthly averages to November 2026. The daily figure of $157.05
+for 23 December is the Trading Economics benchmark CFD (secondary). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COAL IN 2026
+
+1 OF 6
+
+NEWC $157
++44% y/y
+
+BTU −43.2%
+WHC +10.1%
+
+Oct $158.8,
+highest since
+Sep 2023
+
+1.0 Prices: Gas Made Coal Dear Again
+TTF €66.51,
++136%
+
+A war premium, by proxy
+
+Coal did not need a shortage of its own this year; it borrowed one from gas. When the war with Iran
+closed much of the Gulf’s liquefied gas trade from March, utilities from Germany to Japan and Korea
+burned more coal, and Dutch TTF gas still closes the year at €66.51 a megawatt-hour, 136% higher, as
+our carbon report showed (Andra Markets 2026-354). Australian thermal coal averaged $142 a tonne
+in the first eleven months against $112 in 2025, by the IMF’s count.
+The benchmark touched $160 in mid-December, its highest since May 2023, as snow slowed Chinese
+mines and Indonesia talked of capping output, and it eased to $157.05 on Wednesday. Europe’s API2
+neared $150 in late October and fell below $140 in early November, against about $96 a year ago.
+Metallurgical coal moved less: premium hard coking coal from Australia averaged $272 in the third
+quarter, fell back, and ends at about $255, 17% above a year earlier. Thermal coal rose with energy;
+coking coal rose with steel, and steel outside America was weak.
+
+Q3 avg $147
+v $108
+(Glencore)
+
+Exhibit A. Coal and competing fuels at the end of 2026
+
+Price
+
+Unit
+
+Latest
+
+A year earlier
+
+Change
+
+Newcastle thermal (6,000 kcal), 23 Dec
+
+$/t
+
+157.05
+
+≈ 109
+
++44.1%
+
+Newcastle, Q3 average (Glencore)
+
+$/t
+
+147
+
+108
+
++36%
+
+API2, CIF Rotterdam (early Nov / Dec 2025)
+
+$/t
+
+< 140
+
+96
+
+≈ +45%
+
+API4, FOB South Africa, Q3 average
+
+$/t
+
+121
+
+86
+
++41%
+
+Premium hard coking coal, FOB Australia, 23 Dec
+
+$/t
+
+255
+
+≈ 218
+
++17.0%
+
+High-Vol A coking coal, FOB US East Coast (24 Sep)
+
+$/t
+
+195
+
+n.a.
+
+n.a.
+
+Dutch TTF gas, front month, 23 Dec
+
+€/MWh
+
+66.51
+
+28.16*
+
++136.2%
+
+Henry Hub gas, 2026 average (EIA)
+
+$/MMBtu
+
+3.42
+
+3.53
+
+−3.1%
+
+Sources: Trading Economics benchmark CFDs for Newcastle and coking coal (secondary); Glencore third-quarter 2026 production
+report (29 October) for quarterly averages; Kpler for API2 in 2026 and Argus/McCloskey for December 2025 (secondary); S&P Global
+Platts via search for High-Vol A (secondary); Yahoo Finance (TTF=F); EIA Short-Term Energy Outlook, December 2026. *TTF at 31
+December 2025, change in 2026. A year-earlier Newcastle and coking price is implied by the stated change.
+
+2.0 Asia: China Mined Less, India Burned More
+
+Indonesia holds the tap
+
+Exhibit B. Coal supply and demand in Asia in 2026
+
+Country
+
+Measure
+
+Latest
+
+Change Source
+
+China
+
+Raw coal output, Jan-Nov
+
+4.22 bn t
+
+−4.2% NBS
+
+China
+
+Raw coal output, November
+
+400.0 Mt
+
+−7.7% NBS
+
+China
+
+Coal imports, Jan-Nov
+
+433.2 Mt
+
++0.4% GACC via SteelOrbis
+
+India
+
+Coal demand, 2026
+
+1.39 bn t
+
+India
+
+Coal output, November
+
+96.6 Mt
+
+Indonesia
+
+Output, 2026
+
+Indonesia
+
+Quota for 2027
+
+n.a.
+650-700 Mt
+
++93 Mt, +7% IEA
++4.2% Ministry of Coal
+≈ −9% IEA
+v 1.4 bn t asked Energy ministry
+
+Sources: National Bureau of Statistics of China (17 December); IEA Coal 2026 (17 December) as reported by Down To Earth and Axios
+(secondary); China customs via SteelOrbis, India’s Ministry of Coal via Indian press, Indonesia’s energy ministry via Mysteel and
+Indonesia Business Post (all secondary); CREA November snapshot.
+
+China
+4.22 bn t,
+−4.2%
+
+China, which burns more than half the world’s coal, used about as much as in 2025 and mined less. Its
+mines produced 4.22 billion tonnes in the eleven months to November, 4.2% fewer, and 400 million in
+November, 7.7% fewer, the statistics bureau said on 17 December, after safety inspections that
+followed a fatal accident in May. Coal-fired power rose 3.9% in November in a cold spell, by CREA’s
+count. Imports held at 433 million tonnes in eleven months, up 0.4%; port stocks in the north fell to
+23.4 million tonnes, the lowest in years. The steel slump we described (Andra Markets 2026-353 and
+2026-379), with output down 3.1%, is why coking coal lagged. India is the growth:
+the IEA expects its demand to rise 93 million tonnes, over 7%, to 1.39 billion, with power stations
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COAL IN 2026
+
+2 OF 6
+
+India
+1.39 bn t,
++7%
+
+using 8% more. Indonesia, the largest exporter, is the swing supplier: its output fell about 9% this year,
+the IEA says, after Jakarta cut production quotas, and on 9 December the energy ministry said it would
+approve only 650-700 million tonnes for 2027, against 1.4 billion requested by miners and 790 million
+mined in 2025.
+
+3.0 America: Record Power Demand, Less Coal
+power use
+4,311 bn kWh,
+a record
+
+Cheap gas wins at home
+
+The United States is the exception to the world’s coal year, and the reason is gas. Americans will use a
+record 4,311 billion kilowatt-hours of electricity this year, as our power report showed (Andra Markets
+2026-189),
+yet
+the
+EIA’s
+December
+outlook
+has
+coal
+consumption
+falling 6.8% to 420 million short tons, and the power sector’s burn falling to 385 million from 415. The
+difference is price: the Gulf war raised gas prices in Europe and Asia, but Henry Hub averaged $3.42
+per million Btu, slightly below 2025, while solar’s share of generation rose to 8%. Coal’s share fell to
+16% and the EIA expects 15% next year, with burn down another 4% to 402 million tons. A hot
+summer and delayed closures kept the fall smaller than the agency expected in January. Peabody cut its
+2026 Powder River Basin volume by 7.5 million tons for ‘weaker US coal burn’, and coal was the only
+rail carload group to fall this year (Andra Markets 2026-337). The mines that gained sold abroad:
+exports rise 12.3% to 104 million tons, steam coal 17.5% and coking coal 7.6%, and China agreed in
+its trade talks to buy at least 10 million tonnes of American coal in both 2027 and 2028, Core Natural
+Resources says.
+
+coal share
+17% → 16%
+→ 15%
+
+Exhibit 2. US coal production, power-sector consumption and exports, 2025, 2026 and 2027 (million short tons)
+2025
+600
+
+528
+
+2026 (estimate)
+518
+
+500
+
+2027 (forecast)
+
+exports the
+only line
+up in 2026
+
+500
+415
+
+400
+
+385
+
+366
+
+300
+200
+93
+
+100
+0
+
+Production
+
+Power-sector consumption
+
+104
+
+103
+
+Exports
+
+Source: EIA Short-Term Energy Outlook, December 2026, Table 6 (2026 includes estimates for the last months; 2027 is a forecast).
+
+6.4 GW due
+to close in
+2026 (EIA)
+
+Washington has slowed the fleet’s decline without reviving its use. Owners planned to close 6.4
+gigawatts of coal capacity in 2026, almost 4% of the fleet, the EIA said in February, led by J.H.
+Campbell in Michigan and Cumberland 2 in Tennessee; in 2025 only 2.6 of 8.0 planned gigawatts
+actually closed. The Department of Energy keeps ordering plants to stay available under Section 202(c)
+of the Federal Power Act, in 90-day orders it keeps renewing, and Core notes that the coal fleet runs at
+less than half its capacity. A plant kept open is not a plant that burns: the orders protect a reserve
+against winter peaks and the data-centre load our equipment report describes (Andra Markets 2026374), while gas sets the price on most days.
+
+4.0 The Producers: Seaborne Sellers Won
+BTU −17.6%
+on 4 Nov
+
+Geography, then geology
+
+All the shares peaked in late March, as the war began; since then they have sorted themselves by where
+a company sells and how well its mines ran. Those selling seaborne thermal coal rose: Thungela in
+South Africa 53.7%, Yancoal 30.8% and Glencore 19.3%. The Americans fell, and mostly for reasons
+of their own. Peabody lost 43.2%, including 17.6% on 4 November, when it reported a third-quarter
+loss of $0.27 a share and faults at Centurion, its new Australian coking coal mine, which produced
+45,000 tons in October and 65,000 in November; it now expects the low end of 0.3-0.5 million tons of
+sales in the fourth quarter. Its export thermal coal fetched $100.37 a ton, from $76.54. Core Natural
+Resources, the merged CONSOL and Arch, earned $9.0 million in the third quarter, has cut its share
+count by 10% since February 2025, and on 1 December idled its Leer South mine for a second fire in
+two years; the shares fell 11.0% that day. Alpha Metallurgical, which sells only coking coal, lost $9.3
+million on costs of $107 a ton against prices of $121. Warrior Met Coal was the exception: its new
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+202(c):
+90-day
+orders
+
+COAL IN 2026
+
+3 OF 6
+
+Centurion
+45kt Oct,
+65kt Nov
+
+Blue Creek mine lifted sales 48%, adjusted EBITDA rose 76% to $124 million, and it paid a special
+dividend of $2 a share.
+Exhibit 3. Price return of coal producers in 2026, to 23 December (%)
+Thungela (Johannesburg)
+Yancoal (Sydney)
+China Shenhua (Shanghai)
+Bukit Asam (Jakarta)
+Glencore (London)
+Whitehaven (Sydney)
+S&P 500
+Warrior Met Coal
+Alliance Resource Partners
+Coal India (Mumbai)
+Core Natural Resources
+Alpha Metallurgical
+Peabody Energy
+Ramaco Resources
+
+seaborne
+thermal up;
+US miners
+down
+
++53.7%
++30.8%
++28.3%
++25.1%
++19.3%
++10.1%
++7.8%
++0.7%
+−3.0%
+−4.2%
+−8.8%
+−23.5%
+−43.2%
+−62.4%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes in local currency, 31 December 2025 to 23 December 2026 (30 December 2025 for Jakarta). Price
+returns, dividends excluded.
+
+Exhibit 4. Realised price and cash cost per ton of metallurgical coal, third quarter of 2026 ($ per short ton)
+Realised price
+
+Cash cost
+
+200
+165
+
+Warrior and
+Core earn
+$31-39 a ton
+
+162
+144
+
+150
+
+124
+
+121
+
+107
+
+93
+
+100
+
+105
+
+50
+0
+
+Peabody (Australia)
+
+Core (Leer)
+
+Warrior
+
+Alpha
+
+Sources: Peabody (seaborne metallurgical revenue and costs per ton), Core Natural Resources (coking coal realisation; metallurgical
+segment cash cost), Alpha Metallurgical (met segment realisation and cost, excluding freight) and Warrior Met Coal (average net selling
+price; cash cost of sales FOB port), Forms 8-K of 4-6 November 2026. Definitions differ by company.
+
+Exhibit C. Third-quarter 2026 results of six coal producers
+
+Peabody
+
+Core
+
+Alpha
+
+Warrior
+
+Whitehaven*
+
+Glencore†
+
+Revenue
+
+$1,096m
+
+$1,145m
+
+$562m
+
+$508m
+
+n.a.
+
+n.a.
+
+Adjusted EBITDA
+
+$97.5m
+
+$165.2m
+
+$29.4m
+
+$124.0m
+
+n.a.
+
+$2,357m H1
+
+Change on a year
+
+−2%
+
+n.a.
+
+−29%
+
++76%
+
+n.a.
+
++35%
+
+Diluted EPS
+
+−$0.27
+
+$0.18
+
+−$0.73
+
+$0.93
+
+n.a.
+
+n.a.
+
+9M adjusted EBITDA
+
+$204m
+
+$669m‡
+
+$85m
+
+$424m
+
+A$1.25bn FY
+
+n.a.
+
+Cash, 30 Sep
+
+$434m
+
+$444m
+
+$334m
+
+$437m
+
+net debt A$1.4bn
+
+net debt $10.2bn
+
+Coal sold, Q3
+
+28.3 Mst
+
+24.2 Mst
+
+3.9 Mst
+
+3.5 Mst
+
+6.0 Mt
+
+34.5 Mt
+
+Sources: Peabody, Core Natural Resources, Alpha Metallurgical and Warrior Met Coal, Forms 8-K (4-6 November) and 10-Q via SEC
+EDGAR; Whitehaven September 2026 quarterly report (ASX, 23 October) and FY26 results (19 August, via press, secondary); Glencore
+2026 half-year report and third-quarter production report. *Whitehaven: equity sales; FY26 underlying EBITDA. †Glencore: coal assets
+EBITDA for H1; coal produced in Q3. ‡Includes $125.4m of Leer South insurance proceeds in Q2.
+
+WHC A$226/t
++20% pcp
+
+The two seaborne majors show what the price did for those who could ship it. Whitehaven, which
+bought BHP Mitsubishi’s Blackwater and Daunia mines in 2024, earned an average of A$226 a tonne
+in the September quarter, 20% more than a year earlier: its New South Wales thermal coal sold at
+US$140, 103% of the Newcastle index, and its Queensland coking coal at US$184, 74% of the
+Australian benchmark. Its year to June was weaker, with underlying EBITDA down 8% to A$1.25
+billion, because prices rose only after March. Glencore is the largest seaborne thermal exporter. Its coal
+assets made $2.36 billion of EBITDA in the first half, 35% more, with margins of 19% on energy coal
+and 38% on steelmaking coal; it mined 73.9 million tonnes of energy coal in nine months, 1% more,
+but 13% less steelmaking coal, as Elk Valley in Canada, bought from Teck, produced 17% less. Rio
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COAL IN 2026
+
+4 OF 6
+
+Glencore
+coal EBITDA
+$2.36bn H1
+
+Tinto walked away from merger talks on 5 February, so Glencore keeps its coal, which in a war year
+was an asset.
+
+5.0 Valuation
+Core 5.4×
+HCC 7.8×
+BTU 7.1×
+
+Cheap, for reasons
+
+On nine months of adjusted EBITDA annualised, the American coal miners are cheap, and each has a
+reason. Core is the cheapest at about 5.4 times its enterprise value of $3.9 billion, once the Leer South
+insurance money is taken out, and it is nearly free of net debt; but the mine that made much of its
+coking coal profit is shut again. Peabody trades at about 7.1 times with net cash of $138 million, a
+multiple
+that
+falls
+fast
+if
+Centurion
+works
+and
+rises
+if
+it
+does
+not.
+Warrior, at 7.8 times and 16.8 times earnings, is the only one growing volume and cash at the same
+time, with Blue Creek ramping and $437 million of cash. Alpha has $323 million of net cash and has
+bought back 7.1 million shares, more than a third of its count, under its buyback, but at 14 times thin
+EBITDA it needs coking coal prices higher and costs lower. Whitehaven trades at about 6.5 times a
+weaker trailing year. The market prices the American miners as domestic thermal producers in decline,
+even though most of their value now ships abroad.
+
+AMR 14×
+on thin
+EBITDA
+
+Exhibit 5. Six coal producers in 2026, share prices rebased to 100 at the end of 2025
+GLENCORE 119
+
+WHITEHAVEN 110
+
+WARRIOR 101
+
+CORE 91
+
+ALPHA 76
+
+PEABODY 57
+
+all peaked
+in late
+March
+
+140
+119
+120
+110
+101
+100
+91
+
+80
+76
+60
+57
+
+Peabody at 57
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency (Peabody, Core, Alpha and Warrior in New York, Whitehaven in Sydney, Glencore in
+London), 31 December 2025 to 23 December 2026. Andra Markets arithmetic.
+
+Exhibit D. Valuation of six coal producers at the close of 23 December 2026
+
+Company
+
+Price
+
+2026
+
+Market value
+
+Net cash (debt)
+
+EV / EBITDA
+
+Dividend
+
+Peabody
+
+$16.88
+
+−43.2%
+
+$2.06bn
+
+$0.14bn
+
+7.1×
+
+$0.30
+
+Core Natural Resources
+
+$80.76
+
+−8.8%
+
+$3.93bn
+
+≈ $0.0bn
+
+5.4×*
+
+$0.40
+
+Alpha Metallurgical
+
+$152.98
+
+−23.5%
+
+$1.94bn
+
+$0.32bn
+
+14.3×
+
+none
+
+Warrior Met Coal
+
+$88.82
+
++0.7%
+
+$4.69bn
+
+$0.28bn
+
+7.8×
+
+$0.32 + $2.00
+
+Whitehaven
+
+A$8.53
+
++10.1%
+
+≈ A$6.7bn
+
+(A$1.4bn)
+
+≈ 6.5×†
+
+A$0.10
+
+Glencore
+
+485.2p
+
++19.3%
+
+n.a.
+
+($10.2bn)
+
+n.a.
+
+n.a.
+
+Sources: Yahoo Finance closes; shares outstanding from SEC filing covers (Peabody 121.9m, Core 48.7m, Alpha 12.7m, Warrior 52.8m)
+and, for Whitehaven, implied by its A$47m 6-cent final dividend (about 783m); cash and debt at 30 September from Forms 10-Q,
+Whitehaven’s quarterly report and Glencore’s half-year report. EV/EBITDA uses nine-month adjusted EBITDA annualised. *Excludes
+$125.4m of insurance proceeds. †FY to June 2026 underlying EBITDA. Dividends are regular annual rates. Andra Markets arithmetic.
+
+6.0 Our Reading: 2027
+NEWC $130-170
+in H1 2027
+
+The gas price decides
+
+Coal’s price next year depends less on coal than on gas. While Gulf LNG stays scarce, Asian and
+European utilities will keep burning coal through the winter, China’s port stocks are low and Indonesia
+means to hold its output near this year’s level. Our central case is Newcastle at $130-170 a tonne in the
+first half of 2027, with coking coal at $230-280 as India’s new blast furnaces buy more. The risk is
+peace: the IEA’s own path has demand easing once LNG prices fall back, and a reopened Strait of
+Hormuz would take $30-40 off thermal coal within months. American burn keeps falling, by 4% in the
+EIA’s forecast, so the US miners’ fortunes rest on exports and on their mines. We prefer Warrior Met
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COAL IN 2026
+
+5 OF 6
+
+Coal, for Blue Creek’s growth and its cash, and Whitehaven, the cleanest exposure to both seaborne
+prices; Core is cheapest once Leer South restarts; Peabody and Alpha need their mines and costs to
+improve before the price can help.
+
+what would
+change it
+
+Two things would change this reading. A ceasefire that reopens Gulf LNG would hit the seaborne
+thermal sellers first, Whitehaven’s New South Wales mines and Glencore, and leave coking coal,
+which follows steel, less affected; it would also help the American miners least, since their home
+market has cheap gas already. And a faster restart at Leer South or a cleared fault at Centurion would
+make Core and Peabody the cheapest recovery stories in the group. We would rather own the miners
+whose mines work than those that need the price.
+Exhibit E. Three cases for Newcastle thermal coal in the first half of 2027 ($ a tonne)
+
+Case
+
+Newcastle average Odds What it takes
+
+Best placed
+
+Weak
+
+100-130
+
+25% Hormuz reopens, LNG falls, mild winter
+
+Core (US contracts)
+
+Central
+
+130-170
+
+50% gas stays dear, Indonesia caps output
+
+Whitehaven, Warrior
+
+Strong
+
+170-220
+
+25% cold winter, Chinese mine curbs, new LNG outages
+
+Glencore, Peabody
+
+Source: Andra Markets estimates. Ranges are for the average over the half, not single days.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Jan 2027
+
+EIA Short-Term Energy Outlook
+
+US burn and exports for 2027
+
+Mid-Jan
+
+China’s December output and imports
+
+whether mine curbs persist
+
+Jan
+
+Indonesia’s final 2027 quotas
+
+650-700 Mt or more
+
+Late Jan
+
+Whitehaven December-quarter report
+
+price lag catching up
+
+Feb
+
+US producers’ results and 2027 guidance; Glencore
+
+Centurion, Leer South, Blue Creek
+
+Every 90 days
+
+DOE Section 202(c) renewals
+
+which coal plants stay open
+
+Sources: EIA release schedule; company calendars; Andra Markets. Results dates are the companies’ usual months and are not yet
+confirmed.
+
+reading: the war paid the seaborne sellers, not the american mines.
+newcastle $130-170 in the first half; prefer warrior and whitehaven;
+core once leer south restarts
+Methodology and Source Notes
+Method. Monthly Australian thermal coal prices are the IMF series via FRED; the daily Newcastle and coking coal levels for 23
+December are Trading Economics benchmark CFDs and are secondary, as are the API2, API4 and High-Vol A levels (Kpler, Argus,
+Platts via search) except where Glencore’s production report gives quarterly averages. US supply and demand are from the EIA’s
+December 2026 Short-Term Energy Outlook, and planned retirements from the EIA (February 2026). Company figures are from
+Peabody, Core Natural Resources, Alpha Metallurgical and Warrior Met Coal filings on SEC EDGAR, Whitehaven’s September
+quarterly report and Glencore’s half-year and third-quarter reports. Secondary, not checked against the original: the IEA Coal 2026
+figures (Down To Earth, Axios), Chinese imports and port stocks, Indian output, Indonesia’s quotas and 2025 output, Whitehaven’s
+FY26 results, Rio Tinto’s withdrawal, the 2025 retirement totals and the DOE orders. China’s US coal pledge is as stated by Core.
+Share returns are price returns in local currency. The cases in Exhibit E are our judgement. Data as of 24 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. IMF and FRED; Trading Economics; EIA; National Bureau of Statistics of China; IEA; CREA; Peabody, Core
+Natural Resources, Alpha Metallurgical Resources and Warrior Met Coal (SEC EDGAR); Whitehaven Coal (ASX); Glencore; Kpler;
+Argus; S&P Global Platts; SteelOrbis; Mysteel; Indonesia Business Post; Yahoo Finance; Andra Markets 2026-189, 2026-337, 2026353, 2026-354, 2026-374 and 2026-379.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+COAL IN 2026
+
+6 OF 6
+
+risk: Hormuz
+reopens

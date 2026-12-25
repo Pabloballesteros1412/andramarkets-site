@@ -1,0 +1,949 @@
+Andra Markets · Global Markets Research
+US Equities · Electronic Design Automation
+
+Thematic Research
+Report No. 2026-399 · Thursday, 24 December 2026
+
+Equity Research · Cadence, Synopsys after Ansys, Siemens EDA, with Arm’s licensing as context, to the closes of 23
+December
+
+Chip Design Software in 2026:
+Record Backlogs, a Lost Year
+and a Bad Tuesday
+The companies that sell the software every chip is designed with raised their guides all
+year and end it with record backlogs, yet Cadence and Synopsys are down about 10%
+while the chip index is up 39%. This report reads AI design starts, the Ansys deal, China,
+the results and the price after Tuesday’s fall.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Cadence and Synopsys, equal-weighted, closed on 23 December 10.5% lower
+
+22 Dec
+CDNS −13.9%
+
+in 2026, 49.3 points behind the Philadelphia semiconductor index. The business did the opposite.
+Cadence raised its revenue guide three times, from 12% growth to 21%, and has a record $8.2 billion
+backlog; Synopsys finished its first year with Ansys at $9.77 billion of revenue, beat every guide and
+ends with about $14 billion of backlog, up more than $3 billion in a quarter. The shares were sold on
+two fears instead: that AI models will design chips without them, which cost them 8% to 10% on 17
+July, and China, which on 22 December, the day after Congress passed the Export Controls
+Modernization Act, took Cadence down 13.9% and Synopsys 10.7%. Neither fear has yet shown up in
+a single number they report. Synopsys at 22 times its 2027 guide is the cheaper way to own AI design
+starts; Cadence at 33 times is the better business.
+Cadence and Synopsys,
+2026
+
+Cadence 2026 revenue
+
+Synopsys backlog, 31 Oct
+
+Synopsys P/E, FY27 guide
+
+guide
+
+−10.5%
+
++21%
+
+≈ $14bn
+
+22.1x
+
+$11.4bn a year earlier
+
+equal-weighted; chip index
++38.8%
+
+$6.40bn; first guide +12%
+
+Cadence 33.2x on its 2026
+guide
+
+Exhibit 1. Cadence and Synopsys against the Philadelphia semiconductor index and the US software ETF in 2026 (31
+December 2025 = 100), with the gap between the two design companies and the chip index in points
+CADENCE (R1) 89.2
+
+SYNOPSYS (R1) 89.9
+
+CHIP INDEX SOX (R1) 138.8
+
+SOFTWARE ETF IGV (R1) 98.0
+250.0
+200.0
+150.0
+
+138.8
+
+98.0
+100.0
+89.9
+89.2
+
+0
+
+Design pair minus chip index (pts)
+
+gap now
+−49.3 pts
+
+−50
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-23DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 23 December 2026. Lower panel: Cadence and Synopsys equal-weighted,
+minus the PHLX Semiconductor index (SOX). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP DESIGN SOFTWARE IN 2026
+
+1 OF 6
+
+EDA −10.5%
+SOX +38.8%
+
+SNPS backlog
+≈ $14bn
+
+SOX peak
+22 Jun: 206.6
+
+1.0 Picks and Shovels, Left Behind
+SOX doubled
+by 22 June
+
+The design tax on every chip
+
+Every advanced chip is designed, simulated and verified with software from three companies:
+Cadence, Synopsys and Siemens EDA, which inside Siemens is not reported on its own. They are paid
+on every new design, whoever wins the chip war, which made them the obvious way to own AI chips
+without betting on a chip. In 2026 the bet did not pay. By 22 June the chip index had more than
+doubled, 106.6% up on the year, while the design pair was up only 11.7%; the gap reached 94.9 points.
+Since then the chip index has lost a third in the sell-offs of November and December that Andra
+Markets 2026-286 and 2026-296 describe, and the design pair has lost more: Cadence is 33.1% below
+its 2 June high and Synopsys 21.0% below its 26 May high. The two lagged on the way up and still fell
+on the way down. Table A sets out the group, with Arm, whose licences are the other toll on chip
+design, and Siemens, which owns the third seller.
+
+CDNS −33.1%
+from 2 Jun
+
+Exhibit A. The chip design group at 23 December 2026
+
+Company
+
+Close
+
+Cadence
+
+$278.68
+
+Synopsys
+
+2026 2026 high
+
+From high
+
+Market value Latest quarter
+
+−10.8% 2 Jun
+
+−33.1%
+
+$76.5bn Sep: +22%
+
+$422.41
+
+−10.1% 26 May
+
+−21.0%
+
+$80.4bn Oct: +15.8%
+
+Arm (ADS)
+
+$187.60
+
++71.6% 18 Jun
+
+−57.3%
+
+— Sep: +27%
+
+Siemens
+
+€263.55
+
++10.2% 28 Aug
+
+−9.1%
+
+— DI software FY: +13%
+
+Chip index (SOX)
+
+9,831
+
++38.8% 22 Jun
+
+−32.8%
+
+— —
+
+Software ETF (IGV)
+
+$103.58
+
+−2.0% 9 Oct
+
+−8.1%
+
+— —
+
+Sources: Yahoo Finance closes; share counts from the cover pages of Cadence’s 10-Q (274.4 million) and Synopsys’s 10-K (190.3 million)
+via SEC EDGAR; growth from results releases (8-K exhibits 99.1), Arm’s shareholder letter as in Andra Markets 2026-317 and Siemens’
+fiscal 2026 release (12 November; comparable growth). Andra Markets arithmetic.
+
+2.0 AI Design Starts Reach the Numbers
+CDNS guide
+12% → 21%
+
+Three raises, one record
+
+The case for these companies is that AI multiplies the number of chips being designed: every
+hyperscaler now designs its own accelerator, and each new design needs more simulation, more
+verification and more licences. In 2026 that case reached the guidance. Cadence began the year
+guiding revenue of $5.9 to $6.0 billion, about 12% growth, and raised it in April (17%, with Hexagon’s
+design and engineering business), July (19%) and October to $6.387 to $6.417 billion, about 21%.
+Third-quarter revenue rose 22% to $1.633 billion, core EDA 20% and semiconductor IP 24%, ‘driven
+by growing momentum from AI-driven designs’, and hardware, the emulators AI chip designers use to
+test before tape-out, had a record quarter in the spring. Its backlog rose from $7.8 billion to a record
+$8.2 billion, $4.2 billion of it due within a year. Cadence sells AI to itself as well: ‘Super Agents’ for
+design and verification and a family of models called Maestro. The tools that design AI chips are being
+rebuilt with AI, and sold at higher prices.
+
+Core EDA
++20% in Q3
+
+Exhibit 2. Backlog at Cadence and Synopsys ($ billion)
+15.0
+12.5
+
+11.4
+
+10.0
+7.5
+
+SNPS +$2.6bn
+in a year
+
+14.0
+
+6.0
+
+7.8
+
+8.2
+
+CDNS 2025
+
+CDNS Sep 26
+
+6.8
+
+5.0
+2.5
+0.0
+
+CDNS 2023
+
+CDNS 2024
+
+SNPS Oct 25
+
+SNPS Oct 26
+
+Sources: Cadence CFO commentaries (8-K exhibits 99.2, 17 February and 26 October 2026); Synopsys results release of 10 December
+2025 and Form 10-K for fiscal 2026 (remaining performance obligations, of which $4.1 billion are non-cancellable flexible spending
+commitments), via SEC EDGAR. Fiscal years end in December (Cadence) and October (Synopsys).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP DESIGN SOFTWARE IN 2026
+
+2 OF 6
+
+Exhibit B. Full-year guidance as it was given in 2026 (midpoints)
+
+Company (fiscal year)
+
+First guide
+
+Second
+
+Third
+
+Latest
+
+Change
+
+$5.950bn
+
+$6.175bn
+
+$6.300bn
+
+$6.402bn
+
++7.6%
+
+$8.10
+
+$7.90
+
+$8.10
+
+$8.40
+
++3.7%
+
+Synopsys revenue (Oct 2026)
+
+$9.610bn
+
+$9.665bn
+
+$9.715bn
+
+$9.774bn*
+
++1.7%
+
+Synopsys non-GAAP EPS
+
+$14.36
+
+$14.76
+
+$15.07
+
+$15.43*
+
++7.5%
+
+—
+
+—
+
+$11.150bn
+
+$11.150bn
+
+EPS $19.08
+
+Cadence revenue (Dec 2026)
+Cadence non-GAAP EPS
+
+Synopsys FY2027 (Sep, Dec)
+
+Sources: Cadence results releases and CFO commentaries of 17 Feb, 27 Apr, 27 Jul and 26 Oct; Synopsys releases of 10 Dec 2025, 25
+Feb (reiterated), 27 May, 26 Aug and 8 Dec 2026 (8-K exhibits via SEC EDGAR). *Actual. Cadence’s April raise includes Hexagon D&E.
+Synopsys’s 2027 guide was given at its 30 September investor day and repeated on 8 December.
+
+3.0 Synopsys: The First Year With Ansys
+Ansys
+$3.03bn
+
+Simulation, IP and an activist
+
+Synopsys spent 2026 proving that the $35 billion purchase of Ansys, which closed in July 2025, works.
+Revenue rose 39% to $9.774 billion, of which Ansys contributed $3.03 billion, and Ansys grew about
+17% in the fourth quarter. Non-GAAP earnings per share rose 19.5% to $15.43; GAAP earnings fell to
+$4.11 under the amortisation of the deal. It sold its processor IP business on 1 June and expects to
+reach $400 million of cost savings in fiscal 2027, a year early. The year was not smooth. Its design IP
+business, which sells ready-made blocks of chips, grew only 6.1% for the year, the shares fell 8.6% on
+the second-quarter report, and Elliott took a seat on the board on 1 June under a cooperation
+agreement. Then the business turned: design IP grew 28.5% in the fourth quarter, the 30 September
+investor day added a multi-year AWS deal worth more than $1 billion and a partnership with OpenAI
+and guided fiscal 2027 to $11.15 billion, 14% growth, and the shares rose 12.8% the next day. The
+guide for 2027 is the first that does not need Ansys to grow. Synopsys has since bought $1 billion of its
+own shares and on 16 December authorised $2.5 billion more.
+
+Design IP
++28.5% in Q4
+
+Exhibit 3. Cadence revenue by quarter ($ million), with growth on a year earlier
+
++6% → +24%
+in three
+quarters
+
+Cadence revenue
+
+1,600
+
+four quarters
+growth +6%, +19%, +24%, +22% in the last
+
+1,633
+
+1,400
+
+1,200
+Q4 24
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Sources: Cadence CFO commentaries (8-K exhibits 99.2) of 17 February, 27 April, 27 July and 26 October 2026, via SEC EDGAR.
+Hexagon’s design and engineering business is included from the first quarter of 2026. Andra Markets arithmetic.
+
+4.0 AI as the Threat: 17 July
+17 Jul
+CDNS −9.5%
+SNPS −7.9%
+
+Can a model design a chip?
+
+The fear that hurt the shares most is the one Andra Markets 2026-185 found in application software:
+that AI does the work the licence pays for. On 3 February, when the Claude Cowork plug-ins sank
+software, Cadence lost 7.2% and Synopsys 8.5%. On Friday 17 July, according to reports of the day, a
+Chinese AI company, Moonshot, showed a chip designed with its Kimi model, a simulated 45nanometre design rather than working silicon; Cadence fell 9.5% and Synopsys 7.9% while the chip
+index lost only 1.6%. On 21 December Synopsys and Autodesk slipped again when Anthropic released
+models it said were better at spatial reasoning and physics. The evidence points the other way so far:
+the customers that design AI chips are buying more licences, the backlogs are records, and both
+companies sell agents that run inside their own tools and are priced by use. A model that designs chips
+still needs a signed-off simulation to tape out, and so far that simulation is sold by these companies.
+Synopsys’s investor day went further, according to reports of it, describing deals in which it takes a
+share of the value its AI models create, the first step away from pricing by the licence.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP DESIGN SOFTWARE IN 2026
+
+3 OF 6
+
+21 Dec
+SNPS −1.7%
+
+Exhibit 4. Change in 2026 to 23 December: chip design, chips and software (%)
+
++127.7%
+
+AMD
+
+designers
+below the
+chips they
+design
+
++71.6%
+
+Arm
++54.0%
+
+Keysight
++38.8%
+
+Chip index (SOX)
+
++27.6%
+
+ASML
+Applied Materials
+
++17.6%
+
+Broadcom
+
++15.5%
+
+TSMC
+
++15.1%
+
+PTC
+
++12.8%
++10.2%
+
+Siemens
+−2.0%
+
+Software ETF (IGV)
+
+−4.0%
+
+Qualcomm
+
+−10.1%
+
+Synopsys
+
+−10.8%
+
+Cadence
+Nvidia
+
+−24.5%
+
+Autodesk
+
+−27.1%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 23 December 2026; Siemens in euros, others in dollars; price returns. Andra
+Markets arithmetic.
+
+5.0 China and the Bad Tuesday
+CDNS China
+16% of Q3
+
+22 December
+
+China is the oldest fear. In May 2025 the Commerce Department required licences for design software
+sold to China and lifted the rule in July in a trade truce. In 2026 it mattered less to the numbers than
+before. Cadence’s China revenue rose 35% in the nine months, to 15% of the total, and was 16% of the
+third quarter. Synopsys’s fell to 10.0% of revenue in fiscal 2026 from 16.1% two years earlier, as
+Ansys added business elsewhere, though in dollars it rose 20%. Its guide assumes ‘no further changes
+to export control restrictions’. On Monday 21 December the House passed the Export Controls
+Modernization Act, 331 to 0, after the Senate, and sent it to the President; it gathers the MATCH Act
+on chipmaking tools that Andra Markets 2026-296 describes, chip-location checks and limits on
+remote access. On Tuesday the chip index fell 4.6%, the ten-year yield went back above 5%, China
+promised countermeasures, and Cadence lost 13.9% and Synopsys 10.7%, their worst days of the year.
+We have found no mention of design software in reports of the bill; the market priced the risk that it, or
+China’s answer, reaches them.
+
+SNPS China
+16% → 10%
+
+Exhibit C. China in the design companies’ revenue
+
+Company
+
+Period
+
+China revenue
+
+Change
+
+Share of total
+
+A year earlier
+
+Cadence
+
+Q3 2026
+
+$255m
+
++4%
+
+16%
+
+18%
+
+Cadence
+
+9 months 2026
+
+$681m
+
++35%
+
+15%
+
+13%
+
+Synopsys
+
+FY to Oct 2026
+
+$980m
+
++20%
+
+10.0%
+
+11.5%
+
+Synopsys
+
+FY to Oct 2024
+
+$990m
+
+—
+
+16.1%
+
+—
+
+Sources: Cadence Form 10-Q for the third quarter of 2026 and Synopsys Form 10-K for fiscal 2026 (revenue by geography), via SEC
+EDGAR. Andra Markets arithmetic.
+
+6.0 Arm and Siemens: The Other Tolls
+Arm licences
++50%
+
+Licences, royalties, a conglomerate
+
+Arm charges for chip design in a different way: a licence when a design starts and a royalty when the
+chip ships. Andra Markets 2026-317 showed licence revenue up 50% in its September quarter on large
+contracts while royalties rose only 8%, the same signal of more design starts that the backlogs give,
+and an Arm that now also sells its own server chip. Its shares are up 71.6% on the year and 57% below
+June, at 94 times earnings. Siemens bought Mentor Graphics in 2017 and Altair in 2025 and does not
+report its design software separately: its Digital Industries software revenue rose 13% on a comparable
+basis to €7.2 billion in the year to September. Siemens is the only one of the three sellers whose shares
+rose this year, and it is the least exposed to the design cycle.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP DESIGN SOFTWARE IN 2026
+
+4 OF 6
+
+Siemens DI
+software €7.2bn
+
+7.0 Results Days and Valuation
+CDNS
+38.6x → 33.2x
+
+The guide is beaten; the multiple is not
+
+Results helped the shares more often than not: Cadence rose after three of its four reports and
+Synopsys after two of four, including 13.4% on 27 August and 8.9% on 9 December. But the multiple
+fell anyway. At the start of 2026 Cadence traded at 38.6 times its first earnings guide for the year; it
+trades at 33.2 times its latest. Synopsys traded at 32.7 times its fiscal 2026 guide and trades at 22.1
+times the $19.08 it guides for 2027, 27.4 times what it just earned. Both multiples are low for these
+companies, although not for the market: Nvidia trades at about 13 times (Andra Markets 2026-286)
+and Adobe at 7.3 (Andra Markets 2026-315), while Arm trades at 94. The market treats them as
+software exposed to AI, not as chip companies paid by AI, and in 2026 that was the worse label to
+carry.
+
+SNPS
+32.7x → 22.1x
+
+Exhibit D. The days that moved chip design shares in 2026 (%, first full session)
+
+Date
+
+Event
+
+Cadence
+
+Synopsys
+
+Chip index
+
+3 Feb
+
+Claude Cowork plug-ins sell-off
+
+−7.2%
+
+−8.5%
+
+−2.1%
+
+18 Feb
+
+Cadence 2025 results, 2026 guide
+
++7.6%
+
++4.8%
+
++1.0%
+
+28 May
+
+Synopsys Q2
+
+−0.1%
+
+−8.6%
+
++1.0%
+
+17 Jul
+
+Kimi chip-design demo (reported)
+
+−9.5%
+
+−7.9%
+
+−1.6%
+
+27 Aug
+
+Synopsys Q3, guide raised
+
++3.8%
+
++13.4%
+
++2.3%
+
+1 Oct
+
+Synopsys investor day, FY27 guide
+
++6.2%
+
++12.8%
+
++1.6%
+
+27 Oct
+
+Cadence Q3, third raise
+
++6.5%
+
++4.4%
+
++3.6%
+
+22 Dec
+
+Export bill, China, yields
+
+−13.9%
+
+−10.7%
+
+−4.6%
+
+Sources: Yahoo Finance daily closes; release dates from 8-K filings via SEC EDGAR (both report after the close). Causes of the 3 Feb, 17
+Jul and 22 Dec moves from reports of the day (TIKR, TS2, Unusual Whales, TradingKey; secondary) and Andra Markets 2026-185 and
+2026-344. Andra Markets arithmetic.
+
+Exhibit 5. Price-earnings ratios of the chip design companies and their reference points (times)
+
+38.6x
+
+Cadence, 1 Jan
+Cadence, 23 Dec
+
+33.2x
+
+Synopsys, 1 Jan
+
+32.7x
+22.1x
+
+Synopsys, 23 Dec (FY27)
+13.0x
+
+Nvidia
+Adobe
+0.0x
+
+both lower
+by 5 to 11 turns
+
+94.0x
+
+Arm
+
+7.3x
+
+20.0x
+
+40.0x
+
+60.0x
+
+80.0x
+
+100.0x
+
+Sources: Yahoo Finance closes; Cadence non-GAAP EPS guides of $8.10 (17 Feb) and $8.40 (26 Oct); Synopsys non-GAAP EPS guides
+of $14.36 (fiscal 2026, 10 Dec 2025) and $19.08 (fiscal 2027); Arm, Nvidia and Adobe from Andra Markets 2026-317, 2026-286 and
+2026-315. Andra Markets arithmetic.
+
+8.0 Our Reading
+prefer SNPS
+on price
+
+Own the toll, size for the law
+
+The year separated two things the market used to price together: what these companies earn and how
+safe the market thinks those earnings are. The earnings rose: guides up, backlogs at records, China
+smaller for Synopsys and growing for Cadence. The safety fell, on AI that might design chips and laws
+that might close a market. We think the first fear is early and the second is real but bounded: neither
+company has said the bill reaches it, and both guides already assume today’s rules. We prefer
+Synopsys, at 22 times a 2027 guide that grows 14% and a backlog up $2.6 billion; Cadence is the
+better business, with margins near 45% and a backlog that keeps rising, and we would buy it below 30
+times. What would change our view is the text of the law once signed, and any first sign in a backlog
+or a guide that AI is doing work a licence used to pay for. Until then, the backlog is the better guide to
+these companies than the headlines.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP DESIGN SOFTWARE IN 2026
+
+5 OF 6
+
+watch the
+signature
+
+Exhibit 6. December: Cadence, Synopsys, Arm and the chip index since 30 November (30 November 2026 = 100)
+CADENCE (R1) 90.8
+
+SYNOPSYS (R1) 98.8
+
+ARM (R1) 109.5
+
+CHIP INDEX SOX (R1) 104.2
+
+18 Dec: SNPS
++12.5% on Nov
+
+120.0
+110.0
+109.5
+104.2
+
+100.0
+98.8
+90.8
+90.0
+
+30 Nov
+
+7 Dec
+
+14 Dec
+
+21 Dec
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 30 November to 23 December 2026. Andra Markets arithmetic.
+
+new since
+2026-296
+
+What is new since our reports on chips? Andra Markets 2026-296, dated 22 December, covered the
+export bill for tool makers; the market’s answer the same day reached the design companies harder
+than the tool makers. December shows how fast the mood turns: Synopsys rose 8.9% on its results on 9
+December and both rose with the chip index on 16 and 17 December, when it gained 15.2% in two
+days, so that on 18 December Synopsys was 12.5% above its November close and Cadence 5.7%. By
+23 December Cadence was 9.2% below it and Synopsys 1.2%, while Arm and the chip index were
+higher. The fall of 22 December was specific to design software, which is why we read it as a price for
+a risk, not a change in the business.
+Exhibit E. The calendar for chip design software
+
+Date
+
+Event
+
+Why it matters
+
+Late Dec-Jan
+
+President’s signature on the export bill
+
+whether design software is reached
+
+14 Jan 2027
+
+Arm general meeting
+
+a shareholder vote at the licensor
+
+Mid-Feb 2027
+
+Cadence Q4 and 2027 guide
+
+growth after a 21% year
+
+Late Feb 2027
+
+Synopsys Q1 fiscal 2027
+
+$2.85bn guide, +18%
+
+2027
+
+First revenue from Synopsys-Ansys products
+
+the deal’s first joint sales
+
+Sources: Synopsys 8-K of 8 December; Arm 6-K of 23 December (notice of general meeting); company timetables (Cadence’s date not yet
+announced); Andra Markets 2026-296 on the export bill.
+
+reading: the business beat every guide; the shares paid for two fears
+that have not reached the numbers. prefer synopsys at 22x its 2027
+guide; buy cadence below 30x; watch the export bill's text
+Methodology and Source Notes
+Method. This report is based on Cadence’s results releases and CFO commentaries for the fourth quarter of 2025 and the first three
+quarters of 2026 (8-K exhibits 99.1 and 99.2) and its Form 10-Q for the third quarter; Synopsys’s results releases for its fiscal fourth
+quarter of 2025 and each quarter of fiscal 2026, its 8-Ks on the Elliott agreement (27 May), its accelerated repurchases (2 March, 5
+October), its accounting officer (14 December) and its buyback (17 December), and its Form 10-K for fiscal 2026; Arm’s 6-Ks of 23
+November and 23 December; all via SEC EDGAR; and Siemens’ fiscal 2026 release. Arm’s quarter and the Arm, Nvidia and Adobe
+multiples are from Andra Markets 2026-317, 2026-286 and 2026-315. The causes of share moves on 3 February, 17 July, 1 October
+and 21 and 22 December, the Kimi demonstration, the AWS and OpenAI agreements and the content of the Export Controls
+Modernization Act are from secondary sources (Reuters as carried by The Star, TIKR, TS2, Unusual Whales, TradingKey, SCMP). We
+have not read the bill’s text. Siemens does not report EDA separately. Price-earnings ratios use each company’s own non-GAAP
+guidance. Data as of 24 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. Cadence, Synopsys and Arm (8-K, 10-Q, 10-K, 6-K via SEC EDGAR); Siemens; Yahoo Finance; Reuters; TIKR;
+TS2; Unusual Whales; TradingKey; SCMP; Andra Markets 2026-185, 2026-286, 2026-296, 2026-315, 2026-317 and 2026-344.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP DESIGN SOFTWARE IN 2026
+
+6 OF 6
