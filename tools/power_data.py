@@ -30,6 +30,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 from pathlib import Path
 
@@ -59,7 +60,12 @@ def eia(path, params, key):
     rows, offset = [], 0
     while True:
         q = [("api_key", key), ("data[0]", "value"), ("offset", offset), ("length", 5000)] + params
-        d = json.loads(get(EIA + path + "?" + urllib.parse.urlencode(q), limit=40 * 1024 * 1024))
+        try:
+            d = json.loads(get(EIA + path + "?" + urllib.parse.urlencode(q), limit=40 * 1024 * 1024))
+        except urllib.error.HTTPError as e:
+            # EIA names the reason in the body (API_KEY_INVALID, OVER_RATE_LIMIT...): only its code goes to the log.
+            code = re.search(r'"code"\s*:\s*"([A-Z_]{3,40})"', e.read(4096).decode("utf-8", "replace"))
+            raise ValueError(f"EIA answered {e.code} {code.group(1) if code else e.reason}") from None
         part = (d.get("response") or {}).get("data") or []
         rows += part
         if len(part) < 5000:

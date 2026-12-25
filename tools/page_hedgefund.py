@@ -141,7 +141,7 @@ def ships(site):
     for c in pw["chokepoints"]:
         live = sum(1 for r in v if abs(r[0] - c["lon"]) <= NEAR_DEG and abs(r[1] - c["lat"]) <= NEAR_DEG)
         cps.append({"name": c["name"], "lat": c["lat"], "lon": c["lon"], "t": c["total"], "tk": c["tanker"], "ct": c["container"], "db": c["dry_bulk"], "gc": c["other"], "live": live})
-    return {"PW": {"dates": [pw["first"], pw["last"]], "n": len(pw["chokepoints"][0]["total"]), "cp": cps}, "AIS": {"sampled": ais["sampled"], "v": v}}
+    return {"PW": {"dates": [pw["first"], pw["last"]], "n": len(pw["chokepoints"][0]["total"]), "cp": cps}, "AIS": {"sampled": ais["sampled"], "src": ais.get("provider") or "aisstream", "v": v}}
 
 
 def jets(site):

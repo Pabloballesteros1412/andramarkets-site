@@ -7,7 +7,8 @@ name: Hedge Fund Data
 #
 #   Ships (tools/ships_data.py): IMF PortWatch chokepoint transits (no key) and
 #   a 300-second sample of the global AIS stream from aisstream.io
-#   (AISSTREAM_API_KEY), merged with the samples before it.
+#   (AISSTREAM_API_KEY), merged with the samples before it. aisstream.io closes on
+#   31 Dec 2026: with OPENWATERS_API_KEY set, Open Waters AIS takes its place.
 #   Prediction markets (tools/predictions_data.py): Polymarket and Kalshi, no key.
 #   Jets (tools/jets_data.py): every aircraft OpenSky hears, the business jets
 #   among them and the airfields they gather at (OPENSKY_CLIENT_ID and
@@ -82,6 +83,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
         env:
+          OPENWATERS_API_KEY: ${{ secrets.OPENWATERS_API_KEY }}
           AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
         run: python3 tools/ships_data.py --seconds 300
       - name: Prediction markets
