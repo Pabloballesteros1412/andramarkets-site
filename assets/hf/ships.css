@@ -121,6 +121,7 @@ button{cursor:pointer}
 
 @media (max-width:1620px){.top .fall{display:none}.search input{width:150px}}  /* so the bar never pushes Connections off its end */
 @media (max-width:1400px){.top .opt{display:none}}
+@media (max-width:920px){.search{display:none}}
 @media (max-width:760px){
   .top{left:0;right:0;top:0;height:46px;border-left:0;border-right:0;border-top:0}
   .top>*{padding:0 12px}
