@@ -4777,14 +4777,21 @@ def monitor_facts(companies, cal):
     co, met = companies["co"], {}
     for t in companies["order"]:
         m = met[t] = co_metrics(co[t])
-        eps, fx = co[t].get("ttm_eps"), m["fx"]
+        eps, fx, rec = co[t].get("ttm_eps"), m["fx"], co[t]
+        # Yahoo leaves the earnings per share of many companies out: then the profit over the shares there are, the last
+        # four quarters' where they follow each other, else the last year's.
+        if eps is None and m["mcap_usd"] and rec.get("shares"):
+            q = (rec.get("hist_q") or {}).get("NetIncomeCommonStockholders") or []
+            whole_year = len(q) >= 4 and (dt.date.fromisoformat(q[-1][0]) - dt.date.fromisoformat(q[-4][0])).days <= 300
+            ni = sum(v for _, v in q[-4:]) if whole_year else m["ni"]
+            eps = ni / rec["shares"] if ni is not None else None
         # Earnings yield: earnings over price, which can be added up across holdings and is negative for a loss.
         y = eps * fx / m["price"] * 100 if eps is not None and fx and m["price"] else None
         m["ey"] = y if y is not None and -100 < y < 60 else None
     rivals = {}
     for t in companies["order"]:
-        if met[t]["pe"] and met[t]["pe"] < 200:
-            rivals.setdefault((co[t]["market"], co[t]["sector"]), []).append(met[t]["pe"])
+        if (met[t]["ey"] or 0) > 0.5:
+            rivals.setdefault((co[t]["market"], co[t]["sector"]), []).append(100 / met[t]["ey"])
     r1 = lambda v: None if v is None else round(v, 1)  # noqa: E731
     clock = lambda s: None if not s else dt.datetime.fromtimestamp(s, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")  # noqa: E731
     files = {}
