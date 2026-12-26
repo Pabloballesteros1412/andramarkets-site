@@ -1,0 +1,39 @@
+name: EIA probe
+# Temporary: why EIA answers 403. Removed once known.
+on:
+  push:
+    branches: ["claude/exciting-gauss-5s8rl0"]
+    paths: [".github/workflows/eia-probe.yml"]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+        run: |
+          cat > p.py <<'P'
+          import os, urllib.request, urllib.error, urllib.parse, re
+          K = os.environ["EIA_API_KEY"]; k = K.strip()
+          print("KEY shape", len(K), len(k), bool(re.fullmatch(r"[A-Za-z0-9]{40}", k)))
+          A = "https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?frequency=daily&data[0]=value&facets[respondent][]=US48&length=2"
+          def go(name, url, ua="Mozilla/5.0 (compatible; AndraMarketsSite/1.0)"):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"}), timeout=40); c, h, b = r.status, r.headers, r.read(500)
+              except urllib.error.HTTPError as e: c, h, b = e.code, e.headers, e.read(500)
+              except Exception as e: print("TEST", name, repr(e).replace(k, "KEY")); return
+              t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", b.decode("utf-8", "replace"))).replace(k, "KEY")
+              print("TEST", name, c, "| server", h.get("Server"), "| type", h.get("Content-Type"), "|", t[:260])
+          enc = lambda u: u.replace("[", "%5B").replace("]", "%5D")
+          go("real key", enc(A) + "&api_key=" + urllib.parse.quote(k))
+          go("real key, site agent", enc(A) + "&api_key=" + urllib.parse.quote(k), "AndraMarketsSite/1.0")
+          go("fake key", enc(A) + "&api_key=x")
+          go("no key", enc(A))
+          go("DEMO_KEY", enc(A) + "&api_key=DEMO_KEY")
+          go("real key, other data", "https://api.eia.gov/v2/petroleum/?api_key=" + urllib.parse.quote(k))
+          go("grid monitor page", "https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/US48/US48")
+          go("grid monitor csv", "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv")
+          go("bulk", "https://www.eia.gov/opendata/bulk/manifest.txt")
+          P
+          python3 p.py
