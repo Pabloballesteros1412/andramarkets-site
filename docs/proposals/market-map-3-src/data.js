@@ -11,10 +11,12 @@ for(const k in P)for(const x of P[k]){const c=iso[x[3]];if(c)names[x[3]]=c}
 const geo={};for(const f of topo.feature(wa,wa.objects.countries).features)geo[f.id]=f;
 const nm=(c,d)=>{try{return show[c]||en.of(c)||d}catch(e){return d}};
 const show={TW:'Taiwan',US:'United States',GB:'United Kingdom',KR:'South Korea',CD:'DR Congo',CG:'Congo',CI:'Ivory Coast',TR:'Turkey',MM:'Myanmar',HK:'Hong Kong',CZ:'Czech Republic',NL:'Netherlands'};
+// a ring that crosses 180 goes on past it, instead of jumping back across the map
+const un=r=>{let o=0;return r.map((q,i)=>{if(i){const d=q[0]-r[i-1][0];if(d>180)o-=360;else if(d<-180)o+=360}return[+(q[0]+o).toFixed(2),q[1]]})};
 const C={};let gone=[];
 // BACI has no Taiwan by name: its 'Other Asia, not elsewhere specified' is Taiwan's trade
 for(const k in tr){const t=tr[k];if(k==='S19'){t.i2='TW'}if(k==='NAM')t.i2='NA';const f=geo[numOf[k]||String(t.num).padStart(3,'0')];if(!t.i2||t.i2==='NA'&&k!=='NAM'){gone.push(k);continue}
- const g=!f?[]:(f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).map(p=>[p[0].map(q=>[+q[0].toFixed(2),+q[1].toFixed(2)])]).filter(p=>p[0].length>5||f.geometry.type==='Polygon');if(!g.length)gone.push(k);
+ const g=!f?[]:(f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).map(p=>[un(p[0].map(q=>[+q[0].toFixed(2),+q[1].toFixed(2)]))]).filter(p=>p[0].length>5||f.geometry.type==='Polygon');if(!g.length)gone.push(k);
  C[t.i2]={n:nm(t.i2,t.n),t:t.t,x:t.x.map(q=>[NM[q[0]]||q[0],q[1],q[2],+q[3].toFixed(3)]),d:t.d.map(q=>[/^Other Asia/.test(q[1])?'Taiwan':nm(q[0],q[1]),q[2]]),g}}
 const q=J('dl/orbit/usgs.json').features.filter(f=>f.properties.mag>=5).map(f=>({k:'quake',n:'M'+f.properties.mag.toFixed(1),w:f.properties.place,t:f.properties.time,p:f.geometry.coordinates.slice(0,2).map(v=>+v.toFixed(3)),z:Math.round(f.geometry.coordinates[2]),m:f.properties.mag}));
 const now=Date.parse('2026-12-25T23:48:00Z');
