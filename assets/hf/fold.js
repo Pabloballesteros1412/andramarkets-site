@@ -4,6 +4,8 @@
   const left = document.querySelector(".left"), card = document.getElementById("card");
   if (!left || !card) return;
   const KEY = "andra-fold-" + location.pathname.split("/").filter(Boolean).pop();
+  // put in the reader's language here: the translator can miss a label written while it is at work on the same card
+  const say = s => window.AndraI18n ? window.AndraI18n.t(s) : s;
   const button = panel => {
     const b = document.createElement("button"); b.type = "button"; b.className = "fold";
     b.innerHTML = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 7.5 6 4l3.5 3.5"/></svg>';
@@ -13,7 +15,7 @@
   const set = (panel, folded, keep) => {
     panel.classList.toggle("is-folded", folded);
     const b = panel.querySelector(".fold");
-    if (b) { b.setAttribute("aria-expanded", String(!folded)); b.setAttribute("aria-label", folded ? "Show panel" : "Hide panel"); }
+    if (b) { b.setAttribute("aria-expanded", String(!folded)); b.setAttribute("aria-label", say(folded ? "Show panel" : "Hide panel")); }
     if (keep && panel === left) try { folded ? localStorage.setItem(KEY, "1") : localStorage.removeItem(KEY); } catch (e) { /* private window */ }
   };
   let saved = false; try { saved = localStorage.getItem(KEY) === "1"; } catch (e) { /* private window */ }
