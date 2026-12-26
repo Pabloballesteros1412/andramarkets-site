@@ -48,6 +48,8 @@ window.AndraLeague = (function () {
       });
     },
     play: function (body) { return token().then(function (t) { return t ? post(API + "/functions/v1/league", body, t) : { error: "signin" }; }); },
+    // the same, for a function that asks for no reader (the link that stops the Market Map's emails)
+    open: function (name, body) { return post(API + "/functions/v1/" + name, body); },
     // another Edge Function of the project, with the reader's token: fn("filings", {f})
     fn: function (name, body) { return token().then(function (t) { return t ? post(API + "/functions/v1/" + name, body, t) : { error: "signin" }; }); }
   };

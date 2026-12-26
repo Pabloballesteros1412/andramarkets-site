@@ -4556,7 +4556,7 @@ DATA_SOURCES = [
     ("NASA FIRMS", "https://firms.modaps.eosdis.nasa.gov/",
      "Heat anomalies detected by the VIIRS instruments on NASA and NOAA satellites in the last 24 hours: "
      "fires, gas flares and industrial heat.",
-     "Hedge Fund Data: From orbit", "Every three hours"),
+     "Hedge Fund Data: From orbit; Market Map", "Every three hours"),
     ("NASA Black Marble", "https://blackmarble.gsfc.nasa.gov/",
      "Monthly night-time lights (VNP46A3, snow-free composite) over factory belts, capitals and oil fields.",
      "Hedge Fund Data: From orbit", "Once a day"),
@@ -4582,8 +4582,18 @@ DATA_SOURCES = [
     ("Eurostat maritime network", "https://github.com/eurostat/searoute",
      "The network of sea lanes the routes and their distances are measured on, by the searoute package.", "Market Map", "A fixed copy"),
     ("OurAirports, Natural Earth and Wikidata", "https://ourairports.com/data/",
-     "Airports; railways and rivers; central banks: open data. Cargo by airport from Airports Council International, and the value "
+     "Airports; railways, rivers and borders; central banks: open data. Cargo by airport from Airports Council International, and the value "
      "listed on each exchange from Wikipedia, September 2026.", "Market Map", "A fixed copy"),
+    ("U.S. Geological Survey", "https://earthquake.usgs.gov/",
+     "Earthquakes of magnitude 5 or more in the last seven days.", "Market Map", "Every 30 minutes"),
+    ("NASA EONET", "https://eonet.gsfc.nasa.gov/",
+     "Storms and volcanoes under way, from the Earth Observatory Natural Event Tracker.", "Market Map", "Every 30 minutes"),
+    ("CEPII, BACI", "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+     "What each country sells abroad and who buys it, 2024, reconciled by CEPII from UN Comtrade and published under the Etalab "
+     "Open Licence 2.0; shares worked out by Andra Markets.", "Market Map", "A fixed copy"),
+    ("Esri World Imagery Wayback", "https://livingatlas.arcgis.com/wayback/",
+     "Earlier versions of the satellite imagery and the day each photograph was taken. Imagery Esri, Vantor, Earthstar Geographics.",
+     "Market Map", "Live, in your browser"),
     ("U.S. Energy Information Administration", "https://www.eia.gov/electricity/gridmonitor/",
      "Electricity demand from the Hourly Electric Grid Monitor: the lower 48 states and the largest grids, "
      "daily for three years and hourly for the last 14 days.",
@@ -8138,7 +8148,7 @@ SEARCH_PAGE_TERMS = {
                      "moving average RSI MACD Bollinger compare world economy map GDP unemployment inflation debt IBEX 35 Euro Stoxx 50 "
                      "S&P 500 Nasdaq 100 EUR/USD Brent gold bitcoin indices currencies commodities bonds",
     "market-map/": "map satellite ports mines refineries pipelines LNG terminals airports oil gas fields shipping routes trade routes straits "
-                   "Hormuz Suez Panama Malacca chokepoints exchanges central banks chip plants steel coal power stations ships",
+                   "Hormuz Suez Panama Malacca chokepoints earthquakes storms volcanoes countries exports satellite photographs then and now exchanges central banks chip plants steel coal power stations ships",
     "contact/": f"contact email {CONTACT_EMAIL} write to us LinkedIn TikTok social media follow",
     "forum/": "forum chat group talk community discuss readers members messages",
     "fed-rates/": "Fed FOMC policy rate fed funds futures meeting probabilities yield curve Treasury 2s10s 3m10y "
@@ -8754,7 +8764,9 @@ def csp_policy(page_html):
     # nothing else of that host is opened to images.
     photos = f" {SUPABASE_URL}/storage/v1/object/public/avatars/" if "assets/forum.js" in page_html or "assets/account.js" in page_html else ""
     maps = sorted(set(re.findall(r"https://[a-z0-9.-]+", html.unescape(m.group(1))))
-                  | {"https://gibs.earthdata.nasa.gov"}) if (m := re.search(r'<meta name="hf-tiles" content="([^"]*)">', page_html)) else []
+                  | {"https://gibs.earthdata.nasa.gov"}
+                  # The Market Map's time machine: Esri's archive of its imagery and the day each photograph was taken.
+                  | ({"https://wayback.maptiles.arcgis.com", "https://metadata.maptiles.arcgis.com"} if "assets/market-map.js" in page_html else set())) if (m := re.search(r'<meta name="hf-tiles" content="([^"]*)">', page_html)) else []
     return "; ".join([
         "default-src 'self'",
         # Third-party scripts by exact path, not their whole host.

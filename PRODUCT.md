@@ -161,7 +161,10 @@ record. The daily note is one module among others, not the centrepiece.
 - Market Map (`market-map/`, owner-approved sketch and build, 25 Dec 2026): the ports, airports, refineries, LNG terminals,
   mines, fields, power stations, chip plants, exchanges and central banks that move markets, with pipelines, railways and thirty
   sea routes, over satellite imagery; filtered by market, with the ships a day through each strait, a route planner that closes
-  any passage and a measure. Every figure has its source and year; the places are read once (`data/market-map/README.md`).
+  any passage and a measure. Since 26 Dec 2026 also: earthquakes, storms, volcanoes and heat near the places; closing a strait over
+  all thirty routes; listed owners with their places; the last year day by day; what each country sells and to whom; turning a
+  country or a place off to see who depends on it; the reader's portfolio on the map (kept on the device); satellite photographs
+  back to 2009 or so; four stories; following a place by email (needs an account); and the map saved as an image. Every figure has its source and year; the places are read once (`data/market-map/README.md`).
 - FX (`fx/`): the agent's daily FX analysis after the US close (the dollar,
   G10 majors, emerging markets, rate differentials, levels, what is ahead),
   latest on top with an archive by date, shown only when its figure check

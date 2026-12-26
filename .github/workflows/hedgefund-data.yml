@@ -136,6 +136,18 @@ jobs:
         env:
           NASA_FIRMS_MAP_KEY: ${{ secrets.NASA_FIRMS_MAP_KEY }}
         run: python3 tools/orbit_data.py
+      - name: Earthquakes, storms and volcanoes
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 tools/events_data.py
+      # Emails to the readers who follow a place on the Market Map; without the secret it sends nothing.
+      - name: Market Map alerts
+        if: ${{ github.ref == 'refs/heads/main' }}
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          MAP_ALERTS_KEY: ${{ secrets.MAP_ALERTS_KEY }}
+        run: python3 tools/map_alerts.py
       - name: Night lights
         continue-on-error: true
         timeout-minutes: 8

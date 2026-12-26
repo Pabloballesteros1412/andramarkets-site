@@ -1,12 +1,13 @@
-"""Market Map (market-map/; owner-approved mock, 25 Dec 2026: docs/proposals/market-map-2.html): the ports, mines, refineries,
+"""Market Map (market-map/; owner-approved mocks, 25 and 26 Dec 2026: docs/proposals/market-map-2.html and market-map-3-src/): the ports, mines, refineries,
 pipelines, exchanges and sea routes that move markets, over satellite imagery, in the Markets group.
 
 The places and lines are kept in data/market-map/ (its README says where each comes from and when). What moves comes from the
 caches the rest of the site already reads: the transits of the 28 chokepoints and the ships from Hedge Fund Data's Ships, and
-commodity prices from the dashboards. Without them the page still opens: a strait then says "Data pending" and a price is left out.
+commodity prices from the dashboards, the listed owners' last close from the company pages, the earthquakes, storms and
+volcanoes of Now (tools/events_data.py) and the heat seen from space (tools/orbit_data.py). Without them the page still opens: a strait then says "Data pending" and a price is left out.
 
-The figures go out as scripts beside the page (the site publishes no data files): data.js comes with it, and lines.js, net.js and
-ships.js when they are first needed. assets/market-map.js draws them with MapLibre, the maps' own copy (assets/hf/vendor/).
+The figures go out as scripts beside the page (the site publishes no data files): data.js comes with it, and lines.js, net.js, ships.js,
+world.js and heat.js when they are first needed. assets/market-map.js draws them with MapLibre, the maps' own copy (assets/hf/vendor/).
 """
 import datetime as dt
 import hashlib
@@ -19,6 +20,9 @@ SLUG = "market-map"
 PRICES = ("Brent crude", "WTI crude", "Natural gas", "Gold", "Silver", "Copper", "Wheat", "Corn")
 # The reports the straits' cards open (data/reports/index.json).
 REPORTS = ("2026-190-shipping-still-at-war", "2026-146-oil-at-95", "2026-83-oil-shocks-compared", "2026-66-oil-gulf", "2026-188-food-and-farm")
+FRESH = 24  # hours: an older copy of the events or of the heat is left out, not shown as now
+NOW = '<span class="bd n"></span>'
+CLOSE = '<svg viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13"/></svg>'
 CHEVRON = '<svg class="c" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg>'
 
 
@@ -55,6 +59,29 @@ def prices(site, first, n):
     return out
 
 
+def fresh(copy):
+    """The copy, if it was fetched in the last day."""
+    try:
+        at = dt.datetime.strptime(copy["fetched"], "%Y-%m-%dT%H:%M:%SZ")
+    except (TypeError, KeyError, ValueError):
+        return None
+    return copy if dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - at < dt.timedelta(hours=FRESH) else None
+
+
+def owners(site):
+    """The listed owners: name, ticker, how the sources write them, and the last close where the site has a page for them."""
+    data = site.load_companies()
+    known = {site.co_slug(t): data["co"][t] for t in data["order"]} if data else {}
+    out = {}
+    for slug, (name, ticker, pattern) in read(site, "owners.json").items():
+        rec, px, move = known.get(slug), "", ""
+        if rec:
+            m = site.co_metrics(rec)
+            px, move = site.price_txt(m["price"], rec.get("currency") or "USD"), site.signed(m["chg_pct"], 2, "%")
+        out[slug] = [name, ticker, pattern, px, move, 1 if rec else 0]
+    return out
+
+
 def script(site, name, var, data):
     raw = (f"window.{var}=" + json.dumps(data, separators=(",", ":"), ensure_ascii=False) + ";\n").encode("utf-8")
     folder = site.OUT / SLUG
@@ -80,21 +107,38 @@ def pages(site):
         at = dt.datetime.strptime(ais["sampled"], "%Y-%m-%dT%H:%M:%SZ")
         late["ships"] = script(site, "ships.js", "MMSHIPS", {"at": f"{at.day} {at:%b %Y}, {at:%H:%M} UTC", "v": [v[:8] for v in ais["v"]]})
         counts["ship"] = len(ais["v"])
+    # What each country sells and its borders are half of the figures, so they come when a country is first needed.
+    ct = read(site, "countries.json")
+    late["world"] = script(site, "world.js", "MMWORLD", {
+        "ct": {k: {x: c[x] for x in ("x", "d", "g") if x in c} for k, c in ct["countries"].items()}, "dep": read(site, "trade.json")})
+    heat = fresh((hf.cache(site, "orbit.json") or {}).get("thermal"))
+    if heat:
+        late["heat"] = script(site, "heat.js", "MMHEAT", [[p[0], p[1], round(p[2])] for p in heat["points"]])
+    now = hf.cache(site, "events.json") or {}
+    events = [{k: v for k, v in e.items() if k not in ("id", "r")} for part in ("quakes", "storms") if fresh(now.get(part)) for e in now[part]["events"]]
+    back = read(site, "wayback.json")
     data = script(site, "data.js", "MMDATA", {
         "d0": first, "n": n, "last": f"{last.day} {last:%b}", "cp": cp, "px": prices(site, day0, n) if ships else {},
         "rep": {k: [index[k]["title"], f'{(d := dt.date.fromisoformat(index[k]["date"])).day} {d:%b %Y}'] for k in REPORTS if k in index},
         "places": read(site, "places.json"), "sea": read(site, "sea.json"), "cnt": counts, "late": late,
+        "ev": events, "iso": ct["names"], "ct": {k: [c["n"], c.get("t")] for k, c in ct["countries"].items()}, "co": owners(site),
+        "wb": back["releases"], "tm": back["then"],
         "img": {k: f"../assets/map-{k}.{x}?v={site.ver(f'map-{k}.{x}')}" for k, x in (("world", "jpg"), ("lanes", "webp"))}})
-    buttons = "".join(f'<button type="button" data-d="{k}" aria-expanded="false"><span>{t}</span>{CHEVRON}</button>'
-                      for k, t in (("m", "Market"), ("l", "Layers"), ("s", "Straits"), ("r", "Route")))
-    body = f"""<main id="main" class="mm">
+    buttons = "".join(f'<button type="button" data-d="{k}" aria-expanded="false"><span>{t}</span>{CHEVRON if k != "n" else NOW}</button>'
+                      for k, t in (("n", "Now"), ("p", "Portfolio"), ("m", "Market"), ("l", "Layers"), ("s", "Sea"), ("e", "Explore")))
+    body = f"""<main id="main" class="mm" data-league-api="{html.escape(site.SUPABASE_URL)}" data-league-key="{html.escape(site.SUPABASE_KEY)}">
 <div class="map" id="mm-map"></div>
 <p class="no">This map needs WebGL, which this browser has switched off.</p>
-<div class="bar gl"><h1>Market Map</h1><label class="sr"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input id="mm-q" type="search" placeholder="Search" aria-label="Search a place, a company or a country" autocomplete="off"></label>{buttons}<button type="button" data-d="d" aria-pressed="false">Measure</button></div>
+<div class="bar gl"><h1>Market Map</h1><label class="sr"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input id="mm-q" type="search" placeholder="Search" aria-label="Search a place, a company or a country" autocomplete="off"></label>{buttons}</div>
 <div class="dd gl" id="mm-dd"></div><aside class="cd gl" id="mm-cd" aria-live="polite"></aside>
-<div class="zm gl"><button type="button" data-z="1" aria-label="Zoom in"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></button><button type="button" data-z="-1" aria-label="Zoom out"><svg viewBox="0 0 16 16"><path d="M2 8h12"/></svg></button><button type="button" data-z="0" aria-label="The whole world"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2c-4 4-4 8 0 12M8 2c4 4 4 8 0 12"/></svg></button></div>
+<div class="zm gl"><button type="button" data-z="1" aria-label="Zoom in"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></button><button type="button" data-z="-1" aria-label="Zoom out"><svg viewBox="0 0 16 16"><path d="M2 8h12"/></svg></button><button type="button" data-z="0" aria-label="The whole world"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2c-4 4-4 8 0 12M8 2c4 4 4 8 0 12"/></svg></button>
+<button type="button" id="mm-ms" data-d="d" aria-label="Measure a distance" title="Measure a distance" aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M1.500 11L11 1.500 14.500 5 5 14.500zM4 8.500l1.500 1.500M6.500 6l1.500 1.500M9 3.500L10.500 5"/></svg></button><button type="button" id="mm-sv" aria-label="Save as an image" title="Save as an image"><svg viewBox="0 0 16 16"><path d="M8 2v8M4.500 7L8 10.500 11.500 7M2.500 13.500h11"/></svg></button></div>
 <div class="ft"><div translate="no"><span id="mm-sl"></span><div class="sc" id="mm-sc"></div></div><span id="mm-ll" class="n" translate="no"></span><span class="a">Imagery: {html.escape(hf.tiles()["att"].replace("Imagery ", ""))}</span></div>
-<div class="tip gl" id="mm-tip" translate="no"></div><div class="ms-b gl" id="mm-mb"><span id="mm-mt"></span><button type="button" id="mm-mc">Clear</button></div>
+<div class="tip gl" id="mm-tip" translate="no"></div>
+<div class="rp tm gl" id="mm-tm"><button type="button" class="pl" aria-label="Play"></button><div class="t"><p class="n"><span id="mm-tn" translate="no"></span><span id="mm-td" data-i18n-run></span></p><input type="range" id="mm-tr" min="0" value="0" aria-label="Photograph"><p class="y n"><span id="mm-ta" data-i18n-run></span><span id="mm-tz" data-i18n-run></span></p></div><button type="button" class="x2" aria-label="Close">{CLOSE}</button></div>
+<div class="pill gl" id="mm-pl"></div><div class="st-c gl" id="mm-st" aria-live="polite"></div>
+<div class="rp gl" id="mm-rp"><button type="button" class="pl" aria-label="Play"></button><div class="t"><p class="n"><span id="mm-rd" data-i18n-run></span><span id="mm-rh" data-i18n-run></span><span id="mm-rb2" data-i18n-run></span></p><input type="range" id="mm-rr" min="6" value="6" aria-label="Day"></div><button type="button" class="x2" aria-label="Close">{CLOSE}</button></div>
+<div class="ms-b gl" id="mm-mb"><span id="mm-mt"></span><button type="button" id="mm-mc">Clear</button></div>
 </main>"""
     v = site.ver
     head = (f'\n<link rel="stylesheet" href="../assets/hf/vendor/maplibre-gl.css?v={v("hf/vendor/maplibre-gl.css")}">'
@@ -103,5 +147,5 @@ def pages(site):
             f'\n<script src="{data}" defer></script>')
     return {f"{SLUG}/": site.shell(
         title="Market Map: Andra Markets",
-        desc="The ports, mines, refineries, pipelines, exchanges and sea routes that move markets, on a satellite map, with a route planner that closes any strait.",
-        body=body, home="../", base="../", path=f"{SLUG}/", footer=False, head=head, scripts=("hf/vendor/maplibre-gl.js", "market-map.js"))}
+        desc="The ports, mines, refineries, pipelines, exchanges and sea routes that move markets, on a satellite map, with what is happening near them now, what each country sells and what the world would lose without it.",
+        body=body, home="../", base="../", path=f"{SLUG}/", footer=False, head=head, scripts=("hf/vendor/maplibre-gl.js", "league-api.js", "market-map.js"))}

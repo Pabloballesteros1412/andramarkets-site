@@ -20,6 +20,7 @@ tools, an economic calendar, a daily close note, a research library, interview p
 - `tools/world_data.py`: fetches the World markets figures at deploy time (below).
 - `assets/world.js`: the World markets comparison radar.
 - `tools/page_market_map.py`, `assets/market-map.js`, `assets/market-map.css`, `data/market-map/`: Market Map (`market-map/`), over the MapLibre copy in `assets/hf/vendor/`.
+- `tools/events_data.py`, `tools/map_alerts.py` (in `hedgefund-data.yml`): the earthquakes, storms and volcanoes of the Market Map, and the alerts to the readers who follow a place (below, Market Map alerts).
 - `tools/ships_data.py`, `.github/workflows/hedgefund-data.yml`: Hedge Fund Data, Ships: IMF PortWatch chokepoint transits and a sample of the global AIS stream (Open Waters AIS, secret `OPENWATERS_API_KEY`; without it aisstream.io, secret `AISSTREAM_API_KEY`, which closes on 31 December 2026) every 30 minutes, into the Actions cache (`.cache/hf/`). No page reads it yet.
 - `tools/traffic_data.py` (same workflow, once a day): the world's ship traffic of one day behind Ships, from Global Fishing Watch (secret `GFW_API_TOKEN`), into `.cache/hf/traffic.json`; the build writes it to `hedge-fund-data/ships/traffic.js`. Its licence is CC BY-NC 4.0: before the site charges or carries advertising, ask them or drop the layer.
 - `tools/predictions_data.py`, `tools/jets_data.py`: Hedge Fund Data, Prediction markets (Polymarket and Kalshi, no key) and Jets (OpenSky, secrets `OPENSKY_CLIENT_ID` and `OPENSKY_CLIENT_SECRET`: every aircraft heard, the business jets among them by type, and the airfields they gather at; no owner or operator is kept), run by the same workflow into `.cache/hf/`.
@@ -645,6 +646,21 @@ bytes when nothing has changed (`forum_rev` counts the changes). These are
 database calls, not Edge Function calls, so they do not count against the
 500,000 a month. A reader can send 12 messages a minute at most. Deleting an
 account deletes its messages and reactions.
+
+### Market Map alerts
+
+A signed-in reader follows a place on the Market Map (twenty at most) and gets an email when an earthquake, a storm or an
+active volcano is near it, or when the ships through a strait fall by a fifth in a week. `docs/market-map.sql` holds the two tables
+and the functions the page calls (`map_follow`, `map_follows`); the Edge Function `map-alerts` (`supabase/functions/map-alerts/`,
+its words in `mail.js`, tested by `node --test supabase/functions/map-alerts/test/mail.test.js`) writes the emails through Brevo;
+`tools/map_alerts.py`, every half hour, tells it what is happening. Each thing is told once. Every email carries a link that stops them
+all with no sign-in. **Until these steps are done the page says "Following is not open yet." and nothing is sent:**
+
+1. SQL Editor: run `docs/market-map.sql`, then `docs/forum.sql` again (the data download gains the places followed; it needs the
+   tables of the first).
+2. Edge Functions, Secrets: `MAP_ALERTS_KEY` (a random text of 32 characters or more) and `BREVO_API_KEY`.
+3. Deploy: `supabase functions deploy map-alerts --no-verify-jwt`.
+4. GitHub, Settings, Secrets, Actions: `MAP_ALERTS_KEY`, the same text.
 
 ### One-time setup (Supabase web UI)
 

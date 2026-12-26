@@ -775,6 +775,11 @@ The whole screen is a satellite map; everything else is in dropdowns on one bar,
 - **Colour names a kind, never a move:** each kind of place has its icon and its hue inside a dark disc, each sea route the hue of its cargo. The chosen one fills with its hue. Red and green only on signed changes (ships a day against a year ago, prices).
 - **Names:** Inter, white with a dark edge; the ten great straits carry their name and their change. Fewer places show from afar, the largest first; the rest come with the zoom.
 - **Imagery:** Esri World Imagery and its names with `ARCGIS_API_KEY`, NASA Blue Marble without. `assets/map-world.jpg` stands under both, so the ground is never empty.
+- **The bar (owner-approved sketch, 26 Dec 2026: `docs/proposals/market-map-3-src/`):** Now with its count, Portfolio, Market, Layers, Sea (Straits, Route) and Explore (Turn off, Then and now, Stories, Countries, Companies). Measure and Save as an image are icons in the stack at the bottom right.
+- **Three more hues, each with one meaning:** pink `#ff9bd0` for an earthquake, a storm or a volcano and the count beside Now; orange `#ff8a3c` for heat seen from space; amber `#ffb340` for dependence on a country turned off, the fuller the more of a good it buys there, with the same amber in the card's bars. The country itself goes dark with a white outline and a cross. None of them is a rise or a fall.
+- **One thing at a time:** a country, a company, a story, the last year or the time machine clears the lines and the other places, and closing it gives the map back as it was. The last year, a story and the time machine are one strip at the foot: play, a slider, a close.
+- **The time machine:** Esri's archive, one photograph a year, each with the day it was taken; each fades over the last (650 ms, none with reduced motion) and it plays by itself only without reduced motion. The credit names Esri while it is open.
+- **What a figure may say:** shares are of measured trade in a named year; nothing is forecast, and near is never said to be hit.
 
 ### Research: the Moon and the bell curve (`research-map/`; owner-approved mock, 10 Dec 2026; it replaces the warm gold map of every section and its parts)
 The Markets front's language with its own body and sign. No lede, no parts: seven names, each a link to its section (2rem/700, -0.03em, ink-head, ink on hover).

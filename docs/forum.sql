@@ -451,6 +451,8 @@ language sql stable security definer set search_path = '' as $$
       'last_seen', (select s.at from public.forum_seen s where s.user_id = auth.uid()),
       'reports_sent', (select count(*) from public.forum_reports r where r.user_id = auth.uid())),
     'interviews', (select coalesce(jsonb_agg(to_jsonb(r) - 'user_id' order by r.created_at), '[]'::jsonb) from public.interview_reports r where r.user_id = auth.uid()),
+    -- The Market Map (docs/market-map.sql, to run before this file): the places the reader follows.
+    'market_map', (select coalesce(jsonb_agg(jsonb_build_object('place', w.name, 'lon', w.lon, 'lat', w.lat, 'since', w.created_at) order by w.created_at), '[]'::jsonb) from public.map_follows w where w.user_id = auth.uid()),
     -- The Portfolio monitor (docs/monitor.sql, to run before this file): everything but the broker's token, which must never leave the vault.
     'portfolio_monitor', jsonb_build_object(
       'brokers', (select coalesce(jsonb_agg(jsonb_build_object('broker', b.broker, 'kind', b.kind, 'added', b.added_at, 'changed', b.changed_at, 'holdings', b.book) order by b.added_at), '[]'::jsonb)
