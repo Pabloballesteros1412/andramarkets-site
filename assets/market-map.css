@@ -70,3 +70,4 @@ html,body{height:100%}body{overflow:hidden;background:#05080c}body>.space{displa
 .mm .gd{padding-top:12px}.mm .pf-q{display:block;margin:6px 0}.mm .pf-q input{width:100%;height:40px;border-radius:9px;border:0;padding:0 12px;background:rgba(255,255,255,.08);color:var(--ink);font:inherit}.mm .pf-q input:focus-visible{outline:2px solid #fff;outline-offset:1px}
 .mm .rp.tm .t p span+span{color:var(--ink)}.mm .rp.tm .t p.y{font-weight:400;font-size:.75rem;color:var(--ink3)}.mm .rp.tm .t p.y span+span{color:var(--ink3)}
 .mm .rp.wait .pl,.mm .rp.one .pl,.mm .rp.wait input,.mm .rp.one input,.mm .rp.wait .y,.mm .rp.one .y{display:none}
+.mm [data-fo]:disabled{opacity:.5;cursor:default}

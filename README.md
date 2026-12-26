@@ -654,13 +654,14 @@ active volcano is near it, or when the ships through a strait fall by a fifth in
 and the functions the page calls (`map_follow`, `map_follows`); the Edge Function `map-alerts` (`supabase/functions/map-alerts/`,
 its words in `mail.js`, tested by `node --test supabase/functions/map-alerts/test/mail.test.js`) writes the emails through Brevo;
 `tools/map_alerts.py`, every half hour, tells it what is happening. Each thing is told once. Every email carries a link that stops them
-all with no sign-in. **Until these steps are done the page says "Following is not open yet." and nothing is sent:**
+all with no sign-in. **Until these steps are done Follow is off, the place's card says "Email alerts, coming soon." and nothing is sent:**
 
 1. SQL Editor: run `docs/market-map.sql`, then `docs/forum.sql` again (the data download gains the places followed; it needs the
    tables of the first).
 2. Edge Functions, Secrets: `MAP_ALERTS_KEY` (a random text of 32 characters or more) and `BREVO_API_KEY`.
 3. Deploy: `supabase functions deploy map-alerts --no-verify-jwt`.
 4. GitHub, Settings, Secrets, Actions: `MAP_ALERTS_KEY`, the same text.
+5. `assets/market-map.js`: `ALERTS=true`, which turns Follow on.
 
 ### One-time setup (Supabase web UI)
 

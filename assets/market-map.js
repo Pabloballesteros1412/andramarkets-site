@@ -426,7 +426,7 @@ function xfind(q){var m=function(s){s=s.toLowerCase();return s.indexOf(q)===0||s
 function choose(i,stay){var keep=i&&(X.co||X.ct||X.ev),k=X.co?'co':X.ct?'ct':'ev';if(!i){X.co=X.ct=X.ev=X.off=null;OFF={}}if(X.tm&&i)tmoff();if(X.st&&i)story(null);if(X.rp&&i)replay(false);choose0(i,stay);if(!i||i.g)return;var c=$('#mm-cd');
  if(keep){var b=document.createElement('button');b.className='bk';b.dataset.bk=k;b.setAttribute('translate','no');b.textContent='\u2039 '+(k==='ct'?land(X.ct.n):X[k].n);c.insertBefore(b,c.children[1])}
  if(i.t==='ship')return;var h='';if(i.o&&i.o.length)h+=sec('Listed owner',i.o.map(corow2).join(''),1);
- h+='<div class="ch" style="padding-top:12px">'+(i.t==='strait'&&PSN[i.d.nm]?'<button data-sh="'+PSN[i.d.nm]+'" aria-pressed="'+!!X.shut[PSN[i.d.nm]]+'">Close it</button>':'')+(TMK[i.t]?'<button data-tm="'+i.i+'">Go back in time</button>':'')+(weigh(i)?'<button data-w="'+i.i+'" aria-pressed="false">Turn it off</button>':'')+'<button data-fo="'+i.i+'" aria-pressed="'+!!FOL[i.i]+'">'+(FOL[i.i]?'Following':'Follow')+'</button></div><p class="s" id="mm-fn"></p><div id="mm-w"></div>';
+ h+='<div class="ch" style="padding-top:12px">'+(i.t==='strait'&&PSN[i.d.nm]?'<button data-sh="'+PSN[i.d.nm]+'" aria-pressed="'+!!X.shut[PSN[i.d.nm]]+'">Close it</button>':'')+(TMK[i.t]?'<button data-tm="'+i.i+'">Go back in time</button>':'')+(weigh(i)?'<button data-w="'+i.i+'" aria-pressed="false">Turn it off</button>':'')+'<button data-fo="'+i.i+'"'+(ALERTS?'':' disabled')+' aria-pressed="'+!!FOL[i.i]+'">'+(FOL[i.i]?'Following':'Follow')+'</button></div><p class="s" id="mm-fn">'+(ALERTS?'':'Email alerts, coming soon.')+'</p><div id="mm-w"></div>';
  var s=c.lastElementChild,d=document.createElement('div');d.innerHTML=h;c.insertBefore(d,c.querySelector('details')||s)}
 function corow2(o){return'<button class="rw" data-co="'+o.s+'"><b translate="no">'+esc(o.n)+'<small>'+esc(o.k)+'</small></b><span class="n" translate="no">'+(o.px?esc(o.px)+' <span class="'+(o.ch[0]==='+'?'up':/^[\u2212-]/.test(o.ch)?'down':'')+'">'+esc(o.ch)+'</span>':'')+'</span></button>'}
 /* -- the picture: the map as it stands, signed -- */
@@ -459,12 +459,14 @@ function extra(d,b){if(more(d,b))return true;if(d.ev!=null){sheet('ev',EV.filter
  else return false;return true}
 /* -- following a place: kept in the reader's account (docs/market-map.sql), which gets an email when something happens there -- */
 var LG=window.AndraLeague,signed=!!(LG&&LG.ready&&LG.signed()),FKEY={};
+/* Follow stays off, with a line saying so, until the alerts are set up (README, Market Map alerts). Then: true. */
+var ALERTS=false;
 function fkey(i){return i.t+':'+i.x.toFixed(3)+','+i.la.toFixed(3)}
 function fsay(h){var e=$('#mm-fn');if(e)e.innerHTML=h}
 function follow(i,b){if(!signed){fsay('<a href="../account/">Sign in</a> to follow a place and get an email when something happens there.');return}
  var on=!FOL[i.i];b.disabled=true;LG.rpc('map_follow',{place:fkey(i),name:i.t==='strait'?i.d.nm:i.n,lon:i.x,lat:i.la,follow:on,lang:(document.documentElement.lang||'en').slice(0,2)}).then(function(j){b.disabled=false;if(!j||!j.ok){fsay(j&&j.error==='full'?'You already follow 20 places, the most there is room for.':j&&j.error==='offline'?'No connection. Try again.':'Following is not open yet.');return}
   if(on)FOL[i.i]=1;else delete FOL[i.i];b.setAttribute('aria-pressed',on);b.textContent=on?'Following':'Follow';fsay(on?(i.t==='strait'?'An email if its ships a day fall by a fifth in a week, or if a storm, an earthquake or an active volcano is near.':'An email if a storm, an earthquake or an active volcano is near.'):'')})}
-if(signed)LG.rpc('map_follows',{}).then(function(j){if(!j||!Array.isArray(j.places))return;IT.forEach(function(i){FKEY[fkey(i)]=i.i});j.places.forEach(function(k){if(FKEY[k]!=null)FOL[FKEY[k]]=1})});
+if(ALERTS&&signed)LG.rpc('map_follows',{}).then(function(j){if(!j||!Array.isArray(j.places))return;IT.forEach(function(i){FKEY[fkey(i)]=i.i});j.places.forEach(function(k){if(FKEY[k]!=null)FOL[FKEY[k]]=1})});
 /* the link at the foot of an alert: #stop=<reader>.<proof> */
 (function(){var m=/^#stop=([0-9a-f-]{36}\.[0-9a-f]{64})$/.exec(location.hash);if(!m||!LG)return;var p=$('#mm-pl');p.classList.add('on');p.innerHTML='<span>Stop every email about the places you follow?</span><button type="button" data-stop="1">Stop them</button>';p.addEventListener('click',function(e){if(!e.target.closest('[data-stop]'))return;LG.open('map-alerts',{action:'stop',key:m[1]}).then(function(j){p.innerHTML='<span>'+(j&&j.ok?'Done. You will get no more emails.':'That did not work. Try again later.')+'</span>'})})})();
 function inside(p){return inside1(p)||inside1([p[0]+360,p[1]])||inside1([p[0]-360,p[1]])}
