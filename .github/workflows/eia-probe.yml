@@ -14,26 +14,17 @@ jobs:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: |
           cat > p.py <<'P'
-          import os, urllib.request, urllib.error, urllib.parse, re
-          K = os.environ["EIA_API_KEY"]; k = K.strip()
-          print("KEY shape", len(K), len(k), bool(re.fullmatch(r"[A-Za-z0-9]{40}", k)))
-          A = "https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?frequency=daily&data[0]=value&facets[respondent][]=US48&length=2"
-          def go(name, url, ua="Mozilla/5.0 (compatible; AndraMarketsSite/1.0)"):
-              try:
-                  r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"}), timeout=40); c, h, b = r.status, r.headers, r.read(500)
-              except urllib.error.HTTPError as e: c, h, b = e.code, e.headers, e.read(500)
-              except Exception as e: print("TEST", name, repr(e).replace(k, "KEY")); return
-              t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", b.decode("utf-8", "replace"))).replace(k, "KEY")
-              print("TEST", name, c, "| server", h.get("Server"), "| type", h.get("Content-Type"), "|", t[:260])
-          enc = lambda u: u.replace("[", "%5B").replace("]", "%5D")
-          go("real key", enc(A) + "&api_key=" + urllib.parse.quote(k))
-          go("real key, site agent", enc(A) + "&api_key=" + urllib.parse.quote(k), "AndraMarketsSite/1.0")
-          go("fake key", enc(A) + "&api_key=x")
-          go("no key", enc(A))
-          go("DEMO_KEY", enc(A) + "&api_key=DEMO_KEY")
-          go("real key, other data", "https://api.eia.gov/v2/petroleum/?api_key=" + urllib.parse.quote(k))
-          go("grid monitor page", "https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/US48/US48")
-          go("grid monitor csv", "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv")
-          go("bulk", "https://www.eia.gov/opendata/bulk/manifest.txt")
+          import csv, io, json, urllib.request, collections, time
+          t0 = time.time()
+          r = urllib.request.urlopen(urllib.request.Request("https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv", headers={"User-Agent": "AndraMarketsSite/1.0"}), timeout=120)
+          b = r.read(); print("TEST size", len(b), "modified", r.headers.get("Last-Modified"), round(time.time() - t0, 1), "s")
+          rows = csv.DictReader(io.StringIO(b.decode("utf-8-sig"))); cols = None; out = []
+          for x in rows:
+              if cols is None: cols = list(x); print("TEST cols", cols[:20], [c for c in cols if "Region" in c or "Demand" in c])
+              if x["Data Date"][:2] in ("11", "12"):
+                  out.append([x["Balancing Authority"], x["UTC Time at End of Hour"], x["Demand (MW)"], x["Demand (MW) (Imputed)"], x["Demand (MW) (Adjusted)"], x.get("Region", "")])
+          print("TEST rows", len(out), out[0], out[-1]); json.dump(out, open("eia.json", "w"))
           P
           python3 p.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with: {name: eia, path: eia.json, retention-days: 1}
