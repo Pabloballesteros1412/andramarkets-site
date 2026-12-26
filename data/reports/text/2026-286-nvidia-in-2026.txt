@@ -746,12 +746,12 @@ billion, a margin inside 71% to 72%, a first word on fiscal 2028 and, for the fi
 fresh opinion on the controls. Before then the Anthropic loan, the Nscale financing and the first
 quarter’s budgets at the four hyperscalers will show whether the customers can keep paying. What
 would change our view is a restatement, a second change of chief executive or an April-quarter guide
-below the roughly $121 billion the January quarter implies on 13 weeks. Short of those, we would own
-Nvidia at this price, below 15 times earnings, as the cheapest way to own the build-out, but sized for
-headlines: the shares have moved by more than 5% on 16 days this year, and most of the largest falls
-since October came from the company’s own governance, not from its customers. Disclosure: Andra
-Markets prepares its research with the assistance of Claude, developed by Anthropic, a customer of
-Nvidia named in this report.
+below the roughly $121 billion the January quarter implies on 13 weeks. Short of those, Nvidia at this
+price, below 15 times earnings, looks the cheapest part of the build-out, but it is exposed to headlines:
+the shares have moved by more than 5% on 16 days this year, and most of the largest falls since October
+came from the company’s own governance, not from its customers. Disclosure: Andra Markets prepares
+its research with the assistance of Claude, developed by Anthropic, a customer of Nvidia named in this
+report.
 Exhibit E. The calendar for Nvidia shares
 
 Date
@@ -806,7 +806,7 @@ Sources: NVIDIA 8-K and 10-Q; Andra Markets 2026-149 (BIS rule) and 2026-178; Bl
 announced.
 
 reading: the business doubled and the price halved. the discount is for
-governance, not demand; own it below 15 times earnings, sized for the
+governance, not demand; it looks cheap below 15 times earnings, with
 headlines still to come
 Methodology and Source Notes
 Method. This report is based on NVIDIA’s CFO commentaries and results releases for fiscal 2026 and 2027 (8-K exhibits 99.1 and

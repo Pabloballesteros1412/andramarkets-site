@@ -699,10 +699,10 @@ calendar. Company dates are expected, not yet confirmed.
 prefer equal
 weight into 2027
 
-Own the index, mind the top
+The index is sound, the top is heavy
 
 The S&P 500 is less concentrated than at any point in our eighteen-month series, because its largest
-members fell, and a market led by falling giants is a fragile one. We would keep an equal-weight tilt
+members fell, and a market led by falling giants is a fragile one. We prefer the equal-weight index
 into 2027, because both conditions that favour it, rising rates and a split among the leaders, are still in
 place, and because it has carried a third less volatility than the cap-weighted index since October. We
 would not call the end of the large companies’ dominance: Apple, Lilly and Amazon are near their

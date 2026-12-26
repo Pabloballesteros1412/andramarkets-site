@@ -753,13 +753,13 @@ prefer:
 banks, insurers,
 buyback payers
 
-Own the buyers, not the currency
+The buyers, not the currency
 
 Japan ends 2026 as two markets. One, led by chips and SoftBank, priced an AI boom and has lost a
 fifth of its value since June; the other, made of banks, insurers, trading houses and defensives, has
 gained on rising rates and on companies buying their own shares. We prefer the second into 2027: the
 Bank of Japan is still raising rates, the buyback authority is in place, and the weak yen is no longer a
-reason to own exporters. The Nikkei is the riskier index of the two, because of what it holds. The risk
+reason to like exporters. The Nikkei is the riskier index of the two, because of what it holds. The risk
 to this view is a sharp yen rally, from intervention or from a US slowdown, which in August 2024 hit
 banks as hard as exporters; a second is that foreign selling, five weeks old, outruns the companies.
 Exhibit E. The calendar for Japanese shares
@@ -812,8 +812,8 @@ JAPAN’S TWO MARKETS
 risk: a sharp
 yen rally
 
-reading: own the domestic winners and the buyback payers, not the yen
-trade. the Nikkei is the riskier index
+reading: we prefer the domestic winners and the buyback payers to the
+yen trade. the Nikkei is the riskier index
 Methodology and Source Notes
 Method. Index levels are Yahoo Finance closes for the Nikkei 225; the Topix line in Exhibit 1 is the Amova Topix exchange-traded
 fund, which tracks the index before dividends, and the Topix closes in the text are from JPX data via Investing.com (14 December)

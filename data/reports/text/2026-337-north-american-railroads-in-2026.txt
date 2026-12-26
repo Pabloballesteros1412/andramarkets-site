@@ -889,10 +889,10 @@ peak and intermodal has momentum. The merger is the larger variable. We still th
 conditions heavier than the railroads have offered is the likeliest result (2026-203), and Decision No.
 55 makes it harder for Union Pacific to argue that shippers who oppose it have nothing to fear. At a
 14.5% spread, Norfolk Southern pays less for that risk than two weeks ago. We prefer CSX, which
-benefits from almost any condition and from the cycle, hold Union Pacific for its operating ratio, and
-would leave the Norfolk Southern spread to arbitrage desks until the Justice Department speaks in
-January. The risk is a recession in goods that takes the 2026 volume gains back, or a USMCA dispute
-that closes the border trade CPKC depends on.
+benefits from almost any condition and from the cycle, value Union Pacific for its operating ratio, and
+leave the Norfolk Southern spread to arbitrage desks until the Justice Department speaks in January. The
+risk is a recession in goods that takes the 2026 volume gains back, or a USMCA dispute that closes the
+border trade CPKC depends on.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -901,7 +901,7 @@ NORTH AMERICAN RAILROADS IN 2026
 5 OF 6
 
 prefer CSX;
-hold UNP
+UNP neutral
 
 Exhibit G. What the railroads have told investors
 
@@ -1020,8 +1020,8 @@ Sources: STB decisions in FD 36873; Congressional Research Service; Andra Market
 fourth-quarter dates.
 
 reading: traffic and pricing favour rail into 2027; the merger is a
-matter of conditions, and the board is in no hurry. prefer csx, hold
-union pacific, watch the 8 and 15 january filings
+matter of conditions, and the board is in no hurry. prefer csx, neutral
+on union pacific, watch the 8 and 15 january filings
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026; returns are price returns. The merger spread is one Union
 Pacific share plus $88.82 over Norfolk Southern’s price, minus one, and implied probabilities ignore dividends and the time value of

@@ -770,19 +770,19 @@ BEVERAGES IN 2026
 5 OF 6
 
 7.0 Our Reading
-own KO, KDP;
+prefer KO, KDP;
 PEP: the
 recovery case
 
-Own volume, buy the fix
+Volume, then the fix
 
 The year confirmed that soft drinks are a volume business again. Coca-Cola has earned its premium by
 selling more cases in every region but the United States, and with comparable EPS rising at least 11%
-we would keep it, even at 28 times. Keurig Dr Pepper is our preferred buy: its US drinks grow at a
+we prefer it, even at 28 times. Keurig Dr Pepper is our preferred buy: its US drinks grow at a
 double-digit pace, the split should let the market price them apart from coffee, and at under 15 times
 earnings it is cheap for that growth. PepsiCo is the recovery case: at 16.7 times and 4.2% the price
 assumes no change, and a new chief executive or a refranchising plan in February would be one.
-Monster is a fine business at a full price. We would wait on Celsius until the CELSIUS brand stops
+Monster is a fine business at a full price. We are cautious on Celsius until the CELSIUS brand stops
 shrinking. The risks are a further rise in aluminium and fuel, which hits the energy makers hardest, and
 a fall in Treasury yields, which would help PepsiCo’s yield most. The bottlers, up 28% to 46%, have
 already priced the volume.
@@ -864,6 +864,6 @@ BEVERAGES IN 2026
 
 6 OF 6
 
-avoid CELH
+CELH weak
 until the brand
 stops falling

@@ -31,17 +31,61 @@
 @media(max-width:860px){.bar .gear{display:none}}
 @media(max-width:520px){.site-header .gear{display:none}}
 
-/* A page inside a pane of Split screen (html.in-pane, set in the head before the first paint) is the whole site. Its gear is the only
-   way to change the panes, so it is there at every width, with Split screen first: a pane is often too low for the whole menu. */
-html.in-pane .bar .gear,html.in-pane .site-header .gear,html.in-pane .gear__part--split{display:block}
-html.in-pane .gear__menu{display:flex;flex-direction:column;width:min(352px,calc(100vw - 24px));max-height:calc(100vh - 76px)}
+.gear__part--go{display:none}.gear__full{display:none}
+
+/* A page inside a pane of Split screen (html.in-pane, set in the head before the first paint) has the pane for itself (owner,
+   26 Dec 2026: "quita la cabecera y cambia las paginas para que cuadren a pantalla completa"): no header, only the gear in the
+   corner, with the panes, the sections and the search in its menu. */
+html.in-pane{--nav-h:0px;color-scheme:dark;scrollbar-width:thin;scrollbar-color:rgba(242,243,243,.24) transparent}
+html.in-pane *{scrollbar-width:thin;scrollbar-color:rgba(242,243,243,.24) transparent}
+html.in-pane body{overflow-x:clip}
+html.in-pane .site-header,html.in-pane header.bar{position:static;display:block;height:0;min-height:0;padding:0;border:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;opacity:1;animation:none;transform:none}
+html.in-pane .site-header .wrap{display:block;height:0;padding:0}
+html.in-pane .site-header .wrap>:not(.gear),html.in-pane header.bar>:not(.gear),html.in-pane .rail,html.in-pane .sheet{display:none}
+html.in-pane :is(.site-header .gear,.bar .gear,.gear--pane){display:block;position:fixed;z-index:60;top:8px;right:14px;margin:0}
+html.in-pane .gear__btn{width:40px;height:40px;border-radius:50%;background:rgba(6,9,11,.72);box-shadow:inset 0 0 0 1px rgba(242,243,243,.16);color:#f2f3f3}
+html.in-pane .gear__menu{position:fixed;top:56px;right:14px;display:flex;flex-direction:column;width:min(352px,calc(100vw - 28px));max-height:calc(100vh - 70px);background:linear-gradient(135deg,rgba(60,62,64,.72),rgba(24,26,28,.8) 46%,rgba(34,36,38,.76))}
 html.in-pane .gear__menu>*{flex:none}
-html.in-pane .gear__part--split{order:-1;margin:0 0 10px;padding-bottom:10px;border-top:0;border-bottom:1px solid rgba(242,243,243,.2)}
-html.in-pane .gear__part--split p{padding-top:4px}
-@media(max-width:860px){html.in-pane .bar{gap:8px}html.in-pane .bar .gear{margin:0 0 0 auto}}
-/* a narrow pane: the menu hangs from the bar, not from the gear, so it never leaves the pane */
-@media(max-width:520px){html.in-pane .gear{position:static}html.in-pane .gear__menu{right:12px;top:calc(100% + 4px)}html.in-pane .site-header .wrap{position:relative}}
-@media(max-width:420px){html.in-pane .site-header .wrap{gap:0}html.in-pane .site-header .gear__btn{width:38px}}
-/* the homepage's and the account page's menu starts under the bar and scrolls: a pane is lower than a phone */
-html.in-pane .sheet{inset:64px 0 0;justify-content:flex-start;overflow:auto;padding-block:8px 28px;box-shadow:0 -64px 0 #000}
-html.in-pane .sheet>*{flex:none}
+html.in-pane .gear__part--split,html.in-pane .gear__part--go{display:block;order:-1;margin:0 0 10px;padding-bottom:10px;border-top:0;border-bottom:1px solid rgba(242,243,243,.2)}
+html.in-pane .gear__part--split{order:-2}
+html.in-pane :is(.gear__part--split,.gear__part--go) p{padding-top:4px}
+.gear__full,.gear__find{min-height:40px;margin:0;padding:0;border:0;background:none;color:rgba(242,243,243,.88);font:inherit;text-align:left;cursor:pointer}.gear__full b{font-weight:400}
+html.in-pane .gear__full{display:block}:is(.gear__full,.gear__find):hover{color:#fff}:is(.gear__full,.gear__find):focus-visible{outline:1px solid #f2f3f3;outline-offset:4px}
+.gear.is-whole .gear__full b:first-child,.gear:not(.is-whole) .gear__full b+b{display:none}
+/* the page: a small title at the top, two lines of introduction, and the figure in the rest of the pane */
+html.in-pane .page:not(.lv):not(.term-page){padding-top:16px}
+html.in-pane .page__head,html.in-pane .cw__head{margin-top:0;padding-top:0;padding-bottom:12px;margin-bottom:12px}
+html.in-pane .page .page__title{margin:0 0 4px;font-size:1.5rem;line-height:1.15}
+html.in-pane .page__head .lede{display:-webkit-box;overflow:hidden;max-width:none;margin:0 0 6px;padding-right:48px;font-size:.9375rem;line-height:1.45;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+html.in-pane .page__head .note__meta{margin-block:0 6px}
+html.in-pane .page :is(.nr,.rw-seis,.cb-map,.dash-wall,.fr-night){height:max(420px,calc(100vh - 84px));min-height:0;margin-top:0}
+html.in-pane .page .cb-map{height:max(560px,calc(100vh - 20px));margin-top:-3.5rem}
+html.in-pane .term-page .term{min-height:0}
+/* Hedge Fund Data's screens: their own bar leaves the corner to the gear */
+.gear--pane{display:none}
+html.in-pane .top.glass{right:66px}html.in-pane .top.glass>*{padding-inline:11px}html.in-pane:has(.top.glass) .gear--pane{top:16px}
+html.in-pane .cx-open{position:sticky;right:56px;z-index:2;flex:none;background:#070b0d}
+html.in-pane .top .cx-open{right:0;background:none}
+html.in-pane .term .top{padding-right:62px}
+html.in-pane .page .cg:not(.ch__globe){height:max(400px,calc(100vh - 96px));margin-top:0}
+html.in-pane .cb-map .lib-map__down{display:none}
+html.in-pane .fm-top{padding-right:66px}
+html.in-pane .page.uni .uni__hint{display:none}
+/* Liquidations: the figures and the live chart in one pane */
+html.in-pane .lq__stats{margin-top:0}html.in-pane .lq__grid{margin-top:8px}html.in-pane .lq__last{margin-top:8px}
+html.in-pane .lq__c{height:max(260px,calc(100vh - 330px));min-height:0}
+html.in-pane .term>.tick>*{flex:none}html.in-pane .term>.tick .go{position:sticky;bottom:6px;z-index:2}
+/* the terminal keeps its desk in a pane: list, chart and ticket at once, without the depth of the book */
+@media(min-width:880px) and (max-width:1100px){
+html.in-pane .term,html.in-pane .term.max{height:100vh;min-height:0;grid-template-rows:40px 30px minmax(0,1fr) 24px;grid-template-columns:208px minmax(0,1fr) 232px;grid-template-areas:"top top top" "cmd cmd cmd" "left mid tick" "stat stat stat"}
+html.in-pane .term .book{display:none}
+html.in-pane .term .top{flex-wrap:nowrap}html.in-pane .term .ttape{display:none}
+html.in-pane .term .chartrow{flex:1;height:auto;min-height:0}
+html.in-pane .term .stat{flex-wrap:nowrap;height:24px;padding:0 10px;overflow:hidden}
+html.in-pane .term>:is(.left,.tick){overflow:auto}
+}
+@media(max-height:760px){html.in-pane .term:not(.rev-open):not(.dv-open) .blot{height:112px}html.in-pane .term .ov h2{font-size:26px}html.in-pane .term .ov p{margin-bottom:10px}}
+@media(max-height:600px){html.in-pane .term:has(.ov:not([hidden])):not(.rev-open):not(.dv-open) .blot{height:26px}html.in-pane .term .ov :is(.eb,.len){display:none}html.in-pane .term .ov h2{font-size:22px}}
+@media(max-width:999px){html.in-pane .uni__soon{display:none}}
+/* Crypto's map: the globe and its ten sections in the pane */
+@media(min-width:900px){html.in-pane .ch{height:max(420px,calc(100vh - 28px))}html.in-pane .cg.ch__globe,html.in-pane .ch nav{top:44px}html.in-pane .ch__list{row-gap:clamp(0px,calc(6vh - 22px),30px)}}

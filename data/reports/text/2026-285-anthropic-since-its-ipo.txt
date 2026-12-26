@@ -824,11 +824,11 @@ million shares fall due on 5 and 19 January and 2 February, and the large releas
 results, whose date Anthropic has not set. The second is financing: whether the $17 billion loan is
 signed, on what terms and with how much of Nvidia’s support, and whether Nscale closes the funding
 for its campus in the first quarter as it expects. The third is the first report as a public company: a runrate above $90 billion at the end of December, with the operating margin back above zero, would
-answer the question the valuation asks. We would not chase the stock into the unlocks. Anthropic is the
-strongest business among the year’s listings and its revenue still compounds, but at 24 times run-rate,
-with most of its shares still locked up and about $70 billion of compute due in a year, we would rather
-buy after the annual results and the release that follows them. Disclosure: Andra Markets prepares its
-research with the assistance of Claude, developed by Anthropic, the subject of this report.
+answer the question the valuation asks. The unlocks are a risk to the stock. Anthropic is the strongest
+business among the year’s listings and its revenue still compounds, but at 24 times run-rate, with most
+of its shares still locked up and about $70 billion of compute due in a year, we are neutral until the
+annual results and the release that follows them. Disclosure: Andra Markets prepares its research with
+the assistance of Claude, developed by Anthropic, the subject of this report.
 Exhibit E. The calendar for Anthropic shares
 
 Date
@@ -880,8 +880,8 @@ Sources: Anthropic final prospectus (lock-up schedule); Bloomberg (Nscale, the l
 are not yet announced.
 
 reading: the best listing of the year and a business still compounding,
-priced at 24 times run-rate with the supply still to come. hold, and buy
-after the first results and the release that follows
+priced at 24 times run-rate with the supply still to come. neutral until
+the first results and the release that follows
 Methodology and Source Notes
 Method. This report is based on Anthropic’s final prospectus (Form 424B4 dated 18 November 2026) and Form 8-K of 25 November
 2026 via SEC EDGAR, for revenue, operating income, net loss, cash, committed spending, the run-rate at 30 September and 31

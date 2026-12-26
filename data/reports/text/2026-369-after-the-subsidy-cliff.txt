@@ -865,16 +865,16 @@ Elevance
 what would
 change it
 
-Buy visibility, not the trough
+Visibility over the trough
 
 The subsidy cliff turned out to be a manageable hit, absorbed by repricing at the insurers and by
 volume and buybacks at the hospitals. The market has rewarded both, and the hospital basket ends the
 year at its high. Our reading is that the easy part is priced. We prefer HCA and Elevance: HCA because
 its payer-mix loss is now in the base and the political risk to hospital funding has fallen with the new
-Congress; Elevance because it is the only insurer with a 2027 number and trades at 13 times it. We
-would wait for the January and February guides before buying the Medicaid specialists, Centene and
-Molina, whose 2026 is a trough but whose members are about to face work checks and eligibility
-reviews every six months.
+Congress; Elevance because it is the only insurer with a 2027 number and trades at 13 times it. The
+January and February guides are the test for the Medicaid specialists, Centene and Molina, whose
+2026 is a trough but whose members are about to face work checks and eligibility reviews every six
+months.
 Two things would change this. A bipartisan deal in the new Congress to restore part of the credits
 would help hospitals and exchange insurers at once, Centene and Tenet most. A faster fall in Medicaid
 than the 6% of this year, as work requirements bite in 2027, would hurt the Medicaid insurers and
@@ -882,8 +882,8 @@ hospitals in expansion states, and is the risk we weight most. A final CRUSH rul
 would weigh on Humana and CVS more than on the Medicaid names.
 
 reading: the cliff was absorbed, and priced. prefer hca and elevance for
-visibility; wait for the 2027 guides before buying centene or molina into
-the medicaid checks
+visibility; the 2027 guides test centene and molina ahead of the medicaid
+checks
 Methodology and Source Notes
 Method. Company figures come from results and guidance filed as Forms 8-K on SEC EDGAR: HCA (27 January, 14 July, 27
 October 2026), Tenet (February and 29 October), Humana (11 February, 6 November, 1 December), CVS Health (10 February, 4
@@ -911,5 +911,5 @@ AFTER THE SUBSIDY CLIFF
 
 6 OF 6
 
-Medicaid: wait
-for guides
+Medicaid: guides
+decide

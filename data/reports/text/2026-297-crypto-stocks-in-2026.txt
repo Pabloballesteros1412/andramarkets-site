@@ -859,12 +859,12 @@ Hut 8, HOOD
 two ways
 to be wrong
 
-Own the contracts, not the coin
+The contracts, not the coin
 
 Crypto stocks fell further than bitcoin because their earnings and funding move with its price, and we
 see no sign of a turn: November’s volumes were lower again and Strategy’s weekly filings still show
 more money going into its preferred than into the coin. Since the third-quarter results the landlords
-have risen and the coin proxies have fallen (Exhibit 6). We would own the businesses that have made
+have risen and the coin proxies have fallen (Exhibit 6). We prefer the businesses that have made
 themselves less dependent on it: Riot and Hut 8, whose long leases with AI developers are signed and,
 in Riot’s case, need no new equity, and Robinhood, where crypto is now under a tenth of revenue.
 Coinbase is the best-placed exchange and is gaining share, but its earnings follow retail volume, which
@@ -877,8 +877,8 @@ a tenant that cuts its AI spending would hit stocks priced on contracts years ou
 shown. A break below the 5 December low would test Coinbase’s profits and Strategy’s funding
 together.
 
-reading: the coin halved and its proxies did worse. own the landlords
-with funded leases and robinhood; treat strategy and coinbase as
+reading: the coin halved and its proxies did worse. we prefer the
+landlords with funded leases and robinhood; strategy and coinbase are
 bitcoin calls
 Methodology and Source Notes
 Method. This report is based on third-quarter 2026 results releases and presentations (8-K exhibits via SEC EDGAR) of Coinbase,

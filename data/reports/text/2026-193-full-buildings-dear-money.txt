@@ -566,9 +566,9 @@ Jan 2026
 
 Apr 2026
 
-Jul 2026
-
 Oct 2026
+
+Jul 2026
 
 Sources: Federal Reserve H.15 via FRED (DGS10), to 10 December 2026; Yahoo Finance daily closes for Digital Realty.
 
@@ -680,7 +680,7 @@ usual are Andra Markets expectations, not announced dates.
 
 5.0 Our Reading
 
-Own the landlords, not the leverage
+The landlords, not the leverage
 
 Data centres are the tightest property market in America and the hardest to finance at the margin.
 Those two facts are less contradictory than they look: scarcity of power and space protects the owners

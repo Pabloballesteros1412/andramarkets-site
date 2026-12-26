@@ -768,7 +768,7 @@ The first test comes in early January, when Airbus publishes its deliveries for 
 850 and 890 meets the target; the analysts quoted by Travel Extra expect the low half of that. Then
 come the full-year results and the 2027 guide in February, where we will look for the A320 rate path,
 any change in Pratt’s engine commitments, the cash flow and whether the A350 still reaches 12 a
-month in 2028. We hold the shares. Airbus has the stronger order book, the better balance sheet and the
+month in 2028. We are neutral. Airbus has the stronger order book, the better balance sheet and the
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -776,15 +776,15 @@ AIRBUS IN 2026
 
 5 OF 6
 
-hold; buy
-under €185
+neutral: €185 is
+19x
 
 more profitable defence business of the two planemakers, and the buyback supports the price. But a
 2026 that ends below 850 would cut the cash flow and push the 2029 plan back, and the multiple
-leaves little room for that. We would add below about €185, near 19 times the 2026 EBIT guide, or on
-a 2027 guide that shows the A320 ramp intact and the cash conversion near one. Brokers are split:
-Morgan Stanley lifted its target to €262 on 15 December, while Rothschild & Co Redburn cut its to
-€195 on 1 December with a neutral rating. Our view would turn negative if Pratt cut its engine
+leaves little room for that. At about €185 they would trade near 19 times the 2026 EBIT guide. We would
+turn positive on a 2027 guide that shows the A320 ramp intact and the cash conversion near one. Brokers
+are split: Morgan Stanley lifted its target to €262 on 15 December, while Rothschild & Co Redburn cut
+its to €195 on 1 December with a neutral rating. Our view would turn negative if Pratt cut its engine
 commitments for 2027, because the 2029 plan has no room for a second year of rationed A320s.
 
 risks: engines,
@@ -858,7 +858,7 @@ yet confirmed.
 
 reading: the jets are built, the engines are late. 709 delivered, 161
 needed in December, €5.8bn of cash due in one quarter, a 2029 plan
-that needs rate 75. hold; buy near €185 or on a clean 2027 guide
+that needs rate 75. neutral until a clean 2027 guide
 Methodology and Source Notes
 Method. This report is based on Airbus’s results releases for FY 2025 (19 February 2026) and the nine months of 2026 (28 October
 2026), its monthly orders and deliveries data, the release on the closing of the Spirit AeroSystems acquisition (8 December 2025), the

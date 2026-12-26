@@ -29,7 +29,7 @@ foundry, a $10 billion quantum plan and a post-quantum encryption call from the 
 The business moved less: nine-month revenue rose 4.9% and operating earnings per share 10.5%, and
 the full-year guide was cut in July to 4% to 5% at constant currency while free cash flow is guided
 above $15.7 billion. The z17 cycle is ending on schedule; the shares were priced as if it would not. At
-22.8 times trailing operating earnings, IBM already pays for its quantum option; we would hold.
+22.8 times trailing operating earnings, IBM already pays for its quantum option; we are neutral.
 IBM, 2026 to date
 
 Revenue, first nine months
@@ -736,19 +736,20 @@ FY27 guided EPS, Andra Markets 2026-282
 Sources: Yahoo Finance close; IBM 8-K exhibits 99.1 and Q3 2026 10-Q via SEC EDGAR (share count from the XBRL cover data).
 Operating EPS: $4.52, $1.91, $2.93 and $2.95. Andra Markets arithmetic.
 
-hold;
-buy < $246
+neutral: 20x is
+$246
 
 Against software, IBM did well this year; against its own earnings, it did not. Operating earnings per
 share rose about 10% while the price fell 5%, so the multiple came down to 22.8 times trailing
 earnings, still well above Accenture’s 15.6 times and far above the single-digit multiples of Adobe and
 Salesforce (Andra Markets 2026-315 and 2026-238). The premium buys a mix of recurring software, a
 mainframe franchise that Anthropic’s post questioned and the z17 numbers did not, growing free cash
-flow, and a quantum option the market now values day by day. We would hold IBM, and buy below
-about $246, twenty times trailing earnings, the level it visited twice this year. The test is the fourthquarter report in late January and the 2027 guide that comes with it, the first full year without z17
-growth and with Confluent in every quarter. Since 20 November the shares have risen 24.8%, against
-13.0% for the software ETF, 6.8% for the S&P 500 and 1.2% for Accenture, the services peer that
-faces the same question about AI as IBM’s consulting arm.
+flow, and a quantum option the market now values day by day. We are neutral on IBM: twenty times
+trailing earnings, the level it visited twice this year, is about $246. The test is the fourth-quarter report
+in late January and the 2027 guide that comes with it, the first full year without z17 growth and with
+Confluent in every quarter. Since 20 November the shares have risen 24.8%, against 13.0% for the
+software ETF, 6.8% for the S&P 500 and 1.2% for Accenture, the services peer that faces the same
+question about AI as IBM’s consulting arm.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -846,8 +847,8 @@ Sources: IBM releases and 8-Ks via SEC EDGAR; IBM Quantum; Andra Markets 2026-25
 timetable (Q4 2025 was reported on 28 January 2026), not yet announced.
 
 reading: a z17 hangover, a bought software year and a quantum bid.
-earnings up 10%, shares down 5%. hold at 22.8x; buy nearer twenty
-times
+earnings up 10%, shares down 5%. neutral at 22.8x; twenty times is
+about $246
 Methodology and Source Notes
 Method. This report is based on IBM’s quarterly results releases (8-K exhibits 99.1) of 28 January, 22 April, 22 July and 21 October
 2026 and of April, July and October 2025 for the prior-year segment and IBM Z figures, the letter of 14 July 2026 with its preliminary

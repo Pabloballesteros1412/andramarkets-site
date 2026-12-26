@@ -696,9 +696,9 @@ index has moved at 18.6, below today’s VIX. The options market is pricing the 
 one, and its price, a flat 23 out to June, is a fair reading of a market that faces two more Fed hikes, a
 slowing AI trade and inflation at 3.7%. Where we think protection is under-priced is in the structure.
 The index is calm because AI stocks are moving against each other; if they move together again, as
-they did on 5 and 20 November, correlation and the VIX would rise together. We would rather own
-index protection than sell it at 23, and we would watch three signals: ten-day realised volatility, the
-Nasdaq’s premium over the VIX and whether the curve inverts again.
+they did on 5 and 20 November, correlation and the VIX would rise together. At 23 index protection
+looks cheap rather than dear, and we are watching three signals: ten-day realised volatility, the Nasdaq’s
+premium over the VIX and whether the curve inverts again.
 
 reading: the VIX is cheap against the last month and fair against the
 next one. the risk sits in correlation: if the AI names fall together, 23

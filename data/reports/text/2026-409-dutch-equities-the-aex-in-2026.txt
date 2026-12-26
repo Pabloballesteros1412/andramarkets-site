@@ -29,9 +29,9 @@ of the work: ASML, 16.9% of the index at the end of September, is up 37.0%, and 
 45.3% on oil and refining. Prosus fell 34.8% with Tencent and Adyen 38.6% on its margins. The year
 changed shape in the fourth quarter. Since 30 September ASML is down 21.0%, ASM International
 30.5% and ING 13.3%, while RELX rose 36.1%, Wolters Kluwer 44.2% and Unilever 13.6%, so the
-index gained 1.6%. Amsterdam is a chip and oil index that has been held up by its defensives. We
-would keep ASML and add ING for its payout, hold Shell, and not chase the information groups after
-their rally.
+index gained 1.6%. Amsterdam is a chip and oil index that has been held up by its defensives. We prefer
+ASML, and ING for its payout, are neutral on Shell, and find the information groups dear after their
+rally.
 AEX, 23 Dec close
 
 Lead over the STOXX 600
@@ -731,20 +731,18 @@ banks and Shell, which pay out most of what they earn, and the dear parts are th
 after their fourth-quarter rally and ASML, whose multiple depends on Washington.
 
 7.0 Our Reading and the Outlook
-keep ASML,
-add ING
 
-Keep the chips, add the payouts
+The chips and the payouts
 
-We start 2027 where we ended our ASML report: sold out for 2027, priced for doubt (Andra Markets
-2026-237). A fifth off since September for a company whose order book has not weakened is a buying
-opportunity unless the MATCH Act is signed and enforced on servicing in China, which would reach
-its China service revenue; we would keep ASML and add on a signature. ING at a 13.3% capital ratio,
-returning €1.9 billion, is the cheapest way to own the higher ECB rate. Shell is the hedge the index
-already holds; with Brent at $90 it pays, but it is the share most exposed to a peace. We would not
-chase RELX and Wolters Kluwer after 36% and 44% in a quarter, and we would wait for Adyen’s 2027
-objectives in February. Prosus is a cheaper Tencent with a buyback, and it moves with Tencent’s
-results.
+prefer ASML, ING We start 2027 where we ended our ASML report: sold out for 2027, priced for doubt (Andra Markets
+2026-237). A fifth off since September for a company whose order book has not weakened looks cheap
+to us unless the MATCH Act is signed and enforced on servicing in China, which would reach its
+China service revenue; we still prefer ASML, and a signature would end the doubt. ING at a 13.3% capital
+ratio, returning €1.9 billion, is the cheapest way to own the higher ECB rate. Shell is the hedge the index
+already holds; with Brent at $90 it pays, but it is the share most exposed to a peace. RELX and Wolters
+Kluwer look dear after 36% and 44% in a quarter, and Adyen’s 2027 objectives in February are its test.
+Prosus is a cheaper Tencent with a buyback, and it moves with Tencent’s results.
+
 What is new since our ASML report of 14 December is mostly Washington. The AEX has risen 2.7%
 since then and ASML 3.9%, after a 6.0% gain on Micron’s record quarter on 17 December and the
 3.2% fall on 22 December, when the House vote became known; Shell rose 6.1% with oil. The
@@ -759,8 +757,9 @@ DUTCH EQUITIES: THE AEX IN 2026
 
 5 OF 6
 
-don’t chase
-RELX, WKL
+RELX, WKL:
+dear
+
 since 14 Dec:
 AEX +2.7%
 
@@ -837,8 +836,8 @@ the one to watch: in 2026 the AEX was decided by two companies, and in 2027 it m
 one signature.
 
 reading: two shares made the year, the defensives made the quarter.
-keep asml through the bill, add ing for the payout, hold shell, leave relx
-and wolters kluwer after their rally
+we prefer asml, even with the bill, and ing for the payout; shell neutral;
+relx and wolters kluwer dear after their rally
 Methodology and Source Notes
 Method. Index and share prices are Yahoo Finance closes (Euronext Amsterdam) to Wednesday 23 December 2026, price only. Index
 weights are from Euronext’s AEX composition at 30 September 2026, read at source; contributions since 30 September are weight

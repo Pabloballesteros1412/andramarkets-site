@@ -751,18 +751,18 @@ prefer ADP,
 Randstad,
 Adecco
 
-Own the float and Europe
+The float and Europe
 
 The labour market of 2026 rewards the companies that are paid for complexity and for interest rates,
-and is only beginning to reward those paid for volume. We would own ADP, whose float income rises
+and is only beginning to reward those paid for volume. We prefer ADP, whose float income rises
 about 18% this year and keeps rising as low-yielding bonds mature, and whose 6% revenue growth
 does not need more hiring. Among the staffers we prefer Randstad and Adecco, which grew close to
 4% in the third quarter, with Randstad reporting a better October, and trade on 9 to 14 times annualised
-earnings, with Adecco cheapest and most indebted. We would wait on Robert Half and
-ManpowerGroup, whose shares have fallen since October and whose US businesses depend on the
-January payroll report. Paychex is cheap for a reason until its core growth stops slowing, and Paycom,
-up 53% this year, has used borrowed money to shrink its share count; we would want to see its revenue
-growth hold near 10% before paying more for it.
+earnings, with Adecco cheapest and most indebted. We are cautious on Robert Half and ManpowerGroup,
+whose shares have fallen since October and whose US businesses depend on the January payroll report.
+Paychex is cheap for a reason until its core growth stops slowing, and Paycom, up 53% this year, has
+used borrowed money to shrink its share count; we would want to see its revenue growth hold near 10%
+to justify a higher price.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -770,8 +770,8 @@ STAFFING AND PAYROLL IN 2026
 
 5 OF 6
 
-wait on
-RHI, MAN
+cautious: RHI,
+MAN
 
 Exhibit D. The calendar for payroll and staffing
 
@@ -850,9 +850,9 @@ guides to a broadly stable gross margin in the fourth quarter after volumes impr
 and into October, and says 75% of its business is now growing. Neither needs a US hiring boom; both
 need Europe’s industrial staffing to keep recovering.
 
-reading: a blue-collar, rate-fuelled recovery. own adp for the float,
-randstad and adecco for the turn; wait on robert half and manpower
-until january’s payrolls; ai is taking the office temp first
+reading: a blue-collar, rate-fuelled recovery. we prefer adp for the float,
+randstad and adecco for the turn; robert half and manpower need
+january’s payrolls; ai is taking the office temp first
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance closes to Wednesday 23 December 2026, price only, in local currency; EUR/CHF is Yahoo
 Finance’s close of 0.9256. Labour data are BLS and Department of Labor series via FRED, seasonally adjusted, as published by 23

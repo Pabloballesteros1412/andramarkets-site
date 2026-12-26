@@ -770,20 +770,20 @@ watch: Q4
 Search,
 2027 capex
 
-Own the cloud, price the search
+The cloud is proven, search is priced
 
 Alphabet has built the best-placed AI business among the megacaps: its own chips, a frontier model, a
 cloud growing at 103% and a backlog that covers years. The market is not paying for that because it is
 paying for Search, which still earns most of the profit and is the one business the AI answer can shrink.
 At about 24 times underlying earnings the shares now price Search as a slow grower, not a broken one,
-and that is a fairer starting point than in May. We would hold rather than add before the fourth-quarter
-results in early February. Search growth back above 10% once AI Mode carries ads, and a 2027 capex
-figure that free cash flow can reach, would re-rate the shares; a Search figure near Piper’s 1% would
-not be offset by any cloud number.
+and that is a fairer starting point than in May. We are neutral before the fourth-quarter results in early
+February. Search growth back above 10% once AI Mode carries ads, and a 2027 capex figure that free
+cash flow can reach, would re-rate the shares; a Search figure near Piper’s 1% would not be offset by
+any cloud number.
 
 reading: the cloud earns its capital, search has to prove it can sell ads
-inside its own answers. hold before the february results and the 2027
-capex number
+inside its own answers. neutral before the february results and the
+2027 capex number
 Methodology and Source Notes
 Method. This report is based on Alphabet’s filings via SEC EDGAR: the quarterly results releases (8-K exhibits 99.1) of 29 October
 2025, 4 February, 29 April, 22 July and 28 October 2026, the 10-Q for the quarter to 30 September 2026, XBRL data for the revenue

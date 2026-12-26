@@ -717,7 +717,7 @@ NatWest
 what would
 change it
 
-Own the hedge at the right price
+The hedge at the right price
 
 The UK banks enter 2027 with something few sectors have: income that is largely contracted. The
 hedge adds more than £1 billion a year at each of the three domestic banks, more than the surcharge
@@ -785,8 +785,8 @@ Sources: FCA; Bank of England MPC calendar; HSBC (announced 16 December). *Lloyd
 indicative.
 
 reading: the hedge paid, the shares did not. income is contracted into
-2027 and the tax takes only a slice; buy barclays at book and natwest
-for returns, let lloyds wait for the fca
+2027 and the tax takes only a slice; we prefer barclays at book and
+natwest for returns; lloyds hangs on the fca
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price returns in local currency from the last close of 2025;
 the UK bank basket is an equal-weighted average of the five banks. Bank figures are from the banks’ Q3 2026 and H1 2026 results
@@ -814,5 +814,5 @@ UK BANKS IN 2026
 
 6 OF 6
 
-Lloyds: wait
-for the FCA
+Lloyds: the FCA
+decides

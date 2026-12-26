@@ -865,7 +865,7 @@ Bloomberg (Banamex timing, not confirmed by Citigroup); Andra Markets 2026-272 (
 7.0 Our Reading
 prefer C, WFC
 
-Own the repair, not the curve
+The repair, not the curve
 
 The megabanks end 2026 with more deposits, more interest income and no sign of bad loans, and with
 less capital and cheaper shares. That is a fair trade only if the curve steepens, and a Fed hiking into a
@@ -883,8 +883,8 @@ us more cautious is a card cap that passes as proposed, or reserve builds that g
 far, neither has happened.
 
 reading: the deposits came, the margin grew and the losses did not. the
-shares fell on the bond book and a flat curve. own the banks fixing
-themselves, citi and wells fargo; wait on the curve for the rest
+shares fell on the bond book and a flat curve. we prefer the banks fixing
+themselves, citi and wells fargo; the rest need the curve
 Methodology and Source Notes
 Method. Company figures are from the third-quarter 2026 earnings releases and financial supplements of JPMorgan Chase, Bank of
 America, Citigroup and Wells Fargo (Form 8-K, Exhibits 99.1 and 99.2, 13-14 October 2026, SEC EDGAR), read for the figures

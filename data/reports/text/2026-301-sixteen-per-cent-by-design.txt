@@ -31,8 +31,8 @@ twice suspended its one-week funding auctions to defend the currency, first in M
 Iran broke out and again since 27 November after a fund collapse; banks now borrow at 39%. Inflation
 is 30.08%, above the bank’s own forecast. A long-lira position funded in dollars has still earned 17.4%
 this year; Borsa Istanbul has lost 17.5% in dollars. Our reading: carry still pays, but the cushion is now
-reserves, not rates; we hold the lira for carry, sized for a step devaluation, and stay underweight
-Turkish banks.
+reserves, not rates; we like the lira’s carry, at the risk of a step devaluation, and are cautious on Turkish
+banks.
 USD/TRY, 21 Dec close
 
 Policy rate / funding rate
@@ -667,12 +667,11 @@ SIXTEEN PER CENT BY DESIGN
 
 5 OF 6
 
-banks:
-underweight
+banks: cautious
 
-spring. We hold the lira for carry, expect USD/TRY at 54-56 by the end of the second quarter, and size
-positions for a step move of 5-10% if net reserves fall further. We stay underweight the banks, whose
-margins suffer when funding costs jump, and prefer the exporters.
+spring. We like the lira’s carry, expect USD/TRY at 54-56 by the end of the second quarter, and see the
+risk of a step move of 5-10% if net reserves fall further. We are cautious on the banks, whose margins
+suffer when funding costs jump, and prefer the exporters.
 Exhibit C. USD/TRY and Turkish assets into mid-2027: desk scenarios from Monday’s close of 51.32
 
 USD/TRY, endQ2
@@ -763,8 +762,8 @@ the 2027 forecast against the 21% target
 Sources: CBRT; TurkStat; Hürriyet Daily News; Turkish Minute; Andra Markets 2026-173 and 2026-194.
 
 reading: the lira is a managed crawl that still pays 17% a year; the risk
-is reserves, not rates. Hold it for carry, sized for a step move;
-underweight the banks
+is reserves, not rates. We like the carry, not the risk of a step move;
+cautious on the banks
 Methodology and Source Notes
 Method. Exchange rates and Borsa Istanbul prices are Yahoo Finance daily closes to 21 December 2026, with currency bars restamped to the London trading day. The real exchange rate is the BIS broad index via FRED to November. The policy rate path is the
 CBRT’s own table; inflation is TurkStat, as listed by the CBRT; reserves, CDS, flows, expectations and credit data are from the

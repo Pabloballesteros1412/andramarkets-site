@@ -87,6 +87,7 @@ tbody tr.on td:first-child{box-shadow:inset 2px 0 0 var(--up)!important}
 .chips{display:flex;gap:6px}.chips button{font-size:11px;height:24px;padding:0 9px;border:1px solid rgba(34,201,122,.5);color:var(--up);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.menu.show{animation:none}}
 .legend{display:inline-flex;gap:10px;align-items:center}.legend i{width:8px;height:8px;display:inline-block;margin-right:4px;vertical-align:-1px}
+@media (max-width:1160px){.clock{display:none}.bar input{width:120px}.bar .fn{display:none}.bar .ttl{border:0;padding:0}}  /* so the bar never pushes its buttons or Connections off its end */
 @media (max-width:1180px){.kpis{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr))}.k:nth-child(n+4){display:none}.hm{display:none}}
 @media (max-width:860px){.side{grid-template-rows:440px 220px 380px!important}html,body{overflow:auto}.app{height:auto;grid-template-rows:auto 28px auto auto auto}.clock,.foot .keys{display:none}.body{padding:0 6px 6px}.bar{flex-wrap:wrap;gap:8px 14px;padding:10px 12px;white-space:normal}.bar .fn,.bar .meta{display:none}.bar .ttl{border:0;padding:0}.bar input{width:100%}
   .kpis{grid-template-columns:minmax(0,1fr);padding:12px}.k:nth-child(n+2){display:none}.k.lead{flex-direction:column;align-items:flex-start;gap:6px}.body{grid-template-columns:minmax(0,1fr)}.main{border-right:0;height:74vh}.side{grid-template-rows:260px 240px 380px}.hs{display:none}.foot{display:none}thead th:first-child,tbody td:first-child{padding-left:12px}}

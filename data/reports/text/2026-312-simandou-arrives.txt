@@ -832,8 +832,8 @@ Sources: Fortescue ASX release of 24 December 2026; Vale 2027 corporate calendar
 2026-290. Rio and BHP have not announced their January dates.
 
 reading: the year’s average held, the exit did not. more ore from Guinea
-and Fortescue’s stock meet less Chinese steel; $78-92 in H1 2027. own
-the low-cost copper miner, not the pure ore producer
+and Fortescue’s stock meet less Chinese steel; $78-92 in H1 2027. we
+prefer the low-cost copper miner to the pure ore producer
 Methodology and Source Notes
 Method. Daily iron ore prices are CME 62% Fe front-month futures from Yahoo Finance, which settle on the month’s average and so
 lag the spot index; Yahoo stopped publishing the series on 16 December. Monthly prices are the IMF series on FRED; quarterly 61%

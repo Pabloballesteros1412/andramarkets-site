@@ -738,7 +738,7 @@ deal floor
 Insmed spread
 2.7%
 
-Own the floor, not the hope
+The floor, not the hope
 
 Biotech’s year was built on a simple trade: large drugmakers with a patent cliff and full balance sheets
 bought late-stage medicines, and the index rose with every bid. That support is real and should last into
@@ -746,9 +746,9 @@ bought late-stage medicines, and the index rose with every bid. That support is 
 narrowed since August, the policy costs are now in prices, and an agency without a confirmed head
 remains the largest single risk to a one-drug company. We prefer the larger, cash-generating biotechs
 and the late-stage targets with approved or near-approved drugs to the early-stage names that need
-open capital markets and a cooperative FDA, and we would own Lilly’s growth over Novo’s cheapness
-until Novo’s volumes turn. The main risk to the trade is a pause in buying: if the Insmed deal marks the
-top of the cycle, the floor under the index falls with it.
+open capital markets and a cooperative FDA, and Lilly’s growth to Novo’s cheapness until Novo’s
+volumes turn. The main risk to the trade is a pause in buying: if the Insmed deal marks the top of the
+cycle, the floor under the index falls with it.
 The prices say how much of this is assumed. Insmed trades 2.7% below Sanofi’s offer, so the market
 doubts neither the deal nor its timing, and the XBI’s 25.8-point lead over the S&P 500 is close to its
 widest of the year. The sector that hid investors from the AI sell-off is now priced as a takeover pool,
@@ -796,9 +796,9 @@ Overton withdrawn; acting head since May
 Sources: Insmed 8-K (closing timing); Novo Nordisk Form 6-K; GLOBE final rule (Reed Smith); BioSpace; RBC via the AP; Andra
 Markets 2026-154 and 2026-182. Results and conference dates are expected, not confirmed.
 
-reading: a year built on buyers, not on rates. own the floor: big biotechs
-and late-stage targets; lilly over novo. the risk is a pause in deals, or an
-fda that stops keeping its dates
+reading: a year built on buyers, not on rates. we prefer the floor: big
+biotechs and late-stage targets; lilly over novo. the risk is a pause in
+deals, or an fda that stops keeping its dates
 Methodology and Source Notes
 Method. Prices are Yahoo Finance daily closes to Monday 14 December 2026; returns are price returns against the close of 31
 December 2025. FDA approval counts are from the FDA’s ‘Novel Drug Approvals’ pages for 2021 to 2026, read on 15 December; the

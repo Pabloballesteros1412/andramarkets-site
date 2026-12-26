@@ -31,8 +31,8 @@ each of the thirteen sessions from 4 to 22 December, ₩13.7 trillion in all, ta
 to the dividend tax break and promised a sharper law against companies that keep their prices low.
 Brokers expect Samsung’s chip division and SK hynix to earn ₩629 trillion and ₩461 trillion of
 operating profit in 2027, and the Kospi trades below book value. The market prices a bust that neither
-exports nor Micron’s guidance show. We stay with the chipmakers into their January results, add the
-banks for the new dividend rules and would not chase the robot rally.
+exports nor Micron’s guidance show. We prefer the chipmakers into their January results, like the banks
+for the new dividend rules and distrust the robot rally.
 Kospi, 23 Dec close
 
 Foreign net selling, 2026
@@ -662,20 +662,20 @@ question: if memory profits fall by half in 2028, a multiple of four on 2027 ear
 they plateau, it is the cheapest large market in the world.
 
 7.0 Our Reading
-own: hynix,
+prefer: hynix,
 Samsung, banks
 
 Unchanged on chips, added on income
 
 Nine days have not changed our view (Andra Markets 2026-246): the Kospi prices a memory bust that
 the export data, the contract prices and Micron’s guidance do not show, and foreign ownership of the
-two chipmakers is the lowest in years. We would stay with SK hynix and Samsung into their January
-results, accepting that a slower guide can cost 5% in a day. The 2027 rules add a second reason to own
-the banks, whose payout ratios already qualify for the lower dividend tax and whose buybacks will
-now count as well; KB Financial is 23% below its July high. We would not chase Hyundai’s robot rally
-into CES, or the Samsung preferred shares now that their discount has halved. The won should hold
-between 1,300 and 1,360 while chip dollars keep coming, and we expect the Bank of Korea to hold on
-14 January and to keep the option of one more increase.
+two chipmakers is the lowest in years. We prefer SK hynix and Samsung into their January results,
+knowing that a slower guide can cost 5% in a day. The 2027 rules add a second reason to like the banks,
+whose payout ratios already qualify for the lower dividend tax and whose buybacks will now count as
+well; KB Financial is 23% below its July high. We do not trust Hyundai’s robot rally into CES, and see
+less in the Samsung preferred shares now that their discount has halved. The won should hold between
+1,300 and 1,360 while chip dollars keep coming, and we expect the Bank of Korea to hold on 14 January
+and to keep the option of one more increase.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -683,8 +683,8 @@ KOREA INTO 2027
 
 5 OF 6
 
-don’t chase
-the robots
+the robots look
+dear
 
 For a dollar investor the year has been better than the index suggests. The Kospi’s 23.9% gain and the
 won’s 8.1% make about 34% in dollars, more than four times the S&P 500’s 7.8%, and the Korea
@@ -767,8 +767,8 @@ companies at risk. And a won weaker than 1,400 with the Kospi falling would say 
 has become a run rather than a rebalancing. None is our base case, and the first is the one to watch.
 
 reading: two times next year’s profit is a bust priced, not a bust seen.
-stay with hynix and samsung into january, add the banks for the new
-dividend rules, leave the robots
+we prefer hynix and samsung into january and the banks for the new
+dividend rules, not the robots
 Methodology and Source Notes
 Method. Index, share, fund and currency prices are Yahoo Finance closes to Wednesday 23 December 2026, in local currency and
 price only; the won on 30 December 2025, 7, 14 and 16 December 2026 is the Federal Reserve’s H.10 noon rate via FRED, as in

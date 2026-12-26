@@ -1008,15 +1008,15 @@ What is new since our review of 11 December is the official count, which matched
 global tally, and a fortnight in which the after-market recovered: the IPO ETF trails the S&P 500 by
 only a point for the year, against 4.6 points then, and half the largest deals are above their offers again.
 Our reading is that 2026 proved the market can absorb any size of deal and has not yet proved it can
-price an ordinary one well. We would buy new issues at the offer or after the first month, not on day
-one, and watch Anthropic through January, because the backlog will price off it. The risk to that view
+price an ordinary one well. New issues did better from the offer or after the first month than from day
+one, and we watch Anthropic through January, because the backlog will price off it. The risk to that view
 is a second leg of the AI sell-off: the infrastructure names that lost 30-50% this year rose 20-46% in
 two weeks and would be the first to give it back. Disclosure: Andra Markets prepares its research with
 the assistance of Claude, developed by Anthropic.
 
 reading: a record built on three deals and a weak after-market that
 has just turned. 2027 opens if anthropic holds above $83 through the
-january unlocks; buy at the offer, not on day one
+january unlocks; the offer price beat day one
 Methodology and Source Notes
 Method. US counts, proceeds, returns, sector data, the pipeline and the 2027 range are Renaissance Capital’s annual review of 18
 December 2026 (IPOs and direct listings of at least $50m in market value, excluding SPACs and closed-end funds; returns to 17

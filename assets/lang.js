@@ -29,6 +29,7 @@
     function mark() {
       var n = "4";
       try { n = top.document.querySelector(".sp").getAttribute("data-n"); } catch (e) { /* not there: four, as it opens */ }
+      try { box.classList.toggle("is-whole", !!top.document.querySelector(".sp.is-full")); } catch (e) { /* as above */ }
       box.querySelectorAll("[data-split]").forEach(function (a) {
         if (a.getAttribute("data-split") === n) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
       });
@@ -39,7 +40,23 @@
       e.preventDefault();
       if (pane) top.postMessage({ andraSplit: n }, location.origin);
     });
+    // in a pane: the search of the header, which is not shown there; where a page has none, the button goes
+    var find = box.querySelector(".gear__find"), search = document.querySelector(".search-btn");
+    if (find && !search) find.hidden = true;
+    else if (find) find.addEventListener("click", function () { set(false); search.click(); });
+    var full = box.querySelector(".gear__full");
+    if (full) full.addEventListener("click", function () { set(false); top.postMessage({ andraSplit: "full" }, location.origin); });
   });
+  // In a pane of Split screen the homepage's scene rests while the reader is in another pane (html.pane-idle, assets/home.js).
+  if (pane) {
+    var root = document.documentElement, inside = false;
+    var rest = function () { root.classList.toggle("pane-idle", !inside && !document.hasFocus()); };
+    root.addEventListener("pointerenter", function () { inside = true; rest(); });
+    root.addEventListener("pointerleave", function () { inside = false; rest(); });
+    window.addEventListener("focus", rest);
+    window.addEventListener("blur", rest);
+    setTimeout(rest, 7000);  // after the opening
+  }
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[hreflang]");
     if (a) store(KEY, a.getAttribute("hreflang"));

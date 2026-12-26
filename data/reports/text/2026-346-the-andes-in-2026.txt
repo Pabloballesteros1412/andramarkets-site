@@ -34,7 +34,7 @@ the top of its range, and the BCRP raised to 4.5%. Colombia’s BanRep has added
 year, to 12.5%, and Congress passed a Rescue Law worth 2.2% of GDP on 21 December. The
 Colombian peso is 8.2% stronger this year, the Chilean 9.9% weaker. The region is paying for an oil
 shock and its own supply problems with higher rates. We prefer Colombian local bonds and Credicorp;
-we would wait on the Chilean peso until copper output turns.
+we are cautious on the Chilean peso until copper output turns.
 
 three hikes,
 three new
@@ -792,7 +792,7 @@ BVN −25%
 
 but half-sized, and BanRep is closer to its last hike than its first. We prefer Credicorp to the Peruvian
 miners, since inflation of 6% and a central bank behind the curve favour lenders over gold producers.
-In Chile we would wait: the peso is cheap, but until copper output stops falling the currency trades the
+In Chile we are cautious: the peso is cheap, but until copper output stops falling the currency trades the
 copper price and the US curve, not value.
 
 what would
@@ -879,8 +879,8 @@ BCRP sees the range by mid-2027
 Sources: Banco Central de Chile; BCRP Reporte de Inflación, December 2026 (as reported by Forbes Perú); Portafolio; BBVA Research.
 The dates of the BCRP and BanRep January meetings are not yet confirmed.
 
-reading: good politics, bad supply. own colombian TES and credicorp;
-wait on the chilean peso until copper output turns
+reading: good politics, bad supply. we prefer colombian TES and
+credicorp; cautious on the chilean peso until copper output turns
 Methodology and Source Notes
 Method. This report is based on official exchange rates (Banco Central de Chile dólar observado, the Colombian TRM published by
 the Superintendencia Financiera, and the SBS selling rate published by the BCRP), all as dated by each authority, so the rate for 23

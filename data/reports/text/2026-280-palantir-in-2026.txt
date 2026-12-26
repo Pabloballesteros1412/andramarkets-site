@@ -870,13 +870,13 @@ XLK 3.0%
 8th
 
 multiple is simple: at today’s price, Palantir would trade at CrowdStrike’s 41.5 times sales on revenue
-of $11.9 billion, 39% above this year’s guide, and at Palo Alto’s 29 times on $17.0 billion. We would
-hold, not chase: the business has earned a premium that no software peer matches, and the multiple on
-this year’s revenue has not risen since January, but at 58 times revenue a stock that fell 41% and 31%
-within one year on news about other companies will do so again. We would add on the next AI sell-off,
-not after a 42% rebound. The risks run both ways: a 2027 guide above 60% would make today’s price
-look modest, while slower US commercial bookings, up only 11% in the third quarter, would test a
-multiple with no cushion beneath it.
+of $11.9 billion, 39% above this year’s guide, and at Palo Alto’s 29 times on $17.0 billion. We are
+neutral: the business has earned a premium that no software peer matches, and the multiple on this year’s
+revenue has not risen since January, but at 58 times revenue a stock that fell 41% and 31% within one
+year on news about other companies will do so again. The price already reflects a 42% rebound. The
+risks run both ways: a 2027 guide above 60% would make today’s price look modest, while slower US
+commercial bookings, up only 11% in the third quarter, would test a multiple with no cushion beneath
+it.
 Exhibit E. Palantir at the close of 18 December 2026
 
 Measure
@@ -950,7 +950,7 @@ Sources: Palantir (results date not yet announced); press reports of the NHS com
 memo.
 
 reading: a record year in the business, two bear markets in the stock.
-hold palantir; add on the next ai sell-off, not after a 42% rebound
+neutral on palantir after a 42% rebound
 Methodology and Source Notes
 Method. This report is based on Palantir’s quarterly results releases (8-K exhibit 99.1) from 3 November 2025 to 2 November 2026
 and its Form 10-Q for the quarter to 30 September 2026 (filed 3 November 2026), via SEC EDGAR. Peer revenue, growth and share

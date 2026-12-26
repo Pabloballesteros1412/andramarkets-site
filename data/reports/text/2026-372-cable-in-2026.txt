@@ -753,8 +753,8 @@ pro forma EBITDA; with the preferred units its enterprise value is about 5.1 tim
 trades at 3.8 times its EBITDA guide and yields 3.6%. We prefer Comcast: the dividend is covered
 several times, the NBCUniversal spin should show what the media assets are worth, and its balance
 sheet can absorb a price war. Charter is the more leveraged bet on the $2 billion plan, after a 75% rally;
-we would wait for its fourth quarter. The risks: fixed wireless and fibre keep growing in 2027, and a
-satellite or carrier bundle takes price lower again.
+its fourth quarter is the test. The risks: fixed wireless and fibre keep growing in 2027, and a satellite or
+carrier bundle takes price lower again.
 Exhibit C. Cable valuations at the close of 23 December 2026
 
 Company
@@ -934,8 +934,8 @@ what the connectivity company is worth alone
 Sources: company filings cited above and Andra Markets 2026-263. Dates other than those in filings are indicative.
 
 reading: cable lost the broadband war of 2026 slowly and the small
-operators lost it outright. prefer comcast into the split; wait on charter
-after a 75% rally
+operators lost it outright. prefer comcast into the split; cautious on
+charter after a 75% rally
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: Comcast’s quarterly releases of 29 January, 23 April, 23 July and
 22 October 2026, its 10-Q and its 8-Ks of 29 June (separation) and May-June (tender offers); Charter’s quarterly releases, 8-K of 20

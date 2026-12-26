@@ -355,7 +355,8 @@ language sql stable security definer set search_path = '' as $$
       'msgs', (select count(*) from public.forum_messages m where m.user_id = auth.uid() and m.deleted_at is null),
       'rx', (select count(*) from public.forum_reactions r where r.user_id = auth.uid()),
       'sessions', (select count(*) from public.league_results r where r.player_id = p.id),
-      'interviews', (select count(*) from public.interview_reports r where r.user_id = auth.uid())))
+      'interviews', (select count(*) from public.interview_reports r where r.user_id = auth.uid()),
+      'monitor', (select count(*) from public.monitor_books b where b.user_id = auth.uid()) + (select count(*) from public.monitor_links l where l.user_id = auth.uid())))
   from (select 1) one left join public.league_players p on p.user_id = auth.uid()
     left join public.profiles f on f.user_id = auth.uid()
   where auth.uid() is not null
@@ -438,14 +439,25 @@ language sql stable security definer set search_path = '' as $$
     'leagues', (select jsonb_build_object('public_name', p.handle, 'division', p.division, 'since', p.created_at,
                   'sessions', (select coalesce(jsonb_agg(jsonb_build_object('day', r.day, 'points', r.points, 'return', r.ret, 'fills', r.fills, 'at', r.at) order by r.day), '[]'::jsonb)
                                from public.league_results r where r.player_id = p.id),
+                  'weeks', (select coalesce(jsonb_agg(to_jsonb(h) - 'player_id' - 'grp' order by h.week), '[]'::jsonb) from public.league_history h where h.player_id = p.id),
+                  'private_leagues', (select coalesce(jsonb_agg(jsonb_build_object('name', l.name, 'joined', m.joined_at, 'yours', l.owner = p.id) order by m.joined_at), '[]'::jsonb)
+                               from public.league_members m join public.leagues l on l.id = m.league_id where m.player_id = p.id),
                   'fills', (select coalesce(jsonb_agg(to_jsonb(x) - 'player_id' order by x.day, x.seq), '[]'::jsonb) from public.league_fills x where x.player_id = p.id))
                 from public.league_players p where p.user_id = auth.uid()),
     'forum', jsonb_build_object(
       'messages', (select coalesce(jsonb_agg(jsonb_build_object('id', m.id, 'at', m.created_at, 'text', m.body, 'link', m.link, 'chart', m.chart, 'reply_to', m.reply_to,
                      'deleted', m.deleted_at) order by m.id), '[]'::jsonb) from public.forum_messages m where m.user_id = auth.uid()),
       'reactions', (select coalesce(jsonb_agg(jsonb_build_object('message', r.message_id, 'emoji', r.emoji)), '[]'::jsonb) from public.forum_reactions r where r.user_id = auth.uid()),
+      'last_seen', (select s.at from public.forum_seen s where s.user_id = auth.uid()),
       'reports_sent', (select count(*) from public.forum_reports r where r.user_id = auth.uid())),
-    'interviews', (select coalesce(jsonb_agg(to_jsonb(r) - 'user_id' order by r.created_at), '[]'::jsonb) from public.interview_reports r where r.user_id = auth.uid()))
+    'interviews', (select coalesce(jsonb_agg(to_jsonb(r) - 'user_id' order by r.created_at), '[]'::jsonb) from public.interview_reports r where r.user_id = auth.uid()),
+    -- The Portfolio monitor (docs/monitor.sql, to run before this file): everything but the broker's token, which must never leave the vault.
+    'portfolio_monitor', jsonb_build_object(
+      'brokers', (select coalesce(jsonb_agg(jsonb_build_object('broker', b.broker, 'kind', b.kind, 'added', b.added_at, 'changed', b.changed_at, 'holdings', b.book) order by b.added_at), '[]'::jsonb)
+                  from public.monitor_books b where b.user_id = auth.uid()),
+      'connection', (select jsonb_build_object('broker', l.broker, 'query_id', l.query_id, 'connected', l.connected_at, 'last_report', l.read_at, 'holdings', l.snapshot,
+                       'token', 'kept encrypted and left out of this file')
+                     from public.monitor_links l where l.user_id = auth.uid())))
   where auth.uid() is not null
 $$;
 

@@ -710,13 +710,13 @@ futures (HG=F). Chile has no ETF in this set. Andra Markets assessment.
 prefer KRW,
 INR, IDR rates
 
-Own the defended, avoid the divided
+The defended over the divided
 
 The strong dollar is not one trade against the emerging world, and treating it as one has cost money
 both ways this year. While the Fed is still raising rates, we expect the dollar to stay firm into the first
 quarter, and the pressure to fall on the currencies whose central banks are cutting or divided. We prefer
 currencies whose central banks are defending them: the won, the rupee, and Indonesian local bonds
-now that BI is paying 6% and intervening. We would avoid the Mexican peso’s carry until Banxico
+now that BI is paying 6% and intervening. We are cautious on the Mexican peso’s carry until Banxico
 shows it will stop, and Turkey until one-week auctions resume. A Fed pause, which the dots do not yet
 show, is what would turn the whole group at once.
 Exhibit C. The calendar
@@ -772,11 +772,11 @@ EMERGING MARKETS AGAINST THE DOLLAR
 
 5 OF 6
 
-avoid MXN
-carry
+MXN carry:
+weak
 
 reading: the dollar is strong, but emerging markets are not one trade.
-own the currencies whose central banks defend them; avoid the ones
+we prefer the currencies whose central banks defend them to the ones
 that cut or quarrel
 Methodology and Source Notes
 Method. Currency levels on 11 December are Yahoo Finance late-trading quotes at 21:00 UTC; Yahoo’s daily currency bars are

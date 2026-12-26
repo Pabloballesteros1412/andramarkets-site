@@ -30,8 +30,8 @@ end of 2023, and the money raised now sits on their balance sheets: Quantum Comp
 below its $1.3 billion of cash. Washington became a shareholder in September, taking stock in Rigetti,
 D-Wave and Quantinuum for $100 million CHIPS awards each, and DARPA moved IonQ and IBM,
 not Rigetti or D-Wave, to the final stage of its benchmarking programme. Rigetti and D-Wave still
-trade above 200 times trailing revenue. We prefer IonQ, the one with revenue, to the rest, and would
-buy none of them for the technology news alone.
+trade above 200 times trailing revenue. We prefer IonQ, the one with revenue, to the rest, and see no
+case for any of them in the technology news alone.
 D-Wave Quantum, 2026
 
 IonQ revenue, Q3 2026
@@ -860,7 +860,7 @@ risk: a real
 advantage
 result
 
-Own the revenue, not the roadmap
+The revenue, not the roadmap
 
 The quantum stocks have done what speculative stocks do after a peak: given back most of the rise
 while their companies, flush with cash, kept issuing shares. The technology is real and improving, but
@@ -869,8 +869,8 @@ businesses, and at DARPA, which has picked IonQ and IBM for its last stage. Of t
 IonQ is the only one whose revenue can bear a valuation, though nearly half of its latest quarter was
 foundry work and it will keep acquiring. Rigetti and D-Wave are priced for success that no filing yet
 supports, and QCi is a cash shell with a photonics business attached. The upside risk is a convincing,
-useful advantage result that sends the group back to 2025 levels in days, as it has done before. We
-would hold IonQ, avoid Rigetti and D-Wave above 100 times revenue, and treat QCi as cash at a
+useful advantage result that sends the group back to 2025 levels in days, as it has done before. We are
+neutral on IonQ, cautious on Rigetti and D-Wave above 100 times revenue, and see QCi as cash at a
 discount.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
@@ -930,7 +930,7 @@ Sources: Rigetti and D-Wave releases (10 November, 8 December); IBM Quantum (11 
 reported; Rigetti and D-Wave 10-Qs (CHIPS terms).
 
 reading: the cash is real, the revenue is small and the dilution is a
-habit. hold ionq, avoid rigetti and d-wave at 200x sales, treat qci as
+habit. neutral on ionq; rigetti and d-wave look dear at 200x sales; qci is
 cash at a discount
 Methodology and Source Notes
 Method. Company figures are from third-quarter 2026 10-Q filings, earnings releases and 8-Ks retrieved from SEC EDGAR,

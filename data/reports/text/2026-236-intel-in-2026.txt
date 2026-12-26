@@ -819,17 +819,16 @@ INTEL IN 2026
 non-GAAP EPS
 
 9.0 Our Reading
-hold
+neutral
 
-Hold; wait for a 14A name
+Neutral until a 14A name
 
-Intel ends 2026 a stronger company in a weaker share price. We would hold rather than buy: the fourth
-quarter will be weak by Intel’s own guide, and the shares will move on news of outside customers for
-14A more than on servers. A signed customer would change the case; another year of internal wafers
-would not.
+Intel ends 2026 a stronger company in a weaker share price. We are neutral: the fourth quarter will be
+weak by Intel’s own guide, and the shares will move on news of outside customers for 14A more than
+on servers. A signed customer would change the case; another year of internal wafers would not.
 
-reading: the products recovered, the foundry has not yet. hold; a named
-14A customer is the signal to buy, the Q4 margin the number to watch
+reading: the products recovered, the foundry has not yet. neutral; a
+named 14A customer is the signal, the Q4 margin the number to watch
 Methodology and Source Notes
 Method. This report is based on Intel’s earnings releases for the fourth quarter of 2025 and the first three quarters of 2026 (Form 8-K,
 Exhibit 99.1), its Form 10-Q for the third quarter, and its Forms 8-K on the government agreement (25 August 2025), the Fab 34

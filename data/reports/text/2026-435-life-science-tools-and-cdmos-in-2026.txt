@@ -28,8 +28,8 @@ growth reached 6% at Thermo in the third quarter, 8% at Agilent and 9% at Waters
 funding recovered with the XBI up 28.9%. Academic demand stayed flat and Congress has held NIH
 funding level. Danaher lagged after it cut its bioprocessing outlook in July. China was the surprise:
 WuXi AppTec rose 100.4% on 38% revenue growth, though the Pentagon listed it for five months. We
-prefer Agilent and Thermo Fisher at 27 to 28 times 2026 earnings, and would wait on Danaher’s
-bioprocessing.
+prefer Agilent and Thermo Fisher at 27 to 28 times 2026 earnings, and are neutral on Danaher until
+bioprocessing turns.
 Thermo Fisher, 2026 to 23
 Dec
 
@@ -818,24 +818,25 @@ Thermo
 what would
 change it
 
-Buy the base, wait on the cycle
+The base before the cycle
 
 2026 showed how much of the tools makers’ value rests on pharma and how little on universities.
 When drug companies spent, on GLP-1 testing, new plants and biotech pipelines, organic growth
 returned to 6–9% while academic demand stayed flat. We prefer Agilent and Thermo Fisher, which
 have the broadest pharma exposure at 27 to 28 times, to Waters, which has earned its premium but
-must now integrate a business as large as itself. We would wait on Danaher until its bioprocessing
-orders turn into revenue. Among the contract makers, WuXi AppTec’s doubling has priced in a
-BIOSECURE list that names no one; Lonza and Samsung Biologics, which gain if it does, are the
-better hedge.
+must now integrate a business as large as itself. We are neutral on Danaher until its bioprocessing orders
+turn into revenue. Among the contract makers, WuXi AppTec’s doubling has priced in a BIOSECURE
+list that names no one; Lonza and Samsung Biologics, which gain if it does, are the better hedge.
+
 Three things would change this. An NIH cut enacted in March would turn flat academic demand into a
 decline. An OMB list naming WuXi AppTec or WuXi Biologics would move work to Lonza, Samsung
 and the US makers faster than their plants can absorb it. And a second Section 232 phase or a reversal
 of the pricing deals would slow the plants that drive equipment orders. None is in the price today.
 
-reading: pharma, not academia, pays the tools makers. own agilent and
-thermo fisher at 27 to 28 times; wait on danaher’s bioprocessing; wuxi’s
-doubling assumes biosecure bites no one
+t
+reading: pharma, not academia, pays the tools makers. we prefer agilen
+and thermo fisher at 27 to 28 times; danaher needs its bioprocessing;
+wuxi’s doubling assumes biosecure bites no one
 Methodology and Source Notes
 Method. This report is based on the Forms 8-K and 10-Q of Thermo Fisher (23 April, 23 July, 21 October 2026), Danaher (21 April,
 29 April, 21 July, 3 August, 21 October), Agilent (23 November) and Waters (9 February, 3 November); the Congressional Research
@@ -865,4 +866,4 @@ TOOLS AND CDMOS IN 2026
 
 6 OF 6
 
-Danaher: wait
+Danaher: open

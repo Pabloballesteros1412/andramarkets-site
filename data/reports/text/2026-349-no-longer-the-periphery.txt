@@ -531,8 +531,8 @@ over the Bund, debt is 34.8% of GDP, the budget ran a surplus of 1.8% in 2025, a
 brought in €22.6 billion in the first nine months of this year against €18.2 billion a year earlier, with
 another €5.3 billion in November alone (KPMG). The weakness is the source of that money: a few
 dozen multinationals, mostly American, whose tax bills depend on Washington’s trade and tax policy,
-and GDP that overstates what the state can tax. At 13bp the bonds price none of that, which is why we
-would not add here. Dublin’s market is just as concentrated: the ISEQ is up 12.7%, with Kerry up
+and GDP that overstates what the state can tax. At 13bp the bonds price none of that, which is why
+we see little value here. Dublin’s market is just as concentrated: the ISEQ is up 12.7%, with Kerry up
 42.2% and Bank of Ireland 10.7%, while CRH, which moved its main listing to New York in 2023, is
 down 30.8%.
 
@@ -851,7 +851,7 @@ receipts
 Greece
 over France
 
-Own the bonds, pick the banks
+The bonds, then the banks
 
 The former periphery is no longer where the euro area’s fiscal risk sits; France is. We prefer Greek and
 Portuguese bonds to French ones: Greece pays 55 basis points less than France with a surplus against a

@@ -850,7 +850,7 @@ capacity, which helps the Gulf Coast. The risks are a fast peace that refloods A
 polyethylene, a lapse of the US-China truce on 10 January that puts ethane and polyethylene back in
 the trade war, and a weak housing year for Westlake and Dow’s construction chemicals. We prefer
 LyondellBasell, cheap even on consensus that assumes the windfall goes, with a covered 5.9% yield,
-and Air Products for its guided growth; we are neutral on Dow and DuPont and would avoid Westlake
+and Air Products for its guided growth; we are neutral on Dow and DuPont and cautious on Westlake
 until housing turns.
 Exhibit D. Three cases for US chemicals in 2027
 
@@ -930,7 +930,7 @@ Sources: Andra Markets 2026-379; company filings. Result dates are the companies
 
 reading: the war widened the ethane gap and the shares already gave
 the windfall back. prefer lyondellbasell and air products; neutral dow
-and dupont; avoid westlake for now
+and dupont; cautious on westlake for now
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance closes, adjusted for splits; returns are price returns from 31 December 2025. Company
 figures are from releases and Form 8-K filings on SEC EDGAR. Brent and Henry Hub spot prices, producer price indices and

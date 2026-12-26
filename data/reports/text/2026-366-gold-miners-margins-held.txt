@@ -32,8 +32,8 @@ ounce, about a quarter less than in the third quarter. The cash went back to sha
 bought back $9.6 billion of stock this year to their latest reports, Newmont $5.2 billion of it. Two years
 of leverage have closed the discount to bullion: GDX buys 0.233 shares of the SPDR gold fund, above
 its median since 2007. Our reading: the miners are no longer cheap against the metal. At today’s price
-their earnings fall by about a third, so we would own only the lowest-cost producers, Newmont and
-Agnico Eagle, and wait for gold to turn before adding the rest.
+their earnings fall by about a third, so we prefer the lowest-cost producers, Newmont and Agnico Eagle,
+and are cautious on the rest until gold turns.
 Gold miners (GDX), 2026
 
 Newmont AISC, Q3
@@ -899,18 +899,18 @@ GOLD MINERS IN 2026
 prefer NEM,
 AEM
 
-Own the low-cost producers, wait for the rest
+The low-cost producers before the rest
 
 The miners did what investors asked of them in 2026: they kept their costs, returned their cash and
 stayed away from expensive deals, which is why they fell less than gold. That discipline is now in the
 price. With the discount to bullion gone and earnings set to fall by a third at today’s gold price, the
 shares need gold to stop falling more than they need anything the companies can do. Our gold view is
 unchanged from 2026-268: a floor near $3,500 from central-bank buying and no recovery until real
-yields turn, which we put in the second half of 2027. We would own Newmont, whose costs are the
-lowest, buyback the largest and copper the cushion, and Agnico Eagle, with net cash and mines in
-Canada, Australia and Finland. We would wait on Kinross and Gold Fields, whose margins fall most,
-and on Barrick until American Barrick is priced. The risk is a quick Fed pause, which would bring
-back the gearing that made 2025.
+yields turn, which we put in the second half of 2027. We prefer Newmont, whose costs are the lowest,
+buyback the largest and copper the cushion, and Agnico Eagle, with net cash and mines in Canada,
+Australia and Finland. We are cautious on Kinross and Gold Fields, whose margins fall most, and on
+Barrick until American Barrick is priced. The risk is a quick Fed pause, which would bring back the
+gearing that made 2025.
 Exhibit F. Three cases for 2027: the gold price and the margins of the lowest- and highest-cost producers ($ per ounce)
 
 Case
@@ -990,8 +990,8 @@ Sources: Federal Reserve calendar; Barrick and Newmont releases. Results dates f
 announced at the time of writing.
 
 reading: margins held and the cash came back, but the discount to
-bullion has closed. own the low-cost producers, newmont and agnico;
-wait for gold to turn before adding the rest
+bullion has closed. we prefer the low-cost producers, newmont and
+agnico; the rest need gold to turn
 Methodology and Source Notes
 Method. Gold is the COMEX front-month future (GC=F) and the funds and shares are Yahoo Finance closes to 23 December 2026,
 price only. Realised prices, AISC, guidance, buybacks, dividends, net cash and deal terms are from the companies’ filings on SEC

@@ -46,6 +46,12 @@ button{cursor:pointer}
 .kinds button i{width:9px;height:9px;border-radius:50%}
 .kinds button b{font-weight:400;color:var(--ink-3);font-variant-numeric:tabular-nums}
 .kinds button[aria-pressed=false]{opacity:.38}
+/* the world's traffic of one day, under the vessels: its row is its key, its date and its switch */
+.wt{display:flex;align-items:center;gap:10px;height:42px;flex:none;padding:0 14px;border-bottom:1px solid var(--line);font-size:13px;text-align:left}
+.wt[hidden]{display:none}
+.wt i{width:28px;height:6px;background:radial-gradient(circle,#d8f0ff 1.4px,transparent 1.9px) 0 0/7px 6px;-webkit-mask:linear-gradient(90deg,rgba(0,0,0,.35),#000);mask:linear-gradient(90deg,rgba(0,0,0,.35),#000)}
+.wt b{margin-left:auto;font-weight:400;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.wt[aria-pressed=false]{opacity:.5}
 .list{flex:1;overflow-y:auto;min-height:0;scrollbar-width:thin;scrollbar-color:#333 transparent}
 .lh{display:grid;gap:8px;padding:8px 14px;font-size:11.5px;color:var(--ink-3);border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(6,8,10,.96);z-index:1}
 .row{display:grid;gap:8px;align-items:center;width:100%;text-align:left;padding:0 14px;height:44px;border-bottom:1px solid var(--line);position:relative}
@@ -60,8 +66,8 @@ button{cursor:pointer}
 .row canvas{width:60px;height:22px;display:block}
 .row.is-on{background:rgba(92,225,255,.1)}
 .row.is-on::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--sonar)}
-@media (hover:hover) and (pointer:fine){.row:hover{background:rgba(242,243,243,.06)}.kinds button:hover{border-color:var(--line-2)}}
-.foot{padding:9px 14px;font-size:11.5px;color:var(--ink-3);border-top:1px solid var(--line);line-height:1.45}
+@media (hover:hover) and (pointer:fine){.row:hover,.wt:hover{background:rgba(242,243,243,.06)}.kinds button:hover{border-color:var(--line-2)}}
+.foot{padding:9px 14px;font-size:11.5px;color:var(--ink-3);border-top:1px solid var(--line);line-height:1.45}.foot a{color:inherit}
 
 /* right card */
 .card{position:fixed;right:12px;top:72px;width:340px;max-height:calc(100vh - 130px);overflow-y:auto;z-index:4;display:none;scrollbar-width:thin}
@@ -121,6 +127,7 @@ button{cursor:pointer}
 
 @media (max-width:1620px){.top .fall{display:none}.search input{width:150px}}  /* so the bar never pushes Connections off its end */
 @media (max-width:1400px){.top .opt{display:none}}
+@media (max-width:920px){.search{display:none}}
 @media (max-width:760px){
   .top{left:0;right:0;top:0;height:46px;border-left:0;border-right:0;border-top:0}
   .top>*{padding:0 12px}
@@ -133,6 +140,8 @@ button{cursor:pointer}
   .top .stat.live span{display:none}  /* the live dot says these are positions */
   .top .stat:not(.live),.search{display:none}
   .left{left:0;right:0;top:auto;bottom:0;width:auto;height:50vh;border-left:0;border-right:0;border-bottom:0}
+  /* the types in one row that slides, so the list keeps its room */
+  .kinds{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;flex:none}.kinds::-webkit-scrollbar{display:none}.kinds button{flex:none}
   .card{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62vh;border-left:0;border-right:0;border-bottom:0;z-index:6}
   .ro{display:none}
 }

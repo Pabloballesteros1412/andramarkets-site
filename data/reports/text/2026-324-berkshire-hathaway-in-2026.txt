@@ -29,8 +29,8 @@ with the railroad, the utilities and the factories up 10% to 14% while insurance
 and GEICO’s 41%. Abel bought back $14.4 billion of stock at about 1.45 times book, closed OxyChem
 and Taylor Morrison for $16.2 billion, and was a net buyer of $11.2 billion of shares, Alphabet above
 all. The shares now trade at 1.64 times book, the level at which buybacks have stopped before. The
-discount Abel was buying has gone. We would hold, not add: the cash earns more at 4.3% bills, but the
-price already pays for continuity.
+discount Abel was buying has gone. We are neutral: the cash earns more at 4.3% bills, but the price
+already pays for continuity.
 BRK.B share price, 2026
 
 Operating earnings, 9
@@ -849,8 +849,7 @@ usual calendar (13F within 45 days of quarter-end; 10-K and letter on the last S
 May) and are not yet announced.
 
 8.0 Our Reading
-hold,
-not add
+neutral
 
 what would
 change it
@@ -861,7 +860,7 @@ Abel’s first year answered the succession question as well as it could be answ
 grew, the businesses he ran for years did best, he bought stock when it was cheap and stopped when it
 was not, and the cash was used without being spent wholesale. Buffett’s death did not move the price.
 That is why the shares beat the market, and why at 1.64 times book they now price in the continuity
-rather than offer it at a discount. We would hold. The earnings drivers for 2027 are mixed: bill income
+rather than offer it at a discount. We are neutral. The earnings drivers for 2027 are mixed: bill income
 turns up as yields rise, BNSF and the utilities are growing, but GEICO is losing margin in a carinsurance price war and the homebuilding business arrived just as housing slowed.
 Two things would change this. A fall back to 1.4 to 1.5 times book, about $500 to $537 a share on
 September’s book, would bring Abel back as a buyer and make the shares attractive again; the fourthquarter 10-K will show how he behaved above $560. And a large acquisition, the use of $100 billion or
@@ -871,8 +870,8 @@ earned $1.9 billion in nine months (Andra Markets 2026-200). The haven is real, 
 cheap.
 
 reading: abel passed his first year, and buffett’s death did not shake
-the shares. but at 1.64x book the discount he was buying is gone. hold,
-and add below 1.5x
+the shares. but at 1.64x book the discount he was buying is gone. we
+are neutral
 Methodology and Source Notes
 Method. This report is based on Berkshire Hathaway’s Forms 10-K for 2025 and 10-Q for the first three quarters of 2026, its quarterly
 news releases (Form 8-K, Exhibit 99.1), the 8-Ks of 5 March (buyback restart) and 19 November (yen notes), Forms 13F-HR for 30

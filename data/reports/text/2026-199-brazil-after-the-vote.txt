@@ -653,11 +653,11 @@ Carry, once the cap is tested
 The election did not change Brazil’s fundamentals; it removed the hope that they would be changed for
 it. What remains is a 13.75% policy rate, inflation near 5%, a primary budget close to balance and an
 interest bill of 9% of GDP. That is a carry trade, not a crisis, provided the new spending cap holds in
-the first budget of the new term. We prefer Vale, whose earnings rise as the real falls, and would add to
-the real itself above 5.80 per dollar, where a Selic near 14% pays for the risk. We would avoid
-Petrobras until the government sets out its fuel-price and dividend policy, and the banks until the
-central bank can cut. The risk to this view is a cabinet in January that treats the amendment as a ceiling
-to spend up to rather than a limit.
+the first budget of the new term. We prefer Vale, whose earnings rise as the real falls, and see value in
+the real itself above 5.80 per dollar, where a Selic near 14% pays for the risk. We are cautious on Petrobras
+until the government sets out its fuel-price and dividend policy, and the banks until the central bank can
+cut. The risk to this view is a cabinet in January that treats the amendment as a ceiling to spend up to
+rather than a limit.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -669,8 +669,8 @@ watch: 26-27 Jan
 Copom
 
 reading: a carry trade, not a crisis, if the spending cap holds. prefer
-vale and the real above 5.80; avoid petrobras and the banks until fuel
-policy is clear and the selic can fall
+vale and the real above 5.80; petrobras and the banks need a clear fuel
+policy and a selic that can fall
 Methodology and Source Notes
 Method. This report is based on Banco Central do Brasil data from its SGS time-series system (PTAX selling rate, Selic target, IPCA
 twelve-month change, gross general government debt and the public sector borrowing requirement), the minutes of the Copom

@@ -744,10 +744,10 @@ Our reading is that UnitedHealth has fixed what it controls and not what it does
 Optum Health losses and the earnings trajectory are all better than a year ago, and the dismissal of the
 Justice Department’s oldest case removes one overhang. But the remaining risks, an audit rule that
 reaches into past revenue, open federal inquiries and a rate book written every spring, all sit in
-Washington, and the stock has shown it will trade on them before it trades on earnings. We would hold,
-and buy only after the January guide if it confirms growth of 13% or more and the final CRUSH rule
-softens the extrapolation; until then a multiple of about 15 times next year looks like a fair price for the
-uncertainty rather than a bargain. The arithmetic of the upside is simple: $23.17 at the 18.6 times the
+Washington, and the stock has shown it will trade on them before it trades on earnings. We are neutral,
+and would turn positive only if the January guide confirms growth of 13% or more and the final CRUSH
+rule softened the extrapolation; until then a multiple of about 15 times next year looks like a fair price for
+the uncertainty rather than a bargain. The arithmetic of the upside is simple: $23.17 at the 18.6 times the
 shares fetched at the start of the year would be about $431, close to the July high, and at today’s 16.6
 times about $385. Both need the guide first.
 
@@ -803,8 +803,8 @@ Price / 2027 at 13%
 Sources: Yahoo Finance closes; UnitedHealth results releases and Form 10-Q via SEC EDGAR (896 million shares at 30 October 2026).
 The 2027 figures are Andra Markets arithmetic, not guidance.
 
-reading: margins repaired, trust not yet. hold unitedhealth; wait for the
-january guide and the final audit rule before paying for 2027
+reading: margins repaired, trust not yet. neutral on unitedhealth; the
+january guide and the final audit rule decide 2027
 Methodology and Source Notes
 Method. This report is based on UnitedHealth Group’s quarterly results releases (8-K exhibit 99.1) from January 2025 to 13 October
 2026, its Form 10-Q for the quarter to 30 September 2026 (filed 3 November 2026) and its 8-K of 9 November 2026, all via SEC

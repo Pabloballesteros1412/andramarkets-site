@@ -749,14 +749,14 @@ PRU
 what would
 change it
 
-Own the mix, wait on the spread
+The mix over the spread
 
 2026 proved that Americans want guaranteed income at 5% and that the industry can sell it. It did not
 prove that the spread model earns more as rates rise: Athene’s spread narrowed, F&G’s earnings fell
 and the one private-capital takeover of the year failed at the regulators. We prefer the diversified
 writers, MetLife and Prudential, whose group, asset-management and Asian earnings carry the annuity
 cycle and whose capital does not depend on offshore treaties. Prudential has the extra recovery when
-sales resume in Japan. We would wait on Apollo, Lincoln and F&G until the NAIC settles the capital
+sales resume in Japan. We are cautious on Apollo, Lincoln and F&G until the NAIC settles the capital
 charge and Athene’s cost of funds stops rising. Corebridge becomes part of Equitable on 1 January, and
 the combined company will be the test of whether scale, rather than private credit, is the better answer
 to thinner annuity margins.
@@ -768,8 +768,8 @@ sidecar, where Morningstar DBRS estimates $375 billion of liabilities now sit, w
 sector, because nobody outside can see what backs those reserves.
 
 reading: record annuity sales, shrinking spreads and offshore capital
-being repriced. prefer metlife and prudential; wait on athene’s owner,
-lincoln and f&g
+being repriced. prefer metlife and prudential; cautious on athene’s
+owner, lincoln and f&g
 Methodology and Source Notes
 Method. This report is based on the third-quarter 2026 earnings releases (Form 8-K, Exhibit 99.1) of MetLife, Prudential, Corebridge,
 Lincoln, Jackson, F&G and Apollo Global Management, Apollo’s Retirement Services presentation, MetLife’s 8-Ks of 15 and 21

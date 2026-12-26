@@ -28,7 +28,7 @@ winter, and the spot price fell to $2.70 on Tuesday. Exports have never been hig
 averaged about 20 billion cubic feet a day in December, a record, and Dutch gas sells at $20.86, 5.9
 times Henry Hub. That spread is the year’s trade. Cheniere rose 59.2% and Venture Global 66.9%;
 EQT fell 10.0% and Expand Energy 22.8%. The exporters sell the spread; the producers sell the gas.
-We prefer Cheniere, and would buy the producers only on a cold January.
+We prefer Cheniere, and would turn positive on the producers only on a cold January.
 Henry Hub, Jan future, 23
 Dec
 
@@ -961,7 +961,7 @@ producers on cold
 what would
 change our view
 
-Own the spread
+The spread
 
 What is new since 2026-251 is that the winter premium has gone. A week ago the January contract
 paid for a cold snap; now it is 10% lower, spot is $2.70 and the surplus is the widest of the season. We
@@ -969,16 +969,16 @@ move our range into March to $2.50–4.25 from $2.75–4.50, and still expect $2
 The long view has not changed: exports rise by a step in each of the next three years and the curve
 already pays $4.58 for January 2028. We prefer Cheniere, whose cash flow is mostly fixed fees, is
 financed for its next train and is buying back stock, to Venture Global, which earns more on short-term
-sales and so loses more when the spread narrows. Among the producers we would wait: EQT and
+sales and so loses more when the spread narrows. Among the producers we are cautious: EQT and
 Expand are cheaper, but a cold January is their only catalyst before 2028. A peace that reopens Qatar’s
 exports is the risk to all of them.
-Two things would make us buy the producers sooner: a withdrawal above 200 Bcf in a January week,
-which would take the surplus back towards normal, or a pause in output growth from the Haynesville.
-Either would lift the 2027 strip, now $2.97, back above $3. Neither is in the forecasts today.
+Two things would make us positive on the producers sooner: a withdrawal above 200 Bcf in a January
+week, which would take the surplus back towards normal, or a pause in output growth from the
+Haynesville. Either would lift the 2027 strip, now $2.97, back above $3. Neither is in the forecasts today.
 
 reading: the exporters sell a $17 spread, the producers sell $3.50 gas.
-the cold scare is gone and the tanks are full; own cheniere, buy the
-producers only on a freeze
+the cold scare is gone and the tanks are full; we prefer cheniere; the
+producers need a freeze
 Methodology and Source Notes
 Method. This report uses EIA data (Henry Hub spot to 22 December, the Weekly Natural Gas Storage Report of 23 December,
 monthly LNG exports and dry gas production to September), NYMEX, ICE Endex and JKM futures and equity closes from Yahoo

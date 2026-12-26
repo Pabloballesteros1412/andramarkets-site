@@ -31,8 +31,8 @@ technology. Inside the sector two businesses are diverging. Coca-Cola (+32.7%), 
 (+20.8%) and Mondelez (+16.5%) grew volumes in the autumn quarters; General Mills, which
 reported on 17 December, sold 3% less and is down 35.3%, with Campbell’s and Conagra close
 behind. GLP-1 drugs, a bill of higher input costs and a shopper who will not pay more explain much of
-the gap. Volume, not price, now sets the multiple. With the ten-year at 5.02%, we would own the
-volume growers and avoid the high-yield food makers until volumes stop falling.
+the gap. Volume, not price, now sets the multiple. With the ten-year at 5.02%, we prefer the volume
+growers to the high-yield food makers until volumes stop falling.
 XLP staples fund, 2026
 
 Lead over the S&P 500
@@ -791,18 +791,18 @@ the McCormick food deal’s timing
 Sources: Andra Markets 2026-154 and 2026-213 (PCE date); Unilever Q3 trading statement (11 February date); Andra Markets 2026182 (Novo price). Other dates follow each company’s usual schedule and are not yet announced.
 
 7.0 Our Reading
-own KO, PG;
-avoid GIS, CAG
+prefer KO, PG to
+GIS, CAG
 
 Pay for volume, not for yield
 
 The sector’s outperformance this year was a defensive trade on top of a real split in the businesses. The
-trade has faded; the split has not. We would own the companies that grow by volume and price little,
+trade has faded; the split has not. We prefer the companies that grow by volume and price little,
 Coca-Cola and Procter & Gamble, even at 25 to 28 times earnings, because their earnings are rising
-faster than their costs, and hold Mondelez while cocoa stays low. We would avoid the high-yield food
-makers, General Mills, Conagra and Campbell’s, until volumes stop falling: two of the three have
-already cut their dividends, and an 8% yield is not cheap if the third follows. PepsiCo is the case to
-watch, because a new chief executive or a bottling sale could re-rate it. The risk is a fast fall in
+faster than their costs, and are neutral on Mondelez while cocoa stays low. We are cautious on the
+high-yield food makers, General Mills, Conagra and Campbell’s, until volumes stop falling: two of the
+three have already cut their dividends, and an 8% yield is not cheap if the third follows. PepsiCo is the
+case to watch, because a new chief executive or a bottling sale could re-rate it. The risk is a fast fall in
 Treasury yields, which would help the high yielders most.
 Exhibit F. The dividend record in 2026: quarterly payment, latest against a year earlier
 
@@ -858,7 +858,7 @@ Sources: Yahoo Finance dividend history (ex-dates to 21 December 2026); PepsiCo�
 3.0%. Andra Markets arithmetic.
 
 reading: the brands that sell more are worth their price; the pantry is
-cheap for a reason. own volume, avoid yield until volumes turn
+cheap for a reason. we prefer volume to yield until volumes turn
 Methodology and Source Notes
 Method. This report is based on the results releases of Coca-Cola (27 October), Procter & Gamble (22 October), PepsiCo (8 October),
 Mondelez (29 October) and General Mills (17 December 2026), filed as 8-K exhibits on SEC EDGAR, with the fourth-quarter 2025

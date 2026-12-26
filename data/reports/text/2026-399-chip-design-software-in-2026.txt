@@ -809,7 +809,7 @@ of $14.36 (fiscal 2026, 10 Dec 2025) and $19.08 (fiscal 2027); Arm, Nvidia and A
 prefer SNPS
 on price
 
-Own the toll, size for the law
+The toll, and the risk of the law
 
 The year separated two things the market used to price together: what these companies earn and how
 safe the market thinks those earnings are. The earnings rose: guides up, backlogs at records, China
@@ -817,10 +817,10 @@ smaller for Synopsys and growing for Cadence. The safety fell, on AI that might 
 that might close a market. We think the first fear is early and the second is real but bounded: neither
 company has said the bill reaches it, and both guides already assume today’s rules. We prefer
 Synopsys, at 22 times a 2027 guide that grows 14% and a backlog up $2.6 billion; Cadence is the
-better business, with margins near 45% and a backlog that keeps rising, and we would buy it below 30
-times. What would change our view is the text of the law once signed, and any first sign in a backlog
-or a guide that AI is doing work a licence used to pay for. Until then, the backlog is the better guide to
-these companies than the headlines.
+better business, with margins near 45% and a backlog that keeps rising, but its price is above 30 times.
+What would change our view is the text of the law once signed, and any first sign in a backlog or a
+guide that AI is doing work a licence used to pay for. Until then, the backlog is the better guide to these
+companies than the headlines.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -919,7 +919,7 @@ announced); Andra Markets 2026-296 on the export bill.
 
 reading: the business beat every guide; the shares paid for two fears
 that have not reached the numbers. prefer synopsys at 22x its 2027
-guide; buy cadence below 30x; watch the export bill's text
+guide; cadence is dear above 30x; watch the export bill's text
 Methodology and Source Notes
 Method. This report is based on Cadence’s results releases and CFO commentaries for the fourth quarter of 2025 and the first three
 quarters of 2026 (8-K exhibits 99.1 and 99.2) and its Form 10-Q for the third quarter; Synopsys’s results releases for its fiscal fourth

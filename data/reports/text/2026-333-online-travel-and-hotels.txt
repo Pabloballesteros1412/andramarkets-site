@@ -779,7 +779,7 @@ annualised third-quarter earnings, a seasonal peak, with $14.8 billion of cash. 
 billion, trades at 33 times its 2026 earnings guide and Hilton at 38.7 times; Airbnb at 22 times its
 trailing free cash flow. Part of the hotels’ premium is fair: fees from franchising and credit cards are
 steadier than commissions, and their rooms grow 4% to 6% a year. But the Booking discount assumes
-that AI agents will take its customers, and nine months of data do not show it. We would own Booking:
+that AI agents will take its customers, and nine months of data do not show it. We prefer Booking:
 room nights still grow, adjusted earnings per share rose 17% in the third quarter, and at the third
 quarter’s pace the buyback retires about 7.5% of the shares a year. Airbnb is our second choice for
 growth. The risks are a longer war, a weak fourth quarter that Booking has already guided to, and an
@@ -1002,7 +1002,7 @@ cash flow from company releases. Booking’s Q4 2025 adjusted EPS restated for t
 before debt. Andra Markets arithmetic.
 
 reading: travellers kept travelling; investors paid for brands and sold
-the brokers. own booking at 15x with the buyback, airbnb for growth
+the brokers. prefer booking at 15x with the buyback, airbnb for growth
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: the third-quarter releases of Booking Holdings, Airbnb, Expedia,
 Trip.com, Marriott, Hilton and Hyatt, Booking’s 10-Q and its fourth-quarter 2025 release, Trip.com’s 6-K on the SAMR decision,

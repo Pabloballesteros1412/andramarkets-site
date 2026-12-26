@@ -673,8 +673,6 @@ PetMed Express
 −34.1%
 −34.9%
 
-−4.4%
-
 −18.6%
 
 −40.0%
@@ -686,6 +684,8 @@ PetMed Express
 +7.8%
 +7.1%
 +2.4%
+
+−4.4%
 
 −20.0%
 
@@ -837,7 +837,7 @@ Chewy’s EBITDA is its guided sales times its guided margin. Andra Markets arit
 prefer ELAN
 and CHWY
 
-Own the share-takers; Zoetis is a 2027 option
+The share-takers; Zoetis is a 2027 option
 
 The pet economy did not shrink in 2026; it moved. Owners kept paying for diagnosis and for drugs
 that work, and they switched to the cheaper or newer product when one appeared. We prefer Elanco,
@@ -929,8 +929,8 @@ Sources: Zoetis dividend release of 10 December 2026; product timing from the co
 expected from each company’s usual timing and are not yet announced; the CPI date is the BLS schedule.
 
 reading: owners kept paying for medicine and switched brands when
-they could. own elanco and chewy; zoetis is cheap but wait for its 2027
-guide
+they could. we prefer elanco and chewy; zoetis is cheap but needs its
+2027 guide
 Methodology and Source Notes
 Method. This report is based on the third-quarter results releases (8-K exhibits 99) of Zoetis, Elanco, IDEXX, Freshpet, Chewy and
 Petco, Zoetis’s earlier 2026 releases and 10-Q, the 10-Qs of Chewy, Petco and Freshpet, Chewy’s 8-K of 11 December, Zoetis’s

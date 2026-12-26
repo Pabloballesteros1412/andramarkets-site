@@ -815,21 +815,21 @@ DDTLs
 
 The 2027 wall
 
-Own the secured debt, not the rest
+The secured debt, not the rest
 
 CoreWeave is two credits in one company. Its contract-backed term loans are secured on GPUs and the
 contracts that pay for them, and the best of them, DDTL 4.0 and 4.5, are rated investment grade; the
 parent’s unsecured bonds rank behind the $25.9 billion of assets held by the vehicles that secure those
 loans, and are priced for a default. We prefer the secured debt, where the customer’s promise does the
-work, and would not add to the unsecured bonds or the shares until the company shows how it will
+work, and are cautious on the unsecured bonds and the shares until the company shows how it will
 meet 2027’s maturities without another discounted equity deal. The business case is intact: demand is
 contracted, margins are rising and the backlog is nearly three times the debt. The risk is that the
 customers who make up that backlog are few, and that one of them, OpenAI, is itself raising money in
 a market that has turned against AI.
 
 reading: the contracts are investment grade, the company is not. prefer
-the secured term loans; wait on the bonds and the shares until 2027’s
-maturities are funded
+the secured term loans; the bonds and the shares stay risky until
+2027’s maturities are funded
 Methodology and Source Notes
 Method. This report is based on CoreWeave’s third-quarter 2026 results release (8-K exhibit 99.1, 10 November 2026), its Form 10-Q
 for the quarter ended 30 September 2026 (revenue, customer concentration, remaining performance obligations, debt, maturities,
@@ -857,5 +857,5 @@ COREWEAVE IN 2026
 
 6 OF 6
 
-equity: wait
-for 2027 funding
+equity: 2027
+funding is open

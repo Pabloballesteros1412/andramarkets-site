@@ -837,7 +837,7 @@ Sources: Accenture 8-K exhibit (17 December 2026); Andra Markets 2026-154, 2026-
 dividend are expected, not announced.
 
 6.0 Our Reading
-hold
+neutral
 
 ≈ $186 at 13x;
 ≈ $258 at 18x
@@ -851,9 +851,9 @@ Accenture’s first quarter does not show a services model being cannibalised. R
 currency, the margin rose, pricing was ‘relatively stable’ in the company’s words and the workforce
 grew. Nor does it show a model being lifted: growth is below the 7% Accenture delivered in fiscal
 2025, it is helped by $4.5 billion of acquisitions in a quarter, managed services bookings are falling
-and the AI figure that was meant to prove the opposite has gone. We would hold Accenture, the best
-placed of the large services firms, and add only if managed services bookings grow again and the
-company puts a number on its AI revenue.
+and the AI figure that was meant to prove the opposite has gone. We are neutral on Accenture, the best
+placed of the large services firms, and would turn positive only if managed services bookings grow again
+and the company puts a number on its AI revenue.
 The arithmetic frames the range. At the midpoint of the guide Accenture earns about $14.32 a share. At
 13 times, closer to Cognizant and EPAM, the shares would be worth about $186, 16% below Friday’s
 close; at 18 times, where they traded in November, about $258. The 3.1% dividend and the buyback
@@ -865,8 +865,8 @@ and Accenture’s organic growth falls toward theirs once the quarter’s acquis
 market will pay for it as an outsourcer, not a consultant, and the 30 June low would stop looking like
 an accident.
 
-reading: growth held, margins up, the ai number gone. hold; the services
-model is not being eaten yet, but it is not being lifted either
+reading: growth held, margins up, the ai number gone. neutral; the
+services model is not being eaten yet, but it is not being lifted either
 Methodology and Source Notes
 Method. This report is based on Accenture’s first-quarter fiscal 2027 results release (8-K exhibit, 17 December 2026) and Form 10-Q
 for the quarter ended 30 November 2026 (bookings by type of work, workforce, utilisation, attrition, acquisitions, debt), its results

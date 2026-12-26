@@ -1038,7 +1038,7 @@ SLB; NE for yield
 what would
 change our view
 
-Own the gas cycle, not the frac cycle
+The gas cycle, not the frac cycle
 
 This is the library’s first look at oil services; the shale report (2026-320) showed the producers banking
 $87 oil instead of drilling, and this one shows the bill that was not paid. What is new this month is the

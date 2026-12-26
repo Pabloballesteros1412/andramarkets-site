@@ -30,8 +30,8 @@ revenue fell 0.5%, its first decline, it cut 15% of its staff and guides to a fo
 lower; its shares are down 60.4% at $15.02. The agencies fell 9% to 12% in a day on 3 February on
 fears that AI would do their work, then recovered: Omnicom, with Interpublic since November 2025,
 grew 7.2% organically in the third quarter and is up 10.9% this year, Publicis 18.3% and WPP 21.8%,
-against 7.8% for the S&P 500. AI helped whoever owns the data and the outcome. We would own
-Omnicom and Publicis at 9 to 15 times earnings; AppLovin is the growth, at 23 times EBITDA.
+against 7.8% for the S&P 500. AI helped whoever owns the data and the outcome. We prefer Omnicom
+and Publicis at 9 to 15 times earnings; AppLovin is the growth, at 23 times EBITDA.
 World advertising, 2026
 
 AppLovin revenue, Q3
@@ -702,7 +702,7 @@ year’s EBITDA, a value price for a company that has not yet shown it can grow 
 9.1 times trailing adjusted earnings with $6.2 billion of net debt, is the cheapest way to own the
 agencies’ recovery; Publicis is dearer at about 15 times and steadier. WPP’s £4.4 billion market value
 is about five times the £0.8 to £0.9 billion of operating cash flow it guides for 2026, before working
-capital. We would own Omnicom and Publicis, hold AppLovin and wait on The Trade Desk until
+capital. We prefer Omnicom and Publicis, are neutral on AppLovin and cautious on The Trade Desk until
 revenue grows. The margins say why: AppLovin keeps 84% of revenue as EBITDA, Magnite 42% of
 its net revenue and The Trade Desk 36%, against 18% at Omnicom and 12% to 13% at WPP, so
 software is priced on growth and agencies on cash. The risks: an advertising slowdown in 2027
@@ -923,8 +923,8 @@ the European launch of its self-serve ads
 
 Sources: company releases and guidance cited above; typical reporting dates, not all confirmed.
 
-reading: the record year went to whoever sells results. own omnicom and
-publicis, hold applovin, wait on the trade desk until revenue grows
+reading: the record year went to whoever sells results. prefer omnicom
+and publicis, neutral applovin; the trade desk needs growth
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: The Trade Desk’s 8-K of 9 November 2026, its 10-Q and its 8-K
 of 19 October; AppLovin’s release of 4 November and 8-Ks of 16 and 18 December; Omnicom’s releases of 18 February, 28 April, 28

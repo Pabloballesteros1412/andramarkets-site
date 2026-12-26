@@ -869,22 +869,20 @@ QUALCOMM AND ARM IN 2026
 5 OF 6
 
 6.0 Our Reading
-QCOM: add
-below $150
+QCOM: the
+cheaper bet
 
 Qualcomm over Arm, with conditions
 
 Qualcomm is the cheaper bet on the same future. At 15.6 times trailing earnings and with a 2.2%
 dividend, its price already assumes the Apple modem business goes and handsets stay weak through
 2027. What is not priced is the data centre: half of the $5 billion target would make up two-thirds of
-this year’s $3.7 billion fall in handset revenue. We would add Qualcomm on weakness, below $150,
-and only if February shows the data-centre ramp in revenue rather than in warrants. Arm is a better
-business, with 98% gross margins and more than 10 billion Arm-based chips shipped a quarter, but at
-94 times earnings and 37 times sales it is priced for an AGI CPU that has not yet shipped and royalties
-that grew 8%.
+this year’s $3.7 billion fall in handset revenue. What would make the case is a February report that shows
+the data-centre ramp in revenue rather than in warrants. Arm is a better business, with 98% gross margins
+and more than 10 billion Arm-based chips shipped a quarter, but at 94 times earnings and 37 times sales
+it is priced for an AGI CPU that has not yet shipped and royalties that grew 8%.
 
-ARM: hold,
-not buy
+ARM: full price
 
 Exhibit 6. Qualcomm chip revenue from handsets and from automotive and IoT, by fiscal year ($ billion)
 Handsets
@@ -934,11 +932,11 @@ costs persist
 The risks are shared. Both depend on phones, whose builds memory costs have cut, and on the AI
 spending that moved both shares by double digits in single days this autumn. Qualcomm adds the risk
 that hyperscalers buy its server chips only with equity sweeteners, and Arm the risk that its licensees
-treat it as a competitor. We would hold Arm, not buy it, until royalties grow faster than licences again.
+treat it as a competitor. We are neutral on Arm until royalties grow faster than licences again.
 
 reading: qualcomm is priced for losing apple, arm for winning the data
-centre. add qualcomm below $150 if february shows data-centre
-revenue; hold arm at 94x
+centre. february shows whether the data-centre revenue is real; neutral
+on arm at 94x
 Methodology and Source Notes
 Method. This report is based on Qualcomm’s results releases (8-K exhibits 99.1) of 5 November 2025 and 4 February, 29 April, 29
 July and 4 November 2026, its Form 10-K for fiscal 2026 (Apple, customers, segments, acquisitions, buyback authority and the Arm

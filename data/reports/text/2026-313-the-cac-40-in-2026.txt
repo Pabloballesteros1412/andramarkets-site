@@ -31,8 +31,8 @@ LVMH, EssilorLuxottica and Hermès took about 600 points off the index, more tha
 Liquide, L’Oréal and Sanofi added. Politics did the rest in the autumn, when the OAT–Bund spread
 jumped to 176 basis points and the CAC fell 11.9 points behind Europe. The 2027 budget passed on 18
 December under Article 49.3, yet the spread, 135 that day, was 144 on Wednesday; the index is cheap,
-but April’s presidential vote lies ahead. Paris is cheap for reasons that have not gone away; we would
-buy the gap after the election, not before it.
+but April’s presidential vote lies ahead. Paris is cheap for reasons that have not gone away; the gap can
+close after the election, not before it.
 CAC 40, 2026 to 23 Dec
 
 Gap to the STOXX 600
@@ -733,16 +733,16 @@ Source: Siblis Research, monthly index valuation data to 30 November 2026 (‘US
 
 7.0 What to Watch, and Our Reading
 spread <120bp:
-add France
+France eases
 
-Underweight into April
+Cautious into April
 
-We stay underweight France within European equities into the presidential election. The CAC’s
-discount is real but explained: luxury earnings that have stopped growing, a sovereign premium that
-has doubled, and a vote in April that could produce a parliament unable to pass the next budget. Within
-the index we prefer what does not depend on Paris or Shanghai: Sanofi and AXA, whose earnings rise
-with rates and dollars, Safran’s engine aftermarket, and TotalEnergies for its buybacks, though Brent is
-23% below its March high and the oil tailwind is fading. In luxury we keep the view of Andra Markets
+We are cautious on France within European equities into the presidential election. The CAC’s discount
+is real but explained: luxury earnings that have stopped growing, a sovereign premium that has doubled,
+and a vote in April that could produce a parliament unable to pass the next budget. Within the index
+we prefer what does not depend on Paris or Shanghai: Sanofi and AXA, whose earnings rise with
+rates and dollars, Safran’s engine aftermarket, and TotalEnergies for its buybacks, though Brent is 23%
+below its March high and the oil tailwind is fading. In luxury we keep the view of Andra Markets
 2026-198: Hermès on weakness, LVMH only when leather goods grow again. We would turn neutral
 on two signals: a ten-year spread below 120 basis points without help from a wider rally, or polls
 pointing to a stable majority after the legislative vote that is likely to follow the presidential one. The
@@ -863,8 +863,8 @@ Sources: the Council has one month to rule once a law is referred (Constitution,
 France Trésor; ECB; company calendars (Hermès confirmed, others expected); Andra Markets 2026-198 and 2026-248.
 
 reading: cheap for a reason. luxury took 600 points, politics took the
-autumn, and the discount only tracks the oat. underweight france into
-april; add on a spread below 120bp or a clear majority
+autumn, and the discount only tracks the oat. cautious on france into
+april; a spread below 120bp or a clear majority would change that
 Methodology and Source Notes
 Method. Index and share prices are Yahoo Finance daily closes to 23 December 2026; the S&P 500 is converted into euros at ECB
 reference rates. Contributions to the CAC 40 are Andra Markets estimates: we take Euronext’s weights at 30 September 2026 for the

@@ -28,8 +28,8 @@ maker of cooling towers and dry coolers, 61% of whose sales go to data centres. 
 no such buyer. Single-family starts fell to 786,000 in November, 15.4% fewer than a year earlier, newhome sales fell a quarter and Freddie Mac’s 30-year rate is back at 7.15%. Builders FirstSource, which
 sells lumber and trusses to builders, has lost 54.4% this year and its debt is 4.1 times earnings before
 interest and tax and depreciation. Repair and remodel held up better: Masco raised its guide and is up
-21.6%. Costs are the common problem, with steel up 29.7% on a year. Own Trane and Masco, which
-have pricing power and a buyer; avoid the volume names until starts stop falling.
+21.6%. Costs are the common problem, with steel up 29.7% on a year. We prefer Trane and Masco,
+which have pricing power and a buyer, to the volume names until starts stop falling.
 Trane–BAC deal, 21 Dec
 
 Single-family starts, Nov
@@ -859,11 +859,10 @@ Sources: Yahoo Finance closes; shares from third-quarter 10-Q covers (Trane 218.
 EPS guidance. EV/EBITDA uses end-September net debt and 2026 EBITDA (Builders FirstSource guide midpoint; Owens Corning nine
 months plus the fourth-quarter guide). Andra Markets arithmetic.
 
-own TT,
-MAS
+like TT, MAS
 
 The market now pays for pricing power and a buyer with money. Trane, at 26.1 times its guide, is the
-most expensive name and the one we would own: its backlog equals about half a year of sales, its
+most expensive name and the one we prefer: its backlog equals about half a year of sales, its
 margins are the highest and BAC gives it the whole cooling loop. Carrier at 17.6 times is cheaper but
 carries a $3.1 billion goodwill charge on its European climate business and a residential recovery that
 
@@ -955,9 +954,9 @@ regulatory approvals
 Sources: Andra Markets 2026-177, 2026-154 and 2026-328; Trane 8-K of 21 December. Results dates follow each company’s usual timing
 and are not yet announced.
 
-reading: cooling has a buyer and houses do not. own trane and masco
-for pricing power; avoid builders firstsource and lennox until permits and
-the rate turn
+reading: cooling has a buyer and houses do not. we prefer trane and
+masco for pricing power; builders firstsource and lennox need permits
+and the rate to turn
 Methodology and Source Notes
 Method. Company figures are from the third-quarter 2026 results releases and Forms 10-Q of Carrier, Trane Technologies, Lennox,
 Builders FirstSource, Owens Corning, Masco and Fortune Brands, and from their Forms 8-K on the Baltimore Aircoil deal (Trane, 21
@@ -985,6 +984,6 @@ US BUILDING PRODUCTS IN 2026
 
 6 OF 6
 
-avoid BLDR,
-LII until
+BLDR, LII
+weak until
 spring

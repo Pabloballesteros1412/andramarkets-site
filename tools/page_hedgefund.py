@@ -141,7 +141,16 @@ def ships(site):
     for c in pw["chokepoints"]:
         live = sum(1 for r in v if abs(r[0] - c["lon"]) <= NEAR_DEG and abs(r[1] - c["lat"]) <= NEAR_DEG)
         cps.append({"name": c["name"], "lat": c["lat"], "lon": c["lon"], "t": c["total"], "tk": c["tanker"], "ct": c["container"], "db": c["dry_bulk"], "gc": c["other"], "live": live})
-    return {"PW": {"dates": [pw["first"], pw["last"]], "n": len(pw["chokepoints"][0]["total"]), "cp": cps}, "AIS": {"sampled": ais["sampled"], "v": v}}
+    return {"PW": {"dates": [pw["first"], pw["last"]], "n": len(pw["chokepoints"][0]["total"]), "cp": cps}, "AIS": {"sampled": ais["sampled"], "src": ais.get("provider") or "aisstream", "v": v},
+            "TR": (traffic(site) or {}).get("day")}
+
+
+def traffic(site):
+    """The world's ship traffic of one day (tools/traffic_data.py), or None: absent, or too old to stand for the present."""
+    t = cache(site, "traffic.json") or {}
+    if t.get("schema") != "andra.traffic/1" or not t.get("rows") or (dt.datetime.now(dt.timezone.utc).date() - dt.date.fromisoformat(t["day"])).days > 21:
+        return None
+    return {"day": t["day"], "cols": t["cols"], "rows": t["rows"]}
 
 
 def jets(site):
@@ -315,9 +324,17 @@ def pages(site):
         (folder / "data.js").write_bytes(raw)
         (folder / "data.json").unlink(missing_ok=True)
         head = f'\n<script src="data.js?v={hashlib.sha1(raw).hexdigest()[:10]}" defer></script>'
+        # Ships' background, in a file of its own: it changes once a day, and the map does not wait for it.
+        (folder / "traffic.js").unlink(missing_ok=True)
+        if slug == "ships" and data["TR"]:
+            raw = ("window.HFTRAFFIC=" + json.dumps(traffic(site), separators=(",", ":")) + ";\n").encode("utf-8")
+            (folder / "traffic.js").write_bytes(raw)
+            head += f'\n<script src="traffic.js?v={hashlib.sha1(raw).hexdigest()[:10]}" id="hf-traffic" async></script>'
         if styles:  # a map screen: name its basemap (csp_policy() in build_site.py opens the policy to it)
             head += f'\n<meta name="hf-tiles" content="{html.escape(json.dumps(tiles(), separators=(",", ":")), quote=True)}">'
-        out[path] = site.shell(title=f"{name}: Andra Markets", desc=desc, body=(HERE / "hf" / f"{slug}.html").read_text(encoding="utf-8"),
+        out[path] = site.shell(title=f"{name}: Andra Markets", desc=desc, body=(HERE / "hf" / f"{slug}.html").read_text(encoding="utf-8")
+                               # these screens have no header: their gear is there only in a pane of Split screen (assets/gear.css)
+                               + site.gear_menu("../../").replace('class="gear"', 'class="gear gear--pane"', 1),
                                home="../../", base="../../", path=path, nav=False, footer=False, scene=False, head=head,
                                bare=(*styles, f"hf/{slug}.css", *(["connections.css"] if cx else [])),
                                scripts=(*scripts, f"hf/{slug}.js", *(["live-core.js", "live-chart.js", "connections.js"] if cx else [])))

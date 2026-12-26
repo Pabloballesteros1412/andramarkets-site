@@ -825,7 +825,7 @@ companies’ usual reporting dates, which are indicative.
 prices 0 to
 −3% in 1H27
 
-Own the balance sheets
+The balance sheets
 
 Our China reports this week covered mainland property and the Hang Seng (Andra Markets 2026-290
 and 2026-379); this is our first on Hong Kong’s own housing market and landlords, and since Monday
@@ -841,7 +841,7 @@ down within weeks and revive the spring’s buyers; the risk is a third hike and
 peg.
 
 reading: the peg brought the Fed home. prices pause, rents keep rising;
-own the landlords that cut debt at half of book, not the ones
+we prefer the landlords that cut debt at half of book to the ones
 refinancing into 4% money
 Methodology and Source Notes
 Method. HIBOR is the Hong Kong Association of Banks’ one-month fixing as published in the HKMA’s daily interbank liquidity
@@ -874,6 +874,5 @@ HONG KONG PROPERTY AND HIBOR
 6 OF 6
 
 prefer SHKP,
-CKA, Swire;
-avoid NWD
-equity
+CKA, Swire to
+NWD equity

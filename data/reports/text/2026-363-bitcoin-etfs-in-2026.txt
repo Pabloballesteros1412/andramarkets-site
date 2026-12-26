@@ -946,7 +946,7 @@ through the spring fall. If they did not sell in the fourth quarter, the Februar
 stronger base than the flows suggest.
 
 reading: the funds were a quiet holder for nine months and the main
-exit for three. wait for ibit’s share count to turn before calling a floor
+exit for three. there is no floor until ibit’s share count turns
 Methodology and Source Notes
 Method. Fund holdings are from each trust’s Form 10-K for 2025 and Form 10-Q for 30 September 2026 on SEC EDGAR, IBIT’s
 current holdings from its basket and share count on the iShares website (22.63 bitcoin per 40,000 shares, 1,234.8 million shares), and

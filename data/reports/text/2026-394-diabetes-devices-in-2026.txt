@@ -748,13 +748,13 @@ watch MMED
 
 Prefer the pumps now
 
-In 2026-321 we said we would wait for Medicare’s sensor rule before buying Dexcom or Insulet. The
-draft is out, and it changes the order. We now prefer Insulet: at 17.8 times earnings it prices in the
-arrival of tubeless rivals, while still growing about 20% with a 22% operating margin and buying back
-its shares. MiniMed is the cheapest way to own the pump cycle and the most exposed to execution; we
-would watch the Fit launch in the spring. Dexcom remains the best sensor business, but at 27.6 times it
-still needs the final rule to be wider than the draft, and we would wait for the comment period to close.
-Tandem, at 1.1 times sales, is an option rather than a holding.
+In 2026-321 we said that Medicare’s sensor rule was the test for Dexcom and Insulet. The draft is out,
+and it changes the order. We now prefer Insulet: at 17.8 times earnings it prices in the arrival of tubeless
+rivals, while still growing about 20% with a 22% operating margin and buying back its shares. MiniMed
+is the cheapest way to own the pump cycle and the most exposed to execution; we would watch the Fit
+launch in the spring. Dexcom remains the best sensor business, but at 27.6 times it still needs the final
+rule to be wider than the draft, and the comment period is still open. Tandem, at 1.1 times sales, is an
+option rather than a holding.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -762,8 +762,8 @@ DIABETES DEVICES IN 2026
 
 5 OF 6
 
-DXCM: wait
-for the rule
+DXCM: the rule
+decides
 
 Exhibit E. What has changed since Andra Markets 2026-321 and what we now think
 
@@ -777,15 +777,15 @@ Our view now
 
 Dexcom
 
-wait for Medicare
+Medicare is the test
 
 narrow draft; −5.3% since 2 Dec
 
-wait for the final rule
+the final rule is the test
 
 Insulet
 
-wait for Medicare
+Medicare is the test
 
 pumps barely hit; CFO changed
 
@@ -809,11 +809,11 @@ option, not a holding
 
 Abbott
 
-hold at 19.3x
+neutral at 19.3x
 
 Libre in rivals’ pumps; −3.7% on 3 Dec
 
-hold
+neutral
 
 Sources: Andra Markets 2026-321 (published 24 December 2026 on the same closes); company 8-Ks of November and December; Yahoo
 Finance closes. Andra Markets views.

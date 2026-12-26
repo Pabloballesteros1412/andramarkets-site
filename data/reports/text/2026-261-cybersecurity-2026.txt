@@ -902,11 +902,11 @@ CYBERSECURITY IN 2026
 
 5 OF 6
 
-platforms with free cash flow and a usage-based price to the single-product vendors, and would rather
-own Palo Alto, whose growth without CyberArk still justifies a lower multiple than CrowdStrike’s,
-than pay 37 times sales for CrowdStrike while it absorbs Zscaler. The risks are the price, after a year in
-which Palo Alto and Fortinet more than doubled, and integration: two of the sector’s largest companies
-are now digesting the largest acquisitions in their history.
+platforms with free cash flow and a usage-based price to the single-product vendors, and prefer Palo Alto,
+whose growth without CyberArk still justifies a lower multiple than CrowdStrike’s, than pay 37 times
+sales for CrowdStrike while it absorbs Zscaler. The risks are the price, after a year in which Palo Alto
+and Fortinet more than doubled, and integration: two of the sector’s largest companies are now digesting
+the largest acquisitions in their history.
 
 gap to IGV
 +83.5 pts
@@ -964,7 +964,7 @@ Sources: CrowdStrike–Zscaler merger release; Cloudflare 8-K of 14 December 202
 dates are expected from last year’s pattern, not confirmed.
 
 reading: AI turned out to be demand for security, not a substitute for
-it. own the platforms with cash flow; palo alto over crowdstrike at
+it. we prefer the platforms with cash flow; palo alto over crowdstrike at
 today’s prices. the risk is paying for every new threat
 Methodology and Source Notes
 Method. Prices are Yahoo Finance daily closes to Monday 14 December 2026; returns are price returns against the close of 31

@@ -823,15 +823,15 @@ Energy
 deals to close
 in 2027
 
-Own the queue, not the hall
+The queue, not the hall
 
 We prefer the companies whose order books run furthest out and are best protected by deposits:
 GE Vernova and Siemens Energy. Their turbines and grid equipment are sold into the 2030s at rising
 prices, and their cash flow shows it. Eaton and Hubbell are steadier and fairly priced. Vertiv has the
-fastest growth, the shortest order book and now the least disclosure; we would wait for its 2027 guide
-in February. Schneider is cheap for a reason of its own, PTC. The view breaks if the hyperscalers cut
-2027 budgets or the independent data-centre builders cannot borrow; it strengthens if January’s guides
-show prices still rising.
+fastest growth, the shortest order book and now the least disclosure; its 2027 guide in February is the test.
+Schneider is cheap for a reason of its own, PTC. The view breaks if the hyperscalers cut 2027 budgets or
+the independent data-centre builders cannot borrow; it strengthens if January’s guides show prices still
+rising.
 2027 is also a year of integration. Eaton expects to hand its vehicle business to Dana in the first four
 months and to close COL Group in the first quarter; GE Vernova’s Trench purchase is due to close late
 in the year; Schneider’s PTC offer by the third quarter. Hubbell has a new president and chief
@@ -899,7 +899,7 @@ Sources: Yahoo Finance earnings calendar (dates marked estimated are not confirm
 
 reading: orders sold out to 2032, shares a third below june. the turbine
 and grid makers hold the deposits and the pricing; prefer ge vernova
-and siemens energy, wait for vertiv’s 2027 guide
+and siemens energy, vertiv’s 2027 guide is the test
 Methodology and Source Notes
 Method. This report is based on the third-quarter 2026 results releases and Forms 10-Q of GE Vernova, Vertiv, Eaton and Hubbell
 (SEC EDGAR), Vertiv’s 8-Ks on UtilityInnovation Group, Eaton’s Form 425 on the Dana transaction, Siemens Energy’s earnings

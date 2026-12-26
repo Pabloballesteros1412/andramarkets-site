@@ -740,8 +740,8 @@ BOEING IN 2026
 
 5 OF 6
 
-neutral:
-buy on proof
+neutral until
+proof
 
 Exhibit E. The calendar for Boeing
 

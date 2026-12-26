@@ -744,8 +744,8 @@ SOFTBANK IN 2026
 
 5 OF 6
 
-neutral:
-wait for a mark
+neutral until a
+mark
 
 Exhibit E. The calendar for SoftBank Group
 

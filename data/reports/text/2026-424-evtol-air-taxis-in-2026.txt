@@ -29,7 +29,7 @@ aircraft in the third quarter, against 100 at the end of 2025. Spending kept ris
 $386 million of adjusted EBITDA between them in the third quarter, 55% more than a year earlier. The
 shares fell: Joby −72.6%, Archer −61.0%, Eve −70.2%, EHang −80.9% and Vertical −94.6%, against
 +7.8% for the S&P 500. The money is there; the timetable is not. Joby, with $2.2 billion of cash and
-Toyota behind it, is the one we would hold; the rest trade on a funding question.
+Toyota behind it, is the one we prefer; the rest trade on a funding question.
 Joby, 2026
 
 Archer, 2026
@@ -852,10 +852,10 @@ third quarter's pace. Archer is worth $2.7 billion, $1.4 billion net of cash, wi
 cash before its promised raise. Eve's $470 million of liquidity lasts to 2028 only on its own plan.
 EHang shows the gap most clearly: its new investors value the operating company at about $440
 million after the deal, so the 60% EHang keeps is worth more than its whole market value of
-$192 million. Vertical is worth about $49 million and is under strategic review. We would hold Joby,
-which has cash, a partner building its aircraft and the clearest FAA path. The risks are a longer TIA
-phase, another rate scare and Joby's own converts. The tests come early: TIA flights in the first half,
-Dubai service and Archer's raise by March.
+$192 million. Vertical is worth about $49 million and is under strategic review. We prefer Joby, which
+has cash, a partner building its aircraft and the clearest FAA path. The risks are a longer TIA phase,
+another rate scare and Joby's own converts. The tests come early: TIA flights in the first half, Dubai
+service and Archer's raise by March.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -1007,8 +1007,8 @@ Sources: Yahoo Finance closes; share counts from filings (Joby 1,016.6m at 2 Nov
 Boeing; Eve 348.5m; Vertical 168.6m at 18 August; EHang ≈ 76m ADS derived from loss per share); cash and debt at 30 September.
 Annualised cash use is four times the third quarter (Eve: low end of its range). Andra Markets arithmetic.
 
-reading: no paying passenger in 2026, more spending, lower prices. hold
-joby for its cash and toyota; the others are funding questions
+reading: no paying passenger in 2026, more spending, lower prices. we
+prefer joby for its cash and toyota; the others are funding questions
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: the quarterly releases, shareholder letters, 10-Qs and 10-Ks of
 Joby Aviation and Archer Aviation; Eve Holding's releases and 10-Q; EHang's 6-K results releases, its NT 20-F and the 6-K on the

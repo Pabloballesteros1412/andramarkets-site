@@ -927,8 +927,8 @@ Sources: American Tower 8-K of 23 November 2026; Andra Markets 2026-305, 2026-17
 company’s usual schedule and are not yet confirmed.
 
 reading: data centres won 2026 on leasing, towers lost it to one tenant
-and won back october. own equinix and american tower; power and the
-ten-year set the pace
+and won back october. we prefer equinix and american tower; power and
+the ten-year set the pace
 Methodology and Source Notes
 Method. This report is based on company filings via SEC EDGAR: the third-quarter 2026 releases and supplements of American
 Tower (27 October), Crown Castle (21 October), SBA Communications (2 November), Equinix (28 October) and Digital Realty (29

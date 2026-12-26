@@ -716,8 +716,8 @@ Sources: Commerce Department recommendation as reported by CNBC; CFTC; Freeport 
 2026; the 2027 date is not announced); Federal Reserve calendar.
 
 reading: short of ore, long of metal. the tariff bet is unwound and a
-million tonnes overhang the price; buy the low-cost miners on weakness,
-not the metal, until stocks fall
+million tonnes overhang the price; we prefer the low-cost miners to the
+metal until stocks fall
 Methodology and Source Notes
 Method. LME prices are official cash settlement and three-month prices as republished by Westmetall; we could not access the LME’s
 own data, but Westmetall’s October average matches the ICSG’s to the cent. COMEX prices are Yahoo Finance front-month closes

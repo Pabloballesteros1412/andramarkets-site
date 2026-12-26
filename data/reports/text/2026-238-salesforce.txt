@@ -762,8 +762,8 @@ SALESFORCE IN 2026
 5 OF 6
 
 6.0 Our Reading
-hold; buy only
-on ARR proof
+neutral until ARR
+proof
 
 ≈ $139 at 10x
 ex-gains
@@ -774,10 +774,10 @@ At 9.5 times guided earnings Salesforce is priced like a mature business, yet th
 growing about 9% organically with a record margin and $14.4 billion of free cash flow. But the
 company has made itself harder to read in the year it most needed to be read clearly: growth now
 depends on acquisitions, earnings per share on a debt-funded buyback and investment gains, and the AI
-figure investors were told to watch has gone. We would hold Salesforce rather than add, and buy only
-if the February results bring back a like-for-like Agentforce revenue figure growing faster than the
-seats it is meant to replace. The risk is that the seat count shrinks first; at 9.5 times earnings the price
-allows for some of that, but not for a business that stops growing.
+figure investors were told to watch has gone. We are neutral on Salesforce, and would turn positive only
+if the February results bring back a like-for-like Agentforce revenue figure growing faster than the seats
+it is meant to replace. The risk is that the seat count shrinks first; at 9.5 times earnings the price allows
+for some of that, but not for a business that stops growing.
 The arithmetic frames the range. Strip the investment gains out of this year’s guide and Salesforce
 earns about $13.85 a share on its own measure. At ten times that, still more than the roughly 7 times
 the market pays Adobe for its guided earnings, the shares would be worth about $139, 16% below
@@ -785,8 +785,8 @@ Monday’s close; at twelve times they are worth roughly today’s price; the $2
 August results needed eighteen. The February results will tell investors which of those multiples the
 business deserves, and Agentforce revenue is the number most likely to move it.
 
-reading: a record quarter on borrowed shares and bought revenue. hold;
-buy only when agentforce revenue comes back into the release and grows
+reading: a record quarter on borrowed shares and bought revenue.
+neutral until agentforce revenue comes back into the release and grows
 faster than the seats
 Methodology and Source Notes
 Method. This report is based on Salesforce’s third-quarter fiscal 2027 results release (8-K exhibit 99.1, 2 December 2026), its Form

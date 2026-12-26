@@ -28,7 +28,7 @@ held on 19 November by 4 votes to 3. The public finances went the other way: a f
 surplus, debt that has peaked at 78.4% of GDP and an S&P upgrade to BB+; the ten-year spread over
 Treasuries, 3.8 points in November, is the least since 2007. The JSE All Share is down 5.5% in rand
 and 11.8% in dollars as gold and platinum miners gave back part of 2025. Our reading: the bonds are
-the better South African asset; we stay long rand bonds, neutral the rand and underweight the miners.
+the better South African asset; we prefer rand bonds, neutral on the rand, cautious on the miners.
 USD/ZAR, 21 Dec close
 
 SARB repo rate
@@ -657,8 +657,8 @@ forecast for late 2027, a spread to Treasuries still narrowing, and an investmen
 see the ten-year toward 8% if inflation turns in the first quarter as the SARB expects. We expect a hold
 on 28 January, with a hike only if December inflation surprises. We are neutral the rand at 17.0-18.5
 into the second quarter: its carry over the dollar is thin, at 3 points, and it moves with the Fed and with
-metal prices more than with local news. We stay underweight the miners until gold and platinum
-stabilise, and prefer the domestic telecoms and retailers.
+metal prices more than with local news. We are cautious on the miners until gold and platinum stabilise,
+and prefer the domestic telecoms and retailers.
 
 10-year
 toward 8%
@@ -672,7 +672,7 @@ ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
 FDI: −$1.24bn
 
-Own the bonds, not the miners
+The bonds, not the miners
 
 5.5 What Would Change Our View
 core above
@@ -778,8 +778,8 @@ the first operators on Transnet’s network
 Sources: SARB 2027 MPC dates (statement of 19 November); Statistics South Africa; National Treasury; Department of Transport via the
 press.
 
-reading: a fiscal upgrade meeting a fuel shock. Own rand bonds, neutral
-the rand at 17.0–18.5, underweight the gold and platinum miners
+reading: a fiscal upgrade meeting a fuel shock. Rand bonds first, neutral
+the rand at 17.0–18.5, cautious on the gold and platinum miners
 Methodology and Source Notes
 Method. Exchange rates are Federal Reserve H.10 noon buying rates via FRED to 18 December, with the 21 December close from
 Yahoo Finance; JSE prices are Yahoo Finance daily closes in rand. Policy decisions and forecasts are from the SARB’s MPC

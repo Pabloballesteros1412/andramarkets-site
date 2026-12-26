@@ -776,7 +776,7 @@ are the usual timing, not announced dates.
 TASI: deficit,
 rates, no IPOs
 
-Underweight Riyadh, overweight the UAE
+The UAE over Riyadh
 
 The Gulf’s 2026 shows that an oil shock is not good for every oil exporter. Saudi Arabia lost more in
 volume than it gained in price, runs a deficit near 5% of GDP that its own budget says will persist, and
@@ -784,22 +784,20 @@ is tightening policy in step with the Fed while the PIF cuts back. Its market pr
 Aramco, the large banks and petrochemical groups are all lower, and the trailing multiple of about 18
 times at the end of 2025 was not cheap for a shrinking economy. Dubai is the opposite case, a market
 of banks and property at 10 times earnings that rallied on deal-making and the fading war premium.
-We would stay underweight Saudi equities outside Aramco into the 2027 borrowing plan and prefer the
-UAE. The risk to that view is a durable peace: Saudi output back near 10 million barrels a day, with
-Brent above the EIA’s $85, would close much of the deficit and give the Tadawul its first good year
-since 2023.
+We are cautious on Saudi equities outside Aramco into the 2027 borrowing plan and prefer the UAE.
+The risk to that view is a durable peace: Saudi output back near 10 million barrels a day, with Brent
+above the EIA’s $85, would close much of the deficit and give the Tadawul its first good year since
+2023.
 
 6.5 What Would Change Our View
-10 mb/d and
-$85+ = buy
-Riyadh
 
 Three things to watch
 
-Three developments would make us buy the Tadawul. The first is volume: OPEC’s secondary sources
-putting Saudi output back above 10 million barrels a day while Brent holds near the EIA’s $85, which
-would lift oil revenue faster than the budget assumes. The second is the borrowing plan: a 2027
+10 mb/d and $85+ Three developments would make us positive on the Tadawul. The first is volume: OPEC’s secondary
+would help Riyadh sources putting Saudi output back above 10 million barrels a day while Brent holds near the EIA’s $85,
+which would lift oil revenue faster than the budget assumes. The second is the borrowing plan: a 2027
 calendar smaller than this year’s SAR 297 billion, or a larger share raised abroad, would ease the
+
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
 THE GULF IN 2026
@@ -816,8 +814,8 @@ new attack on Gulf export routes would help Aramco and hurt nearly everything el
 year, and a UAE market at its high already prices much of the good news.
 
 reading: the war cut Saudi barrels more than it raised their price. the
-Tadawul prices a lasting deficit; we prefer the UAE and would hold
-Aramco, not the rest of Riyadh
+Tadawul prices a lasting deficit; we prefer the UAE and Aramco to the
+rest of Riyadh
 Methodology and Source Notes
 Method. Prices are Yahoo Finance daily closes to 14 December 2026; Brent futures dates are aligned to the exchange’s time zone,
 which corrects the one-day shift in Yahoo’s stamps during US summer time. Yahoo Finance does not publish history for the Gulf

@@ -386,6 +386,8 @@
     return [Math.min(7, p), ng];
   }
   function frame(now) {
+    // a pane of Split screen the reader is not in (assets/lang.js): the last frame stays, and the frame times start again after it
+    if (document.documentElement.classList.contains("pane-idle")) { skip = 3; ftAcc = ftN = 0; setTimeout(function () { requestAnimationFrame(frame); }, 200); return; }
     if (window.__clock != null) { now = window.__clock; t0 = 0; }
     var t = (now - t0) / 1000, tg = target(), k = reduce ? 1 : 0.09;
     night += (tg[1] - night) * (reduce ? 1 : 0.12);

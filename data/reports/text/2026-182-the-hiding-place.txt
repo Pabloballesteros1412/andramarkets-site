@@ -704,8 +704,8 @@ BofA: needs
 a weaker macro
 
 6.0 Our Reading
-own pharma,
-not the sector
+pharma over the
+sector
 
 A good hiding place, at full price
 
@@ -714,14 +714,14 @@ known costs, a capped tariff and lower prices traded for volume, and the large d
 behaved as a defensive should on every bad day in the market. But the label hides a split. The shelter
 has been big pharma, led by Lilly, while insurers, medical technology and biotech have moved with or
 worse than the market, and the obesity race has created one clear winner and one clear loser. At about
-19 times forward earnings the sector is priced for both the safety and the 22% growth. We would keep
-the large drugmakers as the hedge against a weaker 2027 and not chase the sector as a whole. Lilly’s
-risk is execution on Foundayo at 39 times earnings; Novo’s is that January’s price cut arrives before
-new volume does. If technology rebounds, the money that came in since June can leave just as quickly.
+19 times forward earnings the sector is priced for both the safety and the 22% growth. We prefer the
+large drugmakers, as the hedge against a weaker 2027, to the sector as a whole. Lilly’s risk is execution
+on Foundayo at 39 times earnings; Novo’s is that January’s price cut arrives before new volume does. If
+technology rebounds, the money that came in since June can leave just as quickly.
 
 reading: health care is the right shelter for 2027, but it is no longer
-cheap. own the big drugmakers as a hedge; lilly is priced for winning,
-novo for losing
+cheap. the big drugmakers are the better hedge; lilly is priced for
+winning, novo for losing
 Methodology and Source Notes
 Method. This report is based on Eli Lilly’s third-quarter 2026 results (Form 8-K, Exhibit 99.1, 29 October) and its Form 8-K of 7
 December; Novo Nordisk’s interim report for the first nine months of 2026 (Form 6-K, 4 November) and its share repurchase notice of

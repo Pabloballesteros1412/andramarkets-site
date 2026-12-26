@@ -716,14 +716,14 @@ We prefer AeroVironment among the listed names: it has the programmes of record,
 counter-drone systems, an order book that grew 80% in a year and guidance it has just raised, and at
 3.1 times sales it no longer needs the $53.6 billion to be voted to justify the price. We are neutral on
 Kratos, a good business whose growth comes from hypersonics and rockets rather than drones, and on
-Palantir, whose government growth is real but whose price already assumes years of it. We would
-avoid the small drone makers until one wins a Drone Dominance phase or an Office of Strategic
-Capital loan; the government has shown that it is happy to fund private competitors instead. The
-calendar is political. The continuing resolution expires on 19 March, the fiscal 2028 request comes in
-the spring, and Phase III of Drone Dominance runs from February. A Ukrainian ceasefire would not
-change the doctrine, but a durable one would slow European orders. Our view would change if
-Congress found a way to fund the autonomy money outside reconciliation, which would make the
-listed names the obvious beneficiaries.
+Palantir, whose government growth is real but whose price already assumes years of it. We are cautious
+on the small drone makers until one wins a Drone Dominance phase or an Office of Strategic Capital
+loan; the government has shown that it is happy to fund private competitors instead. The calendar is
+political. The continuing resolution expires on 19 March, the fiscal 2028 request comes in the spring,
+and Phase III of Drone Dominance runs from February. A Ukrainian ceasefire would not change the
+doctrine, but a durable one would slow European orders. Our view would change if Congress found a
+way to fund the autonomy money outside reconciliation, which would make the listed names the obvious
+beneficiaries.
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -731,8 +731,8 @@ DRONES AND DEFENCE TECH IN 2026
 
 5 OF 6
 
-avoid the
-small caps
+small caps:
+weak
 
 Exhibit 6. The rebound from the sector low: change from the close of 20 November to 23 December 2026 (%, local
 currency)
@@ -837,8 +837,8 @@ Sources: Andra Markets 2026-314; Kratos release (5 November); Drone Warfare rese
 follow usual timetables and are not yet confirmed.
 
 reading: the drone budget is real but unvoted, and the spending went
-private. prefer aerovironment, neutral kratos and palantir, avoid the
-small caps
+private. prefer aerovironment, neutral kratos and palantir, cautious on
+the small caps
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price only; returns run from the close of 31 December
 2025 (Swarmer from its first close on 17 March). Results, backlogs and guidance come from the companies’ Forms 8-K (Exhibit 99.1)

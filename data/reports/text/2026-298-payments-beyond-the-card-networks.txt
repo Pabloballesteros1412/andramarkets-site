@@ -763,21 +763,21 @@ HOOD net
 deposits $71bn
 in 12 months
 
-Buy the cash, not the cycle
+The cash, not the cycle
 
 Exhibit F puts the group on its own guides. PayPal at 9.9 times 2026 earnings and Fiserv at 6.7 times
 are priced for decline, Block at 17.7 times for steady growth, and Robinhood at about 31 times its
 annualised third quarter for a recovery in trading. Visa and Mastercard, at 32 to 33 times, carry the
-premium. We would own PayPal, where a buyback of 13% of the company a year does the work even
+premium. We prefer PayPal, where a buyback of 13% of the company a year does the work even
 if branded checkout grows only 1% to 2%, and Block, whose 2027 guide of 30% growth in adjusted
-operating income is not in an 18 times multiple. We would wait on the lenders until the Fed stops; their
-credit is fine, their funding is not. Robinhood and Coinbase need Bitcoin to turn, and we would not pay
-31 times for that. The risks to our view are a deeper consumer slowdown in 2027 and the swipe-fee
-bill, which would hit the networks first.
+operating income is not in an 18 times multiple. We are cautious on the lenders until the Fed stops; their
+credit is fine, their funding is not. Robinhood and Coinbase need Bitcoin to turn, and 31 times is a high
+price for that. The risks to our view are a deeper consumer slowdown in 2027 and the swipe-fee bill,
+which would hit the networks first.
 
 prefer PYPL,
-XYZ; avoid
-HOOD at 31x
+XYZ; HOOD
+dear at 31x
 
 Exhibit 4. Change in 2026 to 21 December: card networks, payments and fintech shares (%)
 Visa
@@ -911,7 +911,7 @@ Three readings would move us. The first is the Fed: the December projections put
 lenders the cheapest growth in the group. The second is PayPal’s branded checkout, stuck at 1% to 2%:
 growth of 3% or more would show that the button is still winning at the checkout, and the shares
 would deserve more than ten times earnings. The third is Bitcoin, which sets the revenue of Coinbase
-and much of Robinhood’s; we would not buy either on growth alone until crypto volumes stop falling.
+and much of Robinhood’s; growth alone does not support either until crypto volumes stop falling.
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
 PAYMENTS AND FINTECH IN 2026
@@ -1037,7 +1037,7 @@ Sources: Andra Markets 2026-154 and 2026-256; PayPal 8-K of 20 November 2026; Af
 follow each company’s usual timing and are not all announced.
 
 reading: the fintechs grew and still fell, because rates, credit and crypto
-set their prices. own the cash: paypal and block; wait on the lenders
+set their prices. we prefer the cash: paypal and block, over the lenders
 Methodology and Source Notes
 Method. This report is based on the third-quarter 2026 results releases and shareholder letters of PayPal, Block, Fiserv, Affirm (fiscal
 first quarter 2027), Robinhood, SoFi and Coinbase (8-K exhibits), PayPal’s earlier 2026 releases and its 8-K of 20 November, Block’s

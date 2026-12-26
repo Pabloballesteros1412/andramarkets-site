@@ -7,16 +7,24 @@ Run by .github/workflows/hedgefund-data.yml. Writes, in the Actions cache
     .cache/hf/ships.json        schema "andra.ships/1"
         portwatch   daily transit calls through the world's 28 chokepoints, by
                     vessel type, about 400 days (IMF PortWatch, no key).
-        ais         where each vessel was last seen: one sample of the global
-                    AIS stream from aisstream.io, merged with the samples
-                    before it. A vessel keeps its last six positions as a trail
+        ais         where each vessel was last seen: Open Waters AIS's
+                    snapshot (openwaters.io) or, without its token, one sample
+                    of the global AIS stream from aisstream.io, merged with the
+                    samples before it. A vessel keeps its last six positions as a trail
                     and drops out twelve hours after it was last heard. Nothing
                     is ever moved between samples.
     .cache/hf/ships_static.json what each vessel says about itself (type, name,
                     call sign, IMO, size, destination), kept for 30 days, since
                     a vessel sends it only every six minutes.
 
-aisstream.io relays terrestrial AIS receivers: dense along coasts and in the
+aisstream.io closes on 31 December 2026, and from 23 December it only relayed
+the coasts of Norway and Finland. Open Waters AIS takes its place: every vessel
+in one request with a World plan; with a smaller one, the boxes round the
+PortWatch chokepoints. Its positions may be shown and passed on with the credit
+of each source (assets/hf/ships.js); AISHub's may not from 1 January 2027, so
+they are left out from that day.
+
+Both relay terrestrial AIS receivers: dense along coasts and in the
 straits, thin in the open ocean. A failed source keeps its last good copy
 (restored by the workflow's cache) with its own date, and never fails the run
 on its own; the run fails only if neither source has ever been fetched.
@@ -24,8 +32,9 @@ on its own; the run fails only if neither source has ever been fetched.
     python3 tools/ships_data.py [--seconds 150] [--no-ais] [--no-portwatch]
 
 Environment:
-    AISSTREAM_API_KEY   aisstream.io key (repository secret). Without it the
-                        AIS sample is skipped and the last copy is kept.
+    OPENWATERS_API_KEY  Open Waters AIS token (repository secret).
+    AISSTREAM_API_KEY   aisstream.io key (repository secret), used when there is
+                        no Open Waters token. With neither, the last copy is kept.
 """
 import argparse
 import asyncio
@@ -34,6 +43,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 from pathlib import Path
 
@@ -52,6 +62,11 @@ PW_DAYS = 400
 PW_FIELDS = ["n_total", "n_tanker", "n_container", "n_dry_bulk", "n_general_cargo", "n_roro", "capacity"]
 
 AIS_URL = "wss://stream.aisstream.io/v0/stream"
+OW_URL = "https://ais.openwaters.io/v1/vessels"
+OW_UA = "AndraMarketsSite/1.0 (https://andramarkets.com)"  # Open Waters refuses a request that names no app
+OW_BOX = 1.5          # degrees round a chokepoint, when the plan does not reach the whole world (as NEAR_DEG in page_hedgefund.py)
+OW_MIN = 500          # fewer vessels than this is a fault, not a sample
+AISHUB_UNTIL = "2027-01-01"  # its terms forbid passing its positions on from this day
 KEEP_HOURS = 12       # a vessel not heard for this long leaves the map (6 until 29 Nov 2026; the owner asked for more ships)
 TRAIL = 6             # positions kept per vessel, newest last
 STATIC_DAYS = 30
@@ -191,6 +206,51 @@ async def sample(key, seconds):
     return pos, static, n
 
 
+# Open Waters AIS ---------------------------------------------------------------
+
+def ow_get(key, params):
+    url = OW_URL + ("?" + urllib.parse.urlencode(params, safe=",") if params else "")
+    d = json.loads(get(url, headers={"User-Agent": OW_UA, "Authorization": f"Bearer {key}"}, limit=120 * 1024 * 1024))
+    return d.get("features") or []
+
+
+def openwaters(key, chokepoints):
+    """Every vessel heard in the last KEEP_HOURS, as sample() gives them: positions, static reports, records read."""
+    try:
+        feats = ow_get(key, {})
+    except urllib.error.HTTPError as e:
+        if e.code not in (400, 403):
+            raise
+        log(f"Open Waters: this token does not reach the whole world ({e.code}); asking round the chokepoints", "warning")
+        feats = []
+        for c in chokepoints:
+            box = [max(-90, c["lat"] - OW_BOX), max(-180, c["lon"] - OW_BOX), min(90, c["lat"] + OW_BOX), min(180, c["lon"] + OW_BOX)]
+            feats += ow_get(key, {"bbox": ",".join(f"{x:.4f}" for x in box)})
+            time.sleep(1.1)  # sixty requests a minute
+    now = time.time()
+    aishub = iso(now_utc())[:10] < AISHUB_UNTIL
+    pos, static = {}, {}
+    for f in feats:
+        p, (lon, lat) = f["properties"], f["geometry"]["coordinates"][:2]
+        mmsi, src = p.get("mmsi"), p.get("source")
+        if p.get("kind") != "vessel" or src == "aisstream" or (src == "aishub" and not aishub):
+            continue
+        if not isinstance(mmsi, int) or not 100_000_000 <= mmsi <= 999_999_999 or not valid(lat, lon):
+            continue
+        t = int(dt.datetime.strptime(p["seen"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=dt.timezone.utc).timestamp())
+        if t < now - KEEP_HOURS * 3600:
+            continue
+        cog, sog = p.get("cog"), p.get("sog")
+        pos[str(mmsi)] = [round(lon, 4), round(lat, 4), None if cog is None else round(cog, 1),
+                          None if sog is None else round(sog, 1), p.get("heading"), min(t, int(now))]
+        if p.get("type") is not None or p.get("name"):
+            static[str(mmsi)] = {"type": p.get("type"), "name": p.get("name"), "call": p.get("callsign"), "imo": p.get("imo"),
+                                 "dest": p.get("destination"), "len": p.get("length"), "beam": p.get("beam"), "seen": int(now)}
+    if len(pos) < OW_MIN:
+        raise ValueError(f"Open Waters gave {len(pos)} vessels")
+    return pos, static, len(feats)
+
+
 def merge(prev_vessels, pos, static, now):
     """The vessels map after one sample: new positions appended to trails, the stale dropped."""
     cut = now - KEEP_HOURS * 3600
@@ -201,6 +261,8 @@ def merge(prev_vessels, pos, static, now):
     for mmsi, (lon, lat, cog, sog, hdg, t) in pos.items():
         v = out.get(mmsi) or {"trail": []}
         last = v["trail"][-1] if v["trail"] else None
+        if last and t < last[2]:  # an older report than the one held
+            continue
         if not last or (last[0], last[1]) != (lon, lat):
             v["trail"] = (v["trail"] + [[lon, lat, t]])[-TRAIL:]
         else:
@@ -213,11 +275,17 @@ def merge(prev_vessels, pos, static, now):
     return out
 
 
-def ais(prev, static_db, seconds):
+def ais(prev, static_db, seconds, chokepoints):
+    started = now_utc()
+    ow = (os.environ.get("OPENWATERS_API_KEY") or "").strip()
+    if ow:
+        pos, static, n = openwaters(ow, chokepoints)
+        # What aisstream gave has no reuse terms: the map starts again when the provider changes.
+        old = (prev or {}).get("vessels") if (prev or {}).get("provider") == "openwaters" else None
+        return ais_part(started, 0, old, static_db, pos, static, n, "openwaters", "Open Waters AIS (openwaters.io)")
     key = (os.environ.get("AISSTREAM_API_KEY") or "").strip()
     if not key:
-        raise ValueError("AISSTREAM_API_KEY is not set")
-    started = now_utc()
+        raise ValueError("neither OPENWATERS_API_KEY nor AISSTREAM_API_KEY is set")
     # aisstream sometimes leaves the opening handshake unanswered; a second or third knock usually gets in.
     for attempt in range(3):
         try:
@@ -230,17 +298,21 @@ def ais(prev, static_db, seconds):
             time.sleep(10)
     if not pos:
         raise ValueError(f"aisstream: {n} messages and no positions")
+    return ais_part(started, seconds, (prev or {}).get("vessels"), static_db, pos, static, n, "aisstream", "aisstream.io (terrestrial AIS)")
+
+
+def ais_part(started, seconds, prev_vessels, static_db, pos, static, n, provider, source):
     now = int(time.time())
     static_db.update(static)
     for mmsi in [m for m, s in static_db.items() if s.get("seen", 0) < now - STATIC_DAYS * 86400]:
         del static_db[mmsi]
-    vessels = merge((prev or {}).get("vessels"), pos, static_db, now)
+    vessels = merge(prev_vessels, pos, static_db, now)
     kinds = {}
     for v in vessels.values():
         kinds[v["kind"] or "unknown"] = kinds.get(v["kind"] or "unknown", 0) + 1
     return {"sampled": iso(started), "seconds": seconds, "messages": n, "heard": len(pos),
             "static_heard": len(static), "vessels": vessels, "by_kind": kinds,
-            "source": "aisstream.io (terrestrial AIS)"}
+            "provider": provider, "source": source}
 
 
 # -------------------------------------------------------------------------------
@@ -265,7 +337,7 @@ def main():
             log(f"PortWatch failed, keeping the last copy: {type(e).__name__}: {e}", "warning")
     if not a.no_ais:
         try:
-            out["ais"] = ais(old.get("ais"), static_db, a.seconds)
+            out["ais"] = ais(old.get("ais"), static_db, a.seconds, (out["portwatch"] or {}).get("chokepoints") or [])
             s = out["ais"]
             log(f"AIS: {s['messages']} messages, {s['heard']} vessels heard, {len(s['vessels'])} on the map, "
                 f"{len(static_db)} known; by kind {s['by_kind']}")

@@ -746,7 +746,7 @@ first CBAM
 declaration
 30 Sep 2027
 
-Buy the bad news
+The bad news is priced
 
 Three things decide 2027 for the group. The first is the carbon rulebook: if the EU keeps its phase-out
 of free allowances, cement makers with low emissions gain pricing power as CBAM starts to bite, with
@@ -759,8 +759,8 @@ ceasefire would turn $588 billion of needs into tenders, led by transport, energ
 means cement, steel and contractors. The nearest risk for the concession owners is French: the
 motorway tax still before Parliament would cost Vinci about €450 million. Heidelberg adds €300
 million of savings in 2027-28 and Saint-Gobain is selling weaker businesses, so both can grow
-earnings in a flat market. We would own Heidelberg and Saint-Gobain, hold Vinci and Ferrovial for
-their concessions, and wait on Skanska and Amrize.
+earnings in a flat market. We prefer Heidelberg and Saint-Gobain, are neutral on Vinci and Ferrovial
+with their concessions, and cautious on Skanska and Amrize.
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
 CONSTRUCTION AND CEMENT IN 2026
@@ -889,8 +889,8 @@ Sources: Andra Markets 2026-354 for CBAM dates; Saint-Gobain financial calendar.
 are not confirmed.
 
 reading: the builders had the year and the cement makers the bad
-news. own heidelberg at 13x and saint-gobain at 11x; skanska at a
-record and amrize at 21x have less to give
+news. we prefer heidelberg at 13x and saint-gobain at 11x; skanska at
+a record and amrize at 21x have less to give
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026; returns are price returns in local currency from 31
 December 2025 (30 December for Xetra, Zurich and Stockholm). EU carbon is shown through the WisdomTree carbon ETC (CO2.L),

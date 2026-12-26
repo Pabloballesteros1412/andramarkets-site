@@ -834,7 +834,7 @@ MEDICAL TECHNOLOGY IN 2026
 prefer MDT,
 BSX
 
-Buy the disappointments, carefully
+The disappointments look cheaper
 
 Medtech had a good year in hospitals and a bad one in the market, and the gap is now a valuation
 argument. We prefer Medtronic, which grew 6.5% organically with the fastest-growing heart business
@@ -842,10 +842,10 @@ in the sector and now trades at 15.6 times, and Boston Scientific, where four gu
 incident are in a price of 14.7 times and Penumbra adds a new market in 2027. Intuitive is the best
 business in the sector at the highest price: 40 times trailing earnings for procedure growth that is
 slowing a point a quarter. Edwards has earned its rise, and at 35 times it needs the moderate aortic
-stenosis market to open. In diabetes devices we would wait for Medicare’s final sensor coverage before
-buying either Dexcom or Insulet.
+stenosis market to open. In diabetes devices Medicare’s final sensor coverage is the test for both Dexcom
+and Insulet.
 Abbott and Stryker sit in between, at 19.3 and 19.9 times, growing 7.0% (comparable) and 7.7%
-(organic); Stryker has added $3 billion to its buyback. We hold both.
+(organic); Stryker has added $3 billion to its buyback. We are neutral on both.
 
 risks: hospital
 budgets, GLP-1
@@ -937,4 +937,4 @@ MEDICAL TECHNOLOGY IN 2026
 ISRG: great,
 fully priced
 ABT, SYK:
-hold
+neutral

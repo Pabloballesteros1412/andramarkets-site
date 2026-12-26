@@ -30,7 +30,7 @@ was $34.08 on Wednesday and has averaged $34.5 in December. The shares have foll
 the way: Valero is still up 125.6% this year but 20.1% below its October high. On war earnings the
 group trades at 4–8 times; on 2025 earnings it trades at 23–49 times. The price assumes a margin well
 above normal for longer than the futures do. We prefer Valero and Phillips 66 to Marathon and HF
-Sinclair, and would wait for a lower price.
+Sinclair, but not at any price.
 Valero, 2026 to 23 Dec
 
 +125.6%
@@ -883,18 +883,18 @@ December with crude. We prefer Valero, with the lowest net debt and a cheap Gulf
 Phillips 66, whose midstream arm earned $3.8 billion of EBITDA in 2025 and steadies the rest.
 Marathon has sold capacity at a good price and has $8.1 billion of buyback authority, but is down
 15.3% since its results. HF Sinclair, the smallest and most inland, has the lowest multiple for a reason.
-None is cheap enough to buy before the fourth-quarter results show how far margins have fallen.
+None looks cheap to us before the fourth-quarter results show how far margins have fallen.
 Two things could keep the margin high. The first is the war: another strike on Gulf refineries or
 terminals, like last week’s, would take diesel back toward the autumn’s levels, and Goldman Sachs
 expects diesel and jet cracks of $30–50 into 2027 even if the conflict eases, as China limits exports
 (S&P Global). The second is stocks that stay low into the winter. Against both, the futures curve, rising
 utilisation and new capacity point down. Distillate stocks back at the five-year average would be our
 signal that the war premium is gone.
-What would make us buy is price, not news: Valero nearer 25 times its 2025 earnings, about $190,
+What would make us positive is price, not news: Valero nearer 25 times its 2025 earnings, about $190,
 would pay for a margin that stays in the $30s.
 
 reading: the war doubled refiners and halved since; the margin is leaving
-faster than the shares. prefer valero and phillips 66, buy lower
+faster than the shares. prefer valero and phillips 66, not the price
 Methodology and Source Notes
 Method. This report uses the third-quarter 2026 releases of Valero, Marathon Petroleum, Phillips 66 and HF Sinclair (8-K exhibits via
 SEC EDGAR), Phillips 66’s supplemental data, Valero’s Houston purchase (8-K, 30 October), CVR Energy’s closing 8-K (15
@@ -920,5 +920,5 @@ US REFINERS IN 2026
 
 6 OF 6
 
-buy lower,
-after Q4
+full price before
+Q4

@@ -921,7 +921,7 @@ Russell 2000’s loss-makers rallied hardest in the last week for exactly that r
 are right and the funds rate reaches 4.75% by the summer, the fourth-quarter and first-quarter filings
 will show the interest bills we could not yet find, and half the index’s non-financials already fail to
 cover theirs. The valuation gap, 16 times against 27, is a cushion against the second case and not a
-reason to bet on the first. We would add to the whole index only after a pause, and would buy the
+reason to bet on the first. We would turn positive on the whole index only after a pause, and on the
 regional banks only after their fourth-quarter results.
 Exhibit F. What to watch
 
@@ -975,8 +975,8 @@ membership and the loss-maker share
 
 Sources: Federal Reserve and BLS calendars; SEC filing deadlines. Dates marked mid are Andra Markets expectations.
 
-reading: level with the s&p 500, and the rate bill not yet paid. own the
-profitable half; cheap is not the same as early
+reading: level with the s&p 500, and the rate bill not yet paid. we prefer
+the profitable half; cheap is not the same as early
 Methodology and Source Notes
 Method. Index and fund returns are price returns from Yahoo Finance closes to 23 December 2026. Rates and spreads are from FRED
 and the US Treasury. Hiking cycles run from the close before the first hike to the close on the day of the last. Interest, operating profit,

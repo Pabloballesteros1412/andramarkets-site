@@ -772,7 +772,7 @@ tangible book (Andra Markets arithmetic).
 prefer Intesa,
 UniCredit
 
-Own the payers, watch the bonds
+The payers, and the bonds to watch
 
 Higher ECB rates did what they were meant to for the banks: margins are rising again and the EBA’s
 return on equity is 11.3%. Credit is still clean, with non-performing loans at 1.8% and a cost of risk of
@@ -780,7 +780,7 @@ return on equity is 11.3%. Credit is still clean, with non-performing loans at 1
 which return 80% to 95% of returns above 20% and whose bond books are hedged or short. Deutsche
 Bank below book is the value case if it reaches its target. BNP Paribas, up 18%, is the French bank to
 own, but French government debt is its largest exposure and the OAT spread the widest of the big four.
-The bids are a reason to own the bidders, not to chase the targets.
+The bids favour the bidders over the targets.
 The sector is not one trade, and 2026 showed it. The Spanish banks earn much of their growth in
 Mexico, Brazil, Turkey and now the United States, so their net interest income tracks those rates more
 than the ECB’s. The Italian banks are the purest play on euro rates and on the BTP, and they pay out
@@ -898,7 +898,7 @@ Sources: Intesa Sanpaolo; Commerzbank; ECB meeting calendar; EBA. Our ECB case f
 indicative.
 
 reading: three hikes widened the margins and the market paid less for
-them. own the banks that pay out returns above 20%, intesa and
+them. we prefer the banks that pay out returns above 20%, intesa and
 unicredit; watch french bonds
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance daily closes to 23 December 2026, price returns in local currency from the last close of 2025;

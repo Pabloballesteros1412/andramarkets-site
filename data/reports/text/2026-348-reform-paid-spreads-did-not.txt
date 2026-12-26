@@ -29,7 +29,7 @@ importers paid. Nigeria cut its rate from 27% to 23% as inflation fell to 13.9%;
 back at 14.3%, raised its rate to 20% in October; Ghana cut to 11% with inflation at 5.4%. Stocks did
 better than bonds: in dollars the Lagos index is up 49.5% and Accra 36.8%. But Nigeria’s 2032
 Eurobond yields 7.98%, up from 6.80%, mostly because ten-year Treasuries rose from 4.18% to
-5.03%. Our reading: own naira and cedi local assets and the short Eurobonds; Egypt and Kenya pay
+5.03%. Our reading: we prefer naira and cedi local assets and the short Eurobonds; Egypt and Kenya pay
 too little for their risks.
 USD/NGN, CBN rate, 23
 Dec
@@ -718,9 +718,9 @@ Paid in Lagos and Accra
 
 Reform paid in 2026, but in local markets more than in dollar bonds. We prefer Nigeria: a policy rate 9
 points above inflation, $54 billion of reserves, an official rate that clears the market and a central bank
-with room to cut again in February if December inflation keeps falling. We would own naira bills and
-the 2031-2033 Eurobonds, and accept that the currency can drift toward 1,450 in the election season.
-Ghana’s fiscal turn deserves its upgrades; we prefer its shares and its short bills to the cedi itself, which
+with room to cut again in February if December inflation keeps falling. We prefer naira bills and
+the 2031-2033 Eurobonds, though the currency can drift toward 1,450 in the election season. Ghana’s
+fiscal turn deserves its upgrades; we prefer its shares and its short bills to the cedi itself, which
 
 ANDRA MARKETS · GLOBAL MARKETS RESEARCH
 
@@ -831,9 +831,9 @@ the deficit before the vote
 Sources: CBN communiqué No. 165; Bank of Ghana press release, 18 November; CBK press release, 9 December; Suez Canal Authority
 via the press. The CBE has not yet published its 2027 dates.
 
-reading: reform paid in local markets, not in dollar bonds. own naira
-bills and nigeria’s 2031-33 eurobonds, ghana’s shares; egypt and kenya
-pay too little
+reading: reform paid in local markets, not in dollar bonds. we prefer
+naira bills and nigeria’s 2031-33 eurobonds, ghana’s shares; egypt and
+kenya pay too little
 Methodology and Source Notes
 Method. Exchange rates are the Central Bank of Nigeria’s official central rate, the Central Bank of Kenya’s weekly bulletins and, for
 the pound and the rand, Yahoo Finance closes; the cedi is the Bank of Ghana’s reference selling rate as reported by the Ghana News

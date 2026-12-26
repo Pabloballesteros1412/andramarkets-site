@@ -30,8 +30,8 @@ the Hang Seng; BYD is down 40.5%, Xiaomi 37.0% and XPeng 51.4%, and only Geely h
 within a fifth of where it started. Since our last look at the sector (Andra Markets 2026-181) Beijing
 has moved the consumption tax to the showroom from January, Geely has bought a plant in Belgium
 and XPeng is reported to be spinning off its chip unit. Exports carry the profits and politics carries the
-risk. We prefer Geely and BYD, which earn money abroad at modest multiples, to the start-ups, and
-would wait for Xiaomi’s memory costs to ease.
+risk. We prefer Geely and BYD, which earn money abroad at modest multiples, to the start-ups, and are
+cautious on Xiaomi until memory costs ease.
 China car retail, Jan-Nov
 
 NEV exports, Jan-Nov
@@ -843,10 +843,9 @@ barely exists. Together the seven are worth about $220 billion, while Tesla, who
 its Shenzhen shares, about a third, is the plainest sign of how little foreign money wants the sector.
 
 7.0 Our Reading
-Geely, BYD:
-own
+Geely, BYD: prefer
 
-Own the exporters, wait on the rest
+The exporters before the rest
 
 2027 will not bring the home market back on its own. The purchase tax stays at half rate, the
 consumption tax moves to the showroom and the trade-in money is thinner, so we expect China’s retail
@@ -863,13 +862,12 @@ seven ≈ $220bn
 list prices. The growth is abroad, and the companies that can build there will keep the margin the
 rebate cut and the EU quota take away. We prefer Geely, which is profitable, net cash and now owns a
 European plant, and BYD, whose exports and Hungarian plant should offset a third year of lower sales
-at home, though its inventory and payables need watching. We would wait on Xiaomi until memory
-prices ease, and avoid the start-ups, whose results depend more on chip-unit financings and investment
+at home, though its inventory and payables need watching. We are cautious on Xiaomi until memory
+prices ease, and on the start-ups, whose results depend more on chip-unit financings and investment
 income than on the cars: NIO guides to 17% to 19% fewer deliveries in the fourth quarter, Li Auto to at
 most 5% more.
 
-start-ups:
-avoid
+start-ups: weak
 
 Exhibit E. The calendar for China’s carmakers
 
@@ -931,7 +929,7 @@ Sources: CnEVPost; CPCA; Ministry of Finance; Just Auto; Andra Markets 2026-181 
 announced.
 
 Three things would change our view. A consumption package at the National People’s Congress in
-March that revived the home market would help the start-ups most, and we would buy them on it. A
+March that revived the home market would help the start-ups most, and would change our view of them. A
 breakdown of the US-China truce in January, or EU duties on hybrids after June, would hit the
 exporters we prefer. And if BYD’s stock of unsold cars kept rising into its full-year results, the price
 war would be coming back to the list price, and its margin with it. The first test comes on 1 January,
@@ -940,7 +938,8 @@ forecourts, and the second in March, when the full-year accounts show the invent
 the cash that paid for this year’s exports.
 
 reading: the home market shrank a fifth and the exporters still made
-money. own geely and byd, wait on xiaomi’s memory bill, leave the startups until they earn on what they sell
+money. we prefer geely and byd to xiaomi and its memory bill, and to
+start-ups that do not yet earn on what they sell
 Methodology and Source Notes
 Method. Share prices are Yahoo Finance closes to Wednesday 23 December 2026, Hong Kong lines unless stated, price returns in
 local currency; the seven-maker average is equal-weighted. Market values combine those prices with StockAnalysis share counts at

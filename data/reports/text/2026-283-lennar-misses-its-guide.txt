@@ -898,15 +898,15 @@ LENNAR AND THE HOMEBUILDERS
 5 OF 6
 
 6.0 Our Reading
-avoid LEN;
 prefer PHM, TOL
+to LEN
 
 Cheap on book, but the book is shrinking
 
 At $64.02 Lennar trades at about 0.70 times its book value of roughly $91 a share, 18.6 times its 2026
 earnings and 14.1 times them before one-offs, with a dividend yield near 3%. That looks cheap, but the
-book is under pressure from impairments, an 11% margin and land deposits it may not want. We would
-not buy Lennar until the gross margin stops falling, and the first-quarter guide says it has not. Within
+book is under pressure from impairments, an 11% margin and land deposits it may not want. We are
+cautious on Lennar until the gross margin stops falling, and the first-quarter guide says it has not. Within
 the group we prefer the builders that can absorb a 7% mortgage rate out of margin, PulteGroup and
 Toll Brothers, at 23% to 25% gross margins, to the volume builders whose model depends on a rate cut
 that the Fed’s new dots do not promise (Andra Markets 2026-154). The risk to that view is a fast fall in
@@ -974,7 +974,7 @@ back toward the 15% to 16% of 2026, which needs either lower rates or fewer home
 guide offers neither.
 
 reading: lennar bought volume with margin and the margin ran out
-first. avoid until it stops falling; prefer the builders that can carry a
+first. weak until it stops falling; prefer the builders that can carry a
 7% mortgage rate
 Methodology and Source Notes
 Method. This report is based on Lennar’s fourth-quarter fiscal 2026 results release (8-K exhibit 99.1, 16 December 2026), its earlier

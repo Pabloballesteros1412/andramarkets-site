@@ -30,7 +30,7 @@ residential installations fell 24% in the third quarter to their lowest since 20
 separate the two. First Solar is down 42.3% this year and 52.6% below its June high, Nextpower
 13.6%, and Enphase, Sunrun and Array 33–58%, while the ten-year yield rose from 4.18% to 5.02%.
 The utility-scale pipeline is secured to 2030; the residential market has lost its subsidy and its cheap
-money. We prefer First Solar and Nextpower; we avoid the residential names.
+money. We prefer First Solar and Nextpower; we are cautious on the residential names.
 First Solar, 2026 to 23
 Dec
 
@@ -864,27 +864,27 @@ NXT
 
 two risks
 
-Own the backlog, not the roof
+The backlog, not the roof
 
 This is the first Andra Markets report on solar since the law took effect, and the year has shown which
 parts of the industry it hurt. Utility-scale demand is secured by the safe-harbour rush to about 2030,
 and the domestic makers keep their credits and now have a price floor at the border. We prefer First
 Solar, whose shares are back near the level of early 2024 with the credit and the tariff still in place, and
 Nextpower, which grows without needing either. The residential companies have lost the homeowner
-credit, face 5% yields and are cutting staff; their low prices reflect that. We would not buy the roof
-until rates fall.
+credit, face 5% yields and are cutting staff; their low prices reflect that. The roof looks weak until rates
+fall.
 Two things could prove us wrong. Treasury could tighten the foreign-entity rules further or Congress
 could cut 45X early, which would hit First Solar first; and a peace in the Gulf that pulls yields down
 would lift the residential names fastest, as the first half showed. The February guides will show
 whether the 232 floor raises module prices or only cuts imports.
 What would change our mind on the residential names is a lower ten-year yield, not the policy:
 Sunrun’s 0.52 times its contracted assets is a bet on the discount rate, and a fall back toward 4.2%,
-where the year began, would close much of it. Until then we would rather own the companies whose
-customers are utilities.
+where the year began, would close much of it. Until then we prefer the companies whose customers are
+utilities.
 
 reading: the 2025 law moved the cliff for big projects to 2030 and
-brought it forward for homes. prefer first solar and nextpower; avoid
-the residential names
+brought it forward for homes. prefer first solar and nextpower; cautious
+on the residential names
 Methodology and Source Notes
 Method. This report is based on Public Law 119-21 and IRS Notice 2025-42; Proclamation 11052 (White House, 6 August 2026);
 third-quarter 2026 releases of First Solar, Nextpower, Enphase, Sunrun and SolarEdge and Array’s 10-Q (SEC EDGAR); Enphase’s
@@ -910,5 +910,5 @@ US SOLAR AFTER THE TAX-CREDIT CUTS
 
 6 OF 6
 
-avoid ENPH,
+weak: ENPH,
 SEDG, RUN

@@ -30,9 +30,9 @@ Ivanhoe 60.5% in Toronto. Volume decided the spread: Freeport mined 17% less cop
 months after Grasberg, Ivanhoe cut Kamoa-Kakula twice, Cobre Panamá still waits for a decision, and
 a strike has run at Highland Valley since 24 October. Costs net of by-products range from Southern
 Copper’s 9 cents a pound to Ivanhoe’s $3.00. At today’s price the third-quarter margin falls by 16% to
-26%. Our reading: own Freeport, whose volumes return in 2027, and Teck, the cheapest on earnings
-with the Anglo merger priced as done; Southern Copper is the best business but fully valued, and we
-would wait on Ivanhoe and First Quantum.
+26%. Our reading: we prefer Freeport, whose volumes return in 2027, and Teck, the cheapest on earnings
+with the Anglo merger priced as done; Southern Copper is the best business but fully valued, and we are
+cautious on Ivanhoe and First Quantum.
 LME cash copper, 2026
 
 Freeport unit net cash
@@ -950,16 +950,16 @@ Southern Copper less $3.2bn of short-term investments; Ivanhoe’s excludes the 
 prefer FCX,
 TECK
 
-Buy the volumes that come back
+The volumes that come back
 
 Copper miners earn the price times the tonnes, and in 2027 the tonnes matter more. We expect copper
 to average $11,000-12,800 in the first half, around today’s level, against a third-quarter average of
 $14,104, so margins fall by about a quarter. What differs is volume. Freeport’s Grasberg should reach
 80% of capacity by mid-2027 and add hundreds of millions of pounds, at a cost already guided down
 to $1.68; Teck has Quebrada Blanca running nearer design and, at 9.4 times earnings, the cheapest
-route into Anglo Teck. We would own both. Southern Copper is the best business in the industry but at
+route into Anglo Teck. We prefer both. Southern Copper is the best business in the industry but at
 17.7 times its record earnings it pays for its by-products, which are falling with gold. Antofagasta, at
-21.6 times with debt rising and flat 2027 volumes, is the most expensive. We would wait on Ivanhoe
+21.6 times with debt rising and flat 2027 volumes, is the most expensive. We are cautious on Ivanhoe
 until its March mine plan and on First Quantum until Panama decides. The risk to the view is a copper
 price below $10,500, where the high-cost half of the group stops funding its projects.
 
@@ -977,7 +977,7 @@ volume risks
 
 What would change the view is volume as much as price. A slip in the Grasberg ramp-up beyond mid2027 would leave Freeport with Indonesian costs and too few Indonesian pounds. A refusal by SAMR
 would leave Teck on its own at 9.4 times earnings with C$1.9 billion of net cash, which we would still
-own. For Southern Copper the test is gold and silver, and a duty on refined copper would lift Freeport
+prefer. For Southern Copper the test is gold and silver, and a duty on refined copper would lift Freeport
 most.
 Exhibit F. Three cases for the first half of 2027: the LME price and the margins of a low- and a high-cost producer ($)
 
@@ -1075,9 +1075,9 @@ Sources: Commerce Department recommendation as reported by CNBC and ING; Antofag
 yet announced); Anglo American and Teck releases; Ivanhoe Q3 results.
 
 reading: a record price met missing tonnes, and the shares now price
-the exit, not the average. own freeport and teck for the volumes that
-come back; southern copper is fully valued; wait on ivanhoe and first
-quantum
+the exit, not the average. we prefer freeport and teck for the volumes
+that come back; southern copper is fully valued; cautious on ivanhoe and
+first quantum
 Methodology and Source Notes
 Method. LME prices are official cash settlements as republished by Westmetall; COMEX and share prices are Yahoo Finance closes
 to 23 December 2026, price only, in local currency. Production, realised prices, unit costs, guidance, results, dividends and debt are

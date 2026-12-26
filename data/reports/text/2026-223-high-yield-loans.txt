@@ -643,15 +643,15 @@ bonds
 Up in quality, keep some loans
 
 High yield is entering 2027 with its highest yield in three years and a default cycle that is real but slow,
-run through exchanges and payment in kind rather than courtrooms. We would own the BB end of the
-market, where an 8% index yield is not needed and a spread of 230 pays for little default risk, keep a
-share of loans while the Fed is hiking, and avoid CCC bonds and loans to small private borrowers,
-where the defaults are already arriving. The risk to that view is an economy that turns: the BB and
-single-B widening of the last week is the first sign the market has begun to price one.
+run through exchanges and payment in kind rather than courtrooms. We prefer the BB end of the market,
+where an 8% index yield is not needed and a spread of 230 pays for little default risk, see a place for loans
+while the Fed is hiking, and are most cautious on CCC bonds and loans to small private borrowers, where
+the defaults are already arriving. The risk to that view is an economy that turns: the BB and single-B
+widening of the last week is the first sign the market has begun to price one.
 
 reading: a slow default cycle, run through exchanges. the 380bp spread
-covers expected losses, not a recession; own BB, keep some loans, avoid
-CCC and small private borrowers
+covers expected losses, not a recession; we prefer BB; CCC and small
+private borrowers are the weak end
 Methodology and Source Notes
 Method. Spreads and yields are ICE BofA US High Yield index option-adjusted spreads and effective yields, by rating, downloaded
 from FRED; FRED’s last value is for 11 December 2026, so the 14 December close is not included. Fund returns use Yahoo Finance
@@ -681,6 +681,6 @@ HIGH YIELD AND LOANS INTO 2027
 
 6 OF 6
 
-avoid CCC
+weakest: CCC
 and small
 private loans

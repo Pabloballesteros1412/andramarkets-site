@@ -31,8 +31,8 @@ Trust is. The deficit reached 1.8% of GDP by November against a 3% legal cap and
 the third finance minister in two years took office in September, and Danantara now holds the state
 companies and their dividends. Nickel fell to the year’s low on Jakarta’s own quotas, while coal earned
 more on less. The four large banks fell 23% on average, half as much as the index. The bonds now pay
-for the risk; the index still prices MSCI. We would own local bonds at 8% and the large banks over the
-index, and wait for MSCI before buying the rest.
+for the risk; the index still prices MSCI. We prefer local bonds at 8% and the large banks to the index,
+and are cautious on the rest until MSCI decides.
 Jakarta Composite, 23 Dec
 
 Rupiah per dollar, 23 Dec
@@ -680,7 +680,7 @@ Sources: Yahoo Finance closes, 30 December 2025 to 23 December 2026; KabarBursa 
 results, not checked against the banks’ filings. Andra Markets arithmetic.
 
 7.0 Our Reading
-own: IndoGBs
+prefer: IndoGBs
 at 8%
 
 break-even:
@@ -694,7 +694,7 @@ great deal of fiscal doubt, the deficit is inside its cap and the 2027 budget is
 mostly at home. Bank Danamon expects the policy rate to reach 6.75% next year. In shares we prefer
 the large banks to the index. They are growing profits, they have held up twice as well, and their
 capital is high. Coal producers have earned well on the war, but their 2027 quotas and the export duty
-are open questions. We would not buy the nickel names before the RKAB allocations, nor the rest of
+are open questions. We are cautious on the nickel names before the RKAB allocations, and on the rest of
 the index before MSCI decides.
 The arithmetic of the bond trade is simple. A ten-year bond at 8.15% pays about 5.1 points over
 headline inflation and 1.9 points over the policy rate, and overnight money (INDONIA) costs 6.52%.
@@ -796,9 +796,9 @@ the law, would turn the bond trade into a loss and push the rupiah through 19,00
 from MSCI in June would lock in the foreign exit from shares. The first is the one to watch:
 Indonesia’s problem in 2026 was trust, and the deficit is where trust is counted.
 
-reading: the economy grew, the institutions were sold. own the bonds at
-8%, prefer the large banks to the index, wait for the nickel quotas and
-for msci
+reading: the economy grew, the institutions were sold. we prefer the
+bonds at 8% and the large banks to the index; the nickel quotas and
+msci are still open
 Methodology and Source Notes
 Method. Index, share, fund, currency and Brent prices are Yahoo Finance closes to Wednesday 23 December 2026, price only; the
 rupiah series is cleaned of bad ticks as in Andra Markets 2026-310, and its 23 December level, 18,401, matches that report
