@@ -5806,7 +5806,7 @@ def fx_index(fx):
     earth = ""
     if rows:
         globe = json.dumps(fx_globe(rows), separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
-        earth = f"""<div class="wm-globe" hidden>
+        earth = f"""<div class="wm-globe">
         <canvas class="wm-globe__gl" aria-hidden="true"></canvas>
         <canvas class="wm-globe__top" role="img" aria-label="The Earth, turning, with each country coloured for its currency's last session against the dollar. Every figure is in the table below."></canvas>
         <p class="visually-hidden wm-globe__read" aria-live="polite"></p><p class="visually-hidden wm-globe__stats"></p>
@@ -7308,7 +7308,7 @@ def world_page(w):
       <h1 class="page__title">World markets</h1>
       <p class="lede">Fifty markets on the same eight measures: how their stock markets and currencies have done, how volatile they are, what their governments pay to borrow, and how their economies are growing, pricing and hiring.</p>
       <p class="note__meta">Yahoo Finance, OECD, World Bank, IMF. Updated {updated.day} {updated:%b %Y}, {updated:%-I:%M} {updated.strftime('%p').lower()} ET.</p>
-      <div class="wm-globe" hidden>
+      <div class="wm-globe">
         <canvas class="wm-globe__gl" aria-hidden="true"></canvas>
         <canvas class="wm-globe__top" role="img" aria-label="The Earth, turning, with the fifty markets' countries coloured for their last session. Every figure is in the tables below."></canvas>
         <p class="visually-hidden wm-globe__read" aria-live="polite"></p><p class="visually-hidden wm-globe__stats"></p>

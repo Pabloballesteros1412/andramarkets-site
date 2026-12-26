@@ -7,14 +7,15 @@
    whose weekly returns move together (tools/build_site.py, world_globe). Pointing at a country
    lights it and shows its index and its day, month and year; clicking it adds it to the
    comparison below, as its button does. A 2D canvas over the WebGL one carries arcs, rings and
-   words. With no WebGL the section stays hidden and the page is as it was. It turns only while
+   words. Its room is kept from the first paint (theme.css) and it
+   fades in once everything on it is ready; with no WebGL the section is hidden. It turns only while
    on screen and not at all under reduced motion. */
 (function () {
   "use strict";
   // in a pane of Split screen the globe is whole in the pane
   var pane = document.documentElement.classList.contains("in-pane");
   var box = document.querySelector(".wm-globe"), src = box && box.querySelector("script[type=\"application/json\"]"), GEO = window.ANDRA_GEO;
-  if (!box || !src || !GEO) return;
+  if (!box || !src || !GEO) { if (box) box.hidden = true; return; }
   var D = JSON.parse(src.textContent), MK = D.markets, N = MK.length, LINKS = D.links;
   var base = (document.body.getAttribute("data-base") || "") + "assets/";
   var TEX = { day: base + D.tex.day, night: base + D.tex.night, topo: base + D.tex.topo };
@@ -46,7 +47,7 @@
   });
   var mine = MK.map(function () { return []; }); LINKS.forEach(function (l, n) { mine[l[0]].push(n); mine[l[1]].push(n); });
 
-  var S = {}, rotY = 20 * RAD, rotX = 0.42, cosY, sinY, cosX, sinX, PERSP = 0, hover = -1, held = -1, drag = null, Q = [], sprites, shell, now = new Date(), SUN, OPEN = [];
+  var ready = false, S = {}, rotY = 20 * RAD, rotX = 0.42, cosY, sinY, cosX, sinX, PERSP = 0, hover = -1, held = -1, drag = null, Q = [], sprites, shell, now = new Date(), SUN, OPEN = [];
   function clockwork() {
     now = new Date();
     var doy = Math.floor((now - Date.UTC(now.getUTCFullYear(), 0, 0)) / 864e5), decl = -23.44 * Math.cos(TAU * (doy + 10) / 365), lon = -((now.getUTCHours() + now.getUTCMinutes() / 60) - 12) * 15;
@@ -82,14 +83,15 @@
     var t = gl.createTexture(), im = new Image();
     gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, 1, 1, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, new Uint8Array([0]));
-    var up = function () {
+    var up = function (pix) {
       gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t);
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, gl.LUMINANCE, gl.UNSIGNED_BYTE, im);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, gl.LUMINANCE, gl.UNSIGNED_BYTE, pix || im);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-      gl.generateMipmap(gl.TEXTURE_2D); once();
+      gl.generateMipmap(gl.TEXTURE_2D); once(); part();
     };
     im.src = src;   // decoded off the main thread where the browser can, then put on the GPU
-    if (im.decode) im.decode().then(up, function () { if (im.complete && im.naturalWidth) up(); }); else im.onload = up;
+    im.onerror = part;
+    im.onload = function () { if (window.createImageBitmap) createImageBitmap(im).then(up, function () { up(); }); else up(); };
   }
   if (gl) (function () {
     function sh(type, src) { var o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) console.log("SHADER", gl.getShaderInfoLog(o)); return o; }
@@ -102,22 +104,35 @@
   })();
   /* The countries, painted on a flat map and laid over the surface: every border as a hairline,
      the markets' countries filled green or red for their last session, the one in focus brighter. */
-  var map = document.createElement("canvas"); map.width = 4096; map.height = 2048;
+  var map = document.createElement("canvas"); map.width = box.clientWidth * Math.min(window.devicePixelRatio || 1, 2) < 1000 ? 2048 : 4096; map.height = map.width / 2;
+  var LW = map.width / 4096;
   function shape(m) { if (!m._s) { m._s = []; (m.geo || [m.iso]).forEach(function (k) { (GEO.c[k] || []).forEach(function (r) { m._s.push(r); }); }); } return m._s; }
   function trace(c, r) { var W = map.width, H = map.height, px = null; for (var i = 0; i < r.length; i += 2) { var x = (r[i] + 180) / 360 * W, y = (90 - r[i + 1]) / 180 * H; if (px === null || Math.abs(x - px) > W / 2) c.moveTo(x, y); else c.lineTo(x, y); px = x; } }
-  function paint() {
-    if (!gl || !overTex) return;
-    var c = map.getContext("2d"), f = hover >= 0 ? hover : held;
+  function paint() { if (!gl || !overTex) return; borders(); fill(0, N); lay(); }
+  // the first time in steps, one a frame, so that the page never stops while it opens
+  function build() {
+    var at = 0, step = function () { if (at < N) { fill(at, at + 10); at += 10; soon(step); } else { lay(); part(); } };
+    soon(function () { borders(); soon(step); });
+  }
+  function soon(f) { window.setTimeout(f, 16); }
+  function borders() {
+    var c = map.getContext("2d");
     c.clearRect(0, 0, map.width, map.height);
-    c.beginPath(); GEO.b.forEach(function (r) { trace(c, r); }); c.strokeStyle = "rgba(242,243,243,.22)"; c.lineWidth = 1.4; c.stroke();
+    c.beginPath(); GEO.b.forEach(function (r) { trace(c, r); }); c.strokeStyle = "rgba(242,243,243,.22)"; c.lineWidth = 1.4 * LW; c.stroke();
+  }
+  function fill(from, to) {
+    var c = map.getContext("2d"), f = hover >= 0 ? hover : held;
     MK.forEach(function (m, i) {
+      if (i < from || i >= to) return;
       var rings = shape(m); if (!rings.length) return;
       var v = m.d1 || 0, a = (0.42 + Math.min(0.4, Math.abs(v) * 0.28)) * (f >= 0 && f !== i ? 0.55 : 1) + (f === i ? 0.18 : 0);
       c.beginPath(); rings.forEach(function (r) { trace(c, r); c.closePath(); });
       var tone = m.d1 == null || m.ref ? INK : v >= 0 ? UP : DN;  // no figure yet, or the reference: no colour
       c.fillStyle = "rgba(" + tone + "," + Math.min(0.95, m.d1 == null ? a * 0.5 : a).toFixed(2) + ")"; c.fill("evenodd");
-      c.strokeStyle = f === i ? "rgba(242,243,243,.95)" : "rgba(" + tone + ",.9)"; c.lineWidth = f === i ? 3 : 1.6; c.stroke();
+      c.strokeStyle = f === i ? "rgba(242,243,243,.95)" : "rgba(" + tone + ",.9)"; c.lineWidth = (f === i ? 3 : 1.6) * LW; c.stroke();
     });
+  }
+  function lay() {
     gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, overTex);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, map);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); gl.generateMipmap(gl.TEXTURE_2D);
@@ -194,9 +209,13 @@ var ax = f2[0] + (right ? -20 : 20), al = right ? "right" : "left";
     var m = MK[f];
     read.textContent = m.name + ", " + m.index + ": " + (m.rows || [["day", m.d1, 2], ["month", m.m1, 1], ["year", m.ytd, 1]]).filter(function (r) { return r[1] != null; }).map(function (r) { return r[0].toLowerCase() + " " + pct(r[1], r[2]); }).join(", ") + ".";
   }
-  var t0 = performance.now(), clock = 0, on = false, tick = 0;
+  var t0 = performance.now(), clock = 0, on = false, tick = 0, seen = false, left = 4;
+  // the three pictures and the countries: with the last of them the globe is shown, and starts to turn
+  function part() { if (--left === 0) show(); }
+  function show() { if (ready) return; ready = true; draw(clock); box.classList.add("is-on"); if (seen) go(); }
+  function go() { if (on || !ready) return; on = true; requestAnimationFrame(frame); if (still) draw(0); }
   function frame(nowMs) { if (!on) return; clock = (nowMs - t0) / 1000; if (!drag && hover < 0 && held < 0 && !still) rotY -= 0.0011; if (++tick % 600 === 0) clockwork(); draw(clock); if (!still) requestAnimationFrame(frame); }
-  function once() { if (still || !on) draw(clock); }
+  function once() { if (ready && (still || !on)) draw(clock); }
   function pick(e) { var b = cv.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, hit = countryAt(x, y); if (hit >= 0) return hit; var best = -1, reach = e.pointerType === "mouse" ? 14 : 24, bd = reach * reach; for (var i = 0; i < N; i++) { var s = Q[i]; if (!s || s[2] <= 0.02) continue; var d = (s[0] - x) * (s[0] - x) + (s[1] - y) * (s[1] - y); if (d < bd) { bd = d; best = i; } } return best; }
   cv.addEventListener("pointerdown", function (e) { drag = { x: e.clientX, y: e.clientY, ry: rotY, rx: rotX, moved: false }; cv.setPointerCapture(e.pointerId); });
   cv.addEventListener("pointermove", function (e) {
@@ -213,9 +232,9 @@ var ax = f2[0] + (right ? -20 : 20), al = right ? "right" : "left";
     held = e.pointerType === "mouse" ? -1 : h; paint(); say(); once(); });
   cv.addEventListener("pointerleave", function () { if (hover >= 0) { hover = -1; paint(); say(); once(); } });
   var lw = 0; window.addEventListener("resize", function () { if (pane || cv.clientWidth !== lw) { lw = cv.clientWidth; size(); once(); } });
-  new IntersectionObserver(function (en) { var v = en[0].isIntersecting; if (v && !on) { on = true; requestAnimationFrame(frame); if (still) draw(0); } else if (!v) on = false; }, { rootMargin: "60px" }).observe(cv);
-  if (!gl) return;  // no WebGL: the page is as it was, without the globe
-  box.hidden = false;
-  clockwork(); size(); lw = cv.clientWidth; paint(); say();
+  new IntersectionObserver(function (en) { seen = en[0].isIntersecting; if (seen) go(); else on = false; }, { rootMargin: "60px" }).observe(cv);
+  if (!gl) { box.hidden = true; return; }  // no WebGL: the page without the globe
+  clockwork(); size(); lw = cv.clientWidth; build(); say();
+  window.setTimeout(show, 6000);  // a picture that never comes does not keep the rest from showing
   if (document.fonts && document.fonts.load) document.fonts.load("10px " + MONO).then(once);
 })();
