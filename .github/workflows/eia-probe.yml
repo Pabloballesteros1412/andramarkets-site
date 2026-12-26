@@ -14,17 +14,18 @@ jobs:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: |
           cat > p.py <<'P'
-          import csv, io, json, urllib.request, collections, time
-          t0 = time.time()
-          r = urllib.request.urlopen(urllib.request.Request("https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv", headers={"User-Agent": "AndraMarketsSite/1.0"}), timeout=120)
-          b = r.read(); print("TEST size", len(b), "modified", r.headers.get("Last-Modified"), round(time.time() - t0, 1), "s")
-          rows = csv.DictReader(io.StringIO(b.decode("utf-8-sig"))); cols = None; out = []
-          for x in rows:
-              if cols is None: cols = list(x); print("TEST cols", cols[:20], [c for c in cols if "Region" in c or "Demand" in c])
-              if x["Data Date"][:2] in ("11", "12"):
-                  out.append([x["Balancing Authority"], x["UTC Time at End of Hour"], x["Demand (MW)"], x["Demand (MW) (Imputed)"], x["Demand (MW) (Adjusted)"], x.get("Region", "")])
-          print("TEST rows", len(out), out[0], out[-1]); json.dump(out, open("eia.json", "w"))
+          import os, urllib.request, urllib.error, urllib.parse
+          k = os.environ.get("EIA_API_KEY", "").strip() or "DEMO_KEY"
+          A = "https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?frequency=daily&data%5B0%5D=value&facets%5Brespondent%5D%5B%5D=US48&length=2&api_key=" + urllib.parse.quote(k)
+          C = "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv"
+          for n, u in (("api", A), ("csv", C)):
+              for h in ({"User-Agent": "AndraMarketsSite/1.0"}, {"User-Agent": "AndraMarketsSite/1.0", "Accept": "*/*"}, {"User-Agent": "Mozilla/5.0 (compatible; AndraMarketsSite/1.0)"}, {"User-Agent": "Mozilla/5.0 (compatible; AndraMarketsSite/1.0)", "Accept": "*/*"}, {}, {"Accept": "application/json"}):
+                  try:
+                      r = urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=30); s = r.status, r.read(60)[:40]
+                  except urllib.error.HTTPError as e: s = e.code, b"denied" if b"Access Denied" in (b := e.read(300)) else b[:80]
+                  except Exception as e: s = repr(e).replace(k, "KEY")
+                  print("TEST", n, h, s)
           P
           python3 p.py
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
-        with: {name: eia, path: eia.json, retention-days: 1}
+          for q in "api_key=$EIA_API_KEY" "api_key=DEMO_KEY"; do echo "TEST curl $(curl -s -m 20 -o /dev/null -w '%{http_code}' "https://api.eia.gov/v2/electricity/rto/?$q")"; done
+          echo "TEST curl header $(curl -s -m 20 -o /dev/null -w '%{http_code}' -H "X-Api-Key: $EIA_API_KEY" "https://api.eia.gov/v2/electricity/rto/")"
