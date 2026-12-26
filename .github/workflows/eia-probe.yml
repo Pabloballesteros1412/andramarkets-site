@@ -4,28 +4,17 @@ on:
   push:
     branches: ["claude/exciting-gauss-5s8rl0"]
     paths: [".github/workflows/eia-probe.yml"]
-permissions: {}
+permissions:
+  contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: {persist-credentials: false}
       - env:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
-        run: |
-          cat > p.py <<'P'
-          import os, urllib.request, urllib.error, urllib.parse
-          k = os.environ.get("EIA_API_KEY", "").strip() or "DEMO_KEY"
-          A = "https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?frequency=daily&data%5B0%5D=value&facets%5Brespondent%5D%5B%5D=US48&length=2&api_key=" + urllib.parse.quote(k)
-          C = "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv"
-          for n, u in (("api", A), ("csv", C)):
-              for h in ({"User-Agent": "AndraMarketsSite/1.0"}, {"User-Agent": "AndraMarketsSite/1.0", "Accept": "*/*"}, {"User-Agent": "Mozilla/5.0 (compatible; AndraMarketsSite/1.0)"}, {"User-Agent": "Mozilla/5.0 (compatible; AndraMarketsSite/1.0)", "Accept": "*/*"}, {}, {"Accept": "application/json"}):
-                  try:
-                      r = urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=30); s = r.status, r.read(60)[:40]
-                  except urllib.error.HTTPError as e: s = e.code, b"denied" if b"Access Denied" in (b := e.read(300)) else b[:80]
-                  except Exception as e: s = repr(e).replace(k, "KEY")
-                  print("TEST", n, h, s)
-          P
-          python3 p.py
-          for q in "api_key=$EIA_API_KEY" "api_key=DEMO_KEY"; do echo "TEST curl $(curl -s -m 20 -o /dev/null -w '%{http_code}' "https://api.eia.gov/v2/electricity/rto/?$q")"; done
-          echo "TEST curl header $(curl -s -m 20 -o /dev/null -w '%{http_code}' -H "X-Api-Key: $EIA_API_KEY" "https://api.eia.gov/v2/electricity/rto/")"
+        run: python3 tools/power_data.py --force
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with: {name: power, path: .cache/hf/power.json, include-hidden-files: true, retention-days: 1}

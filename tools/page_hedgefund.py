@@ -268,7 +268,9 @@ def tile_insiders(d):
 
 
 def tile_power(d):
-    return f'{d["hourly"][-1][1] / 1e3:.1f} GW', "lower 48, now", "line", [x for x in d["grids"][0]["mwh"] if x is not None][-60:], "Lower 48 demand a day, 60 days"
+    last = dt.datetime.strptime(d["hourly"][-1][0], "%Y-%m-%dT%H").replace(tzinfo=dt.timezone.utc)
+    now = dt.datetime.now(dt.timezone.utc) - last < dt.timedelta(hours=36)  # EIA is a few hours late; more than that is not "now"
+    return f'{d["hourly"][-1][1] / 1e3:.1f} GW', "lower 48, now" if now else "lower 48, last figure", "line", [x for x in d["grids"][0]["mwh"] if x is not None][-60:], "Lower 48 demand a day, 60 days"
 
 
 # The eight sections in the order of the group's page (Ships first, owner), with the name on its tile.

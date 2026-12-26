@@ -32,6 +32,7 @@ import sys
 import time
 import urllib.error
 import urllib.parse
+import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -45,6 +46,9 @@ EIA = "https://api.eia.gov/v2/electricity/rto/"
 GRIDS = [("US48", "Lower 48 states"), ("PJM", "PJM (Mid-Atlantic, incl. northern Virginia)"), ("ERCO", "ERCOT (Texas)"),
          ("MISO", "MISO (Midwest)"), ("CISO", "California ISO"), ("SWPP", "Southwest Power Pool"),
          ("NYIS", "New York ISO"), ("ISNE", "ISO New England"), ("SOCO", "Southern Company"), ("TVA", "Tennessee Valley Authority")]
+# Since 18 Dec 2026 EIA's front door answers 403 "Access Denied" to a client that gives a name of its own, whatever the
+# key; Python's own name passes (checked from GitHub's runners on 26 Dec 2026). The key says who is asking.
+EIA_UA = {"User-Agent": dict(urllib.request.build_opener().addheaders)["User-agent"], "Accept": "application/json"}
 DAILY_DAYS, HOURLY_DAYS = 3 * 366, 14
 TSA = "https://www.tsa.gov/travel/passenger-volumes"
 PAST_YEARS = 3
@@ -61,7 +65,7 @@ def eia(path, params, key):
     while True:
         q = [("api_key", key), ("data[0]", "value"), ("offset", offset), ("length", 5000)] + params
         try:
-            d = json.loads(get(EIA + path + "?" + urllib.parse.urlencode(q), limit=40 * 1024 * 1024))
+            d = json.loads(get(EIA + path + "?" + urllib.parse.urlencode(q), headers=EIA_UA, limit=40 * 1024 * 1024))
         except urllib.error.HTTPError as e:
             # EIA names the reason in the body (API_KEY_INVALID, OVER_RATE_LIMIT...): only its code goes to the log.
             code = re.search(r'"code"\s*:\s*"([A-Z_]{3,40})"', e.read(4096).decode("utf-8", "replace"))
