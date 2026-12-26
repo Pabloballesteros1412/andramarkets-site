@@ -338,6 +338,6 @@ def pages(site):
                                # these screens have no header: their gear is there only in a pane of Split screen (assets/gear.css)
                                + site.gear_menu("../../").replace('class="gear"', 'class="gear gear--pane"', 1),
                                home="../../", base="../../", path=path, nav=False, footer=False, scene=False, head=head,
-                               bare=(*styles, f"hf/{slug}.css", *(["connections.css"] if cx else [])),
-                               scripts=(*scripts, f"hf/{slug}.js", *(["live-core.js", "live-chart.js", "connections.js"] if cx else [])))
+                               bare=(*styles, f"hf/{slug}.css", *(["hf/fold.css"] if styles else []), *(["connections.css"] if cx else [])),
+                               scripts=(*scripts, f"hf/{slug}.js", *(["hf/fold.js"] if styles else []), *(["live-core.js", "live-chart.js", "connections.js"] if cx else [])))
     return out

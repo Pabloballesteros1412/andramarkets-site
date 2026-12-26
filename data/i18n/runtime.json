@@ -4850,6 +4850,10 @@
   "{0}: {1} readers, {2} its normal. Its largest day was {3}, at {4}.",
   "← Before"
  ],
+ "hf_fold.js": [
+  "Hide panel",
+  "Show panel"
+ ],
  "hf_insiders.js": [
   "${0}k traded in {1} hours",
   "(prefers-reduced-motion: reduce)",

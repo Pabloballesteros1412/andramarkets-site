@@ -1,0 +1,26 @@
+/* The panels of the map screens fold to their title: assets/hf/fold.js */
+.fold{position:absolute;top:4px;right:4px;width:36px;height:36px;display:grid;place-items:center;color:var(--ink-3);z-index:2}
+.fold svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fold:focus-visible{outline:1px solid var(--ink);outline-offset:-3px}
+@media (hover:hover) and (pointer:fine){.fold:hover{color:var(--ink)}}
+.left>.tabs{padding-right:40px;flex:none}
+.tabs .lt{display:flex;align-items:center;height:44px;padding:0 14px;font-size:13px;font-weight:500;color:var(--ink)}
+.is-folded .fold svg{transform:rotate(180deg)}
+.left.is-folded{bottom:auto;height:auto}
+.left.is-folded>:not(.tabs,.fold){display:none}
+.left.is-folded>.tabs{border-bottom:0;cursor:pointer}
+.left.is-folded [aria-selected=false]{display:none}
+.left.is-folded .tabs button{flex:none;padding:0 14px;border-bottom:0}
+.left.is-folded~.ro{left:12px}
+.card .fold{top:6px;right:42px}
+.card .hd{padding-right:84px}
+.card.is-folded>:not(.hd,.x,.fold){display:none}
+.card.is-folded .hd{padding-top:12px;padding-bottom:12px;border-bottom:0;cursor:pointer}
+.card.is-folded .hd .sub{display:none}
+/* on a phone the panels stand on the foot of the screen, so they fold down */
+@media (max-width:760px){
+  .left.is-folded{bottom:0}
+  body:has(.left.is-folded) .maplibregl-ctrl-bottom-right{bottom:52px}
+  .fold svg{transform:rotate(180deg)}
+  .is-folded .fold svg{transform:none}
+}
