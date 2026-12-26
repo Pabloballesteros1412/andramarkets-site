@@ -49,6 +49,11 @@ document.getElementById("s-fall").innerHTML = `${short(fall.name)} <span class="
 document.getElementById("foot").textContent = `Positions: ${SRC}, sampled ${fmtD(sampled)} ${sampled.toISOString().slice(11, 16)} UTC, each vessel where it was last heard. Transits: IMF PortWatch, to ${fmtD(dateAt(lastIdx))}.`;
 // Each source's licence asks for its credit beside the map (openwaters.io/ais/faq/license/).
 if (OW) document.getElementById("foot").insertAdjacentHTML("afterend", '<p class="foot" translate="no"><a href="https://openwaters.io/ais/" rel="noopener">Open Waters AIS</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL 1.0</a>) &middot; <a href="https://www.barentswatch.no/" rel="noopener">BarentsWatch</a>, Kystverket (<a href="https://data.norge.no/nlod/en/2.0" rel="noopener">NLOD 2.0</a>) &middot; Fintraffic / <a href="https://www.digitraffic.fi/" rel="noopener">digitraffic.fi</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>)' + (AIS.sampled < "2027" ? ' &middot; Data: <a href="https://www.aishub.net" rel="noopener">AISHub contributors</a>' : "") + '</p>');
+if (DATA.TR) { // Global Fishing Watch asks for these words and this link (its API licence, section 3)
+  const gfw = '<a href="https://globalfishingwatch.org" rel="noopener">Powered by Global Fishing Watch</a>', feet = document.querySelectorAll(".left .foot");
+  if (OW) feet[feet.length - 1].insertAdjacentHTML("beforeend", " &middot; " + gfw);
+  else document.getElementById("foot").insertAdjacentHTML("afterend", '<p class="foot" translate="no">' + gfw + "</p>");
+}
 document.getElementById("foot").insertAdjacentHTML("beforeend", ' <span class="legal">Not investment advice &middot; <a href="../../legal/">Legal notice</a> &middot; <a href="../../privacy/">Privacy</a></span>');
 
 // ---- map ----
@@ -66,7 +71,11 @@ const STYLE = {version: 8, sources: {
   layers: [{id: "bg", type: "background", paint: {"background-color": "#000"}},
     {id: "sat", type: "raster", source: "sat", paint: {"raster-brightness-max": .78, "raster-saturation": -.15}},
     {id: "ref", type: "raster", source: "ref", paint: {"raster-opacity": .6}}, {id: "dark", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-saturation": -1, "raster-brightness-max": .3, "raster-contrast": .25}}]};
-const HOME = () => phone() ? {center: [10, 45], zoom: 2.6} : {center: [8, 47], zoom: 3.6};
+// With the world's traffic behind the vessels the map opens on the whole world; without it, on Europe, where the vessels are.
+const TR = DATA.TR || null;
+if (TR) STYLE.layers.find(l => l.id === "sat").paint["raster-brightness-max"] = .5;
+const HOME = () => TR ? (phone() ? {center: [62, -22], zoom: 1.2} : {center: [35, 22], zoom: Math.min(2.6, Math.max(1.2, 1.75 + Math.log2(innerWidth / 1440)))})
+  : phone() ? {center: [10, 45], zoom: 2.6} : {center: [8, 47], zoom: 3.6};
 if (!TL.ref) { delete STYLE.sources.ref; const rl = STYLE.layers.find(l => l.id === "ref"); rl.source = "sat"; rl.paint = {"raster-opacity": 0}; }  // no places layer without a key: the layer stays, empty, so the switches still find it
 const map = new maplibregl.Map({container: "map", style: STYLE, ...HOME(), minZoom: 1.2, maxZoom: 17, attributionControl: false, dragRotate: false, pitchWithRotate: false});
 map.touchZoomRotate.disableRotation();
@@ -93,8 +102,30 @@ map.on("load", () => {
   map.on("mouseleave", "ships", () => { map.getCanvas().style.cursor = ""; pop.remove(); });
   map.on("mousemove", "ships", e => { const v = V[e.features[0].properties.i]; pop.setLngLat([v[0], v[1]]).setHTML(`<b>${esc(v[5] || "Name not sent yet")}</b>${KINDS[v[4]][1]}${v[3] != null ? ", " + v[3].toFixed(1) + " kn" : ""}`).addTo(map); });
   map.on("click", "ships", e => { e.originalEvent.stopPropagation(); selectVessel(e.features[0].properties.i, false); });
-  addChokepoints(); inView(); kinds();
+  addChokepoints(); inView(); kinds(); traffic();
 });
+
+// ---- the world's traffic of one day (traffic.js, tools/traffic_data.py) ----
+// A grid of activity, not vessels: a point is a cell of 0.2 degrees, brighter the more vessels passed. Close up the cells
+// come apart and say nothing, so the layer goes and the vessels stay.
+let trafficOn = true;
+function traffic() {
+  const tag = document.getElementById("hf-traffic"); if (!TR || !tag) return;
+  if (!window.HFTRAFFIC) { tag.addEventListener("load", traffic, {once: true}); return; }
+  if (map.getSource("traffic")) return;
+  const T = window.HFTRAFFIC, features = [];
+  for (const [lat, s] of T.rows) {
+    let c = 0;
+    for (const m of s.matchAll(/(\d*)([a-i])/g)) { c += +m[1] || 0; features.push({type: "Feature", properties: {a: (m[2].charCodeAt(0) - 96) / 9}, geometry: {type: "Point", coordinates: [+((c + .5) / T.cols * 360 - 180).toFixed(2), lat]}}); c++; }
+  }
+  map.addSource("traffic", {type: "geojson", data: {type: "FeatureCollection", features}, buffer: 8, tolerance: 0});
+  const op = f => ["*", f, ["+", .12, ["*", .75, ["get", "a"]]]];
+  map.addLayer({id: "traffic", type: "circle", source: "traffic", maxzoom: 8, layout: {visibility: trafficOn ? "visible" : "none"}, paint: {"circle-color": "#d8f0ff",
+    "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, .7, 4, 2.2, 7, 6], "circle-opacity": ["interpolate", ["linear"], ["zoom"], 5, op(1), 7.5, op(0)]}}, "trail");
+  const b = document.getElementById("wt"); b.hidden = false;
+  document.getElementById("wt-day").textContent = fmtD(new Date(T.day + "T00:00:00Z"));
+  b.onclick = () => { trafficOn = !trafficOn; b.setAttribute("aria-pressed", trafficOn); map.setLayoutProperty("traffic", "visibility", trafficOn ? "visible" : "none"); };
+}
 map.on("moveend", inView);
 const ro = document.getElementById("ro");
 const readout = ll => ro.textContent = `${ll ? dm(ll.lat, "N", "S") + "  " + dm(ll.lng, "E", "W") + "    " : ""}zoom ${map.getZoom().toFixed(1)}`;

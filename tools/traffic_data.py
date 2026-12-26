@@ -40,7 +40,7 @@ CACHE = Path(__file__).resolve().parent.parent / ".cache" / "hf" / "traffic.json
 SCHEMA = "andra.traffic/1"
 API = "https://gateway.api.globalfishingwatch.org/v3/4wings/tile/heatmap/"
 Z, SIDE = 4, 113  # tiles of zoom 4 are cut in 113 columns: cells of 0.2 degrees
-LAG = 5           # days back: the last one that is always complete
+LAG = 4           # days back: a day is complete by then (checked on 26 Dec 2026)
 MIN_CELLS = 50_000
 
 
