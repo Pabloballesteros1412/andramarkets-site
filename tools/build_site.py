@@ -4541,6 +4541,10 @@ DATA_SOURCES = [
     (*ships_source(),
      "Vessel positions from the global AIS stream, each where it was last heard.",
      "Hedge Fund Data: Ships", "Every 30 minutes"),
+    ("Global Fishing Watch", "https://globalfishingwatch.org",
+     "One day of ship traffic round the world, about four days late: how much of it passed through each "
+     "cell of 0.2 degrees, from AIS heard by satellites and by receivers on land. It shows no vessel on its own.",
+     "Hedge Fund Data: Ships", "Once a day"),
     ("IMF PortWatch", "https://portwatch.imf.org/",
      "Daily transit calls through the world's shipping chokepoints, by vessel type.",
      "Hedge Fund Data: Ships", "Every 30 minutes"),
