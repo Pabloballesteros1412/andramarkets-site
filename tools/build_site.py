@@ -1634,11 +1634,15 @@ def gear_menu(base, here=""):
     split = "".join(f'<a href="{base}split-screen/?n={n}" data-split="{n}"{" aria-current=\"true\"" if n == 1 else ""}>'
                     f'<svg viewBox="0 0 20 14" aria-hidden="true">{SPLIT_ICONS[n]}</svg><span>{word}</span></a>'
                     for n, word in ((1, "Off"), (2, "Two"), (3, "Three"), (4, "Four")))
+    # only in a pane of Split screen, which has no header (owner, 26 Dec 2026): the sections and the search are here
+    go = "".join(f'<a href="{base}{href}">{name}</a>' for name, href in
+                 (("Home", ""), *((name, GROUP_MAPS[key][0]) for key, name, _, _ in NAV_GROUPS if key in GROUP_MAPS), *NAV_LINKS))
+    go = f'<div class="gear__part gear__part--go"><p>Go to</p><nav class="gear__langs" aria-label="Sections">{go}<button class="gear__find" type="button">Search</button></nav></div>'
     return (f'<div class="gear"><button class="gear__btn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="gear-menu">{GEAR}</button>'
             f'<div class="gear__menu" id="gear-menu">{page("account/", ACCOUNT_WORDS)}{page("contact/", "Contact")}'
             f'<div class="gear__part"><p>Language</p><nav class="gear__langs" aria-label="Language" translate="no">{langs}</nav></div>'
             f'<div class="gear__part gear__part--split"><p>Split screen</p><nav class="gear__split" aria-label="Split screen">{split}</nav>'
-            '<button class="gear__full" type="button"><b>Enlarge</b><b>Back to panes</b></button></div></div></div>')
+            f'<button class="gear__full" type="button"><b>Enlarge</b><b>Back to panes</b></button></div>{go}</div></div>')
 
 
 def site_header(home, base, nav=True):

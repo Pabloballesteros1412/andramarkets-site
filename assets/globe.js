@@ -17,6 +17,8 @@
    device that cannot keep up. */
 (function () {
   "use strict";
+  // in a pane of Split screen the globe is whole in the pane
+  var pane = document.documentElement.classList.contains("in-pane");
   var box = document.querySelector(".co-globe"), src = document.getElementById("globe-data");
   if (!box || !src) return;
   var D = JSON.parse(src.textContent), CO = D.co, N = CO.length, SEC = D.sectors;
@@ -125,7 +127,7 @@
     return el;
   }
   function size() {
-    var dpr = Math.min(window.devicePixelRatio || 1, N > 600 ? 1.5 : 2, thin >= 3 ? 1 : 9), w = cv.clientWidth, h = Math.round(Math.min(Math.max(w * 0.6, 380), 760));
+    var dpr = Math.min(window.devicePixelRatio || 1, N > 600 ? 1.5 : 2, thin >= 3 ? 1 : 9), w = cv.clientWidth, h = Math.round(Math.min(Math.max(w * 0.6, 380), 760, pane ? Math.max(300, innerHeight - 112) : 760));
     cv.style.height = h + "px"; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
     S.c = cv.getContext("2d"); S.c.setTransform(dpr, 0, 0, dpr, 0, 0); S.w = w; S.h = h; S.dpr = dpr;
     S.cx = w / 2; S.cy = h / 2 + 4; S.rad = Math.min(w * 0.46, h * 0.44) * (1 + PERSP) * 0.9;
@@ -306,7 +308,7 @@
     once();
   });
   var lastW = 0;
-  window.addEventListener("resize", function () { if (cv.clientWidth !== lastW) { lastW = cv.clientWidth; size(); once(); } });
+  window.addEventListener("resize", function () { if (pane || cv.clientWidth !== lastW) { lastW = cv.clientWidth; size(); once(); } });
   new IntersectionObserver(function (en) {
     var vis = en[0].isIntersecting;
     if (vis && !on) { on = true; last = 0; acc = nf = 0; window.requestAnimationFrame(frame); if (still) draw(0); } else if (!vis) on = false;

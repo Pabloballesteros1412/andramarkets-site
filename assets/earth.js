@@ -11,6 +11,8 @@
    on screen and not at all under reduced motion. */
 (function () {
   "use strict";
+  // in a pane of Split screen the globe is whole in the pane
+  var pane = document.documentElement.classList.contains("in-pane");
   var box = document.querySelector(".wm-globe"), src = box && box.querySelector("script[type=\"application/json\"]"), GEO = window.ANDRA_GEO;
   if (!box || !src || !GEO) return;
   var D = JSON.parse(src.textContent), MK = D.markets, N = MK.length, LINKS = D.links;
@@ -137,7 +139,7 @@
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   }
   function size() {
-    var dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = Math.round(Math.min(Math.max(w * 0.6, 380), 760));
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = Math.round(Math.min(Math.max(w * 0.6, 380), 760, pane ? Math.max(300, innerHeight - 112) : 760));
     cv.style.height = h + "px"; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); S.c = cv.getContext("2d"); S.c.setTransform(dpr, 0, 0, dpr, 0, 0); S.w = w; S.h = h;
     S.cx = w / 2; S.cy = h / 2 + 4; S.rad = Math.min(w * 0.44, h * 0.43); S.limb = S.rad / Math.sqrt((1 + PERSP) * (1 + PERSP) - PERSP * PERSP);
     if (!sprites) sprites = { u: sprite(UP), d: sprite(DN), n: sprite(INK) };
@@ -210,7 +212,7 @@ var ax = f2[0] + (right ? -20 : 20), al = right ? "right" : "left";
       if (row) { row.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" }); row.classList.add("is-found"); window.setTimeout(function () { row.classList.remove("is-found"); }, 3600); } }
     held = e.pointerType === "mouse" ? -1 : h; paint(); say(); once(); });
   cv.addEventListener("pointerleave", function () { if (hover >= 0) { hover = -1; paint(); say(); once(); } });
-  var lw = 0; window.addEventListener("resize", function () { if (cv.clientWidth !== lw) { lw = cv.clientWidth; size(); once(); } });
+  var lw = 0; window.addEventListener("resize", function () { if (pane || cv.clientWidth !== lw) { lw = cv.clientWidth; size(); once(); } });
   new IntersectionObserver(function (en) { var v = en[0].isIntersecting; if (v && !on) { on = true; requestAnimationFrame(frame); if (still) draw(0); } else if (!v) on = false; }, { rootMargin: "60px" }).observe(cv);
   if (!gl) return;  // no WebGL: the page is as it was, without the globe
   box.hidden = false;

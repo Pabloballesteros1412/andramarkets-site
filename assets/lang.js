@@ -40,20 +40,16 @@
       e.preventDefault();
       if (pane) top.postMessage({ andraSplit: n }, location.origin);
     });
+    // in a pane: the search of the header, which is not shown there; where a page has none, the button goes
+    var find = box.querySelector(".gear__find"), search = document.querySelector(".search-btn");
+    if (find && !search) find.hidden = true;
+    else if (find) find.addEventListener("click", function () { set(false); search.click(); });
     var full = box.querySelector(".gear__full");
     if (full) full.addEventListener("click", function () { set(false); top.postMessage({ andraSplit: "full" }, location.origin); });
   });
-  // In a pane of Split screen the header goes away as the page goes down and comes back as it goes up, and the homepage's
-  // scene rests while the reader is in another pane (html.pane-idle, assets/home.js).
+  // In a pane of Split screen the homepage's scene rests while the reader is in another pane (html.pane-idle, assets/home.js).
   if (pane) {
-    var root = document.documentElement, last = window.scrollY, inside = false;
-    window.addEventListener("scroll", function () {
-      var y = Math.max(0, window.scrollY);
-      if (Math.abs(y - last) < 6) return;
-      root.classList.toggle("pane-down", y > last && y > 80 && !document.querySelector('.gear.is-open,.sheet.open,.menu-btn[aria-expanded="true"]'));
-      last = y;
-    }, { passive: true });
-    document.addEventListener("focusin", function () { root.classList.remove("pane-down"); });
+    var root = document.documentElement, inside = false;
     var rest = function () { root.classList.toggle("pane-idle", !inside && !document.hasFocus()); };
     root.addEventListener("pointerenter", function () { inside = true; rest(); });
     root.addEventListener("pointerleave", function () { inside = false; rest(); });

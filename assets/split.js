@@ -33,12 +33,12 @@
     sp.setAttribute("data-n", S.n);
     sp.style.setProperty("--x", x + "%");
     sp.style.setProperty("--y", S.y + "%");
-    // a pane is a small window: its page is shown from 80% of its size, as with the browser's zoom, to whole in a large one
+    // a pane is a small window: its page is shown from 75% of its size, as with the browser's zoom, to whole in a large one
     var W = sp.clientWidth, H = sp.clientHeight, full = sp.classList.contains("is-full");
     panes.forEach(function (f, i) {
       var w = full ? W : W * (i % 2 ? 100 - x : x) / 100, h = full || S.n === 2 || (S.n === 3 && !i) ? H : H * (i > 1 ? 100 - S.y : S.y) / 100;
       if (S.n === 3 && i === 2 && !full) w = W * (100 - x) / 100;
-      f.style.setProperty("--k", Math.max(0.8, Math.min(1, w / 960, h / 640)).toFixed(3));
+      f.style.setProperty("--k", Math.max(0.75, Math.min(1, w / 960, h / 640)).toFixed(3));
     });
     sp.querySelectorAll(".sp-bar").forEach(function (b) { b.setAttribute("aria-valuenow", Math.round(b.getAttribute("data-k") === "x" ? x : S.y)); });
     // a pane loads when it is first shown, and none does where the window is too narrow for them
