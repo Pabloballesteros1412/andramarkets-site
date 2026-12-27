@@ -557,8 +557,8 @@ need (below); the other tools still keep their data in the browser
 ### Terminal features
 
 `terminal-features/` sends its answers, with no account, to `terminal_survey_send` in the same Supabase project.
-**Until `docs/terminal-survey.sql` has been run in the SQL Editor, sending says the answers could not be sent.** The
-page can never read them: the owner sees the results in the Supabase dashboard, in the views `terminal_survey_count`
+**Until `docs/terminal-survey.sql` has been run in the SQL Editor, sending says the answers could not be sent.** It was
+run in the project on 27 Dec 2026. The page can never read them: the owner sees the results in the Supabase dashboard, in the views `terminal_survey_count`
 (each feature and how many asked for it) and `terminal_survey_words` (what readers wrote). The ids in
 `data/terminal_survey.json` are what is kept: change a label freely, never an id once the survey is open.
 
