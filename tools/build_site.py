@@ -68,6 +68,7 @@ import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
 import page_division_test  # noqa: E402
+import page_terminal_survey  # noqa: E402
 import page_cv_builder  # noqa: E402
 import page_hedgefund  # noqa: E402
 import i18n  # noqa: E402
@@ -8530,7 +8531,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_market_map, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_terminal_survey, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
 
 
 def main():
@@ -8702,7 +8703,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "market-map", "split-screen",
+             "interview-simulator", "firms", "application-tracker", "division-test", "terminal-features", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "market-map", "split-screen",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
@@ -8757,7 +8758,7 @@ def csp_policy(page_html):
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
     feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js", "universe.js")) else ""
+    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js", "terminal-survey.js", "universe.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     # Profile photos (owner, 9 Dec 2026): the forum and the account page show them from the project's public bucket "avatars", and

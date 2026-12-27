@@ -118,6 +118,11 @@ record. The daily note is one module among others, not the centrepiece.
   where to start on the site. Signed-in readers only; the result is kept in
   their account (Supabase Auth user data) and shown on the account page. Linked
   from the account page and the Careers map, not the menu. A guide, not a verdict.
+- Terminal features (`terminal-features/`, owner-approved mock and build, 27 Dec 2026): a survey on the features readers
+  want in the financial terminal InvestIQ and Andra Markets are planning: twelve questions in four parts, any number of
+  answers, a field for the reader's own in each and a last open question. About features only: never price or who the
+  reader is (owner). In English only, no account, one answer a browser. The results are the owner's alone, in Supabase
+  (`docs/terminal-survey.sql`). Linked by the owner from the Forum, not from the menu, the search or the sitemap.
 - CV builder (`cv-builder/`, owner-approved mock and build, 5 Dec 2026): the
   reader writes a one-page CV from any of the guide's thirteen sample CVs (or
   blank), sees it on the page as they type with a one-page meter and line checks,

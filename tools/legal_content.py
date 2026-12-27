@@ -292,14 +292,18 @@ PRIVACY = [
      "league ban, if there was one (above). Any copy our provider keeps to recover from a failure is overwritten in time.</p>"),
 
     ("collect", "What we collect",
-     "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets sets no cookies.</p><p>The site "
+     "<p>Very little. The site has no advertising and no tracking pixels, and Andra Markets sets no cookies.</p><p>If you "
+     "answer the <a href=\"../terminal-features/\">survey on our terminal</a>, we keep the features you pick, what you write, "
+     "when you sent it and a random number made in your browser, so that changing your answers replaces them. We do not keep "
+     "your name, your email address or your account with them, so please write nothing personal there. Only Andra Markets and "
+     "InvestIQ see the answers, and they are used only to decide what the terminal should do.</p><p>The site "
      "collects an email address only if you open an account (see Your account, above). If a newsletter launches, this "
      "policy will name the newsletter platform and explain how your address is used before any address is collected.</p>"),
 
     ("storage", "Cookies and storage on your device",
      "<p>Andra Markets sets no cookies. A few features keep a small note in your browser's storage so they work as you "
      "expect. Each one stays on your device and is used only for the feature you are using. None is sent to us or to anyone "
-     "else, except the sign-in note of an account, which your browser presents to the accounts service to show that you are "
+     "else, except your answers to the survey on our terminal, when you press Send, and the sign-in note of an account, which your browser presents to the accounts service to show that you are "
      "signed in. Besides that note, only the Application tracker, the CV builder and the Interview simulator can hold "
      "personal details, and only those you type or say into them:</p><ul class=\"ruled\"><li><b>andra-session</b> (local "
      "storage): only if you sign in to an account. It keeps you signed in on this device: your email address and the keys "
@@ -322,7 +326,9 @@ PRIVACY = [
      "file again, or delete it by starting a new fund or in your browser.</li><li><b>andra-tracker</b> (local storage): the "
      "applications you add to the Application tracker, with their dates, status, next steps, notes and any contacts you "
      "type in. You can export them to a file, import that file again, or delete them in the tracker or in your "
-     "browser.</li><li><b>andra-cv</b> (local storage): the CV you write in the CV builder, with your name, contact line, "
+     "browser.</li><li><b>andra-survey</b> (local storage): the answers you sent to the "
+     "survey on our terminal and the random number they are kept under, so you can see and change "
+     "them.</li><li><b>andra-cv</b> (local storage): the CV you write in the CV builder, with your name, contact line, "
      "education, experience and whatever else you type, the template it started from and the paper size. It is never sent: "
      "Export PDF prints it in your browser. Delete it on the builder's page or in your "
      "browser.</li><li><b>andra-map-pf</b> (local storage): the companies you add to Portfolio on the Market Map, so their "

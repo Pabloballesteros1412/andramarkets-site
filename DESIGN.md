@@ -506,6 +506,14 @@ Twelve questions that recommend one of six divisions (the guide's five roles and
 - **Colour:** the Careers map's electric blue (`120,185,255`) is the test's own light. A match is not a rise or a fall: never red or green.
 - **Account:** the result is kept in the account's own user data (Supabase Auth, `division_test`: division, shares, answers, date); the account page shows "Your division [name] n% match" linking the test. A returning reader sees their saved result first.
 
+### Terminal features (`terminal-features/`; owner-approved mock, 27 Dec 2026: docs/proposals/terminal-survey.html; in English only)
+A survey under the site header (`tools/page_terminal_survey.py`, `assets/terminal-survey.js`, `assets/terminal-survey.css`; questions in `data/terminal_survey.json`).
+- **Head:** crumbs to the Forum, the title left at `clamp(2.25rem, 5.4vw, 4rem)`/700, lede.
+- **Parts:** four marks of 2px with their name and "n picked", the current one in ink; each opens its part and nothing is lost between them. On phones the marks alone, with the part's name under them.
+- **Questions:** three a part, ruled rows: the title at the left (4fr), the options at the right (8fr) in two columns (one on phones), each a 52px row with a square 20px checkbox, filled with ink when chosen; under them a field over a line for the reader's own. Back, "Part n of 4" and Next, or Send my answers, at the foot.
+- **Sent:** "Thank you", the reader's answers as ruled rows, Talk about it in the Forum (primary) and Change my answers.
+- **Colour:** ink only. An answer is not a rise or a fall: never red or green.
+
 ### CV builder (`cv-builder/`; owner-approved mock and build, 5 Dec 2026: docs/proposals/cv-builder.html)
 Write a one-page CV from the guide's thirteen sample CVs, see it as you type and print it to PDF (`tools/page_cv_builder.py`, `assets/cv-builder.js`, `assets/cv-builder.css`). Linked from "Edit this template" under each sample in Break into Wall Street, the Careers map and the account page; not in the menu.
 - **Head:** crumbs to Break into Wall Street, centred title `clamp(2.25rem, 5vw, 3.75rem)`/700, lede; "Start from" over the templates as underlined text chips (one row, wrapping) and "Or start blank". A template that would replace the reader's own words asks first, in a line under the chips: "Replace it" or "Keep mine".
