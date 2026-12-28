@@ -1,0 +1,859 @@
+Andra Markets · Global Markets Research
+Macro · Geopolitics
+
+Thematic Research
+Report No. 2026-444 · Monday, 28 December 2026
+
+Event Analysis · The US strike on Havana, the year of blockade before it and the first session after it
+
+Bombs on Havana, a Shrug on
+Wall Street: The US Strike on
+Cuba
+Before dawn on Monday four American F-35s bombed a military shipyard in Havana, the
+first US attack on Cuba since the Bay of Pigs. Cuba reports one wounded and has broken
+off relations; President Trump says there could be more. Markets hardly moved: the S&P
+500 fell 0.16% and oil fell on Iran, not Cuba. This report covers what happened, the year
+of blockade before it, what traded and what to watch.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. President Trump said the ‘precision strike’ destroyed Cuba’s ‘offensive drone
+first since
+the Bay of
+Pigs, 1961
+
+and missile program’ at a military facility and naval shipyard in the Port of Havana; he said 32 bombs
+were dropped and that ‘we may go all the way’. Havana called it a limited, unjustified attack that
+wounded one person, denied having offensive weapons and broke off diplomatic relations. It follows a
+year in which a US fuel blockade brought daily blackouts and an economy CEPAL expects to shrink
+11.5%. Markets treated it as a local event: the S&P 500 lost 0.16%, the VIX rose 0.61 points to 15.43,
+gold fell 1.1% and WTI 1.0%, the latter on hopes of talks with Iran; cruise lines and JetBlue fell most.
+Our central case is pressure without invasion; the risks for markets run through migration, Congress
+and Mexico rather than oil.
+Bombs dropped on Havana,
+28 Dec
+
+32
+four F-35As; one wounded,
+per Cuba
+
+S&P 500, close of 28 Dec
+
+WTI crude, February
+
+−0.16%
+
+contract
+
+Cuba’s GDP in 2026
+(CEPAL)
+
+−1.00%
+
+−11.5%
+
+$80.12; gold −1.09% to
+$3,607
+
+and −5.2% forecast for
+2027
+
+7,418.97; VIX 15.43, +0.61
+points
+
+Exhibit 1. The S&P 500 in 2026 and the first session after each of three US military actions, with the VIX below
+(index points)
+S&P 500 (R1) 7,419
+
+7,500
+
+Venezuela
+
+7,419
+
+Iran
+
+7,000
+
+Cuba
+
+VIX 15.43,
+peak 35.89
+in November
+
+6,500
+
+VIX, index points
+20
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-28DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (^GSPC, ^VIX), 31 December 2025 to 28 December 2026. First sessions: 5 January (Maduro
+captured 3 January), 2 March (Iran struck 28 February) and 28 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US STRIKE ON CUBA
+
+1 OF 6
+
+32 bombs,
+1 wounded
+
+S&P −0.16%
+VIX 15.43
+
+Venezuela
++0.64%,
+Iran +0.04%,
+Cuba −0.16%
+
+1.0 What Happened
+ordered
+01:25 ET
+
+One night, one target
+
+The order came at about 1:25 a.m. Eastern time and the bombs fell just before 3 a.m. in Havana, which
+keeps the same clock. General Dan Caine, chairman of the Joint Chiefs, said four F-35As released
+small-diameter bombs ‘outside of any threat parameters’ and that no shots were fired at American
+aircraft. The White House says the strike ‘eliminated’ the facility where Cuba was ‘building,
+assembling, and testing’ attack drones that threatened South Florida, including two nuclear power
+plants. Trump conceded he had no sign of a planned attack (‘Did we find a statement… they will be
+attacking? No’) but called the build-up ‘very large’ and the strike ‘Phase 1’. Havana’s account is
+narrower: the Foreign Ministry says the aircraft hit a facility of the armed forces’ business system,
+wounding one person, and that Cuba has neither acquired nor developed offensive weapons. Foreign
+Minister Bruno Rodríguez then broke off diplomatic relations, said American diplomats would be
+given a deadline to leave and suspended the return flights for Cuban migrants. By the afternoon DíazCanel was leading a march in Havana and saying Cuba would not talk under ‘coercion or
+intimidation’.
+
+‘Phase 1 is
+not the end’
+
+Exhibit A. Monday 28 December 2026, hour by hour (Eastern time, which Havana shares in winter)
+
+Time
+
+Event
+
+Source
+
+Sun 27 Dec
+
+CARICOM offers to mediate; Trump says the US has ‘a chance to free
+Cuba’
+
+Al Jazeera, CNN
+
+≈ 01:25
+
+Trump orders the strike
+
+Gen. Caine, via
+NBC
+
+before
+03:00
+
+Four F-35As bomb the shipyard; 32 bombs, Trump later says
+
+Gen. Caine; ABC
+
+early
+
+Truth Social: a ‘precision strike’; FAA shuts Cuban airspace to US airlines
+
+ABC, NBC
+
+morning
+
+Cuba: a ‘limited’ attack, one wounded; relations severed
+
+MINREX
+
+late
+morning
+
+Trump at Mar-a-Lago: ‘we may go all the way’
+
+ABC, NPR
+
+afternoon
+
+Díaz-Canel leads a march; no talks under ‘coercion’
+
+Al Jazeera
+
+16:00
+
+S&P 500 closes 0.16% lower at 7,418.97
+
+Yahoo Finance
+
+Sources: White House fact sheet; Cuban Ministry of Foreign Affairs (MINREX) statement and press conference, both 28 December; NBC
+News, ABC News, NPR, CNN and Al Jazeera (secondary). Times are approximate where the source gives none.
+
+Kallas:
+‘serious
+questions’
+
+The reaction abroad was mostly hostile, allies included. UN Secretary-General António Guterres and
+Emmanuel Macron called the attack a breach of international law, Berlin said it had not seen enough to
+justify it, and the EU’s Kaja Kallas said it raised ‘serious questions about its legal basis under
+international law and the UN Charter’. Mexico’s Claudia Sheinbaum condemned it; Argentina and
+Colombia backed it. Cuba asked for emergency sessions of the Security Council and the General
+Assembly. Travel froze: the FAA kept US airlines out of Cuban airspace until 9 a.m. on Tuesday,
+Europe’s air-safety agency advised avoiding it until 4 January, American Airlines cancelled all 24 of its
+Cuba flights, and South Korea raised its advisory to Level 3, urging its 20 or so nationals to leave. In
+Washington, Democrats, who take both chambers on 3 January, said they were not consulted, and
+Hakeem Jeffries promised a war-powers resolution next week.
+
+2.0 The Road to Havana
+EO 14380,
+29 Jan
+
+A year of blockade
+
+The strike ends a year-long campaign rather than starting one. When US forces captured Nicolás
+Maduro on 3 January, Cuba lost the Venezuelan oil, about 26,500 barrels a day by the White House’s
+count, that ran its power stations, and 32 Cuban military and intelligence personnel died in the raid. On
+29 January Trump signed Executive Order 14380, which allows tariffs on any country that supplies
+Cuba with oil; Mexico had already halted its shipments. Order 14404 of 1 May added sanctions, and in
+May Washington listed GAESA, the army’s business conglomerate, and the Moa nickel venture of
+Canada’s Sherritt. Talks ran alongside the pressure: Díaz-Canel confirmed them on 13 March and more
+than 2,000 prisoners were freed in April, but there was no deal, and Raúl Castro was indicted in May
+over the 1996 shoot-down of two exile aircraft. December quickened the pace: reports of an exile offer
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Seoul:
+Level 3
+
+THE US STRIKE ON CUBA
+
+2 OF 6
+
+Venezuela
+sent 26,500
+b/d (WH)
+
+to Cuba’s leaders, troops sent to Guantánamo for exercises, new energy sanctions on 19 December and
+diesel seized in transit on the 26th.
+Exhibit B. From Caracas to Havana: the US campaign against Cuba in 2026
+
+Date
+
+Step
+
+Effect
+
+3 Jan
+
+Maduro captured in Caracas; 32 Cubans killed
+
+Venezuelan oil to Cuba stops
+
+29 Jan
+
+Executive Order 14380: tariffs on Cuba’s oil suppliers
+
+fuel imports dry up
+
+28 Feb
+
+US and Israel strike Iran; Hormuz closes
+
+oil to $118 by March
+
+13-16 Mar
+
+Talks confirmed; Cuba’s grid collapses island-wide
+
+blackouts of up to 20 hours
+
+1 May
+
+Executive Order 14404; GAESA and Moa Nickel sanctioned
+
+Sherritt suspends its role
+
+May
+
+Raúl Castro indicted over the 1996 shoot-down
+
+talks stall
+
+11-26 Dec
+
+Exile offer reported; Guantánamo drills; sanctions; diesel seized
+
+strike planning reported
+
+28 Dec
+
+Strike on the Havana shipyard
+
+Cuba breaks off relations
+
+Sources: Federal Register (Executive Orders 14380 and 14404); White House fact sheet, 28 December; Andra Markets 2026-215 and
+2026-163 for the Iran war; AP timelines via PBS and WTOP, CNN, The New York Times and NBC News for the rest (secondary).
+
+9.43m people,
+−313,414
+in 2025
+
+The economy was failing before the bombs. Without fuel the national grid collapsed on 16 March, and
+some provinces have lived with blackouts of up to 20 hours a day; the UN says 76% of essential
+medicines are unavailable. CEPAL expects output to fall 11.5% this year, the worst in Latin America,
+and 5.2% more in 2027; the economy minister told the National Assembly to expect about 12%.
+Tourism, the main source of hard currency, collapsed once airlines could not refuel on the island:
+visitors fell 65.7% in the ten months to October, and Meliá, the largest foreign hotel operator, left in
+July after 36 years. People keep leaving: the population fell by 313,414 in 2025 to 9.43 million,
+245,264 of them to emigration, and migration is now the channel most likely to reach the United
+States, since Havana has just suspended the agreed return flights.
+
+visitors
+−65.7%
+
+Exhibit C. Cuba in numbers, at the end of 2026
+
+Measure
+
+Latest Period
+
+Source
+
+Real GDP growth
+
+−11.5% 2026, estimate
+
+CEPAL
+
+Real GDP growth, forecast
+
+−5.2% 2027
+
+CEPAL
+
+Consumer prices, on a year
+
++20.7% July 2026
+
+ONEI*
+
+International visitors
+Population, end of year (emigration)
+
+507,083 (−65.7%) Jan-Oct 2026
+9,434,593 (245,264) 2025
+
+Essential medicines unavailable
+
+ONEI*
+ONEI*
+
+76% December 2026
+
+UN*
+
+Sources: CEPAL, Preliminary Overview of the Economies of Latin America and the Caribbean 2026. *Reported by Prensa Latina,
+CiberCuba, Bloomberg Línea and others (secondary); the website of Cuba’s statistics office (ONEI) could not be reached. Independent
+demographers put emigration well above ONEI’s count.
+
+3.0 Markets: The Strike Nobody Traded
+VIX +0.61
+to 15.43
+
+Iran moved oil, not Cuba
+
+Wall Street opened six and a half hours after the bombs and closed as if little had happened. The S&P
+500 lost 0.16% to 7,418.97, the Dow 0.11%, the Nasdaq 0.38% and the Russell 2000 0.34%, after a
+7.8% rally from the 15 December low to 7,430.93 on Christmas Eve, and the VIX rose 0.61 points to
+15.43, far from November’s 35.89. The ten-year Treasury yield edged up a basis point to 5.04% and
+the dollar index rose 0.34%, so there was no flight to safety; gold fell 1.09% to $3,607, extending the
+slide in our gold report (Andra Markets 2026-268). Defence shares fell: the ITA fund lost 0.44%,
+Lockheed Martin 0.19% and Northrop Grumman 0.34%, and the drone makers AeroVironment and
+Kratos fell 3.53% and 2.20%, although drones were the stated target; both are down by about half this
+year. Volumes were thin in a holiday week, which makes one session a weak signal. Cuba is small,
+buys its oil rather than selling it and sits on no shipping lane the strike closed, so the market priced a
+one-night operation, not a war.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US STRIKE ON CUBA
+
+3 OF 6
+
+10-year
+5.04%,
++1 bp
+
+Exhibit 2. The first session after the strike: change on Monday 28 December against the close of 24 December (%)
+Dollar index (DXY)
+IPC Mexico
+NextEra Energy
+Meliá (Madrid)
+S&P 500
+US aerospace & defence (ITA)
+American Airlines
+Emerging markets (EEM)
+Brent crude, Feb
+Delta
+WTI crude, Feb
+Gold, Feb
+Carnival
+Royal Caribbean
+Norwegian Cruise Line
+AeroVironment
+JetBlue
+
++0.34%
++0.31%
++0.23%
+−0.09%
+−0.16%
+−0.44%
+−0.57%
+−0.60%
+−0.64%
+−0.80%
+−1.00%
+−1.09%
+
+cruise lines
+and JetBlue
+fell most
+
+−1.93%
+−2.30%
+−2.98%
+−3.53%
+−5.43%
+
+−6.00%
+
+−5.00%
+
+−4.00%
+
+−3.00%
+
+−2.00%
+
+−1.00%
+
+0.00%
+
++1.00%
+
+Source: Yahoo Finance closes. Oil and gold are the February 2027 contracts (CLG27, BZG27, GCG27); Yahoo’s continuous Brent series
+rolled to March on 28 December and shows a spurious −3.0%. London and Toronto were closed for Boxing Day.
+
+oil −1.7%
+at 10 a.m.
+New York
+
+Oil shows where the market was looking. WTI for February opened on Sunday evening 0.6% below its
+Christmas Eve close, drifted to about 0.5% above it through the night, the hour of the strike included,
+and then dropped about 1.7% within an hour of New York’s open, on headlines of an American push
+for direct talks with Iran. It closed 1.00% lower at $80.12, and Brent for February 0.64% lower at
+$90.22, still about 48% above the front-month close at the end of 2025. Gold, by contrast, fell before
+the strike and stayed down all day. Oil that the Gulf war priced was not going to be repriced by
+Havana.
+Exhibit 3. WTI crude, gold and S&P 500 futures through the night of the strike, 30-minute bars, 23:00 GMT
+Sunday to 21:30 GMT Monday (% change on the close of 24 December)
+WTI, FEB −1.0
+
+GOLD, FEB −1.1
+
+strike: no
+move; Iran
+headlines:
+−1.7%
+
+S&P 500 FUTURES −0.2
+0.5
+
+strike, 08:00
+
+0.0
+
+−0.2
+
+−0.5
+−1.0
+−1.0
+−1.1
+
+−1.5
+
+23:00
+
+02:00
+
+05:00
+
+YAHOO FINANCE, 30-MIN BARS, GMT, 27-28DEC2026
+
+08:00
+
+11:00
+
+14:00
+
+17:00
+
+20:00
+
+Andra Markets
+
+Source: Yahoo Finance 30-minute bars for CLG27 (WTI), GCG27 (gold) and ES=F (E-mini S&P 500, March), times in GMT; base is
+each contract’s close on 24 December. The strike came just before 08:00 GMT.
+
+Exhibit D. Three US military actions in 2026 and the first session after each
+
+Measure
+
+Venezuela, 5 Jan
+
+Iran, 2 Mar
+
+Cuba, 28 Dec
+
+S&P 500
+
++0.64%
+
++0.04%
+
+−0.16%
+
+WTI crude, front month
+
++1.74%
+
++6.28%
+
+−1.00%
+
+Gold, front month
+
++2.82%
+
++1.21%
+
+−1.09%
+
++0.39 (14.90)
+
++1.58 (21.44)
+
++0.61 (15.43)
+
+−0.15%
+
++0.79%
+
++0.34%
+
+−2 bp
+
++8 bp
+
++1 bp
+
+US aerospace & defence (ITA)
+
++2.01%
+
++2.81%
+
+−0.44%
+
+Carnival
+
++1.84%
+
+−7.64%
+
+−1.93%
+
+VIX, change in points (level)
+Dollar index
+10-year Treasury yield
+
+Sources: Yahoo Finance closes; FRED (DGS10) for the 10-year yield in January and March, Yahoo (^TNX) for 28 December. Changes
+are against the last session before each action (2 January, 27 February, 24 December). WTI is used because Brent’s front month rolled
+over the Iran weekend.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US STRIKE ON CUBA
+
+4 OF 6
+
+4.0 Who Is Exposed
+Meliá +46.8%
+in 2026, out
+since July
+
+Less than there used to be
+
+The companies with the most to lose in Cuba had mostly lost it already. Meliá, which ran 34 hotels
+there, took a €79.8 million charge to leave in July; its shares, up 46.8% this year, slipped 0.09% in
+Madrid. Sherritt, whose Moa venture was sanctioned in May, did not trade, as Toronto and London
+were shut. American cruise ships have not called in Cuba since Washington ended such visits in June
+2019, so the falls in Carnival (1.93%), Royal Caribbean (2.30%) and Norwegian (2.98%) look like a
+charge for Caribbean itineraries in general. The airlines lost a day’s flights: American fell 0.57% and
+Delta 0.80%, while JetBlue’s 5.43% fall is more than its Cuban routes explain. In Florida, NextEra,
+whose utility runs the state’s two nuclear plants, rose 0.23%. Latin America barely moved: Mexico’s
+IPC rose 0.31% and the peso firmed 0.16% to 19.88 a dollar.
+
+JetBlue
+−5.43%
+
+Exhibit 4. Meliá, the cruise lines and JetBlue in 2026 against the S&P 500, rebased to 100 at the end of 2025
+MELIÁ 147
+
+S&P 500 108
+
+ROYAL CARIBBEAN 108
+
+CARNIVAL 98
+
+NORWEGIAN 80
+
+Meliá leaves Cuba, 24 Jul
+
+Meliá 147:
+leaving Cuba
+paid
+
+JETBLUE 73
+160
+147
+
+140
+120
+108
+
+100
+98
+80
+80
+73
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-28DEC2026, 31DEC2025 = 100
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency (Meliá in Madrid, in euros), 31 December 2025 to 28 December 2026. Andra
+Markets arithmetic.
+
+5.0 What It Means
+Congress
+changes
+hands 3 Jan
+
+oil: an
+Iran story
+
+61 accounts,
+$17,000 bet
+(BETINT)
+
+For the region and for markets
+
+For the region, Monday changed the means more than the aim. Washington has wanted a different
+government in Havana since January, and Trump said on Monday that ‘we’re willing to talk to them
+for a short period of time, and then we’re going to act’; Havana denies any talks. The Venezuelan
+model, pressure and then force, now applies to Cuba, and it splits Latin America: Argentina and
+Colombia for it, Mexico, Brazil and Guatemala against. The constraint is now in Washington. A
+Democratic Congress takes over on 3 January with a 260-175 House; the intelligence chiefs face a
+classified Senate hearing on 5 January and Rubio is expected before the Foreign Relations committee
+on 27 January. A war-powers resolution can be vetoed, but it raises the cost of a second strike. With
+return flights suspended and the economy shrinking, a migration surge towards Florida is the likeliest
+spill-over, and Mexico, told by Trump on Monday that the US will ‘start working on land’ against
+cartels, is the market most exposed to the politics.
+For markets, this was priced as a one-night operation against a state that cannot retaliate at scale. Cuba
+buys its fuel, so even a wider conflict would not take barrels off the market as the Gulf war did; oil will
+keep taking its lead from Iran. Escalation would matter through three narrower doors: Caribbean travel,
+where cruise lines and Florida carriers sell their winter; Mexico, through the peso and trade; and the
+federal budget, if a long operation joins the Iran war with the ten-year yield already at 5.04%. None of
+these was priced on Monday, and none needs to be unless a second strike or a landing follows.
+The case for the strike rests on evidence that has not been shown. The intelligence community’s annual
+threat assessments of the past five years did not cite Cuba as a major threat, Senator Mark Warner says
+he has seen nothing showing an imminent one, and a European weapons expert quoted by the AP
+likened the drones in the published photographs to a ‘garage experiment’. A second strike will be
+judged in Congress against the first. There is a market footnote too: the analytics firm BETINT says 61
+newly opened accounts placed about $17,000 on a Polymarket contract on a US strike on Cuba shortly
+before it happened. It is the second operation this year to raise questions about trading on prediction
+markets, after a soldier was convicted over bets on the Maduro raid.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US STRIKE ON CUBA
+
+5 OF 6
+
+talks for
+‘a short
+period’
+
+6.0 Scenarios and What to Watch
+
+Pressure, not invasion
+
+Exhibit E. Four paths for Cuba over the next three months, with our odds
+
+Path
+
+Odds What it takes
+
+Markets
+
+Pressure, no second strike
+
+45% talks resume quietly; blockade stays
+
+little; cruise lines recover
+
+More limited strikes
+(‘Phase 2’)
+
+25% no deal by late January
+
+VIX +2-4 points; travel names
+lower
+
+Negotiated exit of leaders
+
+20% exile deal; an insider to deal with, as in
+Caracas
+
+relief: travel, Florida, Sherritt
+
+Wider operation or landing
+
+10% attack on US forces; collapse in Havana
+
+VIX above 20; oil +2-4%; peso
+weaker
+
+Source: Andra Markets judgement. Odds are not market prices; the market moves are our estimates, scaled on the first sessions in Exhibit
+D.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Tue 29 Dec
+
+UN Security Council and General Assembly sessions asked for by
+Cuba
+
+how isolated Washington is
+
+Tue 29 Dec
+
+FAA airspace order lapses, 9 a.m.; Rubio’s calls with Havana
+
+flights back, or a second
+phase
+
+Days
+
+Deadline for US diplomats to leave Havana
+
+how far the break goes
+
+3 Jan
+
+New Congress: Democratic House and Senate
+
+war powers, hearings,
+funding
+
+4-5 Jan
+
+EASA advice lapses; intelligence chiefs before the Senate
+
+travel; the evidence on
+drones
+
+Week of 4
+Jan
+
+House war-powers resolution promised by Jeffries
+
+limits on a second strike
+
+27 Jan
+
+Rubio expected before Senate Foreign Relations
+
+the stated end-goal for Cuba
+
+Weekly
+
+Cuban departures by sea and US interdictions
+
+the migration spill-over
+
+Sources: MINREX press conference; NBC News, NPR and Al Jazeera on the FAA, EASA, the Senate hearings and Rubio’s testimony
+(secondary); Andra Markets.
+
+reading: a one-night strike on a weak state, priced as such. pressure
+without invasion is the central case; watch migration, congress and
+mexico, not oil
+Methodology and Source Notes
+Method. Market data are Yahoo Finance closes of Monday 28 December 2026 against Thursday 24 December, the previous session;
+there is no daylight-saving shift in December and bar dates were checked. Oil and gold use the February 2027 contracts because
+Yahoo’s continuous Brent series rolled on 28 December; the ten-year yield for January and March is from FRED. Read in the original:
+the White House fact sheet, the Federal Register (Executive Orders 14380 and 14404), the Cuban Foreign Ministry’s statement and
+press conference, and CEPAL’s December overview. Secondary, not checked against a primary source: Trump’s remarks and the ‘32
+bombs’ (ABC, NBC, NPR), General Caine’s account (NBC), Díaz-Canel’s ‘coercion’ remark, Kallas’s words and other foreign
+reactions (Al Jazeera, NBC), South Korea’s Level 3, airline cancellations, the FAA and EASA orders, the timeline in Exhibit B beyond
+the executive orders, Meliá’s exit and charge, Sherritt’s sanctions, the ONEI and UN figures, the minister’s estimate, the Congress
+dates and the Iran headline behind Monday’s fall in oil (CNBC). The scenarios are our judgement. Data as of 28 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED; The White House; Federal Register; Ministry of Foreign Affairs of Cuba; CEPAL; NBC
+News; ABC News; NPR; CNN; Al Jazeera; CBS News; AP via PBS and WTOP; The New York Times; Prensa Latina; CiberCuba;
+Bloomberg Línea; Andra Markets 2026-163, 2026-215 and 2026-268.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US STRIKE ON CUBA
+
+6 OF 6
