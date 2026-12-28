@@ -183,9 +183,10 @@ record. The daily note is one module among others, not the centrepiece.
   archive at `reports/`). Pressing a point shows what it is and opens it: a
   report as its PDF, as it is, free to open and download (owner, 31 Oct
   2026; there is no web version of the text), a filing in the Filing
-  Analyzer, a note on its page. The same documents stay as a plain list for a
-  browser that cannot draw the galaxy (the button to it was removed, owner,
-  15 Dec 2026). A search field finds a document by its title, ticker, form or
+  Analyzer, a note on its page. "Galaxy" and "List" beside the search
+  (phones 24 Dec 2026, every screen 28 Dec 2026, owner) switch to a list of
+  every document, newest first, by topic (Reports among them) and date. A plain
+  list stays for a browser that cannot draw the galaxy. A search field finds a document by its title, ticker, form or
   topic, lights the matches in the galaxy and flies to the one chosen
   (proposal, 15 Dec 2026).
   Your mind (owner, 15 Dec 2026; built as a proposal, hidden): a reader with an

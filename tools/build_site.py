@@ -4252,6 +4252,13 @@ def universe_docs(library, notes):
     return sorted(docs, key=lambda x: x["d"], reverse=True)
 
 
+# Before the page is painted: the galaxy's page from the first moment, not the plain list it replaces (owner, 28 Dec
+# 2026). The plain list stays for a browser without WebGL or scripts, and comes back if universe.js never starts.
+UNI_BOOT = ("(function(){var m=document.querySelector('.uni'),h=document.documentElement;if(!window.WebGLRenderingContext)return;"
+            "m.classList.add('is-live');h.classList.add('uni-on');if(location.hash==='#list')m.classList.add('is-flat');"
+            "setTimeout(function(){if(!m.hasAttribute('data-ready')){m.classList.remove('is-live','is-flat');h.classList.remove('uni-on')}},12000)})()")
+
+
 def library_page(docs):
     count = {k: sum(k in x["g"] for x in docs) for k, *_ in UNI_GROUPS}
     kind = lambda x: {"w": "Weekly market review", "r": "Research", "n": "Close note"}.get(x["k"], x.get("f", ""))
@@ -4265,9 +4272,10 @@ def library_page(docs):
         f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
-    topics = '<button type="button" data-topic="" aria-pressed="true">All</button>' + "".join(
+    topics = '<button type="button" data-topic="" aria-pressed="true">All</button><button type="button" data-topic="reports" aria-pressed="false">Reports</button>' + "".join(
         f'<button type="button" data-topic="{k}" aria-pressed="false">{name}</button>' for k, name, _ in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
+  <script>{UNI_BOOT}</script>
   <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
   <div class="uni__ring" aria-hidden="true"></div>
@@ -8716,7 +8724,7 @@ def known_inline(body):
     """Whether an inline script is one the build itself writes. The policy hashes
     only these, so text injected into a page from fetched data can never become
     an allowed script, even as a whole <script> element."""
-    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
+    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, UNI_BOOT, PROFILE_REDIRECT_JS,
                SPECULATION.split(">", 1)[1].rsplit("</script>", 1)[0]}
     # moved_redirect(): a relative address made of the site's own folder names.
     return body in allowed or bool(re.fullmatch(r'location\.replace\("(\.\./)*[a-z0-9/-]*(#[a-z0-9-]+)?"\);', body))
