@@ -2576,9 +2576,9 @@ html:not([lang="en"]) .hero .mid h1 {
   }
 }
 
-/* the opening (owner, 30 Dec 2026: "que abra con una transición ... apareciendo poco a poco el globo de atrás hacia adelante"): the dark, then
-   the Earth far away in the night, which comes forward and slows as it arrives; the sun lights over its edge from the middle to the sides,
-   and the words and the header follow. Opacity and transform only, so it runs smoothly whatever the page is loading.
+/* the opening (owner, 30 Dec 2026: "me gustaba más el halo de luz que se abre desde el centro"): the dark, a point of light at the top of the
+   world, and the light running along its edge from the middle to both sides; then the stars, the words and the header. Two dark curtains
+   with a soft edge draw apart over the picture: opacity and transform only, so it runs smoothly whatever the page is loading.
    --k: how long it takes (the first time in a visit, 1) */
 .sun {
   display: none;
@@ -2591,34 +2591,39 @@ html.opening--quick {
 }
 html.opening .space,
 html.opening .bar,
-html.opening .hero .bgs,
+html.opening .hero .nt,
 html.opening .hero .dy,
 html.opening .hero .mid > * {
   opacity: 0;
 }
 html.opening .hero .bgs {
-  --far: 0.56;
+  position: absolute;
+  inset: 0 0 auto;
   height: 100lvh;
-  transform-origin: 50% 100%;
-  will-change: transform, opacity;
+  overflow: hidden;
 }
 html.opening .hero .dy {
   will-change: opacity;
 }
-/* far away the Earth is narrower than its picture: its sides are kept in the dark until it is near */
-html.opening .hero .bgs::before {
+html.opening .hero .bgs::before,
+html.opening .hero .bgs::after {
   content: "";
   position: absolute;
   z-index: 1;
-  inset: 0;
-  background: linear-gradient(90deg, #000, transparent 34%, transparent 66%, #000);
-  -webkit-mask-image: linear-gradient(transparent 50%, #000 72%);
-  mask-image: linear-gradient(transparent 50%, #000 72%);
+  top: 0;
+  bottom: 0;
+  width: 130vw;
+  will-change: transform;
 }
-@media (max-width: 860px) and (orientation: portrait) {
-  html.opening .hero .bgs {
-    --far: 0.66;
-  }
+html.opening .hero .bgs::before {
+  right: 50%;
+  background: linear-gradient(90deg, #000 65%, rgba(0, 0, 0, 0.74) 76%, rgba(0, 0, 0, 0.26) 90%, transparent);
+  transform: translate3d(36vw, 0, 0);
+}
+html.opening .hero .bgs::after {
+  left: 50%;
+  background: linear-gradient(270deg, #000 65%, rgba(0, 0, 0, 0.74) 76%, rgba(0, 0, 0, 0.26) 90%, transparent);
+  transform: translate3d(-36vw, 0, 0);
 }
 html.opening .sun {
   display: block;
@@ -2631,47 +2636,50 @@ html.opening .sun {
   margin: -23svh 0 0 -60vw;
   opacity: 0;
   background:
-    radial-gradient(closest-side, rgba(255, 255, 255, 0.85), rgba(190, 214, 255, 0.28) 7%, transparent 26%),
-    radial-gradient(closest-side, rgba(150, 188, 255, 0.34), rgba(110, 158, 255, 0.1) 46%, transparent);
+    radial-gradient(closest-side, rgba(255, 255, 255, 0.9), rgba(190, 214, 255, 0.28) 7%, transparent 26%),
+    radial-gradient(closest-side, rgba(150, 188, 255, 0.3), rgba(110, 158, 255, 0.09) 46%, transparent);
   will-change: transform, opacity;
 }
-html.opening.is-live .hero .bgs {
-  animation: o-near calc(3.9s * var(--k)) cubic-bezier(0.16, 0.84, 0.24, 1) both;
-}
-html.opening.is-live .hero .bgs::before {
-  animation: o-out calc(1.5s * var(--k)) ease-in-out calc(0.6s * var(--k)) both;
-}
 html.opening.is-live .hero .dy {
-  animation: o-in calc(2.2s * var(--k)) cubic-bezier(0.4, 0, 0.3, 1) calc(1.5s * var(--k)) both;
+  animation: o-in calc(1.3s * var(--k)) ease calc(0.4s * var(--k)) both;
 }
 html.opening.is-live .sun {
-  animation: o-sun calc(2.9s * var(--k)) cubic-bezier(0.25, 0.5, 0.3, 1) calc(1.15s * var(--k)) both;
+  animation: o-sun calc(3s * var(--k)) cubic-bezier(0.3, 0.3, 0.3, 1) calc(0.15s * var(--k)) both;
+}
+html.opening.is-live .hero .bgs::before {
+  animation: o-left calc(3.5s * var(--k)) cubic-bezier(0.38, 0.22, 0.4, 1) calc(0.5s * var(--k)) both;
+}
+html.opening.is-live .hero .bgs::after {
+  animation: o-right calc(3.5s * var(--k)) cubic-bezier(0.38, 0.22, 0.4, 1) calc(0.5s * var(--k)) both;
 }
 html.opening.is-live .space {
-  animation: o-in calc(3s * var(--k)) ease calc(0.9s * var(--k)) both;
+  animation: o-in calc(2.4s * var(--k)) ease calc(1.8s * var(--k)) both;
 }
 html.opening.is-live .hero .mid > * {
-  animation: o-rise calc(1.7s * var(--k)) cubic-bezier(0.2, 0.7, 0.2, 1) calc(1.95s * var(--k)) both;
+  animation: o-rise calc(1.7s * var(--k)) cubic-bezier(0.2, 0.7, 0.2, 1) calc(2s * var(--k)) both;
 }
 html.opening.is-live .hero .mid > .gos {
-  animation-delay: calc(2.35s * var(--k));
+  animation-delay: calc(2.4s * var(--k));
 }
 /* the bar keeps nothing of its animation once it ends: an element that does cuts the gear's glass off from the page behind it */
 html.opening.is-live .bar {
   opacity: 1;
-  animation: o-in calc(1.5s * var(--k)) ease calc(2.35s * var(--k)) backwards;
+  animation: o-in calc(1.5s * var(--k)) ease calc(2.4s * var(--k)) backwards;
 }
-@keyframes o-near {
+@keyframes o-left {
   from {
-    opacity: 0;
-    transform: scale(var(--far));
-  }
-  38% {
-    opacity: 1;
+    transform: translate3d(36vw, 0, 0);
   }
   to {
-    opacity: 1;
-    transform: none;
+    transform: translate3d(-51vw, 0, 0);
+  }
+}
+@keyframes o-right {
+  from {
+    transform: translate3d(-36vw, 0, 0);
+  }
+  to {
+    transform: translate3d(51vw, 0, 0);
   }
 }
 @keyframes o-in {
@@ -2682,21 +2690,17 @@ html.opening.is-live .bar {
     opacity: 1;
   }
 }
-@keyframes o-out {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-  }
-}
 @keyframes o-sun {
   from {
     opacity: 0;
-    transform: scale(0.02, 0.12);
+    transform: scale(0.03, 0.09);
   }
-  34% {
+  22% {
     opacity: 1;
+    transform: scale(0.14, 0.24);
+  }
+  55% {
+    opacity: 0.8;
   }
   to {
     opacity: 0;
