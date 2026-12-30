@@ -118,6 +118,11 @@ record. The daily note is one module among others, not the centrepiece.
   where to start on the site. Signed-in readers only; the result is kept in
   their account (Supabase Auth user data) and shown on the account page. Linked
   from the account page and the Careers map, not the menu. A guide, not a verdict.
+- Terminal features (`terminal-features/`, owner-approved mock and build, 27 Dec 2026): a survey on the features readers
+  want in the financial terminal InvestIQ and Andra Markets are planning: twelve questions in four parts, any number of
+  answers, a field for the reader's own in each and a last open question. About features only: never price or who the
+  reader is (owner). In English only, no account, one answer a browser. The results are the owner's alone, in Supabase
+  (`docs/terminal-survey.sql`). Linked by the owner from the Forum, not from the menu, the search or the sitemap.
 - CV builder (`cv-builder/`, owner-approved mock and build, 5 Dec 2026): the
   reader writes a one-page CV from any of the guide's thirteen sample CVs (or
   blank), sees it on the page as they type with a one-page meter and line checks,
@@ -178,9 +183,10 @@ record. The daily note is one module among others, not the centrepiece.
   archive at `reports/`). Pressing a point shows what it is and opens it: a
   report as its PDF, as it is, free to open and download (owner, 31 Oct
   2026; there is no web version of the text), a filing in the Filing
-  Analyzer, a note on its page. The same documents stay as a plain list for a
-  browser that cannot draw the galaxy (the button to it was removed, owner,
-  15 Dec 2026). A search field finds a document by its title, ticker, form or
+  Analyzer, a note on its page. "Galaxy" and "List" beside the search
+  (phones 24 Dec 2026, every screen 28 Dec 2026, owner) switch to a list of
+  every document, newest first, by topic (Reports among them) and date. A plain
+  list stays for a browser that cannot draw the galaxy. A search field finds a document by its title, ticker, form or
   topic, lights the matches in the galaxy and flies to the one chosen
   (proposal, 15 Dec 2026).
   Your mind (owner, 15 Dec 2026; built as a proposal, hidden): a reader with an

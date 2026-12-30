@@ -1,6 +1,19 @@
 {
   "reports": [
     {
+      "slug": "2026-444-us-strike-on-cuba",
+      "date": "2026-12-28",
+      "type": "research",
+      "title": "Bombs on Havana, a Shrug on Wall Street: The US Strike on Cuba",
+      "summary": "A US strike on a Havana shipyard, the first on Cuba since 1961, ends a year of fuel blockade, and Cuba cut ties. Markets shrugged: the S&P 500 fell 0.16% and WTI 1.0%. Our central case is pressure without invasion.",
+      "tags": [
+        "macro",
+        "equities",
+        "commodities"
+      ],
+      "pages": 6
+    },
+    {
       "slug": "2026-443-toys-and-leisure",
       "date": "2026-12-24",
       "type": "research",

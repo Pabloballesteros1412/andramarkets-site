@@ -68,6 +68,7 @@ import page_interview_simulator  # noqa: E402
 import page_firms  # noqa: E402
 import page_application_tracker  # noqa: E402
 import page_division_test  # noqa: E402
+import page_terminal_survey  # noqa: E402
 import page_cv_builder  # noqa: E402
 import page_hedgefund  # noqa: E402
 import i18n  # noqa: E402
@@ -4251,6 +4252,13 @@ def universe_docs(library, notes):
     return sorted(docs, key=lambda x: x["d"], reverse=True)
 
 
+# Before the page is painted: the galaxy's page from the first moment, not the plain list it replaces (owner, 28 Dec
+# 2026). The plain list stays for a browser without WebGL or scripts, and comes back if universe.js never starts.
+UNI_BOOT = ("(function(){var m=document.querySelector('.uni'),h=document.documentElement;if(!window.WebGLRenderingContext)return;"
+            "m.classList.add('is-live');h.classList.add('uni-on');if(location.hash==='#list')m.classList.add('is-flat');"
+            "setTimeout(function(){if(!m.hasAttribute('data-ready')){m.classList.remove('is-live','is-flat');h.classList.remove('uni-on')}},12000)})()")
+
+
 def library_page(docs):
     count = {k: sum(k in x["g"] for x in docs) for k, *_ in UNI_GROUPS}
     kind = lambda x: {"w": "Weekly market review", "r": "Research", "n": "Close note"}.get(x["k"], x.get("f", ""))
@@ -4264,9 +4272,10 @@ def library_page(docs):
         f'<section aria-labelledby="uni-{k}"><h2 id="uni-{k}">{name} <span>{count[k]} {unit}</span></h2>'
         f'<ol>{"".join(row(x) for x in docs if k in x["g"])}</ol></section>'
         for k, name, unit in UNI_GROUPS if count[k])
-    topics = '<button type="button" data-topic="" aria-pressed="true">All</button>' + "".join(
+    topics = '<button type="button" data-topic="" aria-pressed="true">All</button><button type="button" data-topic="reports" aria-pressed="false">Reports</button>' + "".join(
         f'<button type="button" data-topic="{k}" aria-pressed="false">{name}</button>' for k, name, _ in UNI_GROUPS if count[k])
     body = f"""<main id="main" class="page chp uni" data-api="{esc(SUPABASE_URL)}" data-key="{esc(SUPABASE_KEY)}" data-groups='{json.dumps([[k, name, unit] for k, name, unit in UNI_GROUPS])}'>
+  <script>{UNI_BOOT}</script>
   <canvas class="uni__sky" role="img" aria-label="The Research Library: a spiral galaxy of points of light in which every document is a star. Every document is also in the list."></canvas>
   <div class="uni__names"></div>
   <div class="uni__ring" aria-hidden="true"></div>
@@ -8530,7 +8539,7 @@ def write_discovery(notes, library):
 # Section pages built in their own modules (tools/page_*.py), each returning
 # {output path: page HTML}: the Research and Careers sections added on 1 Nov 2026.
 PAGE_MODULES = (page_live_markets, page_market_map, page_chart_of_the_day, page_central_banks, page_recession_watch, page_market_history,
-                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
+                page_interview_simulator, page_firms, page_application_tracker, page_division_test, page_terminal_survey, page_cv_builder, page_crypto, page_hedgefund, page_split_screen)
 
 
 def main():
@@ -8702,7 +8711,7 @@ GENERATED = ("index.html", "methodology", "reports", "dashboards", "companies", 
              "watch", "learn", "lab", "simulators", "world", "fx", "research", "interview-prep", "sources",
              "legal", "privacy", "fed-rates", "careers", "break-into-wall-street", "recruiting-calendar",
              "chart-of-the-day", "central-banks", "recession-watch", "market-history", "crypto",
-             "interview-simulator", "firms", "application-tracker", "division-test", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "market-map", "split-screen",
+             "interview-simulator", "firms", "application-tracker", "division-test", "terminal-features", "cv-builder", "contact", "account", "leagues", "analyzer", "portfolio-monitor", "forum", "tools-map", "research-map", "markets", "live-markets", "market-map", "split-screen",
              "hedge-fund-data", "404.html") + i18n.OTHER
 INLINE_SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)
 # Data blocks the browser never runs: the policy does not apply to them.
@@ -8715,7 +8724,7 @@ def known_inline(body):
     """Whether an inline script is one the build itself writes. The policy hashes
     only these, so text injected into a page from fetched data can never become
     an allowed script, even as a whole <script> element."""
-    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, PROFILE_REDIRECT_JS,
+    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, UNI_BOOT, PROFILE_REDIRECT_JS,
                SPECULATION.split(">", 1)[1].rsplit("</script>", 1)[0]}
     # moved_redirect(): a relative address made of the site's own folder names.
     return body in allowed or bool(re.fullmatch(r'location\.replace\("(\.\./)*[a-z0-9/-]*(#[a-z0-9-]+)?"\);', body))
@@ -8757,7 +8766,7 @@ def csp_policy(page_html):
     # Liquidations Binance's futures streams (tools/page_crypto.py, pulse_page and liq_page).
     feeds = ("" if "assets/crypto-pulse.js" not in page_html else " https://mempool.space") + ("" if "assets/crypto-liq.js" not in page_html else f" wss://fstream.binance.com {CASCADES_API}")
     # The account page (assets/account.js) calls Supabase, where the accounts are kept.
-    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js", "universe.js")) else ""
+    accounts = f" {SUPABASE_URL}" if any(f"assets/{a}" in page_html for a in ("account.js", "league-api.js", "division-test.js", "terminal-survey.js", "universe.js")) else ""
     # The map screens of Hedge Fund Data name their basemap in <meta name="hf-tiles"> (tools/page_hedgefund.py):
     # only those hosts are opened, for the tiles MapLibre fetches, and its worker, which it starts from a blob.
     # Profile photos (owner, 9 Dec 2026): the forum and the account page show them from the project's public bucket "avatars", and

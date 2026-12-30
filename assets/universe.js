@@ -17,7 +17,9 @@
   "use strict";
   // as the galaxy's worker (universe.js started as a Worker by the page): build its points and send them back
   if (typeof document === "undefined") {
-    self.onmessage = function (e) { var m = e.data, o = points(kit(m.px, m.S, m.seed), m.GB, m.GN, m.RG); self.postMessage(o, [o.gA.buffer, o.gB.buffer, o.gC.buffer]); };
+    self.onmessage = function (e) {
+      var m = e.data; make(kit(m.px, m.S, m.seed), m, function (o) { self.postMessage(o, [o.gA.buffer, o.gB.buffer, o.gC.buffer]); });
+    };
     return;
   }
   var root = document.querySelector(".uni"); if (!root) return;
@@ -25,23 +27,22 @@
   var site = script ? script.src.replace(/assets\/[^/]*$/, "") : "../";   // the one English copy of the files
   var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var gl = canvas.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: true });
-  if (!gl) return;
+  if (!gl) { root.classList.remove("is-live", "is-flat"); document.documentElement.classList.remove("uni-on"); return; }   // the plain list
   var GROUPS = JSON.parse(root.getAttribute("data-groups"));
   var KIND = { w: "Weekly market review", r: "Research", f: "Company filing", h: "Fund holdings", n: "Close note", m: "Your note" };
   var OPEN = { w: "Open the PDF", r: "Open the PDF", f: "Open in the Filing Analyzer", h: "Open in the Filing Analyzer", n: "Read the note" };
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-  // the documents, and the photograph whose light says where every point goes and what colour it is
-  var photo = new Image(), data = new Promise(function (ok) { ok(JSON.parse(document.getElementById("uni-data").textContent)); });
-  // decoded off the main thread first (decode()), so reading its light below does not stop the page to decode it
-  photo.onload = function () {
-    var decoded = photo.decode ? photo.decode().then(null, function () {}) : Promise.resolve();
-    decoded.then(function () { return data; }).then(function (D) { start(D, photo); }).catch(function (e) { if (window.console) console.error(e); /* the list stays */ });
-  };
+  // the photograph whose light says where every point goes and what colour it is, decoded off the main thread first
+  // (decode()), so reading its light does not stop the page to decode it
+  var photo = new Image(), pictured = new Promise(function (ok, no) {
+    photo.onload = function () { (photo.decode ? photo.decode().then(null, function () {}) : Promise.resolve()).then(ok); };
+    photo.onerror = function () { no(new Error("no photograph")); };
+  });
   photo.src = site + "assets/galaxy-ngc1232.webp";
 
   // ---- the galaxy's generator: a seeded random sequence and the photograph's light. Shared by the page and its
-  // worker (this same file, above), which draws the galaxy's 650,000 points off the main thread, the same ones.
+  // worker (this same file, above), which places the documents and the galaxy's 650,000 points off the main thread.
   function kit(px, S, seed) {
     // the same sequence as seed * 16807 % 2147483647 (the product is an exact integer below 2^53, so floor of
     // the quotient is exact), without the slow floating-point remainder: it runs some ten million times
@@ -66,16 +67,32 @@
         return { x: ((lo % S) + 0.5 + gauss() * 0.75) / S * 2 - 1, z: (Math.floor(lo / S) + 0.5 + gauss() * 0.75) / S * 2 - 1, col: c };   // spread past its own cell, so no grid shows close in
       };
     }
-    return { rnd: rnd, gauss: gauss, mixc: mixc, sampler: sampler, seed: function () { return seed; }, reseed: function (v) { seed = v; } };
+    return { rnd: rnd, gauss: gauss, mixc: mixc, sampler: sampler };
   }
-  // the galaxy's points: thicker at the core, a few of them larger
-  function points(G, GB, GN, RG) {
-    var rnd = G.rnd, gauss = G.gauss, mixc = G.mixc, sampler = G.sampler, gA = new Float32Array(GN * 4), gB = new Float32Array(GN * 3), gC = new Float32Array(GN * 3);
-    var at = sampler(4.2, 0, 0.98);
-    var GH = 0;
-    for (var n = 0; n < GN; n++) {
-      var n3 = n * 3, n4 = n * 4, col;   // written in place, in the same order of draws as before
-      if (n >= GN - GH) { var hx = gauss() * 1.7, hy = gauss() * 1.1, hz = gauss() * 1.7; gA[n4] = Math.sqrt(hx * hx + hz * hz); gA[n4 + 1] = Math.atan2(hz, hx); gA[n4 + 2] = hy; gA[n4 + 3] = 0; gB[n3] = 0.012 + rnd() * 0.012; gB[n3 + 1] = 0.25 + rnd() * 0.4; gB[n3 + 2] = rnd(); col = mixc([1, 0.94, 1], [0.8, 0.88, 1], rnd()); gC[n3] = col[0]; gC[n3 + 1] = col[1]; gC[n3 + 2] = col[2]; continue; }
+  function dist2(a, b) { var x = a[0] - b[0], y = a[1] - b[1], z = a[2] - b[2]; return x * x + y * y + z * z; }
+  // all of it, handed over as it is ready: the documents with the galaxy's main points, then the finer ones
+  function make(G, m, give) {
+    var docs = places(G, m.N, m.NP, m.RG), at = G.sampler(4.2, 0, 0.98), o = points(G, at, 0, m.GB, m.GB, m.RG);
+    o.docs = docs; give(o); give(points(G, at, m.GB, m.GN, m.GB, m.RG));
+  }
+  // the documents: on the arms, clear of the core and of each other so each can be pointed at
+  function places(G, N, NP, RG) {
+    var docAt = G.sampler(3, 0.1, 0.9), gps = [], cols = [], phases = [], i, n;
+    for (i = 0; i < N; i++) {
+      var q, gp, tries = 0, gap = 0.1, ok;
+      do { q = docAt(); gp = [q.x * RG, G.gauss() * 0.045, q.z * RG]; ok = true;
+        for (n = 0; n < gps.length && ok; n++) if (dist2(gps[n], gp) < gap * gap) ok = false;
+        if (++tries % 40 === 0) gap *= 0.85; } while (!ok);
+      gps.push(gp); cols.push(G.mixc(q.col, [1, 1, 1], 0.12)); phases.push(G.rnd() * 6.283);
+    }
+    for (i = 0; i < NP; i++) phases.push(G.rnd() * 6.283);   // the reader's own notes
+    return { gp: gps, col: cols, phase: phases };
+  }
+  // the galaxy's points from one to another (finer from GB on): thicker at the core, a few of them larger
+  function points(G, at, from, to, GB, RG) {
+    var rnd = G.rnd, gauss = G.gauss, mixc = G.mixc, N = to - from, gA = new Float32Array(N * 4), gB = new Float32Array(N * 3), gC = new Float32Array(N * 3);
+    for (var n = from; n < to; n++) {
+      var n3 = (n - from) * 3, n4 = (n - from) * 4, col;   // written in place, in the same order of draws as before
       var fine = n >= GB, q = at(), x = q.x * RG, z = q.z * RG, r = Math.sqrt(x * x + z * z), rn = r / RG, big = !fine && rnd() < 0.012, near = Math.min(1, rn / 0.2);
       var bul = rnd() < (fine ? 0.045 : 0.065), by = 0;
       if (bul) {   // the bulge: a ball of old gold stars about the core, flatter than it is wide
@@ -86,59 +103,49 @@
       gB[n3] = big ? 0.017 + rnd() * 0.01 : fine ? 0.002 + rnd() * 0.0022 : 0.0075 + rnd() * 0.0045; gB[n3 + 1] = (big ? 0.8 : fine ? 0.2 + rnd() * 0.3 : 0.115 + rnd() * 0.15) * (0.8 + 0.2 * near); gB[n3 + 2] = rnd();
       col = q.col; gC[n3] = col[0]; gC[n3 + 1] = col[1]; gC[n3 + 2] = col[2];
     }
-    return { gA: gA, gB: gB, gC: gC, seed: G.seed() };
+    return { gA: gA, gB: gB, gC: gC };
   }
 
-  function start(D, photo) {
-    var N = D.length; if (N < 3) return;
+  // The page answers at once, its search and its list included; the galaxy is made meanwhile and lights up when ready
+  // (owner, 28 Dec 2026: it used to open on the plain list and freeze until the galaxy was made).
+  function start(D) {
+    var N = D.length;
     function norm(v) { var l = Math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }
-    function dist2(a, b) { var x = a[0] - b[0], y = a[1] - b[1], z = a[2] - b[2]; return x * x + y * y + z * z; }
 
     // ---- where every point goes: on the light of a real galaxy (ESO's photograph of NGC 1232), read here and never drawn.
     // A place is drawn at random, likelier where the photograph is brighter, and takes the colour it has there
     var C = {}, CL = [];
     GROUPS.forEach(function (g) { C[g[0]] = { k: g[0], name: g[1], unit: g[2] }; });
-    var S = 512, cv = document.createElement("canvas"); cv.width = cv.height = S;
-    var cx2 = cv.getContext("2d"); cx2.drawImage(photo, 0, 0, S, S); var px = cx2.getImageData(0, 0, S, S).data;
-    var G = kit(px, S, 4242), rnd = G.rnd, gauss = G.gauss, mixc = G.mixc, sampler = G.sampler;
     var RG = 3.2, cx = Math.cos(0.05), sx = Math.sin(0.05), cz = Math.cos(-0.12), sz = Math.sin(-0.12);
     var LEAN = [cz, -sz, 0, cx * sz, cx * cz, -sx, sx * sz, sx * cz, cx], ID = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
     var LEANM = new Float32Array([LEAN[0], LEAN[3], LEAN[6], LEAN[1], LEAN[4], LEAN[7], LEAN[2], LEAN[5], LEAN[8]]);
     function lean(v) { return [LEAN[0] * v[0] + LEAN[1] * v[1] + LEAN[2] * v[2], LEAN[3] * v[0] + LEAN[4] * v[1] + LEAN[5] * v[2], LEAN[6] * v[0] + LEAN[7] * v[1] + LEAN[8] * v[2]]; }
-    // the documents: on the arms, clear of the core and of each other so each can be pointed at
-    var docAt = sampler(3, 0.1, 0.9), taken = [];
+    // the documents; places() says where each one sits (settle, below)
     var R = D.map(function (r, i) {
-      var q, gp, tries = 0, gap = 0.1, ok;
-      do { q = docAt(); gp = [q.x * RG, gauss() * 0.045, q.z * RG]; ok = true;
-        for (var n = 0; n < taken.length && ok; n++) if (dist2(taken[n], gp) < gap * gap) ok = false;
-        if (++tries % 40 === 0) gap *= 0.85; } while (!ok);
-      taken.push(gp);
-      var w = r.k === "w" ? 2 : r.k === "r" ? 1 : 0, y = 1 - i / (N - 1);
-      return { r: r, i: i, g: r.g.filter(function (k) { return C[k]; }), w: w, gp: gp, pos: lean(gp), sx: 0, sy: 0, vis: false, near: [],
-        size: [0.062, 0.078, 0.098][w] * (0.8 + y * 0.35) * (window.innerWidth < 900 ? 0.62 : 1), bright: (w ? 0.85 : 0.7) + y * y * 0.4, col: mixc(q.col, [1, 1, 1], 0.12), phase: rnd() * 6.283 };
-    });
-    R.forEach(function (a) {   // its four nearest: the same company first
-      var l = [];
-      R.forEach(function (b) { if (b !== a) l.push([dist2(a.pos, b.pos) - (a.r.x && a.r.x === b.r.x ? 9 : 0), b]); });
-      l.sort(function (p, q) { return p[0] - q[0]; }); a.near = l.slice(0, 4).map(function (p) { return p[1]; });
+      var w = r.k === "w" ? 2 : r.k === "r" ? 1 : 0, y = 1 - i / Math.max(1, N - 1);
+      return { r: r, i: i, g: r.g.filter(function (k) { return C[k]; }), w: [0, 0, 0], gp: [0, 0, 0], pos: [0, 0, 0], sx: 0, sy: 0, vis: false, near: [],
+        size: [0.062, 0.078, 0.098][w] * (0.8 + y * 0.35) * (window.innerWidth < 900 ? 0.62 : 1), bright: (w ? 0.85 : 0.7) + y * y * 0.4, col: [1, 1, 1], phase: 0 };
     });
 
     // the stars a reader's own notes take (Your mind): kept dark until a note needs one
     var POOL = [];
-    for (var pn = 0; pn < 240; pn++) { var po = { r: { t: "", d: "2026-01-01", k: "m", u: "", g: [] }, i: R.length, g: [], w: 0, gp: [0, 0, 0], pos: [0, 0, 0], sx: 0, sy: 0, vis: false, near: [], note: true, off: true,
-      size: 0.092 * (window.innerWidth < 900 ? 0.62 : 1), bright: 1.15, col: [1, 1, 1], phase: rnd() * 6.283 }; R.push(po); POOL.push(po); }
+    for (var pn = 0; pn < 240; pn++) { var po = { r: { t: "", d: "2026-01-01", k: "m", u: "", g: [] }, i: R.length, g: [], w: [0, 0, 0], gp: [0, 0, 0], pos: [0, 0, 0], sx: 0, sy: 0, vis: false, near: [], note: true, off: true,
+      size: 0.092 * (window.innerWidth < 900 ? 0.62 : 1), bright: 1.15, col: [1, 1, 1], phase: 0 }; R.push(po); POOL.push(po); }
 
     // ---- WebGL
     var DPR = window.devicePixelRatio || 1, PRMAX = Math.max(1, Math.min(3, DPR)), PR = PRMAX;   // one point of the picture for each of the screen's, up to three to a CSS pixel: drawn finer and brought down it only goes soft
     function program(vs, fs) {
       function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
       var p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p);
-      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return null;
-      var o = { p: p, u: {}, a: {} }, i, n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS), x;
+      return { p: p, u: {}, a: {} };
+    }
+    // the driver compiles them while the points are made; asking sooner would stop the page to wait for it
+    function compiled(o) {
+      var p = o.p, i, n, x; if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return false; n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
       for (i = 0; i < n; i++) { x = gl.getActiveUniform(p, i).name.replace(/\[0\]$/, ""); o.u[x] = gl.getUniformLocation(p, x); }
       n = gl.getProgramParameter(p, gl.ACTIVE_ATTRIBUTES);
       for (i = 0; i < n; i++) { x = gl.getActiveAttrib(p, i).name; o.a[x] = gl.getAttribLocation(p, x); }
-      return o;
+      return true;
     }
     function buffer(data, dynamic) { var b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, dynamic ? gl.DYNAMIC_DRAW : gl.STATIC_DRAW); return b; }
     function attr(pg, name, buf, size) { var l = pg.a[name]; if (l === undefined || l < 0) return; gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 0, 0); }
@@ -184,11 +191,10 @@
     var lineP = program(
       "attribute vec3 aPos; attribute float aA; uniform mat4 uVP; varying float vA; void main(){ vA = aA; gl_Position = uVP * vec4(aPos, 1.); }",
       "precision highp float; varying float vA; uniform float uK; void main(){ gl_FragColor = vec4(vec3(vA * uK), 0.); }");
-    if (!galP || !glowP || !pointP || !lineP) return;
 
     function cloud(list, dynamic) {
       var n = list.length, o = { n: n, pos: new Float32Array(n * 3), col: new Float32Array(n * 3), size: new Float32Array(n), bright: new Float32Array(n), phase: new Float32Array(n), dim: new Float32Array(n) };
-      list.forEach(function (p, i) { o.pos.set(p.pos, i * 3); o.col.set(p.col, i * 3); o.size[i] = p.size; o.bright[i] = p.bright; o.phase[i] = p.phase === undefined ? rnd() * 6.283 : p.phase; o.dim[i] = 1; });
+      list.forEach(function (p, i) { o.pos.set(p.pos, i * 3); o.col.set(p.col, i * 3); o.size[i] = p.size; o.bright[i] = p.bright; o.phase[i] = p.phase; o.dim[i] = 1; });
       o.bPos = buffer(o.pos, dynamic); o.bCol = buffer(o.col); o.bSize = buffer(o.size, true); o.bBright = buffer(o.bright); o.bPhase = buffer(o.phase); o.bDim = buffer(o.dim, true);
       return o;
     }
@@ -198,29 +204,49 @@
     }
     var quad = buffer(new Float32Array([-0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5]));
 
-    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 120000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), gA, gB, gC;
-    // the points are drawn by a worker (this file again) so the page keeps answering while they are made; where
-    // there is no worker, here. Either way the same points, and the sequence goes on from where they left it.
-    var wk = null, made = false;
-    function take(o) { if (made) return; made = true; if (wk) wk.terminate(); gA = o.gA; gB = o.gB; gC = o.gC; G.reseed(o.seed); rest(); }
-    function here() { take(points(G, GB, GN, RG)); }
-    try { if (window.Worker && script && script.src) wk = new Worker(script.src); } catch (e) { wk = null; }
-    if (wk) {
-      wk.onmessage = function (e) { take(e.data); };
-      wk.onerror = function (e) { if (e && e.preventDefault) e.preventDefault(); here(); };
-      wk.postMessage({ px: px, S: S, seed: G.seed(), GB: GB, GN: GN, RG: RG });
-    } else here();
-    function rest() {
-    var gAB = buffer(gA), gBB = buffer(gB), gCB = buffer(gC);
-    var i, stars = cloud(R, true);
-    R.forEach(function (p) { p.w = p.pos.slice(); p.f = [0.22 + rnd() * 0.3, 0.2 + rnd() * 0.3, 0.22 + rnd() * 0.3]; });
-
+    var WHITE = [0.97, 0.98, 1], GB = window.innerWidth < 900 ? 120000 : 230000, GN = GB + (window.innerWidth < 900 ? 130000 : 420000), GR = 0;   // GR: the points handed over so far
+    var gAB, gBB, gCB, i, stars = null, links = [], webN = 0, webA, webB, onesB;
     // the web between related documents (drawn anew each frame, as they move), and the lines of the one in hand
-    var seen = {}, links = [];
-    R.forEach(function (a) { a.near.slice(0, 2).forEach(function (b) { var k = Math.min(a.i, b.i) + "-" + Math.max(a.i, b.i); if (!seen[k] && dist2(a.pos, b.pos) < 0.5 * 0.5) { seen[k] = 1; links.push(a, b); } }); });
-    var webN = links.length, webA = new Float32Array(webN * 3), webB = buffer(webA, true), ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1;
+    function settle(o) {
+      R.forEach(function (p, n) { p.phase = o.phase[n]; if (!p.note) { p.gp = o.gp[n]; p.col = o.col[n]; p.pos = lean(p.gp); } });
+      R.forEach(function (a) {   // its four nearest: the same company first
+        if (a.note) return; var ds = [], l = [], b, d, k, n;
+        for (n = 0; n < N; n++) { b = R[n]; if (b === a) continue; d = dist2(a.pos, b.pos) - (a.r.x && a.r.x === b.r.x ? 9 : 0);
+          if (l.length === 4 && d >= ds[3]) continue; for (k = l.length; k && ds[k - 1] > d; k--); ds.splice(k, 0, d); l.splice(k, 0, b); if (l.length > 4) { l.pop(); ds.pop(); } }
+        a.near = l;
+      });
+      if (mind.ok) layout();
+      R.forEach(function (p) { p.w = p.pos.slice(); p.f = [0.22 + Math.random() * 0.3, 0.2 + Math.random() * 0.3, 0.22 + Math.random() * 0.3]; });
+      var seen = {};
+      R.forEach(function (a) { if (!a.note) a.near.slice(0, 2).forEach(function (b) { var k = Math.min(a.i, b.i) + "-" + Math.max(a.i, b.i); if (!seen[k] && dist2(a.pos, b.pos) < 0.5 * 0.5) { seen[k] = 1; links.push(a, b); } }); });
+      webN = links.length; webA = new Float32Array(webN * 3); webB = buffer(webA, true); var ones = new Float32Array(Math.max(webN, 8)); for (i = 0; i < ones.length; i++) ones[i] = 1; onesB = buffer(ones);
+      stars = cloud(R, true);
+    }
+    function room(n) { var b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, n * 4, gl.STATIC_DRAW); return b; }
+    function put(b, a, at) { gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferSubData(gl.ARRAY_BUFFER, at * 4, a); }
+    function take(o) {
+      if (!GR) {
+        if (![galP, glowP, pointP, lineP].every(compiled)) { unlit(); return; }
+        gAB = room(GN * 4); gBB = room(GN * 3); gCB = room(GN * 3); settle(o.docs); setDim();
+      }
+      put(gAB, o.gA, GR * 4); put(gBB, o.gB, GR * 3); put(gCB, o.gC, GR * 3);
+      var first = !GR; GR += o.gB.length / 3; if (first) { if (sel) select(sel); t0 = performance.now(); run(); }
+    }
+    // no galaxy to show (no photograph, or its drawing refused): the list alone
+    function unlit() { root.classList.add("is-unlit"); setFlat(true); }
+    function build() {
+      var S = 512, cv = document.createElement("canvas"), cx2, wk = null; cv.width = cv.height = S;
+      cx2 = cv.getContext("2d"); cx2.drawImage(photo, 0, 0, S, S);
+      var m = { px: cx2.getImageData(0, 0, S, S).data, S: S, seed: 4242, N: N, NP: POOL.length, GB: GB, GN: GN, RG: RG };
+      function here() { make(kit(m.px, S, m.seed), m, take); }   // where there is no worker, on the page; the same points
+      try { if (window.Worker && script && script.src) wk = new Worker(script.src); } catch (e) { wk = null; }
+      if (!wk) { here(); return; }
+      wk.onmessage = function (e) { take(e.data); if (GR >= GN) wk.terminate(); };
+      wk.onerror = function (e) { if (e && e.preventDefault) e.preventDefault(); if (!GR) here(); };
+      wk.postMessage(m);
+    }
     var mindA = new Float32Array(1200 * 3), mindB2 = buffer(mindA, true), mindOnes = new Float32Array(1200), mindN = 0; for (i = 0; i < 1200; i++) mindOnes[i] = 1; var mindOB = buffer(mindOnes);
-    var onesB = buffer(ones), hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0, mt = 0, mr = 1;
+    var hotA = new Float32Array(24), hotB = buffer(hotA, true), docA = 0, docS = 0, swA = 0, swB = 0, swK = 0, mt = 0, mr = 1;
     function drift(t, dtm) {   // the documents turn with the galaxy; all of it stops while one is in hand
       var idle = !drag && !sel && !hot && !still && !keyN; docS += ((idle ? 0.03 * Math.max(0, Math.min(1, (go.dist - 2.5) / 4)) : 0) - docS) * Math.min(1, dtm * 3); docA += docS * dtm;
       var c = Math.cos(docA), s = Math.sin(docA), tw = still ? 0 : t, n, p, g;
@@ -307,7 +333,7 @@
     function kind(p) { return KIND[p.r.k] + (p.r.f ? " · " + p.r.f : ""); }
     function tags(p) { return p.g.map(function (k) { return C[k].name; }).join(" · "); }
     function setDim() {
-      topic = hover || pin; var m = sel ? [sel].concat(sel.near) : null;
+      if (!stars) return; topic = hover || pin; var m = sel ? [sel].concat(sel.near) : null;
       R.forEach(function (p, i) {
         var gone = p.note && (p.off || !mind.on), hit = (!topic || p.g.indexOf(topic) >= 0) && (!found || p.fd) && (!mind.on || found || p.mine);
         stars.dim[i] = gone ? 0 : (hit ? (mind.on && !found ? 2.2 : topic || found ? 1.35 : 1) : mind.on && !found ? 0.05 : 0.12) * (m && m.indexOf(p) < 0 ? 0.4 : 1) * (p === hot || p === sel ? 1.7 : 1);
@@ -559,18 +585,18 @@
     function setList(on) {
       listed = on; root.classList.toggle("is-list", on); document.documentElement.classList.toggle("uni-on", !on); if (back) back.hidden = !on;
       [].forEach.call(root.querySelectorAll("[data-uni-list]"), function (b) { if (b.hasAttribute("aria-expanded")) b.setAttribute("aria-expanded", on ? "true" : "false"); });
-      if (on) { select(null); window.scrollTo(0, 0); } else { last = performance.now(); requestAnimationFrame(frame); }
+      if (on) { select(null); window.scrollTo(0, 0); } else { run(); }
     }
     [].forEach.call(root.querySelectorAll("[data-uni-list]"), function (b) { b.addEventListener("click", function () { setList(!listed); }); });
 
-    // Phones (owner, 24 Dec 2026): the same documents by name, by topic and date, one press from the galaxy. Writing in
-    // the search goes to it. The address keeps #list, so coming back from a document finds the list again.
+    // The list (phones, owner, 24 Dec 2026; every screen, owner, 28 Dec 2026): the same documents by name, by topic and
+    // date, newest first, one press from the galaxy. On phones, writing in the search goes to it. The address keeps #list, so coming back from a document finds the list again.
     var flat = false, flatEl = $(".uni__flat"), rowsEl = $(".uni__rows"), dateEl = $(".uni__meta select"), flatTopic = "";
     var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
     function rows() {
       var days = +dateEl.value, t = new Date(), from = "", month = "", n = 0, box = document.createDocumentFragment();
       if (days) { t.setDate(t.getDate() - days); from = t.getFullYear() + "-" + ("0" + (t.getMonth() + 1)).slice(-2) + "-" + ("0" + t.getDate()).slice(-2); }
-      R.filter(function (p) { return !p.note && (!found || p.fd) && (!flatTopic || p.g.indexOf(flatTopic) >= 0) && p.r.d >= from; })
+      R.filter(function (p) { return !p.note && (!found || p.fd) && (!flatTopic || (flatTopic === "reports" ? p.r.k === "w" || p.r.k === "r" : p.g.indexOf(flatTopic) >= 0)) && p.r.d >= from; })
         .sort(function (a, b) { return a.r.d < b.r.d ? 1 : a.r.d > b.r.d ? -1 : a.i - b.i; }).forEach(function (p) {
           var d = p.r.d.split("-"), m = MONTH[+d[1] - 1] + " " + d[0], file = /\.pdf$/.test(p.r.u), h, a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span");
           if (m !== month) { month = m; h = document.createElement("h2"); h.textContent = m; box.appendChild(h); }
@@ -586,14 +612,13 @@
       if (on === flat || !flatEl) return; flat = listed = on; root.classList.toggle("is-flat", on);
       [].forEach.call(root.querySelectorAll("[data-view]"), function (b) { b.setAttribute("aria-pressed", (b.getAttribute("data-view") === "list") === on ? "true" : "false"); });
       try { history.replaceState(history.state, "", on ? "#list" : location.pathname + location.search); } catch (e) { /* no history */ }
-      if (on) { select(null); rows(); } else { if (qEl.value) { qEl.value = ""; search(); } last = performance.now(); requestAnimationFrame(frame); }
+      if (on) { select(null); rows(); } else { if (qEl.value) { qEl.value = ""; search(); } run(); }
     }
     if (flatEl) {
       [].forEach.call(root.querySelectorAll("[data-view]"), function (b) { b.addEventListener("click", function () { setFlat(b.getAttribute("data-view") === "list"); }); });
       [].forEach.call(root.querySelectorAll("[data-topic]"), function (b) { b.addEventListener("click", function () { flatTopic = b.getAttribute("data-topic");
         [].forEach.call(root.querySelectorAll("[data-topic]"), function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); }); rows(); }); });
       dateEl.addEventListener("change", rows);
-      window.addEventListener("resize", function () { if (flat && W >= 900) setFlat(false); });
     }
 
     // ---- each frame
@@ -613,15 +638,20 @@
       out[0] = ((VPm[0] * p[0] + VPm[4] * p[1] + VPm[8] * p[2] + VPm[12]) / w * 0.5 + 0.5) * W; out[1] = (-(VPm[1] * p[0] + VPm[5] * p[1] + VPm[9] * p[2] + VPm[13]) / w * 0.5 + 0.5) * H; return true;
     }
     function additive() { gl.blendFunc(gl.ONE, gl.ONE); }
-    var GD = GN, slowT = 0, slowN = 0, last0 = 0;   // how many of the galaxy's points are drawn: fewer on a machine that cannot keep up
+    // how many of the galaxy's points are drawn: it opens with the main ones and takes the finer ones while the frames
+    // stay quick (GTOP: where taking more slowed them); a machine that cannot keep up draws fewer
+    var GD = GB, GTOP = GN, GWAS = 0, slowT = 0, slowN = 0, last0 = 0, raf = 0;
+    function run() { if (!GR) return; last = performance.now(); last0 = 0; slowT = slowN = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); }
     var ptK = 0, ptX = 0, ptY = 0, pulse = { x: 0, y: 0, t: -1 };
     var selK = 1, t0 = performance.now(), last = t0, scr = [0, 0], tipFor = null;
     gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.clearColor(0, 0, 0, 0);
     function frame(now) {
       if (listed) return;
       var t = (now - t0) / 1000, dtm = Math.min(0.05, Math.max(0, (now - last) / 1000)), tin = Math.min(1, t / (still ? 0.01 : 2.8)), k; last = now;
-      if (t > 4 && !still) { slowT += Math.min(100, now - (last0 || now)); if (++slowN === 40) { var ms = slowT / 40; slowT = slowN = 0;
-        if (ms > 40 && PRMAX > Math.max(1, Math.min(2, DPR))) { PRMAX = Math.max(1, Math.min(2, DPR)); size(); } else if (ms > 40 && GD > GB * 0.5) GD = Math.max(Math.floor(GB * 0.5), Math.floor(GD * 0.72)); else if (ms < 19 && GD < GN) GD = Math.min(GN, Math.floor(GD * 1.12)); } }
+      if (t > 0.4 && last0) { slowT += Math.min(100, now - last0); if (++slowN === 12) { var ms = slowT / 12; slowT = slowN = 0;
+        if (GWAS && ms > 22 && ms > GWAS * 1.2) { GD = GTOP = Math.max(Math.floor(GB * 0.5), Math.floor(GD / 1.15)); GWAS = 0; }
+        else if (ms > 40) { GWAS = 0; if (PRMAX > Math.max(1, Math.min(2, DPR))) { PRMAX = Math.max(1, Math.min(2, DPR)); size(); } else if (GD > GB * 0.5) GD = GTOP = Math.max(Math.floor(GB * 0.5), Math.floor(GD * 0.72)); }
+        else if (ms < 36 && GD < Math.min(GTOP, GR)) { GWAS = ms; GD = Math.min(GTOP, GR, Math.floor(GD * 1.15)); } else GWAS = 0; } }
       last0 = now;
       if (sel) { go.tx = sel.w[0] * selF; go.ty = sel.w[1] * selF; go.tz = sel.w[2] * selF; }
       if (fly && !still) {
@@ -647,8 +677,9 @@
       if (pulse.t >= 0) { pulse.t += dtm / 1.5; if (pulse.t > 1) pulse.t = -1; }
       gl.uniform1f(galP.u.uAsp, W / H); gl.uniform1f(galP.u.uMK, ptK); gl.uniform2f(galP.u.uMouse, ptX, ptY); gl.uniform2f(galP.u.uPulse, pulse.x, pulse.y); gl.uniform1f(galP.u.uPT, pulse.t);
       selK += ((mind.on ? 0.3 : sel ? (go.dist < 5 ? 0.7 : 0.5) : 1) - selK) * Math.min(1, dtm * 4); gl.uniform1f(galP.u.uRot, docA); gl.uniform1f(galP.u.uK, selK); attr(galP, "aA", gAB, 4); attr(galP, "aB", gBB, 3); attr(galP, "aC", gCB, 3);
+      var dn = Math.min(GD, GR), full = Math.min(2.4, 1.45 / (dn < GB ? dn / GB : 1 + 0.45 * (dn - GB) / (GN - GB)));   // seen whole, fewer points give the light of all of them
       var cl = Math.max(0, Math.min(1, (st.dist - 0.8) / 6)); var edge = Math.min(1, Math.abs(Math.cos(st.ph + swB)) / 0.62); edge = 0.42 + 0.58 * edge * edge * (3 - 2 * edge);   // seen edge on, its stars pile up along the line of sight: less light, so the colour holds
-      gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * 0.88 * (W < 900 ? 1.5 : 1) * edge); gl.drawArrays(gl.POINTS, 0, GD);
+      gl.uniform1f(galP.u.uGlow, (1.3 - 0.3 * cl) * 0.88 * (W < 900 ? 1.5 : 1) * edge * (1 + (full - 1) * cl)); gl.drawArrays(gl.POINTS, 0, dn);
       gl.useProgram(glowP.p);
       gl.uniformMatrix4fv(glowP.u.uVP, false, VPm); gl.uniform3fv(glowP.u.uR, rt); gl.uniform3fv(glowP.u.uU, upv); gl.uniform1f(glowP.u.uSize, 5.2 * Math.pow(Math.min(1, st.dist / HOME.dist), 0.7)); gl.uniform1f(glowP.u.uK, tin * (0.55 + 0.45 * selK) * (0.6 + 0.4 * Math.min(1, st.dist / 5)));
       attr(glowP, "a", quad, 2); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
@@ -698,12 +729,13 @@
         c.el.style.opacity = !c.on || sel ? 0 : tin * Math.max(0.42, Math.min(1, 1.6 - (c.d - st.dist + 2.6) / 3.4));
         c.el.style.visibility = !c.on || sel ? "hidden" : "";
       });
-      requestAnimationFrame(frame);
+      raf = requestAnimationFrame(frame);
     }
     root.classList.add("is-live"); document.documentElement.classList.add("uni-on"); window.scrollTo(0, 0);
-    setDim();
-    requestAnimationFrame(frame);
-    if (location.hash === "#list" && W < 900) setFlat(true);
+    root.setAttribute("data-ready", "");
+    if (location.hash === "#list") setFlat(true);
+    pictured.then(build).catch(function (e) { if (window.console) console.error(e); if (!GR) unlit(); });
   }
-  }
-  })();
+
+  start(JSON.parse(document.getElementById("uni-data").textContent));
+})();

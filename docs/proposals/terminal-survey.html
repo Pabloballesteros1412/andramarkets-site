@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal: terminal features survey</title>
+<!-- Design proposal, 27 Dec 2026. Mock only: not linked from any real page; nothing is sent or saved.
+     Twelve questions on features in four parts, several answers each, with a field for the reader's own. -->
+<style>
+@font-face{font-family:"Inter";src:url("../../assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#f2f3f3;--ink-head:#bfc3c6;--ink-2:#a3a8aa;--ink-3:#8a8f92;--rule:rgba(242,243,243,.1);--rule-strong:rgba(242,243,243,.26)}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;color:var(--ink);font:400 1rem/1.5 "Inter","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),#000 url("../../assets/space.webp") center top/cover fixed}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer}
+h1,h2,p,ul,fieldset{margin:0;padding:0;border:0;min-width:0}
+ul{list-style:none}
+a{color:inherit}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+.bar,.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,56px)}
+.bar{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em}
+.brand img{width:72px;height:72px;margin:-4px -14px -4px -20px;mix-blend-mode:screen}
+.lang{display:flex;gap:16px}
+.lang button{min-height:44px;font-size:.875rem;color:var(--ink-3)}
+.lang [aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:.4em}
+.crumbs{font-size:.8125rem;color:var(--ink-3);padding-top:16px}
+.head{padding:clamp(28px,5vw,56px) 0 clamp(28px,4vw,44px);max-width:760px}
+.head h1{font-size:clamp(2.25rem,5.4vw,4rem);font-weight:700;letter-spacing:-.045em;line-height:1.02;color:var(--ink-head);text-wrap:balance}
+.head p{margin-top:18px;color:var(--ink-2);font-size:1.0625rem;max-width:58ch}
+.parts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.parts button{width:100%;min-height:44px;text-align:left;border-top:2px solid var(--rule-strong);padding:12px 0;color:var(--ink-3);font-size:.9375rem;line-height:1.35}
+.parts button:hover{color:var(--ink)}
+.parts [aria-current]{color:var(--ink);border-color:var(--ink);font-weight:600}
+.parts small{display:block;font-size:.8125rem;font-weight:400;color:var(--ink-3);min-height:1.35em}
+.now{display:none}
+.how{color:var(--ink-2);font-size:.9375rem;padding:28px 0 20px}
+.q{border-top:1px solid var(--rule-strong);padding:28px 0 40px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px 40px}
+.q h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.q h2+p{color:var(--ink-2);font-size:.9375rem;margin-top:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+.opt{display:flex;gap:14px;align-items:center;min-height:52px;padding:10px 0;border-bottom:1px solid var(--rule);color:var(--ink-2);cursor:pointer;line-height:1.35;transition:color .15s}
+.opt:hover,.opt:has(:checked){color:var(--ink)}
+.opt input{appearance:none;flex:none;width:20px;height:20px;margin:0;border:1px solid var(--ink-3);display:grid;place-items:center;cursor:pointer}
+.opt:hover input{border-color:var(--ink)}
+.opt input:checked{background:var(--ink);border-color:var(--ink)}
+.opt input:checked::after{content:"";width:10px;height:5px;border:solid #000;border-width:0 0 2px 2px;transform:translateY(-1.5px) rotate(-45deg)}
+.own{display:block;margin-top:18px}
+.own span{display:block;font-size:.875rem;color:var(--ink-2)}
+.own textarea{display:block;width:100%;min-height:44px;padding:9px 0;background:none;border:0;border-bottom:1px solid var(--rule-strong);border-radius:0;outline:0;resize:none;field-sizing:content}
+.own textarea:focus{border-bottom-color:var(--ink);box-shadow:0 1px 0 var(--ink)}
+.foot{border-top:1px solid var(--rule-strong);padding:24px 0;display:flex;align-items:center;gap:24px}
+.foot p{margin-left:auto;font-size:.875rem;color:var(--ink-2);text-align:right}
+.btn{min-height:48px;padding:0 26px;background:var(--ink);color:#000;font-weight:600;display:inline-flex;align-items:center;text-decoration:none}
+.btn:hover{background:#fff}
+.txt{min-height:44px;color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.3em}
+.txt:hover{color:var(--ink)}
+.anon{font-size:.875rem;color:var(--ink-3);padding-bottom:96px}
+.sum li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 40px;border-top:1px solid var(--rule);padding:16px 0}
+.sum b{font-weight:600}.sum span{color:var(--ink-2);overflow-wrap:anywhere;white-space:pre-line}
+.end{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;border-top:1px solid var(--rule-strong);padding:28px 0 96px}
+@media (max-width:760px){
+ .parts{gap:8px}.parts button{font-size:0;padding:0}.parts small{display:none}
+ .now{display:block;font-weight:600;margin-top:-20px}
+ .how{padding-top:8px}
+ .q,.sum li{grid-template-columns:1fr}
+ .opts{grid-template-columns:1fr}
+ .foot{flex-wrap:wrap;gap:12px 24px}.foot p{order:-1;width:100%;text-align:left;margin:0}.foot .btn{margin-left:auto}
+}
+@media (prefers-reduced-motion:no-preference){.fade{animation:f .22s ease-out}@keyframes f{from{opacity:0}}}
+</style>
+</head>
+<body>
+<header class="bar"><span class="brand"><img src="../../assets/andra-horse.png" alt="">Andra Markets</span>
+<div class="lang"><button type="button" data-l="es">Español</button><button type="button" data-l="en">English</button></div></header>
+<main class="wrap" id="m"></main>
+<script>
+var T={"en": {"title": "What should our terminal do?", "lede": "InvestIQ and Andra Markets are planning a financial terminal, in the spirit of Bloomberg. Tell us which features you want in it.", "how": "Pick as many as you like. Skip what doesn't matter to you.", "parts": ["Markets and charts", "Companies and ideas", "News, macro and portfolio", "AI and how you work"], "other": "Something else? Write it here", "next": "Next", "back": "Back", "send": "Send my answers", "part": "Part {a} of 4", "picked": "{n} picked", "none": "Pick or write at least one feature before sending.", "last": "The one you've never found", "lastp": "Which feature have you never found anywhere and would love to have?", "lastf": "In your own words", "anon": "No account needed. We don't ask for your name or email.", "thanks": "Thank you", "done": "Here is what you asked for.", "own": "In your words", "edit": "Change my answers", "forum": "Talk about it in the Forum", "crumb": "Forum", "here": "Terminal features", "q": [["Markets to cover", ["Stocks", "ETFs and funds", "Bonds and rates", "FX", "Commodities", "Crypto", "Options and futures"]], ["Charts", ["Technical indicators", "Drawing tools", "Comparing several assets", "Intraday data", "Decades of history", "Macro data over prices", "Replaying past sessions"]], ["Live market view", ["Watchlists", "Heatmaps", "Biggest movers", "Order book", "Unusual volume", "Pre-market and after-hours", "Sector performance"]], ["Company research", ["Financial statements", "Valuation ratios", "Comparison with peers", "Analyst estimates", "Filings and reports", "Earnings call transcripts", "Insider and fund holdings", "Revenue by segment and country"]], ["Valuation and models", ["Ready-made DCF", "A DCF you can edit", "Comparable companies", "Past M&A deals", "Bull, base and bear scenarios", "Export to Excel"]], ["Finding ideas", ["Stock screener", "Screening in plain words (\"cheap, growing, low debt\")", "Saved screens that alert you", "Technical patterns", "What big funds are buying", "Themes such as AI or defence"]], ["News and alerts", ["Real-time headlines", "News filtered to my companies", "Short AI summaries", "Price alerts", "Alerts on results and filings", "Social media sentiment", "Why a price just moved"]], ["Macro", ["Economic calendar", "Forecast vs actual figures", "Central banks and rate expectations", "Yield curves", "Country comparison", "Map of ports, ships and energy"]], ["Portfolio and risk", ["Connect my broker", "Performance vs an index", "Risk and volatility", "Correlation between positions", "Stress tests (\"what if 2008 happened again?\")", "Dividends calendar", "Strategy backtesting"]], ["AI", ["Ask questions about any data", "Summarise reports and calls", "Build charts from a sentence", "Build valuation models", "A daily briefing on my portfolio", "Always show the source of each figure"]], ["How you work in it", ["Several panels on one screen", "Layouts I can save", "Keyboard commands, as in Bloomberg", "Several monitors", "Excel add-in", "API for my own code", "Phone app in sync"]], ["Working with others", ["Chat with other users", "Share charts and screens", "Shared watchlists", "Notes on each company", "Publish my own analysis", "Guides that teach each tool"]]]}, "es": {"title": "¿Qué debería hacer nuestra terminal?", "lede": "InvestIQ y Andra Markets estamos planeando una terminal financiera, al estilo de Bloomberg. Dinos qué funciones quieres que tenga.", "how": "Elige todas las que quieras. Sáltate lo que no te interese.", "parts": ["Mercados y gráficos", "Empresas e ideas", "Noticias, macro y cartera", "IA y forma de trabajar"], "other": "¿Algo más? Escríbelo aquí", "next": "Siguiente", "back": "Atrás", "send": "Enviar mis respuestas", "part": "Parte {a} de 4", "picked": "{n} elegidas", "none": "Elige o escribe al menos una función antes de enviar.", "last": "La que nunca has encontrado", "lastp": "¿Qué función no has encontrado en ningún sitio y te encantaría tener?", "lastf": "Con tus palabras", "anon": "No hace falta cuenta. No te pedimos el nombre ni el correo.", "thanks": "Gracias", "done": "Esto es lo que has pedido.", "own": "Con tus palabras", "edit": "Cambiar mis respuestas", "forum": "Coméntalo en el Foro", "crumb": "Foro", "here": "Funciones de la terminal", "q": [["Mercados", ["Acciones", "ETF y fondos", "Bonos y tipos", "Divisas", "Materias primas", "Cripto", "Opciones y futuros"]], ["Gráficos", ["Indicadores técnicos", "Herramientas de dibujo", "Comparar varios activos", "Datos intradía", "Décadas de histórico", "Datos macro sobre el precio", "Repetir sesiones pasadas"]], ["Mercado en vivo", ["Listas de seguimiento", "Mapas de calor", "Mayores subidas y bajadas", "Libro de órdenes", "Volumen inusual", "Preapertura y after-hours", "Evolución por sectores"]], ["Análisis de empresas", ["Estados financieros", "Ratios de valoración", "Comparación con competidores", "Estimaciones de analistas", "Informes y documentos oficiales", "Transcripciones de presentaciones de resultados", "Compras de directivos y fondos", "Ingresos por negocio y país"]], ["Valoración y modelos", ["DCF ya hecho", "DCF que puedas editar", "Empresas comparables", "Operaciones de M&A pasadas", "Escenarios optimista, base y pesimista", "Exportar a Excel"]], ["Buscar ideas", ["Filtro de acciones", "Filtrar con tus palabras («barata, crece, poca deuda»)", "Filtros guardados que te avisan", "Patrones técnicos", "Qué compran los grandes fondos", "Temáticas como IA o defensa"]], ["Noticias y alertas", ["Titulares en tiempo real", "Noticias solo de mis empresas", "Resúmenes cortos con IA", "Alertas de precio", "Alertas de resultados y documentos", "Sentimiento en redes", "Por qué se acaba de mover un precio"]], ["Macro", ["Calendario económico", "Previsión frente a dato real", "Bancos centrales y expectativas de tipos", "Curvas de tipos", "Comparar países", "Mapa de puertos, barcos y energía"]], ["Cartera y riesgo", ["Conectar mi bróker", "Rentabilidad frente a un índice", "Riesgo y volatilidad", "Correlación entre posiciones", "Pruebas de estrés («¿y si se repite 2008?»)", "Calendario de dividendos", "Backtesting de estrategias"]], ["IA", ["Preguntar sobre cualquier dato", "Resumir informes y presentaciones", "Crear gráficos con una frase", "Crear modelos de valoración", "Resumen diario de mi cartera", "Ver siempre la fuente de cada cifra"]], ["Forma de trabajar", ["Varios paneles en una pantalla", "Diseños que pueda guardar", "Comandos de teclado, como en Bloomberg", "Varios monitores", "Complemento de Excel", "API para mi código", "App móvil sincronizada"]], ["Con otros usuarios", ["Chat", "Compartir gráficos y filtros", "Listas compartidas", "Notas sobre cada empresa", "Publicar mis análisis", "Guías para aprender cada herramienta"]]]}};
+var lang="es",step=0,done=false,warn=false,pick=T.en.q.map(function(){return {}}),own=T.en.q.map(function(){return ""}),last="";
+var m=document.getElementById("m");
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function count(i){return Object.keys(pick[i]).length+(own[i].trim()?1:0)}
+function part(p){var n=0;for(var i=p*3;i<p*3+3;i++)n+=count(i);return n+(p===3&&last.trim()?1:0)}
+function total(){return part(0)+part(1)+part(2)+part(3)}
+function lab(p){var n=part(p);return n?T[lang].picked.replace("{n}",n):""}
+function field(id,v,l){return '<label class="own"><span>'+l+'</span><textarea rows="1" maxlength="500" data-o="'+id+'">'+esc(v)+'</textarea></label>'}
+function draw(){
+ var t=T[lang],h="";document.documentElement.lang=lang;
+ document.querySelectorAll("[data-l]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===lang)});
+ h='<p class="crumbs">'+t.crumb+" / "+t.here+"</p>";
+ if(done){
+  h+='<div class="fade"><div class="head"><h1 tabindex="-1">'+t.thanks+"</h1><p>"+t.done+'</p></div><ul class="sum">';
+  t.q.forEach(function(q,i){if(!count(i))return;var a=q[1].filter(function(_,k){return pick[i][k]});if(own[i].trim())a.push(own[i].trim());h+="<li><b>"+q[0]+"</b><span>"+esc(a.join(", "))+"</span></li>"});
+  if(last.trim())h+="<li><b>"+t.last+"</b><span>"+esc(last.trim())+"</span></li>";
+  h+='</ul><div class="end"><button type="button" class="btn" data-a="forum">'+t.forum+'</button><button type="button" class="txt" data-a="edit">'+t.edit+"</button></div></div>";
+ }else{
+  h+='<div class="head"><h1>'+t.title+"</h1><p>"+t.lede+'</p></div><nav class="parts" id="parts">';
+  t.parts.forEach(function(p,i){h+='<button type="button" data-p="'+i+'" aria-label="'+p+'"'+(i===step?' aria-current="step"':"")+">"+p+'<small data-n="'+i+'">'+lab(i)+"</small></button>"});
+  h+='</nav><div class="fade"><p class="how"><span class="now">'+t.parts[step]+"</span>"+t.how+"</p>";
+  for(var i=step*3;i<step*3+3;i++){var q=t.q[i];
+   h+='<fieldset class="q" aria-labelledby="q'+i+'"><div><h2 id="q'+i+'">'+q[0]+'</h2></div><div><div class="opts">';
+   q[1].forEach(function(o,k){h+='<label class="opt"><input type="checkbox" data-q="'+i+'" data-k="'+k+'"'+(pick[i][k]?" checked":"")+"><span>"+o+"</span></label>"});
+   h+="</div>"+field(i,own[i],t.other)+"</div></fieldset>"}
+  if(step===3)h+='<div class="q"><div><h2>'+t.last+"</h2><p>"+t.lastp+"</p></div><div>"+field("last",last,t.lastf)+"</div></div>";
+  h+='<div class="foot">'+(step?'<button type="button" class="txt" data-a="back">'+t.back+"</button>":"")+'<p role="status">'+(warn?t.none:t.part.replace("{a}",step+1))+'</p><button type="button" class="btn" data-a="next">'+(step===3?t.send:t.next)+'</button></div><p class="anon">'+t.anon+"</p></div>";
+ }
+ m.innerHTML=h;
+}
+function go(p){step=p;warn=false;draw();var e=document.getElementById("parts");e.querySelector("[aria-current]").focus({preventScroll:true});window.scrollTo(0,e.getBoundingClientRect().top+scrollY-16)}
+document.addEventListener("change",function(e){var d=e.target.dataset;if(d.q){if(e.target.checked)pick[d.q][d.k]=1;else delete pick[d.q][d.k];tally()}});
+document.addEventListener("input",function(e){var o=e.target.dataset.o;if(!o)return;if(o==="last")last=e.target.value;else own[o]=e.target.value;tally()});
+function tally(){document.querySelectorAll("[data-n]").forEach(function(s){s.textContent=lab(+s.dataset.n)})}
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var d=b.dataset;
+ if(d.l){lang=d.l;draw()}
+ else if(d.p)go(+d.p);
+ else if(d.a==="back")go(step-1);
+ else if(d.a==="edit"){done=false;go(0)}
+ else if(d.a==="next"){if(step<3)go(step+1);else if(!total()){warn=true;draw()}else{done=true;draw();window.scrollTo(0,0);m.querySelector("h1").focus()}}
+});
+draw();
+</script>
+</body>
+</html>

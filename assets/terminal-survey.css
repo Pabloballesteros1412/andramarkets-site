@@ -1,0 +1,57 @@
+/* The survey on the terminal's features (terminal-features/; owner-approved mock, 27 Dec 2026:
+   docs/proposals/terminal-survey.html; DESIGN.md, Terminal features). Ink only: no answer is a rise or a fall. */
+.ts [hidden]{display:none!important}
+.ts h1:focus{outline:0}
+.ts-crumbs{font-size:.8125rem;color:var(--ink-3);margin:0}
+.ts-crumbs a{color:inherit;text-decoration:none}
+.ts-crumbs a:hover{color:var(--ink)}
+.ts-nojs{padding:32px 0;color:var(--ink-2)}
+.ts-head{padding:clamp(28px,5vw,56px) 0 clamp(28px,4vw,44px);max-width:760px}
+.ts .ts-head h1{font-size:clamp(2.25rem,5.4vw,4rem);font-weight:700;letter-spacing:-.045em;line-height:1.02;margin:0;text-wrap:balance}
+.ts-head p{margin:18px 0 0;color:var(--ink-2);font-size:1.0625rem;max-width:58ch}
+.ts-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.ts-tabs button{width:100%;min-height:44px;text-align:left;background:none;border:0;border-top:2px solid var(--rule-strong);padding:12px 0;color:var(--ink-3);font:inherit;font-size:.9375rem;line-height:1.35;cursor:pointer}
+.ts-tabs button:hover{color:var(--ink)}
+.ts-tabs [aria-current]{color:var(--ink);border-color:var(--ink);font-weight:600}
+.ts-tabs small{display:block;font-size:.8125rem;font-weight:400;color:var(--ink-3);min-height:1.35em}
+.ts-how{color:var(--ink-2);font-size:.9375rem;margin:0;padding:28px 0 20px}
+.ts-how b{display:none}
+.ts-q{border-top:1px solid var(--rule-strong);padding:28px 0 40px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px 40px}
+.ts .ts-q h2{font-size:1.375rem;font-weight:600;letter-spacing:-.02em;line-height:1.25;margin:0}
+.ts-q h2+p{color:var(--ink-2);font-size:.9375rem;margin:8px 0 0}
+.ts-opts{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+.ts-opt{display:flex;gap:14px;align-items:center;min-height:52px;padding:10px 0;border-bottom:1px solid var(--rule);color:var(--ink-2);cursor:pointer;line-height:1.35;transition:color .15s}
+.ts-opt:hover,.ts-opt:has(:checked){color:var(--ink)}
+.ts-opt input{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin:0;border:1px solid var(--ink-3);border-radius:0;background:none;display:grid;place-items:center;cursor:pointer}
+.ts-opt:hover input{border-color:var(--ink)}
+.ts-opt input:checked{background:var(--ink);border-color:var(--ink)}
+.ts-opt input:checked::after{content:"";width:10px;height:5px;border:solid var(--btn-fg);border-width:0 0 2px 2px;transform:translateY(-1.5px) rotate(-45deg)}
+.ts-opt input:focus-visible,.ts-tabs button:focus-visible,.ts-text:focus-visible{outline:1px solid var(--focus);outline-offset:3px}
+.ts-own{display:block;margin-top:18px}
+.ts-own span{display:block;font-size:.875rem;color:var(--ink-2)}
+.ts-own textarea{display:block;width:100%;min-height:44px;padding:9px 0;background:none;border:0;border-bottom:1px solid var(--rule-strong);border-radius:0;outline:0;resize:none;font:inherit;font-size:1rem;color:var(--ink);field-sizing:content}
+.ts-own textarea:focus{border-bottom-color:var(--ink);box-shadow:0 1px 0 var(--ink)}
+.ts-foot{border-top:1px solid var(--rule-strong);padding:24px 0;display:flex;align-items:center;gap:24px}
+.ts-foot p{margin:0 0 0 auto;font-size:.875rem;color:var(--ink-2);text-align:right}
+.ts-text{min-height:44px;padding:0;border:0;background:none;color:var(--ink-2);font:inherit;cursor:pointer;text-decoration:underline 1px var(--rule-strong);text-underline-offset:.3em}
+.ts-text:hover{color:var(--ink);text-decoration-color:var(--ink)}
+.ts-anon{font-size:.875rem;color:var(--ink-3);margin:0}
+.ts-anon a{color:var(--ink-2);text-decoration:underline 1px var(--rule-strong);text-underline-offset:.25em}
+.ts-sum{list-style:none;margin:0;padding:0}
+.ts-sum li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 40px;border-top:1px solid var(--rule);padding:16px 0}
+.ts-sum b{font-weight:600}
+.ts-sum span{color:var(--ink-2);overflow-wrap:anywhere;white-space:pre-line}
+.ts-end{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;border-top:1px solid var(--rule-strong);padding:28px 0 0}
+@media (max-width:760px){
+  .ts-tabs{gap:8px}
+  .ts-tabs button{font-size:0;padding:0}
+  .ts-tabs small{display:none}
+  .ts-how{padding-top:0}
+  .ts-how b{display:block;font-weight:600;color:var(--ink)}
+  .ts-q,.ts-sum li{grid-template-columns:minmax(0,1fr)}
+  .ts-opts{grid-template-columns:minmax(0,1fr)}
+  .ts-foot{flex-wrap:wrap;gap:12px 24px}
+  .ts-foot p{order:-1;width:100%;margin:0;text-align:left}
+  .ts-foot .btn{margin-left:auto}
+}
+@media (prefers-reduced-motion:no-preference){.ts-part,.ts-done{animation:ts-in .22s ease-out}@keyframes ts-in{from{opacity:0}}}

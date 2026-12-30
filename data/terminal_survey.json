@@ -1,0 +1,104 @@
+{
+  "parts": [
+    {"name": "Markets and charts", "questions": [
+      {"id": "markets", "title": "Markets to cover", "options": [
+        ["stocks", "Stocks"],
+        ["etfs-and-funds", "ETFs and funds"],
+        ["bonds-and-rates", "Bonds and rates"],
+        ["fx", "FX"],
+        ["commodities", "Commodities"],
+        ["crypto", "Crypto"],
+        ["options-and-futures", "Options and futures"]]},
+      {"id": "charts", "title": "Charts", "options": [
+        ["technical-indicators", "Technical indicators"],
+        ["drawing-tools", "Drawing tools"],
+        ["comparing-several-assets", "Comparing several assets"],
+        ["intraday-data", "Intraday data"],
+        ["decades-of-history", "Decades of history"],
+        ["macro-data-over-prices", "Macro data over prices"],
+        ["replaying-past-sessions", "Replaying past sessions"]]},
+      {"id": "live", "title": "Live market view", "options": [
+        ["watchlists", "Watchlists"],
+        ["heatmaps", "Heatmaps"],
+        ["biggest-movers", "Biggest movers"],
+        ["order-book", "Order book"],
+        ["unusual-volume", "Unusual volume"],
+        ["pre-market-and-after-hours", "Pre-market and after-hours"],
+        ["sector-performance", "Sector performance"]]}
+    ]},
+    {"name": "Companies and ideas", "questions": [
+      {"id": "research", "title": "Company research", "options": [
+        ["financial-statements", "Financial statements"],
+        ["valuation-ratios", "Valuation ratios"],
+        ["comparison-with-peers", "Comparison with peers"],
+        ["analyst-estimates", "Analyst estimates"],
+        ["filings-and-reports", "Filings and reports"],
+        ["earnings-call-transcripts", "Earnings call transcripts"],
+        ["insider-and-fund-holdings", "Insider and fund holdings"],
+        ["revenue-by-segment-and-country", "Revenue by segment and country"]]},
+      {"id": "valuation", "title": "Valuation and models", "options": [
+        ["ready-made-dcf", "Ready-made DCF"],
+        ["a-dcf-you-can-edit", "A DCF you can edit"],
+        ["comparable-companies", "Comparable companies"],
+        ["past-m-a-deals", "Past M&A deals"],
+        ["bull-base-and-bear-scenarios", "Bull, base and bear scenarios"],
+        ["export-to-excel", "Export to Excel"]]},
+      {"id": "ideas", "title": "Finding ideas", "options": [
+        ["stock-screener", "Stock screener"],
+        ["screening-in-plain-words", "Screening in plain words (\"cheap, growing, low debt\")"],
+        ["saved-screens-that-alert-you", "Saved screens that alert you"],
+        ["technical-patterns", "Technical patterns"],
+        ["what-big-funds-are-buying", "What big funds are buying"],
+        ["themes-such-as-ai-or-defence", "Themes such as AI or defence"]]}
+    ]},
+    {"name": "News, macro and portfolio", "questions": [
+      {"id": "news", "title": "News and alerts", "options": [
+        ["real-time-headlines", "Real-time headlines"],
+        ["news-filtered-to-my-companies", "News filtered to my companies"],
+        ["short-ai-summaries", "Short AI summaries"],
+        ["price-alerts", "Price alerts"],
+        ["alerts-on-results-and-filings", "Alerts on results and filings"],
+        ["social-media-sentiment", "Social media sentiment"],
+        ["why-a-price-just-moved", "Why a price just moved"]]},
+      {"id": "macro", "title": "Macro", "options": [
+        ["economic-calendar", "Economic calendar"],
+        ["forecast-vs-actual-figures", "Forecast vs actual figures"],
+        ["central-banks-and-rate-expectations", "Central banks and rate expectations"],
+        ["yield-curves", "Yield curves"],
+        ["country-comparison", "Country comparison"],
+        ["map-of-ports-ships-and-energy", "Map of ports, ships and energy"]]},
+      {"id": "portfolio", "title": "Portfolio and risk", "options": [
+        ["connect-my-broker", "Connect my broker"],
+        ["performance-vs-an-index", "Performance vs an index"],
+        ["risk-and-volatility", "Risk and volatility"],
+        ["correlation-between-positions", "Correlation between positions"],
+        ["stress-tests", "Stress tests (\"what if 2008 happened again?\")"],
+        ["dividends-calendar", "Dividends calendar"],
+        ["strategy-backtesting", "Strategy backtesting"]]}
+    ]},
+    {"name": "AI and how you work", "questions": [
+      {"id": "ai", "title": "AI", "options": [
+        ["ask-questions-about-any-data", "Ask questions about any data"],
+        ["summarise-reports-and-calls", "Summarise reports and calls"],
+        ["build-charts-from-a-sentence", "Build charts from a sentence"],
+        ["build-valuation-models", "Build valuation models"],
+        ["a-daily-briefing-on-my-portfolio", "A daily briefing on my portfolio"],
+        ["always-show-the-source-of-each-figure", "Always show the source of each figure"]]},
+      {"id": "workspace", "title": "How you work in it", "options": [
+        ["several-panels-on-one-screen", "Several panels on one screen"],
+        ["layouts-i-can-save", "Layouts I can save"],
+        ["keyboard-commands-as-in-bloomberg", "Keyboard commands, as in Bloomberg"],
+        ["several-monitors", "Several monitors"],
+        ["excel-add-in", "Excel add-in"],
+        ["api-for-my-own-code", "API for my own code"],
+        ["phone-app-in-sync", "Phone app in sync"]]},
+      {"id": "community", "title": "Working with others", "options": [
+        ["chat-with-other-users", "Chat with other users"],
+        ["share-charts-and-screens", "Share charts and screens"],
+        ["shared-watchlists", "Shared watchlists"],
+        ["notes-on-each-company", "Notes on each company"],
+        ["publish-my-own-analysis", "Publish my own analysis"],
+        ["guides-that-teach-each-tool", "Guides that teach each tool"]]}
+    ]}
+  ]
+}
