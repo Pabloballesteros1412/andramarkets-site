@@ -300,7 +300,9 @@ Owner-approved, 30 Dec 2026, after thirteen rounds (`docs/proposals/home-idea.ht
 
 Seven scenes stand on one fixed stage and the page scrolls under them:
 
-1. **Cover.** "Close the information gap." on one line and "Create a free account", nothing else, over the Earth from space (NASA imagery), low on the screen. It opens at night and the sun comes up. Fine dust keeps lifting off its edge.
+1. **Cover.** "Close the information gap." on one line and "Create a free account", nothing else, over the Earth from space (NASA imagery), low on the screen. Fine dust keeps lifting off its edge.
+   - **The opening (owner, 30 Dec 2026: "que abra con una transición ... apareciendo poco a poco el globo de atrás hacia adelante"):** the dark, then the Earth far away at night, which comes forward and slows as it arrives; the sun lights over its edge from the middle to the sides, the stars come up, and the phrase and the header follow (4.3s the first time in a visit, 2.3s after; none with reduced motion or on a link to a scene). `HOME_BOOT` marks it before the first paint, and it waits until the pictures are decoded. Opacity and transform only: never an animated mask, and nothing heavy (decoding, shaders, dust, films) while it runs.
+   - **The work behind the dust** is done in a worker (`assets/home-dust.js`), one figure at a time when nothing is moving; a change asked for before its dust is ready is a plain fade.
 2. **Statement.** "Markets pay whoever knows first.", lit word by word by itself, beside the horse (on phones under it).
 3. **Market Map.** The site's own map; scrolling dives from the world to the Strait of Hormuz, where a line draws the ships a day ("In February, 78 ships a day. In March, 3."; IMF PortWatch, `data/home_strait.json`, dated on the page).
 4. **Hedge Fund Data.** A turning globe of real points (land, ships, heat, aircraft: `assets/home/points.bin`) with up to four figures read at each deploy by `home_figures()` in `tools/page_hedgefund.py`; a figure without data is left out, never invented.
