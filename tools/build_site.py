@@ -1257,8 +1257,7 @@ def page(notes):
     the same caches as the pages they link to; one whose data is missing is left out."""
     strait = json.loads((ROOT / "data" / "home_strait.json").read_text(encoding="utf-8"))
     # strait: ships a day through Hormuz from 23 Nov 2025 (IMF PortWatch); the line starts on 1 Dec 2025
-    data = {"strait": strait, "from": 8, "points": HOME_POINTS, "world": home_src("points.bin"),
-            "dust": f'assets/home-dust.js?v={ver("home-dust.js")}'}
+    data = {"strait": strait, "from": 8, "points": HOME_POINTS, "world": home_src("points.bin")}
     # the bar's group words open each group's map, as the site header does (owner, 7 Dec 2026)
     menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else links[0][1]}">{name}</a>' for key, name, _, links in NAV_GROUPS)
     go = lambda href, words: f'<a class="go" href="{href}">{words}{HOME_ARROW}</a>'
@@ -1282,7 +1281,7 @@ def page(notes):
 <nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a></nav>{gear_menu("")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <main id="main">
-<section class="s hero" id="top"><div class="pin"><div class="bgs"><picture class="bg nt">{earth("night", "")}</picture><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture><i class="sun" aria-hidden="true"></i></div>
+<section class="s hero" id="top"><div class="pin live"><div class="bgs"><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture><i class="sun" aria-hidden="true"></i></div>
 <div class="mid"><h1>Close the information gap.</h1><p class="gos">{go("account/", "Create a free account")}</p></div></div></section>
 <section class="s say" id="record"><div class="pin"><img id="hs" src="{home_src("horse.webp")}" alt="" width="681" height="774"><div class="state"><p class="st1" data-i18n-words>{lit("Markets pay whoever knows first.")}</p></div></div></section>
 <section class="s dive" id="map"><div class="pin"><div class="lv" aria-hidden="true">{zooms}</div><i class="sh sh0"></i><i class="sh sh1"></i><i class="sh sh2"></i><p class="here" aria-hidden="true">Strait of Hormuz</p><canvas id="hz" role="img" data-title="ships" aria-label="Ships a day through the Strait of Hormuz, December 2025 to December 2026: 78 a day on average in February, 3 in March"></canvas>
@@ -1305,8 +1304,8 @@ def page(notes):
         bare=("home.css", "home-scenes.css"),
         ld={"@context": "https://schema.org", "@graph": [
             ld_org(), dict({"@type": "WebSite", "name": "Andra Markets"}, **({"url": abs_url()} if SITE_URL else {}))]},
-        head=(f'\n<link rel="preload" href="{home_src("earth-night-s.webp")}" as="image" type="image/webp" media="(max-aspect-ratio:4/5)">'
-              f'\n<link rel="preload" href="{home_src("earth-night.webp")}" as="image" type="image/webp" media="not all and (max-aspect-ratio:4/5)">'
+        head=(f'\n<link rel="preload" href="{home_src("earth-day-s.webp")}" as="image" type="image/webp" media="(max-aspect-ratio:4/5)">'
+              f'\n<link rel="preload" href="{home_src("earth-day.webp")}" as="image" type="image/webp" media="not all and (max-aspect-ratio:4/5)">'
               f'\n<script>{HOME_BOOT}</script>'
               f'\n<style>{HOME_VT}</style>'
               # without JavaScript the scenes follow one another as plain screens, with their words lit
