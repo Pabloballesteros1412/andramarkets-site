@@ -1,0 +1,15 @@
+/* The homepage without JavaScript: its scenes one after another as plain screens, every word lit and every link in reach. */
+.s{height:auto!important;min-height:0!important}
+.s .pin{position:relative!important;visibility:visible!important;height:auto!important;min-height:100svh;opacity:1!important}
+.hero .pin,.end .pin{height:100svh!important}
+.s .tx,.s .mid,.s .state{opacity:1!important;visibility:visible!important;pointer-events:auto!important}
+.dive .pin{display:flex;flex-direction:column;justify-content:center;gap:80px;padding-block:80px}
+.dive .tx,.dive .src{position:relative!important;inset:auto!important;transform:none!important;translate:none!important}
+.dive .tx{margin-left:var(--gut)}
+.s .pin a{pointer-events:auto!important}
+.w{color:var(--ink-head)!important}
+.tl li span{position:static!important;display:block;opacity:1!important}
+#mo,#am,#hz,#gl,.here,.lv,.sh,.scr{display:none!important}
+.s img:not([src]){display:none!important}
+.tl li{display:block!important}
+.tl li a{display:block!important}

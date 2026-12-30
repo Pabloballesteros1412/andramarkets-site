@@ -63,8 +63,8 @@
   });
 
   // The English homepage, to a reader who chose another language before: one line, once a visit.
-  var lang = document.documentElement.lang, hero = document.querySelector(".sec--hero .sec__in");
-  var want = read(KEY), link = want && want !== "en" && document.querySelector('.foot a[hreflang="' + want + '"]');
+  var lang = document.documentElement.lang, hero = document.querySelector(".hero .mid");
+  var want = read(KEY), link = want && want !== "en" && document.querySelector('.sheet a[hreflang="' + want + '"]');
   var LINE = { es: "Ver Andra Markets en español", pt: "Ver a Andra Markets em português",
                fr: "Voir Andra Markets en français", de: "Andra Markets auf Deutsch ansehen" };
   if (lang === "en" && hero && link && LINE[want] && !read("andra-lang-hint", sessionStorage)) {

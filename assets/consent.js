@@ -114,7 +114,7 @@
     if (bar || !LINES.length) return;
     bar = document.createElement("div");
     // on the homepage the notice waits for the opening
-    bar.className = "ck" + (document.querySelector(".rail") ? " ck--late" : "");
+    bar.className = "ck" + (document.querySelector(".s.hero") ? " ck--late" : "");
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", "Cookies");
     bar.innerHTML = "<p>We use cookies to measure visits, only if you accept. <a href=\"" + base + "privacy/#storage\">Privacy and cookies</a></p>" +

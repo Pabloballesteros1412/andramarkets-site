@@ -1209,11 +1209,6 @@ SPECULATION = ('<script type="speculationrules">'
                '"eagerness":"moderate"}]}'
                '</script>')
 
-# The homepage's opening (assets/home.css, assets/home.js), in its head.
-HOME_BOOT = ('(function(){var d=document.documentElement;if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;'
-             'd.classList.add("opening");try{if(sessionStorage.getItem("andra-opened"))d.classList.add("opening--quick")}catch(e){}'
-             'setTimeout(function(){d.classList.add("is-live")},4000)})();')
-
 # /profile/'s redirect to Companies (profile_redirect()).
 PROFILE_REDIRECT_JS = ("var t=new URLSearchParams(location.search).get('t');"
                        "location.replace('../companies/'+(t?'live/?t='+encodeURIComponent(t):''));")
@@ -1223,81 +1218,91 @@ PROFILE_REDIRECT_JS = ("var t=new URLSearchParams(location.search).get('t');"
 NUM_WORD = {5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 16: "Sixteen", 17: "Seventeen", 18: "Eighteen", 19: "Nineteen", 20: "Twenty", 21: "Twenty-one"}
 LAB_N, SIM_N = 11, 10   # the Lab's ten and the Portfolio monitor, which has its own page
 TOOLS_N = NUM_WORD[LAB_N + SIM_N]
-HOME_COPY = {"markets": "Prices, rates and what is coming.", "tools": f"{TOOLS_N} tools that run in your browser.",
-             "research": "What happened and why, after every close.", "careers": "For students breaking into markets.",
-             "crypto": "Where the coins trade, what they are worth and how their networks run.",
-             "hedge-fund-data": "What ships, jets, satellites, filings, bets and readers show."}
-# Links a group's section on the homepage carries under the one to its map (owner, 2 Dec 2026: the two trading
-# simulators straight from the homepage).
-HOME_MORE = {}  # (owner, 3 Dec 2026: the names under Tools taken off the homepage; Leagues has its place on the Tools map)
-# The figure behind each group on the homepage, numbered in the order of the page (assets/home.js: 0 is the horse,
-# 7 the close); a group not named here has none.
-HOME_SHAPE = {"markets": 1, "research": 2, "hedge-fund-data": 3, "tools": 4, "crypto": 5, "careers": 6}
 HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="M0 5h62M57 1l5 4-5 4" fill="none" '
               'stroke="currentColor" stroke-width="1"/></svg>')
 
 
-def page(notes, cal):
-    """The homepage: a horizon of light, the horse forming from its dust beside the statement,
-    then one screen for each group of the menu, the Forum's screen with messages coming in (assets/home-forum.js;
-    owner, 7 Dec 2026) and a closing screen (assets/home.css, assets/home.js). The Research chart is the S&P 500 at the close of every published note."""
-    spx = [n["closes"]["spx"]["last"] for n in sorted(notes, key=lambda n: n["date"])
-           if (n.get("closes") or {}).get("spx", {}).get("last")]
-    data = {"spx": spx or [0, 0],
-            "horse": f'assets/horse-particles.webp?v={ver("horse-particles.webp")}',
-            "sign": f'assets/crypto-sign.webp?v={ver("crypto-sign.webp")}' if CRYPTO_PUBLIC else "",
-            "saturn": f'assets/saturn.jpg?v={ver("saturn.jpg")}', "ring": f'assets/saturn-ring.png?v={ver("saturn-ring.png")}'}
-    groups = "".join(
-        # the group's name opens its map too, not only the line under it (owner, 7 Dec 2026)
-        f'<section class="sec sec--l" id="{key}" data-shape="{HOME_SHAPE.get(key, 0)}"><div class="sec__in"><h2>'
-        + (f'<a class="sec__name" href="{GROUP_MAPS[key][0]}">{name}</a>' if key in GROUP_MAPS else name) + '</h2>'
-        f'<ul class="links">'  # no sentence under the name (owner, 3 Dec 2026: only what can be pressed)
-        + "".join(f'<li><a href="{href}">{label}</a></li>' for label, href, _ in
-                  (((GROUP_MAPS[key][1], GROUP_MAPS[key][0], ""),) + HOME_MORE.get(key, ()) if key in GROUP_MAPS else links)) + "</ul></div></section>\n"
-        for key, name, _, links in NAV_GROUPS)
-    # the bar's group words open each group's map, as the site header does, not the group's screen below (owner, 7 Dec 2026)
-    menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else "#" + key}">{name}</a>' for key, name, _, _ in NAV_GROUPS)
-    words = " ".join(f'<span class="w">{w}</span>' for w in
-                     "What moved, and why. Every trading day, after the New York close.".split())
+# The homepage's tools, in its order: address, name, line, the film in assets/home/, and whether the film is shown whole.
+HOME_TOOLS = (
+    ("live-markets/", "Live Markets", "Shares, indices, currencies and crypto, live.", "live-markets", False),
+    ("companies/", "Companies", "Every US-listed company, and how they connect.", "companies", True),
+    ("hedge-fund-data/orbit/", "From Orbit", "Fires, gas flares and night lights, seen from space.", "orbit", False),
+    ("hedge-fund-data/positioning/", "Positioning", "Where the big money is crowded, week by week.", "positioning", False),
+    ("world/", "World Markets", "Fifty markets on one globe.", "world", True),
+    ("crypto/bitcoin/", "Bitcoin", "Every rise and fall since 2010, beside gold and shares.", "bitcoin", False),
+    ("simulators/trading-simulator/", "Simulator", "One real session, hidden, and $100,000 of paper money.", "simulator", False),
+    ("careers/", "Careers", "Interviews, firms and dates: the way into the industry.", "careers", True))
+HOME_ZOOMS = (2.4, 3.6, 4.8, 6, 7.2, 7.2)  # the map zoom of each picture of the dive (assets/home/map-0 to map-5)
+HOME_POINTS = (7923, 4000, 6415, 7948, 687)  # in assets/home/points.bin: land, heat, aircraft, ships, business jets
+
+
+def home_src(name):
+    return f'assets/home/{name}?v={ver("home/" + name)}'
+
+
+def home_film(name):
+    """The address of a picture or film the script fetches after the page; phones get the smaller copy beside it (-s)."""
+    return f'data-src="{home_src(name)}"'
+
+
+def page(notes):
+    """The homepage (owner-approved, 30 Dec 2026: docs/proposals/home-idea.html): what Andra is for, told in seven
+    scenes that turn into one another (assets/home.css, assets/home-scenes.css, assets/home.js). Its figures are read from
+    the same caches as the pages they link to; one whose data is missing is left out."""
+    strait = json.loads((ROOT / "data" / "home_strait.json").read_text(encoding="utf-8"))
+    # strait: ships a day through Hormuz from 23 Nov 2025 (IMF PortWatch); the line starts on 1 Dec 2025
+    data = {"strait": strait, "from": 8, "points": HOME_POINTS, "world": home_src("points.bin")}
+    # the bar's group words open each group's map, as the site header does (owner, 7 Dec 2026)
+    menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else links[0][1]}">{name}</a>' for key, name, _, links in NAV_GROUPS)
+    go = lambda href, words: f'<a class="go" href="{href}">{words}{HOME_ARROW}</a>'
+    lit = lambda text: " ".join(f'<span class="w">{w}</span>' for w in text.split())
+    figures = "".join(f'<li><a href="hedge-fund-data/{slug}/" data-l="{kind}"><b>{value}</b><span>{label}</span></a></li>'
+                      for slug, label, value, kind in page_hedgefund.home_figures(sys.modules[__name__]))
+    zooms = "".join(f'<img data-z="{z}" {home_film(f"map-{i}.webp")} alt="" decoding="async">' for i, z in enumerate(HOME_ZOOMS))
+    films = "".join(f'<video class="{"on" if i == 0 else ""}{" c" if whole else ""}" {home_film(f"tool-{film}.mp4")} muted loop playsinline '
+                    f'preload="none" tabindex="-1"></video>' for i, (_, _, _, film, whole) in enumerate(HOME_TOOLS))
+    tools = "".join(f'<li class="{"on" if i == 0 else ""}"><a href="{href}"><b>{name}</b><span>{line}</span></a></li>'
+                    for i, (href, name, line, _, _) in enumerate(HOME_TOOLS))
+    documents = len(universe_docs(load_library(), notes))
+    earth = lambda name, first: (f'<source media="(max-aspect-ratio:4/5)" srcset="{home_src(f"earth-{name}-s.webp")}">'
+                                 f'<img src="{home_src(f"earth-{name}.webp")}" alt=""{first}>')
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
-        title="Andra Markets: markets research platform",
-        desc="Andra Markets is a markets research platform: dashboards, quant tools, an economic calendar, a daily close note, research and a guide to breaking into Wall Street.",
-        body=f"""<canvas id="scene" aria-hidden="true"></canvas>
+        title="Andra Markets: close the information gap",
+        desc="Markets pay whoever knows first. Andra Markets puts the map, the hedge fund data, the research and the tools professionals use in the hands of retail investors, free.",
+        body=f"""<canvas id="am" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
 <nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a></nav>{gear_menu("")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
-<nav class="rail" aria-label="Page sections"><a href="#top" aria-label="Top"></a><a href="#record" aria-label="The record"></a>{"".join(f'<a href="#{key}" aria-label="{name}"></a>' for key, name, _, _ in NAV_GROUPS)}<a href="#forum" aria-label="Forum"></a><a href="#contact" aria-label="Contact"></a></nav>
 <main id="main">
-<section class="sec sec--hero" id="top" data-shape="0"><div class="sec__in"><h1 translate="no">Markets, on the record.</h1></div>
-<div class="home-tape"><a class="home-tape__go" href="live-markets/">Live Markets{HOME_ARROW}</a>
-{live_page_data.tape_html(sys.modules[__name__], "home", defer=True)}
-<a class="home-tape__hit" href="live-markets/" tabindex="-1" aria-hidden="true"></a></div></section>
-<section class="sec statement" id="record" data-shape="0"><p class="state" data-i18n-words>{words}</p></section>
-{groups}<section class="sec sec--l sec--forum" id="forum" data-shape="7"><div class="sec__in"><h2><a class="sec__name" href="forum/">Forum</a></h2>
-<ul class="links"><li><a href="forum/">Open the forum</a></li></ul></div><div class="hf-room" id="hf-room" aria-hidden="true"></div></section>
-<section class="sec sec--end" id="contact" data-shape="7"><div class="sec__in"><h2>On the record, every trading day.</h2>
-<p class="gos"><a class="go" href="forum/">Forum{HOME_ARROW}</a><a class="go" href="contact/">Contact us{HOME_ARROW}</a></p></div>
-<footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="legal/">For information only. Not investment advice.</a> &middot; <a href="privacy/">Privacy and cookies</a> &middot; <a href="privacy/#storage" data-ck-open>Cookie settings</a></span>{lang_row("langs foot__langs")}</footer></section>
+<section class="s hero" id="top"><div class="pin"><div class="bgs"><picture class="bg nt">{earth("night", "")}</picture><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture></div>
+<div class="mid"><h1>Close the information gap.</h1><p class="gos">{go("account/", "Create a free account")}</p></div></div></section>
+<section class="s say" id="record"><div class="pin"><img id="hs" src="{home_src("horse.webp")}" alt="" width="681" height="774"><div class="state"><p class="st1" data-i18n-words>{lit("Markets pay whoever knows first.")}</p></div></div></section>
+<section class="s dive" id="map"><div class="pin"><div class="lv" aria-hidden="true">{zooms}</div><i class="sh sh0"></i><i class="sh sh1"></i><i class="sh sh2"></i><p class="here" aria-hidden="true">Strait of Hormuz</p><canvas id="hz" role="img" data-title="ships" aria-label="Ships a day through the Strait of Hormuz, December 2025 to December 2026: 78 a day on average in February, 3 in March"></canvas>
+<div class="tx t0"><h2><a href="market-map/">Market Map</a></h2><p class="copy">The ports, mines, pipelines and sea routes that move prices.</p>{go("market-map/", "Open the map")}</div>
+<div class="tx t1" id="strait"><h2>In February, 78 ships a day. In March, 3.</h2><p class="copy">Before the war, a fifth of the oil the world uses went through here.</p>{go("hedge-fund-data/ships/", "See the ships")}</div>
+<p class="src">Seven-day average to 20 December 2026. Source: IMF PortWatch. <span>Map imagery: Esri, Maxar, Earthstar Geographics.</span></p></div></section>
+<section class="s hfd" id="data"><div class="pin"><canvas id="gl" aria-hidden="true"></canvas><div class="tx"><h2><a href="hedge-fund-data/">Hedge Fund Data</a></h2><p class="copy">Ships, jets, satellites, filings, bets and readers.</p>{f'<ul class="hf">{figures}</ul>' if figures else ""}{go("hedge-fund-data/", "See the data")}</div></div></section>
+<section class="s lib" id="library"><div class="pin"><div class="bg" aria-hidden="true"><img {home_film("galaxy.webp")} alt="" decoding="async"></div><div class="tx"><h2><a href="research/">Research Library</a></h2><p class="copy">{documents:,} documents, each one a star.</p>{go("research/", "Enter the library")}</div></div></section>
+<section class="s tools" id="tools"><div class="pin"><div class="scr" aria-hidden="true">{films}</div><div class="tx"><h2>Then make up your own mind.</h2><ul class="tl">{tools}</ul>{go("tools-map/", "All the tools")}</div></div></section>
+<canvas id="mo" aria-hidden="true"></canvas><section class="s end" id="contact"><div class="pin"><div class="bg" aria-hidden="true"><img {home_film("earth-close.webp")} alt="" decoding="async"></div><div class="mid"><h2>Now you know where to look.</h2><p class="lead">The map, the data and the library are all here. Free to use.</p><p class="gos">{go("account/", "Create a free account")}</p></div>
+<footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="privacy/">Privacy and cookies</a></span></footer></div></section>
 </main>
 <script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
         home="",
         base="",
-        scripts=("space.js", "home.js", "home-forum.js", "live-core.js"),
+        scripts=("home.js",),
         nav=False,
         footer=False,
         scene=False,
-        bare=("home.css", "live.css"),
+        bare=("home.css", "home-scenes.css"),
         ld={"@context": "https://schema.org", "@graph": [
             ld_org(), dict({"@type": "WebSite", "name": "Andra Markets"}, **({"url": abs_url()} if SITE_URL else {}))]},
-        # The opening (assets/home.css, assets/home.js): marked before the first paint so the phrase
-        # and the header start hidden; the full sequence once per visit, a short one after that.
-        # If the scene never starts they are shown after four seconds.
-        head=(f'\n<link rel="preload" href="assets/horse-particles.webp?v={ver("horse-particles.webp")}" as="image" type="image/webp">'
-              f'\n<script>{HOME_BOOT}</script>'
+        head=(f'\n<link rel="preload" href="{home_src("earth-night-s.webp")}" as="image" type="image/webp" media="(max-aspect-ratio:4/5)">'
+              f'\n<link rel="preload" href="{home_src("earth-night.webp")}" as="image" type="image/webp" media="not all and (max-aspect-ratio:4/5)">'
               f'\n<style>{HOME_VT}</style>'
-              # without JavaScript nothing lights the statement's words as it scrolls by: shown lit
-              '\n<noscript><style>.statement .w{color:var(--ink)}</style></noscript>'),
+              # without JavaScript the scenes follow one another as plain screens, with their words lit
+              '\n<noscript><link rel="stylesheet" href="assets/home-noscript.css"></noscript>'),
     )
 
 
@@ -1804,7 +1809,7 @@ def shell(title, desc, body, home, base, path="", scripts=(), nav=True, footer=T
     # The space behind the page in three depths (assets/space.js): its layers are in the markup and
     # the head marks them on before anything is drawn, so the still picture under them (space.webp,
     # 2400 by 2292) is never fetched or decoded where the layers show. Same conditions as space.js.
-    spaced = not bare or "space.js" in scripts
+    spaced = not bare or "space.js" in scripts or "home.js" in scripts  # home.js moves the space itself, with its scenes
     space_boot = SPACE_BOOT if spaced else ""
     space_html = SPACE_HTML if spaced else ""
     page = f"""<!doctype html>
@@ -8548,7 +8553,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     companies = load_companies()
     (OUT / "assets" / "search-index.js").write_text(search_index(notes, companies, load_library()), encoding="utf-8")
-    (OUT / "index.html").write_text(page(notes, cal))
+    (OUT / "index.html").write_text(page(notes))
     (OUT / "dashboards").mkdir(exist_ok=True)
     (OUT / "dashboards" / "index.html").write_text(dashboards_index())
     (OUT / "watch").mkdir(exist_ok=True)
@@ -8724,7 +8729,7 @@ def known_inline(body):
     """Whether an inline script is one the build itself writes. The policy hashes
     only these, so text injected into a page from fetched data can never become
     an allowed script, even as a whole <script> element."""
-    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, HOME_BOOT, UNI_BOOT, PROFILE_REDIRECT_JS,
+    allowed = {THEME_BOOT, THEME_BOOT + SPACE_BOOT, ARRIVE_BOOT + MOVE_BOOT, ACCOUNT_BOOT, UNI_BOOT, PROFILE_REDIRECT_JS,
                SPECULATION.split(">", 1)[1].rsplit("</script>", 1)[0]}
     # moved_redirect(): a relative address made of the site's own folder names.
     return body in allowed or bool(re.fullmatch(r'location\.replace\("(\.\./)*[a-z0-9/-]*(#[a-z0-9-]+)?"\);', body))
