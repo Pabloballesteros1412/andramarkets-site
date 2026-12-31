@@ -177,6 +177,41 @@ def orbit(site):
             "n": {"regions": n.get("regions") or [], "data": months}}
 
 
+def home_figures(site):
+    """The homepage's figures: (section, label, value, kind of point on its globe), each read as its own page reads it.
+    A section without data has none."""
+    out = []
+    d = ships(site)
+    if d:
+        out.append(("ships", "Ships at sea", f'{len(d["AIS"]["v"]):,}', "ship"))
+    d = orbit(site)
+    if d:
+        out.append(("orbit", "Heat from space", f'{d["t"]["total"]:,}', "fire"))
+    d = jets(site)
+    if d:
+        out.append(("jets", "Business jets", f'{sum(1 for j in d["jets"] if not j[7]):,}', "jet"))
+    odds = fed_odds(predictions(site))
+    if odds:
+        out.append(("predictions", *odds, ""))
+    return out
+
+
+def fed_odds(d):
+    """What Polymarket gives the likeliest outcome of the Fed's next decision: (label, "88%"), or None."""
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    nxt = min((e for e in (d or {}).get("ev", []) if e["v"] == "Polymarket" and e["t"].startswith("Fed Decision in") and (e["end"] or "") > now),
+              key=lambda e: e["end"], default=None)
+    if not nxt:
+        return None
+    odds = {"Odds of a rate rise": 0, "Odds of a rate cut": 0, "Odds of no rate change": 0}
+    for label, prob, *_ in nxt["o"]:
+        kind = "Odds of a rate rise" if "increase" in label else "Odds of a rate cut" if "decrease" in label else "Odds of no rate change" if label == "No change" else None
+        if kind:
+            odds[kind] += prob or 0
+    label = max(odds, key=odds.get)
+    return (label, f"{min(99, round(odds[label] * 100))}%") if odds[label] >= .4 else None
+
+
 # The basemap of the three map screens. With ARCGIS_API_KEY (a key the owner makes at developers.arcgis.com, kept as
 # a repository secret and scoped there to this site's address: it is public in the page by nature), Esri's World
 # Imagery and its places, as in the approved mocks. Without it, NASA's Blue Marble, which needs no key and no licence.

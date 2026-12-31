@@ -69,15 +69,14 @@ def nav_links(html, pattern):
 
 
 def check_home():
-    """The homepage index is the homepage's only menu: it must list every section the
-    inner pages' menu lists."""
+    """The homepage has its own bar: its menu must list every group the inner pages' menu lists."""
     home = nav_links((ROOT / "index.html").read_text(encoding="utf-8"),
-                     r'<main id="main">(.*?)</main>')
+                     r'<header class="bar">.*?<nav class="nav"[^>]*>(.*?)</nav>')
     menu = nav_links((site.REPORTS / "index.html").read_text(encoding="utf-8"),
                      r'<nav class="nav"[^>]*>(.*?)</nav>')
     if not home:
-        return ["index.html: the section index is empty"]
-    # The groups' own links: the homepage gives each group's map, and the sections the phone menu
+        return ["index.html: the menu is empty"]
+    # The groups' own links: the homepage's bar gives each group's map, and the sections the phone menu
     # opens under a group (nav__sec, 24 Dec 2026) are reached from there; the account and contact
     # words (nav__acct) are in the homepage's bar. All of them must still exist, below.
     groups = nav_links(re.sub(r'<div class="nav__(?:sec|acct)".*?(?=<div class="nav__group">|<div class="nav__acct">|<nav class="langs)', "",
@@ -87,7 +86,7 @@ def check_home():
         problems = ["reports/index.html: the menu lacks a group"]
         return problems
     missing = [h for h in groups if h not in home]
-    problems = [f"index.html: the section index lacks {', '.join(missing)}"] if missing else []
+    problems = [f"index.html: the menu lacks {', '.join(missing)}"] if missing else []
     # every section the menu lists is a page of its own (Tools' themes since 4 Nov 2026);
     # Companies is built only when its data is cached, and the deploy then leaves it out
     unbuilt = [h for h in menu if h != "companies/" and not (ROOT / h.split("#")[0] / "index.html").is_file()]
