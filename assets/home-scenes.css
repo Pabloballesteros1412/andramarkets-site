@@ -2275,8 +2275,9 @@ html .mid .lead {
   }
 }
 @media (max-width: 860px) and (orientation: portrait) {
+  /* the words sit nearer the middle, between the bar and the horizon (owner, 31 Dec 2026) */
   .hero .mid {
-    top: 21svh;
+    top: 32svh;
   }
   .hero .mid .go {
     margin-top: 14px;
