@@ -1,0 +1,872 @@
+Andra Markets · Global Markets Research
+Macro · United States
+
+Thematic Research
+
+Report No. 2026-461 · Wednesday, 30 December 2026
+
+Outlook · Growth, jobs, inflation, the consumer, the AI build-out, the deficit and tariffs, and 2027
+
+The US Economy into 2027:
+Built by Machines, Bought on
+Credit
+The US economy ends 2026 growing fast where it builds data centres and slowly almost
+everywhere else. Output rose at a 4.3% rate in the third quarter, unemployment is 4.0%,
+inflation is 3.7% and the Fed has hiked twice. This report reads growth, jobs, prices, the
+consumer, the AI build-out, the deficit and tariffs, says what has changed since our notes of
+24 December, and sets out three paths for 2027.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Real GDP grew at a 4.3% annual rate in the third quarter and 2.3% on the year,
+
+jobs 71k
+a month
+
+and almost half of this year’s growth came from computers and software. Spending on them reached
+5.4% of GDP, the highest share on record, up from 3.9% before the pandemic. The rest of the economy
+is softer. Payrolls have grown by 71,000 a month this year, real disposable income by 1.7%, home
+sales are near a 15-year low and core PCE inflation rose to 3.4% in November. The Fed’s range is
+4.00-4.25% and the futures still price a hike on 27 January at about 84%. Little has changed in the
+three sessions since 24 December: the ten-year Treasury yield is 5.07% and the S&P 500 is up 8.0%
+this year. The federal deficit runs at $2.1 trillion while tariff revenue falls. We expect growth of about
+1.5% in 2027, two more hikes to 4.50-4.75% and a long hold.
+Real GDP, third quarter
+
+Unemployment, November
+
+4.3%
+
+4.0%
+
+annual rate; GDPNow Q4
+0.8%
+
+4.5% a year earlier;
+payrolls −6k
+
+Core PCE inflation,
+November
+
+3.4%
+CPI 3.7%; core CPI 2.9%
+
+Fed funds target range
+
+4.00-4.25%
+
+AI capex
+5.4% of GDP
+
+2027:
+1.5%, ours
+
+January hike ~84% priced,
+29 Dec
+
+Exhibit 1. US consumer price inflation since January 2024: CPI, core CPI and core PCE (% a year), with energy
+CPI below (% a year)
+CPI (R1) 3.7
+
+CORE CPI (R1) 2.9
+
+core PCE
+3.3% → 3.4%
+
+CORE PCE (R1) 3.4
+4.0
+3.7
+
+3.5
+
+3.4
+
+3.0
+2.9
+2.5
+
+energy
++20.4% Sep
+→ +14.1% Nov
+
+Energy CPI (% a year)
+
+20
+10
+0
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+BLS, BEA, FRED, MONTHLY, JAN2024-NOV2026
+
+Andra Markets
+
+Sources: BLS and BEA via FRED (CPIAUCSL, CPILFESL, PCEPILFE, CPIENGSL), seasonally adjusted, January 2024 to November
+2026. No CPI was collected for October 2025, so October 2025 and October 2026 have no CPI rate. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US ECONOMY INTO 2027
+
+1 OF 6
+
+1.0 Where the Economy Ends 2026
+Q1 2.5%
+Q2 2.2%
+Q3 4.3%
+
+Fast in Q3, slow in Q4
+
+The year in output has been better than the year in anything else. Real GDP grew at annual rates of
+2.5% in the first quarter, 2.2% in the second and 4.3% in the third, confirmed in the third estimate of
+23 December, for 2.3% on the year; gross domestic income grew 4.6% (Andra Markets 2026-304). The
+fourth quarter looks very different. The Atlanta Fed’s GDPNow model has not been updated since 23
+December and still stands at 0.8%, because imports of equipment are expected to subtract 2.4 points. A
+quarter near 1% would leave growth for 2026 near 2.4% on the Fed’s fourth-quarter basis, against the
+2.9% in its December projections. The labour market grew far more slowly than output, consumers
+spent more than they earned, and the two shocks of the year, the war with Iran in March and the end of
+the emergency tariffs in February, show up in prices and in the deficit rather than in growth. This is an
+economy with a fast lane and a slow lane, and the fast lane is a few companies building data centres
+with imported machines.
+
+Q4 nowcast
+0.8%
+
+Exhibit A. The US economy in numbers: the latest reading against a year earlier
+
+Measure
+
+Latest Period
+
+A year earlier
+
+Change
+
+Real GDP, on the year
+
+2.3% Q3 2026
+
+2.6%
+
+−0.3pt
+
+Unemployment rate
+
+4.0% Nov 2026
+
+4.5%
+
+−0.5pt
+
+Labour force participation
+
+61.8% Nov 2026
+
+62.5%
+
+−0.7pt
+
+Average hourly earnings, on the year
+
+3.0% Nov 2026
+
+3.9%
+
+−0.9pt
+
+CPI inflation
+
+3.7% Nov 2026
+
+2.7%
+
++1.0pt
+
+Core PCE inflation
+
+3.4% Nov 2026
+
+2.7%
+
++0.7pt
+
+Personal saving rate
+
+4.2% Nov 2026
+
+4.9%
+
+−0.7pt
+
+30-year mortgage rate (Freddie Mac)
+
+7.21% 24 Dec 2026
+
+6.18%
+
++1.03pt
+
+Fed funds target, upper bound
+
+4.25% 29 Dec 2026
+
+3.75%
+
++50bp
+
+Sources: BEA, BLS, Freddie Mac and the Federal Reserve via FRED (A191RL1Q225SBEA and GDPC1, UNRATE, CIVPART,
+CES0500000003, CPIAUCSL, PCEPILFE, PSAVERT, MORTGAGE30US, DFEDTARU). Andra Markets arithmetic.
+
+1.5 Fewer Jobs, Fewer Workers
++777k
+Jan–Nov
+
+71,000 a month
+
+Payrolls rose by 777,000 between December 2025 and November 2026, about 71,000 a month, with
+falls in February, July and November, and by only 47,000 a month over the last three months (Andra
+Markets 2026-218). Unemployment nevertheless fell from 4.5% to 4.0%, because the workforce has
+stopped growing: participation is down to 61.8% from 62.5% as baby boomers retire and immigration
+slows. Nothing in the data says firms are cutting. Initial jobless claims were 181,000 in each of the
+weeks to 12 and 19 December, the lowest of the year, and job openings rose to 7.74 million in October
+from 7.17 million a year earlier. The cost is in pay: hourly earnings are up 3.0% on the year, below
+3.7% inflation. A market where the supply of workers is shrinking is tight even when hiring is slow,
+which is why the Fed reads it as a reason to hike rather than to wait. December payrolls on 8 January
+are the first test for 2027.
+
+claims 181k,
+two weeks
+running
+
+Exhibit 2. Change in nonfarm payrolls each month, December 2025 to November 2026 (thousands)
++214
+
+200
+
++160
+
+4 falls in
+12 months
+
++186
++148
+
+100
+
++144
++63
+
++31
+
+0
+
++3
+−6
+
+−10
+
+−17
+
+−100
+−200
+
+−156
+
+Dec 25
+
+Jan 26
+
+Feb 26
+
+Mar 26
+
+Apr 26
+
+May 26
+
+Jun 26
+
+Jul 26
+
+Aug 26
+
+Sep 26
+
+Oct 26
+
+Nov 26
+
+Source: BLS, Current Employment Statistics, via FRED (PAYEMS), seasonally adjusted, to the November 2026 report of 11 December.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US ECONOMY INTO 2027
+
+2 OF 6
+
+2.0 The Consumer Spends Ahead of Income
+spending
++2.5%,
+income +1.7%
+
+Saving down to 4.2%
+
+Households added 2.6 points to third-quarter growth and kept spending into November: real consumer
+spending was 2.5% higher than a year earlier, while real disposable income was up only 1.7%. The gap
+has been paid for by saving less. The saving rate was 4.2% in November against 4.9% a year earlier
+and 3.7% in September, near its lowest since 2022. Retail sales are up 6.3% on the year in dollars, but
+that is mostly prices: petrol was 14% dearer than a year earlier. Confidence turned down in December.
+The Conference Board’s index fell 10.2 points to 92.2, published on 22 December, after we went to
+press with our notes of 24 December, as consumers cited equity losses, higher rates and a weaker jobs
+market; expectations fell to 73.8, a level the Board associates with recession risk. Late payments on
+household debt are the highest since 2016 (Andra Markets 2026-272). Spending can outrun income for
+a year; it cannot do so for three, and we expect consumers to add about one point to growth in 2027,
+not the two and a half of the third quarter.
+
+Conference
+Board 102.4
+→ 92.2
+
+Exhibit 3. Real consumer spending and real disposable income (% a year, left) and the personal saving rate (%,
+right), January 2024 to November 2026
+Real spending, % a year
+
+Real disposable income, % a year
+
+saving
+4.9% → 4.2%
+
+Saving rate (right)
+7.0%
+
+4.0%
+
+6.0%
+2.5%
+
+3.0%
+2.0%
+
+5.0%
+
+1.0%
+4.0%
+0.0%
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Source: BEA, Personal Income and Outlays, via FRED (PCEC96, DSPIC96, PSAVERT), chained 2017 dollars, seasonally adjusted,
+release of 23 December 2026. Andra Markets arithmetic.
+
+home sales
+4.09m →
+3.49m
+
+Housing is the clearest casualty of the year’s rates. Freddie Mac’s thirty-year rate was 7.21% in the
+week to 24 December, a point above a year earlier. Existing home sales fell to an annual rate of 3.49
+million in November from 4.09 million, starts to 1.19 million from 1.32 million and new home sales to
+562,000 from 757,000 (Andra Markets 2026-157). Prices have barely bent: the Case-Shiller national
+index, published on Tuesday, rose 1.9% in the year to October, down from 2.1% in September. Owners
+with cheap mortgages are not selling, so the market is frozen rather than falling, and homebuilder
+shares are down 7.5% this year.
+
+3.0 Prices: Headline Falls, Core Does Not
+CPI 2.7%
+→ 3.7%
+
+Inflation is the part of the year that has not improved. Consumer prices rose 3.7% in the year to
+November, against 2.7% a year earlier, and energy inflation has dropped to 14.1% from 20.4% in
+September as petrol fell. Core CPI rose to 2.9% from 2.6% a year earlier, and core PCE, the Fed’s
+gauge, to 3.4% from 2.7% (Andra Markets 2026-219). Core goods are up only 0.7%, so the tariffs have
+added less than feared; the pressure is in services excluding energy, up 3.6%, and shelter, up 3.7%. The
+arithmetic of the spring is kind. Energy prices jumped after the war began in March, and as those
+months drop out of the comparison headline inflation should fall towards 3% by April. The ten-year
+breakeven was 2.18% on Tuesday, so bond investors still believe the Fed will get there. Core is harder:
+we see core PCE near 3% by the middle of 2027 and 2.6% by the end, above the Fed’s 2.7% only if
+services keep their pace.
+
+4.0 The AI Build-Out
+$1.78tn a
+year, +24.8%
+
+Core PCE 3.4%
+
+5.4% of GDP, a record
+
+The engine of the year is investment in computing. Spending on information processing equipment and
+software reached an annual rate of $1.78 trillion in the third quarter, 24.8% more than a year earlier
+and 5.4% of GDP, against 4.6% a year ago and 3.9% at the end of 2019. The two categories added 1.71
+of the 4.3 points of growth in the third quarter and about 47% of the growth in the first three (Andra
+Markets 2026-304). The four largest cloud companies spent $201.9 billion on property and equipment
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US ECONOMY INTO 2027
+
+3 OF 6
+
+services
+ex energy
+3.6%
+
+in the quarter, double a year earlier, and their guidance for 2026 adds up to $720 to $740 billion,
+against $376 billion in 2025 (Andra Markets 2026-178). Two things limit what it does for the rest of
+the economy. Much of the hardware is imported, so net exports subtracted 3.1 points in the third
+quarter and are set to subtract 2.4 in the fourth. And it is now financed with debt: the four spent $26.4
+billion more than their operating cash flow in the third quarter, the first shortfall in the seven quarters
+we track. A boom paid for with bonds slows when bonds get dearer, and the ten-year yield is 5.07%.
+
+hyperscalers
+$201.9bn
+in Q3
+
+Exhibit 4. Private investment in information processing equipment and software, as a share of GDP, 2019 to the third
+quarter of 2026 (%)
+Information processing equipment and software, % of GDP
+5.4%
+
+3.9% →
+5.4%
+
+5.0%
+
+4.5%
+
+4.0%
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: BEA NIPA Table 5.3.5 and Table 1.1.5 via FRED (A679RC1Q027SBEA, GDP), current dollars, seasonally adjusted annual rates,
+third estimate of 23 December 2026. Andra Markets arithmetic. The series includes spending unrelated to AI and excludes data-centre
+buildings.
+
+5.0 The Deficit and the Tariffs
+customs
+$367bn →
+$275bn
+
+$2.12 trillion
+
+Fiscal policy is loose and getting no tighter. The government ran a deficit of $1.99 trillion in fiscal
+2026, about 6.2% of GDP, and $2.12 trillion in the twelve months to November; the first two months
+of fiscal 2027 were 28% worse than a year earlier (Andra Markets 2026-220). Tariffs, meant to close
+part of the gap, raise less than they did. The Supreme Court struck down the emergency tariffs on 20
+February, about $145 billion was refunded, and the Section 301 and 232 duties that replaced them
+cover less trade: customs duties in the national accounts fell from an annual rate of $367 billion at the
+end of 2025 to $275 billion in the third quarter, about 7% of imports against 12.7% (Andra Markets
+2026-177). Net interest rose 17.6% in October and November, more than defence. Two things could
+change the arithmetic in 2027: the new duties of up to 35% on fourteen economies proposed by the
+Trade Representative on 25 November, and Treasury’s decision in February on whether to raise coupon
+sizes, which so far it has financed with bills. Neither has moved since 24 December.
+
+net interest
++17.6%
+
+Exhibit B. The fiscal numbers that matter for 2027
+
+Measure
+
+Latest
+
+A year earlier Note
+
+Deficit, 12 months to November ($tn)
+
+2.12
+
+1.61 FY2026 $1.99tn, ≈6.2% of GDP
+
+Customs duties, annual rate ($bn)
+
+275
+
+334 Q3 2026; peak 367 in Q4 2025
+
+Net interest, Oct–Nov ($bn)
+
+210.2
+
+178.7 +17.6%; above defence
+
+Bills, share of marketable debt
+
+23.4%
+
+n/a highest since January 2021
+
+10-year Treasury yield
+
+5.07%
+
+4.18% 29 Dec; Treasury par curve
+
+Sources: US Treasury, Monthly Treasury Statement, via FRED (MTSDS133FMS; twelve-month sums by Andra Markets); BEA NIPA Table
+3.2 via FRED (B235RC1Q027SBEA); Andra Markets 2026-177 and 2026-220 for net interest and the bill share; US Treasury, daily par
+yield curve (29 December and 31 December 2025). Net interest a year earlier derived from the published 17.6% rise.
+
+6.0 The Fed and the Market
+Sep 2027
+futures
+4.76%
+
+Two more hikes priced
+
+The Fed raised its range to 4.00-4.25% on 9 December and its median official sees 4.6% at the end of
+2027 (Andra Markets 2026-154 and 2026-305). The market has not moved since 23 December. On
+Tuesday the February fed funds contract implied 4.35%, 21 basis points above the effective rate of
+4.14%, which is a January hike at about 84%; the September contract implied 4.76% and December
+2027 4.71%, so the futures price two and a half hikes and almost no cuts. The two-year Treasury
+yielded 4.85% on Tuesday, from 3.47% at the end of 2025, and the ten-year 5.07%, from 4.18%. The
+dollar index is 8.7% higher this year at 106.81. The minutes of the December meeting, due at 2pm in
+Washington this afternoon, are the last Fed event of the year: we will read them for how many officials
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US ECONOMY INTO 2027
+
+4 OF 6
+
+minutes
+today, 2pm
+
+want to keep going after January and what the committee says about the dots, which Chair Warsh has
+said may change form. Equities have looked past it all: the S&P 500 closed at 7,393.40 on Tuesday, up
+8.0% this year and 5.4% below its October record, and the equal-weighted index is up 13.5%.
+Exhibit 5. Two-year and ten-year Treasury yields and the upper bound of the fed funds target since January 2025
+(%)
+10-year Treasury
+
+2-year Treasury
+
+Fed funds, upper bound
+5.07%
+
+5.00%
+
+4.85%
+
+4.50%
+4.25%
+
+4.00%
+3.50%
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Federal Reserve via FRED (DGS2, DGS10, DFEDTARU), every second business day, 2 January 2025 to 28 December 2026,
+and US Treasury, daily par yield curve, for 29 December 2026 (2-year 4.85%, 10-year 5.07%). FRED republishes the same Treasury
+curve.
+
+Exhibit C. What has changed since our notes of 24 December (closes of 23 December against 29 December)
+
+Measure
+
+23 Dec
+
+29 Dec
+
+Change Reading
+
+S&P 500
+
+7,378.44
+
+7,393.40
+
++0.2% 5.4% below the 6 Oct record
+
+10-year Treasury
+
+5.03%
+
+5.07%
+
++4bp 4.18% at end-2025
+
+2-year Treasury
+
+4.86%
+
+4.85%
+
+−1bp 3.47% at end-2025
+
+Fed funds futures, September 2027
+
+4.765%
+
+4.76%
+
+−0.5bp peak of the strip
+
+ICE dollar index
+
+106.37
+
+106.81
+
++0.4% +8.7% YTD to 29 Dec
+
+Brent, front month ($)
+
+90.65
+
+89.37
+
+−1.4% 24.5% below the March high
+
+30-year mortgage rate (weekly)
+
+7.15%
+
+7.21%
+
++6bp weeks to 17 and 24 Dec
+
+2.1% (Sep)
+
+1.9% (Oct)
+
+0.8%
+
+0.8%
+
+Case-Shiller national, on the year
+GDPNow, fourth quarter
+
+−0.2pt published 29 Dec
+0.0pt not updated since 23 Dec
+
+Sources: Yahoo Finance closes (^GSPC, ZQU27.CBT, DX-Y.NYB, BZ=F); US Treasury, daily par yield curve (2- and 10-year); FRED
+(MORTGAGE30US, CSUSHPINSA); Federal Reserve Bank of Atlanta. Futures rate is 100 minus the price. Andra Markets arithmetic.
+
+7.0 2027: Our Outlook
+GDP 1.5%
+core PCE 2.6%
+Fed 4.75%
+
+A tight landing, 55%
+
+We keep the base case of our outlook (Andra Markets 2026-165): growth of about 1.5% in 2027, the
+lowest of the published forecasts, against 2.5% from the Fed and 2.3% from the Survey of Professional
+Forecasters. Consumers slow to about one point of growth as the saving rate stops falling; housing
+stays flat at 7% mortgages; AI investment keeps growing, but more slowly, as its financing gets dearer,
+and imports keep taking much of it back. Unemployment drifts to about 4.3% because the workforce is
+barely growing. Headline inflation falls towards 3% in the spring and core PCE ends the year near
+2.6%. The Fed hikes in January and March, to 4.50-4.75%, and then holds; the ten-year ends the year
+near 4.8%. The risk is not a recession in the slow lane but a stall in the fast one: a cut in capital budgets
+when the largest spenders report in late January would take the main engine of growth with it.
+Exhibit D. Three paths for the US economy in 2027
+
+Path
+
+Trigger
+
+GDP 2027
+
+Tight landing
+
+two hikes, capex slows, saving flat
+
+1.5%
+
+AI bill comes due
+
+capex cuts, credit spreads widen
+
+Productivity boom
+
+capex keeps rising, real pay grows
+
+Core PCE Fed, end-2027
+
+Our odds
+
+2.6% 4.50-4.75%
+
+55%
+
+0–0.5%
+
+2.3% hold, cuts by Q4
+
+25%
+
+2.5–3%
+
+2.8% 4.75-5.00%
+
+20%
+
+Source: Andra Markets 2026-165 (scenario odds), updated with the data in this report. Growth is fourth quarter on fourth quarter. Odds
+and ranges are the desk’s judgement.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US ECONOMY INTO 2027
+
+5 OF 6
+
+2y 3.47%
+→ 4.85%
+
+Four things would move us. Two would make us raise growth towards the consensus: real incomes
+growing again once the spring’s energy base effects pull inflation below pay growth, and a narrower
+trade gap as the first wave of data-centre equipment is installed rather than imported. Two would make
+us cut it: a first quarter of falling payrolls with jobless claims rising above 250,000, which would show
+that the slowdown has reached employers rather than only the workforce, and a cut in capital budgets
+by any of the four largest spenders. On rates, the test is January’s data: a core CPI rise of 0.3% or more
+in December would make March as likely as January, and two weak payroll reports would make
+January the last hike.
+Exhibit E. Our 2027 forecasts against the Fed and the surveys
+
+Measure
+
+Fed SEP, Dec
+
+SPF, Nov
+
+Andra Markets
+
+Real GDP growth
+
+2.5%
+
+2.3%
+
+1.5%
+
+Unemployment rate
+
+4.2%
+
+4.3%
+
+4.3%
+
+Core PCE inflation
+
+2.7%
+
+2.5%
+
+2.6%
+
+Fed funds, end-2027
+
+4.6%
+
+n/a
+
+4.50-4.75%
+
+Sources: Federal Reserve, Summary of Economic Projections, 9 December 2026 (medians, fourth quarter on fourth quarter); Federal
+Reserve Bank of Philadelphia, Survey of Professional Forecasters, 16 November 2026 (GDP annual average); Andra Markets 2026-165
+and 2026-304.
+
+Exhibit F. The calendar into the first Fed meeting of 2027
+
+Date
+
+Event
+
+What to watch
+
+30 Dec
+
+Minutes of the December FOMC meeting
+
+how many want more than January
+
+8 Jan
+
+December payrolls
+
+a shrinking workforce, or layoffs
+
+13 Jan
+
+December CPI
+
+core above 0.3% a month
+
+27 Jan
+
+FOMC decision
+
+the third hike, ~84% priced
+
+28 Jan
+
+Q4 GDP, advance estimate
+
+the import drag; GDPNow 0.8%
+
+Late Jan
+
+Hyperscaler results
+
+2027 capital budgets
+
+Sources: Federal Reserve FOMC calendar; Andra Markets 2026-304 and 2026-305 for the release dates; CBOT fed funds futures via
+Yahoo Finance, 29 December.
+
+reading: a fast lane of imported machines and a slow lane of everything
+else. growth of 1.5% in 2027, two more hikes to 4.50-4.75%, and the
+capital budgets in late january matter more than the fed
+Methodology and Source Notes
+Method. GDP, income, spending and investment are BEA data (third estimate of third-quarter GDP and Personal Income and Outlays
+for November, both 23 December 2026), and jobs, earnings and prices are BLS data, all via FRED; the share of GDP in Exhibit 4 is
+information processing equipment and software (A679RC1Q027SBEA) over nominal GDP and is a proxy for AI investment. Claims,
+job openings, housing (Census, NAR, S&P CoreLogic Case-Shiller published 29 December), the Freddie Mac rate and the deficit
+(Monthly Treasury Statement) are via FRED. Treasury yields are the US Treasury’s official daily par yield curve (via FRED to 28
+December and from home.treasury.gov for 29 December); equities, the dollar index and fed funds futures are Yahoo Finance closes to
+29 December, and the hike probability is Andra Markets arithmetic from the February contract. GDPNow is the Atlanta Fed’s estimate
+of 23 December, not updated since. The Conference Board index is from its release of 22 December. Secondary and not checked here
+against the original: the hyperscalers’ capital spending, the tariff refunds, the ratio of duties to imports, the USTR proposal, the
+Supreme Court date, net interest and the bill share, as reported in Andra Markets 2026-177, 2026-178 and 2026-220. Forecasts, odds
+and readings are the desk’s judgement. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by
+the desk. This note is analysis, not investment advice.
+Principal sources. BEA; BLS; Federal Reserve Board; Federal Reserve Bank of St. Louis (FRED); Federal Reserve Banks of Atlanta
+and Philadelphia; US Treasury; Freddie Mac; The Conference Board; CBOT and ICE via Yahoo Finance; Andra Markets 2026-154,
+2026-157, 2026-165, 2026-177, 2026-178, 2026-218, 2026-219, 2026-220, 2026-272, 2026-304 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE US ECONOMY INTO 2027
+
+6 OF 6
+
+raise: real
+pay, trade gap
+cut: claims,
+capex

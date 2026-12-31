@@ -1,0 +1,972 @@
+Andra Markets · Global Markets Research
+Digital Assets · Tokenisation
+
+Thematic Research
+
+Report No. 2026-470 · Wednesday, 30 December 2026
+
+Thematic Research · Tokenised real-world assets in 2026, on-chain data and closes of Tuesday 29 December
+
+Tokenisation in 2026: $42 Billion
+On-Chain, Incumbents Gain
+Tokenised real-world assets grew by two-thirds this year while bitcoin halved. Treasury
+money funds on public blockchains reached $15.6 billion, tokenised shares quintupled, and
+the plumbing of Wall Street, from the Depository Trust Company to the repo market, began
+to settle on ledgers. This report measures the market from on-chain data, follows the funds,
+the stocks and the rules, and asks which listed companies have gained.
+Global Markets Research · Digital Assets Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On RWA.xyz’s count the value of tokenised real-world assets held in public
+
+0.19% of
+money funds
+
+wallets, excluding stablecoins, was $41.96 billion on 29 December, up 67% from $25.13 billion a year
+earlier, though it has not grown since August. Tokenised Treasury and money funds are the largest
+class at $15.64 billion, up 72%, after BlackRock’s BUIDL added $1.0 billion in December; tokenised
+stocks rose fivefold to $3.56 billion. The figures are small: tokenised Treasury funds equal 0.19% of
+the $8.4 trillion in American money funds. The bigger change is in settlement: the DTC launched its
+tokenisation service on 28 October and Broadridge’s ledger settles about $400 billion of repo a day.
+The listed winners are the incumbents: Franklin, WisdomTree and the exchanges rose 19-51%, while
+Coinbase, Galaxy and Securitize fell 55-57%. We expect the incumbents to keep the economics of
+tokenisation, and the crypto natives to trade with bitcoin.
+Tokenised RWAs in public
+wallets, 29 Dec
+
+Tokenised Treasury and
+
+Tokenised stocks
+
+BlackRock BUIDL
+
+money funds
+
+$42.0bn
+
+$15.6bn
+
+$3.56bn
+
+$2.59bn
+
++67% on a year; exstablecoins (RWA.xyz)
+
++72% on a year; $9.1bn at
+end-2025
+
++419% on a year; −6% in
+30 days
+
++$1.0bn in 30 days; 105
+holders
+
+Exhibit 1. Tokenised real-world assets in wallets, excluding stablecoins: total, Treasury and money funds, and
+stocks, month-end ($ billion)
+ALL TOKENISED RWAs 42.0
+
+TREASURY AND MONEY FUNDS 15.6
+
+42.0
+
+40.0
+
+30.0
+
+20.0
+15.6
+
+stocks
+×5
+
+10.0
+3.6
+
+0.0
+Dec 25
+
+Feb
+
+Apr
+
+Jun
+
+Aug
+
+Oct
+
+RWA.XYZ, MONTH-END, DEC2025-29DEC2026
+
+Dec 26
+Andra Markets
+
+Source: RWA.xyz, distributed asset value, last value of each month (December 2025 is 29 December 2025; December 2026 is 29
+December 2026). ‘Distributed’ assets can be transferred between wallets; ledger records of off-chain assets are excluded.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKENISATION IN 2026
+
+BEN +31.8%,
+COIN −57.4%
+
+flat since
+August
+
+STOCKS 3.6
+
+Sep-Nov: stablecoin outflows
+
+$25.1bn →
+$42.0bn
+
+1 OF 6
+
+1.0 The Size of the Market
+distributed
+$42bn;
+represented
+$458bn
+
+Two counts, very different
+
+Measuring tokenisation starts with a definition. RWA.xyz, the most widely used on-chain registry,
+counts two things. Distributed assets are tokens that can move between wallets on a public or
+permissioned chain, and there were $41.96 billion of them on 29 December, held by 6.2 million
+addresses. Represented assets are records kept on a ledger by an institution, and they come to $457.6
+billion, but 89% of that is one thing: $408.8 billion of repurchase agreements on Broadridge’s
+Distributed Ledger Repo platform, recorded on the Canton network, with another $28.9 billion of
+home-equity and other loans on Figure’s Provenance chain. Stablecoins, $278.8 billion on DefiLlama’s
+count (2026-256), are a third category. The distributed count is the one that measures an investable
+market, and it rose two-thirds this year, from $25.13 billion, almost all of it by August; since then it has
+moved sideways while bitcoin fell below $50,000 and stablecoins shrank.
+
+6.2 million
+holders
+
+Exhibit A. Tokenised real-world assets by class, 29 December 2026 (distributed, excluding stablecoins)
+
+Class
+
+Value
+
+30 days
+
+1 year
+
+Share
+
+US Treasury and money funds
+
+$15.64bn
+
++10.4%
+
++72.0%
+
+37.2%
+
+Commodities (mostly gold)
+
+$7.02bn
+
+−5.7%
+
++88.9%
+
+16.7%
+
+Active strategies
+
+$4.79bn
+
++2.8%
+
++5.0%
+
+11.4%
+
+Stocks and ETFs
+
+$3.56bn
+
+−6.1%
+
++418.9%
+
+8.5%
+
+Asset-backed credit
+
+$3.18bn
+
++0.2%
+
++62.8%
+
+7.6%
+
+Specialty finance
+
+$2.12bn
+
+−12.0%
+
++27.8%
+
+5.0%
+
+Corporate credit
+
+$1.85bn
+
++6.1%
+
++45.7%
+
+4.4%
+
+Total, including smaller classes
+
+$41.96bn
+
++1.8%
+
++67.0%
+
+100%
+
+Source: RWA.xyz market overview, 29 December 2026 (changes over about 30 days and one year as RWA.xyz reports them). Shares are
+Andra Markets arithmetic. Smaller classes: private equity, venture capital, non-US government debt, real estate and others.
+
+XAUT +28%
+while gold
+fell 18%
+
+Outside Treasuries the growth came from gold and credit. Tokenised gold is the second-largest class:
+Tether’s XAUT rose from $2.26 billion to $2.90 billion on CoinGecko’s count although gold fell
+17.9% this year, so the number of tokens rose by about half, while Paxos’s PAXG slipped to $1.55
+billion. Credit is the newer story. Tokenised funds of AAA-rated loan securitisations, Janus
+Henderson’s JAAA at $657 million and Securitize’s STAC at $363 million, and on-chain lending pools
+such as Maple’s syrupUSDC at $641 million, add up to about $5 billion of corporate and asset-backed
+credit. They yield 4.9-5.4%, more than the Treasury funds, and are used the same way, as collateral that
+pays. Private equity, $1.13 billion, tripled from a small base. None of these classes trades much onchain; most tokens sit in a few wallets and are redeemed with the issuer.
+
+2.0 Tokenised Treasury Funds
+BUIDL
+$1.74bn →
+$2.59bn
+
+7-day yield
+3.87% v
+SOFR 4.21%
+
+Institutional cash on a chain
+
+The core of the market is a money fund whose shares live on a blockchain. There are 122 of them on
+RWA.xyz, worth $15.64 billion, and four managers run two-thirds of it: BlackRock and Franklin
+Templeton $3.5 billion each, Circle $2.5 billion and WisdomTree $0.7 billion. BlackRock’s BUIDL,
+issued through Securitize on ten networks, ended 2025 at $1.74 billion, peaked at $2.88 billion in July
+on CoinGecko’s count, fell to about $1.5 billion by late November and then
+added $1.0 billion in December, the largest 30-day inflow of any product; BlackRock and Securitize
+set up a round-the-clock facility to swap shares for USDC in late November. Franklin’s institutional
+share class, iBENJI, grew from almost nothing to $2.06 billion, and Ondo’s USDY, sold to nonAmerican buyers, more than tripled to $2.37 billion. The money is concentrated: BUIDL has 105
+holders and iBENJI 53, against 18,254 for USDY. These are treasuries of crypto firms, stablecoin
+issuers and trading desks that want collateral which earns interest and moves at weekends.
+Holders pay for the convenience. The sector’s average seven-day yield is 3.87%, against 4.21% for
+overnight SOFR and 4.47% for three-month bills on Tuesday, a gap of about a third of a point that is
+roughly the funds’ fees. That makes them a collateral and treasury product, not a yield product, and
+explains why flows follow crypto activity: the class shrank from $16.1 billion in July to $14.1 billion
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CLO funds
+$0.66bn and
+$0.36bn
+
+TOKENISATION IN 2026
+
+2 OF 6
+
+iBENJI:
+$0.07bn →
+$2.06bn
+
+in November as stablecoins lost $22 billion in October and November (2026-256). What is likely to
+change that is regulation. The GENIUS Act takes effect on 18 January, and the OCC’s final rule lets a
+federally supervised stablecoin issuer hold government money funds as reserves. BlackRock launched
+BRSRV, a tokenised money fund built for that purpose, on 3 August; it holds $431 million from two
+holders. If issuers move even a tenth of the $197 billion of bills, repo and money-fund shares held by
+Tether and Circle (2026-256) into such funds, the class would more than double.
+
+BRSRV: a
+GENIUS
+reserve
+
+Exhibit 2. Net flows into tokenised Treasury funds in 2026 to 29 December: the eight largest by size of flow ($
+billion)
+
++1.66
+
+USDY (Ondo)
++0.95
+
+USYC (Circle)
+
++0.85
+
+BUIDL (BlackRock)
+BRSRV (BlackRock, from Aug)
+
++0.43
+
+SHVon (Ondo, iShares ETF)
+
++0.42
+
+JLTXX (J.P. Morgan)
+
++0.42
+
+OUSG (Ondo)
+
+Franklin and
+Ondo led
+the flows
+
++1.99
+
+iBENJI (Franklin, institutional)
+
+−0.57
+
+−0.50
+
+0.00
+
++0.50
+
++1.00
+
++1.50
+
++2.00
+
+Source: RWA.xyz, adjusted net flows, year to date to 29 December 2026 (SHVon to 22 December). BRSRV was launched on 3 August;
+iBENJI in 2025.
+
+Exhibit 3. Market value of four tokenised Treasury funds in 2026, daily ($ billion)
+BUIDL 2.5
+
+USYC 2.5
+
+USDY 2.4
+
+BUIDL peak
+$2.88bn,
+15 Jul
+
+OUSG 0.3
+3.0
+2.5
+2.5
+2.4
+
+2.0
+1.5
+1.0
+
+OUSG
+−66%
+
++$1.0bn in December
+
+0.5
+0.3
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+COINGECKO, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: CoinGecko market capitalisation, daily, 31 December 2025 to 29 December 2026 (gaps in USYC carried forward). CoinGecko
+and RWA.xyz differ slightly: BUIDL is $2.54 billion on CoinGecko and $2.59 billion on RWA.xyz.
+
+Exhibit B. The largest tokenised Treasury and money funds, 29 December 2026
+
+Fund (ticker)
+
+Manager
+
+Value
+
+1 year
+
+7-day yield
+
+Holders
+
+BlackRock USD Institutional (BUIDL)
+
+BlackRock
+
+$2.59bn
+
++48.9%
+
+3.99%
+
+105
+
+Circle USYC
+
+Circle
+
+$2.52bn
+
++65.8%
+
+3.76%
+
+n/a
+
+Ondo US Dollar Yield (USDY)
+
+Ondo
+
+$2.37bn
+
++237.1%
+
+3.78%
+
+18,254
+
+Franklin institutional (iBENJI)
+
+Franklin Templeton
+
+$2.06bn
+
++2,679%
+
+3.73%
+
+53
+
+Franklin OnChain US Govt (BENJI)
+
+Franklin Templeton
+
+$1.13bn
+
++47.3%
+
+n/a
+
+n/a
+
+WisdomTree Treasury MMF (WTGXX)
+
+WisdomTree
+
+$0.70bn
+
+−3.8%
+
+4.12%
+
+n/a
+
+Invesco Short Duration (USTB)
+
+Invesco
+
+$0.55bn
+
+−1.6%
+
+3.24%
+
+n/a
+
+J.P. Morgan OnChain Liquidity (JLTXX)
+
+J.P. Morgan AM
+
+$0.42bn
+
+new
+
+4.06%
+
+7
+
+Source: RWA.xyz asset pages and treasuries dashboard, 29-30 December 2026. ‘n/a’: not shown without an account. One-year changes as
+reported by RWA.xyz.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKENISATION IN 2026
+
+3 OF 6
+
+3.0 Tokenised Stocks
+$0.69bn →
+$3.56bn
+
+Fivefold, from a small base
+
+Tokenised shares were the fastest-growing class, from $686 million to $3.56 billion, held by 5.27
+million addresses with $93.6 billion of transfers in the past month. Most are not shares in the legal
+sense: they are tokens issued offshore that track a listed stock, sold to non-American buyers. bStocks
+holds $1.19 billion, Ondo $0.96 billion and Kraken’s xStocks $0.74 billion, and BNB Chain carries
+43% of the class; Robinhood’s tokens, sold in Europe, are $144 million. The most held are Nvidia
+($360 million), SpaceX, Circle and the QQQ and SPY funds. The class fell 8% in the past 30 days.
+The American version is different: a token that carries the same rights as the share, recorded by the
+DTC. The SEC let Nasdaq trade such tokens on 18 March (2026-323), and on 17 September granted an
+‘innovation exemption’ under which tokenised-securities venues may trade them in permissioned pools
+for five years, provided the token gives ‘the same rights and privileges’ as the share and the issuer is
+told first. RWA.xyz does not yet show volume from either.
+
+4.0 Settlement at Banks and Exchanges
+DTS live
+28 Oct;
+20 banks
+
+Where the scale is
+
+The largest use of the technology is invisible to most investors: settlement. On 28 October the
+Depository Trust Company, which holds $114 trillion of securities, launched the DTCC Tokenization
+Service, which lets participants convert Russell 1000 shares, index ETFs and Treasuries held at DTC
+into tokens and back, under an SEC no-action letter of December 2025. Twenty participants signed on
+at launch, among them J.P. Morgan, Bank of America, Citi, Morgan Stanley, Fidelity, State Street and
+Citadel Securities; the service runs on Canton and DTCC’s own network, is to connect to Solana (12
+November) and, with Broadridge, is bringing proxy voting for tokenised shares on-chain (7
+December). Broadridge’s repo ledger is the volume leader: it processed a record $397 billion a day in
+November, 8% more than a year earlier. Collateral that moves in minutes rather than days is where the
+banks see the saving, and it accrues to the clearing houses and custodians that run the ledgers, not to
+token issuers.
+Exhibit C. Tokenisation’s year in markets and regulation
+
+Date
+
+Step
+
+Why it matters
+
+Dec 2025
+
+SEC no-action letter lets DTC tokenise securities for three years
+
+the legal base for DTS
+
+18 Mar
+
+SEC approves Nasdaq trading of tokenised shares (2026-323)
+
+tokens on a US exchange
+
+Jul
+
+DTC’s limited production trades with 30+ firms; Securitize lists on 2
+Jul
+
+first live trades
+
+3 Aug
+
+BlackRock launches BRSRV, a stablecoin-reserve money fund
+
+built for GENIUS
+
+17 Sep
+
+SEC ‘innovation exemption’ for tokenised-securities venues
+
+on-chain trading of US
+shares
+
+Sep
+
+CLARITY Act stalls in the Senate (2026-256)
+
+no market-structure law
+
+21 Oct
+
+OCC final rule on stablecoin reserves (2026-256)
+
+money funds as reserves
+
+28 Oct
+
+DTCC Tokenization Service goes live
+
+20 participants at launch
+
+3 Dec
+
+Broadridge DLR: record $397bn a day in November
+
+repo on a ledger
+
+18 Jan
+2027
+
+GENIUS Act takes effect
+
+demand for tokenised
+reserves
+
+Sources: SEC press release 2026-90 (17 September); DTCC press releases (28 October, 12 November, 7 December); RWA.xyz (BRSRV);
+Andra Markets 2026-256 and 2026-323; Broadridge release via Securities Finance Times and PR Newswire, and the Securitize listing
+date, are secondary.
+
+5.0 The Listed Winners
+BUIDL =
+0.02% of
+BlackRock AUM
+
+Incumbents up, natives down
+
+The companies that run the tokenised funds and the market plumbing had a good year; those that sell
+tokenisation as a business did not. Franklin Resources rose 31.8% and WisdomTree 47.0%, both early
+issuers of on-chain funds, State Street 21.9%, and the exchanges Cboe, Deutsche Börse, Nasdaq and
+CME 18-51%. Tokenisation did not cause these gains: BUIDL is 0.02% of BlackRock’s $15.5 trillion
+of assets and Franklin’s tokenised funds about 0.2% of its $1.8 trillion; volume, flows and rates did the
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+5.3 million
+holders
+
+TOKENISATION IN 2026
+
+4 OF 6
+
+DLR $397bn
+a day, Nov
+
+work. The crypto-native names fell with bitcoin, which is down 45% even after rising 6.8% since our
+crypto-stocks report (2026-297): Coinbase 57%, Galaxy 55%, Circle 43%, Figure 39% and Securitize,
+the issuer behind BUIDL, 57% since it listed in July, while the Ondo token lost 59% although Ondo’s
+funds grew. Broadridge, whose ledger carries the largest volume, is down 11% on its core business.
+Owning the issuer of tokens has not meant owning their growth.
+
+Securitize
+−57% since
+listing
+
+Exhibit 4. Price change in 2026 to 29 December: managers, exchanges and infrastructure against the crypto-native
+tokenisers (%)
+
+Cboe Global Markets
+WisdomTree
+Deutsche Börse
+Franklin Resources
+State Street
+Nasdaq
+CME Group
+S&P 500
+BlackRock
+J.P. Morgan
+Broadridge
+Robinhood
+Figure Technology
+Circle
+Bitcoin
+Galaxy Digital
+Securitize (from 2 Jul)
+Coinbase
+Ondo token (ONDO)
+
++51.3%
++47.0%
++45.6%
++31.8%
++21.9%
++18.9%
++18.5%
++8.0%
++6.4%
+−3.4%
+−11.2%
+−36.3%
+−38.7%
+−43.2%
+−45.1%
+−55.4%
+−57.1%
+−57.4%
+−59.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 29 December 2026, in local currency (Deutsche Börse in euros); bitcoin and ONDO
+are UTC daily closes. Securitize from its first close of 2 July ($12.30). Price returns.
+
+Exhibit D. Listed exposure to tokenisation: how much of the business it is
+
+Company
+
+Role
+
+2026
+
+Since 23 Dec Tokenised exposure
+
+BlackRock
+
+BUIDL, BRSRV
+
++6.4%
+
++0.8% $3.9bn of $15.5trn AUM
+
+Franklin Resources
+
+BENJI funds
+
++31.8%
+
++0.8% $3.5bn of $1.8trn AUM
+
+WisdomTree
+
+WTGXX and 6 others
+
++47.0%
+
++0.1% $0.7bn
+
+Broadridge
+
+DLR repo ledger
+
+−11.3%
+
++0.5% $397bn a day, November
+
+Nasdaq
+
+tokenised share trading
+
++18.9%
+
++1.1% no visible volume
+
+Coinbase
+
+custody, Base, stock tokens
+
+−57.4%
+
+−1.9% $73m of stock tokens
+
+Securitize
+
+BUIDL issuer
+
+−57.1%*
+
+−10.1% $4.9bn on its platform
+
+Figure Technology
+
+Provenance loans
+
+−38.7%
+
+−4.4% $28.9bn represented
+
+Sources: Yahoo Finance closes (*from first close, 2 July); RWA.xyz platform and manager tables (29 December); BlackRock third-quarter
+2026 release and Franklin Resources fiscal fourth-quarter release (Form 8-K, SEC EDGAR); Broadridge via press. ‘Since 23 Dec’ is from
+the closes used in 2026-323.
+
+6.0 Our Reading and What to Watch
+central case:
+$60-70bn
+end-2027
+
+Plumbing first, products later
+
+Three things are new since our stablecoin, crypto-stock and exchange reports of December. The
+tokenised Treasury class has recovered its autumn losses, to $15.6 billion, on BlackRock’s December
+inflow; the year-end count puts the whole distributed market at $42 billion, two-thirds larger than a
+year ago but flat since August; and the DTC’s service, live for two months, has given banks a regulated
+route that does not need a crypto exchange at all. Our reading is that tokenisation is becoming market
+plumbing faster than it is becoming a product. The GENIUS Act should lift demand for tokenised
+money funds as stablecoin reserves from January, and we expect the distributed market to reach $60-70
+billion by the end of 2027. For investors the gains will go mostly to the managers, custodians and
+exchanges that already own the clients; the crypto natives will keep trading with bitcoin.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKENISATION IN 2026
+
+5 OF 6
+
+incumbents
+up, natives
+down with
+bitcoin
+
+Exhibit F. What has changed since our earlier reports
+
+Item
+
+Then
+
+Now (29 Dec) Report
+
+Stablecoins in circulation (DefiLlama)
+
+$281.1bn (14 Dec)
+
+$278.8bn 2026-256
+
+Bitcoin
+
+$44,984 (21 Dec)
+
+$48,033 2026-297
+
+Coinbase, 2026
+
+−57.2% (21 Dec)
+
+−57.4% 2026-297
+
+Circle, 2026
+
+−41.8% (21 Dec)
+
+−43.2% 2026-297
+
+Galaxy Digital, 2026
+
+−53.4% (21 Dec)
+
+−55.4% 2026-297
+
+Cboe, 2026
+
++48.6% (23 Dec)
+
++51.3% 2026-323
+
+Nasdaq tokenised shares
+
+approved 18 Mar
+
+no volume shown 2026-323
+
+Sources: Andra Markets 2026-256, 2026-297 and 2026-323; DefiLlama; Yahoo Finance; RWA.xyz.
+
+risks: a
+hack, a
+run, a rule
+
+Three things would change that view. A failure in the plumbing, a smart-contract exploit or an
+exchange breach like Binance’s in October (2026-72), would set institutional adoption back by more
+than any regulation could. A run on a tokenised money fund, which promises redemption around the
+clock while its assets settle in banking hours, would test the liquidity facilities that BlackRock and
+others have only just built. And a change in the rules could cut either way: the SEC’s exemption is
+temporary and limited in symbols and volume, and without the CLARITY Act the line between a
+tokenised security and a crypto asset is still drawn case by case. None of these is our central case, but
+each would hit the crypto-native names first.
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+18 Jan
+
+GENIUS Act and OCC rule take effect
+
+money funds as stablecoin reserves
+
+Jan
+
+BlackRock and Franklin results
+
+any disclosure of tokenised assets
+
+Q1 2027
+
+First tokenised-securities venue under the exemption
+
+on-chain trading of US shares
+
+2027
+
+More chains on DTS; DTCC-Broadridge proxy voting
+
+tokens with full shareholder rights
+
+Monthly
+
+Broadridge DLR volume; RWA.xyz totals
+
+settlement scale; the $42bn count
+
+Any time
+
+CLARITY Act revived in the new Congress
+
+rules for exchanges and tokens
+
+Sources: Andra Markets 2026-256 and 2026-323; DTCC; SEC; company calendars (dates not yet confirmed).
+
+reading: tokenisation is becoming plumbing before it becomes a product.
+$42bn on-chain, $400bn a day of repo on a ledger; the winners are the
+incumbents that own the clients, not the token issuers
+Methodology and Source Notes
+Method. Market size, flows, holders and yields are from RWA.xyz dashboards and asset pages read on 30 December 2026 with data
+to 29 December; RWA.xyz aggregates on-chain token supplies and issuer reports and was not checked against fund filings. Daily fund
+values in Exhibit 3 are CoinGecko market capitalisations; stablecoin supply is DefiLlama’s. Prices are Yahoo Finance closes of 29
+December 2026 (crypto on UTC days). Read in the original: the SEC’s release on the innovation exemption, DTCC’s releases,
+BlackRock’s and Franklin’s results (SEC EDGAR), FRED for SOFR and money fund assets and the Treasury curve for bills.
+Secondary: Broadridge’s November volume (Securities Finance Times, PR Newswire), the BUIDL liquidity facility and ten networks
+(press), the Securitize listing and the regulatory steps taken from Andra Markets 2026-256 and 2026-323. Shares, ratios and the 2027
+range are Andra Markets arithmetic and judgement. Data as of 30 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. RWA.xyz; CoinGecko; DefiLlama; Yahoo Finance; U.S. Securities and Exchange Commission; DTCC; BlackRock
+and Franklin Resources (SEC EDGAR); FRED; U.S. Treasury; Securities Finance Times; PR Newswire; Andra Markets 2026-256,
+2026-297 and 2026-323.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TOKENISATION IN 2026
+
+6 OF 6

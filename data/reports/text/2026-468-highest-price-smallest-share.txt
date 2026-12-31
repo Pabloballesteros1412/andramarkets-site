@@ -1,0 +1,927 @@
+Andra Markets · Global Markets Research
+FX · US Dollar
+
+Thematic Research
+
+Report No. 2026-468 · Wednesday, 30 December 2026
+
+Outlook · The DXY against the euro, yen, sterling, yuan and EM; rate gaps, positioning, reserves and 2027 scenarios
+
+Highest Price, Smallest Share:
+The Dollar Into 2027
+The dollar index closed on Tuesday at its highest since February 2025, three sessions after
+our outlook of 24 December, while the IMF’s latest count put the dollar’s share of the
+world’s reserves at the lowest since its records began in 1999. This report reads the dollar
+against each of its five main rivals, the rate gaps and positions behind it, what central
+banks are doing with their reserves, and our scenarios for 2027.
+Global Markets Research · FX Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The ICE dollar index closed at 106.81 on Tuesday 29 December, up 8.7% this
+
+2y gap
+179 → 175bp
+
+year and 0.4% since our note of 24 December (Andra Markets 2026-364), its highest close since 28
+February 2025. The dollar is at or near its 2026 high against the euro ($1.0676), the pound ($1.2778)
+and the yen (162.58, after 162.91 intraday, its weakest since July), but the yuan, at 6.67, is 4.8%
+stronger this year and the won 7.5%. The rate gap did not do the last leg: the two-year Treasury’s
+premium over the Bund narrowed from 179 to 175 basis points. Futures still price a January hike at
+about 84%. Meanwhile the IMF’s count shows the dollar at 56.33% of allocated reserves in the third
+quarter, a record low, two-thirds of the fall from Japan’s intervention. Our reading: the dollar peaks in
+the first half of 2027 and falls when the Fed stops; the yen turns first, the yuan has least to gain.
+ICE dollar index, 29 Dec
+
+USD/JPY, 29 Dec
+
+Dollar share of reserves,
+Q3
+
+106.81
+
+162.58
+
++8.7% in 2026; highest
+close since 28 Feb 2025
+
+162.91 intraday; July
+intervention at 163.86
+
+56.33%
+IMF COFER; 56.82% in
+Q2, 71% in 1999
+
+US minus German 2-year
+
+DXY 106.81,
++8.7% in 2026
+
+reserve share
+56.33%, a low
+
+175bp
+179bp on 23 Dec; 136bp at
+end-2025
+
+Exhibit 1. ICE US dollar index since January 2025 (index), with the two-year Treasury yield minus the two-year
+Bund yield below (percentage points)
+US DOLLAR INDEX (R1) 106.81
+110.00
+
+27 Jan 2026:
+low 96.22
+
+107.50
+
+106.81
+
+105.00
+102.50
+100.00
+97.50
+
+US 2y minus German 2y (pp)
+
+gap: 1.36 →
+1.79 → 1.75
+
+2.0
+1.0
+0.0
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, US TREASURY, BUNDESBANK, 02JAN2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance (DX-Y.NYB), daily closes, 2 January 2025 to 29 December 2026; US Treasury par yield curve and FRED
+(DGS2); Deutsche Bundesbank, listed Federal securities, Svensson method, two years. Lower panel: Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+1 OF 6
+
+1.0 Three Sessions, a New High
+106.37 →
+106.81
+
+The dollar ran ahead of the rate gap
+
+Our outlook of 24 December left the dollar index at 106.37 and 0.2% below its 16 December high. It
+took three thin sessions to pass it: down to 106.06 on Christmas Eve, up to 106.40 on Monday and to
+106.81 on Tuesday, the highest close since 28 February 2025 and 11.0% above the January low. What
+did not move is telling. The two-year Treasury yielded 4.85% to 4.86% throughout, and the Bund’s
+rose from 3.07% to 3.10%, so the gap that has tracked the dollar all year narrowed to 175 basis points.
+Fed funds futures were steady: the February contract implies 4.35%, against an effective rate of 4.14%,
+or about 84% odds of a hike on 27 January, and the curve still peaks near 4.76% in September. The tenyear yield rose to 5.07%. A rise on unchanged rates in a holiday week says more about positions and
+year-end dollar demand than about news, and it leaves the index 1.2 points from the 108 we set as the
+top of our first-half range. The minutes of the December FOMC are published at 2pm in Washington
+today, after this note: a committee that discussed a third hike would confirm the pricing, one that
+discussed stopping would test it.
+
+Jan hike
+≈ 84%
+
+Exhibit A. The dollar’s five fronts at the close of 29 December 2026
+
+Rate
+
+29 Dec
+
+23 Dec
+
+End-2025
+
+Currency in 2026 2026 extreme for the dollar
+
+EUR/USD
+
+1.0676
+
+1.0703
+
+1.1747
+
+−9.1% low close 1.0672, 17 Dec
+
+USD/JPY
+
+162.58
+
+161.61
+
+156.41
+
+−3.8% 163.86, 29 Jul (intervention)
+
+GBP/USD
+
+1.2778
+
+1.2798
+
+1.3467
+
+−5.1% low close 1.2750, 24 Dec
+
+USD/CNY (onshore)
+
+6.6712
+
+6.7040
+
+6.9931
+
++4.8% yuan near its 2026 high
+
+Fed EM dollar index
+
+133.79*
+
+134.08
+
+130.34
+
+−2.6% high 134.56, 16 Dec
+
+ICE dollar index
+
+106.81
+
+106.37
+
+98.28
+
++8.7% (dollar) high close since Feb 2025
+
+Sources: Yahoo Finance closes; USD/CNY: Yahoo Finance print at 08:00 GMT, near the onshore close, and Federal Reserve H.10 (FRED
+DEXCHUS) for end-2025; Federal Reserve H.10 emerging-market nominal dollar index (FRED DTWEXEMEGS). *24 December, the
+latest published. A minus sign for a currency is a weaker currency; for the EM index it is the change in the currencies’ value.
+
+Exhibit B. Policy rates and two-year yields: end-2025 and 29 December 2026
+
+Policy rate, end2025
+
+Policy rate
+now
+
+2-year, end2025
+
+2-year, 29
+Dec
+
+Gap to US 2year
+
+3.50-3.75%
+
+4.00-4.25%
+
+3.47%
+
+4.85%
+
+n/a
+
+Euro area (deposit
+rate)
+
+2.00%
+
+2.75%
+
+2.11%
+
+3.10%
+
+175bp (136bp)
+
+Japan
+
+0.75%
+
+1.50%
+
+1.17%
+
+1.89%*
+
+296bp (230bp)
+
+United Kingdom
+
+3.75%
+
+4.00%
+
+3.63%
+
+n/a
+
+n/a
+
+United States
+
+Sources: US Treasury par yield curve; Deutsche Bundesbank (Svensson curve, two years); Japan Ministry of Finance JGB curve; policy
+rates and end-2025 yields as in Andra Markets 2026-364. *25 December, the latest published, against the US two-year of 24 December.
+End-2025 gaps in brackets. The UK two-year gilt was 4.48% on 17 December (Andra Markets 2026-275), the latest we have.
+
+2.0 The Euro and the Pound
+euro: lowest
+since Mar 2025
+
+Lows in December, both
+
+Europe is where the dollar’s year was made. The euro closed at $1.0676 on Tuesday, within a third of a
+cent of its 17 December low and 9.1% weaker this year; its last lower closes were in early March 2025.
+Three ECB hikes, to 2.75%, did not stop it, because the Fed hiked from higher and the market prices a
+third Fed move first (Andra Markets 2026-365). Our euro desk sees one more leg, to $1.04-1.05, while
+the Fed hikes, and a recovery to $1.09-1.13 by the end of 2027. The pound is the same story with a
+smaller gap. It closed at $1.2750 on Christmas Eve, its weakest since April 2025, after the Bank of
+England held at 4% by five votes to four (Andra Markets 2026-275), and $1.2778 on Tuesday, 5.1%
+down this year. Against the euro it is steady at 0.8355, which is the point of our sterling note: the
+pound’s weakness is a dollar story, and it turns when the dollar does (Andra Markets 2026-233). Swaps
+that price Bank Rate near 4.65% by the end of 2027 give it more support than the euro.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+2 OF 6
+
+cable: lowest
+since Apr 2025
+
+Exhibit 2. Change in the dollar against 15 currencies in 2026 (%, 31 December 2025 to 29 December 2026; a positive
+figure is a stronger dollar)
+Turkish lira
+Swedish krona
+Mexican peso
+Euro
+Swiss franc
+South African rand
+Pound
+Canadian dollar
+Indian rupee
+Yen
+Brazilian real
+Australian dollar
+Norwegian krone
+Chinese yuan
+Korean won
+
++20.3%
++14.2%
++10.6%
++10.0%
++9.2%
++7.5%
++5.4%
++4.8%
++4.2%
++3.9%
++3.7%
+
+three beat
+the dollar
+
++2.8%
+−1.2%
+−4.6%
+−7.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes; yuan: Federal Reserve H.10 for end-2025 and Yahoo Finance’s 08:00 GMT print for 29 December.
+Andra Markets arithmetic. The euro’s +10.0% is the dollar’s gain; the euro’s own fall is 9.1%.
+
+3.0 The Yen at the Line
+162.91:
+weakest
+since 30 Jul
+
+163-164, and thin markets
+
+The yen is closest to a break. The dollar touched 162.91 yen on Tuesday morning, the most since 30
+July, and closed at 162.58, 1.3 yen below the 163.86 at which Tokyo and Washington sold dollars
+together in July. Japan has spent ¥27.13 trillion this year, and our yen note put the next line at 163-164
+(Andra Markets 2026-232); a strategist at Sumitomo Mitsui told clients this week that a clean break of
+164 in thin year-end trade would likely bring intervention without warning. Nothing at home is
+helping. The Bank of Japan’s summary of opinions from its December hike, published on Monday,
+showed members still split on the pace, some worried about import prices and others about wages
+(press reports). The two-year JGB yields 1.89%, so the gap to Treasuries is still about 296 basis points,
+almost what it was at the hike. An intervention would take a yen or three off the rate in a day but would
+not change the trend; the turn needs the Fed to stop, and the bank meets next on 21 and 22 January
+with a new Outlook Report.
+
+BoJ next:
+21-22 Jan
+
+Exhibit 3. USD/JPY in 2026 (yen per dollar, daily close), with the level of the July intervention
+
+29 Jul:
+163.86
+
+USD/JPY (R1) 162.6
+29 Jul: 163.86
+
+164.0
+
+162.58;
+the line is
+163-164
+
+162.6
+
+162.0
+160.0
+158.0
+156.0
+154.0
+152.0
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance (JPY=X), daily closes, 31 December 2025 to 29 December 2026; Japan Ministry of Finance and Andra Markets
+2026-232 for the intervention. A rising line is a weaker yen.
+
+4.0 The Yuan and the Emerging World
+yuan +4.8%,
+won +7.5%
+
+Asia’s exporters against the rest
+
+Three of the currencies we follow beat the dollar this year, and two are Asian exporters whose trade
+surpluses outweigh any rate gap; the third is the Norwegian krone, up 1.2% with oil. The yuan rose to
+6.67 per dollar this week from 6.70 on 23 December, 4.8% stronger this year, although the People’s
+Bank still fixes it weaker than the market trades: its reference rate was 6.7081 on 23 December (press
+reports). Our China desk expects 6.55-6.80 in 2027, a slow rise held back by Beijing (Andra Markets
+2026-269). The won is 7.5% stronger. Elsewhere the dollar won: the peso lost 9.6% and the lira 16.8%,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+3 OF 6
+
+the rand 7.0% and the rupee 4.0%. The Fed’s index of the dollar against emerging currencies is up
+2.6% this year to 24 December, against 6.9% for the advanced economies, the gap our 11 December
+note described (Andra Markets 2026-194). When the Fed stops, high real rates in Brazil and Mexico
+should recover faster than the euro; the yuan and the won, already up, have the least to gain.
+Exhibit 4. Six currencies against the dollar in 2026 (value in dollars, 31 December 2025 = 100; a rising line is a
+stronger currency)
+Won
+
+Yuan
+
+Yen
+
+Pound
+
+Euro
+
+Peso
+
+lira −17%,
+peso −10%
+won 107.5,
+yuan 104.8
+
+110
+108
+
+105
+
+105
+
+100
+
+euro 90.9,
+peso 90.4
+
+95
+
+96
+95
+
+90
+
+91
+90
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes; yuan from Federal Reserve H.10 noon rates (FRED DEXCHUS) to 24 December and Yahoo
+Finance’s 08:00 GMT prints on 28 and 29 December. Andra Markets arithmetic.
+
+5.0 Reserves: The Share Keeps Falling
+−$143.9bn
+in Q3
+
+1999: 71%
+
+56.33%, the lowest since 1999
+
+The other half of the dollar’s story is slower and points the other way. The IMF’s survey of the
+currency composition of reserves, published on 21 December, put the dollar at 56.33% of allocated
+reserves in the third quarter, from 56.82% in the second and 57.24% in the first, the lowest since the
+series began in 1999, when it was 71%. Dollar claims fell by $143.9 billion to $7.36 trillion, and only
+0.10 of the 0.49-point fall came from exchange rates. The IMF says about two-thirds of the drop in
+dollar claims was Japan’s intervention, when the Ministry of Finance sold Treasuries to buy yen; the
+yen’s share rose to 5.50% from 5.20%. That matches the custody data: Treasuries held at the New York
+Fed for official accounts were $2.556 trillion on 23 December, $244 billion below their February peak.
+Part of the fall is a central bank defending its currency, not one leaving the dollar, but the trend is older:
+the share was 58.4% at the end of 2024 and has fallen in 2026 even though a rising dollar lifts its
+weight mechanically.
+
+2/3 from
+Japan
+
+Exhibit 5. The US dollar’s and the euro’s shares of allocated foreign-exchange reserves, quarterly since 1999 (%)
+US dollar share
+
+Q3 2026:
+56.33%
+
+Euro share
+
+70
+60
+
+56
+
+50
+40
+30
+21
+
+20
+1999
+
+2002
+
+2005
+
+2008
+
+2011
+
+2014
+
+2017
+
+2020
+
+2023
+
+2026
+
+Source: IMF, Currency Composition of Official Foreign Exchange Reserves (COFER), via the IMF SDMX data service, first quarter of
+1999 to third quarter of 2026. Shares of allocated reserves; all reserves have been allocated since the IMF’s 2025 methodology change.
+
+gold −17.9%
+in 2026
+
+Where the money goes is a quieter question than the headlines suggest. In the third quarter the
+Australian dollar gained $16.0 billion of claims and the pound $15.1 billion, more than the yuan,
+whose share is 2.06%, barely above a year ago. Gold is the other outlet: central banks bought 675
+tonnes in the first nine months, 6% more than a year earlier, by the World Gold Council’s count (Andra
+Markets 2026-268). They did not buy it for the price. Gold closed at $3,564 on Tuesday, 17.9% lower
+this year and a third below its January record of $5,318, because real yields and the dollar rose.
+Diversification is a decade-long drift, not a 2027 trade: it caps how far the dollar can rise on rates, but
+it will not turn it while Treasuries yield 5%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+4 OF 6
+
+CBs: 675t
+in 9 months
+
+Exhibit C. Currency shares of allocated reserves and the change in claims in the third quarter of 2026
+
+Currency
+
+Q4 2025
+
+Q2 2026
+
+Q3 2026
+
+Change in claims, Q3 ($bn)
+
+US dollar
+
+56.53%
+
+56.82%
+
+56.33%
+
+−143.9
+
+Euro
+
+20.35%
+
+20.65%
+
+20.60%
+
+−35.2
+
+Yen
+
+5.81%
+
+5.20%
+
+5.50%
+
++32.7
+
+Pound
+
+4.42%
+
+4.50%
+
+4.67%
+
++15.1
+
+Yuan
+
+1.96%
+
+2.05%
+
+2.06%
+
+−1.5
+
+Canadian $
+
+2.51%
+
+2.49%
+
+2.51%
+
+−0.3
+
+Australian $
+
+2.03%
+
+2.24%
+
+2.39%
+
++16.0
+
+Swiss franc
+
+0.22%
+
+0.26%
+
+0.24%
+
+−2.9
+
+Other
+
+6.17%
+
+5.80%
+
+5.69%
+
+−22.2
+
+Total
+
+100%
+
+100%
+
+100%
+
+−142.2 (to $13.06trn)
+
+Source: IMF COFER via the IMF SDMX data service; IMF Data Brief of 21 December 2026. Changes in claims include valuation; Andra
+Markets arithmetic. The IMF’s data brief gives the Q2 dollar share as 56.82%.
+
+5.5 Positions: Long, Not Yet Crowded
+$33.6bn net
+long, 21 Dec
+
+The holiday froze the count
+
+Speculators were the fuel of the autumn rally. Futures traders swung from a net short of $17.1 billion in
+August to a net long of $33.6 billion on 21 December, close to the $34.6 billion of March 2025, when
+the last dollar rally ended. The weekly count was not updated this week, because the holiday moved
+the report, so Tuesday’s high may have added to it. Positions are not yet at an extreme by the standard
+of the past decade, but the speed of the swing matters more than the level: a market that has turned
+long this fast sells quickly when the reason goes, which is why we think the dollar will fall faster after
+the Fed stops than it rose. Speculators have already cut their yen long from almost 140,000 contracts in
+late November to 17,512, and the largest short is now the Canadian dollar (2026-364).
+
+March 2025:
+$34.6bn
+
+Exhibit 6. Net speculative position in dollars against eight currencies on the CME, weekly since January 2025, held
+flat between reports ($bn; positive is long the dollar)
+Net dollar position, $bn
+40
+
+Aug 2026:
+−$17.1bn
+
+34
+
+20
+0
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: CFTC Commitments of Traders, futures only, non-commercial positions in euro, yen, sterling, Swiss franc, Canadian, Australian
+and New Zealand dollar and peso futures, valued at Yahoo Finance closes; calculation as in Andra Markets 2026-364. Latest report:
+positions of 21 December.
+
+6.0 Our 2027 View
+DXY 104-108
+to June
+
+A first-half peak, then the yen leads
+
+Our view of 24 December stands, and the new high does not change it. The base case is hikes in
+January and March, to 4.50-4.75%, then a long hold. That keeps the gaps near today’s levels until
+spring and narrows them after, when the Bank of Japan and the Bank of England keep raising and the
+Fed does not. We see the index at 104-108 in the first half and 100-104 by the end of 2027. Three
+things make the descent likely: a current-account deficit near 4.5% of GDP, a federal deficit of $2
+trillion, and a speculative long of $33.6 billion, unchanged since 21 December because the holiday
+delayed the weekly report. By currency, the yen should lead the turn, the euro follow from $1.04-1.05,
+the pound do better than the euro, and the yuan and the won, already up, gain least.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+5 OF 6
+
+100-104
+by December
+
+Exhibit D. The dollar in 2027: desk scenarios by currency, end-2027
+
+Scenario
+
+Odds
+
+DXY
+
+EUR/USD
+
+USD/JPY
+
+GBP/USD
+
+USD/CNY
+
+Tight landing: Fed stops in March
+
+55%
+
+100-104
+
+1.09-1.13
+
+148-156
+
+1.30-1.35
+
+6.55-6.70
+
+AI credit bust: Fed cuts from summer
+
+25%
+
+95-99
+
+1.14-1.18
+
+138-148
+
+1.34-1.39
+
+6.45-6.60
+
+Productivity boom: US outgrows
+
+20%
+
+105-110
+
+1.02-1.07
+
+158-166
+
+1.22-1.28
+
+6.70-6.85
+
+Source: Andra Markets FX Desk. Scenario odds, Fed paths and DXY ranges are those of Andra Markets 2026-364 and 2026-305; the
+euro range in the base case is that of 2026-365 and the yuan’s is within 2026-269’s. Currency ranges are the desk’s judgement, not market
+pricing.
+
+what would
+change it
+
+Three things would move us. Soft January data, with core inflation below 0.2% a month, would take
+the March hike away and bring the peak forward; the index would be likelier to sit near 102 by spring.
+A close above 164 yen would bring Tokyo in, which takes a point off the index in a day but not the
+trend. And a speculative long back above $45 billion would make rallies suspect earlier. What would
+make us more bullish is an ECB or a Bank of Japan that stops first, which would widen the gaps again.
+Exhibit E. The calendar into the first Fed meeting of 2027
+
+Date
+
+Event
+
+What to watch
+
+30 Dec
+
+Minutes of the December FOMC (2pm ET)
+
+how many discussed a third hike, or a stop
+
+8 Jan
+
+December payrolls
+
+a rebound keeps June in play
+
+13 Jan
+
+US December consumer prices
+
+core above 0.3% keeps the long safe
+
+21-22 Jan
+
+Bank of Japan, with Outlook Report
+
+any hint of a fourth hike; yen near 163
+
+26-27 Jan
+
+FOMC
+
+the hike priced at about 84%
+
+4 Feb
+
+ECB; Bank of England in early February
+
+a fourth ECB hike for March
+
+End-Mar
+
+IMF COFER, fourth quarter
+
+whether the dollar’s share falls again
+
+Sources: Federal Reserve, BLS, Bank of Japan and ECB calendars; IMF COFER release pattern; Andra Markets 2026-364. The COFER
+date is approximate.
+
+reading: the dollar is at its high on rates and positions, not news; it
+peaks in the first half of 2027 and falls when the fed stops, yen first,
+yuan least
+Methodology and Source Notes
+Method. Exchange rates and the dollar index are Yahoo Finance daily closes to 29 December 2026, measured from 31 December
+2025 and dated in London time; because Yahoo’s daily onshore yuan series stopped updating on 18 December, the yuan uses the
+Federal Reserve’s H.10 noon rates to 24 December and Yahoo’s 08:00 GMT hourly prints after it. Two-year yields are from the US
+Treasury, FRED and the Deutsche Bundesbank; the JGB yield is Japan’s Ministry of Finance curve for 25 December, the latest
+published. Fed funds odds use CME futures closes on Yahoo Finance and the New York Fed’s effective rate via FRED. Reserve shares
+and claims are the IMF’s COFER data, read from its SDMX service and its data brief of 21 December; custody holdings and the Fed’s
+dollar indices are from FRED. Positioning is the CFTC report of 21 December as computed in Andra Markets 2026-364. Secondary,
+not checked against the original: the 29 December intraday yen high, the Bank of Japan’s summary of opinions and the Sumitomo
+Mitsui comment (FinScans, Longbridge), the PBOC fixing (Tradingpedia), and the gold-buying figures (World Gold Council via
+Andra Markets 2026-268). Scenarios are the desk’s judgement. Data as of 30 December 2026. Handwritten notes and highlights are
+informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; FRED; US Treasury; Deutsche Bundesbank; Japan Ministry of Finance; IMF (COFER); CFTC;
+Federal Reserve; BLS; Bank of Japan; ECB; FinScans; Longbridge; Tradingpedia; Andra Markets 2026-158, 2026-194, 2026-232,
+2026-233, 2026-268, 2026-269, 2026-275, 2026-305, 2026-364 and 2026-365.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DOLLAR INTO 2027
+
+6 OF 6

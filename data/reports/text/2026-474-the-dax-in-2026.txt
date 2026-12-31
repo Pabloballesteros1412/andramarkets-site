@@ -1,0 +1,878 @@
+Andra Markets · Global Markets Research
+European Equities · Germany
+
+Thematic Research
+
+Report No. 2026-474 · Wednesday, 30 December 2026
+
+Equity Strategy · The DAX, its leaders and laggards, German spending, earnings and the price, closes of Tuesday 29
+December
+
+The DAX in 2026: Insurers and
+Exchanges Up, Cars and Tanks
+Down, and a December Rally
+Germany’s index is up 8.2% this year, 1.0% below its November record, after a rally of
+4.5% since mid-December. The year was made by Allianz, Deutsche Börse, Bayer and
+Siemens Energy and unmade by the carmakers, Rheinmetall and SAP. This report reads the
+year, the heavyweights, their results, Berlin’s spending, the price and 2027.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The DAX closed on Tuesday 29 December at 26,493.64, up 8.2% in 2026 and
+
+19 record
+closes
+
+1.0% below the record close of 26,771.88 it set on 12 November, the 19th of the year. In dollars it is
+1.9% lower, because the euro fell 9.3%, and it trails the STOXX Europe 600, up 11.7%, while the midcap MDAX is up 2.9%. Inside the index the year split along one line. Companies paid by rates,
+regulation or the state rose: Bayer 49.6% after its Supreme Court win, Deutsche Börse 45.6%, RWE
+34.3% and Allianz 24.3%, a tenth of the index. Companies selling to China or waiting for Berlin’s
+orders fell: Mercedes-Benz 33.9%, Volkswagen 32.8%, BMW 32.7% and Rheinmetall 44.8%; SAP, the
+largest member, lost 7.3%. Since our report of 14 December the index has gained 4.5%, led by the
+carmakers and Siemens Energy. The DAX rose on its insurers and exchanges, not on Germany’s
+stimulus. We would keep Allianz and Siemens, add SAP, and wait for orders before Rheinmetall and
+for China before the carmakers.
+DAX, 29 Dec close
+
+Behind the STOXX 600
+
+SAP, Siemens, Allianz,
+
+10-year Bund, 29 Dec
+
+26,493.64
+
+−3.5 pts
+
+weight
+
+3.40%
+
++8.2% YTD; record
+26,771.88 on 12 Nov
+
+STOXX 600 +11.7%;
+MDAX +2.9%
+
+32.2%
+
+DAX +8.2%,
+in dollars −1.9%
+
+since 14 Dec:
++4.5%
+
+2.94% at end-2025; 2-year
+3.10%
+
+18 Dec; −7.3%, +10.6%,
++24.3% YTD
+
+Exhibit 1. The DAX since January 2025, and its distance from the highest close to date below (%)
+
+12 Nov:
+26,771.88,
+19th record
+
+DAX (R1) 26,494
+26,494
+
+26,000
+24,000
+22,000
+20,000
+0
+
+Below the record close (%)
+
+−10
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE ^GDAXI, DAILY, 02JAN2025-29DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the DAX index (^GDAXI), 2 January 2025 to 29 December 2026. Lower panel: Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DAX IN 2026
+
+1 OF 6
+
+27 Mar low
+22,300.75
+
+1.0 The Year: Up in Euros, Behind Europe
+8 Apr:
++5.1%, best
+day in 4 years
+
+A war, a ceasefire and three hikes
+
+The DAX began the year at 24,490.41 after a gain of 23% in 2025, and set its first record on 5 January.
+The war with Iran, from the weekend of 28 February, took it down to 22,300.75 on 27 March, 12.3%
+below its previous record, as energy prices surged and the European Central Bank turned hawkish. It
+rose 5.1% on 8 April, its best day in more than four years, when Washington and Tehran agreed a twoweek ceasefire, and climbed through the summer to its last record close on 12 November, the day it
+traded above 27,000 for the first time. On 11 December it was back below 25,000 (Andra Markets
+2026-247). The ECB raised its deposit rate three times, to 2.75% from 23 December, the ten-year Bund
+yield rose from 2.94% to 3.40%, and the euro fell to $1.068. The index rose in euros and fell in dollars;
+it trails the STOXX Europe 600 by 3.5 points, Amsterdam by 12 and Zurich by 6, and leads Paris by 5
+(Andra Markets 2026-409, 2026-291 and 2026-313).
+Exhibit 2. The DAX in euros and in dollars, the MDAX and the STOXX Europe 600 in 2026 (30 December 2025 =
+100)
+DAX
+
+DAX in dollars
+
+MDAX
+
+STOXX Europe 600
+112
+
+110
+
+108
+
+105
+
+Bund 10y
+2.94% → 3.40%
+STOXX 112,
+DAX 108,
+MDAX 103,
+DAX in $ 98
+
+103
+
+100
+
+98
+
+95
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for ^GDAXI, ^MDAXI and ^STOXX, and EURUSD=X for the dollar conversion, 30 December 2025
+to 29 December 2026; rebased by Andra Markets. The DAX and MDAX are performance (total-return) indices; the STOXX 600 is a price
+index.
+
+2.0 Leaders and Laggards
+Bayer +49.6%,
+best in the DAX
+
+Rates and regulation up, China and contracts down
+
+Five companies are a little under half of the DAX: SAP, 11.4% on 18 December by the holdings of the
+largest DAX fund, Siemens 10.8%, Allianz 10.0%, Airbus 6.8% and Siemens Energy, trading as
+Omterra since 1 December, 6.1%. Allianz, up 24.3% with a tenth of the index, did the most for it on
+our rough arithmetic, Siemens Energy and Siemens added a point each, and SAP took one away. The
+best performer was Bayer, up 49.6%, which rose 18.7% on 25 June when the US Supreme Court ruled
+7-2 that federal law pre-empts state claims over Roundup’s missing cancer warning. Deutsche Börse
+rose 45.6% and Symrise 44.2%; the utilities RWE and E.ON 34.3% and 20.0%. The losers sold to
+China or waited for contracts: Porsche SE lost 37.8%, Mercedes-Benz 33.9%, Volkswagen 32.8%,
+BMW 32.7% and Rheinmetall 44.8%. Heidelberg Materials fell 23.2% as the infrastructure money
+came slowly. 28 of the 40 members were up on one market report’s count of 28 December; the index’s
+weight sits in the middle. Two of the year’s swings came from 2025’s winners. Siemens Energy, which
+more than doubled in 2025, fell 40.1% from its April high to its November low and has recovered with
+record orders, a proposed €2.30 dividend and buybacks of up to €9 billion to 2030 (Andra Markets
+2026-374). Infineon is up 30.3% but 44.1% below its June high after the autumn chip sell-off.
+Commerzbank, the takeover story, is down 4.6%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DAX IN 2026
+
+2 OF 6
+
+cars −33% to
+−38%
+
+Exhibit 3. Selected DAX members in 2026, with the index (% change, 30 December 2025 to 29 December 2026)
+
+Bayer
+Deutsche Börse
+Symrise
+RWE
+Infineon
+Daimler Truck
+Merck KGaA
+DHL Group
+Allianz
+E.ON
+Siemens Energy
+BASF
+Hannover Re
+Siemens
+DAX
+Munich Re
+Deutsche Telekom
+Airbus
+adidas
+Commerzbank
+Deutsche Bank
+SAP
+Beiersdorf
+Heidelberg Materials
+Vonovia
+BMW
+Volkswagen (pref.)
+Mercedes-Benz
+Porsche SE
+Rheinmetall
+
+−19.0%
+−23.2%
+−26.6%
+−32.7%
+−32.8%
+−33.9%
+−37.8%
+−44.8%
+
+−40.0%
+
++34.3%
++30.3%
++28.5%
++26.3%
++26.2%
++24.3%
++20.0%
++16.6%
++14.0%
++13.0%
++10.6%
++8.2%
++6.4%
++6.1%
++5.5%
+
+−2.9%
+−4.6%
+−6.2%
+−7.3%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++49.6%
++45.6%
++44.2%
+
++40.0%
+
+paid by rates
+and the state:
+up; by China:
+down
+
++60.0%
+
+Source: Yahoo Finance closes (Xetra), euros, 30 December 2025 to 29 December 2026. Price only, except the DAX, which is a
+performance index. Volkswagen is the preferred share; Porsche SE is the holding company. Andra Markets arithmetic.
+
+Exhibit A. The heavyweights and the carmakers
+
+Weight, 18
+Dec
+
+30 Dec 2025
+(€)
+
+29 Dec 2026
+(€)
+
+YTD to 29
+Dec
+
+Since 14
+Dec
+
+SAP
+
+11.4%
+
+208.35
+
+193.16
+
+−7.3%
+
++5.0%
+
+Siemens
+
+10.8%
+
+239.15
+
+264.55
+
++10.6%
+
++1.8%
+
+Allianz
+
+10.0%
+
+390.50
+
+485.50
+
++24.3%
+
++7.1%
+
+Airbus
+
+6.8%
+
+198.12
+
+209.05
+
++5.5%
+
++4.2%
+
+Siemens Energy
+(Omterra)
+
+6.1%
+
+120.40
+
+140.34
+
++16.6%
+
++12.4%
+
+Deutsche Bank
+
+n/a
+
+33.11
+
+31.05
+
+−6.2%
+
++5.2%
+
+Rheinmetall
+
+n/a
+
+1,561.00
+
+861.90
+
+−44.8%
+
++7.5%
+
+Mercedes-Benz
+
+n/a
+
+60.07
+
+39.72
+
+−33.9%
+
++6.2%
+
+BMW
+
+n/a
+
+93.14
+
+62.68
+
+−32.7%
+
++6.3%
+
+100%
+
+24,490.41
+
+26,493.64
+
++8.2%
+
++4.5%
+
+Company
+
+DAX index
+
+Sources: weights from the holdings of the iShares Core DAX UCITS ETF at 18 December 2026 as reported by aktiencheck.de (secondary;
+only the five largest were given); Yahoo Finance closes (Xetra). Price only. Andra Markets arithmetic.
+
+3.0 SAP, Siemens and Allianz
+SAP backlog
++26%, P/E
+28x
+
+A third of the index, three different years
+
+SAP’s year was decided on its first day of results. It lost 16.1% on 29 January, its worst session since
+2020, when its fourth-quarter backlog and outlook disappointed, and the business then did what it
+promised: the current cloud backlog grew 26% in the second and third quarters, to €24.1 billion, and
+cloud revenue about a quarter (Andra Markets 2026-398). At €193.16 the shares trade at about
+28 times the €6.82 of non-IFRS earnings of the last four quarters, against 34 at the start of the year, and
+have gained 5.0% since 14 December. Siemens had its strongest order year: in the year to September
+comparable orders rose 25% to a record €108.2 billion, a book-to-bill of 1.30, revenue 8% to €83.4
+billion and free cash flow to a record €12.1 billion. For fiscal 2027 it expects revenue growth of 9% to
+11% and earnings per share before purchase accounting of €10.20 to €10.80 without Healthineers, part
+of whose stake it will spin off directly to its own shareholders. At €264.55 that is about 25 times.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DAX IN 2026
+
+3 OF 6
+
+Siemens orders
++25% to
+€108.2bn
+
+Allianz 9M:
+€14.1bn, record
+
+Allianz is the year’s quiet heavyweight. Its operating profit rose 7.8% to a record €14.1 billion in the
+first nine months, 81% of the midpoint of its target, and on 11 November it raised the top of its 2026
+range to about €18.6 billion. The third quarter absorbed €1.1 billion of natural catastrophe claims, with
+the property-casualty combined ratio at 93.8%, and still rose 6.2%, because asset management earned a
+record €1.12 billion on higher fees. It finished a €2.5 billion buyback in September with a Solvency II
+ratio of 219%. Higher rates raise what an insurer earns on its bonds, and the shares, +24.3%, closed at
+their high for the year on 28 December. Munich Re rose 6.4% and Hannover Re 13.0%. In a year of
+hikes the DAX’s best large-cap trade was the one that collects premiums and invests them.
+Exhibit 4. SAP, Siemens, Allianz, Rheinmetall and Mercedes-Benz in 2026 (30 December 2025 = 100)
+
+SAP −16.1%
+on 29 Jan
+
+Allianz
+
+Siemens
+
+SAP
+
+Mercedes-Benz
+
+Solvency II
+219%
+
+Rheinmetall
+124
+
+120
+
+111
+
+100
+93
+
+80
+66
+
+60
+
+55
+
+Jan 2026
+
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Source: Yahoo Finance daily closes (Xetra), 30 December 2025 to 29 December 2026; rebased by Andra Markets. Price only.
+
+4.0 Rheinmetall, Deutsche Bank and the Carmakers
+RHM: 24 Jun
+−18.7%, 5 Nov
+−16.1%
+
+Orders and China
+
+Rheinmetall led the DAX in 2025 and has lost almost half its value in 2026. It fell 18.7% on 24 June
+when Berlin scrapped the F126 frigate programme it was expected to lead, and 16.1% on 5 November
+when it cut its guidance for the second time because the Boxer order and ammunition acceptance
+slipped; nine-month sales still rose 38% and operating profit 69% (Andra Markets 2026-393). The
+Arminius order for Boxers has not been signed. The shares are 24.3% above their low of 20 November
+and rose 3.2% on 28 December, the day of the US strike on Cuba (Andra Markets 2026-444); at about
+19 times next year’s expected earnings they are the cheapest of Europe’s large defence groups.
+Deutsche Bank earned a record €1.9 billion after tax in the third quarter, with profit before tax up 8%
+to €2.6 billion, a 10.6% return on tangible equity and a cost-income ratio of 62.4%. Down 6.2% this
+year, it trades at 0.98 times tangible book, the cheapest of the large euro banks (Andra Markets 2026411). Commerzbank, down 4.6%, waits for UniCredit and the meeting of 4 February.
+Exhibit B. The latest results of the DAX’s largest and most-watched members
+
+Company
+
+Period
+
+Headline
+
+Outlook or return
+
+SAP
+
+Q3 2026
+
+current cloud backlog +26%
+
+cloud revenue at top of €25.8-26.2bn
+
+Siemens
+
+FY to Sep 2026
+
+orders €108.2bn, +25%
+
+FY27 EPS pre-PPA €10.20-10.80
+
+Allianz
+
+9M 2026
+
+op. profit €14.1bn, +7.8%
+
+2026 up to ≈ €18.6bn
+
+Deutsche Bank
+
+Q3 2026
+
+pre-tax €2.6bn, +8%; RoTE 10.6%
+
+CET1 14.0%
+
+Rheinmetall
+
+9M 2026
+
+sales +38%; op. profit +69%
+
+guidance cut twice
+
+Volkswagen
+
+Q3 2026
+
+operating loss ≈ €5.8bn
+
+2026 margin up to 1%
+
+Mercedes-Benz
+
+Q3 2026
+
+EBIT €1.77bn
+
+2026 guidance lowered
+
+BMW
+
+Q3 2026
+
+auto EBIT €901m, −39.7%
+
+auto margin −0.5% to +0.5%
+
+Sources: Siemens press release of 12 November 2026 and Allianz announcement of 11 November 2026, read at source; SAP as in Andra
+Markets 2026-398 (Form 6-K via SEC EDGAR); Deutsche Bank release of 28 October 2026 as summarised by the press, CET1 from
+Andra Markets 2026-411; Rheinmetall as in Andra Markets 2026-393; Volkswagen, Mercedes-Benz and BMW third-quarter figures from
+trade press (just-auto, Automotive World, AM Online). Secondary where not a company document.
+
+VW: Porsche
+write-down
+€6.4bn
+
+The carmakers had the year Germany feared. Volkswagen made an operating loss of about €5.8 billion
+in the third quarter, mostly a €6.4 billion write-down of Porsche goodwill, and cut its 2026 operating
+margin to up to 1%; BMW’s car division earned €901 million, 39.7% less, and now expects a margin
+between −0.5% and +0.5%; Mercedes-Benz lowered its guidance again because China shows no sign
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DAX IN 2026
+
+4 OF 6
+
+DB: 0.98x
+tangible book
+
+of improving. Trade reports put the three groups’ Chinese sales down about a third in the quarter. The
+shares have turned since our report of 14 December. That day Barclays raised the European car sector
+to neutral for 2027, naming Volkswagen its top pick and BMW for the strongest balance sheet, and
+they rose another 2.5% to 3.3% on 21 December; BMW is up 6.3% and Mercedes 6.2% since. The
+sector is cheap and unloved, but China has not stopped falling.
+
+5.0 German Spending and Earnings
+2027 budget:
+€555.94bn
+
+Defence money arrives; profits did not grow
+
+The stimulus is real and slow, as we wrote on 14 December (Andra Markets 2026-247). The 2027
+budget spends €555.94 billion and borrows about €210.4 billion once the special funds are counted,
+and defence rises to €139.4 billion from €82.7 billion; the Bundesbank expects German growth of
+1.0% this year and 1.1% next, with inflation of 3.2% (Andra Markets 2026-381). Little of it reached
+the index’s earnings in 2026. DAX companies’ third-quarter profits rose 2% on a year earlier, Deutsche
+Bank’s strategists counted, and 14% without the carmakers. The money shows instead in the price of
+the Bund: the ten-year yield rose to 3.40% on Tuesday from 3.18% on 14 December, and the two-year
+to 3.10%. For 2027 Deutsche Bank expects DAX earnings to grow 14.4%, more than the S&P 500’s
+12.7%, as the car losses stop and defence and infrastructure orders turn into sales. The year’s gain
+came from the multiple and the insurers, not from Berlin’s money, and 2027 has to be the year the
+money shows up in profits.
+
+6.0 Valuation
+
+Near its average, a premium to Paris
+
+Exhibit C. Forward price-to-earnings ratios of the main markets and selected members, late 2026 (times)
+
+Market or company
+
+Multiple Date
+
+Basis
+
+DAX
+
+14.3x end-Nov
+
+forward earnings, Siblis
+
+Amsterdam (AEX)
+
+14.4x mid-Nov
+
+forward earnings, Beursgenoten
+
+CAC 40
+
+13.4x end-Nov
+
+forward earnings, Siblis
+
+FTSE 100
+
+11.5x end-Nov
+
+forward earnings, Siblis
+
+US large caps
+
+17.6x end-Nov
+
+forward earnings, Siblis
+
+SAP
+
+≈ 28x 29 Dec
+
+last four quarters, non-IFRS
+
+Siemens
+
+≈ 25x 29 Dec
+
+FY2027 EPS guidance midpoint
+
+Rheinmetall
+
+≈ 19x 29 Dec
+
+next year’s consensus
+
+Deutsche Bank
+
+0.98x 29 Dec
+
+tangible book value
+
+Sources: Siblis Research and Beursgenoten as reported in Andra Markets 2026-313 and 2026-409; SAP from Andra Markets 2026-398
+(€6.82 of non-IFRS earnings per share); Siemens guidance of 12 November 2026; Rheinmetall’s 17.8 times of 23 December (Andra
+Markets 2026-393) moved to Tuesday’s price; Deutsche Bank tangible book of €31.67 from Andra Markets 2026-411. Measures differ in
+basis and date and are not directly comparable.
+
+targets
+27,500-28,800
+
+At about 14 times forward earnings at the end of November, and a little more after December’s rally,
+the DAX is close to its long-term average, a point above Paris and three below Wall Street. Germany’s
+regional banks wrote in December that the valuation headwind is largely gone because earnings rose
+faster than prices. The multiple hides the split: SAP at about 28 times and Siemens at 25 are priced for
+growth, while the carmakers trade on depressed earnings and Deutsche Bank below its book. Bank
+strategists’ targets for the end of 2027 run from 27,500 to 28,800, Deutsche Bank’s and DWS’s, 7% to
+12% above where they started, Börsen-Zeitung reported on 21 December; Berenberg gives no target
+and argues that after this year’s upgrades the bar for positive surprises is high.
+
+7.0 Our Reading and the Outlook
+keep Allianz,
+Siemens; add SAP
+
+Keep the payers, buy SAP, wait for orders
+
+We start 2027 where our German report of 14 December ended: prefer what the state and the rate cycle
+pay for to the exporters waiting for China (Andra Markets 2026-247). Allianz has record earnings, a
+completed €2.5 billion buyback and a balance sheet that gains from higher yields. Siemens has the
+order book for 9% to 11% growth and pays out its cash. SAP is the one heavyweight that has become
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+14 Dec:
+Barclays turns
+neutral
+
+THE DAX IN 2026
+
+5 OF 6
+
+Q3 DAX profits
++2%; ex-autos
++14%
+
+cheaper while its backlog grew; we would add before its January results, with the risk that the fourthquarter guide disappoints again. We would wait for the Arminius contract before Rheinmetall, and for a
+quarter in which Chinese sales stop falling before the carmakers, whose December rally rests on an
+analyst upgrade rather than on numbers. Deutsche Bank below book is the value case.
+Exhibit D. The calendar for German equities
+
+Date
+
+Event
+
+Why it matters
+
+30 Dec
+
+Last Xetra session of 2026
+
+the year’s final close
+
+11 Jan
+
+Industrial production, November
+
+after October’s −2.8%
+
+Late Jan
+
+SAP Q4 results and 2027 outlook
+
+the backlog guide, again
+
+Late Jan
+
+Deutsche Bank Q4 results
+
+payout above 14% CET1
+
+4 Feb
+
+ECB decision; Commerzbank meeting
+
+a fourth hike; UniCredit
+
+February
+
+Siemens Q1, Allianz full year
+
+orders and the 2027 target
+
+11 Mar
+
+Rheinmetall full-year results
+
+orders and cash flow
+
+wait: RHM,
+carmakers
+
+Sources: Andra Markets 2026-247, 2026-393 and 2026-411; European Central Bank; Deutsche Börse (Xetra calendar). Dates marked by
+month, early, mid or late are estimates based on 2026 timing.
+
+since 23 Dec:
+DAX +0.7%,
+RHM +4.6%
+
+Since the closes of 23 December used in our reports on defence, software, banks and the euro area, the
+DAX has added 0.7% in two sessions. Rheinmetall rose 4.6%, most of it on the day of the strike on
+Cuba, Commerzbank 2.9% and SAP 1.8%, while the carmakers gave back a little; the ten-year Bund
+yield rose eight basis points to 3.40% and the euro eased to $1.068. None of it changes the readings of
+those reports (Andra Markets 2026-381, 2026-393, 2026-398 and 2026-411).
+Three things would change our reading. A signed Arminius contract and a quarter of positive cash flow
+would make Rheinmetall the cheapest way to own Germany’s rearmament. A fourth ECB hike in
+February with the Bund above 3.5% would help the insurers less than it hurts the rest of the index, and
+a ceasefire in Ukraine would hit the defence names for days. And a Chinese stimulus aimed at
+households would turn the carmakers, the cheapest part of the DAX, fastest. The last is the one to
+watch: in 2026 the carmakers and Rheinmetall together cost the index several points, and in 2027 a
+recovery in China is worth more to the carmakers than Berlin’s budget.
+
+reading: the dax rose on insurers, exchanges and utilities, not on berlin’s
+money. keep allianz and siemens, add sap, wait for orders before
+rheinmetall and for china before the carmakers
+Methodology and Source Notes
+Method. Index and share prices are Yahoo Finance closes (Xetra) to Tuesday 29 December 2026, price only for shares; the DAX and
+MDAX are performance indices. Year-to-date figures run from 30 December 2025, the last Xetra session of that year. The DAX in
+dollars uses Yahoo’s EURUSD=X rate. Bund yields are the Bundesbank’s daily term-structure estimates. Siemens’ fiscal 2026 release
+and Allianz’s announcement were read at source; SAP is as read in Andra Markets 2026-398 from its SEC filings. Secondary, not
+checked against the original: the index weights (iShares holdings via aktiencheck.de), the count of members up on the year (Deutsche
+Börse’s news service), Deutsche Bank’s third quarter and the strategists’ earnings figures and targets (press and Börsen-Zeitung),
+Allianz’s third-quarter detail (insurance press), the carmakers’ results (trade press), Barclays’ sector call (dpa-AFX via Deutsche
+Börse), Bayer’s ruling and share move (Bayer, Bloomberg Law), the ceasefire day (Sharecast, Deutsche Börse) and the forward
+multiples (Siblis Research and Beursgenoten via earlier Andra Markets reports). Contributions to the index are not computed, because
+only the five largest weights were available. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Deutsche Bundesbank; Siemens; Allianz; SAP; Deutsche Bank; Rheinmetall; Volkswagen;
+Mercedes-Benz; BMW; Bayer; Deutsche Börse; Börsen-Zeitung; aktiencheck.de; Andra Markets 2026-247, 2026-291, 2026-313,
+2026-381, 2026-393, 2026-398, 2026-409, 2026-411 and 2026-444.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE DAX IN 2026
+
+6 OF 6
+
+what would
+change it

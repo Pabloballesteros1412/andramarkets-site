@@ -1,0 +1,955 @@
+Andra Markets · Global Markets Research
+Asian Equities · Hong Kong
+
+Thematic Research
+
+Report No. 2026-476 · Wednesday, 30 December 2026
+
+Equity Strategy · The Hang Seng, its platforms and chips, listings, mainland buying, property, banks and the price,
+closes of Tuesday 29 December
+
+The Hang Seng in 2026: Record
+Listings, Falling Platforms
+Hong Kong had its best year for new listings since 2010 and one of its worst for the
+companies already listed. Tencent and Alibaba lost more than 40% as investors turned on
+China’s AI spending, while the state banks rose by a third and mainland savers kept
+buying. This report reads the index, tech and AI, listings, southbound flows, property, the
+banks and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Hang Seng closed on Tuesday 29 December at 22,496.09, down 12.2% this
+
+IPOs: most
+since 2010
+
+year and 19.6% below the record of 27,968.09 it set on 29 January; it fell 8.6% in the fourth quarter
+alone. The Hang Seng China Enterprises index is down 14.2% and the Hang Seng Tech index about
+36%, while the Nikkei rose 20.7%, the Kospi 24.3% and the S&P 500 8.0%. Alibaba and Tencent,
+down 43.3% and 41.9%, took about 3.5 and 3.4 points off the index between them; China Construction
+Bank, up 37.0%, added 1.6. Hong Kong raised more than HK$410 billion in listings, the most since
+2010, but nine of the ten largest trade below their offer price. Mainland investors bought a net
+HK$184.6 billion through Stock Connect from June. At about 12.8 times trailing earnings and a 3.2%
+yield, Hong Kong is cheap because its largest companies are spending their cash on AI. We prefer the
+state banks and the cash-rich landlords to the platforms, and would buy the platforms only on proof
+that the spending earns.
+Hang Seng, 29 Dec close
+
+Hang Seng Tech
+
+22,496
+
+≈ −36%
+
+−12.2% YTD to 29 Dec;
+record 27,968 on 29 Jan
+
+about 3,513 on 29 Dec;
+HSCEI −14.2%
+
+HSI −12.2%,
+HS Tech ≈ −36%
+
+southbound
+HK$184.6bn
+
+Southbound, 1 Jun to 29
+Dec
+
+Trailing P/E; dividend
+
+HK$184.6bn
+
+12.8x; 3.2%
+
+net buying via Stock
+Connect (HKEX)
+
+Hang Seng Indexes, 30 Nov
+
+yield
+
+Exhibit 1. The Hang Seng index since January 2025, and its distance from its running closing high below (%)
+
+29 Jan:
+27,968
+record
+
+Hang Seng (R1) 22,496
+27,500
+25,000
+22,496
+22,500
+
+20,000
+0
+
+Below the running closing high (%)
+
+−10
+−20
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE ^HSI, DAILY, 02JAN2025-29DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the Hang Seng index (^HSI), 2 January 2025 to 29 December 2026. Lower panel: Andra Markets
+arithmetic against the highest close to date; the record is 27,968.09 on 29 January 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HANG SENG IN 2026
+
+1 OF 6
+
+17 Dec low
+21,873
+
+1.0 The Year: A January Top
+Q4: −8.6%
+
+Asia rose, Hong Kong fell
+
+The Hang Seng began the year at 25,630.54 after a 27.8% gain in 2025 and made its high within a
+month, 27,968.09 on 29 January. It stood at 24,613.27 at the end of September, lost 8.6% in the fourth
+quarter and closed at its low for the year, 21,872.67, on 17 December. It is the only large market in
+Asia to fall. Tokyo, Seoul and Taipei rose with the chipmakers and the memory makers that sell to the
+AI build-out; Hong Kong lists the Chinese companies that are paying for it, and investors decided that
+the spending would not earn soon. The year’s loss is almost all in the platforms: Alibaba, Tencent,
+Xiaomi and Meituan alone took about 9.5 points off the index. Our report of 22 December (Andra
+Markets 2026-290) used the close of Monday 21 December, when the index stood at 22,214.80 and
+was down 13.3%; it has gained 1.3% since, despite a 1.4% fall on Monday 28 December, when chip
+and AI shares sold off again and the Hang Seng Tech index lost 3.5%.
+
+since 21 Dec:
++1.3%
+
+Exhibit 2. The Hang Seng, the HSCEI and Hang Seng Tech against Tokyo, Seoul and New York in 2026 (end-2025 =
+100)
+Hang Seng
+
+HSCEI
+
+Hang Seng Tech (ETF)
+
+Nikkei 225
+
+Kospi
+
+Kospi 124,
+HS Tech 64
+
+S&P 500
+
+200
+175
+150
+124
+121
+108
+
+125
+100
+
+88
+86
+
+75
+
+64
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for ^HSI, ^HSCE, the CSOP Hang Seng Tech ETF (3033.HK, a proxy for the Hang Seng Tech index),
+^N225, ^KS11 and ^GSPC, last close of 2025 to 29 December 2026; rebased by Andra Markets. Price indices.
+
+2.0 Who Moved the Index
+CCB +37.0%,
+Tencent −41.9%
+
+Platforms down, state banks up
+
+The index is three markets in one. On Hang Seng Indexes’ count for 30 November, Tencent is 7.20% of
+it, HSBC 7.19% and Alibaba 7.13%, each held near the 8% cap, followed by China Construction Bank
+at 6.36%, AIA at 5.00% and ICBC at 4.13%. Weighting each member by its November share carried
+back to the start of the year, capped at 8%, Alibaba took about 3.5 points off the index and Tencent 3.4,
+Xiaomi 1.6, Meituan 1.1, BYD 0.8 and SMIC 0.8. The state banks did the opposite: CCB added about
+1.6 points, ICBC 0.9 and Bank of China 0.7. Health care and exporters did the rest: BeOne rose 51.5%,
+WuXi Biologics 63.5%, WuXi AppTec 104.0%, Techtronic 52.9% and Lenovo 112.9%. The fourth
+quarter added a second loser: HSBC, up 36% by August, has lost 21.6% since September in the global
+sell-off of banks, about 1.8 points of the index’s fall in the quarter.
+Exhibit 3. Estimated contribution of the largest gainers and losers to the Hang Seng’s 12.2% fall in 2026 (index
+percentage points)
+
+HSBC −21.6%
+since Sep
+
++1.6
+
+CCB
+ICBC
+Bank of China
+BeOne Medicines
+WuXi Biologics
+Lenovo
+Techtronic
+WuXi AppTec
+Trip.com
+Ping An
+Baidu
+SMIC
+BYD
+Meituan
+Xiaomi
+Tencent
+Alibaba
+
++0.8
++0.7
++0.7
++0.5
++0.5
++0.4
++0.3
+−0.5
+−0.5
+−0.7
+−0.8
+−0.8
+−1.1
+
+two platforms:
+−6.8 pts
+
+−1.6
+−3.4
+−3.5
+
+−4.0
+
+−3.0
+
+−2.0
+
+−1.0
+
+0.0
+
++1.0
+
++2.0
+
+Sources: Hang Seng Indexes weights at 30 November 2026, carried back to 31 December 2025 by each share’s price change relative to
+the index and capped at 8%, and Yahoo Finance closes to 29 December 2026. Weight times price change; it ignores the quarterly reviews
+and the members outside the fifty largest. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HANG SENG IN 2026
+
+2 OF 6
+
+Exhibit A. The heavyweights
+
+Company
+
+Weight
+
+End-2025
+
+29 Dec
+
+YTD
+
+Since 30 Sep
+
+Tencent
+
+7.20%
+
+599.00
+
+348.20
+
+−41.9%
+
+−19.2%
+
+HSBC
+
+7.19%
+
+122.20
+
+123.90
+
++1.4%
+
+−21.6%
+
+Alibaba
+
+7.13%
+
+142.80
+
+80.90
+
+−43.3%
+
+−24.1%
+
+CCB
+
+6.36%
+
+7.67
+
+10.51
+
++37.0%
+
++7.0%
+
+AIA
+
+5.00%
+
+80.10
+
+73.15
+
+−8.7%
+
+−0.6%
+
+ICBC
+
+4.13%
+
+6.24
+
+8.01
+
++28.4%
+
++3.9%
+
+China Mobile
+
+3.14%
+
+81.70
+
+79.30
+
+−2.9%
+
+−0.2%
+
+Xiaomi
+
+3.14%
+
+39.20
+
+23.98
+
+−38.8%
+
+−5.0%
+
+HKEX
+
+2.91%
+
+407.80
+
+357.40
+
+−12.4%
+
+−7.8%
+
+95 members
+
+25,630.54
+
+22,496.09
+
+−12.2%
+
+−8.6%
+
+Hang Seng index
+
+Sources: Hang Seng Indexes, Hang Seng Index factsheet at 30 November 2026 (weights); prices in HK$; Yahoo Finance closes (HKEX),
+31 December 2025 to 29 December 2026. Price only. Andra Markets arithmetic.
+
+Exhibit 4. Twenty-five Hang Seng members in 2026, with the index and Hang Seng Tech (% change, end-2025 to 29
+December)
+
+WuXi Biologics
+Techtronic
+BeOne Medicines
+Bank of China
+CCB
+ICBC
+CK Hutchison
+PetroChina
+BOC Hong Kong
+CNOOC
+China Merchants Bank
+HSBC
+China Mobile
+JD.com
+AIA
+Hang Seng index
+HKEX
+China Life
+NetEase
+Ping An
+Meituan
+HS Tech (ETF)
+Xiaomi
+SMIC
+BYD
+Tencent
+Alibaba
+
+−33.1%
+−36.1%
+−38.8%
+−41.0%
+−41.4%
+−41.9%
+−43.3%
+
+−40.0%
+
+−2.9%
+−3.8%
+−8.7%
+−12.2%
+−12.4%
+−15.6%
+−18.9%
+−20.6%
+
+−20.0%
+
++3.9%
++2.7%
++1.4%
+
+0.0%
+
++37.1%
++37.0%
++28.4%
++22.3%
++17.7%
++14.6%
+
++20.0%
+
++40.0%
+
++52.9%
++51.5%
+
++63.5%
+
+state banks
++28% to +37%
+
+platforms
+−33% to −43%
+
++60.0%
+
+Source: Yahoo Finance closes (HKEX), 31 December 2025 to 29 December 2026. Price only. Members are the largest by index weight at
+30 November 2026, with WuXi Biologics, Techtronic and BeOne added; Hang Seng Tech is the CSOP ETF (3033.HK). Andra Markets
+arithmetic.
+
+3.0 Tech and AI: The Spending Year
+Tencent capex
+RMB81.4bn
+
+Capex in, cash out
+
+China’s platforms are spending as their American peers did, without the American valuations to carry
+it. Tencent’s capital spending reached RMB81.4 billion and its free cash flow turned negative, at minus
+RMB69.1 billion, while Alibaba sold HK$80 billion of shares to fund its AI and cloud plans (Andra
+Markets 2026-244); Tencent’s HK$32.4 billion buyback did not stop its shares falling to HK$334.40
+on 4 December. Kuaishou, whose revenue fell 11.1% in the third quarter while its research spending
+rose 41.9%, is down 65.3%; Baidu 55.2%, at its year low on Tuesday. The chips fell with them: SMIC
+is 41.0% lower and 52.9% below its June high, as Washington moved to tighten export controls. A bill
+passed by the House by 331 votes to none, which requires allies to align their controls within 150 days
+and ends the servicing of chip tools in China, becomes law on 1 January without the President’s
+signature: on 27 December Mr Trump said he would not sign it, since it ‘does serious damage to our
+relationship with China’, but would let it pass. In the next session, on Monday, the Hang Seng Tech
+index fell 3.5%, with SMIC down 5.6%, Hua Hong 6.4% and the January AI debutants Z.AI and
+MiniMax 19.3% and 11.1%, The Standard reported. The platforms are cheap, but their cash is going
+into data centres, and the market will not pay for that until it sees revenue from it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HANG SENG IN 2026
+
+3 OF 6
+
+28 Dec:
+HS Tech −3.5%
+
+4.0 Listings and IPOs
+9 of 10 largest
+below issue
+
+Most money since 2010
+
+Hong Kong had its best year for new listings since 2010. HKEX counted 130 listings raising
+HK$410.3 billion in eleven months (Andra Markets 2026-290 and 2026-386); KPMG puts the full year
+above HK$410 billion, about 45% more than in 2025 and second in the world, with seven deals above
+HK$10 billion and about 40 mainland companies adding a Hong Kong line to their A shares, which
+raised two thirds of the money. Twenty-one pre-profit technology companies listed under Chapter 18C
+and raised HK$38 billion, and 663 applications were waiting. What is new since our IPO report is the
+reckoning: Bloomberg counts US$52.8 billion raised, the most since 2010, and nine of the ten largest
+deals trading below their offer price; fourth-quarter new share sales were just over US$3 billion, and
+six small deals raising HK$3.15 billion filled the last week. Supply has met a falling market, and
+KPMG expects fewer proceeds in 2027, about HK$300 billion from 130 to 150 listings.
+Exhibit B. Hong Kong’s listings year
+
+Measure
+
+2026 Source
+
+Listings, Jan-Nov
+
+130 HKEX via Andra Markets 2026-290
+
+IPO proceeds, Jan-Nov
+
+HK$410.3bn HKEX via Andra Markets 2026-290
+
+IPO proceeds, full year (est.)
+
+> HK$410bn, ≈ +45% KPMG (9 Dec)
+
+IPO proceeds, full year
+
+US$52.8bn Bloomberg (28 Dec)
+
+Deals above HK$10bn
+
+7 KPMG
+
+Chapter 18C listings; proceeds
+
+21; HK$38bn KPMG
+
+Ten largest below offer price
+
+9 Bloomberg
+
+Largest: Zhongji InnoLight
+
+HK$61.4bn Andra Markets 2026-290
+
+Applications pending
+
+663 KPMG
+
+2027 forecast
+
+130-150 listings; ≈ HK$300bn KPMG
+
+Sources: HKEX as reported in Andra Markets 2026-290; KPMG as reported by The Standard (9 December 2026); Bloomberg as reported
+by The Edge (28 December 2026). Secondary sources; full-year counts are estimates until HKEX publishes.
+
+5.0 Southbound: The Mainland Buys
+
+HK$184.6 billion since June
+
+Exhibit 5. Net southbound buying of Hong Kong shares through Stock Connect, by month, June to 29 December 2026
+(HK$ billion)
++62.9
+
++60.8
+
+60.0
+40.0
+
++27.1
+
++21.7
+
+20.0
+
+Oct: the
+only month
+of selling
+
++26.2
+
++10.4
+
+0.0
+−20.0
+−24.4
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Source: HKEX Stock Connect daily statistics, Shanghai and Shenzhen southbound buy turnover less sell turnover, 1 June to 29 December
+2026, read at source; three days (30 October, 23 and 27 November) could not be read and are missing. Andra Markets arithmetic.
+
+since 21 Dec:
+−HK$5.5bn
+
+Mainland investors were the steady buyers. On HKEX’s daily figures they bought a net
+HK$184.6 billion from June to Tuesday, on 144 readable days, with July and September the heaviest
+months and October the only one of net selling, when the index fell 5.4%. Our December report put the
+figure at HK$178 billion to 21 December; the difference is three days it left out (3 July, 3 and 16
+December, together HK$12.3 billion), less HK$5.5 billion of net selling in the five sessions since.
+Before June they had bought about HK$188.7 billion by 9 March alone, China Daily reported. The
+Securities and Futures Commission says southbound trades were 21.4% of Hong Kong’s turnover from
+January to November. ETF Connect turnover alone reached HK$995 billion. Mainland money set a
+floor, not a direction: it bought through the October fall and still the index lost 8.6% in the quarter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HANG SENG IN 2026
+
+4 OF 6
+
+21.4% of
+turnover
+
+6.0 Property and the Banks
+1M HIBOR
+3.97%
+
+HIBOR, landlords and the state lenders
+
+Hong Kong’s property shares split by balance sheet, as we found on 24 December (Andra Markets
+2026-420). One-month HIBOR fixed at 3.97% on Tuesday, the HKMA’s figures show, down from
+4.15% on 23 December and against 3.08% at the end of 2025; the base rate is 4.50%. CK Asset, with
+net cash, is up 29.8% and Sun Hung Kai 13.4%, while New World, raising HK$24.9 billion at
+HK$0.90 a share, has lost 57.4%. The mainland developers are worse: Longfor is down 61.1%, China
+Overseas Land 10.7% and China Resources Land 3.7%. The banks are the other face of the same
+market. CCB, ICBC and Bank of China rose 28% to 37% to near their November highs; BOC Hong
+Kong is up 14.6%. HSBC is up only 1.4% after taking Hang Seng Bank private, and from January it
+will carry its Bank of Communications stake at fair value, cutting equity by $8.5 billion with no effect
+on CET1 (Andra Markets 2026-410). Credit losses in commercial property are the risk the banks share
+with the landlords.
+
+New World
+−57.4%
+
+Exhibit C. Landlords, developers and banks in 2026
+
+Company
+
+31 Dec 2025 (HK$)
+
+29 Dec 2026 (HK$)
+
+YTD to 29 Dec
+
+Since 30 Sep
+
+CK Asset
+
+39.38
+
+51.10
+
++29.8%
+
++9.3%
+
+Sun Hung Kai Properties
+
+94.35
+
+107.00
+
++13.4%
+
+−1.4%
+
+Henderson Land
+
+28.14
+
+28.80
+
++2.3%
+
++7.7%
+
+New World Development
+
+7.19
+
+3.06
+
+−57.4%
+
+−49.4%
+
+China Overseas Land
+
+12.25
+
+10.94
+
+−10.7%
+
+−16.9%
+
+Longfor
+
+8.54
+
+3.33
+
+−61.1%
+
+−41.7%
+
+China Construction Bank
+
+7.67
+
+10.51
+
++37.0%
+
++7.0%
+
+BOC Hong Kong
+
+39.26
+
+44.98
+
++14.6%
+
+−13.9%
+
+HSBC
+
+122.20
+
+123.90
+
++1.4%
+
+−21.6%
+
+Sources: Yahoo Finance closes (HKEX), 31 December 2025 to 29 December 2026; HKMA daily interbank figures for HIBOR (29
+December), read at source; Andra Markets 2026-410 and 2026-420. Price only. Andra Markets arithmetic.
+
+7.0 Valuation, Reading and Outlook
+
+Cheap for a reason
+
+Exhibit D. What Hong Kong costs
+
+Market
+
+Measure
+
+Value Source
+
+Hang Seng
+
+trailing P/E, 30 Nov
+
+12.82x Hang Seng Indexes
+
+Hang Seng
+
+dividend yield, 30 Nov
+
+3.19% Hang Seng Indexes
+
+Hang Seng
+
+trailing / forward P/E, end-Nov
+
+Hang Seng
+
+trailing P/E at 29 Dec close
+
+US large caps
+
+forward P/E, end-Nov
+
+17.6x Siblis Research
+
+HSBC
+
+price to tangible book
+
+1.66x Andra Markets 2026-410
+
+11.7x / 9.6x Siblis Research
+≈ 12.6x Andra Markets
+
+Sources: Hang Seng Index factsheet (30 November 2026); Siblis Research as reported in Andra Markets 2026-290 and 2026-313; the 29
+December figure scales the factsheet multiple by the index’s 1.8% fall since 30 November. The two trailing measures differ in method.
+
+banks and
+landlords over
+platforms
+
+The index has fallen faster than its earnings, so it is cheaper: about 12.6 times trailing earnings on the
+index provider’s measure at Tuesday’s close and 9.6 times forward on Siblis’s, against 17.6 for US
+large caps. Cheap is not the same as wrong: the discount is the price of the platforms’ spending and of
+a property market that has not turned. Nor is the fall a currency story: the yuan has risen 4.2% against
+the dollar this year, to 6.705, and the Hong Kong dollar, at 7.838, has stayed inside its band while
+HIBOR followed the Fed up. We keep the view of our December report. We prefer the state banks and
+the landlords with net cash, which pay steady dividends and are what the mainland buys, to the
+platforms, and we would buy Tencent and Alibaba only when capital spending starts to show up as
+cloud revenue and the cash outflow narrows. The near-term risks are Washington’s chip law, in force
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HANG SENG IN 2026
+
+5 OF 6
+
+risk: chip law,
+truce 10 Jan
+
+from 1 January, and the end of the US-China truce on 10 January; the upside is a household package at
+the NPC in March.
+Exhibit E. The calendar for Hong Kong equities
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan
+
+US chip export law takes effect, unsigned
+
+SMIC, Hua Hong, the AI names
+
+10 Jan
+
+US-China truce and affiliates-rule pause end
+
+tariffs, listings, chips
+
+Late Feb
+
+HSBC and HKEX full-year results
+
+BoCom at fair value; listing fees
+
+Late Feb
+
+Hang Seng quarterly review results
+
+weights after the platforms’ fall
+
+Early Mar
+
+National People’s Congress
+
+growth target; household support
+
+Mid-Mar
+
+Tencent and Alibaba results
+
+capex and free cash flow
+
+Sources: Andra Markets 2026-290 (truce and NPC dates) and 2026-410 (HSBC results, 23 February); the US bill as reported by NBC
+News and AP (27 December, secondary). Dates marked by month are estimates based on 2026 timing; Alibaba reports its December
+quarter in February.
+
+What is new since our December report is small but pointed: the index has gained 1.3%, the chip bill
+will become law on 1 January without the President’s signature, mainland buyers have sold a net
+HK$5.5 billion over the holidays and one-month HIBOR has eased to 3.97%. Our December scenarios
+into the NPC still stand (Andra Markets 2026-290): 21,500 to 24,500 if the truce is extended and
+Beijing’s budget is modest, which we put at even odds; 24,500 to 27,000 on a household package; and
+19,000 to 21,500 if the truce lapses and chip controls widen. At 22,496 the index sits in the lower half
+of the central range, and the chip law makes the third case more likely than it was a week ago. Three
+things would change our reading. A chip law applied broadly, with allies aligned inside 150 days,
+would hit SMIC, Hua Hong and the AI listings again and reach the platforms’ data centres. A truce that
+lapses on 10 January without an extension would bring back tariffs and the threat to US listings. And a
+household package at the NPC large enough to lift spending would favour the platforms and Meituan
+over the banks. The first two are weeks away: in 2026 Hong Kong raised a record amount from new
+companies while its largest old ones fell, and in January Washington decides how much of the AI trade
+China may keep.
+
+reading: cheap at about 12.6 times earnings because its largest
+companies are spending their cash on ai. own the state banks and the
+net-cash landlords, buy the platforms only on proof
+Methodology and Source Notes
+Method. Index and share prices are Yahoo Finance closes (HKEX) to Tuesday 29 December 2026, price only; Hong Kong was closed
+on 25 December and traded a half day on 24 December. Yahoo has no history for the Hang Seng Tech index, so Exhibit 2 uses the
+CSOP Hang Seng Tech ETF (3033.HK), down 36.1%; the index’s close of about 3,512.6 is from Yahoo and its 2025 close of about
+5,515 from press reports, so its loss of about 36% is approximate. Weights are Hang Seng Indexes’ factsheet at 30 November 2026,
+read at source; contributions carry them back by relative price change, cap them at 8% and ignore the quarterly reviews. Southbound
+flows were read at source from HKEX’s daily files; three days could not be read. HIBOR is from the HKMA’s API. Secondary, not
+checked against the original: the IPO figures of KPMG, Deloitte and Bloomberg; HKEX’s eleven-month count (via 2026-290); the US
+chip bill and the President’s remarks (NBC News, CNBC and AP, 27 December); the 28 December sector moves (The Standard);
+southbound to 9 March (China Daily); the SFC’s turnover share; Kuaishou’s results; Siblis Research multiples. Data as of 30
+December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Hang Seng Indexes; HKEX; HKMA; SFC; KPMG; Bloomberg via The Edge; The Standard;
+China Daily; NBC News; CNBC; AP; Siblis Research; Andra Markets 2026-244, 2026-290, 2026-313, 2026-386, 2026-410 and 2026420.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE HANG SENG IN 2026
+
+6 OF 6
+
+what would
+change it

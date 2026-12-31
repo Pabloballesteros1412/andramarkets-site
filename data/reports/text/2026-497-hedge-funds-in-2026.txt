@@ -1,0 +1,941 @@
+Andra Markets · Global Markets Research
+Equities · Hedge Funds
+
+Thematic Research
+
+Report No. 2026-497 · Wednesday, 30 December 2026
+
+Sector Review · HFR indices, the multi-manager platforms, macro and quant, flows, fees and 13F positioning
+
+Hedge Funds in 2026: Macro
+Won, the Pods Stumbled
+Hedge funds will end 2026 with mid-single-digit gains, behind the S&P 500 again. Trend
+followers and macro traders profited from the Iran war and the jump in yields; stock
+pickers and several multi-manager platforms were caught by the AI reversal. Investors still
+added $124 billion, mostly to the largest firms.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. HFR’s Fund Weighted Composite was up 4.29% to the end of November after
+CTAs
++11.79%
+
+three losing months in a row, against 8.3% for the S&P 500 with dividends; the asset-weighted index
+was up 5.91%. Macro led: trend-following CTAs gained 11.79% and macro as a whole 6.66%, while
+technology funds had their worst month since 2008 in July. The platforms split: Citadel’s Wellington
+was up 15.3% and Point72 11.2%, Millennium 6.6%, and Balyasny was down 1.2% and has closed its
+flagship to new money. Capital reached a record $5.64 trillion in September, and firms above $5 billion
+took 92% of the $124.1 billion of new money. The 13F filings show two of the platforms trimming
+long stock and adding puts after July. We expect 2027 to reward macro and low-net books again, and
+the platforms’ costs to face more pressure than their inflows.
+HFRI Fund Weighted
+Composite, to 30 Nov
+
+HFRI Macro:
+Systematic/CTA, to 30
+Nov
+
++4.29%
+
++11.79%
+
+asset-weighted +5.91%;
+Nov −0.97% (est.)
+
+best of the main subindices; Nov −2.86%
+
+Industry capital, 30
+September
+
+Citadel Wellington / Balyasny,
+to 30 Nov
+
+$5.64tn
+
++15.3% / −1.2%
+
+a record; 9-month
+inflows $124.1bn (HFR)
+
+Millennium +6.6%, Point72
++11.2%
+
+Exhibit 1. Three listed windows on hedge funds against the S&P 500 in 2026, total return (31 December 2025 = 100),
+with the hedge fund VIP basket’s gap to the market below (points)
+MANAGED FUTURES 116
+
+S&P 500 109
+
+HF INDEX (QAI) 106
+
+HF VIP (GVIP) 102
+
+22 Jun: GVIP +23.8%
+
+120
+116
+
+110
+109
+106
+102
+
+100
+
+Iran war, March
+
+gap −10.8
+pts on
+24 Nov
+
+90
+
+GVIP minus S&P 500 (points)
+
+10
+0
+−10
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, ADJUSTED, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance adjusted daily closes, 31 December 2025 to 29 December 2026 (dividends reinvested). GVIP holds the stocks that
+appear most often among hedge funds’ top ten 13F holdings (Goldman Sachs); DBMF replicates managed-futures (CTA) returns; QAI
+replicates a broad hedge fund index. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HEDGE FUNDS IN 2026
+
+1 OF 6
+
+HFRI +4.29%
+S&P TR +8.3%
+to 30 Nov
+
+Balyasny
+closed to
+new money
+
+GVIP peaked
+22 June,
+the day
+momentum
+did
+
+1.0 The Year in the Indices
+Q2 +6.4%:
+best since
+Q4 2020
+
+A good first half, a poor autumn
+
+The year had two halves. Hedge funds gained 3.0% in January, lost 2.8% in March when the war with
+Iran sent oil up 40% in a fortnight, then made 6.4% in the second quarter, their best quarter since late
+2020, on record equity prices, SpaceX’s listing and a rally in AI stocks. HFR’s composite was up 7.6%
+at the end of June. From July it gave back about a third of that. The AI reversal cost 1.1% in July,
+August’s 1.7% gain was followed by losses of 0.7% in September, 1.4% in October and an estimated
+0.97% in November, the first run of three losing months since early 2025. That leaves the composite up
+4.29% to November against 8.3% for the S&P 500 with dividends, so hedge funds will trail the index
+for a third year unless December is unusually kind. The asset-weighted index, in which the largest
+funds count most, did better at 5.91%: size helped, and larger funds beat smaller ones again in the third
+quarter. About 60% of funds lost money in October and again in November.
+
+Sep, Oct,
+Nov: three
+losses
+
+Exhibit 2. HFRI Fund Weighted Composite by period in 2026, as first estimated (%)
++6.4%
+
+most of the
+year made
+in one
+quarter
+
+6.0%
++4.3%
+
+4.0%
+2.0%
+
++0.9%
+
+0.0%
+−0.6%
+−1.4%
+
+−2.0%
+Q1
+
+Q2
+
+Q3
+
+October
+
+−1.0%
+November
+
+January-November
+
+Source: HFR monthly and quarterly releases of 8 July, 7 August, 22 October, 6 November and 7 December 2026 (Q1 from the 8 April
+release via Hedgeweek; Q2 as restated on 7 August; Q3 from the 22 October release). Figures are HFR’s estimates at the time and are
+revised later; chained, they give +4.2% against the +4.29% HFR now reports.
+
+top decile
++31.6%,
+bottom −8.7%
+in Q2
+
+The average hides the widest spread of results in years. In the second quarter the best tenth of HFR’s
+funds gained an average of 31.6% and the worst tenth lost 8.7%, a gap of 40.3 points against 30.1 in
+the first quarter; over the year to June the gap was 86 points. By November it had narrowed to 17.7
+points a month, from 20.9 in October. Picking the right manager mattered more this year than picking
+the right strategy, which is the case for paying active fees and also the reason so few investors captured
+it. Regionally the year belonged to the Gulf and, late on, to India: HFR’s MENA index was up 18.7%
+by August and its India index rose 11.36% in November alone after losing 3.3% to August. Chinafocused funds lost 1.02% in November and Asia-focused funds including Japan 4.88%. The HFR
+Cryptocurrency index fell 13.1% in June and 15.5% in November.
+
+2.0 Strategies: Macro on Top
+CTA +15.7%
+to Sep,
++11.79%
+to Nov
+
+Yields and oil paid
+
+The year’s winners traded rates, oil and currencies rather than companies. Trend followers caught the
+March spike in oil, the summer surge in bond yields to 20-year highs and the ‘over-correlation’ of the
+two, as HFR’s Kenneth Heinz put it: the HFRI Systematic Diversified/CTA index was up 15.7% to
+September and macro as a whole 12.2%. Both gave back part of it in the autumn, when crowded
+positions in commodities and rates reversed after the midterms: macro lost 1.0% in October and 2.98%
+in November, CTAs 2.86%, and commodity funds 4.55%. Currency funds were the exception, up
+7.63% in November. Equity hedge funds had the opposite year. They led the first half with 9.6%, the
+technology index up 19.0%, then the AI reversal took the technology index down 7.0% in July, its
+worst month since January 2008, and fundamental growth funds lost 5.6% in October. Healthcare
+funds were the steady winner, up 6.1% in June and 5.36% in November. Relative value, hurt by the rise
+in yields, made about 3.6% by our arithmetic, led by yield-alternatives funds that were up 17.9% to
+August. Event-driven funds, about 4.2% on the same arithmetic, rode the record IPO market and
+accelerating mergers in the first half, gaining 7.4%, then lost ground as special-situations books fell
+4.4% in the third quarter. Long-volatility funds, a small corner, did their job in March, when HFR’s
+index rose 2.4% while the composite fell 2.8%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HEDGE FUNDS IN 2026
+
+2 OF 6
+
+Tech −7.0%
+in July:
+worst since
+Jan 2008
+
+Exhibit 3. HFRI strategy indices, January to November 2026, against the S&P 500 and the hedge fund VIP stocks
+(%)
++11.8%
+
+HFRI Macro: Systematic Diversified/CTA
+
++10.5%
+
+HFRI Macro, asset-weighted
++8.4%
+
+HFRI Macro: Currency
+
++8.3%
+
+S&P 500 total return (SPY)
++6.7%
+
+HFRI Macro (Total)
+
++5.9%
+
+HFRI Asset Weighted Composite
++4.3%
+
+HFRI Fund Weighted Composite
+HFRI Equity Hedge*
+
++4.3%
+
+HFRI Event-Driven*
+
++4.2%
++3.6%
+
+HFRI Relative Value*
+Goldman hedge fund VIP ETF (GVIP)
+
+only CTAs
+and macro
+beat the
+market
+
+−0.5%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
++10.0%
+
++12.0%
+
+Sources: HFR via Hedgeweek and HedgeCo (7-8 December estimates) for the composites and macro indices; *Equity Hedge, EventDriven and Relative Value chained by Andra Markets from HFR’s first-half, third-quarter, October and November estimates, which HFR
+does not publish year to date. SPY and GVIP total return to 30 November from Yahoo Finance.
+
+DBMF
++16.1%
+to 29 Dec
+
+The listed funds that copy these strategies tell the same story through 29 December. The managedfutures ETF DBMF returned 16.1% with dividends, almost twice the S&P 500’s 9.2%, while QAI,
+which tracks a broad hedge fund index, returned 5.6% and the iShares 60/40 fund AOR 4.9%. Among
+systematic managers the results were large in both directions: Singapore’s Quantedge was up 60% at
+the end of October and 45% after losing 9.4% in November, Citadel’s Tactical Trading fund was up
+29.9% and D.E. Shaw’s Composite 16% to October. Discretionary macro was harder. Taula, a macro
+fund backed by Millennium, was down 9.1% this year when Millennium took back about 30% of the
+$3 billion it had given it, Hedgeweek reported on 10 December, and Brazilian funds lost more than
+$3.2 billion to redemptions in November after Lula’s re-election caught them on the wrong side.
+
+3.0 The Platforms
+
+Citadel up, Balyasny down
+
+Exhibit A. The multi-manager platforms and other large funds in 2026: reported returns, net of fees (%)
+
+Fund
+
+July
+
+October
+
+November
+
+2026 to Nov
+
+2025
+
+Citadel Wellington
+
+n/a
+
++1.7
+
++0.1
+
++15.3
+
++10.2
+
+Citadel Tactical Trading
+
+n/a
+
+n/a
+
++2.3
+
++29.9
+
+n/a
+
+Point72
+
+−3.3
+
+n/a
+
++2.4
+
++11.2
+
++17.5
+
+Millennium
+
+−2.1
+
+−2.3
+
++0.9
+
++6.6
+
++10.5
+
+LMR multi-strategy
+
+−0.48
+
+n/a
+
++0.6
+
++5.7
+
+n/a
+
+Schonfeld Partners
+
+n/a
+
+n/a
+
++1.0
+
++5.2
+
+n/a
+
+Balyasny
+
+−1.5
+
+−3.4
+
++1.5
+
+−1.2
+
++16.7
+
+D.E. Shaw Composite
+
+n/a
+
++0.7
+
+n/a
+
++16 (to Oct)
+
++18.5
+
+Quantedge
+
++7.8
+
++7.2
+
+−9.4
+
++45
+
+n/a
+
+HFRI Fund Weighted Composite
+
+−1.1
+
+−1.4
+
+−0.97
+
++4.29
+
+n/a
+
+Sources: Bloomberg as reported by Hedgeweek (1 August, 6 November and 3 December 2026); Business Insider via Yahoo Finance for
+2025; HedgeCo for HFR. Fund returns come from people familiar with them and are not published by the firms; n/a means not reported.
+Point72’s July figure is from a single secondary source.
+
+Wellington
++15.3%; was
++10.2% in
+2025
+
+The multi-manager platforms, which run hundreds of teams under tight loss limits and are meant to
+make money in any market, did not all manage it. Citadel had the best year of the four: Wellington, its
+flagship, gained 1.7% in October while others lost and was up 15.3% to November, well above its
+10.2% of 2025, and in July Citadel bought most of the listed portfolio of Situational Awareness, the AI
+fund that had to sell under pressure from its lenders. Point72 was up 11.2% after gaining 2.4% in
+November. Millennium, the largest at about $92 billion, lost 2.1% in July and 2.3% in October and was
+up 6.6%. Balyasny lost 1.5% in July and 3.4% in October, was down 1.2% for the year to November
+after 16.7% in 2025, and on 20 November told investors its $37 billion firm would take no new money
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HEDGE FUNDS IN 2026
+
+3 OF 6
+
+Quantedge
++45%; Taula
+−9.1%
+
+for the foreseeable future. The Wall Street Journal reported on 28 December that Hudson Bay and
+Walleye also had unusual losses, and Walleye has returned part of its capital. The common thread was
+crowding: when AI stocks reversed, many pods held the same names, and diversification across teams
+failed when it was most needed.
+
+Citadel
+costs $4.5bn
+in 2025
+
+The platforms’ model is expensive, and a weaker year shows it. Besides management and performance
+fees they pass their costs through to investors, above all the pay of portfolio managers. Bond
+documents showed the operating costs charged to Citadel’s three flagship funds rose 4% to nearly $4.5
+billion in 2025, about $3.8 billion of it pay, against net investment gains of $11.1 billion. BNP Paribas
+estimated that investors kept 41 cents of each dollar the platforms earned in 2023, against 54 cents in
+2021, and Hedgeweek reported that investors in Jain Global kept less than 4% of a mid-teens gross
+return last year. In a year of 15% returns the costs are tolerated; in a year of 6% they are the story. Pay
+for talent keeps rising: Citadel launched $150,000 PhD fellowships this month, and Millennium signed
+a multi-year deal with OpenAI to use AI across the firm.
+
+4.0 Flows and Fees
+
+Millennium
+−2.1% Jul,
+−2.3% Oct
+
+Jain: midteens gross,
+< 4% net
+
+The big get bigger
+
+Exhibit B. Hedge fund industry capital, flows and fees in 2026
+
+Measure
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026 Source
+
+Total capital, end of quarter
+
+≈ $5.19tn*
+
+$5.6tn
+
+$5.64tn HFR
+
+Net investor inflows
+
+≈ $44.4bn*
+
+$45.2bn
+
+$34.5bn HFR
+
+n/a
+
++$364bn
+
+−$27.4bn HFR
+
+≈ $39.0bn*
+
+$38.1bn
+
+$36.6bn HFR
+
+Multi-strategy RV assets
+
+n/a
+
+$880bn
+
+$900bn (record) HFR
+
+Macro assets
+
+n/a
+
+$857.5bn
+
+$897.4bn HFR
+
+166 / 129
+
+100 / 70
+
+n/a HFR
+
+1.32% / 15.78%
+
+1.32% / 15.74%
+
+n/a HFR
+
+Gains or losses from performance
+Inflows to firms above $5bn
+
+Fund launches / liquidations
+Average management / incentive fee
+
+Sources: HFR Global Hedge Fund Industry Report releases of 23 July and 22 October 2026; HFR Market Microstructure releases of 14
+July and 13 October 2026. *Andra Markets arithmetic from HFR’s nine-month and quarterly figures. HFR’s fourth-quarter report is due
+in late January.
+
+Q2: +$409bn,
+largest rise
+ever
+
+Investors kept adding money in a year of middling returns. HFR counts $124.1 billion of net inflows in
+the first nine months, already above 2025’s $115.8 billion, which was itself the best year since 2007.
+Capital rose by a record $409.3 billion in the second quarter to $5.6 trillion, $364 billion of it from
+performance, and by a narrow margin in the third to $5.64 trillion, the 16th quarterly rise in a row, as
+$34.5 billion of new money more than offset $27.4 billion of losses. The money went to the largest
+firms: those above $5 billion took $113.7 billion, or 92%, while mid-sized firms had a small outflow in
+the third quarter. Citco, a fund administrator, counted $147.4 billion of inflows to its funds by
+November, more than $90 billion of it into multi-strategy funds. Fees edged down: HFR puts the
+average management fee at 1.32% and the incentive fee at 15.74%, against the old ‘two and twenty’,
+though new funds charged a little more, 1.26% and 17.5%.
+
+5.0 What the 13F Filings Show
+puts +30%
+at MLP and
+BAM in Q3
+
+Less long, more puts
+
+The quarterly 13F filings, which list US-listed shares and options held at the quarter’s end, show how
+the platforms positioned after the July reversal. Millennium and Balyasny cut long stock and added
+puts. Millennium’s long holdings fell from $148.1 billion at the end of June to $137.1 billion at the end
+of September, while the notional value of its puts rose 30% to $107.3 billion; Balyasny’s longs fell
+from $54.7 billion to $51.3 billion and its puts rose 30% to $24.0 billion. Citadel’s and Point72’s books
+were little changed. They did not abandon the AI leaders: Millennium owned 13.0 million Nvidia
+shares against 12.2 million in June, Balyasny 5.0 million against 3.2 million and Point72 quadrupled
+its stake to 1.8 million, while Renaissance sold almost all of its 7.1 million and Bridgewater cut 30%.
+These are snapshots three months old, and options are reported at the value of the shares beneath them,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+>$5bn firms:
+$113.7bn of
+$124.1bn
+
+HEDGE FUNDS IN 2026
+
+4 OF 6
+
+Renaissance
+sold out of
+Nvidia
+
+not their cost, so they show direction rather than size. Anthropic, which listed in November, will first
+appear in the fourth-quarter filings due by 16 February.
+Exhibit 4. Notional value of puts as a share of long stock in 13F filings: three platforms, Q3 2025, Q2 2026 and Q3
+2026 (%)
+Q3 2025
+
+Q2 2026
+78%
+
+80%
+60%
+
+Q3 2026
+
+56%
+
+54%
+
+47%
+
+42%
+
+40%
+
+34%
+16%
+
+20%
+0%
+
+Millennium
+56% → 78%
+
+Millennium
+
+Balyasny
+
+18%
+
+20%
+
+Point72
+
+Source: SEC EDGAR, Form 13F-HR information tables of Millennium Management, Point72 Asset Management and Balyasny Asset
+Management for 30 September 2025, 30 June 2026 and 30 September 2026. Long stock excludes options; puts at the notional value of the
+underlying shares. Citadel Advisors, whose puts exceed its long stock (183% in Q3 2026), is shown in Exhibit C. Andra Markets
+arithmetic.
+
+Exhibit C. The four platforms and two other large filers in their 13F reports ($ billion unless shown)
+
+Long stock,
+Q3 25
+
+Long stock,
+Q3 26
+
+Puts, Q3
+26
+
+Calls, Q3
+26
+
+Nvidia shares, Q2 → Q3
+26 (m)
+
+Citadel Advisors
+
+124.8
+
+182.5
+
+334.7
+
+382.5
+
+11.8 → 11.7
+
+Millennium
+Management
+
+127.0
+
+137.1
+
+107.3
+
+57.8
+
+12.2 → 13.0
+
+Point72 Asset
+Management
+
+46.0
+
+63.5
+
+12.8
+
+13.8
+
+0.4 → 1.8
+
+Balyasny Asset
+Management
+
+49.6
+
+51.3
+
+24.0
+
+10.3
+
+3.2 → 5.0
+
+Renaissance
+Technologies
+
+75.8
+
+73.4
+
+0.0
+
+0.0
+
+7.1 → 0.0
+
+Bridgewater Associates
+
+25.5
+
+23.0
+
+0.0
+
+0.0
+
+3.9 → 2.7
+
+Filer
+
+Source: SEC EDGAR, Form 13F-HR filings for the quarters ended 30 September 2025, 30 June 2026 and 30 September 2026, filed by 16
+November 2026. Long stock is common stock and ETFs without options; options at the notional value of the underlying. Andra Markets
+arithmetic.
+
+GVIP +1.9%
+vs SPY
++9.2%
+
+The stocks hedge funds like most had a poor year. GVIP, an ETF of the names that appear most often
+in hedge funds’ top ten holdings, returned 1.9% to 29 December against 9.2% for SPY. It was 14
+points ahead on 22 June, the same day the momentum factor peaked in our factor review (Andra
+Markets 2026-359), and 10.8 points behind on 24 November. A summary of Goldman Sachs’s
+November monitor, which we have not seen in the original, puts Amazon, Microsoft, Meta, Nvidia and
+TSMC at the top of the list and calls the basket’s lag the widest in its roughly 20-year history. Funds
+have since turned defensive: Bank of America said in mid-December that long/short equity funds had
+cut net exposure to the lowest since February 2009, and Hazeltree that six of the Magnificent Seven
+were shorted in record numbers this year. Crowding, not stock picking, decided the year for equity
+funds.
+
+6.0 Into 2027: Scenarios and What to Watch
+Man Group
++30.6%,
+BX −25.2%
+
+Macro again, at a price
+
+Three things set up the next year. Rates are still rising, the Fed having raised its range to 4.00-4.25%
+on 9 December and pencilled in two more increases for 2027, with the ten-year Treasury at 5.07% on
+29 December; that keeps macro and relative-value traders busy and pays a cash return on margin. The
+AI trade is still the market’s main source of crowding and of shocks, and funds enter January with low
+net exposure. And money keeps concentrating: AIMA and Marex found that more than half of family
+offices plan to raise hedge fund allocations, many at the expense of private credit and private equity.
+The listed market has drawn its own conclusion: Man Group, the largest listed hedge fund manager, is
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HEDGE FUNDS IN 2026
+
+5 OF 6
+
+net exposure
+lowest since
+Feb 2009
+
+up 30.6% this year in London, while Blackstone, whose fees come from private markets, is down
+25.2% (Andra Markets 2026-385). We expect a better year for macro and market-neutral books than
+for directional equity funds, and more platforms to close to new money or hand capital back rather than
+grow. The risk to that view is a second, sharper AI sell-off: with net exposure already low, it would hurt
+the platforms through crowded relative-value and pair trades rather than through outright longs, as in
+July and October.
+Exhibit D. Hedge funds in 2027: three paths, with our odds
+
+Path
+
+Odds What it takes
+
+Who gains
+
+Macro year again
+
+45% rates keep rising; oil and the dollar swing
+
+CTAs, macro, relative value
+
+Stock pickers’ recovery
+
+30% AI trade settles; dispersion without crowding
+
+equity hedge, platforms
+
+Crowded unwind
+
+25% a second AI sell-off; deleveraging by pods
+
+long volatility, currency funds
+
+Source: Andra Markets judgement. The odds are ours, not market prices.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Early January
+
+Full-year returns of the platforms (press reports)
+
+whether Balyasny ends the year
+lower
+
+5 January
+
+First Anthropic lock-up releases (Andra Markets 2026-386)
+
+a crowded new long
+
+About 8
+January
+
+HFR December and full-year estimates
+
+a third year behind the S&P 500?
+
+Late January
+
+HFR fourth-quarter capital and flows; FOMC meeting
+
+a 17th quarterly rise; a third hike
+
+16 February
+
+13F filings for 31 December
+
+who bought Anthropic, who cut
+AI
+
+2027
+
+Two Sigma stake sale; Millennium trades physical energy
+from 2028
+
+the platforms’ next phase
+
+Sources: HFR; SEC filing calendar; Federal Reserve; Hedgeweek (Two Sigma, Millennium); Andra Markets.
+
+reading: an ordinary year on average, a decisive one underneath. macro
+and trend won, crowded equity books lost; the money still went to the
+biggest firms, whose costs are now the weak point
+Methodology and Source Notes
+Method. HFR index returns are HFR’s published estimates at the time of each release (the November figures as of 7 December) and
+are revised later; HFR does not publish year-to-date figures for every index, so the Equity Hedge, Event-Driven and Relative Value
+figures in Exhibit 3, the Q1 capital figures in Exhibit B and the chained total in Exhibit 2 are Andra Markets arithmetic. The ten-year
+yield is from the US Treasury’s daily par yield curve. Listed-fund returns are Yahoo Finance adjusted closes to Tuesday 29 December
+2026; year to date runs from the close of 31 December 2025. The 13F figures were read from the SEC’s EDGAR information tables.
+Read in the original: HFR’s releases (July, August, September, October, November and December), the 13F filings and Yahoo prices.
+Secondary, not checked against a primary source: all individual fund returns (Bloomberg via Hedgeweek, Business Insider via Yahoo,
+The Wall Street Journal via HedgeCo), HFR’s November figures for sub-strategies (Hedgeweek, HedgeCo), Citco’s flows, Citadel’s
+costs, the BNP Paribas estimate, the Bank of America, Hazeltree, AIMA-Marex and Goldman Sachs findings, the Taula and Jain
+reports and the Point72 July return. December returns are not yet published, and the full-year figures in early January may differ from
+those here by a percentage point or more once late reporters are added. The scenarios are our judgement. Data as of 30 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. HFR; SEC EDGAR (Form 13F-HR); Yahoo Finance; US Treasury (daily par yield curve); Hedgeweek; HedgeCo;
+Bloomberg; Business Insider via Yahoo Finance; The Wall Street Journal; Semafor; Citco; InvestorLens (Goldman Sachs VIP list);
+Federal Reserve; Andra Markets 2026-359, 2026-385 and 2026-386.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HEDGE FUNDS IN 2026
+
+6 OF 6

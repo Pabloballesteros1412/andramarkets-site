@@ -1,0 +1,913 @@
+Andra Markets · Global Markets Research
+Equities · Consumer Internet
+
+Thematic Research
+
+Report No. 2026-494 · Wednesday, 30 December 2026
+
+Analysis · Subscription apps in 2026, closes of Tuesday 29 December
+
+Who Still Pays: Subscription
+Apps in 2026
+Consumer apps that charge a monthly fee split in 2026 between those whose paying users
+grew and those whose payers left. Courts cut what Apple and Google take, artificial
+intelligence raised some costs and cut others, and one dating app was sold. This report
+reads Duolingo, Match, Bumble, Grindr and Life360: paying users, AI, the app-store
+rulings, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Paying users decided the year. Life360’s paying circles grew 26%, Hinge’s
+
+BMBL
++68.9%,
+a bid
+
+payers 23%, Duolingo’s paid subscribers 14% and Grindr’s 11%; Tinder’s fell 4% and Bumble’s 14%.
+The shares did not follow the payers. Bumble is up 68.9% because Ithaca Holdings agreed in October
+to buy it for $6.05 a share in cash; Match is up 31.2% on a Tinder turnaround and lower app-store
+costs; Life360, the fastest grower, is down 38.9%. App-store fees are falling: Match paid 24% less in
+in-app purchase fees in the third quarter as US users moved to web payments, and the Supreme Court
+hears Apple’s appeal in the Epic case on 11 January. AI cut Duolingo’s costs and raised Match’s.
+Growth in payers is the only thing the market did not already price. We prefer Grindr and Duolingo;
+Match is cheap but must grow revenue, and Life360 needs its margin.
+Life360 paying circles, Q3
+
+Match in-app fees, Q3
+
+Bumble paying users, Q3
+
+Supreme Court, Epic
+
++26%
+
+−24%
+
+−14%
+
+11 Jan
+
+3.4m; MAU 107.7m, +17%
+
+$140m from $184m
+
+3.08m; sold at $6.05
+
+argument on Apple’s
+contempt
+
+paying
+circles
++26%
+
+LIF
+−38.9%
+
+Exhibit 1. Duolingo, Match, Bumble, Grindr and Life360 against the S&P 500 and the software ETF in 2026 (31
+December 2025 = 100), with Life360’s gap to the S&P 500 in points
+DUOL 97
+
+MTCH 131
+
+BMBL 169
+
+GRND 128
+
+LIF 61
+
+IGV 99
+
+BMBL
++56.6% on
+13 Oct
+
+SPX 108
+169
+
+160
+140
+
+131
+128
+
+120
+
+108
+99
+100
+97
+
+80
+
+LIF
+−24.8% on
+11 Aug
+
+61
+60
+
+Life360 minus S&P 500 (pts)
+
+0
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, prices only. IGV is the iShares Expanded Tech-Software
+Sector ETF. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUBSCRIPTION APPS IN 2026
+
+1 OF 6
+
+1.0 Paying Users: Who Grew and Who Left
+Hinge
+payers
++23%
+
+The number that sorted the year
+
+Every one of these companies sells the same thing, a monthly fee for a better version of a free app, and
+in the third quarter they split cleanly on whether more people paid it. Life360 added 188,000 paying
+circles, to 3.4 million, 26% more than a year earlier, and its monthly users rose 17% to 107.7 million.
+Duolingo’s paid subscribers rose 14% to 13.1 million while daily users rose 29% (Andra Markets
+2026-428). Grindr averaged 1.44 million payers, 10.9% more, and each paid 9.9% more. Match
+Group’s payers fell 5% to 13.8 million: Hinge’s rose 23% to 2.3 million, but Tinder’s fell 4% to 8.9
+million and the older brands’ 23%. Bumble lost 14% of its payers in a year, to 3.08 million, and
+revenue fell 15.9%. Price rose almost everywhere a payer stayed: Match’s revenue per payer rose 3%,
+Life360’s per paying circle 4% on a richer mix and its first US price rises, Grindr’s 9.9%. Prices were
+the easy part; keeping payers was not.
+
+Tinder
+8.9m, −4%
+
+Exhibit 2. Paying users, third quarter of 2026, change on a year earlier (%)
++26.0%
+
+Life360 paying circles
+
++23.0%
+
+Hinge payers
++14.0%
+
+Duolingo paid subscribers
+
++10.9%
+
+Grindr paying users
+−4.0%
+
+Tinder payers
+
+−5.0%
+
+Match Group payers
+Bumble paying users
+
+three
+falling,
+four rising
+
+−14.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: third-quarter 2026 releases, shareholder letters and 10-Qs via SEC EDGAR: Life360 (paying circles), Match Group (payers, by
+brand), Duolingo (paid subscribers at period end), Grindr (average paying users), Bumble (total paying users). Measures differ by
+company.
+
+Exhibit A. Third quarter of 2026: payers, price and profit
+
+Company
+
+Payers
+
+y/y
+
+Revenue per payer
+
+Revenue y/y
+
+Adj. EBITDA margin
+
+Duolingo
+
+13.1m
+
++14%
+
+n/a
+
++14%
+
+25.5%
+
+Match Group
+
+13.8m
+
+−5%
+
+$21.19 (+3%)
+
+−3%
+
+39%
+
+of which Hinge
+
+2.3m
+
++23%
+
+$31.81 (−3%)
+
++19%
+
+40%
+
+Bumble
+
+3.08m
+
+−14%
+
+$22.14 (−2%)
+
+−15.9%
+
+29.2%
+
+Grindr
+
+1.44m
+
++10.9%
+
+$27.15 (+9.9%)
+
++22.1%
+
+43.7%
+
+Life360
+
+3.4m circles
+
++26%
+
+$143.56 a year (+4%)
+
++40%
+
+19.9%
+
+Sources: company releases, shareholder letters and 10-Qs for the third quarter of 2026 via SEC EDGAR. Revenue per payer is monthly
+except Life360 (annualised per paying circle). Match and Hinge revenue growth is direct revenue for Hinge. Andra Markets arithmetic for
+margins where not reported.
+
+2.0 AI: Cheaper for Some, Dearer for Others
+Match
+product
+cost +14%
+
+Engagement up, tokens on the bill
+
+AI showed up in these accounts on both sides of the ledger. At Match, product development rose 14%
+in the third quarter, which the company puts down to higher AI token costs and staff, and it now uses
+AI to build features faster: Tinder’s Missed Connections went from idea to product in weeks. It credits
+its recommendation engine, rebuilt with machine learning, for Tinder’s daily users growing again in
+September for the first time in three and a half years. Duolingo went the other way: lower AI costs per
+unit lifted its gross margin to 72.9% and let it fold unlimited Video Call, its AI conversation practice,
+into the cheaper Super plan and stop selling Max. Grindr began launching Edge, an AI-native premium
+tier, in November. Life360 now lets members’ AI assistants read their family circle through a
+connector, and uses its own models to steer new members to the right plan, which doubled the share of
+new subscribers on its top tier and moved more of them to web billing. AI lowered the cost of a lesson
+and raised the cost of a match; both bills are small next to the app stores’.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUBSCRIPTION APPS IN 2026
+
+2 OF 6
+
+Grindr
+Edge, an
+AI tier
+
+Exhibit 3. Match Group operating costs as a share of revenue, third quarter of 2025 and 2026 (%)
+Q3 2025
+30.0
+
+app stores
+down, AI
+up
+
+Q3 2026
+
+27.0
+23.2
+
+25.0
+
+20.8
+18.5
+
+20.0
+
+16.2
+
+15.0
+
+11.5
+
+13.4
+10.3
+
+10.0
+5.0
+0.0
+
+Selling and marketing
+
+Cost of revenue
+
+Product development
+
+General and admin.
+
+Source: Match Group Q3 2026 prepared remarks and statement of operations (8-K exhibit 99.2, 2 November 2026) via SEC EDGAR. Cost
+of revenue is mostly in-app purchase fees; G&A in 2025 included a $61 million legal settlement. Andra Markets arithmetic.
+
+3.0 The App Stores: What the Courts Took
+in-app
+fees
+−24%
+
+Link-outs, rival stores, the Court
+
+The largest saving for these companies in 2026 came from the courts. Since the 2025 contempt order in
+Epic’s case, US apps may send users to the web to pay without Apple taking a commission, and
+Google, under Judge Donato’s injunction, has allowed fee-free links and since 22 July carries rival app
+stores inside Play; the settlement that would have replaced the injunction was withdrawn in July.
+Match is the clearest beneficiary. Its in-app purchase fees fell 24% to $140 million in the third quarter,
+from $184 million, and its cost of revenue fell to 23% of sales from 27%, which it calls alternativepayment savings; it now expects a 38.8% EBITDA margin for 2026, against 37.5% guided in February.
+The fight is not over. The Ninth Circuit allowed Apple some commission in December 2025; the
+Supreme Court took the case on 30 June, limited to the standard for contempt, and hears it on 11
+January (Andra Markets 2026-226). Apple argues that a 27% fee on link-outs was always allowed; the
+Solicitor General, backing neither side, will also argue. Apple can still act alone: it pulled Match’s Azar
+from its store under new rules in February until the app was redesigned. A win for Apple in January
+would put part of this saving at risk.
+
+Apple v.
+Epic:
+11 Jan
+
+Exhibit 4. Match Group in-app purchase fees by brand, third quarter of 2025 and 2026 ($ million)
+Q3 2025
+
+Hinge −26%
+on payers
++23%
+
+Q3 2026
+
+125.0
+103.0
+
+100.0
+
+86.3
+
+75.0
+49.7
+
+50.0
+
+36.8
+
+31.5
+
+25.0
+0.0
+
+17.1
+
+Tinder
+
+Hinge
+
+Everyone Everywhere
+
+Source: Match Group Form 10-Q for the third quarter of 2026 (3 November 2026), segment expense tables, via SEC EDGAR. E&E is
+Everyone Everywhere, Match’s other brands (Match, Meetic, OkCupid, Plenty of Fish, Pairs, Azar and others).
+
+Exhibit B. The app-store cases that set these companies’ fees
+
+Case
+
+Where it stands at 30 December
+
+What it means for apps
+
+Epic v. Apple (contempt)
+
+Supreme Court argument 11 Jan 2027
+
+zero commission on US link-outs, for
+now
+
+Ninth Circuit, Dec 2025
+
+contempt upheld; some commission
+allowed
+
+a fee on links remains possible
+
+Epic v. Google (injunction)
+
+settlement withdrawn July 2026
+
+rival stores in Play from 22 Jul 2026
+
+Apple review rules, Feb
+2026
+
+Azar removed, then reinstated after
+redesign
+
+Apple still controls access
+
+Google Play states’ case
+
+$700m settlement approved Aug 2026
+
+money for users and states
+
+Sources: Supreme Court docket 25-1311; Match Group 10-Q of 3 November 2026; Andra Markets 2026-226; PocketGamer.biz (16 July
+2026) and PYMNTS (August 2026) on the Google cases, not checked against court records.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUBSCRIPTION APPS IN 2026
+
+3 OF 6
+
+4.0 Match and Bumble: Turnaround and Exit
+Tinder DAU
+up again in
+September
+
+Tinder steadies, Bumble sells
+
+The two dating companies ended the year in opposite places. Match’s revenue fell 3% to $891 million
+in the third quarter, Tinder’s direct revenue 2% to $480 million and the older brands’ 20%, but Hinge
+grew 19% to $221 million and is moving into India, with Japan planned for 2027. Tinder’s monthly
+users fell 5.5%, the sixth quarter in a row that the decline narrowed. Match guided fourth-quarter
+revenue to $865 to $875 million; its diluted share count is 7% lower than a year ago and it pays a $0.20
+dividend. The shares fell 8.5% after the results but are up 31.2% for the year. Bumble chose to sell. Its
+third-quarter revenue fell 15.9% to $207.1 million on 14% fewer payers, and on 12 October it agreed
+to be bought by Ithaca Holdings for $6.05 a share in cash, about $1.3 billion and 138% above the price
+of 9 October; Blackstone and the founder approved it in writing, so no vote is needed. The shares, at
+$6.03, trade just below the offer. Tinder has stopped shrinking; Bumble did not wait to find out
+whether it could.
+
+$6.05, a
+138%
+premium
+
+Exhibit 5. Match Group direct revenue by brand, third quarter of 2025 and 2026 ($ million)
+
+500
+
+Q3 2025
+
+Q3 2026
+
+491
+
+480
+
+Hinge is
+now 46% of
+Tinder
+
+400
+300
+
+221
+
+221
+
+185
+
+200
+
+176
+
+100
+0
+
+Tinder
+
+Hinge
+
+Everyone Everywhere
+
+Source: Match Group Q3 2026 prepared remarks (8-K exhibit 99.2, 2 November 2026) via SEC EDGAR. 2025 as reported in the same
+document.
+
+5.0 Grindr, Life360 and Duolingo
+GRND 2027:
+≥ $705m
+revenue
+
+Three growers, three prices
+
+The three growers were priced very differently. Grindr’s revenue rose 22.1% in the third quarter to
+$141.4 million; it raised its 2026 guide to $560 million of revenue and $236 million of adjusted
+EBITDA and gave a first 2027 outlook of at least $705 million and $275 million, after buying Freddie,
+a PrEP telehealth business, on 2 November for $250 million, partly with a $152 million revolver draw.
+Settling a UK group action added $32.8 million of costs and made the quarter a small loss. At $17.28
+the shares are just below the $18 its two largest holders offered in 2025 and withdrew. Life360’s
+revenue rose 40% to $174.1 million and its advertising revenue 250%, mostly from Nativo, which it
+bought; its adjusted EBITDA margin is about 20%, and the shares fell 24.8% the day after its secondquarter results, after a half of heavy spending that it says is now easing. Duolingo has reported nothing
+new since our 24 December note (2026-428): its shares are up 0.8% since then, and the 2027 bookings
+guide due in February is the next test. Grindr is growing into a health company; Life360 into an
+advertising one.
+
+LIF ads
++250%
+
+Exhibit 6. Life360 revenue by type, third quarter of 2025 and 2026 ($ million)
+Q3 2025
+
+124.2
+
+125.0
+100.0
+
+hardware
+−20%
+
+Q3 2026
+
+96.3
+
+75.0
+50.0
+25.4
+
+25.0
+0.0
+
+7.3
+
+Subscription
+
+Advertising
+
+11.3
+
+9.0
+
+15.5
+
+9.6
+
+Hardware
+
+Other
+
+Source: Life360 Q3 2026 release and investor presentation (8-K exhibits 99.1 and 99.3, 9 November 2026) via SEC EDGAR. Subscription
+2025 derived from the reported 29% growth; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUBSCRIPTION APPS IN 2026
+
+4 OF 6
+
+Exhibit 7. Life360 annualised monthly revenue and paying circles by quarter, third quarter of 2025 to third quarter
+of 2026
+600.0
+
+517.9
+
+537.2
+
+Q1 2026 (3.0m)
+
+Q2 2026 (3.2m)
+
+478.0
+
+446.7
+
+578.0
+
+AMR
++29%
+
+400.0
+
+200.0
+
+0.0
+
+Q3 2025 (2.7m)
+
+Q4 2025 (2.8m)
+
+Q3 2026 (3.4m)
+
+Source: Life360 Q3 2026 investor presentation, Appendix 4 (8-K exhibit 99.3, 9 November 2026) via SEC EDGAR. Annualised monthly
+revenue is September’s recurring revenue times twelve, $ million; paying circles in millions are in the labels below.
+
+6.0 Valuation and Our Reading
+MTCH
+≈ 9x
+EBITDA
+
+Paying for payers
+
+The market pays for growth in payers, but not at any price. Match, at $42.38, is worth $9.6 billion and
+about $12.5 billion with its debt, roughly 9 times the $1.35 billion of adjusted EBITDA it should earn
+this year, the multiple of a business that is not growing. Grindr, at $17.28, is about 15 times its 2026
+EBITDA guide and 13 times its 2027 floor, with revenue growing above 20%. Duolingo is 22 times its
+EBITDA guide after cash, and Life360 about 23 times, though it has the fastest-growing payers and net
+cash. Bumble is a merger arbitrage with 0.3% left to collect. We prefer Grindr, where the 2027 outlook
+is set and the multiple is below the growers’, and Duolingo, whose users grow faster than its bookings
+for now. Match is cheap but needs Tinder’s revenue, not only its users, to turn in 2027. Life360 needs
+to show that advertising and web billing lift its margin. The risks: an Apple win in the Supreme Court
+that restores a fee on web payments, and AI assistants that answer the questions people now open an
+app for.
+
+GRND 13x
+2027 floor
+
+Exhibit C. Subscription app valuations at the close of 29 December 2026
+
+Company
+
+Price
+
+YTD to 29 Dec
+
+Mkt value Valuation
+
+Next results
+
+Duolingo
+
+$170.09
+
+−3.1%
+
+$8.6bn 22.4x EV / 2026 EBITDA guide
+
+late Feb
+
+Match Group
+
+$42.38
+
++31.2%
+
+$9.6bn ≈ 9.2x EV / 2026e EBITDA; yield 1.9%
+
+early Feb
+
+Grindr
+
+$17.28
+
++27.6%
+
+$3.1bn 15.0x 2026 guide; 12.9x 2027 floor
+
+early Mar
+
+Life360
+
+$39.20
+
+−38.9%
+
+$3.2bn 22.7x EV / 2026 EBITDA guide
+
+early Mar
+
+Bumble
+
+$6.03
+
++68.9%
+
+≈ $1.3bn $6.05 cash offer; 0.3% spread
+
+deal pending
+
+Sources: Yahoo Finance closes; share counts from 10-Q covers (Match 227.5m, Grindr 176.7m, Life360 81.8m) and Duolingo’s 50.8m
+diluted shares and $1.4bn cash (Andra Markets 2026-428); Match debt $3.55bn and cash $0.73bn; Grindr debt $382m plus the $152m
+revolver draw; Life360 cash and investments of $465m less its $320m convertible; Match 2026 EBITDA from its 38.8% margin guide on
+about $3.48bn of revenue. Andra Markets arithmetic.
+
+Exhibit 8. Change in 2026 to 29 December: subscription apps, app-store owners and the market (%)
+
++31.2%
+
+Match Group
+
++27.6%
+
+Grindr
+
++26.3%
+
+Apple
++8.0%
+
+S&P 500
+
++7.6%
+
+Spotify
+−1.0%
+
+Software ETF (IGV)
+
+−3.1%
+
+Duolingo
+
+−8.8%
+
+Alphabet
+Life360
+
+a bid led
+the year
+
++68.9%
+
+Bumble
+
+−38.9%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, prices only. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUBSCRIPTION APPS IN 2026
+
+5 OF 6
+
+7.0 2027: What Would Change Our View
+the Court
+first
+
+A hearing and four guides
+
+Three things would change our reading. The Supreme Court’s decision, likely by June, will say
+whether Apple can charge on payments made outside the app; Match’s savings this year show what is
+at stake for every company here. Match’s February guide should show whether Tinder’s users turn into
+revenue in 2027, as the company now promises. And Duolingo’s bookings guide will show whether
+29% user growth can be charged for. Our test is payers per quarter, not users. Grindr’s first year with
+Freddie and Life360’s first full year of Nativo will show whether the two growers can add a second
+business without losing the margin of the first.
+Two smaller questions close the list. Bumble’s sale still needs customary conditions, including
+regulatory approvals, though its controlling holders have already approved it by written consent; the 2
+cents between the share price and the offer is what the market charges for that wait. And the price of
+the AI itself is moving: Duolingo’s gross margin rose as model costs fell, while Match’s token bill rose
+with use. If the cost of a model keeps falling faster than use grows, the apps that put AI in front of
+every user, as Duolingo does with Video Call, gain most; if it does not, the ones that charge separately
+for it, as Grindr does with Edge, are safer. Either way, a payer who stays is worth more in 2027 than
+one who arrives.
+Exhibit D. What to watch in the first half of 2027
+
+When
+
+Event
+
+What to look for
+
+11 Jan
+
+Supreme Court argument, Apple v. Epic
+
+the justices’ view of contempt
+
+Early Feb
+
+Match Q4 and 2027 outlook
+
+Tinder revenue; Hinge in India
+
+Late Feb
+
+Duolingo Q4 and 2027 guide
+
+bookings growth against users
+
+Early Mar
+
+Grindr, Life360 Q4
+
+Freddie; ad revenue and margin
+
+Any time
+
+Bumble take-private closes
+
+$6.05 a share in cash
+
+First quarter
+
+Grindr Edge, first full quarter
+
+take-up of the AI tier
+
+2027
+
+Hinge launches in Japan
+
+a second large Asian market after India
+
+By June
+
+Supreme Court decision
+
+a fee on link-out payments or not
+
+Sources: Supreme Court docket 25-1311; company releases; typical reporting dates, not all confirmed.
+
+reading: payers, not users, sorted the year, and the courts paid part of
+the bill. prefer grindr and duolingo, hold match, wait on life360; bumble
+is an arbitrage
+Methodology and Source Notes
+Method. This report is based on company filings via SEC EDGAR: Match Group’s release and prepared remarks of 2 November 2026
+and 10-Q; Bumble’s 8-K of 13 October and 10-Q; Grindr’s releases of 30 September, 2 and 5 November and 10-Q; Life360’s release,
+presentation and 10-Q of 9 November; Duolingo’s shareholder letter of 3 November. Court dates are from the Supreme Court docket
+(25-1311). Duolingo figures are those of Andra Markets 2026-428, and Apple’s case history that of 2026-226. Secondary: the status of
+the Google Play cases (PocketGamer.biz, PYMNTS) and the withdrawal of the 2025 Grindr take-private bid (press). Multiples, market
+values and returns are Andra Markets arithmetic; share prices are Yahoo Finance closes, price only. Data as of 30 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Match Group, Bumble, Grindr, Life360, Duolingo (8-K, 10-Q via SEC EDGAR); Supreme Court of the United
+States; Yahoo Finance; Andra Markets 2026-226, 2026-426 and 2026-428.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUBSCRIPTION APPS IN 2026
+
+6 OF 6
+
+Bumble:
+no vote
+needed

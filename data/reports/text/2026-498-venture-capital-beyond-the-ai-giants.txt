@@ -1,0 +1,872 @@
+Andra Markets · Global Markets Research
+Equities · Venture Capital
+
+Thematic Research
+
+Report No. 2026-498 · Wednesday, 30 December 2026
+
+Sector Review · Deal value and counts, the AI share, the rest of the market, down rounds, exits and fundraising
+
+Venture Capital Beyond the AI
+Giants: A Record Year for a Few
+US startups raised more in nine months of 2026 than in any full year, but 83 cents of each
+dollar went to AI and most of that to a handful of laboratories. Strip them out and the
+venture market looks like 2025: steady money, fewer deals, richer prices for the winners
+and thin exits for everyone else.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. PitchBook and the NVCA count $515.8 billion of US venture deals to
+AI 82.7%;
+Q3 65.9%
+
+September, 44% above 2021’s full-year record, from about 14,200 deals. AI took 82.7% of the money,
+a record, though its share fell each quarter, to 65.9% in the third as the frontier-lab rounds faded.
+Outside AI, startups raised about $89 billion in nine months, on course for roughly $119 billion this
+year against $111 billion in 2025: no boom, no bust. Prices are rising for those who can raise: only
+13% of Carta’s third-quarter rounds were down rounds, the fewest in four years, while deal counts fell
+21%. Exits remain the constraint: without SpaceX’s purchase of Cursor, third-quarter exit value was
+the lowest since late 2024, and LPs have put in $202 billion more than they got back since 2022. We
+expect the money to stay concentrated in 2027 and the rest of the market to depend on whether
+Anthropic’s listing opens the door for others.
+US VC deal value, Jan-Sep
+2026
+
+AI share of deal value,
+Jan-Sep
+
+Deal value outside AI,
+Jan-Sep
+
+Down rounds, Q3 2026
+(Carta)
+
+$515.8bn
+
+82.7%
+
+≈ $89bn
+
+13%
+
+44% above 2021’s full year
+(PitchBook-NVCA)
+
+Q1 88.4%, Q2 84.1%, Q3
+65.9%
+
+≈ $119bn annualised; 2025
+≈ $111bn
+
+fewest in four years; peak
+23.4% Q1 2024
+
+Exhibit 1. Listed windows on venture in 2026: biotech, the Nasdaq-100, the IPO ETF and a venture lender, total
+return (31 December 2025 = 100), with biotech’s lead over the Nasdaq-100 below (points)
+BIOTECH (XBI) 127
+
+NASDAQ-100 (QQQ) 110
+
+IPO ETF 105
+
+HERCULES (HTGC) 96
+
+18 Jun: IPO ETF peak
+
+140
+130
+
+127
+
+120
+110
+110
+105
+
+100
+
+96
+
+90
+80
+
+Iran war, March
+
+IPO ETF
++4.9%; was
++6.9% on
+23 Dec
+
+XBI minus QQQ (points)
+
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, ADJUSTED, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance adjusted daily closes (dividends reinvested), 31 December 2025 to 29 December 2026: SPDR S&P Biotech (XBI),
+Invesco QQQ (Nasdaq-100), Renaissance IPO ETF (IPO) and Hercules Capital (HTGC), the largest listed lender to venture-backed
+companies. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VENTURE CAPITAL BEYOND AI
+
+1 OF 6
+
+$515.8bn
+to Sep: a
+record
+
+non-AI
+≈ flat
+
+biotech +27%:
+12 of Q3’s 18
+VC-backed
+listings were
+healthcare
+
+1.0 The Year in Numbers
+Q1 $267bn:
+more than
+most full
+years
+
+Three counts, one shape
+
+Every count agrees that 2026 broke the record and that a few companies broke it. PitchBook and the
+NVCA put US deal value at $515.8 billion in the first nine months, 44% above 2021’s full-year $357.9
+billion, from an estimated 14,199 deals. The first quarter alone, $267 billion when first counted, raised
+more than any full year except 2021 and 2025, because OpenAI’s $122 billion round and Anthropic’s
+$65 billion fell in the first half. The third quarter fell about 40% to $98.4 billion as those rounds faded,
+yet 5,012 deals closed, the second-most of any quarter on record. Crunchbase, which counts the world,
+has $679 billion to September, $159 billion in the third quarter (CB Insights, on a wider definition,
+counts $187.2 billion) and $50 billion in November, 18% more than a year earlier, more than a fifth of
+it OpenAI’s first $11 billion close. Carta, which sees the cap tables of tens of thousands of startups,
+counts 21% fewer priced rounds than a year ago, and 27% fewer seed rounds.
+
+Q3 −40%,
+but 5,012
+deals
+
+Exhibit 2. US venture deal value by year, 2016 to September 2026 ($ billion)
+
+2026: nine
+months, 1.44x
+the 2021
+record
+
+516
+
+500
+400
+
+358
+320
+
+300
+237
+
+200
+100
+0
+
+84
+
+94
+
+2016
+
+2017
+
+151
+
+156
+
+2018
+
+2019
+
+177
+
+2020
+
+215
+166
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+2026 (9 mo.)
+
+Source: PitchBook-NVCA Venture Monitor, Q3 2026 (data to 30 September 2026). PitchBook revises past years as deals are reported;
+2025’s figure was $319.2 billion in the second-quarter edition.
+
+Exhibit A. Five counts of the same market in 2026
+
+Source
+
+Coverage
+
+Period
+
+Raised Also
+
+PitchBook-NVCA
+
+US companies
+
+Jan-Sep
+
+Crunchbase
+
+world
+
+Jan-Sep
+
+CB Insights
+
+world
+
+Q3
+
+$187.2bn wider definition
+
+Carta
+
+US startups on Carta
+
+Q3
+
+$49.3bn 1,179 priced rounds, −21% y/y
+
+AlleyWatch
+
+US
+
+Oct-Nov
+
+$47.5bn Nov $26.7bn, 41% OpenAI
+
+$515.8bn 14,199 deals; AI 82.7%
+$679bn Q3 $159bn; AI 64% in Q3
+
+Sources: PitchBook-NVCA Venture Monitor Q3 2026; Crunchbase News, 5 October 2026; CB Insights as reported; Carta via SaaStr;
+AlleyWatch November report. Counts differ on geography, what counts as venture and when a tranche is booked.
+
+2.0 How Much Went to AI
+AI share of
+deals ≈ 45%,
+of dollars
+83%
+
+Less each quarter
+
+AI took a record 82.7% of US deal value to September, against 65.4% in 2025, but the share fell in
+every quarter, from 88.4% in the first to 84.1% in the second and 65.9% in the third, back to 2025’s
+level once the laboratory rounds were done. By number of deals AI’s share barely moved, 46.0%,
+44.4% and 44.9%, so the change is about a few very large cheques rather than a shift in what investors
+back. AI companies borrowed heavily too: PitchBook credits AI for the rise in the value of loans to
+technology startups. Crunchbase sees the same: AI was 64% of world funding in the third quarter, and
+75% in November, when OpenAI closed. Concentration does not need the giants, though. Without
+them, rounds of $100 million or more were 5% of third-quarter deals but 75% of the money, the third
+quarter had 27 billion-dollar rounds worldwide against 16 in the second, and a J.P. Morgan note in the
+Monitor, citing PitchBook data, puts a record 68% of the year’s money in the ten largest deals. The
+median AI company still raised at 2.2 times its previous valuation (OpenAI’s and Anthropic’s marks
+are in Andra Markets 2026-377), and above the step-ups outside AI.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VENTURE CAPITAL BEYOND AI
+
+2 OF 6
+
+$100m+ rounds:
+5% of deals,
+75% of $
+
+Exhibit 3. AI’s share of US venture deal value and of deal count, 2025 and each quarter of 2026 (%)
+Share of deal value
+
+dollars
+fell back,
+deals did
+not
+
+Share of deal count
+
+100.0%
+88.4%
+
+84.1%
+
+80.0%
+65.9%
+
+65.4%
+
+60.0%
+46.0%
+
+44.9%
+
+44.4%
+
+39.4%
+
+40.0%
+
+20.0%
+
+0.0%
+
+2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: PitchBook-NVCA Venture Monitor, Q4 2025 and Q3 2026 editions. Shares are of US deals; PitchBook classifies a company as AI
+from its products and keywords.
+
+3.0 Beyond the Giants
+non-AI:
+$110.6bn in
+2025, ≈ $89bn
+to Sep
+
+Flat money, new sectors
+
+Take AI out and 2026 is an ordinary year, and in some ways a thin one, with fewer deals for the same
+money. By our arithmetic on PitchBook’s shares, US companies outside AI raised about $110.6 billion
+in 2025 and about $89.2 billion in the first nine months of 2026, a pace of $119 billion a year, so the
+money for everything else grew by single digits while the total grew by half. It also turned up late in
+the year: about $31 billion in the first quarter, $23 billion in the second and $33.6 billion in the third.
+PitchBook hears investors talk of diversifying into ‘AI-safe’ sectors less exposed to disruption by the
+models, and the money has moved toward atoms rather than software: Crunchbase counts $10 billion
+or more each for aerospace, robotics, data centres, semiconductors and energy in the third quarter
+alone, some of them AI suppliers by another name. Venture debt, nearly $82 billion to September by
+PitchBook’s count, has filled part of the gap for companies that would rather borrow than raise at a
+lower price. In November defence, space and robotics raised $3.81 billion in the US, led by Zipline’s
+$1.5 billion at $21.5 billion and Shield AI’s $1 billion at $28.8 billion. Fintech produced the largest
+non-AI round of December: Ramp raised $3 billion at $78 billion on 16 December, led by Coatue, after
+rounds at $44 billion and $60 billion earlier in the year, and expects more than $2.5 billion of
+annualised revenue. Healthcare is the laggard in private money, with Carta reporting less invested in
+biotech, health technology and devices, but the leader in listings and in the market: the SPDR biotech
+ETF returned 27% this year against 10% for the Nasdaq-100 (Exhibit 1).
+
+Q3 non-AI
+$33.6bn:
+best of
+the year
+
+Exhibit 5. US venture deal value in and outside AI, 2024, 2025 and January-September 2026 ($ billion)
+AI
+
+AI ×4 in two
+years; the
+rest flat
+
+Outside AI
+427
+
+400
+
+300
+209
+
+200
+111
+
+110
+
+106
+
+89
+
+100
+
+0
+
+2024
+
+2025
+
+2026, nine months
+
+Source: PitchBook-NVCA Venture Monitor (Q4 2025 edition for 2024 and 2025, Q3 2026 edition for 2026). Split by Andra Markets from
+PitchBook’s total and AI share; approximate because PitchBook revises both.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VENTURE CAPITAL BEYOND AI
+
+3 OF 6
+
+Exhibit B. Notable rounds outside the frontier laboratories, second half of 2026
+
+Company
+
+Sector
+
+Round
+
+Valuation When
+
+Ramp
+
+fintech (spend management)
+
+$3.0bn
+
+$78bn 16 Dec
+
+Sierra
+
+customer-service software
+
+$1.75bn
+
+$30bn Nov
+
+Zipline
+
+drone delivery
+
+$1.5bn
+
+$21.5bn Nov
+
+Shield AI
+
+defence
+
+$1.0bn
+
+$28.8bn Nov
+
+Mercor
+
+AI hiring marketplace
+
+$750m
+
+$20bn Nov
+
+CesiumAstro
+
+space hardware
+
+$630m
+
+n/a Nov
+
+Torus
+
+energy storage
+
+$500m
+
+n/a Nov
+
+Northwood Space
+
+ground stations
+
+$375m
+
+n/a Nov
+
+Path Robotics
+
+robotic welding
+
+$300m
+
+n/a Nov
+
+Sources: Ramp’s round of 16 December as listed by Salestools and reported widely; AlleyWatch’s November US funding report;
+Crunchbase News, 5 October, for the third quarter. Valuations as reported; n/a where not disclosed. Several of these companies sell to AI
+firms or use AI heavily.
+
+4.0 Prices and Down Rounds
+seed $19.7m,
++84% on
+2021
+
+Dearer, but fewer
+
+Startups that raised in 2026 got the best terms of the decade; fewer of them raised. Carta reports that
+only 13% of its third-quarter rounds were down rounds, priced below the previous one, the lowest rate
+in four years and down from a peak of 23.4% in early 2024. Median valuations rose at every stage:
+$19.7 million at seed, 84% above 2021, and $63.3 million at Series A, 56% above, with Series B and C
+medians at all-time highs. Founders gave up less, about 53% of the company from seed to Series D at
+this year’s rates against 66% at 2019’s. The weak spots are earlier and older. Series A is the one stage
+where bridge rounds rose, to 32% of rounds, and of companies that raised a seed in 2022 only 26.7%
+had reached a priced Series A by this autumn. Investors paying record prices also asked for more
+protection: more than 10% of third-quarter rounds carried participating preferred shares, the most in
+six years. For companies that raised at 2021 prices and must sell, the reckoning has arrived: on Forge’s
+secondary market, shares of companies that last raised in 2021 trade at a median discount of 59%.
+
+Series A
+bridges 32%
+
+Exhibit 4. Price against the last private mark: an up-round outside AI and the down-marks of 2021’s vintage (%)
++77%
+
+Ramp, Dec vs its $44bn round
++30%
+
+Ramp, Dec vs its $60bn round
+
+Bending
+Spoons paid
+about a tenth
+of the marks
+
+−45%
+
+Forge: last raised 2023, median
+−59%
+
+Forge: last raised 2021, median
+−74%
+
+Shein listing vs 2022 peak
+Airtable sale vs last mark
+
+−89%
+
+Miro sale vs last mark
+
+−92%
+
+−100%
+
+−75%
+
+−50%
+
+−25%
+
+0%
+
++25%
+
++50%
+
++75%
+
++100%
+
+Sources: Ramp (16 December); PitchBook-NVCA Venture Monitor Q3 2026 (Forge medians; Airtable $1.3 billion against $11.7 billion;
+Miro $1.4 billion against $17.5 billion, due to close in the fourth quarter); Crunchbase News (Shein listed at $26.3 billion against a $100
+billion peak in 2022). Andra Markets arithmetic.
+
+5.0 Exits: Big Ones, Few Ones
+Cursor: 53.1%
+of Q3 exit
+value
+
+Cash still flows one way
+
+Exits were dominated by SpaceX, which bought xAI in the first quarter, listed in June and agreed to
+buy Cursor for $60 billion in shares in the third, one of the largest purchases of a venture-backed
+company on record. Cursor alone was 53.1% of third-quarter exit value; without it the quarter’s $53
+billion was the lowest since late 2024. Eighteen venture-backed companies listed in the quarter, twelve
+of them in healthcare, and the year’s $177.1 billion of venture-backed IPO proceeds came nine-tenths
+from Anthropic and SpaceX (Andra Markets 2026-386). The acquirers that matter now are AI
+companies and chip makers: Stripe bought OpenRouter for $7.5 billion, AMD agreed to buy World
+Labs for $8.2 billion, Nvidia bid $12.9 billion for Hugging Face, and Salesforce and Autodesk paid
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VENTURE CAPITAL BEYOND AI
+
+4 OF 6
+
+$3.6 billion each for Fin and MaintainX. Meanwhile the stock of unsold companies grows:
+992 unicorns worth $5.7 trillion, 179 of them new this year. Net cash flow to LPs has been negative by
+$202 billion since 2022. Carta counted 391 acquisitions of startups on its platform in the first half, after
+405 in the second half of 2025, the most of the decade, but only 6.7 per 1,000 companies, a falling rate
+as the number of startups waiting to sell grows.
+
+992 unicorns,
+$5.7tn
+
+Exhibit C. The largest exits of venture-backed companies after the AI laboratories, 2026
+
+Company
+
+Buyer or route
+
+Value Against last mark
+
+Quarter
+
+Cursor (Anysphere)
+
+SpaceX, all stock
+
+$60bn n/a
+
+Q3
+
+Hugging Face
+
+Nvidia, bid
+
+$12.9bn n/a
+
+Q3
+
+World Labs
+
+AMD, agreed
+
+$8.2bn n/a
+
+Q3
+
+OpenRouter
+
+Stripe
+
+$7.5bn n/a
+
+Q3
+
+Fin; MaintainX
+
+Salesforce; Autodesk
+
+$3.6bn each n/a
+
+Q3
+
+Shein
+
+IPO
+
+$26.3bn value −74% vs 2022
+
+Q3
+
+Miro; Airtable
+
+Bending Spoons
+
+$1.4bn; $1.3bn −92%; −89%
+
+Q3-Q4
+
+Sources: PitchBook-NVCA Venture Monitor Q3 2026; Crunchbase News, 5 October 2026 (Hugging Face, IPO valuations). Values are as
+announced; the Hugging Face bid and the World Labs and Miro deals had not closed at 30 September.
+
+6.0 Fundraising: The Megafunds Win
+a16z $23.8bn:
+> 20% of all
+US VC raised
+
+The middle disappears
+
+Venture firms raised $108.5 billion across 699 US funds in the first nine months, already 38.6% more
+than the $78.3 billion of all 2025, but the money went to the top. Funds of $500 million or more took
+78.1% of the capital while making up 6% of the funds; Andreessen Horowitz alone closed $23.8
+billion, more than a fifth of the total, including an $8.5 billion growth fund, and Bessemer added $5.8
+billion. First-time funds raised only $4.9 billion across 81 vehicles, and just 211 emerging firms closed
+a fund, against 927 in 2022. The middle is disappearing: funds of $100 million to $500 million were
+10% of those closed, the lowest share on record, while the average fund grew 87% to $165.4 million
+and the median shrank to $10 million. PitchBook argues that the concentration of capital in the
+megafund managers is now their edge, keeping prices in their favour early and letting them build
+stakes as companies grow. Outside money is pulling back too: corporate investors were in 20.7% of
+deals and crossover funds in 43% of megadeals, against 60% in 2021.
+Exhibit D. US venture fundraising, January-September 2026 against 2025
+
+Measure
+
+2026, nine months Comparison
+
+Capital raised
+
+$108.5bn $78.3bn in all of 2025 (+38.6%)
+
+Funds closed
+Funds of $500m or more
+
+699 average $165.4m (+87%), median $10m
+78.1% of capital 6% of funds
+
+Andreessen Horowitz
+
+$23.8bn incl. $8.5bn growth fund
+
+First-time funds
+
+$4.9bn 81 funds
+
+Emerging firms closing a fund
+Funds of $100m-500m
+
+211 927 in 2022
+10% of funds lowest share on record
+
+Source: PitchBook-NVCA Venture Monitor Q3 2026. Andra Markets arithmetic for the comparison with 2025.
+
+7.0 What It Means and What to Watch
+ANT lock-up
+from 5 Jan
+
+Liquidity decides 2027
+
+Beyond the laboratories, venture capital in 2026 was a steady, selective market: flat money outside AI,
+higher prices for the companies that cleared the bar, fewer deals and few exits. The record headline
+comes from two companies and does not describe the experience of most founders or funds. What is
+new since our reviews of AI valuations (2026-377) and of the IPO market (2026-386) is that the thirdquarter count shows the concentration easing at the margin, the non-AI market holding up and down
+rounds receding, while exits outside AI got no better. What changes 2027 is liquidity. Anthropic’s
+shares closed at $150.34 on 29 December, down 1.7% from the 23 December close used in Andra
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VENTURE CAPITAL BEYOND AI
+
+5 OF 6
+
+first-time
+funds $4.9bn,
+81 funds
+
+Markets 2026-386. If Anthropic holds its gains through the lock-up releases that begin on 5 January
+and OpenAI lists in the spring, as reported (Andra Markets 2026-377), billions return to LPs and some
+of it reaches the rest of the market; if not, the backlog of 992 unicorns ages and more of them sell at
+Airtable’s and Miro’s discounts. We expect the concentration to persist and the non-AI market to stay
+near $110-120 billion a year, with defence, fintech and healthcare the likeliest to grow. The risk to that
+view is a sharp fall in the listed AI leaders, which would reprice the private rounds behind them and,
+through the funds that hold them, cut what LPs can commit to everyone else.
+Exhibit E. US venture in 2027: three paths, with our odds
+
+Path
+
+Odds What it takes
+
+Non-AI deal value
+
+Concentration persists
+
+45% AI giants list slowly; exits stay thin
+
+$110-125bn
+
+Liquidity broadens
+
+35% Anthropic holds; OpenAI lists; IPO window widens
+
+$125-150bn
+
+AI reset
+
+20% a sharp fall in AI shares; markdowns spread
+
+below $100bn
+
+Source: Andra Markets judgement. The odds and ranges are ours, not forecasts by PitchBook or Crunchbase.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Early January
+
+Crunchbase and AlleyWatch December and full-year
+counts
+
+whether OpenAI’s round completed
+
+5 January
+
+First Anthropic lock-up releases
+
+the test of the listing route
+
+Mid-January
+
+PitchBook-NVCA Venture Monitor for the fourth
+quarter
+
+the final 2026 count and AI share
+
+JanuaryFebruary
+
+Carta State of Private Markets, fourth quarter
+
+down rounds and bridges
+
+Spring 2027
+
+OpenAI listing, as reported
+
+the largest potential distribution to
+LPs
+
+Through 2027
+
+Miro and Hugging Face deals close
+
+prices for 2021’s vintage
+
+Sources: PitchBook, Crunchbase, Carta publishing calendars (approximate); Andra Markets 2026-377 and 2026-386.
+
+reading: the record belongs to two companies. beyond them venture is
+flat, selective and short of exits; the money keeps flowing to the biggest
+funds until liquidity reaches the rest
+Methodology and Source Notes
+Method. Deal, exit and fundraising figures are PitchBook-NVCA Venture Monitor estimates for US companies (Q3 2026 edition, data
+to 30 September; earlier editions where stated), which are revised as deals are reported. The deal value outside AI is Andra Markets
+arithmetic: PitchBook’s total multiplied by one minus its AI share, mixing the Q1 and Q2 editions for the first two quarters, so it is
+approximate. Listed-market returns are Yahoo Finance adjusted closes to Tuesday 29 December 2026; year to date runs from the close
+of 31 December 2025. Read in the original: the PitchBook-NVCA Venture Monitors for Q4 2025, Q1, Q2 and Q3 2026, and the
+Crunchbase News third-quarter report. Secondary, not checked against a primary source: Carta’s figures (via SaaStr and The Idea
+Farm, as Carta’s site could not be read), Crunchbase’s November count (via AlphaMaven), AlleyWatch’s November rounds, the Ramp,
+Sierra, Zipline, Shield AI, Mercor, CesiumAstro, Torus, Northwood and Path Robotics rounds as reported, Shein’s 2022 peak
+valuation, CB Insights’ third-quarter total and the J.P. Morgan share of the ten largest deals as quoted by PitchBook. December figures
+are not yet published. The scenarios are our judgement. Data as of 30 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. PitchBook-NVCA Venture Monitor; Crunchbase News; Carta via SaaStr and The Idea Farm; AlleyWatch;
+AlphaMaven; Salestools (December rounds); SiliconANGLE; CB Insights; Yahoo Finance; Andra Markets 2026-377 and 2026-386.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+VENTURE CAPITAL BEYOND AI
+
+6 OF 6

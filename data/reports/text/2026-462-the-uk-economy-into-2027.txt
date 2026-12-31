@@ -1,0 +1,945 @@
+Andra Markets · Global Markets Research
+Macro · United Kingdom
+
+Thematic Research
+
+Report No. 2026-462 · Wednesday, 30 December 2026
+
+Outlook · Growth, inflation, pay, the Bank of England, the Budget and the fiscal rules, housing and 2027
+
+The UK Economy into 2027:
+Dearer Bills, Flat House Prices
+and One Hike Left
+Britain ends 2026 growing at its fastest pace since the end of 2024, with inflation at 3.6%,
+real pay no longer rising and a 25.7% jump in the energy cap two days away. The Bank of
+England has hiked once and paused, the Budget left £15 billion of room and house prices
+have stopped rising. This report reads each, says what is new since our notes of 21 and 24
+December, and sets out what we expect for 2027.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The economy grew 0.6% in the third quarter, revised down from 0.7% on 22
+
+real pay
+0.0%
+
+December, and 1.8% on the year, the fastest since the end of 2024, led by services and in part by AIrelated business services. Inflation was 3.6% in November, with core at 2.8% and services at 3.7%, and
+the energy price cap rises 25.7% on 1 January. Pay is losing the race: regular earnings grew 3.4%, and
+after inflation nothing. Unemployment is 4.7%, payrolls are falling and Nationwide’s index, published
+this week, shows house prices down 0.1% on the year, the first fall since January 2024. Borrowing is
+£8.5 billion below the OBR’s path, but debt interest is running above it. Bank Rate is 4%. We expect
+growth of 0.8% in 2027, inflation near 3.3%, and Bank Rate at 4.25% in February and 4.5% by midyear.
+GDP, third quarter
+
+CPI inflation, November
+
+Unemployment, Aug–Oct
+
+Bank Rate
+
++0.6%
+
+3.6%
+
+4.7%
+
+4.00%
+
+revised from 0.7%; +1.8%
+on the year
+
+core 2.8%; services 3.7%
+
+5.1% a year earlier; pay
++3.4%
+
+held 5-4 on 17 Dec; next
+vote 4 Feb
+
+GDP Q3
+0.7% → 0.6%
+
+Nationwide
+−0.1% y/y
+
+Exhibit 1. UK consumer price inflation since January 2024: CPI, core and services (% a year), with Bank Rate below
+(%)
+CPI (R1) 3.6
+
+CORE (R1) 2.8
+
+trough 2.6%,
+June
+
+SERVICES (R1) 3.7
+6.0
+5.0
+4.0
+
+3.7
+3.6
+
+3.0
+2.8
+2.0
+
+Bank Rate (%)
+
+Bank Rate
+3.75% → 4%,
+5 Nov
+
+4.00
+2.00
+0.00
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+ONS, BANK OF ENGLAND, MONTHLY, JAN2024-NOV2026
+
+Andra Markets
+
+Sources: Office for National Statistics, series D7G7, DKO8 and D7NN, released 16 December 2026; Bank of England, Bank Rate
+(IUDBEDR), month-end. Core excludes energy, food, alcohol and tobacco.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE UK ECONOMY INTO 2027
+
+1 OF 6
+
+1.0 Growth: The Best Year Since 2024
+Q1 0.6%
+Q2 0.5%
+Q3 0.6%
+
+0.6% in Q3, revised
+
+The surprise of 2026 is that Britain grew through an energy shock. GDP rose 0.6% in the first quarter,
+0.5% in the second and 0.6% in the third, on the Office for National Statistics’ quarterly national
+accounts of 22 December, which cut the third quarter from the 0.7% the Bank of England had used on
+17 December (Andra Markets 2026-275). Output was 1.8% higher than a year earlier, against 1.2%
+growth in 2025. Services grew 0.8% in the quarter, led by information and communication, where the
+ONS says it sees ‘some evidence of AI activity’, production 0.3%, and construction fell 1.3%. On the
+spending side households added 0.6%, business investment 2.4% and government 0.3%. The fourth
+quarter has started slowly: GDP was flat in October, and the three months to October grew 0.6%. The
+economy is growing, but households are not getting richer: real disposable income per head was flat in
+the third quarter and the saving ratio slipped to 7.9%. The OBR expects 1.2% growth this year and
+1.0% next.
+
+business
+investment
++2.4%
+
+Exhibit 2. UK real GDP, change on the previous quarter, 2024 to the third quarter of 2026 (%)
+0.8%
+
++0.6%
+
+0.6%
+
++0.6%
+
++0.6%
+
++0.6%
++0.5%
+
++0.4%
+
+0.4%
++0.2%
+
+0.2%
+0.0%
+
+Q4 2025
+revised up
+to 0.1%
+
++0.7%
+
++0.2%
++0.1%
+0.0%
+
+2024 Q1
+
+2024 Q2
+
+2024 Q3
+
+2024 Q4
+
+2025 Q1
+
+2025 Q2
+
+2025 Q3
+
+2025 Q4
+
+2026 Q1
+
+2026 Q2
+
+2026 Q3
+
+Source: Office for National Statistics, GDP quarterly national accounts, July to September 2026 (series IHYQ), released 22 December
+2026, chained volume measures, seasonally adjusted.
+
+Exhibit A. The UK economy in numbers: the latest reading against a year earlier
+
+Measure
+
+Latest Period
+
+A year earlier
+
+Change
+
+Real GDP, on the year
+
+1.8% Q3 2026
+
+1.1%
+
++0.7pt
+
+CPI inflation
+
+3.6% Nov 2026
+
+3.2%
+
++0.4pt
+
+Core inflation
+
+2.8% Nov 2026
+
+3.2%
+
+−0.4pt
+
+Services inflation
+
+3.7% Nov 2026
+
+4.4%
+
+−0.7pt
+
+Unemployment rate
+
+4.7% Aug–Oct 2026
+
+5.1%
+
+−0.4pt
+
+Regular pay growth
+
+3.4% Aug–Oct 2026
+
+4.6%
+
+−1.2pt
+
+Household saving ratio
+
+7.9% Q3 2026
+
+8.6%
+
+−0.7pt
+
+Retail sales volume, on the year
+
+2.7% Nov 2026
+
+1.2%
+
++1.5pt
+
+Public sector net debt, % of GDP
+
+95.8% Nov 2026
+
+94.5%
+
++1.3pt
+
+Bank Rate
+
+4.00% 29 Dec 2026
+
+3.75%
+
++25bp
+
+Sources: Office for National Statistics (IHYR, D7G7, DKO8, D7NN, KAI9, labour market bulletin of 15 December, quarterly national
+accounts of 22 December, J5EK, HF6X); Bank of England (IUDBEDR). The saving ratio a year earlier is from the generator series NRJS
+before the latest revision. Andra Markets arithmetic.
+
+2.0 Inflation and the Energy Cap
+cap
++25.7%
+
+£2,166 from 1 January
+
+Consumer prices rose 3.6% in the year to November, the same as October and up from 2.6% in June;
+prices fell 0.3% in the month as petrol dropped, core inflation held at 2.8% and services at 3.7%
+(Andra Markets 2026-275). Food inflation rose to 1.5% from 0.9% and goods eased to 3.4%. The next
+step is set: Ofgem’s cap rises 25.7% to £2,166 a year for a typical household on Friday, well above the
+peak of about £1,875 that the OBR assumed in October, partly offset by the Budget’s removal of VAT
+from household energy bills. The Bank’s December minutes put inflation at about 3¾% in the first
+quarter and a peak near 4% in mid-2027, down from about 5% in November, because Brent and gas
+had fallen 23% and 18% below the prices behind its forecast. Brent has fallen a further 1.4% since our
+notes of 24 December, to $89.37 on Tuesday. The bill rises in January; the question is whether pay
+follows it, and the Bank found ‘limited evidence’ of that so far. We expect December’s figure, due on
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE UK ECONOMY INTO 2027
+
+2 OF 6
+
+BoE peak
+~5% → ~4%
+
+20 January, between 3.5% and 3.8%, and inflation to average about 3.3% in 2027, below the OBR’s
+3.4%.
+
+3.0 Jobs and Pay
+payrolled
+−57k on
+the year
+
+Real pay at zero
+
+The labour market looks better in the survey than in the tax data. The Labour Force Survey put
+unemployment at 4.7% in the three months to October, down 0.4 points on the year, and the
+employment rate at 75.3%. But HMRC’s count of payrolled employees fell by 57,000 in the year to
+October, and the early estimate for November, 30.3 million, was 34,000 lower than a year earlier;
+vacancies were 704,000 in the three months to November, and smaller firms told the ONS they were
+not recruiting because of labour costs. Pay is slowing. Regular earnings grew 3.4% on the year in
+August to October, from 3.7% in the summer, with the private sector at 3.0% and the public sector at
+4.7%. Adjusted for CPI inflation, regular pay was unchanged on the year, and adjusted for CPIH it fell
+0.2%, the weakest since 2023. The ONS also warned that a change to its business register may have
+lowered measured pay growth by about 0.2 points this year. For the Bank this is the better half of the
+picture: the Agents see 2027 settlements of 3.2% to 3.6%, against 3.6% in 2026, so the second round
+the hawks fear is not yet in the pay data.
+
+private
+pay 3.0%
+
+Exhibit 3. Regular pay growth and CPI inflation, January 2023 to October 2026 (% a year)
+Regular pay growth
+
+CPI inflation
+
+gap closed
+in October
+
+10.0%
+8.0%
+6.0%
+4.0%
+
+3.6%
+3.4%
+
+2.0%
+2024
+
+2025
+
+2026
+
+Sources: Office for National Statistics, average weekly earnings, regular pay, three-month average on a year earlier (KAI9), and CPI
+(D7G7), monthly rate for the last month of each three-month period. The ONS’s own real pay measure deflates by CPIH or CPI over the
+same three months.
+
+4.0 The Bank of England
+4 Feb:
+~60% priced
+
+The Monetary Policy Committee held Bank Rate at 4% on 17 December by five votes to four, with
+Andrew Bailey among the five and four members wanting 4.25%; its guidance says a further increase
+‘as soon as February is possible’ (Andra Markets 2026-275). SONIA swaps priced a February hike at
+about 60% after the vote and Bank Rate near 4.65% at the end of 2027; the Bank has published no
+curve since 17 December, and nothing has been said by its members since. The ten-year gilt was about
+5.07% on Tuesday on Trading Economics’ quotes, close to the 5.06% of 23 December and half a point
+above the end of 2025 (Andra Markets 2026-342). The data since the vote cut both ways: the growth
+revision and the jobs data were softer, retail volumes rose 0.3% in November. We keep our call: 4.25%
+on 4 February, when the Bank also publishes a new forecast with the cap in it, and a peak of 4.5% by
+mid-2027. The case for a third hike needs services inflation above 3.5% into the spring and pay deals
+at the top of the Agents’ range.
+
+5.0 The Budget and the Fiscal Rules
+headroom
+£22bn → £15bn
+
+One hike left
+
+£15 billion, 56% odds
+
+John Healey’s first Budget, on 28 October, met the fiscal mandate, a surplus on the current budget in
+2029-30, by £15 billion, £7 billion less than at the last assessment, and the OBR put the chance of
+meeting it at 56%; the supplementary target, net financial liabilities falling as a share of GDP, is met by
+£24 billion. The package adds to borrowing for two years, by £8 billion in 2026-27 and £4 billion in
+2027-28, to pay for energy support, VAT off household bills and a fuel duty freeze, and then tightens
+through higher taxes on savings, property income, dividends and capital gains and a bank surcharge
+doubled to 6% for fifteen months from Friday (Andra Markets 2026-410). The tax take passes its postwar record of 37.2% of GDP in 2027-28. The data since are mixed. Borrowing in the first eight months
+of 2026-27 was £117.1 billion, £10.8 billion less than a year earlier and £8.5 billion below the OBR’s
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+10y gilt
+≈5.07%
+
+THE UK ECONOMY INTO 2027
+
+3 OF 6
+
+debt interest
+Nov £8.1bn,
++£1.4bn vs OBR
+
+profile, but November’s debt interest of £8.1 billion was £1.4 billion above it, and net debt rose to
+95.8% of GDP. A one-point move in gilt yields changes borrowing by £16 billion, so the headroom is
+worth about a point of yield; at 5.07% the ten-year sits close to the OBR’s 5.0% assumption.
+Exhibit 4. Public sector net borrowing in April to November of each financial year (£ billion)
+125.0
+
+106.9
+
+100.0
+
+118.8
+
+122.0
+
+2023-24
+
+2024-25
+
+127.9
+
+£8.5bn
+below the OBR
+
+117.1
+
+89.1
+
+75.0
+50.0
+25.0
+0.0
+
+2021-22
+
+2022-23
+
+2025-26
+
+2026-27
+
+Source: Office for National Statistics, public sector finances, November 2026 (series J5II, PSNB excluding public sector banks), released
+22 December 2026. Andra Markets arithmetic. 2026-27 includes a £5.9 billion reduction for the student loan threshold freeze.
+
+Exhibit B. The OBR’s October forecast for the economy
+
+Measure
+
+2025
+
+2026
+
+2027
+
+2028
+
+Real GDP growth
+
+1.3%
+
+1.2%
+
+1.0%
+
+1.6%
+
+CPI inflation
+
+3.4%
+
+3.1%
+
+3.4%
+
+2.1%
+
+Unemployment rate (LFS)
+
+4.8%
+
+5.0%
+
+5.1%
+
+4.9%
+
+Real household disposable income
+
+0.9%
+
+−0.6%
+
+0.2%
+
+0.9%
+
+House prices
+
+2.6%
+
+2.1%
+
+2.4%
+
+2.8%
+
+Average weekly earnings
+
+4.1%
+
+3.7%
+
+3.0%
+
+2.2%
+
+Source: Office for Budget Responsibility, Economic and fiscal outlook, October 2026, Table A.1 (calendar years; 2025 outturn as the OBR
+had it). The OBR has since been overtaken on GDP in 2025 (1.2% on the ONS’s latest) and on unemployment (4.7% against its 5.0% for
+2026).
+
+6.0 Housing Stops
+2y fix
+3.93% →
+5.39%
+
+Nationwide −0.1%
+
+Housing took the rate shock most directly. Nationwide’s December index, published this week, showed
+prices down 0.4% in the month and 0.1% on the year, the weakest since January 2024, at an average of
+£270,693. Its economist blamed the energy shock for pushing up the market rates that fixed mortgages
+are priced from: the Bank’s quoted two-year fixed rate at 75% loan-to-value rose from 3.93% in
+January to 5.39% in October and was 5.30% in November, and mortgage approvals fell from 65,061 in
+April to 54,419 in October, about 16% below a year earlier. Cheaper areas held up: the North rose
+5.4% in the year to the fourth quarter, the East Midlands fell 2.3% and London 1.2%. Nationwide
+expects prices to rise ‘a modest 1%’ in 2027, below the OBR’s 2.4%. The housebuilders have priced
+worse: an equal-weighted basket of Barratt Redrow, Berkeley, Persimmon and Taylor Wimpey is down
+22.4% this year, though it has gained 2.1% since 23 December.
+
+North +5.4%
+London −1.2%
+
+Exhibit 5. Mortgage approvals for house purchase (thousands, left) and the quoted two-year fixed mortgage rate at
+75% loan-to-value (%, right), January 2022 to November 2026
+Approvals, thousands (left)
+
+approvals
+65.1k → 54.4k
+
+Two-year fixed rate (right)
+
+75
+6.0%
+
+70
+65
+
+5.0%
+
+60
+4.0%
+
+55
+50
+
+3.0%
+
+45
+
+2.0%
+
+40
+2023
+
+2024
+
+2025
+
+2026
+
+Source: Bank of England, Bankstats (LPMVTVX, seasonally adjusted, to October; IUMBV34, monthly average, to November). The
+approvals figure for November is due in early January.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE UK ECONOMY INTO 2027
+
+4 OF 6
+
+6.5 What It Means for Markets
+FTSE 250
++10.8%
+
+A domestic year, a weak pound
+
+London’s markets have had a better year than its economy. The FTSE 100 closed at 10,945.50 on
+Tuesday, 10.2% higher this year and 0.3% below its record of 9 December, carried by oil and
+defensives (Andra Markets 2026-254); the more domestic FTSE 250 has done slightly better, up
+10.8%. The banks have lagged despite record hedge income, Barclays down 13.8% and NatWest 7.6%
+(Andra Markets 2026-410), and the housebuilders most of all. The pound is the mirror of the rate gap:
+at $1.2778 it is 5.1% weaker against the dollar this year because the Fed has out-hiked the Bank, but
+4.4% stronger against the euro because the Bank moved before the ECB (Andra Markets 2026-233).
+For 2027 the order matters: a Bank that stops at 4.5% while the Fed keeps going leaves cable under
+$1.30, while a Spring Statement that keeps the headroom would let the gilt premium over Bunds
+narrow. The domestic trade needs real pay to grow again, which is a second-half story; until then we
+prefer the exporters and the banks to the housebuilders and retailers.
+
+cable −5.1%
+vs euro +4.4%
+
+Exhibit F. UK markets: the year and the three sessions since our notes of 24 December
+
+Market
+
+31 Dec 2025
+
+23 Dec
+
+29 Dec
+
+Since 23 Dec
+
+YTD to 29 Dec
+
+FTSE 100
+
+9,931.40
+
+10,907.40
+
+10,945.50
+
++0.3%
+
++10.2%
+
+FTSE 250
+
+22,470.40
+
+24,679.00
+
+24,906.50
+
++0.9%
+
++10.8%
+
+GBP/USD
+
+1.3467
+
+1.2798
+
+1.2778
+
+−0.2%
+
+−5.1%
+
+EUR/GBP
+
+0.8722
+
+0.8363
+
+0.8353
+
+−0.1%
+
+−4.2%
+
+100
+
+76.0
+
+77.6
+
++2.1%
+
+−22.4%
+
+Brent, front month ($)
+
+60.85
+
+90.65
+
+89.37
+
+−1.4%
+
++46.9%
+
+10-year gilt (benchmark)
+
+4.47%
+
+5.06%
+
+≈5.07%
+
++1bp
+
++60bp
+
+Housebuilders, equal-weighted
+
+Sources: Yahoo Finance closes (^FTSE, ^FTMC, GBPUSD=X, EURGBP=X, BZ=F; BTRW.L, BKG.L, PSN.L, TW.L rebased); gilt yields
+from Investing.com (23 December, as in Andra Markets 2026-342) and Trading Economics (29 December), both secondary, against the
+Bank’s 10-year par yield of 4.47% at the end of 2025. UK markets were shut on 25 and 28 December. Andra Markets arithmetic.
+
+7.0 2027: Our Outlook
+GDP 0.8%
+CPI 3.3%
+BR 4.5%
+
+Below the OBR on growth
+
+Our central case for 2027 is growth of about 0.8%, below the OBR’s 1.0%, because the cap and the
+hikes bite on households whose real pay has stopped rising, housing stays flat and the government’s
+own spending slows from 2.2% growth this year to 0.9%. Inflation rises to about 3.8% in the first
+quarter and near 4% in the second as the cap feeds through, then falls quickly from the summer, when
+Ofgem resets the cap on cheaper wholesale gas, to about 2.8% by December, for an average of about
+3.3%. Unemployment drifts to about 4.9%. The Bank hikes to 4.25% in February and 4.5% by midyear and holds; we see no cut before 2028. The ten-year gilt should hold between 4.7% and 5.4%
+(Andra Markets 2026-342). Sterling stays weak against the dollar while the Fed out-hikes the Bank,
+and firm against the euro. The fiscal risk is the Spring Statement: the OBR will rescore the forecast on
+whatever gilt yields and energy prices then are, and a quarter of the headroom has been spent if yields
+rise by a quarter point.
+Exhibit C. Three paths for the UK in 2027
+
+Path
+
+Trigger
+
+CPI 2027 Bank Rate peak
+
+Our odds
+
+Cap and done
+
+gas lower, pay deals 3.2–3.6%
+
+3.0–3.4% 4.5% by mid-year
+
+50%
+
+Second round
+
+services above 3.5%, pay above 3.6%
+
+3.6–4.0% 4.75% or more
+
+30%
+
+Stall
+
+payrolls fall faster, jobless above 5.2%
+
+2.8–3.1% 4.25%, cut late
+
+20%
+
+Source: Andra Markets judgement on the data in this report and in Andra Markets 2026-275 and 2026-342. Odds are the desk’s view.
+
+Three releases in January will tell us which path we are on, all before the Bank meets. The labour
+market figures on 19 January show whether payrolls keep falling and whether private regular pay
+slows below 3%, which would make February’s hike the last. December’s inflation on 20 January is
+the first reading with the full effect of lower petrol and the last before the cap; services above 3.8%
+would revive the case for 4.75%. And the public finances on 22 January show whether debt interest
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE UK ECONOMY INTO 2027
+
+5 OF 6
+
+watch: pay,
+services,
+payrolls
+
+keeps running above the OBR’s forecast, which matters more for the Spring Statement than any tax
+receipt. Two things would make us raise growth: a faster fall in wholesale gas, which would bring
+forward the cut in the cap in July, and a recovery in mortgage approvals as quoted rates ease from their
+October peak. A cold February that drains Europe’s gas storage is the risk on the other side.
+Exhibit D. Our 2027 forecasts against the OBR, the Bank and Nationwide
+
+Measure
+
+OBR, Oct
+
+Bank of England, Dec
+
+Nationwide
+
+Andra Markets
+
+Real GDP growth
+
+1.0%
+
+n/a
+
+n/a
+
+0.8%
+
+CPI inflation, average
+
+3.4%
+
+peak ~4%, mid-year
+
+n/a
+
+3.3%
+
+Unemployment rate
+
+5.1%
+
+n/a
+
+n/a
+
+4.9%
+
+House prices
+
+2.4%
+
+n/a
+
+1%
+
+0–1%
+
+n/a
+
+n/a
+
+n/a
+
+4.50%
+
+Bank Rate, end-2027
+
+Sources: OBR, Economic and fiscal outlook, October 2026 (Table A.1); Bank of England, minutes of 17 December 2026, as reported in
+Andra Markets 2026-275; Nationwide, December 2026 house price index; Andra Markets forecasts (desk judgement).
+
+Exhibit E. The calendar into the February decision
+
+Date
+
+Event
+
+What to watch
+
+1 Jan
+
+Ofgem cap +25.7%; bank surcharge 6%
+
+bills of £2,166 a year
+
+7 and 26 Jan
+
+Gilt auctions, 2041 and 2056
+
+the only long auctions
+
+15 Jan
+
+GDP, November
+
+a fourth quarter near 0.2%
+
+19 Jan
+
+Labour market
+
+payrolls; pay below 3.4%?
+
+20 Jan
+
+CPI, December
+
+3.5–3.8%; services
+
+22 Jan
+
+Public finances, December
+
+debt interest against the OBR
+
+4 Feb
+
+Bank of England, Monetary Policy Report
+
+the hike to 4.25% we expect
+
+Late Feb
+
+Ofgem sets the April cap
+
+the first fall in bills
+
+Sources: ONS release calendar (next-release dates in the bulletins of 11, 15, 16 and 22 December); Bank of England; DMO calendar as
+reported in Andra Markets 2026-342; Ofgem and HM Treasury as reported in Andra Markets 2026-167 and 2026-410. The Ofgem date
+follows its usual timetable and is not confirmed.
+
+reading: growth held up and pay did not. the cap lifts inflation to about
+4% by spring, the bank hikes to 4.25% in february and stops at 4.5%,
+and 2027 grows about 0.8%, below the obr
+Methodology and Source Notes
+Method. GDP is from the ONS quarterly national accounts of 22 December 2026 and the monthly estimate for October (11
+December); inflation from the November release (16 December); jobs and pay from the labour market bulletin of 15 December; retail
+sales and public finances (22 December) from the ONS. Series were taken from the ONS time-series generator; where it lagged the
+bulletin (unemployment, the saving ratio) the bulletin figure is used. The pay-minus-inflation gap in Exhibit 3 is Andra Markets
+arithmetic and differs from the ONS’s real pay measures, which are quoted in the text. Bank Rate, mortgage rates and approvals are
+from the Bank of England’s database; the OBR figures from its October 2026 Economic and fiscal outlook. House prices are
+Nationwide’s December index, published this week (we could not confirm the exact day). Equities, sterling and Brent are Yahoo
+Finance closes to 29 December (UK markets were shut on 25 and 28 December). Secondary and not checked here against the original:
+the ten-year gilt yield of about 5.07% (Trading Economics quotes; the Bank’s curve is published only to 17 December), SONIA
+pricing, the December minutes and the Ofgem cap as reported in Andra Markets 2026-167, 2026-275 and 2026-342, and the bank
+surcharge from 2026-410. Forecasts, odds and readings are the desk’s judgement. Data as of 30 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Office for National Statistics; Bank of England; Office for Budget Responsibility; Nationwide Building Society;
+Yahoo Finance; Trading Economics; Andra Markets 2026-167, 2026-233, 2026-254, 2026-275, 2026-342 and 2026-410.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE UK ECONOMY INTO 2027
+
+6 OF 6

@@ -1,0 +1,899 @@
+Andra Markets · Global Markets Research
+Macro · Frontier Africa
+
+Thematic Research
+
+Report No. 2026-467 · Wednesday, 30 December 2026
+
+Outlook · Nigeria, Egypt and Kenya: inflation and rates, currencies, the IMF, Eurobonds, the Suez Canal, oil and
+stocks
+
+Seventeen Days to Nigeria’s
+Vote: Nigeria, Egypt and Kenya
+Into 2027
+Africa’s three largest frontier borrowers enter 2027 in different places. Nigeria votes for a
+president on 16 January and sent a 2027 budget to parliament on Tuesday; Egypt left its
+IMF programme on 15 December with a Eurobond due in a month; Kenya has no
+programme and pays a third of its revenue in interest. This report reads what has changed
+since our note of 24 December.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. On Tuesday President Tinubu sent parliament a N69.38 trillion budget for 2027,
+
+NGX +56.6%
+in dollars
+
+built on oil at $74, output of 1.9 million barrels a day and 1,320 naira per dollar, eighteen days before
+the presidential election. Lagos rallied anyway: the All-Share index rose 4.1% in the two sessions since
+our note of 24 December (Andra Markets 2026-348), to 236,073, 56.6% up this year in dollars. Egypt’s
+IMF arrangement expired on 15 December; it owes the Fund SDR 1.52 billion in 2027 and repays a $2
+billion Eurobond on 31 January. Kenya’s IMF visit was a health check, not a loan. The 2032
+Eurobonds yield 7.99% for Nigeria, 8.52% for Egypt and 9.01% for Kenya. Our reading: keep Nigeria
+but add after the vote; Egypt’s short bonds pay best for their risk; Kenya pays most.
+Nigeria’s presidential
+
+all three
+up about a
+point since July
+
+USD/NGN, CBN rate,
+29 Dec
+
+Egypt’s 2027 IMF
+
+2032 Eurobond yields, 29 Dec
+
+election
+
+repayments
+
+16 Jan
+
+1,390
+
+SDR 1.52bn
+
+7.99 / 8.52 / 9.01%
+
+budget of N69.38trn
+sent on 29 Dec
+
+naira +3.2% in 2026;
+budget 1,320
+
+EFF expired 15 Dec;
+$2bn Eurobond 31 Jan
+
+Nigeria / Egypt / Kenya
+
+budget:
+$74, 1.9 mb/d,
+N1,320
+
+2032s: 7.99 /
+8.52 / 9.01%
+
+Exhibit 1. Yields on the three countries’ dollar bonds due in 2032 since July (yield to maturity, %), with Kenya’s
+premium over Nigeria below (basis points)
+KENYA 8% 2032 (R1) 9.01%
+
+EGYPT 7.625% 2032 (R1) 8.52%
+
+NIGERIA 7.875% 2032 (R1) 7.99%
+9.01%
+9.00%
+8.52%
+7.99%
+8.00%
+
+7.00%
+
+Kenya 2032 minus Nigeria 2032 (bp)
+100
+
+Kenya over
+Nigeria: 62 →
+170 → 103bp
+
+0
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+AFRICAN EUROBONDS, DAILY, 20JUL2026-29DEC2026
+
+Andra Markets
+
+Source: African Eurobonds daily closing prices and yields (mid of bid and ask), 20 July to 29 December 2026: Nigeria 7.875% February
+2032, Kenya 8% May 2032, Egypt 7.625% May 2032. Lower panel: Andra Markets arithmetic. The Nigerian yields match the Debt
+Management Office’s table of 23 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIGERIA, EGYPT AND KENYA INTO 2027
+
+1 OF 6
+
+1.0 Nigeria: A Budget Before the Ballot
+deficit
+N28.35trn,
+4.95% of GDP
+
+Conservative on oil, generous on output
+
+Nigeria’s presidential and National Assembly elections were moved in February to Saturday 16
+January 2027, with governors chosen on 6 February, and the campaign is in its last three weeks:
+President Tinubu told an Abuja rally on 21 December that he would win, and Atiku Abubakar and Peter
+Obi lead the opposition. On Tuesday he sent parliament a budget of N69.38 trillion, N1.06 trillion
+more than 2026’s, with revenue of N41.03 trillion and a deficit of N28.35 trillion, 4.95% of GDP. Debt
+service takes N19.50 trillion, almost half of revenue, and capital spending N26.83 trillion. The
+assumptions are mixed. Oil at $74 a barrel is cautious against a 2026 Brent average of $91; output of
+1.9 million barrels a day is not, against 1.72 million of crude and condensate in November (NUPRC).
+A rate of 1,320 naira per dollar needs a naira 5% stronger than today. The bill also cuts company tax
+from 30% to 25% for listed firms with a free float of at least 20%, a direct gift to the market, and
+proposes a fiscal rule tying the deficit to growth.
+
+debt service
+N19.5trn
+
+Exhibit A. Nigeria’s 2027 budget: the assumptions against the market
+
+Item
+
+2027 budget
+
+Oil price, $ a barrel
+
+Market or latest Note
+
+74
+
+Oil output, million barrels a day
+
+1.90
+
+Exchange rate, naira per $
+
+1,320
+
+Spending, N trillion
+
+69.38
+
+Deficit, N trillion (% of GDP)
+
+28.35 (4.95%)
+
+89.37 Brent, 29 Dec; 2026 average 91.37
+1.72 November, crude and condensate (NUPRC)
+1,390.40 CBN central rate, 29 Dec
+68.32 2026 budget as signed in April
+n/a a fiscal rule is proposed
+
+Debt service, N trillion
+
+19.50
+
+n/a 48% of projected revenue
+
+Company tax, listed firms
+
+25%
+
+30% free float of 20% or more
+
+Sources: Budget presentation of 29 December 2026 as reported by BusinessPost and The Rio Times; NUPRC production data as reported
+by The Guardian (Nigeria); CBN; Yahoo Finance (Brent front-month futures). The budget documents have not been published; the debtservice ratio is Andra Markets arithmetic.
+
+Exhibit 2. The naira since January 2025 on the Central Bank of Nigeria’s official rate (naira per dollar), with the
+2027 budget rate
+USD/NGN, CBN (R1) 1,390
+
+1,390 now;
+budget 1,320
+
+1,600
+1,550
+
+3 Sep 2026:
+1,315, the best
+
+1,500
+1,450
+1,400
+1,390
+1,350
+
+2027 budget: 1,320
+
+1,300
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+CENTRAL BANK OF NIGERIA, DAILY, 02JAN2025-29DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Central Bank of Nigeria, official exchange rates (central rate, US dollar), daily, 2 January 2025 to 29 December 2026. A rising
+line is a weaker naira.
+
+1.5 Rates, Inflation and the Lagos Rally
++3.12% on
+24 Dec
+
+A real rate of 9 points
+
+Nothing in Nigeria’s monetary picture has changed since 24 December. The policy rate is 23%, cut by
+400 basis points this year; inflation was 13.92% in November on the rebased index and core 11.49%,
+so the real rate is about 9 points, the highest of the three; the CBN meets next on 22 and 23 February.
+The market moved instead. The All-Share index jumped 3.12% on 24 December, from 226,831 to
+233,915, and 0.92% on Tuesday to 236,073.18, 51.7% higher this year in naira and 6% below its
+September peak above 251,000. With the naira 3.2% stronger, that is 56.6% in dollars. Cairo’s EGX30
+closed at 50,818 on Tuesday, up 21.5% in pounds but 7.6% in dollars, and Nairobi’s NASI is up 25.4%
+in shillings to 23 December on the CBK’s figures. A year-end rally before an election is a bet that the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIGERIA, EGYPT AND KENYA INTO 2027
+
+2 OF 6
+
+real rate
+≈ 9 points
+
+vote changes little; the bureaux de change, 6% to 9% weaker than the official rate, say not everyone is
+so sure.
+Exhibit 3. Stock markets and currencies of Nigeria, Egypt and Kenya in 2026, in dollars, with two benchmarks (%
+change, 31 December 2025 to 29 December 2026)
++56.6%
+
+Nigeria, NGX All-Share
+
++7.6%
+
+Egypt, EGX30
+
++3.2%
+
+Nigerian naira
+−1.0%
+
+Kenyan shilling (to 23 Dec)
+
+−6.8%
+
+EM dollar bonds (EMB), price
+Egyptian pound
+VanEck Africa fund (AFK)
+
+Lagos leads,
+the pound lags
+
++24.2%
+
+Kenya, NASI (to 23 Dec)
+
+−11.4%
+−13.3%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Sources: NGX daily official list via Okay News and Mansa Markets (236,073.18; 155,613 at end-2025); Amwal Al Ghad and The Rio
+Times (EGX30 50,818.34; 41,828.97); CBK weekly bulletin of 24 December (NASI 233.99 and KSh 130.28 on 23 December; 186.58 and
+129.01 at end-2025); CBN central rate; Yahoo Finance (Egyptian pound, EMB, AFK). Andra Markets arithmetic; a positive currency
+figure is a stronger currency.
+
+2.0 Egypt: Life After the Fund
+≈ $9.5bn
+drawn
+
+Repayments start as lending stops
+
+Egypt is the first of the three to finish a programme. The IMF’s board completed the last reviews of the
+Extended Fund Facility and the climate facility on 11 December, releasing about $2.3 billion, before
+both expired on 15 December; drawings under the two came to about $9.5 billion (Arab News, IMF
+statements as reported). No successor has been requested, and the Fund will keep watch through its
+annual review. The bill now turns round. The IMF’s own schedule, as of 30 November, shows Egypt
+owing SDR 1.52 billion in 2027, SDR 1.15 billion of it repurchases under the 2022 arrangement and
+SDR 0.37 billion of charges. The market is relaxed about the nearer debt: the 7.5% Eurobond of $2
+billion due on 31 January trades at 100.25, a yield of 4.4%. Inflation is the domestic problem. Urban
+prices rose 14.3% in the year to November and fuel went up about 10% on 10 December, after the
+central bank raised its rate to 20% in October and held it on 17 December. The real rate is about 5.7
+points, well under Nigeria’s.
+Exhibit B. Egypt and the IMF: the programme that ended and the bill that follows
+
+Date
+
+Step
+
+Amount Note
+
+Dec 2022
+
+Extended Fund Facility approved
+
+Mar 2024
+
+Arrangement enlarged after the float
+
+to $8bn plus a climate facility (RSF)
+
+11 Dec 2026
+
+Final reviews completed
+
+≈ $2.3bn ≈ $1.5bn EFF, ≈ $0.8bn RSF
+
+15 Dec 2026
+
+Both arrangements expire
+
+≈ $9.5bn drawn no successor requested
+
+31 Jan 2027
+
+7.5% Eurobond matures
+
+$2bn price 100.25 on 29 Dec
+
+2027
+
+Projected payments to the IMF
+
+$3bn 46 months
+
+SDR 1.52bn SDR 1.15bn principal, 0.37bn charges
+
+Sources: IMF, Projected Payments to the IMF for Egypt as of 30 November 2026 (2027); IMF press briefings of 1 and 29 October 2026;
+board completion and amounts as reported by Arab News and Daily News Egypt; bond terms and price from African Eurobonds. Amounts
+in dollars are approximate.
+
+2.5 The Canal and the Oil Price
+Nov: $780m,
++105%
+
+Ships return, oil stays high
+
+The Suez Canal is Egypt’s best news. It took $780 million in November, 105% more than a year
+earlier, on 1,550 transits against 1,160, and net tonnage nearly doubled as larger ships returned; the
+first half of December brought $373 million against $186 million. The canal authority expects $6.4
+billion for 2026, and Maersk and Hapag-Lloyd have moved their India-Europe service back from the
+Cape, with a full return targeted for the first quarter (Maritime Gateway, citing the Suez Canal
+Authority). Oil cuts the other way for Egypt, which imports fuel, and for Kenya, while it pays Nigeria.
+Brent ended Tuesday at $89.37, 47% higher this year, after a war peak of $118 on 30 March. Every
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIGERIA, EGYPT AND KENYA INTO 2027
+
+3 OF 6
+
+2027 to the
+IMF: SDR
+1.52bn
+
+dollar above Nigeria’s $74 benchmark is a cushion for Abuja and a cost for Cairo and Nairobi, and the
+CBK’s bulletin of 24 December shows Murban at $85, up on attacks on tankers in the Middle East.
+
+30 Mar:
+$118 peak
+
+2026: $6.4bn
+expected
+
+Exhibit 4. Brent crude in 2026 ($ a barrel, front-month futures, daily close), with Nigeria’s 2027 budget benchmark
+Brent, $ a barrel
+120
+
+$89 now,
+$74 assumed
+
+100
+89
+
+80
+
+Nigeria 2027 budget: $74
+
+60
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance, Brent crude futures (BZ=F), daily closes, 31 December 2025 to 29 December 2026; budget benchmark from the
+29 December presentation as reported.
+
+3.0 Kenya: A Health Check, Not a Loan
+no programme
+since 2025
+
+Interest takes 34% of revenue
+
+Our note of 24 December said Kenya had spent the year negotiating a new IMF programme. The latest
+word is that it has not begun: the IMF team that visited from 30 November to 11 December was on its
+annual Article IV review, and Governor Kamau Thugge said ‘we have not started on discussions that
+may involve a new programme’ (Reuters and Business Daily, as reported). The Fund’s staff said
+interest took 34% of government revenue in the year to June and called for ‘a large and credible fiscal
+consolidation’; the board takes up the review in February. The Treasury plans a deficit of 5.4% of GDP
+in 2027/28 and assumes no new IMF money through June 2030. The central bank’s numbers are steady
+but softer: the shilling was 130.28 per dollar on 23 December, 1.0% weaker this year, reserves fell to
+$13.36 billion, 5.2 months of imports, from $13.78 billion on 26 November, and the 24 December bill
+auction drew bids for only 52% of the amount offered. The policy rate of 8.75% is only 1.15 points
+above inflation, with an election in August.
+
+reserves
+$13.36bn
+
+Exhibit C. Nigeria, Egypt and Kenya at a glance, December 2026
+
+Nigeria
+
+Egypt
+
+Kenya
+
+Currency against the dollar, 2026
+
++3.2%
+
+−11.4%
+
+−1.0%
+
+Policy rate
+
+23.00%
+
+20.00%
+
+8.75%
+
+Inflation, November
+
+13.92%
+
+14.3%
+
+7.6%
+
+Real policy rate (points)
+
+9.1
+
+5.7
+
+1.2
+
+Reserves, latest ($bn)
+
+54.0
+
+57.6
+
+13.4
+
+no programme
+
+expired 15 Dec
+
+no programme
+
+2032 Eurobond yield, 29 Dec
+
+7.99%
+
+8.52%
+
+9.01%
+
+Stock index, local currency, 2026
+
++51.7%
+
++21.5%
+
++25.4%
+
+16 Jan 2027
+
+none due
+
+Aug 2027
+
+IMF
+
+Next national vote
+
+Sources: as Exhibits 1 to 3 and B; policy rates and November inflation as in Andra Markets 2026-348 (CBN, CBE, CBK; NBS, CAPMAS);
+reserves: CBN (17 November), CBE as reported by Arab Finance (end-November), CBK (23 December). Kenya’s currency and index to
+23 December. Real rate: policy rate minus November inflation.
+
+4.0 The Dollar Bonds
+July: 6.3 /
+7.4 / 7.9%
+
+Three curves, three prices of risk
+
+All three markets sold off in the second half, mostly with Treasuries: the 2032 bonds yielded 6.27% for
+Nigeria, 7.36% for Egypt and 7.87% for Kenya on 20 July, peaked on 25 November at 7.90%, 8.94%
+and 9.37%, and have recovered since, to 7.99%, 8.52% and 9.01% on Tuesday. Over the three sessions
+since our last note they barely moved, while the ten-year Treasury rose to 5.07%. Kenya’s premium
+over Nigeria at 2032 widened from 62 basis points in September to 170 in November and is 103 now.
+The curves say more than the single bonds. Nigeria is cheapest at the short end, where its 2027 yields
+5.46%; Egypt’s 2028 and 2029 pay 7.0% and 7.6%, about 70 basis points more than Nigeria’s for a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIGERIA, EGYPT AND KENYA INTO 2027
+
+4 OF 6
+
+Egypt short
+end: 6.6-7.6%
+
+borrower whose next payments are covered by Gulf money and the canal; Kenya’s long bonds pay
+close to 10%. Past ten years, Egypt is the dearest risk to own, at above 10%.
+Exhibit 5. Eurobond yields by maturity, 29 December 2026 (average yield to maturity of each country’s dollar bonds
+in each bucket, %)
+Nigeria
+
+Egypt
+
+Kenya
+
+10.0
+8.0
+6.0
+
+6.8 7.1
+
+8.1
+7.7 8.0
+
+8.5
+
+8.0
+
+9.0
+
+8.3
+
+8.7
+
+9.3
+
+8.6
+
+9.4
+
+10.2
+
+9.9
+9.0
+
+Egypt’s long
+end above 10%
+
+9.8
+
+5.8
+
+4.0
+2.0
+0.0
+
+2027-28
+
+2031
+
+2032
+
+2033-34
+
+2036-40
+
+2046-51
+
+Source: African Eurobonds daily closes, 29 December 2026, mid yields, Andra Markets averages. Egypt’s 7.5% bond due 31 January
+2027 is left out of the first bucket. Kenya has no bond due after 2048 and Egypt none between 2034 and 2040.
+
+4.5 Inside Cairo’s Market
+Telecom Egypt
++119%
+
+Exporters and telecoms, not property
+
+Cairo’s 21.5% gain in pounds hides a market split by the currency. The winners earn dollars or price
+with inflation: Telecom Egypt more than doubled, up 119%, El Sewedy Electric, which sells cables and
+power equipment across Africa and the Gulf, rose 41% and Abu Qir Fertilizers 37%. Commercial
+International Bank, the largest stock, gained 24%, a 10% return in dollars. The losers sell to Egyptian
+households in pounds: Talaat Moustafa, the developer, is up 7% and lower in dollars, and Eastern
+Company, the cigarette maker, fell 13%. For a foreign investor the index’s 7.6% in dollars is a weak
+return for the risk; the exporters are where the pound’s fall becomes a gain.
+Exhibit D. Egypt’s largest listed companies in 2026 (price in pounds, 29 December; change in pounds and in dollars)
+
+Company
+
+Business
+
+Price, EGP
+
+2026, EGP
+
+2026, $
+
+Telecom Egypt
+
+fixed and mobile telecoms
+
+144.02
+
++119.0%
+
++94.0%
+
+El Sewedy Electric
+
+cables, power projects
+
+110.50
+
++41.2%
+
++25.1%
+
+Abu Qir Fertilizers
+
+nitrogen fertilisers, exporter
+
+69.90
+
++37.1%
+
++21.4%
+
+e-finance
+
+government payments
+
+24.65
+
++33.3%
+
++18.1%
+
+Commercial International Bank
+
+largest private bank
+
+128.00
+
++24.3%
+
++10.1%
+
+Talaat Moustafa
+
+property developer
+
+85.51
+
++6.9%
+
+−5.3%
+
+EFG Holding
+
+investment bank
+
+24.60
+
+−1.3%
+
+−12.5%
+
+Eastern Company
+
+tobacco
+
+32.36
+
+−12.8%
+
+−22.7%
+
+property and
+tobacco lag
+
+Source: Yahoo Finance daily closes on the Egyptian Exchange, 31 December 2025 and 29 December 2026, price only, before dividends;
+dollar returns at Yahoo Finance’s pound rates (47.69 and 53.83). Andra Markets arithmetic.
+
+5.0 Our Reading
+add Nigeria
+after 16 Jan
+
+Nigeria after the vote, Egypt at the short end
+
+Our view of 24 December was to prefer Nigeria and to find Egypt and Kenya underpaid. The three
+sessions since sharpen it rather than change it. Nigeria’s case rests on a 9-point real rate, $54 billion of
+reserves and an official rate that clears, and Tuesday’s budget adds a tax cut for listed companies; but
+the vote in seventeen days is a binary risk, and a 4% rally into it leaves little room. We would hold the
+2031-2033 Eurobonds and add after the result, not before. Egypt has changed most: without an IMF
+anchor and with repayments starting, its long bonds above 10% price the risk, but the 2028 and 2029
+notes at 7.0-7.6% are the best carry for the risk in the region while the canal and the Gulf pay the bills.
+Kenya’s yields are the highest at almost every maturity and its buffers are thinnest; we would wait for a
+programme, or for the February board, before owning them. On the currencies, we expect the naira to
+hold between 1,360 and 1,430 if the vote is clean, the pound to keep sliding slowly with inflation, and
+the shilling to stay where the central bank keeps it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIGERIA, EGYPT AND KENYA INTO 2027
+
+5 OF 6
+
+Egypt 2028-29
+over Kenya
+
+Exhibit E. Nigeria after 16 January: desk scenarios for the first quarter of 2027
+
+Scenario
+
+Odds
+
+USD/NGN, March
+
+2032 bond Lagos shares
+
+Clear result, accepted; CBN cuts
+
+55%
+
+1,360-1,430
+
+7.4-7.9% hold their gains
+
+Run-off or court challenge
+
+30%
+
+1,430-1,520
+
+8.2-8.8% give back about 10%
+
+New government, policy reset
+
+15%
+
+1,450-1,600
+
+8.0-9.0% volatile
+
+Source: Andra Markets Global Macro Desk. Odds and ranges are the desk’s judgement, not market pricing, and sit inside the mid-2027
+scenarios of Andra Markets 2026-348. A candidate needs a plurality and 25% of the vote in two-thirds of the states to avoid a run-off.
+
+what would
+change it
+
+Three things would change this reading. A disputed result in Nigeria, or a naira that slides toward 1,500
+in the weeks after the vote, would end the steady-currency case that the budget’s 1,320 already
+stretches. Brent below $75 would cost Nigeria its cushion and help Egypt and Kenya. And a fourth Fed
+hike priced for March would push every curve here higher, as the hikes of 2026 did. Two would make
+us bolder: an IMF request from Kenya, which would cap its long yields near 9%, and a first Egyptian
+Eurobond sale after the IMF, which would show that the market will fund Cairo without the Fund.
+None is our base case, but the election is the only one with a date.
+Exhibit F. The calendar for Nigeria, Egypt and Kenya
+
+Date
+
+Event
+
+What to watch
+
+Mid-Jan
+
+December inflation, Egypt and Nigeria
+
+Egypt after the fuel rise
+
+16 Jan
+
+Nigeria: presidential and National Assembly elections
+
+the result, its acceptance, the naira
+
+31 Jan
+
+Egypt’s 7.5% $2bn Eurobond matures
+
+paid from reserves; any new issue
+
+6 Feb
+
+Nigeria: governorship elections
+
+the second round of political risk
+
+February
+
+IMF board on Kenya; CBK decision
+
+whether programme talks start
+
+23 Feb
+
+CBN decision (22-23 Feb)
+
+a cut, if core inflation turns
+
+Aug 2027
+
+Kenya’s general election
+
+the deficit before the vote
+
+Sources: INEC timetable of February 2026 as reported by The Guardian (Nigeria) and ThisDay; CBN communiqué No. 165; IMF and
+CBK statements as reported; bond terms from African Eurobonds. Inflation release dates are approximate.
+
+reading: nigeria is still the best of the three, but buy it after the vote;
+egypt’s short bonds pay best for their risk; kenya pays most and is
+anchored least
+Methodology and Source Notes
+Method. Exchange rates are the Central Bank of Nigeria’s central rate, the Central Bank of Kenya’s weekly bulletin of 24 December
+and, for the Egyptian pound, Yahoo Finance closes; returns run from 31 December 2025 to 29 December 2026 (23 December for
+Kenya). Eurobond yields are the mid of the bid and ask closes published by African Eurobonds, checked against the DMO’s Nigerian
+table and the CBK’s Kenyan yields for 23 December, which they match within a few basis points; the daily series starts in June and
+July, so no end-2025 levels are shown for Egypt and Kenya. Egypt’s 2027 IMF payments are the IMF’s own projection. Brent is
+Yahoo Finance’s front-month future. Secondary, not checked against the original: the 2027 budget figures and the company-tax
+proposal (BusinessPost, The Rio Times), the election dates (The Guardian, ThisDay), oil output (NUPRC via the press), the NGX and
+EGX30 closes (Okay News, Mansa Markets, Amwal Al Ghad), the IMF’s Egypt completion and amounts (Arab News), the Kenya
+mission, Governor Thugge’s remarks and the Treasury’s plans (Reuters and Business Daily via Yahoo Finance and The Rio Times),
+Suez Canal figures (Maritime Gateway) and Egypt’s reserves (Arab Finance). Policy rates and inflation are carried from Andra
+Markets 2026-348. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. Central Bank of Nigeria; Central Bank of Kenya; IMF; Debt Management Office Nigeria; African Eurobonds;
+Yahoo Finance; Mansa Markets; Okay News; BusinessPost; The Rio Times; The Guardian (Nigeria); ThisDay; Arab News; Amwal Al
+Ghad; Maritime Gateway; Arab Finance; Andra Markets 2026-273 and 2026-348.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NIGERIA, EGYPT AND KENYA INTO 2027
+
+6 OF 6

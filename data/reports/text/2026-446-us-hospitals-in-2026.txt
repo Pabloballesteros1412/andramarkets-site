@@ -1,0 +1,858 @@
+Andra Markets · Global Markets Research
+US Equities · Hospitals
+
+Thematic Research
+
+Report No. 2026-446 · Wednesday, 30 December 2026
+
+Sector Analysis · HCA, Tenet, Universal Health Services and Community Health Systems: volumes, payer mix,
+Medicaid and the uninsured, labour, results and price
+
+US Hospitals in 2026: Full Beds,
+Fewer Payers
+Hospitals admitted more patients in 2026 and were paid for fewer of them. The end of the
+enhanced exchange credits filled emergency rooms with uninsured patients, Medicaid is
+next, and the four listed chains have split in two. This report reads volumes, payer mix,
+Medicaid, labour, results and what the shares cost.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Volumes were not the problem in 2026. Same-facility admissions rose 2% to 5%
+
+Tenet +55.0%
+CHS −55.8%
+
+at all four listed chains in the third quarter, and emergency visits faster. The problem was who paid: at
+HCA uninsured patients were 8% of admissions against 6% a year earlier, and uninsured admissions
+rose 27.4% in the quarter, a cost of about $400 million of pre-tax profit a quarter. The market has split
+the sector by size and mix. Tenet, with its surgery centres, is up 55.0% this year to Tuesday's close and
+HCA 9.7%, while Universal Health Services is down 9.0% and Community Health Systems 55.8%, to
+$1.38, after swapping $1.24 billion of junior bonds into 10.25% secured notes on 14 December.
+Medicaid is the next payer to shrink, with work checks from Friday. We prefer HCA and Universal
+Health, at 17 and 9 times this year's earnings, to Tenet after its rerating, and would avoid Community
+Health's equity.
+HCA uninsured admissions,
+Q3
+
++27.4%
+
+Hospitals, YTD to 29 Dec
+
++18.6%
+HCA, Tenet, UHS equalweighted; S&P 500 +8.0%
+
+same facility; 8% of
+admissions (6%)
+
+Exchange hit to HCA,
+2026
+
+$1.0–1.2bn
+
+HCA 110
+
+UHS 91
+
+CHS 44
+
+17.3x / 8.6x
+HCA / UHS; Tenet 13.7x
+
+pre-tax, as guided on 14
+July
+
+XLV 117
+
+S&P 500 108
+155
+
+150
+125
+
+117
+110
+108
+
+100
+
+91
+
+75
+
+4 Jun: basket
+low, −25%
+
+50
+44
+
+Hospital basket minus S&P 500 (points)
+0
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only. The basket is HCA, Tenet and Universal
+Health Services, equal-weighted, as in 2026-369, where it stood at +18.5% on 23 December; Community Health Systems is shown but left
+out of the basket. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHS: 10.25%
+notes
+
+Price / 2026 EPS guide
+
+Exhibit 1. Four hospital chains, the health-care fund and the S&P 500 in 2026 (31 December 2025 = 100); HCA,
+Tenet and UHS equal-weighted minus the S&P 500 below (points)
+TENET 155
+
+uninsured
+6% → 8% of
+admissions
+
+US HOSPITALS IN 2026
+
+1 OF 6
+
+Tenet near
+its high
+
+1.0 Volumes: Busier Than Ever
+ER visits
+HCA +5.1%
+
+Admissions up, surgery soft
+
+Demand held up everywhere. In the third quarter HCA's same-facility admissions rose 2.7% and its
+emergency visits 5.1%; Tenet's admissions rose 2.8% and its emergency visits 4.0%; Universal
+Health's acute hospitals grew adjusted admissions 4.9% and its behavioural hospitals 2.5%; and
+Community Health's same-store adjusted admissions rose 3.6%. The mix was weaker than the count.
+Inpatient surgery fell 1.4% at HCA and 1.1% at Tenet, and HCA's outpatient surgery fell 3.7%, the
+high-margin work that insured patients bring. Tenet's surgery centres, USPI, did 1.5% fewer cases but
+earned 6.1% more per case. Revenue per admission barely moved: up 0.6% at HCA and 0.2% at Tenet,
+down 1.7% at Universal Health's acute hospitals. More patients, paying less, is the story of the year.
+Hospital jobs in the US reached 5.82 million in November, 2.1% more than a year earlier, according to
+the Bureau of Labor Statistics.
+
+surgery
+down
+
+Exhibit A. Third quarter of 2026: volumes, revenue and earnings (change on a year earlier)
+
+HCA
+
+Tenet
+
+UHS
+
+CHS
+
+$19.85bn, +3.6%
+
+$5.63bn, +6.5%
+
+$4.73bn, +5.3%
+
+$2.76bn, −10.7%
+
+Adjusted admissions*
+
++3.0%
+
++3.2%
+
++4.9% acute
+
++3.6%
+
+Revenue per adj.
+admission*
+
++0.6%
+
++0.2%
+
+−1.7% acute
+
++0.2%†
+
+$3.92bn, +1.2%
+
+$1.36bn, +23.3%
+
+$0.62bn, −6.9%
+
+$0.28bn, −25.5%
+
+Adjusted EPS
+
+$7.22, +3.7%
+
+$6.64, +79.5%
+
+$5.22, −8.3%
+
+−$0.48 ($1.27)
+
+2026 guide, latest
+
+EPS $28.70–
+30.50
+
+adj. EPS $22.05–
+23.01
+
+adj. EPS $22.28–
+23.65
+
+EBITDA $1.23–
+1.28bn
+
+Revenue
+
+Adjusted EBITDA
+
+Sources: third-quarter 2026 results releases, Forms 8-K (SEC EDGAR): HCA 27 October, UHS 27 October, CHS 28 October, Tenet 29
+October 2026. *Same facility or same store; HCA equivalent admissions; Tenet hospital segment. Tenet's EBITDA includes a $147 million
+one-off from the end of a billing contract. CHS revenue falls on ten hospitals sold; same-store revenue rose 3.8%. †Andra Markets
+arithmetic from same-store revenue and adjusted admissions.
+
+2.0 Payer Mix: The Uninsured Come Back
++15.5%
++23.4%
++27.4%
+
+Credits gone, bills unpaid
+
+The enhanced exchange credits lapsed at the end of 2025, and the individual market had lost 18% of its
+members by June (2026-369). Hospitals see the result at the front door. HCA's 10-Q for the third
+quarter shows same-facility uninsured admissions up 15.5% in the first quarter, 23.4% in the second
+and 27.4% in the third, against a range of −2.0% to +7.1% a quarter in 2025, and it names a fall in
+Medicaid conversions, uninsured patients enrolled in Medicaid after admission, as a second cause.
+Uninsured patients rose to 8% of admissions from 6%, and insured commercial patients fell to 31%
+from 33%. Texas and Florida, neither of which expanded Medicaid, account for 73% of HCA's
+uninsured admissions. HCA puts the cost at about $400 million of pre-tax profit in each of the second
+and third quarters and $1.0 to $1.2 billion for the year. Tenet names lower exchange admissions as the
+drag on its revenue per admission.
+
+73% in Texas
+and Florida
+
+Exhibit 2. HCA same-facility uninsured admissions, change on a year earlier by quarter (%)
+30.0%
+
++27.4%
+
+the credits
+expire
+
++23.4%
+
+25.0%
+20.0%
++15.5%
+
+15.0%
+10.0%
+
++7.1%
+
+5.0%
++0.4%
+
+0.0%
+−5.0%
+
+−0.7%
+
+Q1 2025
+
+−2.0%
+
+Q2 2025
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: HCA Healthcare Form 10-Q for the quarter to 30 September 2026 (SEC EDGAR), which gives each quarter of 2025 against 2024
+and of 2026 against 2025.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US HOSPITALS IN 2026
+
+2 OF 6
+
+Exhibit B. HCA by payer: share of admissions and of revenue (%)
+
+Admissions Q3 2026
+
+Q3 2025
+
+Revenue 9M 2026
+
+9M 2025
+
+Medicare and managed Medicare
+
+46
+
+46
+
+32.8
+
+32.8
+
+Medicaid and managed Medicaid
+
+15
+
+15
+
+15.0
+
+12.8
+
+Managed care and insurers
+
+31
+
+33
+
+46.7
+
+48.8
+
+Uninsured (revenue: other)
+
+8
+
+6
+
+3.0
+
+3.1
+
+n/a
+
+n/a
+
+2.5
+
+2.5
+
+International
+
+Source: HCA Healthcare Form 10-Q for the quarter to 30 September 2026 (SEC EDGAR). Revenue shares for the nine months;
+Medicaid's rise reflects Florida's state-directed payment programme, approved in the second quarter. Uninsured patients bring 8% of
+admissions and about 3% of revenue.
+
+UHS acute
+−1.7% a case
+
+The other three do not publish payer counts as detailed, but they show the same shift in price.
+Universal Health's acute hospitals took 4.9% more adjusted admissions in the third quarter and were
+paid 1.7% less for each; its behavioural hospitals, which see few exchange patients, were paid 1.7%
+more. Tenet's revenue per adjusted admission rose only 0.2%, which it puts down to fewer exchange
+patients, and Community Health says payer mix and acuity 'did not develop as expected', with revenue
+per adjusted admission roughly flat on our arithmetic. The loss of insured patients is a price problem,
+not a volume one, and it falls hardest on chains in states that did not expand Medicaid.
+
+3.0 Medicaid: The Second Payer to Shrink
+Florida SDP:
++$400m to HCA
+
+Work checks from Friday
+
+Medicaid has so far been the hospitals' offset. HCA booked about $400 million of extra supplemental
+payments in the second quarter when CMS approved Florida's state-directed payment programme back
+to October 2024, and now expects $300 to $500 million for the year; Universal Health booked $100
+million from the same Florida programme in the second quarter and $47 million from Washington,
+D.C. and California in the third. The 2025 budget law turns that around. Medicaid and CHIP already
+cover 6% fewer people than a year ago, work requirements for expansion adults start by 1 January and
+eligibility checks every six months follow, and from fiscal 2028 the law phases down the provider
+taxes and state-directed payments that fund these supplements. The Congressional Budget Office
+estimated in 2025 that the law would leave about 10 million more people uninsured by 2034. Hospitals
+will carry those patients before insurers stop paying for them.
+
+provider taxes
+from FY2028
+
+Exhibit C. The Medicaid and coverage calendar for hospitals
+
+Date
+
+Change
+
+Effect on hospitals
+
+31 Dec 2025
+
+enhanced exchange credits expire
+
+uninsured admissions up 15–27%
+
+1 Jan 2027
+
+Medicaid work requirements for expansion adults
+
+fewer Medicaid, more uninsured
+
+2027
+
+six-monthly eligibility checks for expansion adults
+
+more churn, fewer conversions
+
+FY2026–30
+
+Rural Health Transformation Program, $50bn
+
+grants, mostly to rural hospitals
+
+FY2028 on
+
+provider taxes and state-directed payments phased down
+
+supplemental income falls
+
+Sources: One Big Beautiful Bill Act (Public Law 119-21) as summarised by CMS and KFF; HCA Form 10-Q; CHS 8-K of 28 October
+2026. Phase-down dates as legislated, not checked state by state. Andra Markets 2026-369.
+
+4.0 Labour: The Cost That Stopped Rising
+HCA 43.6% →
+43.2%
+
+Wages tamed, mostly
+
+The cost line that broke hospitals in 2022 is under control. HCA's salaries and benefits fell to 43.2% of
+revenue in the third quarter from 43.6%, and per equivalent admission they fell 0.2%. Tenet's fell to
+38.6% from 41.7%, helped by the end of a billing-services contract that took staff off its books, and
+Community Health cut contract labour. The exception is Universal Health, whose wages rose to 46.7%
+of revenue from 46.1%; in its behavioural hospitals they are 55.6% against 54.6%. Hiring continues,
+with US hospitals adding about 105,000 jobs from December to November against 137,000 in all of
+2025, while the prices hospitals charge, on the producer price index, rose 2.3% in the year to
+November against 4.1% a year earlier. Margins now depend on price and mix, not on wages.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US HOSPITALS IN 2026
+
+3 OF 6
+
+PPI hospitals
++2.3% y/y
+
+Exhibit 3. US hospital jobs and hospital prices, change on a year earlier (%)
+Hospital jobs
+
+prices slow
+to +2.3%
+
+Hospital producer prices
+
+7.0%
+6.0%
+5.0%
+4.0%
+3.0%
+2.0%
+1.0%
+0.0%
+2023
+
+2024
+
+2025
+
+2026
+
+Sources: Bureau of Labor Statistics via FRED: all employees, hospitals (CES6562200001, seasonally adjusted) and producer price index,
+general medical and surgical hospitals (PCU622110622110), monthly, January 2023 to November 2026. Andra Markets arithmetic.
+
+Exhibit 4. Salaries, wages and benefits as a share of revenue, third quarter of 2025 and 2026 (%)
+Q3 2025
+
+Q3 2026
+
+UHS the only
+one higher
+
+50.0
+46.7
+
+46.1
+
+45.0
+
+43.6
+
+44.1
+
+43.9
+
+43.2
+41.7
+
+40.0
+
+38.6
+
+35.0
+
+30.0
+
+HCA
+
+Tenet
+
+UHS
+
+CHS
+
+Sources: third-quarter 2026 results releases, Forms 8-K (SEC EDGAR); consolidated figures. UHS computed from its consolidated
+statement of income. Tenet's 2026 figure benefits from the end of its Conifer billing contract with CommonSpirit. Andra Markets
+arithmetic.
+
+5.0 Results and Guides: Two Up, Two Down
+Tenet guide
++30%
+
+Size and surgery won
+
+The year sorted the four by what they own. Tenet raised its adjusted EPS guide by 30% at the
+midpoint, on surgery centres that earn a 39% EBITDA margin and a hospital margin that rose to 19.2%
+from 15.1%. HCA cut its EPS guide by 2.3% in July for the exchange hit and now expects the upper
+half of $28.70 to $30.50, having bought back $2.97 billion of stock in the third quarter alone. Universal
+Health trimmed its guide by 2.6% in July, citing operating trends and Medicaid supplements, then
+reported a third quarter with EBITDA down 6.9%, and agreed on 19 November to sell its Aiken
+hospital in South Carolina to Piedmont for about $500 million. Community Health cut its 2026
+EBITDA guide by 12% and now expects a loss of $1.60 to $1.70 a share, blaming payer mix and
+acuity; its chief executive cites 'the challenging macro environment'. The weakest balance sheet met
+the weakest mix.
+
+CHS EBITDA
+guide −12%
+
+Exhibit 5. Change in the 2026 guide from the first one of the year to the latest, at the midpoint (%)
+
+HCA, EPS
+
+−2.3%
+
+UHS, adj. EPS
+
+−2.6%
+
+CHS, adj. EBITDA
+
+only Tenet
+raised
+
++30.0%
+
+Tenet, adj. EPS
+
+−11.7%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: company releases, Forms 8-K (SEC EDGAR): HCA 27 January and 14 July; Tenet 11 February and 29 October; UHS 25
+February and 27 July; CHS 18 February and 28 October 2026. HCA diluted EPS; Tenet and UHS adjusted EPS; CHS adjusted EBITDA,
+as it guides to a loss. Andra Markets arithmetic.
+
+The three healthier chains are returning cash at a fast pace. HCA bought back $2.97 billion of its shares
+in the third quarter alone and paid a dividend of $0.78 a share on 29 December; Tenet bought back
+$1.62 billion in the first nine months, about 7% of its present market value; Universal Health bought
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US HOSPITALS IN 2026
+
+4 OF 6
+
+HCA: $2.97bn
+in one quarter
+
+3.9 million shares, about 7% of its stock, for $690 million at an average near $176, below Tuesday's
+$198.31, and has $735 million of authorisation left. Fewer shares explain part of this year's earnings
+growth, and the buybacks depend on cash flow that Medicaid will test.
+
+$1.24bn
+swapped
+
+Community Health's debt is the sector's stress gauge. On 14 December it completed an exchange of
+$1.24 billion of 6.875% junior-priority secured notes due 2029, 99.9% of the issue, for new 10.25%
+senior secured notes due 2035: three more points of interest and a higher claim, in return for six more
+years. Long-term debt was $9.57 billion at the end of September, against a market value of about $195
+million and guided EBITDA of $1.23 to $1.28 billion. The shares fell to $1.09 on 8 December and then
+rose 17.3% on 10 December and 9.0% on 16 December. HCA, by contrast, sold $6.5 billion of bonds
+on 5 November at fixed coupons of 5.2% to 6.5%. The cost of money now separates the chains as
+much as their payers.
+
+6.0 Valuation
+UHS 8.6x
+EV 6.5x EBITDA
+
+since 30 Sep:
+Tenet +20.5%
+CHS −51.7%
+
+Paying for mix
+
+Tenet's rerating has closed most of its discount: at 13.7 times the midpoint of its adjusted EPS guide,
+against 13.8 times at our last look, it trades near its high after a 55% year. HCA, at 17.3 times the
+midpoint and about 9.8 times guided EBITDA including its $50 billion of debt, is the dearest and the
+steadiest. Universal Health is the anomaly: at 8.6 times its adjusted EPS guide and about 6.5 times
+EBITDA, it trades at half HCA's earnings multiple, a discount for its behavioural business and its
+dependence on supplemental Medicaid money. Community Health has no earnings to value; at about
+7.7 times EBITDA including debt, the equity is an option on refinancing. Prices have barely moved in
+the three sessions since 23 December: HCA +0.6%, Tenet −1.1%.
+
+HCA 17.3x
+
+Much has changed since our last look on 24 December (2026-369), which read the exchange shock
+mainly through HCA and Tenet. This report adds HCA's payer data from its 10-Q, the third quarters of
+Universal Health and Community Health, the Community Health bond exchange and the Aiken sale.
+The prices tell the same story: since the end of September, before the third-quarter results, Tenet has
+risen 20.5%, HCA 20.1% and Universal Health 13.8%, against a 3.4% fall in the S&P 500 and a 7.9%
+rise in the health-care fund, while Community Health has lost 51.7%. Investors are paying for scale
+and surgery and selling leverage.
+Exhibit D. Valuation at the close of 29 December 2026
+
+Price
+
+YTD to 29
+Dec
+
+Market
+value
+
+HCA Healthcare
+
+$512.33
+
++9.7%
+
+Tenet Healthcare
+
+$308.05
+
+Universal Health Services
+
+2026 guide
+(mid)
+
+P/E
+
+EV /
+EBITDA
+
+$107.0bn
+
+$29.60 17.3x
+
+9.8x
+
++55.0%
+
+$24.5bn
+
+$22.53 13.7x
+
+n/a
+
+$198.31
+
+−9.0%
+
+$11.7bn
+
+$22.97
+
+8.6x
+
+6.5x
+
+Community Health
+Systems
+
+$1.38
+
+−55.8%
+
+$0.2bn
+
+−$1.65
+
+n/m
+
+7.7x
+
+XLV health-care fund
+
+$181.71
+
++17.4%
+
+S&P 500
+
+7,393.40
+
++8.0%
+
+Sources: Yahoo Finance closes; guides and balance sheets from Forms 8-K and 10-Q (SEC EDGAR); shares from 10-Q cover pages
+(UHS from diluted shares). EV is market value plus debt less cash at 30 September, over the guided EBITDA midpoint (HCA: upper half),
+before minority interests; Tenet's large minority interests make the figure misleading. Andra Markets arithmetic.
+
+Tenet 2.11x
+net debt
+
+Balance sheets explain much of the spread in multiples. Tenet's net debt fell to 2.11 times adjusted
+EBITDA at the end of September from 2.33 times in June, and it has refinanced its 2028 notes with
+$2.0 billion of 6.25% notes due 2034. HCA carries $50.5 billion of debt and $0.9 billion of cash, about
+three times guided EBITDA, and funds part of its buybacks with new bonds. Universal Health
+borrowed $1.8 billion in the first nine months and repaid $0.8 billion, taking long-term debt to $5.6
+billion from $4.0 billion at the start of the year, about twice EBITDA. Community Health, at nearly
+eight times, is the only one of the four whose lenders, not its shareholders, decide its future. Moderate
+leverage lets the three healthier chains wait for Medicaid to settle.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US HOSPITALS IN 2026
+
+5 OF 6
+
+UHS borrowed
+$1.8bn
+
+6.5 What to Watch
+
+The 2027 guides in late January
+
+Exhibit E. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Medicaid work requirements in force
+
+uninsured admissions in expansion states
+
+15 Jan 2027
+
+2027 exchange open enrolment ends
+
+whether exchange coverage falls again
+
+Late Jan 2027
+
+HCA Q4 results and 2027 guide
+
+the year's first exchange-free base
+
+31 Jan 2027
+
+earliest close of UHS's Aiken sale
+
+about $500m of cash
+
+Feb 2027
+
+Tenet, UHS and CHS results and guides
+
+payer mix and supplemental payments
+
+Sources: CMS; company releases; companies' usual reporting schedules, not yet confirmed. Andra Markets 2026-369.
+
+7.0 Our Reading
+prefer HCA,
+UHS
+
+Scale over leverage
+
+Hospitals proved in 2026 that they can absorb a payer shock with volume, pricing and wage control,
+but not that they can do it twice. The exchange hit is now in the base; the Medicaid hit begins on
+Friday and grows from 2028. We prefer HCA, whose scale, Florida and Texas footprint and buybacks
+absorbed the first shock and whose 2027 guide in late January will be the first clean read, and
+Universal Health, where 8.6 times earnings already prices a weak Medicaid outlook. We are neutral on
+Tenet after a 55% year, near its high, though its surgery business is the best asset in the group. We
+would avoid Community Health's shares: its new bonds pay 10.25%, and the whole equity is worth
+less than one quarter's interest expense, $201 million in the third.
+HCA's 2027 guide will answer three questions for the group: whether the exchange hit grows again as
+fewer people enrol, how much Medicaid work checks add to uninsured admissions outside Texas and
+Florida, which did not expand Medicaid and so have few adults subject to them, and whether wages
+stay near 43% of revenue. A guide that grows earnings on flat payer mix would make the shares cheap
+again.
+
+what would
+change it
+
+A deal in the new Congress to restore part of the exchange credits would help every chain, Tenet and
+HCA most. A faster fall in Medicaid, or a state that delays its supplemental payments, would hurt
+Universal Health and Community Health most, and is the risk we weight most.
+
+reading: full beds, fewer payers. prefer hca for scale and uhs for price;
+neutral on tenet near its high; avoid the community health equity
+Methodology and Source Notes
+Method. Company figures come from results releases and filings on SEC EDGAR: HCA (8-Ks of 27 January, 14 July, 27 October and
+5 November 2026; Form 10-Q for the third quarter), Tenet (8-Ks of 11 February and 29 October), Universal Health Services (8-Ks of
+25 February, 27 July, 27 October and 19 November; 10-Q) and Community Health Systems (8-Ks of 18 February, 28 October, 9 and
+24 November and 14 December). Hospital employment and the producer price index for hospitals are from the Bureau of Labor
+Statistics via FRED. Prices are Yahoo Finance closes to Tuesday 29 December 2026; YTD runs from the close of 31 December 2025.
+Multiples apply guide midpoints and are Andra Markets arithmetic, not consensus. Secondary, not checked against primary text: the
+provisions and dates of the 2025 budget law (CMS and KFF summaries), the CBO estimate of its effect on the uninsured, and
+individual-market and Medicaid enrolment from 2026-369. The CHS revenue per admission figure is derived. Data as of 30 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. HCA Healthcare, Tenet Healthcare, Universal Health Services, Community Health Systems (SEC EDGAR);
+Bureau of Labor Statistics; FRED; CMS; KFF; Congressional Budget Office; Yahoo Finance; Andra Markets 2026-241, 2026-299,
+2026-321 and 2026-369.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US HOSPITALS IN 2026
+
+6 OF 6
+
+avoid CHS
+equity
+late January:
+HCA 2027

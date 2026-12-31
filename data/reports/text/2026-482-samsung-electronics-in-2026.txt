@@ -1,0 +1,846 @@
+Andra Markets · Global Markets Research
+Equities · Samsung Electronics
+
+Thematic Research
+
+Report No. 2026-482 · Wednesday, 30 December 2026
+
+Company Review · memory, HBM, the foundry, phones, returns and valuation, closes of Tuesday 29 December
+
+Samsung Electronics in 2026:
+₩254 Trillion of Profit, Half the
+Share Price
+Samsung earned more operating profit in nine months of 2026 than in the previous six
+years together, 99% of it from chips in the third quarter, and won back HBM share from SK
+hynix. Its shares doubled to June and then halved. This report covers memory, HBM supply
+to Nvidia, the foundry, phones, the shares and the Kospi, buybacks and valuation against
+SK hynix and Micron.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Samsung’s operating profit reached ₩254.1 trillion in the first nine months of
+
+HBM share
+23% → 35%
+
+2026, against ₩43.6 trillion in all of 2025; the chip division made ₩106.5 trillion of the third quarter’s
+₩107.4 trillion while phones, televisions and appliances lost ₩0.8 trillion between them. Its share of
+HBM revenue rose to 35% from 23% as HBM4 sales to Nvidia tripled in a quarter. The shares closed
+Tuesday at ₩181,100, up 51.0% in 2026 but 50.0% below their 18 June record and 32.6% lower in the
+fourth quarter. At about three times this year’s operating profit the market prices a short boom. We
+prefer Samsung to SK hynix into the January board meeting that sets ₩55-75 trillion of returns.
+Operating profit, Q1-Q3
+2026
+
+HBM revenue share, Q3
+2026
+
+Samsung Electronics, 29
+Dec
+
+Returns still to decide
+for 2026
+
+₩254.1trn
+
+35%
+
+₩181,100
+
+₩55-75trn
+
+all of 2025: ₩43.6trn; Q3
+₩107.4trn
+
+23% a year earlier; SK
+hynix 44%, Micron 21%
+
++51.0% YTD to 29 Dec;
+−50.0% from 18 Jun
+
+of ₩90-110trn; board in
+late January
+
+Exhibit 1. Samsung Electronics, SK hynix, Micron and the Kospi in 2026 (30 December 2025 = 100); below,
+Samsung’s distance from its highest close to date (%)
+SK HYNIX (R1) 178
+
+MICRON (R1) 250
+
+SAMSUNG (R1) 151
+
+400
+300
+250
+
+200
+
+178
+151
+124
+
+100
+
+Samsung low
+−52.9%,
+25 Nov
+
+0%
+
+Samsung Electronics below its record close (%)
+
+−20%
+−40%
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (005930.KS, 000660.KS, ^KS11 on Korean trading days; MU, rebased to 31 December 2025, at the
+close of the same or the previous US session), 30 December 2025 to 29 December 2026. Price returns in local currency; Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAMSUNG ELECTRONICS IN 2026
+
+≈ 3x 2026
+op. profit
+
+hynix ×4.5
+at the top,
+×1.8 now
+
+KOSPI (R1) 124
+
+Samsung ×3.0 at its 18 Jun top
+
+DS 99% of
+Q3 profit
+
+1 OF 6
+
+1.0 The Year in Profit: Four Records in a Row
+Q3 op. profit
++783% y/y
+
+From ₩12 to ₩107 trillion
+
+Samsung set a profit record in each of the last four quarters. Operating profit rose from ₩12.2 trillion
+in the third quarter of 2025 to ₩20.1 trillion in the fourth, ₩57.2 trillion, ₩89.5 trillion and, in the
+quarter to September, ₩107.4 trillion on revenue of ₩195.3 trillion, the first time any technology
+company has passed ₩100 trillion in a quarter. Almost all of it is memory. The Device Solutions
+division earned ₩106.5 trillion on ₩147.1 trillion of sales, a 72% margin, as server demand lifted
+prices across every application and HBM4 sales scaled up. Net profit was ₩75.1 trillion, 515% more
+than a year earlier but well short of the ₩89.1 trillion Bloomberg’s survey expected, because of a
+₩9.5 trillion loss on financing; the shares fell 4.1% on the day. A weaker dollar cost about ₩10 trillion
+against the second quarter, Samsung said. The rest of the company lost money: the phone and network
+businesses lost ₩0.6 trillion and televisions and appliances ₩0.2 trillion, so Device eXperience lost
+₩0.8 trillion.
+
+net ₩75.1trn
+v ₩89.1trn
+expected
+
+Exhibit 2. Samsung’s operating profit by quarter: the chip division and the rest of the group (₩ trillion)
+Device Solutions (chips)
+
+Rest of the group
+
+120.0
+
+the rest:
+₩5.2trn →
+₩0.9trn
+
+106.5
+
+100.0
+
+89.2
+
+80.0
+53.7
+
+60.0
+40.0
+20.0
+
+16.4
+7.0
+
+0.0
+
+5.2
+
+3.7
+
+3.5
+
+0.3
+
+0.9
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: Samsung Electronics quarterly results releases, third quarter of 2025 to third quarter of 2026. ‘Rest’ is the group total less Device
+Solutions (display, phones and networks, televisions and appliances, Harman and eliminations).
+
+Exhibit A. Samsung Electronics by business, third quarter of 2026
+
+Revenue Q3
+26
+
+Op. profit Q3
+26
+
+₩147.1trn
+
+₩106.5trn
+
+₩7.0trn AI demand to ‘far exceed’ supply
+in 2027
+
+Samsung Display
+
+₩8.0trn
+
+₩1.1trn
+
+₩1.2trn limited improvement; weak 2027
+demand
+
+Phones and networks
+(MX/NW)
+
+₩37.7trn
+
+−₩0.6trn
+
+₩3.6trn cut costs; protect flagships
+
+Televisions and
+appliances
+
+₩13.9trn
+
+−₩0.2trn
+
+−₩0.1trn flat TV demand in 2027
+
+₩195.3trn
+
+₩107.4trn
+
+₩12.2trn capex ₩84.4trn in 2026,
+₩52.8trn in 2025
+
+Business
+Device Solutions (chips)
+
+Group
+
+Op. profit Q3
+Signal for Q4 and 2027
+25
+
+Sources: Samsung Electronics, results releases for the third quarter of 2026 (29 October) and of 2025; net profit, the Bloomberg estimate
+and the 2025 capex figure as reported by Investing.com and The Korea Herald. Harman is not shown separately.
+
+2.0 HBM: Samsung Catches Up at Nvidia
+HBM4 sales
+×3 in Q3
+
+Share 23% → 35%
+
+The story of 2025 was that Samsung had missed high-bandwidth memory, the stacked DRAM that sits
+next to Nvidia’s processors. The story of 2026 is that it came back. Samsung began the industry’s first
+mass-production sales of HBM4 for Nvidia’s Vera Rubin platform in the first quarter, Nvidia cleared
+all three suppliers for Rubin in June, and in the third quarter Samsung’s HBM4 sales more than tripled
+from the second. Counterpoint puts its share of HBM revenue at 35% in the third quarter, against 23%
+a year earlier; SK hynix fell to 44% from 56% and Micron held 21%. Samsung makes the logic base
+die at the bottom of each HBM4 stack in its own 4-nanometre foundry, where SK hynix buys it from
+TSMC, and that integration is now its sales pitch. Counterpoint expects Samsung’s share of HBM
+shipments to reach 40% in 2027, against 37% for SK hynix, and TrendForce on 24 December also put
+Samsung back in first place by revenue next year. Both are forecasts, and the Rubin generation has had
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAMSUNG ELECTRONICS IN 2026
+
+2 OF 6
+
+2027: Samsung
+40%, hynix
+37%?
+
+its own changes: in October TrendForce reported that the later Rubin Ultra would use eight-high
+HBM4 stacks instead of twelve-high HBM4E.
+Exhibit 3. Shares of HBM revenue, third quarter of 2025 and of 2026 (%)
+Q3 2025
+60%
+
+Q3 2026
+
+gap 33 pts
+→ 9 pts
+
+56%
+44%
+
+40%
+
+35%
+23%
+
+21%
+
+21%
+
+20%
+
+0%
+
+SK hynix
+
+Samsung
+
+Micron
+
+Source: Counterpoint Research as reported by The Korea Times (13 December 2026). Micron’s 2025 share is the remainder.
+Counterpoint’s forecast of 2027 shipment shares (Samsung 40%, SK hynix 37%) is on a different basis and is not shown.
+
+3.0 DRAM Prices: Still Rising, Under a Ceiling
+Q1 2027:
++3-8%
+
+Samsung raised DRAM contract prices by about 100%, 30%, 20% and 20% in the four quarters of
+2026 (Andra Markets 2026-170), and the slowdown continues. TrendForce now expects conventional
+DRAM contract prices to rise 3-8% in the first quarter of 2027, after 10-15% in the fourth, as Chinese
+cloud buyers trim server orders under US export rules and phone and PC makers cut targets; it says
+price ceilings in long-term agreements applied to nearly half of DRAM bought in the fourth quarter.
+Those agreements are the second change of the year. Samsung had signed them with ten large
+customers by October and was negotiating with ten more; it signs five-year contracts and adds a year
+each year, and aims to cover 60-70% of its capacity by 2030. Industry estimates cited by ETNews put
+70-80% of its 2027 memory output under such contracts. A ceiling limits the upside, a floor the
+downside: the cycle becomes flatter in both directions. Mobile memory is still getting dearer:
+Sigmaintell reported on 30 December that Apple accepted a rise of about 30% in Samsung’s DRAM
+prices. Citi cut its 2027 DRAM price forecasts on 17 December, and Micron fell for a seventh session
+on Tuesday, to $712.35.
+
+4.0 The Foundry: Small, Losing, Finally Booked
+Taylor:
+up to $133bn,
+5 fabs
+
+Two quarters of loss
+
+The memory boom has a cost inside Samsung: its phones pay the market price for chips. The mobile
+and network businesses earned ₩3.6 trillion in the third quarter of 2025 and lost
+₩0.7 trillion and ₩0.6 trillion in the second and third quarters of 2026, on revenue that rose to ₩37.7
+trillion with the Galaxy Z Fold8. IDC says the smartphone market shrank a record 22% in the third
+quarter as memory costs rose about 350% in a year; Samsung shipped 57.8 million phones, 5.8%
+fewer, and kept first place with 22.6% of the market, half a million units ahead of Apple. Samsung
+expects to ‘minimise declines in profit’ in 2027, not to grow it. In the group’s accounts the loss is small
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+10 LTAs
+signed,
+10 in talks
+
+5.4% v TSMC’s 74%
+
+The foundry is still a minnow beside TSMC (Andra Markets 2026-184): TrendForce gave Samsung
+5.4% of foundry revenue in the third quarter, against 74% for TSMC, on sales of $3.43 billion, 5.2%
+more than in the second quarter, most of the gain from HBM4 base dies. Samsung does not report the
+foundry’s profit, but said earnings improved notably and expects double-digit revenue growth in the
+fourth quarter. The orders are arriving. It says its 2nm order intake this year is more than double last
+year’s, including hyperscalers; Tesla’s AI6 chip is to be made at Taylor, Texas, under the $16.5 billion
+contract of July 2025 that runs to 2033; and in July Samsung and Broadcom agreed to cooperate on
+memory and foundry work worth over $200 billion to 2030, Korean press reported. On 16 December
+Samsung raised its Texas plan to as much as $133 billion, including about $75 billion for three more
+Taylor fabs, five in all, the day before TSMC confirmed a $22.6 billion 2nm fab in Brazos County.
+Taylor begins 2nm production in 2027. Only the first two fabs have a start date, so most of the new
+spending is an option, not a cost.
+
+5.0 Phones: Dear Memory, Including Its Own
+IDC Q3:
+57.8m units,
+22.6% share
+
+Contracts cap the top
+
+SAMSUNG ELECTRONICS IN 2026
+
+3 OF 6
+
+Tesla AI6
+$16.5bn
+to 2033
+
+beside the chip division; what it shows is that Samsung is now a memory company with a phone
+business, and the market values it as one.
+Exhibit 4. Operating profit of the phone and network businesses by quarter (₩ trillion)
+4.0
+
+market
+mem%oryy/ycosts
+−22
+turn profit
+to loss
+
++3.6
++2.8
++1.9
+
+2.0
+
+0.0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+−0.7
+
+−0.6
+
+Q2 2026
+
+Q3 2026
+
+Source: Samsung Electronics quarterly results releases (MX and Networks combined), third quarter of 2025 to third quarter of 2026.
+
+6.0 The Shares, the Kospi and the Returns
+25 Nov:
+−9.87%
+
+Worst quarter since 2000
+
+The shares rose 202% from the end of 2025 to ₩362,500 on 18 June, when the Kospi peaked at
+9,114.55, and have halved since, the same round trip as SK hynix and Micron (Andra Markets 2026246, 2026-277). They fell 9.87% on 25 November, when Samsung’s market value dropped below
+₩1,000 trillion, 3.61% on 22 December, when Congress sent the Export Controls Modernization Act
+to the White House (Korean brokers expect little direct effect because existing Chinese fabs are
+exempt), and 2.5% on 9 December, when Samsung agreed to buy Modexus Solutions, formerly
+Modine, a US maker of data-centre cooling, for $14.5 billion in cash. On Tuesday they closed at
+₩181,100, 0.2% above the close of 23 December in our Korea report (2026-344), while the Kospi is
+0.3% higher at 5,238.44. In Wednesday’s final session of the Korean year they fell a further 2.8% to
+₩176,100, taking the quarter’s fall to 34%, the worst since 2000, Bloomberg reported. Shareholders of
+record on 31 December receive the year-end dividend; the shares went ex-dividend on the 29th.
+
+ex-dividend
+29 Dec
+
+Exhibit 5. Price change in 2026 to 29 December, and in the fourth quarter (%)
+2026, YTD to 29 Dec
+150%
+
+Fourth quarter
+
+Q4: all four
+down a
+quarter or more
+
++150%
+
+100%
+
++78%
+
++69%
++51%
+
+50%
+
++36%
+
++24%
+
+0%
+
+−50%
+
+−33%
+
+Micron
+
+−23%
+
+−35%
+
+SK hynix
+
+Samsung pref.
+
+−33%
+
+Samsung
+
+−23%
+
+Kospi
+
+−24%
+
+PHLX semis
+
+Source: Yahoo Finance daily closes; 2026 from 30 December 2025 (Seoul) and 31 December 2025 (US); fourth quarter from 30
+September 2026. Price returns in local currency.
+
+50% of FCF,
+2024-2026
+
+The returns are what the January board must now settle. Samsung’s policy for 2024-2026 returns half
+its free cash flow, with a regular ₩9.8 trillion dividend a year. In August it said ₩90-110 trillion was
+available for 2026; it paid ₩372 and ₩374 a share in the first two quarters and
+₩4,601 a share, ₩30 trillion, for the third, and counts ₩35 trillion as planned or done. The remaining
+₩55-75 trillion will include ‘a substantial share repurchase and cancellation programme’ and cash
+dividends, decided at a board meeting in late January; Samsung said it would weigh buying more
+preferred shares, whose discount closed to 13-14% in December. Yuanta expects a ₩37.6 trillion yearend dividend and ₩22.8 trillion of cancelled shares. The cash is there: operating cash flow was
+₩243.9 trillion in nine months against ₩58.2 trillion of capital spending, and at the end of September
+Samsung held ₩90.1 trillion of cash and ₩124.0 trillion of short-term financial instruments. SK hynix
+has gone further: about ₩100 trillion for 2026, ₩60 trillion or more of it buybacks, including the ₩40
+trillion announced in August.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAMSUNG ELECTRONICS IN 2026
+
+4 OF 6
+
+hynix:
+≈ ₩100trn
+
+Exhibit B. Shareholder returns for 2026: Samsung Electronics and SK hynix
+
+Samsung Electronics
+
+SK hynix
+
+Policy
+
+50% of FCF, 2024-26; ₩9.8trn regular
+dividend
+
+> 50% of FCF, 2025-27; ₩1,500 fixed
+dividend
+
+2026 total
+
+₩90-110trn available
+
+≈ ₩100trn
+
+Q3 dividend
+
+₩4,601 a share (₩30trn)
+
+₩20,000 a share (₩14trn), half special
+
+Buybacks
+
+‘substantial’; amount set in late Jan
+
+≥ ₩60trn incl. ₩40trn from August
+
+Year-end
+dividend
+
+record 31 Dec; brokers ₩4,751-6,270
+
+record date set by the board in 2027
+
+Cash, end-Sep
+
+₩90.1trn + ₩124.0trn short-term
+
+net cash ₩98.7trn
+
+Sources: Samsung Electronics and SK hynix third-quarter releases; Reuters via Yahoo Finance (21 August 2026); The Korea Times (22
+November); JKN (24, 28 and 29 December 2026) for cash, the record dates and the brokers’ estimates (Yuanta, Daishin), secondary.
+
+7.0 Valuation Against SK hynix and Micron
+2027 target
+₩580trn
+
+Priced for a short boom
+
+On our count of about 5.85 billion common and 0.67 billion preferred shares, Samsung is worth about
+₩1,160 trillion, $868 billion. That is 2.7 times the third quarter’s operating profit annualised and about
+3.1 times the ₩380 trillion brokers expect for 2026. Samsung’s internal target for 2027, reported by
+ETNews, is ₩580 trillion, two times the market value. SK hynix, at about ₩842 trillion, trades at 2.5
+times its third quarter annualised and 1.8 times the ₩460.9 trillion brokers expect next year (2026344); Micron, at $791 billion, at 4.1 times its guided earnings annualised. Samsung carries more cash
+and more businesses, and three things make it the better owner now: a growing HBM share against a
+falling one at SK hynix, the contracts that put a floor under 2027 prices, and a board meeting that
+should put ₩55-75 trillion into dividends and cancelled shares at a 2026 low. The risk is the same for
+all three: if prices start falling in 2028, as Omdia expects, multiples of two and three are fair.
+Exhibit C. The three memory makers at the closes of 29 December 2026
+
+Close
+
+2026
+
+From
+high
+
+Market
+Multiple
+value
+
+Samsung
+Electronics
+
+₩181,100
+
++51.0%
+
+−50.0%
+
+≈ 3.1x 2026 op.
+₩1,160trn profit (cons.)
+
+op. ₩107.4trn, DS
+margin 72%
+
+SK hynix
+
+₩1,157,000
+
++77.7%
+
+−60.4%
+
+≈ ₩842trn 1.8x 2027 op.
+profit (cons.)
+
+op. ₩83.3trn, margin
+80%
+
+Micron
+
+$712.35 +149.6%
+
+−41.3%
+
+≈ $791bn 4.1x FQ2 EPS
+guide × 4
+
+rev. $63.6bn, GM
+87%
+
+Kospi
+
+5,238.44
+
+−42.5%
+
++24.3%
+
+Last quarter
+
+Sources: Yahoo Finance closes; company releases. Samsung’s share counts are Andra Markets estimates from the third-quarter dividend
+(₩30trn at ₩4,601) and its 25 November market value; SK hynix uses 728 million issued shares and Micron 1.11 billion (2026-277).
+Consensus as in 2026-344 and as reported by KuCoin from ETNews (secondary).
+
+8.0 What Is New Since Our Earlier Reports
+
+Since 21 and 24 December
+
+Exhibit D. What has changed since Andra Markets 2026-170, 2026-277 and 2026-344
+
+Item
+
+Then
+
+Now (29-30 Dec)
+
+Samsung shares
+
+₩180,800 (23 Dec, 2026-344)
+
+₩181,100; ₩176,100 on 30 Dec
+
+Micron
+
+$806.37 (18 Dec, 2026-277)
+
+$712.35, seven falls in a row
+
+DRAM contract prices
+
++~20% a quarter (2026-170)
+
+TrendForce: +3-8% in Q1 2027
+
+HBM share
+
+not measured
+
+Samsung 35% in Q3; 40% forecast for 2027
+
+Foundry
+
+TSMC 2nm in Arizona (2026-184)
+
+Samsung Texas plan up to $133bn
+
+Apple mobile DRAM
+
+≈ +30% price accepted (30 Dec)
+
+Sources: Andra Markets 2026-170, 2026-184, 2026-277 and 2026-344; Yahoo Finance; TrendForce via The Korea Times and Money
+Today; Sigmaintell via iThinkDifferent (secondary).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAMSUNG ELECTRONICS IN 2026
+
+5 OF 6
+
+Micron 4.1x
+guided EPS
+
+9.0 Our Reading: 2027
+prelim Q4:
+first week
+of Jan
+
+Contracts, returns, Taylor
+
+The fourth-quarter preliminary figures come in the first week of January and the board meeting on
+returns at the end of it; neither has happened. Brokers expect the chip division to earn about ₩132.9
+trillion in the quarter (2026-344), a fifth record. What matters more is the guide:
+Micron’s 7% growth guide cost it a sixth of its value in two weeks, and Samsung will be judged on its
+2027 contract prices and HBM4 volumes, not on December. We would own Samsung ahead of SK
+hynix for three reasons: its HBM share is rising, its contracts flatten the cycle, and its January returns
+could reach 5-6% of its market value. The foundry is an option worth little in the price until Taylor
+yields; phones are a cost, not a value. The case against is simple: memory profits at a peak are worth
+two or three times, and the market may be right.
+Exhibit E. Three cases for Samsung in 2027
+
+Case
+
+Odds What it takes
+
+Shares
+
+Down-cycle early
+
+25% contract prices fall from Q2; HBM4 price cuts
+
+retest the ₩170,700 low
+
+Plateau
+
+55% prices flat; HBM share 40%; ₩60trn+ returned
+
+re-rate towards 4x op. profit
+
+Shortage persists
+
+20% supply short to 2030, as SK hynix says
+
+back above ₩250,000
+
+Source: Andra Markets estimates. Reference points: TrendForce, Citi and Omdia price forecasts as reported; SK hynix third-quarter
+outlook.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Early Jan 2027
+
+Samsung Q4 preliminary results
+
+chip profit; the size of the fifth record
+
+6-9 Jan
+
+CES, Las Vegas
+
+devices priced for dearer memory
+
+14 Jan
+
+Bank of Korea decision
+
+the won and foreign flows
+
+Late Jan
+
+Samsung board on returns; SK hynix Q4
+
+₩55-75trn split; buyback size
+
+Q1 2027
+
+contract prices; HBM4E sampling to mass production
+
+whether ceilings bind
+
+Mid-2027
+
+Taylor 2nm ramp
+
+foundry yields and customers
+
+Sources: Samsung Electronics; SK hynix; Bank of Korea calendar as in Andra Markets 2026-344. Samsung has not announced the exact
+date of its preliminary results.
+
+reading: the profits are real and the market doubts 2028, not 2026.
+own samsung ahead of sk hynix into the january returns; the foundry
+and phones are not the reason
+Methodology and Source Notes
+Method. Share prices, indices and the won are Yahoo Finance daily closes to 29 December 2026, with the won’s 2026 change on the
+Federal Reserve’s noon rate for 30 December 2025 as in Andra Markets 2026-344; Wednesday’s ₩176,100 close and the ‘worst
+quarter since 2000’ are as reported by Bloomberg via Mint. Results, dividends, capital spending and the return policy are from
+Samsung’s and SK hynix’s results releases; net profit and the Bloomberg estimate are from Investing.com and The Korea Herald.
+HBM and foundry shares are Counterpoint and TrendForce figures as reported by The Korea Times and The Korea Herald; DRAM
+price forecasts, contract terms, the 2027 target, cash balances and broker estimates are from Money Today, JKN, ETNews via KuCoin
+and Sigmaintell via iThinkDifferent, all secondary. Samsung’s share counts and market value are Andra Markets estimates; multiples
+are our arithmetic, not consensus. Cases and odds are the desk’s. Data as of 30 December 2026. Data as of 30 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; Samsung Electronics; SK hynix; Micron; IDC via 9to5Mac; Counterpoint; TrendForce;
+Bloomberg via Mint; Investing.com; The Korea Herald; The Korea Times; Money Today; JKN; Andra Markets 2026-170, 2026-184,
+2026-246, 2026-277 and 2026-344.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SAMSUNG ELECTRONICS IN 2026
+
+6 OF 6
+
+prefer
+Samsung

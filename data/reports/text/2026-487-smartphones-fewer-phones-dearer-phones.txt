@@ -1,0 +1,895 @@
+Andra Markets · Global Markets Research
+Equities · Smartphones
+
+Thematic Research
+
+Report No. 2026-487 · Wednesday, 30 December 2026
+
+Sector Review · Apple, Samsung, Xiaomi, Transsion, Honor and their suppliers, closes of Tuesday 29 December
+
+Smartphones in 2026: Fewer
+Phones, Dearer Phones
+The world bought a fifth fewer phones in the third quarter and paid a quarter more for
+each one, because the memory inside them now goes first to AI data centres. Apple and
+Samsung took share; Xiaomi, OPPO, vivo and Transsion lost the cheap phones that carried
+them. This report reads the three counts, the makers, memory costs and prices, AI phones,
+foldables and the suppliers’ shares.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. IDC counted 258.1 million smartphones shipped in the third quarter, 21.2%
+
+Apple +26.3%
+Xiaomi −38.8%
+
+fewer than a year earlier and the steepest fall on its records; Counterpoint and Omdia, which now
+includes Canalys, both counted about 20%. Yet Counterpoint put the market’s revenue 3% higher, at
+$114 billion, because the average phone cost $442, 27% more. Memory did it: IDC says memory costs
+are up about 400% in a year. Samsung and Apple held their volumes and lifted their shares to 22.4%
+and 22.2%; Xiaomi fell 29% and OPPO 36%. The shares split the same way: Apple is up 26.3% this
+year and Xiaomi down 38.8%. Samsung’s phones lost money for a second quarter while its memory
+earned ₩106.5 trillion. IDC now expects a second double-digit fall in 2027. The phone market is
+smaller, richer and more concentrated, and the owners of memory are paid more than the makers of
+phones.
+Smartphones shipped, Q3
+
+Average selling price, Q3
+
+−21.2%
+
+$442
+
+258.1m units, a record fall
+(IDC)
+
++27% on a year; revenue
++3% (Counterpoint)
+
+Samsung + Apple share,
+Q3
+
+44.6%
+37.0% a year earlier (IDC)
+
+IDC forecast, 2027
+
+953m
+
+Q3 shipments
+−21.2% (IDC)
+
+ASP $442
++27%
+(Counterpoint)
+
+−12.6% after −14.0% in
+2026
+
+Exhibit 1. Apple, Samsung Electronics, Xiaomi and Transsion against the S&P 500 in 2026 (31 December 2025 = 100),
+with Apple relative to Xiaomi
+APPLE (R1) 126
+
+SAMSUNG ELEC. (R1) 151
+
+XIAOMI (R1) 61
+
+Xiaomi −38.8%
+
+TRANSSION (R1) 88
+
+S&P 500 (R1) 108
+
+9 Sep: iPhone Duo, prices up $100
+
+300
+
+Samsung ×3.0
+by 18 Jun,
+memory not
+phones
+
+250
+200
+151
+150
+126
+108
+100
+88
+61
+
+50
+
+200
+
+Apple relative to Xiaomi (31 Dec 2025 = 100)
+
+Apple / Xiaomi
+207 at the close
+
+100
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, local currencies: Apple (Nasdaq), Samsung Electronics
+(Seoul, base 30 December 2025, the last session of 2025), Xiaomi (Hong Kong), Transsion (Shanghai STAR Market). Lower panel:
+Apple’s rebased price divided by Xiaomi’s (31 December 2025 = 100). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SMARTPHONES IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+Apple $343.40
+4.2% off record
+
+Premium up, volume down
+
+The phone makers split by price band. Apple closed on 29 December at $343.40, up 26.3% this year
+and 4.2% below its record of 27 November; it has added 3.2% since our report of 15 December (Andra
+Markets 2026-226). Xiaomi is down 38.8% in Hong Kong and has lost 9.5% since 24 November, the
+day of its third-quarter results. Transsion is down 12.4% in Shanghai, after a 14.3% fall on 8 October, a
+week before it listed in Hong Kong. Samsung Electronics is the odd case: up 51.0% in Seoul but half
+its June high, because its price follows memory, not phones (Andra Markets 2026-170). Apple has
+doubled relative to Xiaomi this year, the clearest measure of what the memory shortage did to cheap
+phones.
+
+Samsung −50%
+from June high
+
+Exhibit 2. Change in 2026 to 29 December: phone makers, their suppliers and the market (%, local currency)
+MediaTek
+Micron
+SK hynix
+Largan
+Murata
+Samsung Elec.
+Apple
+Skyworks
+S&P 500
+Hon Hai
+Qualcomm
+Cirrus Logic
+Transsion
+Luxshare
+Xiaomi
+
++157.0%
++149.6%
++77.7%
++70.5%
++64.0%
++51.0%
++26.3%
++23.8%
+
+memory and AI
+chips up; phone
+assemblers down
+
++8.0%
+−0.7%
+−4.7%
+−9.4%
+−12.4%
+−19.1%
+−38.8%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 (30 December for Seoul and Tokyo) to 29 December 2026. Samsung Electronics
+and SK hynix in Seoul, MediaTek, Largan and Hon Hai in Taipei, Murata in Tokyo, Xiaomi in Hong Kong, Transsion and Luxshare in
+Shanghai and Shenzhen. Honor is private. Andra Markets arithmetic.
+
+2.0 Three Counts, One Story
+IDC 258.1m
+Omdia 254.7m
+
+IDC, Counterpoint and Omdia
+
+The three trackers differ by a few million units and agree on the shape. IDC’s final data put thirdquarter shipments at 258.1 million, 21.2% fewer than a year earlier, after falls of 4.1% in the first
+quarter (preliminary) and 7.4% in the second; Omdia, which absorbed Canalys, counted 254.7 million,
+down 20% and the lowest third quarter since 2013; Counterpoint’s preliminary count was down 20%,
+the lowest since 2012. All three rank Samsung first, Apple a close second and Xiaomi third, and all
+three show the Chinese brands falling by a quarter to a third. The regions tell the same story: Omdia
+had Africa down 39%, India 28% for Xiaomi alone, and IDC had China down 15.4%. The decline is in
+the countries and price bands where memory is the largest part of the cost.
+
+Q1 −4.1%
+Q2 −7.4%
+Q3 −21.2%
+
+Exhibit A. The third quarter of 2026 by tracker (million units; change on a year)
+
+Tracker
+
+Market
+
+Samsung
+
+Apple
+
+Xiaomi
+
+OPPO
+
+vivo
+
+IDC (final, 26 Nov)
+
+258.1,
+−21.2%
+
+57.8,
+−5.8%
+
+57.4,
+−3.9%
+
+30.7,
+−29.2%
+
+25.0,
+−36.0%
+
+19.2,
+−31.2%
+
+Omdia/Canalys (29 Oct)
+
+254.7, −20%
+
+57.8, −5%
+
+56.5, flat
+
+30.7, −29%
+
+23.4, −39%
+
+19.3, −33%
+
+Counterpoint (prelim., 13
+Oct)
+
+n/p, −20%
+
+23%*,
+−3%
+
+22%*,
+down
+
+10%*,
+>−30%
+
+9%*,
+>−20%
+
+8%*,
+>−20%
+
+Sources: IDC Worldwide Quarterly Mobile Phone Tracker, final third-quarter data (release of 26 November 2026); Omdia release of 29
+October 2026 (OPPO includes realme and OnePlus); Counterpoint Research Market Monitor, preliminary, as published by Fonearena on
+13 October 2026 (secondary; Counterpoint did not publish unit totals). *Share of shipments. n/p: not published.
+
+Exhibit 3. Third-quarter 2026 shipments by company: change on a year (%, IDC)
+
+the premium two
+fell least
+
+0.0%
+−3.9%
+
+−5.8%
+
+−20.0%
+
+−40.0%
+
+−21.2%
+
+Apple
+
+Samsung
+
+Market
+
+−29.2%
+
+−29.1%
+
+Xiaomi
+
+Others
+
+−31.2%
+vivo
+
+−36.0%
+OPPO
+
+Source: IDC Worldwide Quarterly Mobile Phone Tracker, final historical data for the third quarter of 2026 (26 November 2026).
+Company shipments are branded devices and exclude refurbished units.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SMARTPHONES IN 2026
+
+2 OF 6
+
+3.0 Memory Costs and Prices
+memory >65%
+of a cheap
+phone’s cost
+
+iPhone 17
+$799 → $899
+
+The AI bill reaches the shelf
+
+The cause is the memory market we described in December (Andra Markets 2026-170 and 2026-277).
+DRAM and NAND makers sell first to AI data centres, whose multi-year contracts take about half of
+capacity, IDC says, so phone makers pay what is left. IDC puts memory costs up about 400% in a year,
+and in August said memory was more than 65% of the bill of materials of a low-end phone. The rise is
+slowing, not reversing: IDC expects memory prices up 20% to 30% in the fourth quarter after tripledigit quarters, and TrendForce wrote on 23 December that DRAM contract increases will moderate in
+the first quarter, with mobile DRAM still among the larger gains. Phone storage is the first relief:
+TrendForce expects eMMC and UFS prices to fall. Cheaper storage helps; dearer DRAM still sets the
+cost of a phone in 2027.
+The makers passed it on. Apple raised the price of the iPhone 17, 17e, Air and 16 by $100 after its
+September launch, the iPhone 18 Pro and Pro Max by $100 each, to $1,199 and $1,299, and priced the
+iPhone Duo at $1,999. Samsung added $100 to the Galaxy S26 range on 1 October, seven months after
+launch, taking the S26 Ultra to $1,399.99. Xiaomi’s average phone sold for RMB 1,486, 39.8% more
+than a year earlier. Counterpoint puts retail prices up 20% this year and the average selling price at a
+record $442. IDC expects the average to reach $736 in the fourth quarter, 42% more than a year earlier.
+Exhibit 4. IDC’s forecast: smartphone shipments (billion units, left) and average selling price ($, right), 2025 to
+2028
+Shipments, bn (left)
+
+ASP, $ (right)
+685.00
+
+1.20
+
+Q4 memory
++20-30% (IDC)
+
+Xiaomi ASP
++39.8%
+units −25%,
+price +50%
+in two years
+
+600.00
+1.10
+1.00
+
+0.98
+
+2025
+
+2026F
+
+2027F
+
+500.00
+
+2028F
+
+Source: IDC Worldwide Quarterly Mobile Phone Tracker, November 2026 forecast (IDC blog of 2 December 2026): 1.27 billion units in
+2025, 1.09 billion in 2026 (−14.0%), 953 million in 2027 (−12.6%) and 982 million in 2028 (+3.1%); ASP $586 in 2026 (+28.7%), $682
+in 2027 and $685 in 2028. The 2025 ASP of about $455 is implied by IDC’s 28.7% (Andra Markets arithmetic). Forecasts, not data.
+
+4.0 Apple and Samsung
+Apple 50% of
+Q3 revenue
+
+Share gains, different profits
+
+The two leaders gained share in different ways. Apple’s shipments were nearly flat while the market
+fell a fifth, and Counterpoint says it took 50% of the industry’s third-quarter revenue, a record, with
+revenue up 17%; it skipped a base iPhone 18 this year, which extends the life of the iPhone 17. Its
+accounts show the cost: the December-quarter guide of 45% to 46% gross margin cites memory (Andra
+Markets 2026-226). Samsung bought volume. Its mobile and networks businesses earned ₩37.7
+trillion of revenue in the third quarter and an operating loss of ₩0.6 trillion, after a ₩0.7 trillion loss
+in the second, against a ₩3.6 trillion profit a year earlier. In the same quarter the chip division earned
+₩106.5 trillion. Samsung sells phones at a loss to the market that makes its memory scarce, and is paid
+many times over on the other side.
+
+4.5 Xiaomi, Transsion and Honor
+Xiaomi phone
+GM 9.2%
+
+Margin before volume
+
+The volume brands chose margin and lost volume. Xiaomi shipped 30.7 million phones, 29% fewer,
+yet kept phone revenue at RMB 45.6 billion, 0.8% lower, because prices rose; the phone gross margin
+fell to 9.2% from 11.1%, and group adjusted profit fell 56.8% to RMB 4.9 billion with cars and AI
+spending. Transsion, which sells most of its phones in Africa and South Asia, saw third-quarter revenue
+fall 27.5% to RMB 14.85 billion and profit before one-off gains fall 47.7%; it holds RMB 17.3 billion
+of inventory, about 139 days of sales by one count, bought at this year’s memory prices. Honor, still
+private, is the exception: IDC had it growing 24% in the first quarter, the fastest of the top ten, and it
+was the only large brand in China to grow from the second quarter to the third. Margin protection
+works only while buyers accept the price; in the third quarter, many did not.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Samsung MX
+−₩0.6tn
+
+SMARTPHONES IN 2026
+
+3 OF 6
+
+Transsion
+139 days of stock
+
+Exhibit B. The makers’ latest quarter (third calendar quarter of 2026)
+
+Company
+
+Phone
+Change
+revenue
+
+Apple (Q4 FY26)
+
+$57.6bn
+
++17%
+
+47.9% GM, group
+
+57.4m Dec-qtr GM guide 4546%
+
+Samsung
+MX/Networks
+
+₩37.7tn
+
++10.6%
+
+op. loss ₩0.6tn
+
+57.8m ₩3.6tn profit a year ago
+
+Xiaomi
+
+RMB 45.6bn
+
+−0.8%
+
+9.2% GM (11.1%)
+
+30.7m ASP +39.8% to RMB
+1,486
+
+Transsion (group)
+
+RMB 14.85bn
+
+−27.5%
+
+22.7% GM
+(18.6%)
+
+n/p inventory RMB 17.3bn
+
+Phone margin Shipments Note
+
+Sources: Apple 8-K of 2 November 2026 (iPhone revenue; group gross margin) via Andra Markets 2026-226; Samsung Electronics thirdquarter results of 29 October 2026 and of the third quarter of 2025; Xiaomi third-quarter results of 24 November 2026 (as published by
+Pokde; year-ago figures from Xiaomi’s 2025 report); Transsion third-quarter report of 30 October 2026 as reported by Tech-ish
+(secondary; gross margin and days of inventory are its arithmetic). Shipments: IDC. n/p: not published.
+
+5.0 AI Phones and Foldables
+GenAI phones
+45% of 2026
+
+Two reasons to pay more
+
+The industry’s argument for higher prices is that phones now do more. Counterpoint expects phones
+able to run generative AI to rise to 45% of shipments this year from 36% in 2025 and 52% in 2027; the
+feature is standard above about $400 wholesale, and memory, which AI models need more of, is what
+keeps it out of cheaper phones. Xiaomi now puts its own XRING O3 AI chip in its Xiaomi 18 Fold.
+Foldables are the one segment IDC expects to grow: 22.9 million units in 2026, up 12.6%, and about
+27 million in 2027, because Apple entered with the $1,999 iPhone Duo; without Apple, IDC says, the
+category would have shrunk. Samsung’s Galaxy Z Fold8 starts at about $1,900 and Xiaomi’s 18 Fold
+at RMB 10,999. Both features raise the price of the average phone; neither has yet raised the number of
+phones sold.
+
+foldables
+22.9m, +12.6%
+
+Exhibit 5. Third-quarter 2026 smartphone revenue by brand: change on a year (%, Counterpoint)
+20.0%
+
++17.0%
+
+revenue +3%
+on units −19%
+
++14.0%
++3.0%
+
+0.0%
+
+0.0%
+
+−20.0%
+−22.0%
+Apple
+
+Samsung
+
+Market
+
+Xiaomi
+
+−26.0%
+OPPO
+
+vivo
+
+Source: Counterpoint Research, ‘Global smartphone revenue defies shipment slump, rising 3% YoY’ (3 November 2026). Market
+shipments fell 19% on the same basis. Xiaomi’s revenue was flat.
+
+6.0 The Suppliers
+Qualcomm
+handsets −26%
+
+Murata, Corning
+>55% off highs
+
+Paid for AI, not for phones
+
+The suppliers’ shares sorted themselves by how much of their business is phones. The winners of the
+year sell memory or AI chips: MediaTek is up 157.0% on custom AI accelerators (Andra Markets
+2026-397), Micron 149.6% and SK hynix 77.7%. The pure phone suppliers lagged. Qualcomm, whose
+handset chip revenue fell 26% in its September quarter as Apple moved to its own modems and
+memory shortages cut builds, is down 4.7%; Arm’s royalties rose only 8% because memory prices hurt
+phones (Andra Markets 2026-317). Cirrus Logic, which sells audio chips mainly to Apple, is down
+9.4%, and Luxshare, an iPhone assembler, 19.1%. Skyworks closed its purchase of Qorvo on 5
+October, combining the two largest US suppliers of phone radio chips, and is up 23.8%. A smaller
+phone market punishes the suppliers paid per unit and spares those paid per dollar of content.
+The component makers rode the AI trade up and down rather than the phone cycle. Largan, the cameralens maker, rose 70.5% and Murata, the largest maker of the capacitors in every phone, 64.0%, but
+both are far below highs set between June and September: Largan by 45.5%, Murata by 56.5%.
+Corning, whose glass covers most premium phones, is up 21.0% and 58.6% below its June high. None
+of these shares is priced on phone volumes, which is why a 21% fall in shipments barely shows in
+them.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SMARTPHONES IN 2026
+
+4 OF 6
+
+Skyworks +
+Qorvo, 5 Oct
+
+Exhibit C. The makers and suppliers at the close of 29 December 2026
+
+Close
+
+2026
+
+From 2026
+high
+
+$343.40
+
++26.3%
+
+−4.2%
+
++3.2% (14 Dec) share gains; 38.2x trailing
+EPS
+
+Samsung
+Electronics
+
+₩181,100
+
++51.0%
+
+−50.0%
+
+n/a memory profits
+
+Xiaomi
+
+HK$23.98
+
+−38.8%
+
+−40.5%
+
+n/a phone margin 9.2%; cars
+
+Transsion
+(Shanghai)
+
+¥57.98
+
+−12.4%
+
+−18.9%
+
+n/a Africa, inventory
+
+Qualcomm
+
+$163.08
+
+−4.7%
+
+−35.0%
+
+−0.7% (23 Dec) handsets, Apple modem
+
+Arm
+
+$179.79
+
++64.5%
+
+−59.1%
+
+−4.2% (23 Dec) royalties, own chips
+
+MediaTek
+
+NT$3,675 +157.0%
+
+−30.5%
+
++4.7% (23 Dec) AI accelerators
+
+Micron
+
+$712.35 +149.6%
+
+−41.3%
+
+−11.7% (18 memory prices
+Dec)
+
+Company
+Apple
+
+Since our
+What drives it
+report
+
+Sources: Yahoo Finance closes; ‘from 2026 high’ is from the highest close of 2026. ‘Since our report’: from the close quoted in Andra
+Markets 2026-226 (Apple, 14 December), 2026-277 (Micron, 18 December), 2026-317 (Qualcomm and Arm) and 2026-397 (MediaTek),
+both 23 December. Apple’s multiple uses fiscal 2026 diluted EPS of $8.98 (10-K), against 37.0x in 2026-226. Andra Markets arithmetic.
+
+7.0 What Is New Since Our Earlier Reports
+NAND to fall
+from Q1 2027
+
+Since 11 to 23 December
+
+Our reports on Apple, memory, Qualcomm and Arm, and Taiwan (Andra Markets 2026-226, 2026-170,
+2026-317 and 2026-397) read the companies; this one reads the market they share. What is new is a
+deeper 2027 forecast, the first sign of relief in phone storage, and three more sessions of prices.
+Exhibit D. What is new since our earlier reports
+
+Then
+
+Now
+
+Source
+
+Apple $332.67, 37.0x (14 Dec)
+
+$343.40, 38.2x
+
+Yahoo Finance
+
+Samsung DRAM +20% in Q4
+
+1Q27 DRAM increases moderate; NAND, eMMC/UFS fall
+
+TrendForce, 23 Dec
+
+2027 recovery expected (Feb)
+
+2027 −12.6% to 953m; relief H2 2028
+
+IDC, 2 Dec
+
+Micron $806.37 (18 Dec)
+
+$712.35, −4.5% on 29 Dec
+
+Yahoo Finance
+
+Sources: Andra Markets 2026-170, 2026-226, 2026-277, 2026-317 and 2026-397; IDC blog of 2 December 2026 (its February forecast
+had 2027 up 2%); TrendForce 1Q27 memory price forecast and press release of 23 December 2026; Yahoo Finance closes.
+
+8.0 Three Ways 2027 Can Go
+
+Memory decides
+
+Exhibit E. Three cases for 2027
+
+Case
+
+What it takes
+
+Shipments
+
+Who gains
+
+IDC base
+
+memory tight to H2 2028; prices +10-30%
+
+−12.6% (IDC)
+
+Apple, Samsung, Huawei
+
+Early relief
+
+NAND falls, DRAM flattens by mid-2027
+
+about −5%
+
+Xiaomi, Transsion re-rate
+
+Demand breaks
+
+sell-out falls faster than prices rise
+
+below −15%
+
+memory makers only
+
+Source: Andra Markets assumptions, not company or consensus forecasts, except the IDC base case (forecast of November 2026).
+Counterpoint (August) and Omdia (October) both expect a smaller decline in 2027 than in 2026.
+
+8.5 China, India and Huawei
+Huawei 21.1%
+of China, Q3
+
+Where buyers refuse the price
+
+The two largest emerging markets show where the price stops working. In China, IDC counted 57.9
+million phones in the third quarter, 15.4% fewer, and Huawei was the only large brand to grow by
+double digits, to a 21.1% share, by holding its prices while rivals raised theirs; Apple had 17.8%. Sellout in China fell 22% during Singles Day and in India 30% over the same weeks, and IDC now expects
+China to fall a further 16.2% in 2027, to 213 million, and India 9.1%, against 3.0% in the United States
+and 4.5% in Western Europe, where carriers finance the price. Where buyers pay cash, the price rise
+cuts volume; where carriers lend, it does not.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SMARTPHONES IN 2026
+
+5 OF 6
+
+India sell-out
+−30%
+
+9.0 Our Reading
+prefer Samsung
+then Apple
+
+watch: Q4
+counts, DRAM
+
+Own scale and memory
+
+We prefer Samsung Electronics, the one phone maker that is also paid for the shortage; its phone losses
+are small beside its memory profits, and its shares are half their June high. Apple is the better phone
+business, gaining share with nearly flat volume, but at 38 times trailing earnings it already prices that,
+and memory is squeezing its margin. Xiaomi and Transsion look cheap on a year’s fall, but their buyers
+are the ones leaving the market, and Transsion’s inventory was bought at the top. Among suppliers we
+prefer those paid per dollar of content to those paid per unit. The view breaks if memory prices fall
+faster than TrendForce and IDC expect, which would help the cheap phones first and the memory
+owners least.
+Three readings in January would change the view. First, the fourth-quarter counts from IDC,
+Counterpoint and Omdia: IDC expects the average price to jump 42%, so a smaller volume fall would
+mean buyers are accepting the prices. Second, Samsung’s preliminary results, which will show how the
+memory and phone businesses moved again. Third, Apple’s holiday quarter, the first full one with the
+iPhone Duo, and its margin guide. If Apple holds 45% gross margin with dearer memory, the premium
+end can carry the cost; if not, no one can.
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan 2027 (est.)
+
+CES, Las Vegas
+
+AI devices; memory configurations
+
+Early Jan 2027 (est.)
+
+Samsung Q4 preliminary results
+
+memory profits against phone losses
+
+Mid-Jan 2027 (est.)
+
+IDC, Counterpoint, Omdia Q4 counts
+
+volumes at a 42% higher price
+
+Late Jan 2027 (est.)
+
+Apple Q1 FY27; Samsung returns plan
+
+holiday iPhones; GM guide 45-46%
+
+6 Feb 2027
+
+Lunar New Year
+
+China sell-out, −22% at Singles Day
+
+Mar 2027 (est.)
+
+Xiaomi, Transsion annual results
+
+phone margins; inventory
+
+Sources: company calendars where announced; dates marked est. follow past practice and are not confirmed. Samsung said its
+shareholder return plan goes to the board in late January (release of 29 October). IDC blog of 2 December for China sell-out.
+
+reading: the phone market is a fifth smaller and a quarter dearer, and
+the memory makers are paid more than the phone makers. prefer
+samsung electronics, then apple; wait on xiaomi and transsion
+Methodology and Source Notes
+Method. This report is based on IDC’s Worldwide Quarterly Mobile Phone Tracker releases for the first, second and third quarters of
+2026 and its forecast of 2 December; Omdia’s third-quarter release of 29 October; Counterpoint Research’s revenue release of 3
+November and forecast of 22 August; Samsung Electronics’ results releases for the third quarters of 2025 and 2026 and the second
+quarter of 2026; Apple’s 10-K and 8-K as read in Andra Markets 2026-226; and TrendForce’s memory price releases of 30 September
+and 23 December. Counterpoint’s preliminary third-quarter shares (via Fonearena), Xiaomi’s third-quarter figures (via Pokde),
+Transsion’s third-quarter report (via Tech-ish), Honor’s growth (IDC via Fonearena; IDC China via IT Home), product prices
+(GSMArena, MacRumors, Digital Trends) and the Skyworks-Qorvo terms (Yole) are secondary. Share prices are Yahoo Finance closes
+to 29 December 2026. Rebased series, multiples and changes are Andra Markets arithmetic; the cases in Exhibit E are our
+assumptions, not forecasts. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. IDC; Counterpoint Research; Omdia (Canalys); TrendForce; Samsung Electronics; Apple (SEC EDGAR); Xiaomi;
+Transsion; Qualcomm; Arm; Yahoo Finance; Andra Markets 2026-170, 2026-226, 2026-277, 2026-317 and 2026-397.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SMARTPHONES IN 2026
+
+6 OF 6
+
+Xiaomi:
+wait for Q4

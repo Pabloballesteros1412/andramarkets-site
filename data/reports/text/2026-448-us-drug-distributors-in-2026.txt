@@ -1,0 +1,849 @@
+Andra Markets · Global Markets Research
+US Equities · Drug Distribution
+
+Thematic Research
+
+Report No. 2026-448 · Wednesday, 30 December 2026
+
+Sector Review · McKesson, Cencora and Cardinal Health: GLP-1 volumes, specialty and oncology, margins, results
+and valuation
+
+US Drug Distributors in 2026:
+The Profit Is in Oncology
+The three companies that move most of America’s medicines from factory to pharmacy had
+another year of double-digit earnings growth. Cardinal Health is up 37.3% and McKesson
+34.9%, at a record; Cencora, which missed on revenue in May, is up 8.6%. GLP-1 drugs
+filled the trucks but not the margins. This report reads the volumes, the specialty and
+oncology deals, the margins, the results, the customers and the multiples.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Distribution is a business of thin margins on vast revenue, and 2026 made both
+
+GLP-1: revenue,
+not profit
+
+bigger. The three companies will sell about $1 trillion of medicine between them, and each raised its
+earnings guide this autumn: McKesson to $45.60–46.40 a share for the year to March, 17% to 19%
+growth, Cardinal to $12.80–13.00 and Cencora to $19.40–19.75. GLP-1s were the volume story:
+Cencora’s GLP-1 sales rose $8.0 billion, or 22%, but Cardinal says they ‘did not meaningfully
+contribute’ to profit. The profit came from specialty drugs and the doctors who give them: Cencora’s
+specialty segment earned 24% more, and the three spent about $14 billion on oncology, retina, infusion
+and research deals. The market paid for that mix. McKesson at 24 times its guide is the quality name;
+Cencora at 18.7 times is the cheapest route to the same oncology story.
+McKesson / Cardinal / Cencora, YTD to 29 Dec
+
++34.9% / +37.3% / +8.6%
+$1,106.82, $282.10, $366.76; S&P 500 +8.0%
+
+1.0 A Second Year of Re-rating
+two years:
+CAH +138.5%,
+MCK +94.2%
+
+Cencora GLP-1
+sales, fiscal
+2026
+
+McKesson FY27
+adjusted EPS
+
+McKesson, price
+/ FY27 EPS guide
+
+guide
+
++$8.0bn
+
+$46.00
+
+24.1x
+
++22.2%; about
+13% of revenue
+
+midpoint; raised
+twice from $44.20
+
+≈ $14bn of
+specialty deals
+
+Cardinal 21.9x;
+Cencora 18.7x
+
+Two winners and a stumble
+
+The distributors were among the best large health-care shares of the year, and the reason was earnings
+rather than hope. McKesson closed at a record $1,106.82 on 29 December, up 34.9%, and Cardinal
+Health at $282.10, up 37.3% and 0.6% below its 16 November high; both have roughly doubled in two
+years, Cardinal by 138.5% and McKesson by 94.2%, against 25.7% for the S&P 500. The year turned
+on two results weeks. In early February Cencora fell 8.8% on its quarter, then McKesson rose 16.5%
+and Cardinal 9.8% the next day on theirs. In May the order reversed: on 6 May Cencora lost 17.4%, its
+worst day in at least two years, after revenue grew only 3.8% to $78.4 billion and it cut its revenue
+growth guide to 4–6%, and McKesson fell 7.2% in sympathy. Cencora recovered to a 2026 gain of
+8.6%, still 1.6% below its March high. Together the three are 17.5% ahead of the S&P 500, which is up
+8.0%, and ahead of the XLV’s 17.4%. The distributors gained from both sides of health care: they earn
+a fee on every box of Lilly’s drugs, and Lilly is up 25.7% (2026-281), and they carry none of the
+medical-cost overruns that hit the insurers. With insurers repricing, generic makers in a price war
+(2026-434) and big pharma facing patent expiries (2026-299), a business whose earnings guide rose all
+year was in short supply. Even the worst day, Cencora’s 17.4% fall in May, was about revenue, not
+about the cost base or the customers.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+all three
+raised guides
+
+US DRUG DISTRIBUTORS IN 2026
+
+1 OF 6
+
+5 Feb:
+MCK +16.5%
+
+Exhibit 1. McKesson, Cencora, Cardinal Health, the XLV health-care fund and the S&P 500 in 2026 (31 December
+2025 = 100); the three relative to the S&P 500 below (%)
+S&P 500 108
+
+XLV 117
+
+McKESSON 135
+
+CENCORA 109
+
+McKesson at
+a record
+
+CARDINAL 137
+140
+137
+135
+120
+117
+109
+108
+
+100
+80
+20
+
+Distributors relative to the S&P 500 (%)
+
+6 May: Cencora
+−17.4%
+
+0
+−20
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only. Lower panel: equal-weighted average of the
+three distributors over the S&P 500, minus one. Andra Markets arithmetic.
+
+Exhibit 2. The distributors’ biggest daily moves of 2026 and what drove them (% change on the previous close)
++16.5%
+
+McKesson, 5 Feb: fiscal Q3 results
++9.8%
+
+Cardinal, 5 Feb: fiscal Q2 results
+McKesson, 4 Nov: Cencora results, CVS split
+
++7.0%
+
+Cencora, 5 Feb: rebound
+
++6.7%
++4.0%
+
+Cencora, 4 Nov: FY26 results, FY27 guide
+−7.2%
+
+McKesson, 6 May: Cencora miss
+
+−8.8%
+
+Cencora, 4 Feb: fiscal Q1 results
+Cencora, 6 May: revenue guide cut
+
+results days
+moved the group
+
+−17.4%
+
+−20.0% −15.0% −10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0% +15.0% +20.0%
+
+Source: Yahoo Finance daily closes; causes from company releases (SEC EDGAR) and the timing of each release. McKesson reported
+after the close on 4 February and 4 November.
+
+2.0 GLP-1s: Heavy Boxes, Thin Margins
+≈ $44bn of
+GLP-1s at
+Cencora
+
+Volume without profit
+
+The obesity and diabetes drugs are now one of the largest product lines in American wholesale.
+Cencora’s sales of products labelled for diabetes or weight loss in the GLP-1 class rose
+$8.0 billion, or 22.2%, in the year to September, which puts them at about $44 billion, roughly 13% of
+its revenue. Lilly’s volume growth of more than 50% (2026-281) and Medicare cover from 1 July both
+flowed through the wholesalers. But the drugs are expensive, fast-moving and sold at a fixed, small
+fee: Cencora says higher GLP-1 sales held its gross margin down, and Cardinal’s 10-Q says they ‘did
+not meaningfully contribute to segment profit’ and that demand growth ‘began to moderate’ in fiscal
+2026 and should keep moderating. Lower prices cut both ways. The drugmakers’ price agreements and
+TrumpRx.gov sales (2026-299) shrink revenue per box, and all three cite falling brand prices; a
+cheaper GLP-1 is more boxes for the same fee.
+Exhibit A. What the distributors say about GLP-1s
+
+Company
+
+Statement
+
+Filing
+
+Cencora
+
+GLP-1 sales +$8.0bn, +22.2% in fiscal 2026
+
+10-K, 24 Nov
+
+Cencora
+
+GLP-1s carry ‘lower gross profit margins’
+
+8-K, 4 Nov
+
+Cardinal
+
+GLP-1s ‘did not meaningfully contribute’ to profit
+
+10-Q, 5 Nov
+
+Cardinal
+
+demand growth moderating, expected to continue
+
+10-Q, 5 Nov
+
+McKesson
+
+market growth includes ‘the GLP-1 class’
+
+10-Q, 4 Nov
+
+Sources: Cencora 10-K (24 November 2026) and results 8-K (4 November 2026); Cardinal Health 10-Q (5 November 2026); McKesson
+10-Q (4 November 2026), all via SEC EDGAR. The $44 billion total is Andra Markets arithmetic from the reported increase.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DRUG DISTRIBUTORS IN 2026
+
+2 OF 6
+
+Cardinal: no
+meaningful profit
+
+3.0 Specialty and Oncology: Where the Profit Is
+OneOncology
+$7.4bn
+
+Buying the doctors’ offices
+
+The money is in drugs that a doctor infuses, and the distributors have spent the year buying the
+practices that buy them. Cencora took control of OneOncology on 2 February for a total fair value of
+$7.4 billion, agreed on 21 October to buy American Oncology Network, 350 cancer doctors in 21
+states, at a $2.4 billion enterprise value, and closed a $0.9 billion retina deal on 14 December.
+McKesson bought Precision Medicine Group, a clinical-research firm, for $2.25 billion and agreed to
+put about $1.4 billion into a 49% stake in Option Care Health, the home-infusion company, alongside
+CD&R. The return shows in the accounts: Cencora’s new specialty segment earned $1.69 billion in
+fiscal 2026, up 23.5%, at a 3.73% margin against 0.96% for plain distribution, and it guides 18–21%
+growth for fiscal 2027. McKesson’s oncology and multispecialty revenue grew 24% in the quarter,
+though its adjusted margin slipped to 2.85% from 3.30%.
+Exhibit 3. Cencora operating margin by quarter, fiscal 2025 against fiscal 2026: specialty pharmaceutical and
+provider services, and pharmaceutical distribution (% of revenue)
+Fiscal 2025
+4.00
+3.30
+
+3.00
+
+specialty up in
+every quarter
+
+Fiscal 2026
+3.59
+
+4.02
+
+3.81
+
+3.77
+
+3.41
+
+3.17
+
+2.69
+
+2.00
+0.82 0.83
+
+1.00
+0.00
+
+Specialty Q1
+
+Q2
+
+Q3
+
+Q4
+
+Distribution Q1
+
+1.15 1.17
+
+Q2
+
+0.87 0.93
+
+0.86 0.93
+
+Q3
+
+Q4
+
+Source: Cencora 8-K of 4 November 2026, exhibit 99.1 (segments as revised from 1 October 2026). Fiscal quarters end in December,
+March, June and September.
+
+Exhibit B. Specialty, oncology and infusion deals of 2026
+
+Buyer
+
+Target
+
+Value Status
+
+Cencora
+
+OneOncology (majority)
+
+$7.4bn closed 2 Feb
+
+Cencora
+
+American Oncology Network
+
+Cencora
+
+EyeSouth Partners (retina)
+
+$0.9bn closed 14 Dec
+
+McKesson
+
+Precision Medicine Group
+
+$2.25bn closed 2 Nov
+
+McKesson
+
+Option Care Health, ≈ 49% with CD&R
+
+≈ $1.4bn signed 6 Oct
+
+Cardinal
+
+AdaptHealth Diabetes Health
+
+$2.4bn EV signed 21 Oct
+
+n/d expected Q3 FY27
+
+Sources: Cencora 10-K (24 November 2026) and 8-Ks of 21 October and 14 December 2026; McKesson 10-Q and 8-Ks of 6 October and
+4 November 2026; Cardinal Health 8-K of 5 November 2026. OneOncology is total fair value consideration; Option Care’s enterprise
+value is $5.8bn.
+
+4.0 Results and Margins
+
+Distribution margins inch up
+
+Exhibit C. Latest quarter and full-year guidance
+
+Company (quarter)
+
+Revenue
+
+Change
+
+Adj. EPS
+
+McKesson (Sep, FQ2)
+
+$111.0bn
+
++8%
+
+$11.68
+
++18% $45.60–46.40 (17–19%)
+
+Cencora (Sep, FQ4)
+
+$88.4bn
+
++5.5%
+
+$4.66
+
++21.4% $19.40–19.75 (8–10%)
+
+Cardinal (Sep, FQ1)
+
+$67.5bn
+
++5%
+
+$3.26
+
++28% $12.80–13.00 (17–19%)
+
+Change Year guide (growth)
+
+Sources: McKesson 8-K of 4 November 2026 (fiscal year to March 2027); Cencora 8-K of 4 November 2026 (fiscal year to September
+2027); Cardinal Health 8-K of 5 November 2026 (fiscal year to June 2027, growth on $10.95 excluding a tariff refund). Adjusted (nonGAAP) EPS.
+
+MCK pharma
+margin 1.14%
+
+Even the plain distribution business earned a little more on each dollar. McKesson’s North American
+Pharmaceutical segment made an adjusted 1.14% margin in the September quarter against 0.98% a
+year earlier, as specialty drugs flowed to health systems; Cardinal’s pharmaceutical and specialty
+segment earned 17% more on 6% more revenue, helped by ‘positive generics program performance’,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DRUG DISTRIBUTORS IN 2026
+
+specialty margin
+3.2% → 3.7%
+
+3 OF 6
+
+the other side of the generic price war that hurt Teva and the Indian exporters (2026-434). The weak
+spots were in medical products: McKesson’s medical-surgical profit fell 10% before its planned
+separation as Wellverse, and Cardinal’s medical segment fell 28%. Cash returns are large. McKesson
+returned $3.6 billion in six months, Cardinal completed a $500 million buyback in its quarter, and
+Cencora raised its dividend 10%.
+
+CAH pharma
+profit +17%
+
+Exhibit 4. Segment profit in the latest quarter, change on a year earlier (%)
++37.5%
+
+Cencora specialty and provider
++22.2%
+
+McKesson N. American pharma
+Cardinal pharma and specialty
+
++17.4%
+
+Cardinal other
+
++16.3%
++12.3%
+
+Cencora pharma distribution
+
++7.6%
+
+McKesson oncology & multispecialty
+−9.6%
+
+McKesson medical-surgical
+Cardinal medical products
+
+specialty leads,
+med-surg lags
+
++17.6%
+
+McKesson prescription technology
+
+−28.3%
+
+−30.0% −20.0% −10.0%
+
+0.0%
+
++10.0% +20.0% +30.0% +40.0%
+
+Sources: McKesson 8-K of 4 November 2026 (adjusted segment operating profit, quarter to September); Cencora 8-K of 4 November
+2026 (revised segments, quarter to September); Cardinal Health 8-K of 5 November 2026 (segment profit, quarter to September).
+
+5.0 Customers: CVS Renews, Walgreens Shrinks
+CVS: 24% of
+MCK,
+28% of CAH
+
+A few buyers, long contracts
+
+Each distributor depends on one or two pharmacy giants, and 2026 settled the biggest contracts. CVS,
+24% of McKesson’s revenue and 28% of Cardinal’s, extended with McKesson to June 2032 and signed
+a binding letter of intent to renew with Cardinal, both disclosed in the week CVS said, on 4 November,
+that it will split its stores from its insurer by 2028. Cencora’s anchor is Walgreens, 23% of its revenue,
+under contracts that run to 2029; since Sycamore took Walgreens private, it has reorganised it, cut
+purchases outside the prime-vendor deal from 1 July and is selling Boots. Express Scripts’ parent
+Evernorth is another 11% of Cencora, and Cigna is moving it to a rebate-free model. Cencora carries
+the most customer risk, which is part of why it is the cheapest of the three.
+Exhibit D. Customer concentration and contract terms
+
+Distributor
+
+Largest customers (share of revenue)
+
+Term
+
+McKesson
+
+CVS 24%; next two 11% and 10%
+
+CVS extended to Jun 2032
+
+Cardinal
+
+CVS 28%; top five 43%
+
+CVS renewal: binding LOI
+
+Cencora
+
+Walgreens 23%; Evernorth 11%; top five 43%
+
+Walgreens deals to 2029
+
+Sources: McKesson 10-K (fiscal year to March 2026) and 8-K of 4 November 2026; Cardinal Health 10-K (fiscal year to June 2026) and
+8-K of 5 November 2026; Cencora 10-K (fiscal year to September 2026).
+
+6.0 Valuation
+
+Quality at a price
+
+Exhibit E. Valuation at the close of 29 December 2026
+
+Price
+
+YTD to 29 Dec
+
+$1,106.82
+
++34.9%
+
+$127.8bn 24.1x (FY Mar-27 guide midpoint $46.00)
+
+Cardinal Health
+
+$282.10
+
++37.3%
+
+$65.2bn 21.9x (FY Jun-27 guide midpoint $12.90)
+
+Cencora
+
+$366.76
+
++8.6%
+
+$69.8bn 18.7x (FY Sep-27 guide midpoint $19.58)
+
+McKesson
+
+Market value P/E (basis)
+
+Sources: Yahoo Finance closes; shares from filing covers (McKesson 115.5m at 30 October, Cardinal 231.1m at 31 October, Cencora
+190.4m at 31 October 2026); company guides. Adjusted EPS; Andra Markets arithmetic, not consensus.
+
+MCK 24.1x,
+COR 18.7x
+
+The re-rating has made distribution a growth multiple. McKesson trades at 24.1 times the midpoint of
+its guide for the year to March 2027 and 28.3 times the $39.11 it earned in the last one; Cardinal at
+21.9 times its guide; Cencora at 18.7 times, five turns below McKesson for a specialty segment that is
+growing faster. Cencora’s discount reflects its May miss, its Walgreens concentration and the FTC’s
+suit of 13 November to block the merger of MWI Animal Health with Covetrus, which it has assumed
+closes by March. The three are together worth about $263 billion.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DRUG DISTRIBUTORS IN 2026
+
+4 OF 6
+
+Walgreens: 23%
+of Cencora
+
+Exhibit 5. Two years: McKesson, Cencora, Cardinal Health, the XLV and the S&P 500 (31 December 2024 = 100);
+the three relative to the S&P 500 below (%)
+S&P 500 126
+
+XLV 132
+
+McKESSON 194
+
+CENCORA 163
+
+CARDINAL 239
+239
+
+Cardinal
+more than doubled
+
+200
+194
+163
+
+150
+
+132
+126
+
+100
+
+Distributors relative to the S&P 500 (%)
+
+50
+
+58 points ahead
+of the S&P 500
+
+25
+0
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2024-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2024 to 29 December 2026, price only. Lower panel: equal-weighted average of the
+three distributors over the S&P 500, minus one. Andra Markets arithmetic.
+
+Exhibit F. How the earnings guides moved in 2026 (adjusted EPS, $)
+
+Fiscal year
+
+Earlier
+
+Raised to
+
+McKesson, Mar-27
+
+43.80–44.60
+
+44.20–45.00
+
+Cardinal, Jun-27
+
+12.40–12.60
+
+Cencora, Sep-26
+
+17.45–17.75
+
+Cencora, Sep-27
+
+Latest Base year
+45.60–46.40 39.11
+12.80–13.00 10.95 ex refund
+
+17.65–17.90
+
+17.97 actual 16.00
+19.40–19.75 17.97
+
+Sources: McKesson 8-Ks of 7 May (fiscal 2026 results), 5 August and 4 November 2026; Cardinal Health 8-Ks of 11 August and 5
+November 2026; Cencora 8-Ks of 6 May and 4 November 2026. Earlier ranges are those each release names as ‘previous’; McKesson’s
+first range was given in May, its raises in August and November.
+
+The guides explain the multiples. McKesson has raised its range twice since May, by
+$1.80 at the midpoint, or 4%, and now expects 17–19% growth; Cardinal raised once, by $0.40, after a
+first quarter in which earnings per share grew 28%. Cencora beat the top of its May range for fiscal
+2026 and then guided only 8–10% for 2027, after a year in which it bought OneOncology with debt
+and lost a customer’s off-contract buying; that is the gap between a 24 and a 19 multiple. This is the
+library’s first report on the distributors; the drug side of the story is in our Lilly, big pharma and
+generics reports (2026-281, 2026-299 and 2026-434).
+
+7.0 Our Reading
+prefer MCK;
+COR for value
+
+Own the specialty mix
+
+The distributors have turned a utility into a growth business by buying the specialist practices at the
+end of their own supply chain, and 2026 showed it working: profit grew three times as fast as revenue
+in specialty, while GLP-1s added revenue and little else. We prefer McKesson for the steadiest
+execution and the largest buybacks, and see Cencora as the value case if its oncology deals deliver the
+18–21% specialty growth it promises.
+Cardinal sits between the two. Its pharmaceutical profit guide of 10–12% growth and its smaller
+businesses, nuclear medicine, at-home supplies and OptiFreight, guided to 17–20%, give it earnings
+growth as fast as McKesson’s, and the CVS renewal removes its largest risk; but its medical products
+segment is still shrinking, and at 21.9 times most of that is priced. For all three the cash is real:
+McKesson generated $2.9 billion of free cash flow in its September quarter alone, Cardinal $1.6 billion
+of adjusted free cash flow in its first quarter, and Cencora expects about $3.5 billion in fiscal 2027. A
+sector that turns 1% margins into that much cash, and spends it on buybacks and on practices that earn
+four times the margin, deserves a premium to the market; the question for 2027 is whether 24 times
+leaves room for any slip.
+
+what would
+change it
+
+three raises
+in six months
+
+Three things would change this. Faster GLP-1 price cuts would lower revenue without lowering costs.
+Any rule that pays physician practices less for infused cancer drugs would reach the newly bought
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DRUG DISTRIBUTORS IN 2026
+
+5 OF 6
+
+cash: $2.9bn
+in one quarter
+
+practices directly. And a lost or repriced Walgreens contract would hit Cencora hardest.
+
+8.0 What to Watch
+
+February:
+the GLP-1 test
+
+January and February
+
+The first signal comes in the second week of January at the J.P. Morgan Healthcare Conference, where
+managements usually speak first in the new year and McKesson will be asked about Wellverse and
+Option Care. Then the results. Cencora reports its first fiscal quarter of 2027 in early February, with
+EyeSouth inside and American Oncology Network still pending; the test is whether specialty profit
+grows near the 18–21% it guides. McKesson’s third quarter and Cardinal’s second follow; both raised
+guides in November, so a third raise would confirm the trend. We will watch three numbers: GLP-1
+revenue growth, as Medicare volumes from July pass their first anniversary and list prices fall; the
+margin in each specialty segment; and the generic-pricing tailwind, since Cardinal credits its generics
+program for part of its gain. Two legal tracks matter too: the FTC’s suit against the MWI–Covetrus
+merger, which Cencora assumes closes by 31 March, and opioid settlement payments, which Cardinal
+is still making. Beyond that, the CVS separation sets the larger question for McKesson and Cardinal:
+once the stores are a separate company, who negotiates their supply, and on what terms. Medicare’s
+drug-price negotiation adds a slower risk: lower negotiated prices for big brands from 2027 cut
+revenue per box, and the distributors’ fees are partly set as a share of price, so each new list of
+negotiated drugs is worth reading for its effect on their revenue as well as on the drugmakers’. The list
+that takes effect in January includes semaglutide, sold as Ozempic and Wegovy, so the first GLP-1 to
+carry a negotiated Medicare price will pass through the distributors from the first week of the year.
+Exhibit G. The calendar for the distributors
+
+Date
+
+Event
+
+Why it matters
+
+11–14 Jan 2027
+
+J.P. Morgan Healthcare Conference
+
+first 2027 commentary
+
+Early Feb 2027
+
+results: McKesson FQ3, Cencora FQ1, Cardinal FQ2
+
+GLP-1 trend; guides
+
+By Mar 2027
+
+MWI–Covetrus: FTC suit in New York
+
+Cencora assumes a 31 Mar close
+
+Pending
+
+Option Care vote; AON closing
+
+infusion and oncology bets
+
+Pending
+
+McKesson’s Wellverse separation
+
+a purer drug distributor
+
+H1 2028
+
+CVS separation
+
+who buys for the stores
+
+Sources: McKesson and Cencora 8-Ks of 4 November 2026; Cencora 10-K; CVS Health 8-K of 4 November 2026. Results dates follow
+each company’s usual schedule and are not confirmed.
+
+reading: paid for oncology, not for glp-1s. prefer mckesson for quality,
+cencora for value; watch february’s results for the glp-1 slowdown
+Methodology and Source Notes
+Method. This report is based on the results releases (8-K exhibit 99.1), 10-Qs and 10-Ks of McKesson (fiscal years to March),
+Cencora (to September) and Cardinal Health (to June) filed between February and December 2026, McKesson’s 8-K on Option Care
+(6 October), Cencora’s 8-Ks on American Oncology Network (21 October), its revised segments (4 November) and EyeSouth (14
+December), all via SEC EDGAR. Prices are Yahoo Finance closes to 29 December. Multiples use guidance midpoints and are Andra
+Markets arithmetic, not consensus. Secondary or derived: the 7–9% revenue growth range Cencora had guided before May (press
+reports), the cause of McKesson’s move on 6 May (timing only), the derived $44 billion of Cencora GLP-1 sales, and the combined
+revenue of about $1 trillion (Andra Markets arithmetic from the latest guides and half-year run rates), and the Medicare negotiatedprice list for 2027 (CMS announcement, not re-read for this report). Data as of 30 December 2026. Handwritten notes and highlights
+are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. McKesson, Cencora, Cardinal Health, CVS Health (SEC EDGAR); Yahoo Finance; Andra Markets 2026-25,
+2026-281, 2026-299 and 2026-434.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US DRUG DISTRIBUTORS IN 2026
+
+6 OF 6
+
+who buys for
+CVS stores?

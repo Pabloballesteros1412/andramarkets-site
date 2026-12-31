@@ -1,0 +1,913 @@
+Andra Markets · Global Markets Research
+Credit · Mortgage Finance
+
+Thematic Research
+
+Report No. 2026-469 · Wednesday, 30 December 2026
+
+Thematic Research · Agency mortgage-backed securities in 2026, closes of Tuesday 29 December
+
+Agency MBS in 2026: A Spread
+Set by Volatility, Not by Supply
+Agency mortgage bonds ended 2026 with almost no new supply, the slowest prepayments in
+years and a credit guarantee nobody doubts, and yet their spread over Treasuries is the
+widest of the year. This report reviews the year for the bonds rather than the borrower: the
+spread and what drove it, the mortgage rate, prepayments, the Fed’s runoff, who bought,
+and what a release of Fannie Mae and Freddie Mac would do to the price.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The daily 30-year conforming mortgage rate closed Tuesday at 7.26%, 219 basis
+
+MOVE 64 → 89,
+correlation
+0.78
+
+points over the ten-year Treasury, against 198 at the end of 2025 and 217 in our Fannie and Freddie
+report a week ago (2026-382). The spread averaged 202 basis points this year, well below 2025’s 228,
+but it has spent the fourth quarter near its highs, and its path followed rate volatility, not supply: the
+MOVE index of Treasury volatility rose from 64 to 89 and its daily correlation with the spread was
+0.78. Supply shrank, prepayments slowed to the lowest in years and the Fed ran off $172 billion,
+replaced by banks, the two companies and money managers. Unlevered MBS held up, returning −0.5%
+against −2.0% for Treasuries of similar duration, while leveraged holders lost 10-13%. We think the
+spread narrows when the Fed’s path settles, and that no release of Fannie and Freddie that Washington
+is considering would widen it.
+30-year rate over 10-year,
+29 Dec
+
+MOVE index of rate
+
+Fed MBS holdings, 23 Dec
+
+volatility
+
+219 bp
+
+89.1
+
+$1.87trn
+
+7.26% v 5.07%; 2026
+average 202
+
+64.0 at end-2025; peak 115
+on 26 Mar
+
+−$172bn in 2026; banks
++$19bn
+
+8.7%
+annualised; 13.5% a year
+earlier
+
+MORTGAGE RATE MINUS 10Y, BP 219
+2025 average 228
+
+230
+
+hikes: 16 Sep, 9 Dec
+
+220
+219
+210
+
+$200bn order
+
+200
+190
+180
+
+MOVE index
+
+100
+
+MOVE peak
+115, 26 Mar
+
+50
+0
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Optimal Blue 30-year conforming index (OBMMIC30YF) and 10-year Treasury yield (DGS10) via FRED; 29 December yield
+from the Treasury par curve (5.07%). MOVE index (ICE BofA) via Yahoo Finance. 31 December 2025 to 29 December 2026; Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MBB −0.5%
+IEF −2.0%
+
+Freddie Mac liquidation
+rate, Nov
+
+Exhibit 1. The 30-year conforming mortgage rate minus the 10-year Treasury yield in 2026 (bp), with the MOVE
+index of Treasury volatility below
+
+Jan 2026
+
+219 bp,
+217 a week
+ago
+
+AGENCY MBS IN 2026
+
+1 OF 6
+
+low 180 bp,
+16 Jan, after
+the $200bn
+order
+
+1.0 The Spread
+2026 avg
+202 bp v
+228 in 2025
+
+correlation
+0.78
+
+Volatility did the work
+
+For a borrower a mortgage rate is the ten-year yield plus a spread; for an investor the spread is the
+price of the bond. In 2026 it had two regimes. From January to September the gap between the Optimal
+Blue daily rate and the ten-year averaged 186 to 202 basis points a month, helped first by the
+administration’s January order that Fannie Mae and Freddie Mac buy up to $200 billion of mortgage
+bonds, which took it to 180 on 16 January, the year’s low. From October, after the Fed’s September
+hike and the bond sell-off, it averaged 218 to 221 and reached 230 on 15 December. The year’s
+average, 202, is still 26 basis points below 2025’s, so for the year as a whole mortgage bonds did better
+than the end-point suggests. Freddie Mac’s weekly survey, at 7.21% on 24 December, gives a spread of
+217, a point above the 6.15% of the last survey of 2025.
+
+Q4: 218-221
+a month
+
+The driver was volatility. A mortgage bond is a Treasury plus a short option: the borrower can repay
+when rates fall, so the holder demands more yield when rate moves are expected to be large. The
+MOVE index, which measures that expectation from Treasury options, began the year at 64, peaked at
+115 on 26 March during the Gulf war and ended Tuesday at 89; across the year’s 247 sessions its
+correlation with the mortgage spread was 0.78. The secondary-market spread tells the same story.
+Cambridge Associates, using Bloomberg indices, puts the current-coupon MBS spread to Treasuries in
+the 47th percentile of the past 20 years at the end of November, against the 27th at the end of May and
+41st at the end of 2025, and notes that current-coupon yields now routinely match or exceed those of
+investment-grade corporates, which last happened in 2007-08.
+
+47th
+percentile,
+end-Nov
+
+Exhibit A. The mortgage rate and its spread: end-2025, our last report and now
+
+Measure
+
+31 Dec 2025
+
+23-24 Dec 2026
+
+29 Dec 2026
+
+Since 2026-382
+
+Optimal Blue 30-year conforming
+
+6.16%
+
+7.20%
+
+7.26%
+
++6 bp
+
+Freddie Mac 30-year survey
+
+6.15%
+
+7.21% (24 Dec)
+
+n/a
+
++6 bp on 17 Dec
+
+Freddie Mac 15-year survey
+
+5.44%
+
+6.59% (24 Dec)
+
+n/a
+
+n/a
+
+Ten-year Treasury (par)
+
+4.18%
+
+5.03%
+
+5.07%
+
++4 bp
+
+Daily rate minus ten-year
+
+198 bp
+
+217 bp
+
+219 bp
+
++2 bp
+
+MOVE index
+
+64.0
+
+85.1
+
+89.1
+
++4.0
+
+Current-coupon spread, percentile (CA)
+
+41st
+
+47th (30 Nov)
+
+n/a
+
+n/a
+
+Sources: FRED (OBMMIC30YF, MORTGAGE30US, MORTGAGE15US, DGS10); U.S. Treasury par yield curve; Yahoo Finance
+(^MOVE); Cambridge Associates, Current Coupon MBS, December 2026 (secondary, Bloomberg data). 23 December is the data date of
+2026-382.
+
+2.0 Prepayments and Supply
+refi share
+17% of
+purchases
+
+$2,731 v
+$2,440 a
+month
+
+Thin and slowing
+
+Prepayments, the risk that defines the asset, have nearly gone. With half of all outstanding loans below
+4% (2026-250), borrowers repay only when they sell. Freddie Mac’s November volume summary,
+published on 22 December, shows the annualised liquidation rate of its total mortgage portfolio,
+prepayments plus scheduled principal, at 8.7%, the lowest in its 2025-26 table, against 13.5% a year
+earlier and 14.3% in April, when rates were near 6%. Refinancings were $3.3 billion, 17% of its singlefamily purchases. Slow repayment is good for holders of discount bonds and shrinks supply: the Urban
+Institute counts net agency issuance of $93.0 billion in the first nine months, against $141.4 billion a
+year earlier, with the two companies’ securities shrinking and only Ginnie Mae growing. Gross
+issuance fell to $92.0 billion in October, 26.1% less than a year earlier. The market is no longer
+growing into its buyers; it is waiting for them.
+The other side of slow prepayments is a stuck borrower. On a $400,000 loan the monthly payment of
+principal and interest at Tuesday’s 7.26% is $2,731, against $2,440 at the 6.16% of the last day of
+2025, $292 a month more, and the spread accounts for a fifth of the rise in the rate: the ten-year added
+89 basis points this year and the spread 21. Existing-home sales fell to an annual rate of 3.49 million in
+November, the lowest since 2010 (2026-157), and builders are selling with price cuts. For a
+bondholder this is a quiet market: few new loans, few refinancings and almost no prepayment surprise.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AGENCY MBS IN 2026
+
+2 OF 6
+
+net issuance
+$93bn v
+$141bn
+sales 3.49m,
+lowest since
+2010
+
+It is also why the administration cares about the spread more than about the companies’ share prices,
+since it is the only part of the rate that Washington can move without the Fed.
+Exhibit 2. Freddie Mac total mortgage portfolio: annualised liquidation rate by month, November 2025 to November
+2026 (%)
+16.0%
+14.0%
+
+11.5%
+
+12.0%
+
+12.1%
+
+12.1%
+
+April: rates
+near 6%
+
+lowest: 8.7%
+
+14.3%
+
+13.5%
+
+11.9%
+
+10.5%
+
+11.4%
+
+11.2%
+
+11.0%
+
+10.4%
+
+10.0%
+
+9.8%
+8.7%
+
+8.0%
+6.0%
+4.0%
+2.0%
+0.0%
+
+Nov 25
+
+Dec
+
+Jan 26
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov 26
+
+Source: Freddie Mac Monthly Volume Summary, November 2026 (22 December), Table 1; liquidations include prepayments and
+scheduled principal, excluding Fannie Mae securities guaranteed by Freddie Mac.
+
+3.0 The Fed’s Runoff and Who Replaced It
+$2.04 →
+$1.87trn
+
+$172bn handed on
+
+The Fed did not sell a bond this year; it let them pay down and put the cash into Treasury bills. Its
+holdings fell from $2.039 trillion at the end of 2025 to $1.867 trillion on 23 December, a $172 billion
+runoff, about $15 billion a month, and the step is shrinking as prepayments slow. Someone had to take
+those bonds. Commercial banks held $2.731 trillion on 16 December, $19 billion more than at the end
+of 2025 and in our report of 15 December (2026-250), which used the flat figure of 2 December: they
+bought into the spring rally to a high of $2.769 trillion in July, sold to $2.690 trillion in early October
+and have since added $42 billion as the spread widened. Foreigners held $1.40 trillion in the third
+quarter, 12.1% of the market, a share that has not moved in five years.
+The two companies are the policy buyer: Freddie Mac’s investment portfolio rose $16.7 billion in
+October and November alone, to $152.1 billion.
+
+banks +$42bn
+since 7 Oct
+
+Exhibit 3. Agency MBS held by the Federal Reserve and by US commercial banks in 2026 ($ trillion, weekly)
+FED, MBS HELD (L) 1.87
+
+banks: sold
+into the
+autumn, then
+bought
+
+BANKS, MBS (R) 2.73
+2.77
+
+2.02
+
+2.76
+
+2.00
+
+2.75
+
+1.98
+
+2.74
+
+1.95
+
+2.73
+2.73
+
+2.72
+
+1.93
+
+2.71
+
+1.90
+
+2.70
+1.88
+
+Fed −$172bn
+
+Jan 2026
+
+1.87
+2.69
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED, WEEKLY, 31DEC2025-23DEC2026
+
+Andra Markets
+
+Sources: Federal Reserve H.4.1 (WSHOMCB, Wednesday levels, face value) to 23 December and H.8 (TMBACBW027SBOG, all
+commercial banks, seasonally adjusted) to 16 December, via FRED.
+
+≈ $300bn
+for private
+buyers
+
+The arithmetic for 2027 is unchanged from our December report: net issuance of roughly $125 billion
+and Fed runoff of roughly $180 billion leave private buyers about $300 billion a year to absorb (2026250). What is new is who is doing it. Banks, which were flat on the year two weeks ago, are net buyers
+again, and the companies have kept buying after their third-quarter reports. Neither is a priceinsensitive buyer on the Fed’s scale, but both are buying at a wider spread, which is what a market that
+clears on price looks like.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AGENCY MBS IN 2026
+
+3 OF 6
+
+Exhibit B. Who bought in 2026: the main holders of agency MBS
+
+Holder
+
+End-2025
+
+Latest
+
+Change Note
+
+Federal Reserve (H.4.1)
+
+$2,039bn
+
+$1,867bn (23 Dec)
+
+−$172bn runoff into bills
+
+Commercial banks (H.8)
+
+$2,712bn
+
+$2,731bn (16 Dec)
+
++$19bn high $2,769bn, 15 Jul
+
+Rest of the world (Z.1)
+
+$1,411bn
+
+$1,401bn (Q3)
+
+−$10bn 12.1% of the total
+
+Fannie Mae, agency securities
+
+$70.4bn
+
+$108.8bn (30 Sep)
+
++$38.4bn the $200bn order
+
+Freddie Mac, investment portfolio
+
+$139.2bn
+
+$152.1bn (Nov)
+
++$12.9bn +$16.7bn in Oct-Nov
+
+Money managers, funds, REITs (Z.1)
+
+$4,741bn
+
+$4,864bn (Q3)
+
++$123bn residual; buy on spread
+
+Sources: Federal Reserve H.4.1, H.8 and Financial Accounts (Z.1, table L.211, third quarter, includes CMOs and agency debt) via FRED;
+Fannie Mae Form 10-Q for the third quarter; Freddie Mac Monthly Volume Summary, November 2026. Z.1 rows as used in 2026-250.
+
+4.0 Returns: Carry Paid, Leverage Did Not
+
+Index flat, REITs down
+
+Exhibit 4. Total return in 2026 to 29 December: mortgage bonds against Treasuries, credit, mortgage REITs, a
+lender, builders and the GSE common (%)
+
+MBS beat
+Treasuries by
+1.5 points
+
++8.0%
+
+S&P 500 (price)
+iShares MBS (MBB)
+
+−0.5%
+
+Vanguard MBS (VMBS)
+
+−0.7%
+
+7-10 year Treasuries (IEF)
+
+−2.0%
+−2.2%
+
+IG corporates (LQD)
+
+−4.5%
+
+Long Treasuries (TLT)
+
+−10.3%
+
+Annaly (NLY)
+
+−12.7%
+
+Homebuilders (ITB, price)
+
+−13.5%
+
+AGNC Investment
+−21.4%
+
+Rocket Companies
+Freddie Mac common
+
+−67.8%
+
+Fannie Mae common
+
+−68.4%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
+Source: Yahoo Finance adjusted closes (dividends reinvested), 31 December 2025 to 29 December 2026; the S&P 500, ITB, Rocket and
+the GSE common are price returns. Andra Markets arithmetic.
+
+AGNC −13.5%,
+NLY −10.3%
+
+AAA at
+corporate
+yields
+
+For the unlevered holder 2026 was a year of carry eaten by duration. The iShares MBS fund returned
+−0.51% with income and Vanguard’s −0.72%, against −2.01% for seven- to ten-year Treasuries and
+−2.16% for investment-grade corporates, so agency MBS beat both once the ten-year rose 89 basis
+points. The two weeks since our December report cost about a point: the fund had returned +0.5% to
+14 December. Leverage turned a small widening into losses: AGNC returned −13.5% and Annaly
+−10.3% with dividends, and Rocket fell 21.4%. The two companies’ common shares are the outlier and
+have nothing to do with the bonds: Fannie Mae closed Tuesday at $3.39 and Freddie Mac at $3.27,
+down 7.9% and 7.6% since our report of 23 December and about 68% this year, on no announcement
+we could find in the year-end weeks of tax-loss selling.
+The relative value is the case for the asset. On Cambridge Associates’ figures the current coupon
+yielded as much as investment-grade corporates at the end of November, about 6%, while corporate
+spreads sit near their tightest in two decades and mortgage spreads near the middle of their range. An
+agency bond carries no credit risk an investor needs to analyse, so the extra yield is pay for the
+prepayment option alone, and with refinancing all but impossible at 7.26% that option is worth less
+than the spread implies: rates would have to fall by more than a point before the typical 2026 borrower
+could gain from refinancing. The risk is the other way round. If yields rose further, already slow
+prepayments would slow little more, but the bonds would lengthen and fall with Treasuries, which is
+the duration loss the index took this year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AGENCY MBS IN 2026
+
+4 OF 6
+
+since 14 Dec:
+MBB +0.5%
+→ −0.5%
+
+5.0 A Release and the Spread
+10 bp ≈ $27
+a month on
+$400,000
+
+The guarantee is the price
+
+Our Fannie and Freddie report (2026-382) set out four paths for the companies; for the bonds only one
+matters, whether the Treasury’s backing survives. Agency MBS trade as near-Treasuries because
+investors assume the government stands behind the guarantee, and the Treasury Secretary has called
+the mortgage spread the ‘North Star’ of any change in ownership. A listing or a settlement of the
+Treasury’s $388 billion claim that keeps the backing leaves the spread where it is. A release without an
+explicit backstop would add a credit premium, and higher guarantee fees to fund the $363 billion
+capital shortfall would pass straight into the rate. Nothing has changed since 23 December except the
+share prices; Bill Ackman’s proposal of 20 December to place some of the government’s shares in the
+new Trump accounts concerns ownership, not the guarantee. We put the chance of a release that widens
+the spread before 2028 at 5%.
+Exhibit C. What each Fannie and Freddie path would mean for agency MBS
+
+Path (odds, 2026-382)
+
+Guarantee
+
+MBS spread
+
+Mortgage rate
+
+Status quo through 2027 (50%)
+
+implicit, unchanged
+
+set by volatility
+
+unchanged
+
+Claim settled and relisted (25%)
+
+kept, perhaps explicit
+
+unchanged or 5 bp tighter
+
+unchanged
+
+Claim converted, then a sale (20%)
+
+kept
+
+unchanged
+
+unchanged
+
+Release without backstop (5%)
+
+doubtful
+
+wider, 20-40 bp
+
+higher, with g-fees
+
+Sources: Andra Markets 2026-382 for the paths and odds; the spread and rate effects are Andra Markets judgement, not market prices.
+
+6.0 Our Reading and What to Watch
+target: ~200 bp
+by mid-2027
+
+Cheap until the Fed settles
+
+Three things are new since our reports of 15 and 24 December. The spread has stopped narrowing, at
+219, as the ten-year rose to 5.07%. The MOVE index, at 89, is close to its December high, so the
+volatility that sets the spread has not eased. And demand has broadened: banks are buying again and
+Freddie Mac’s portfolio is growing at the fastest pace of the year. We keep our view that agency MBS
+are cheap against Treasuries and corporates for 2027 and expect the spread to narrow towards 200
+basis points by mid-year if the January and March meetings settle the hiking path; a third hike priced in
+would keep it near 220. At a 200 basis point spread today’s ten-year would give a mortgage rate of
+about 7.07%, so cheaper mortgages need lower Treasury yields too. For holders the case rests on carry
+and on the spread, not on a fall in rates, and that is the position we would take into January.
+Exhibit D. Spread scenarios to mid-2027, with our odds
+
+Scenario
+
+Odds What it takes
+
+30-year minus 10-year
+
+Fed path settles, volatility eases
+
+45% MOVE below 75; no third hike
+
+195-205 bp
+
+Hikes continue, volatility stays
+
+35% three or more hikes priced
+
+215-230 bp
+
+Volatility shock
+
+15% MOVE above 110; war or fiscal scare
+
+235-260 bp
+
+Release without backstop
+
+5% guarantee in doubt
+
+240+ bp
+
+Source: Andra Markets judgement; ranges scaled on the 2026 relation between the MOVE index and the spread in Exhibit 1. Odds are not
+market prices.
+
+risks: a third
+hike, a fiscal
+scare, a
+release
+
+Three things would make us wrong. A Fed that keeps hiking past March would keep the MOVE index
+near 90 and the spread above 215, as in the autumn; the futures already price two and a half hikes
+(2026-305). A fiscal or geopolitical shock that lifts volatility, as the Gulf war did in March, would
+widen the spread before it lifted prepayments, and the bonds would lose on both counts. And an end to
+the companies’ buying, or an order on the Treasury’s claim that put the guarantee in doubt, would
+remove the one policy buyer left. Against that, the supply side is benign: net issuance is the lowest
+since the years after 2008 and a Fed runoff that slows with prepayments hands on less each month.
+Credit is not a risk for holders of the bonds: serious delinquencies of 0.6% at both companies (2026382) are their concern, not the investor’s, because the guarantee makes holders whole on any default.
+What a holder carries is rate risk and the option, and the spread pays for both near its widest of the
+year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AGENCY MBS IN 2026
+
+5 OF 6
+
+Ackman:
+shares to
+Trump
+accounts
+
+Exhibit F. What has changed since our earlier reports
+
+Item
+
+Then
+
+Freddie Mac 30-year survey
+Daily rate minus ten-year
+
+Now Report
+
+7.23% (10 Dec)
+
+7.21% (24 Dec) 2026-157, 2026-250
+
+224 bp (11 Dec), 217 (23 Dec)
+
+219 bp 2026-250, 2026-382
+
+Ten-year Treasury (par)
+
+4.86% (14 Dec)
+
+5.07% 2026-250
+
+$1.870trn (9 Dec)
+
+$1.867trn (23 Dec) 2026-250
+
+$2.71trn, flat (2 Dec)
+
+$2.73trn, +$19bn 2026-250
+
+iShares MBS, total return 2026
+
++0.5% (14 Dec)
+
+−0.5% 2026-250
+
+Fannie Mae common
+
+$3.68 (23 Dec)
+
+$3.39 2026-382
+
+Freddie Mac investment portfolio
+
+$135.4bn (Sep)
+
+$152.1bn (Nov) 2026-382
+
+Fed MBS holdings
+Commercial banks’ MBS
+
+Freddie Mac liquidation rate
+MOVE index
+
+9.8% (Oct)
+
+8.7% (Nov) new
+
+87.6 (11 Dec)
+
+89.1 new
+
+Sources: Andra Markets 2026-157, 2026-250 and 2026-382; FRED; U.S. Treasury; Yahoo Finance; Freddie Mac.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+30 Dec
+
+Minutes of the 9 December FOMC meeting
+
+how many hikes; any word on MBS runoff
+
+31 Dec
+
+Freddie Mac survey; Fed H.4.1
+
+the December paydown and the rate
+
+Jan
+
+Fannie Mae and Freddie Mac December summaries
+
+prepayments and portfolio purchases
+
+26-27 Jan
+
+FOMC decision (2026-305)
+
+a hike keeps volatility and the spread high
+
+Feb
+
+Fourth-quarter results: AGNC, Annaly, the GSEs
+
+spreads, book value, capital
+
+Mid-Jan
+
+H.8 bank balance sheets; Urban Institute chartbook
+
+bank demand; November issuance
+
+Any time
+
+An order on the Treasury’s claim
+
+the guarantee, and so the spread
+
+Sources: Federal Reserve calendar; Freddie Mac; Andra Markets 2026-305 and 2026-382. Company results dates are not yet confirmed.
+
+reading: the bonds are safe and the supply thin; the spread is a fee for
+fed volatility. agency mbs are cheap for 2027 and narrow to ~200 bp
+when the hiking path settles; a gse release only matters if it costs the
+guarantee
+Methodology and Source Notes
+Method. Mortgage rates and yields are FRED series (Optimal Blue daily indices to 29 December, Freddie Mac’s survey to 24
+December, DGS10 to 28 December) and the Treasury par yield curve for 29 December; the MOVE index and all prices are Yahoo
+Finance closes of 29 December 2026, with total returns from adjusted closes. Holdings are from the Fed’s H.4.1 (23 December) and
+H.8 (16 December) and the Financial Accounts (Z.1, third quarter) via FRED. Freddie Mac figures are from its November Monthly
+Volume Summary; Fannie Mae’s November summary could not be retrieved and its holdings are from the third-quarter Form 10-Q.
+Issuance is from the Urban Institute’s November chartbook (eMBS data), not checked against agency disclosures. Secondary: the
+current-coupon spread percentiles and the comparison with corporate yields (Cambridge Associates, Bloomberg data), Ackman’s
+proposal (Stocktwits) and the Treasury Secretary’s remarks (via 2026-382). The correlation, the spreads, the $300 billion and the
+7.07% are Andra Markets arithmetic; scenarios and odds are judgements. Data as of 30 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. FRED (Optimal Blue, Freddie Mac, Board of Governors); U.S. Treasury; Federal Reserve (H.4.1, H.8, Z.1);
+Freddie Mac; Fannie Mae (SEC EDGAR); Urban Institute; Cambridge Associates; ICE via Yahoo Finance; Yahoo Finance;
+Stocktwits; Andra Markets 2026-52, 2026-157, 2026-250, 2026-305 and 2026-382.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AGENCY MBS IN 2026
+
+6 OF 6

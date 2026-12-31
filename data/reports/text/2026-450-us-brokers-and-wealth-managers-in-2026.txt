@@ -1,0 +1,967 @@
+Andra Markets · Global Markets Research
+Equities · Brokers and Wealth Managers
+
+Thematic Research
+
+Report No. 2026-450 · Wednesday, 30 December 2026
+
+Sector Review · Client assets, cash sweep income, trading volumes, results and valuation at five US firms
+
+US Brokers and Wealth
+Managers in 2026: Record
+Assets, Falling Shares
+Clients gave Schwab, Interactive Brokers, Raymond James, LPL and Morgan Stanley more
+money and more trades than ever, and the Fed’s two hikes raise what the firms earn on
+their cash. Only Interactive Brokers’ shares rose. This report reads the client assets, the
+cash sweep income, the trading volumes, the results and what the prices now assume.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The five firms are down 3.7% on average this year to Tuesday’s close, against
+
+SCHW sweep
+$491bn
+
+an 8.0% gain for the S&P 500, and the average hides a wide range: Interactive Brokers is up 27.0%,
+LPL Financial down 29.8%. The businesses had a record year. Schwab took in $190 billion of core net
+new assets in the third quarter and Morgan Stanley’s wealth arm $232 billion; Schwab’s clients made
+10.7 million trades a day, 44% more than a year earlier. Client cash has held up, at $491 billion of
+sweep cash at Schwab and $58–59 billion each at Raymond James and LPL, and every quarter-point of
+the Fed’s hikes is worth up to $1.2 billion a year to Schwab before any is passed on. The shares were
+sold on the fear that AI tools and clients would move idle cash, not on the numbers. We prefer Schwab
+and Raymond James to Interactive Brokers at 31 times.
+Interactive Brokers, YTD
+to 29 Dec
+
+Schwab core net new
+assets, Q3
+
+Schwab transactional
+
+Effective fed funds rate
+
+sweep cash
+
++27.0%
+
+$190bn
+
+$491bn
+
+4.14%
+
+$81.66; LPL −29.8%; S&P
+500 +8.0%
+
++38% y/y; November
+$74.6bn
+
+end-November; +$4.9bn in
+the month
+
+five −3.7%,
+S&P +8.0%
+
++25bp ≈
+$1.2bn/yr
+
+two hikes, 16 Sep and 9
+Dec; 3.64% in January
+
+Exhibit 1. Interactive Brokers, Raymond James, Charles Schwab, Morgan Stanley, LPL Financial and the S&P 500
+in 2026 (31 December 2025 = 100); the effective federal funds rate below (%)
+S&P 108
+
+IBKR 127
+
+RJF 95
+
+SCHW 95
+
+MS 94
+
+only IBKR
+above the index
+
+LPLA 70
+140
+127
+
+120
+
+108
+
+100
+
+95
+94
+
+80
+70
+
+4.00
+
+Effective federal funds rate (%)
+
+EFFR 3.64%
+→ 4.14%
+
+2.00
+0.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, FRED, DAILY, 31DEC2025-29DEC2026
+
+Oct 2026
+Andra Markets
+
+Sources: Yahoo Finance daily closes (IBKR, RJF, SCHW, MS, LPLA, ^GSPC), 31 December 2025 to 29 December 2026, price only;
+FRED, effective federal funds rate (EFFR), daily.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BROKERS AND WEALTH MANAGERS IN 2026
+
+1 OF 6
+
+1.0 The Shares
+10 Feb: RJF
+−8.7%,
+LPLA −8.3%
+
+Three scares in one year
+
+Interactive Brokers is the only one of the five ahead of the market, up 27.0% to $81.66. Raymond
+James (−4.9%), Schwab (−5.0%) and Morgan Stanley (−6.0%) are modestly lower and LPL Financial
+has lost 29.8%, 36.2% below its 9 February high. Three scares did most of the damage. On 10
+February Altruist added tax planning to its Hazel AI assistant and the market decided advisers could be
+replaced: Raymond James fell 8.7%, LPL 8.3% and Schwab 7.4% in a day. On 28 October LPL lost
+15.2% when recruited assets fell 26% and it cut the expected retention of Commonwealth’s assets to
+83%. And the day after the Fed’s second hike, 10 December, all five fell, LPL by 5.9%. Since our retail
+review (2026-360) Schwab has slipped 0.4% and Robinhood 4.9%. The fears were about the future of
+advice, not about this year’s numbers.
+
+28 Oct: LPLA
+−15.2%
+
+Exhibit 2. Change in share price, YTD to 29 Dec: brokers, wealth managers, financials and the S&P 500 (%)
++27.0%
+
+Interactive Brokers
++8.0%
+
+S&P 500
++2.2%
+
+Financials (XLF)
+−2.2%
+
+Ameriprise
+Raymond James
+
+−4.9%
+
+Charles Schwab
+
+−5.0%
+−6.0%
+
+Morgan Stanley
+−29.8%
+
+LPL Financial
+Robinhood
+
+the advice
+names at the
+bottom
+
++14.4%
+
+Northern Trust
+
+−36.3%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only. XLF is the Financial Select Sector SPDR
+fund. Andra Markets arithmetic.
+
+2.0 Client Assets
+MS NNA $232bn,
+half from IPOs
+
+A record year for money in
+
+Money kept arriving even as markets fell in the autumn. Schwab’s core net new assets reached a record
+$190.4 billion in the third quarter, 38% more than a year earlier, and $74.6 billion in November, a
+record for the month, for client assets of $12.98 trillion. Morgan Stanley’s wealth arm took in $232.4
+billion, just over half from clients’ share sales in initial public offerings, and holds $8.4 trillion.
+Raymond James’s advisers brought $98.3 billion in its fiscal year to September, 88% more than a year
+before. LPL added $29 billion organically in the third quarter and $7.0 billion in November, but its
+recruiting slowed. Interactive Brokers’ accounts grew 35% to 5.83 million. Schwab, Morgan Stanley
+and Raymond James all gathered more than in 2025.
+Exhibit A. Client assets and flows, latest
+
+Firm
+
+Client assets
+
+y/y
+
+Net new assets Latest month
+
+$12.98tn (Nov)
+
++10%
+
+Q3 $190.4bn Nov $74.6bn
+
+Morgan Stanley Wealth
+
+$8.43tn (Sep)
+
++20%
+
+Q3 $232.4bn quarterly only
+
+LPL Financial
+
+$2.52tn (Nov)
+
++7%
+
+Q3 $29bn Nov $7.0bn
+
+Raymond James
+
+$1.92tn (Nov)
+
++9%
+
+FY $98.3bn assets −2% m/m
+
+Interactive Brokers
+
+$899.5bn (Nov)
+
++17%
+
+accounts +35% 5.83m accounts
+
+Charles Schwab
+
+Sources: Schwab and Raymond James monthly releases (14 and 22 December; Raymond James via Form 8-K); Morgan Stanley financial
+supplement (8-K, 14 October); LPL Q3 release (8-K, 27 October) and November release via GlobeNewswire; Interactive Brokers
+November metrics via Finance Magnates (secondary). Interactive Brokers: client equity.
+
+3.0 Cash Sweep Income
+SCHW NIM
+2.88 → 3.04%
+
+The hikes arrive in the fourth quarter
+
+The firms earn on client cash in two ways: by lending it through their own banks, as Schwab, Morgan
+Stanley and Raymond James do, or by placing it with outside banks for a fee, as LPL does. The third
+quarter still reflected the cuts of 2025, with the effective federal funds rate averaging 3.67% against
+4.30% a year earlier. Even so, Schwab’s net interest revenue rose 14% to $3.48 billion and its margin
+to 3.04% from 2.88% on interest-earning assets 8% larger, and its bank-deposit fees rose 40%. LPL’s
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BROKERS AND WEALTH MANAGERS IN 2026
+
+2 OF 6
+
+RJF FY NNA
++88%
+
+bank sweep earned 350 basis points against 364. Morgan Stanley’s wealth net interest rose 12% to
+$2.23 billion and Interactive Brokers’ 19% to $1.15 billion. The hikes of 16 September and 9
+December lift the fed funds rate to 4.14%, so the fourth quarter averages about 3.94%. The hikes help
+from the fourth quarter on.
+
+LPL sweep yield
+364 → 350bp
+
+Exhibit 3. Charles Schwab: net interest revenue and bank deposit account fees by quarter ($ million), with the
+average effective federal funds rate in each quarter
+
+Net interest revenue
+4,000
+
+3,172
+
+3,050
+
+3,000
+
+NII +14%
+as rates fell
+
+Bank deposit account fees
+3,476
+
+3,357
+
+3,144
+
+2,000
+1,000
+0
+
+247
+
+238
+
+295
+
+333
+
+345
+
+3Q25 (4.30%)
+
+4Q25 (3.90%)
+
+1Q26 (3.64%)
+
+2Q26 (3.63%)
+
+3Q26 (3.67%)
+
+Sources: Charles Schwab third-quarter 2026 earnings release (Form 8-K, 15 October 2026), financial information table; FRED (EFFR),
+quarterly averages of daily values. Andra Markets arithmetic.
+
+MMFs pay
+≈ 3.4%
+
+The risk is that clients move the cash. Sweep accounts pay little: in May Schwab’s paid 0.01% against
+3.44% at large money-market funds, according to Crane Data, and retail money funds held $3.04
+trillion at the end of November. So far the balances have held. Schwab’s transactional sweep cash was
+$490.7 billion at the end of November, up $4.9 billion in the month, Raymond James’s $58.4 billion
+(+4% in a year) and LPL’s client cash $58.9 billion, $3.0 billion more than in October. Morgan
+Stanley’s brokerage sweep deposits were $147 billion in September against $136 billion. On simple
+arithmetic each quarter-point on Schwab’s sweep cash is worth $1.2 billion a year if none of it is
+passed on, 9% of its annualized net interest revenue. Cash is the earnings engine, and it is still in place.
+Exhibit 4. Client cash balances at the latest month-end or quarter-end ($ billion)
+
+Schwab: more
+than the rest
+together
+
+490.7
+
+Schwab, sweep (Nov)
+175.5
+
+Interactive Brokers, credits (Nov)
+
+147.0
+
+Morgan Stanley, sweep (Sep)
+LPL, client cash (Nov)
+
+58.9
+
+Raymond James, sweep and ESP (Nov)
+
+58.4
+
+0.0
+
+100.0
+
+200.0
+
+300.0
+
+400.0
+
+500.0
+
+Sources: Schwab (transactional sweep cash, November release of 14 December); Interactive Brokers (client credit balances, November,
+via Finance Magnates, secondary); Morgan Stanley (brokerage sweep deposits, Q3 financial supplement); LPL (client cash, November);
+Raymond James (domestic cash sweep and Enhanced Savings Program, November, 8-K of 22 December).
+
+Exhibit B. What a quarter-point is worth: client cash and a 0.25-point higher yield on it, before any is passed on to
+clients
+
+Firm
+
+Client cash
+
++0.25 pt, a year
+
+Cash income, Q3 annualized
+
+Share
+
+Charles Schwab
+
+$490.7bn
+
+$1.23bn
+
+$13.9bn NII
+
+8.8%
+
+Interactive Brokers
+
+$175.5bn
+
+$0.44bn
+
+$4.6bn NII
+
+9.5%
+
+Morgan Stanley Wealth
+
+$147.0bn
+
+$0.37bn
+
+$8.9bn NII
+
+4.1%
+
+LPL Financial
+
+$58.9bn
+
+$0.15bn
+
+$1.8bn sweep revenue
+
+8.0%
+
+Raymond James
+
+$58.4bn
+
+$0.15bn
+
+$2.7bn NII + RJBDP fees
+
+5.4%
+
+Sources: balances as in Exhibit 4; third-quarter cash income from the firms’ 8-Ks, multiplied by 4 (LPL: client cash held by third parties,
+$461m). Andra Markets arithmetic and an upper bound: Interactive Brokers pays clients a market rate on most credit balances, and all
+five pass on part of any hike.
+
+4.0 Trading Volumes
+SCHW DATs
++44% y/y
+
+More trades, cheaper trades
+
+Trading set records, though each trade earned less. Schwab’s clients averaged 10.7 million trades a day
+in the third quarter, 44% more than a year earlier, after 11.9 million in the second, and 11.6 million in
+November; trading revenue rose 16% to $1.16 billion while revenue per trade fell 20% to $1.69.
+Interactive Brokers’ revenue trades rose 18% to 4.27 million a day and commissions 12% to $602
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BROKERS AND WEALTH MANAGERS IN 2026
+
+3 OF 6
+
+million; in November they reached 5.16 million, 21% more than a year earlier, while its margin loans
+fell 14% to $91.8 billion. Andra Markets 2026-360 traced the retail side of this: more trades, less
+borrowing. Volume is cyclical; the cash and the fee-based assets are what carry the valuations.
+Exhibit 5. Charles Schwab: clients’ daily average trades by quarter and in November 2026 (million)
+14.0
+11.9
+
+12.0
+10.0
+8.0
+
+10.7
+
+9.9
+7.4
+
+11.6
+
+IBKR Nov
+5.16m DARTs
+Q2 peak
+11.9m
+
+8.3
+
+6.0
+4.0
+2.0
+0.0
+
+3Q25
+
+4Q25
+
+1Q26
+
+2Q26
+
+3Q26
+
+Nov 26
+
+Sources: Charles Schwab third-quarter 2026 earnings release (8-K, 15 October) and November 2026 monthly activity report (14
+December).
+
+4.5 Advice and the AI Question
+MS fee-based
++19%
+
+Fee-based assets keep growing
+
+The firms the market fears for are the ones whose fee-based assets grew fastest. Morgan Stanley’s feebased client assets rose 19% in a year to $3.16 trillion, with $80.5 billion of fee-based flows in the
+third quarter; LPL’s advisory assets rose 16% to $1.6 trillion, 60.9% of its total; Raymond James’s
+assets in fee-based accounts 15% to $1.16 trillion. Those assets pay a fee every quarter whatever the
+client trades. Schwab is moving the same way: net flows into Schwab Wealth Advisory rose 55% from
+a year earlier in the third quarter and its loans against clients’ portfolios rose 59% to $37.3 billion. The
+AI threat is real but has so far come as tools sold to advisers rather than replacing them: Altruist, whose
+tax tool set off February’s sell-off, now belongs to Vanguard (2026-361), Schwab offers Anthropic’s
+Claude for Financial Advisors to the independent advisers it serves, and LPL has begun giving its
+advisers its own AI agent, Cyan. Morgan Stanley’s fee-based flows nearly doubled from $41.9 billion a
+year earlier, helped by a new corporate retirement plan. So far AI is a cost of doing business for the
+advice firms, not a loss of clients.
+Exhibit 6. Fee-based client assets at 30 September 2026 ($ trillion) and their growth over twelve months
+
+1.60
+
+LPL Financial (+16%)
+
+Raymond James (+15%)
+
++19%, +16%,
++15% in a year
+
+3.16
+
+Morgan Stanley Wealth (+19%)
+
+Vanguard owns
+Altruist since
+1 Dec
+
+1.16
+
+0.00
+0.50
+1.00
+1.50
+2.00
+2.50
+3.00
+3.50
+Sources: Morgan Stanley financial supplement (8-K, 14 October); LPL Q3 release (8-K, 27 October), advisory assets rounded as
+published; Raymond James fiscal Q4 release (8-K, 28 October), Private Client Group assets in fee-based accounts.
+
+5.0 Results
+RJF FY EPS
+$11.91, +16%
+
+Records at all five
+
+The third quarter brought records at every firm. Schwab’s revenue rose 17% to $7.17 billion and
+adjusted EPS 29% to $1.69, with a 54.8% adjusted pre-tax margin. Interactive Brokers kept a 78%
+margin on revenue up 16% and raised its dividend from $0.0875 to $0.15. Raymond James closed its
+fiscal year with record revenue of $15.79 billion and EPS of $11.91, and on 2 December raised its
+dividend 11% and authorised a new $2 billion buyback; its fiscal-year adjusted EPS rose 16% to
+$12.41. LPL’s adjusted EPS rose 15% to $5.97 while it bought back $301 million of shares, and
+Morgan Stanley’s wealth arm earned a 30.4% pre-tax margin on record revenue of $9.07 billion,
+helping the firm to a 22.6% return on tangible equity. Schwab repurchased $0.5 billion of stock. The
+market still marked four of the five down on the day. The numbers were good; the questions were
+about 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BROKERS AND WEALTH MANAGERS IN 2026
+
+4 OF 6
+
+IBKR margin
+78%
+
+Exhibit C. Third-quarter 2026 results
+
+Firm
+
+Revenue
+
+y/y
+
+EPS
+
+y/y
+
+Pre-tax margin
+
+Day
+
+Charles Schwab
+
+$7,171m
+
++17%
+
+$1.69 adj.
+
++29%
+
+54.8% adj.
+
+−2.7%
+
+Morgan Stanley Wealth
+
+$9,065m
+
++10%
+
+$3.03 firm
+
++8%
+
+30.4%
+
+−2.8%
+
+Raymond James (Jul–Sep)
+
+$4,270m
+
++15%
+
+$3.40
+
++15%
+
+—
+
++2.5%
+
+Interactive Brokers
+
+$1,914m
+
++16%
+
+$0.67 adj.
+
++18%
+
+78%
+
+−3.9%
+
+$1,662m GP
+
++12%
+
+$5.97 adj.
+
++15%
+
+—
+
+−15.2%
+
+LPL Financial
+
+Sources: Forms 8-K via SEC EDGAR (Morgan Stanley 14 October, Schwab and Interactive Brokers 15 October, LPL 27 October,
+Raymond James 28 October). LPL revenue is gross profit (non-GAAP). Morgan Stanley EPS is the whole firm. ‘Day’: first session after
+the release, Yahoo Finance.
+
+6.0 Valuation
+IBKR 31.2x
+LPLA 10.5x
+
+The advice firms are cheap
+
+The prices rank the firms by what investors fear about advice, not by growth. Interactive Brokers,
+which has no advisers to replace, trades at 31.2 times nine months’ adjusted earnings annualized and,
+counting the shares its founder holds through IBG Holdings, is worth $139 billion. Schwab is at 15.0
+times, Morgan Stanley at 12.6, Raymond James at 12.3 times its fiscal-year adjusted EPS and LPL at
+10.5 times its third quarter annualized. Robinhood, for comparison, is at 35.8 times. Schwab earned
+25% on equity in the third quarter and Raymond James 26.6% on tangible equity, adjusted. The market
+is charging the advice firms for a risk that has not yet shown up in their flows.
+Exhibit 7. Price to earnings at the close of 29 December 2026 (times)
+10.5x
+
+LPL Financial
+Raymond James
+
+12.3x
+
+Morgan Stanley
+
+12.6x
+15.0x
+
+Charles Schwab
+
+31.2x
+
+Interactive Brokers
+
+35.8x
+
+Robinhood
+0.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+25.0x
+
+30.0x
+
+35.0x
+
+40.0x
+
+Sources: Yahoo Finance closes of 29 December; EPS from Forms 8-K and XBRL filings via SEC EDGAR: Schwab adjusted $4.73 and
+Interactive Brokers adjusted $1.96 for nine months, Morgan Stanley diluted $9.92, all × 4/3; Raymond James fiscal 2026 adjusted
+$12.41; LPL Q3 adjusted $5.97 × 4; Robinhood nine-month diluted $1.51 × 4/3 (2026-360). Andra Markets arithmetic.
+
+Exhibit D. Valuation at the close of 29 December 2026
+
+Firm
+
+Price
+
+YTD to 29 Dec
+
+From 2026 high
+
+Market value
+
+P/E
+
+Yield
+
+Morgan Stanley
+
+$166.79
+
+−6.0%
+
+−27.0%
+
+$261bn
+
+12.6x
+
+2.6%
+
+Charles Schwab
+
+$94.92
+
+−5.0%
+
+−16.5%
+
+$164bn
+
+15.0x adj.
+
+1.3%
+
+Interactive Brokers
+
+$81.66
+
++27.0%
+
+−16.8%
+
+$139bn
+
+31.2x adj.
+
+0.7%
+
+Raymond James
+
+$152.78
+
+−4.9%
+
+−15.7%
+
+$29bn
+
+12.3x adj.
+
+1.6%
+
+LPL Financial
+
+$250.83
+
+−29.8%
+
+−36.2%
+
+$20bn
+
+10.5x adj.
+
+0.5%
+
+Sources: Yahoo Finance closes; share counts from 10-Q and 10-K cover pages (Interactive Brokers: all 1,701m IBG LLC interests).
+Yields: dividends of the past twelve months, or the new quarterly rate × 4 for Interactive Brokers ($0.15) and Raymond James ($0.60).
+EPS as in Exhibit 7. Andra Markets arithmetic, not consensus.
+
+7.0 What Is New, and What to Watch
+Nov: sweep cash
+up at all three
+
+Since 2026-360 and 2026-384
+
+Our retail review (2026-360) and our megabank review (2026-384), both of 24 December, read the
+trading and the balance sheets; three things are new here. The November data show client cash rising
+again after October’s fall, at Schwab, Raymond James and LPL alike, just as the December hike lifts
+what it earns. The cheap valuations of the advice firms now sit next to their fastest growth in fee-based
+assets. And Raymond James has used the gap, raising its dividend 11% and authorising a new $2
+billion buyback in place of the $810 million left on the old one. January’s results are the first with a
+full quarter of higher rates and the first guides for 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BROKERS AND WEALTH MANAGERS IN 2026
+
+5 OF 6
+
+IBKR worth
+$139bn
+turnover
+dearer than
+advice
+
+Exhibit E. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+mid-January
+
+Schwab, Morgan Stanley, IBKR Q4 results
+
+first quarter with both hikes
+
+mid-January
+
+December monthly data
+
+whether sweep cash kept growing
+
+26–27 January
+
+FOMC
+
+a third hike or a pause
+
+late January
+
+Raymond James, LPL results
+
+recruiting and Commonwealth retention
+
+Sources: Federal Reserve calendar; company schedules. Results dates follow each company’s usual timing and are not confirmed.
+
+8.0 Our Reading
+prefer SCHW,
+RJF
+
+Own the cash, price the fear
+
+These firms had a record year in almost everything they report, and their shares lagged because
+investors fear that software will do the adviser’s job and move the client’s idle cash. We prefer
+Schwab, at 15 times with $491 billion of sweep cash that the hikes now pay on, and Raymond James,
+at 12 times with record recruiting, a higher dividend and a new buyback. Interactive Brokers deserves a
+premium for its growth, with accounts up 35% in a year, but at 31 times is priced for trading volumes
+that are cyclical and for margin loans that have already started to shrink. LPL is the cheapest, and the
+most exposed if recruiting stays weak.
+
+IBKR: priced
+for volume
+
+For LPL the evidence would be recruiting. Recruited assets of $24 billion in the third quarter were
+26% lower than a year earlier, and the conversion of Commonwealth in the fourth quarter decides how
+much of its expected $415 million of run-rate EBITDA arrives. If the retention of 83% holds and
+recruiting recovers, 10.5 times is too low for a firm adding 5% a year to its assets organically. Its
+fourth-quarter release will tell.
+
+what would
+change LPL
+
+Three things would change this. If clients began moving sweep cash into money funds at the pace of
+2023, the rate boost would be lost and Schwab’s earnings would fall first; the monthly sweep figures
+are the early warning. And if the Fed reversed its hikes in 2027, the sensitivity that helps now would
+work the other way, for Schwab and Interactive Brokers most. A third risk, a deep bear market, would
+cut fee-based assets and trading together; it would hurt LPL and Raymond James, which earn mostly
+on assets, more than Schwab, which earns mostly on cash. Watch the December sweep figures in midJanuary.
+
+two risks
+
+reading: record assets and a rate boost, shares sold on fear of ai.
+prefer schwab and raymond james; interactive brokers priced for
+volume; lpl cheap but unproven
+Methodology and Source Notes
+Method. This report is based on third-quarter 2026 earnings releases of Charles Schwab, Interactive Brokers, LPL Financial and
+Morgan Stanley (with its financial supplement) and Raymond James’s fiscal fourth-quarter release (Forms 8-K via SEC EDGAR),
+Raymond James’s November operating data and dividend release (8-K, 22 and 7 December), diluted EPS from XBRL filings and
+share counts from 10-Q and 10-K cover pages. Prices are Yahoo Finance closes to 29 December 2026; rates are from FRED.
+Multiples, yields, returns and the rate sensitivity are Andra Markets arithmetic. Secondary: Schwab’s and LPL’s November releases
+(company press rooms and GlobeNewswire), Interactive Brokers’ November metrics (Finance Magnates), the Altruist episode
+(ThinkAdvisor, InvestmentNews) and the sweep and money-fund rates (Barron’s, citing Crane Data). Data as of 30 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Charles Schwab, Interactive Brokers, Raymond James, LPL Financial, Morgan Stanley (SEC EDGAR); FRED;
+Yahoo Finance; GlobeNewswire; Finance Magnates; ThinkAdvisor; Barron’s; Andra Markets 2026-360, 2026-361 and 2026-384.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US BROKERS AND WEALTH MANAGERS IN 2026
+
+6 OF 6

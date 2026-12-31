@@ -1,0 +1,940 @@
+Andra Markets · Global Markets Research
+US Equities · Managed Care
+
+Thematic Research
+
+Report No. 2026-445 · Wednesday, 30 December 2026
+
+Sector Analysis · Elevance, Humana, Centene, Molina, CVS/Aetna and Cigna: medical costs, Medicare Advantage
+rates and stars, Medicaid, the exchanges, results and price
+
+Managed Care in 2026: The
+2027 Guides Arrive
+Beyond UnitedHealth, six insurers rose 29.5% on average in 2026, almost four times the
+S&P 500, on repriced plans. December brought the first 2027 numbers and two new
+proposals from Medicare. This report reads costs, Medicare Advantage rates and stars,
+Medicaid, the exchanges, results, guides and price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of Elevance, Humana, Centene, Molina, CVS Health
+
+Humana 2027
+≥ $20
+
+and Cigna is up 29.5% in 2026 to Tuesday's close, against 8.0% for the S&P 500, but the gains are
+uneven: Humana +73.9% and Centene +58.4%, Cigna −3.2%. Since our last look on 24 December
+(2026-369) two things have become clearer. First, the 2027 numbers: Humana targets at least $20 of
+adjusted EPS, more than double 2026, UnitedHealth more than $23.50 and Elevance 12% growth from
+a lower base. Second, Washington: after the audit proposal of 16 November, CMS proposed on 20
+November to cut the star-rating measures to 15, which it says would save $107 billion through 2037.
+UnitedHealth, Cigna, CVS, Centene and Elevance are still 8% to 13% below their mid-November
+closes; only Humana and Molina have made it back. We prefer Cigna, at 8.7 times this year's guide and
+with no Medicare Advantage book, and Elevance, at 13 times 2027; Humana's doubling is now in the
+price.
+Six insurers, YTD to 29
+Dec
+
+Humana adj. EPS, 2026 →
+2027
+
+CMS star-ratings
+
+Price / 2026 EPS guide
+
+proposal
+
++29.5%
+
+$9.50 → $20
+
+−$107bn
+
+8.7x / 13.6x
+
+equal-weighted; S&P 500
++8.0%, XLV +17.4%
+
+floors; 2025 was $17.14
+
+Medicare spending to 2037
+(CMS, 20 Nov)
+
+CENTENE 158
+
+MOLINA 134
+
+ELEVANCE 113
+
+CVS 101
+
+CIGNA 97
+
+S&P 500 108
+174
+175
+158
+
+150
+
+134
+
+125
+
+113
+108
+101
+100
+97
+
+16 Nov:
+basket high
+
+75
+
+Six insurers minus S&P 500 (points)
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only. The basket is Elevance, Humana, Centene,
+Molina, CVS Health and Cigna, equal-weighted; UnitedHealth (2026-241) is left out, which is why it differs from the seven-name basket
+of 2026-369. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+stars: −$107bn
+to 2037
+
+Cigna / Elevance; Humana
+46.9x
+
+Exhibit 1. Six managed-care shares and the S&P 500 in 2026 (31 December 2025 = 100); the equal-weighted six minus
+the S&P 500 below (points)
+HUMANA 174
+
+basket +29.5%
+S&P +8.0%
+
+MANAGED CARE BEYOND UNITEDHEALTH
+
+1 OF 6
+
+Humana +73.9%
+Cigna −3.2%
+
+1.0 Medical Costs: Repaired by Price, Not by Trend
+
+Ratios down, trend still
+high
+
+CVS 9M MBR
+90.0% → 87.8%
+
+2025 was the year medical costs ran ahead of premiums; 2026 was the year insurers priced for it. Cost
+ratios, the share of premiums paid out in claims, fell where companies raised prices and cut benefits
+hardest. Aetna's medical benefit ratio was 87.8% in the first nine months against 90.0% a year earlier,
+and its Health Care Benefits segment earned $912 million of adjusted operating income in the third
+quarter against $314 million. Elevance's ratio improved 0.7 of a point to 90.6%. Nobody claims the
+trend itself has eased. Molina describes it as plateauing at elevated levels, Elevance's days in claims
+payable rose 3.5 days to 44.9, a sign of caution in reserving, and Cigna's ratio rose to 85.0% from
+84.8% on the mix of its employer book. Humana's 93.7% against 91.1% is a choice: it took 1.2 million
+new Medicare Advantage members, who run at higher ratios in their first year, and lost part of its star
+bonus for 2026.
+
+Humana 93.7%:
+new members
+
+Exhibit A. Third quarter of 2026: results and cost ratios by company
+
+Revenue Q3
+
+Adj. EPS Q3 (2025) Cost ratio Q3 (2025)
+
+What moved it
+
+Elevance
+
+$50.4bn
+
+$6.99 ($6.03) 90.6% (91.3%)
+
+MA and ACA pricing
+
+Humana
+
+$39.1bn*
+
+−$0.70 ($3.24) 93.7% (91.1%)
+
+MA growth, 2026 stars
+
+Centene
+
+$50.6bn
+
+$0.58 ($0.50) 92.7% (92.7%)
+
+exchange repricing
+
+Molina
+
+$11.1bn
+
+$0.89 ($1.84) 92.9% (92.6%)
+
+Medicaid acuity
+
+CVS Health (Aetna)
+
+$108.4bn
+
+$2.09 ($1.60) 91.3% (92.8%)
+
+Government business
+
+Cigna
+
+$73.7bn
+
+$7.98 ($7.83) 85.0% (84.8%)
+
+employer mix
+
+Sources: third-quarter 2026 results releases, Forms 8-K (SEC EDGAR): Elevance and Molina 21 October, Centene 27 October, CVS
+Health 4 November, Cigna 5 November, Humana 6 November. *Humana: Insurance segment revenue. Ratios: Elevance benefit expense,
+Humana Insurance benefit, Centene health benefits, Molina and Cigna medical care, CVS medical benefit; definitions differ. Year-earlier
+EPS for Elevance, Centene and Molina from the same releases.
+
+2.0 Medicare Advantage: Rates, Stars and Two Proposals
+
+Winners of 2026,
+targets of 2027
+
++2.48% final
+for 2027
+
+The 2027 rate book is settled: CMS raised its proposal of 0.09% to 2.48% in April, or 4.98% with the
+rise in risk scores (2026-241). The membership map has been redrawn by the retreat of 2026. Humana
+chose to grow when rivals cut, and its individual book rose 23% to 6.46 million; UnitedHealth shrank
+10%, Elevance 15% and Molina 17%, while Aetna held almost flat at 4.23 million. The 2027 star
+ratings, published on 8 October and paid in 2028, reward the same insurer: Humana says it beat its topquartile goal and rose 11.6% the next day; about 93% of its members are in plans of four stars or more,
+on Healthcare Dive's count of CMS data. Aetna and UnitedHealth each put at least 69% of members in
+such plans; Elevance is near 45%, on an analyst's count. Humana's 2028 benefit is the reason its 2027
+and 2028 targets are so high.
+
+Humana +23%
+Elevance −15%
+
+Exhibit 2. Medicare Advantage members at 30 September 2026 against a year earlier (%)
+
+−0.9%
+
+Aetna (4.23m)
+−5.8%
+
+Centene (0.95m)
+−9.8%
+
+UnitedHealth (7.61m)
+Elevance (1.90m)
+Molina (0.22m)
+
+growth when
+rivals cut
+
++23.3%
+
+Humana (6.46m)
+
+−15.5%
+−16.5%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Sources: third-quarter 2026 results, Forms 8-K (SEC EDGAR); UnitedHealth from Andra Markets 2026-241. Humana: individual
+Medicare Advantage; CVS: Aetna Medicare Advantage; Elevance: Medicare Advantage; Centene and Molina: all Medicare members.
+Andra Markets arithmetic.
+
+20 Nov: 15
+measures
+
+The risk to that benefit arrived in November, in two proposals four days apart. The first, the 'CRUSH'
+rule of 16 November, would extrapolate audit findings back to payment year 2018 (2026-241). The
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MANAGED CARE BEYOND UNITEDHEALTH
+
+2 OF 6
+
+second, the 2028 Medicare Advantage and Part D proposal of 20 November, would cut the star-rating
+measures to 15, drop the reward factor for consistently high scorers and raise the hold-harmless
+threshold to 4.5 stars. CMS puts the saving at $11.5 billion in 2031 and about $107 billion through
+2037, and proposes a mandatory ten-year model, ADVaNCE MA, from 2029 in 12 states, with a new
+rating and risk-adjustment method. Comments on both close in mid-January. Neither touches 2027, but
+both reach the years that justify today's multiples.
+
+ADVaNCE MA
+2029, 12 states
+
+Exhibit B. The Medicare calendar that sets insurers' revenue
+
+Item
+
+Date
+
+Status
+
+What is at stake
+
+2027 MA rates
+
+6 Apr 2026
+
+final: +2.48%
+
+2027 pricing, settled
+
+2027 star ratings
+
+8 Oct 2026
+
+final
+
+bonus payments in 2028
+
+CRUSH audit rule
+
+16 Nov 2026
+
+proposed; comments to 19 Jan
+
+≈$9bn a year, back to 2018
+
+2028 MA and Part D rule
+
+20 Nov 2026
+
+proposed; comments mid-Jan
+
+stars pay: −$107bn to 2037
+
+2028 MA rates
+
+late Jan to Feb 2027
+
+Advance Notice due
+
+the next rate book
+
+Sources: CMS fact sheets (2027 Rate Announcement; CMS-6098-P); American Hospital Association and Healthcare Dive summaries of
+the 2028 proposed rule of 20 November 2026 (secondary, not checked against the Federal Register text); Andra Markets 2026-241.
+
+3.0 Medicaid and the Exchanges: Smaller and Sicker
+Medicaid MCR
+Molina 93.0%
+
+Two books still shrinking
+
+The other two government books are shrinking and getting sicker. Medicaid and CHIP covered 72.8
+million people in August, 6% fewer than a year earlier, and work requirements for expansion adults
+apply in every state from Friday (2026-369). Those who leave tend to be the healthiest, which is why
+Molina's Medicaid ratio rose to 93.0% from 92.0% in the third quarter. Molina sees 'the beginning of
+the turn' in the strength of 2027 state rate updates, and Centene says 2027 earnings will exceed this
+year's guide and an underlying base of about $4.70, according to call coverage. On the exchanges the
+enhanced credits lapsed a year ago and the individual market lost 18% of its members by June;
+Centene's book is 42% smaller and Molina's 63%. Aetna left in 2026 and Cigna leaves on 1 January.
+For 2027 benchmark premiums are 13% higher, and the first count of how many people paid them
+comes after open enrolment closes on 15 January.
+
+Cigna leaves
+the exchanges
+
+Exhibit C. Medicaid and individual-market members at 30 September 2026 (a year earlier)
+
+Medicaid
+
+Change
+
+Exchange / individual
+
+Change
+
+Centene
+
+11.90m (12.71m)
+
+−6.4%
+
+3.40m (5.83m)
+
+−41.6%
+
+Elevance
+
+8.22m (8.65m)
+
+−4.9%
+
+1.35m (1.35m)
+
+−0.4%
+
+Molina
+
+4.37m (4.64m)
+
+−5.8%
+
+0.27m (0.71m)
+
+−62.6%
+
+CVS (Aetna)
+
+2.32m (2.37m)
+
+−1.8%
+
+left for 2026
+
+n/a
+
+Humana
+
++104k in 2026
+
++7% YTD
+
+none
+
+n/a
+
+none
+
+n/a
+
+exits 1 Jan 2027
+
+n/a
+
+Cigna
+
+Sources: third-quarter 2026 results releases, Forms 8-K (SEC EDGAR). Elevance's exchange line is all Individual members; Humana's
+Medicaid growth is year to date, from integrated dual-eligible contracts. National figures from KFF as compiled in Andra Markets 2026369. Andra Markets arithmetic.
+
+4.0 Results and Guides: 2026 Raised, 2027 Written Down
+
+Three numbers
+for 2027
+
+UNH 2027
+> $23.50
+
+Every insurer in this report raised its 2026 guide during the year, and December put the first numbers
+on 2027. UnitedHealth, on 15 December, lifted 2026 to about $20.75 and guided 2027 to more than
+$23.50 on revenue above $457 billion, 13% growth (an update on 2026-241). Humana, at its investor
+update on 10 December, targeted at least $20 for 2027 and at least $42 for 2028 before a one-off star
+benefit, as reported; the floor for 2026 is $9.50. Elevance has promised at least 12% growth from a
+baseline of $26.75, which excludes this year's non-recurring investment income and one-off items; that
+gives about $30, barely above the 2026 guide of $29. Cigna, which reaffirmed at least $30.60 on 11
+December, gives only its 10% to 14% a year target to 2030. Centene, Molina and CVS guide in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MANAGED CARE BEYOND UNITEDHEALTH
+
+3 OF 6
+
+Elevance base
+$26.75
+
+February. The market met the new numbers calmly: UnitedHealth rose 0.3% on the day of its summit,
+and Humana 0.3% on the day of its update.
+Exhibit 3. Adjusted EPS of the four insurers with a 2027 number: 2025 reported, the latest 2026 guide and 2027 ($)
+2025
+
+2026 guide
+
+33.66
+
+35.00
+30.29
+
+30.00
+
+29.00 29.96
+
+29.84 30.60
+
+23.50
+
+25.00
+20.00
+
+Humana: back
+above 2025
+
+2027 guide or target
+
+20.75
+
+20.00
+17.14
+
+16.35
+
+15.00
+9.50
+
+10.00
+5.00
+0.00
+
+UnitedHealth
+
+Humana
+
+Elevance
+
+Cigna
+
+Sources: company releases and Forms 8-K (SEC EDGAR); Humana's 2027 target as reported by Healthcare Dive and Fierce Healthcare
+from its 10 December update. Floors where the guide is 'at least'. Elevance 2027: 12% on $26.75. Cigna 2027: 10% on $30.60, the
+bottom of its long-term range, Andra Markets arithmetic, not guidance. CVS, Centene and Molina give 2027 guides in February (Exhibit
+D).
+
+Exhibit D. Guides through the year: adjusted EPS
+
+2025
+
+First 2026 guide
+
+Latest 2026 guide 2027
+
+UnitedHealth
+
+$16.35
+
+> $17.75
+
+≈ $20.75 (15 Dec) > $23.50, guide
+
+Humana
+
+$17.14
+
+≥ $9.00
+
+≥ $9.50 (1 Dec) ≥ $20, target
+
+Elevance
+
+$30.29
+
+≥ $25.50
+
+≥ $29.00 (10 Nov) ≥ 12% on $26.75
+
+Cigna
+
+$29.84
+
+≥ $30.25
+
+≥ $30.60 (11 Dec) 10–14% a year to 2030
+
+CVS Health
+
+$6.75
+
+$7.00–7.20
+
+Centene
+
+$2.08
+
+> $3.00
+
+> $5.20 (27 Oct) above 2026, February
+
+Molina
+
+$11.03
+
+≥ $5.00
+
+≥ $5.25 (6 Nov) February
+
+≥ $8.20 (4 Nov) February
+
+Sources: Forms 8-K (SEC EDGAR): UnitedHealth 15 December, Humana 11 February and 1 December, Elevance 28 January, 21
+October and 10 November, Cigna 5 February, 5 November and 11 December, CVS 10 February and 4 November, Centene 6 February and
+27 October, Molina 5 February and 6 November 2026. Humana's 2027 target and Centene's 2027 comment are from press and call
+coverage.
+
+5.0 The Company Cases
+Cigna PBM
+−22%
+
+Elevance:
+$935m accrual
+
+Six different bets
+
+The six are no longer one trade. Cigna is the least exposed to Washington's Medicare rule book, having
+sold its Medicare Advantage business, and its problem is the pharmacy benefit manager: Evernorth's
+pharmacy benefit services earned 22% less before tax in the third quarter after large contract renewals,
+while specialty and care services earned 15% more and the insurer 15% more. Its shares are down
+15.7% from the October high. CVS earns its recovery in Aetna and will split into a health-solutions
+company and a retail pharmacy by the first half of 2028, a plan that cost the shares 12.5% on 4
+November. Elevance is the most balanced, with commercial fee-based members up 2.2%. Humana is
+the purest Medicare bet. Centene and Molina are bets on Medicaid rates catching up with sicker
+members, and Molina leaves its Medicare drug plans in 2027 after they cost it $1.00 a share this year,
+with Florida's new Medicaid contract another $1.50.
+
+CVS split
+H1 2028
+
+The audit risk is not hypothetical. Elevance booked $935 million in the first half, $4.28 a share on its
+2026 guide, as its best estimate of exposure on historical Medicare Advantage risk-adjustment data
+after a CMS notice of 27 February; it is excluded from adjusted earnings, and the shares fell 8.1% on 2
+March. Humana is spending its growth on care delivery: CenterWell's senior primary-care clinics
+added 146,800 patients this year, 30% more, and a joint venture with BlackRock has replaced its
+earlier private-equity partners. Centene has used the recovery to cut debt by $1.1 billion since June,
+and its stand-alone Medicare drug plans grew to 8.9 million members, 12% more, a book the 2028
+proposal also touches. Each company's 2027 depends on a different line of the federal budget.
+
+CenterWell
++30% patients
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MANAGED CARE BEYOND UNITEDHEALTH
+
+4 OF 6
+
+Exhibit 4. Share price change since 13 November, the last close before the audit proposal (%)
+
+−1.0%
+
+Humana
+
+−2.2%
+
+S&P 500
+
+−3.8%
+
+XLV health-care fund
+Elevance
+
+−8.1%
+
+Centene
+
+−8.5%
+−10.0%
+
+CVS Health
+
+−10.3%
+
+Cigna
+UnitedHealth
+
+five of seven
+still below
+
++11.0%
+
+Molina
+
+−13.2%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance closes, 13 November to 29 December 2026. CMS proposed the CRUSH rule on 16 November and the 2028
+Medicare Advantage and Part D rule on 20 November. Andra Markets arithmetic.
+
+6.0 Valuation
+Cigna 8.7x
+CVS 9.8x
+
+Elevance at
+15x = $449
+
+CVS cash flow
+≥ $15.5bn
+
+Cheap where Washington is far
+
+The multiples now sort the group by its distance from Medicare. Cigna, at 8.7 times its 2026 guide and
+7.9 times 2027 at the bottom of its growth range, and CVS at 9.8 times, are the cheapest; both carry a
+pharmacy-benefit discount and CVS a break-up timetable. Elevance, at 13.6 times 2026 and 13.2 times
+2027, and Centene at 12.5 times a guide that rose 73% in the year, sit in the middle. UnitedHealth
+trades at 15.1 times its new 2027 guide. Humana, at 46.9 times this year, is cheap only on 2027: 22.3
+times $20, and 10.6 times the $42 it targets for 2028. Molina, at 44.3 times a trough guide, prices a
+Medicaid recovery that has not yet been put in writing.
+The arithmetic of the upside is short. Elevance at 15 times its 2027 floor, where UnitedHealth's 2027
+trades, would be about $449, 14% higher; Cigna at 11 times the $33.66 that 10% growth would give is
+$370, 39% higher, if the pharmacy-benefit margins stop falling. Humana at 15 times $20 is $300, a
+third lower, and needs the 2028 target to be believed to hold today's price. The cheapest names have
+the most room; the dearest need Washington to stand still.
+Cash is the quieter support. CVS raised its 2026 operating cash-flow guide to at least $15.5 billion
+from $11.5 billion, about 15% of its market value, and Elevance to at least $6.5 billion. Cigna cut its
+debt to 41.8% of capital from 44.9% a year earlier but bought back only about $500 million of stock
+this year to 4 November as it absorbs the pharmacy-benefit reset. Humana has bought in some of its
+bonds at a discount through tender offers in November, and Centene has retired its 2027 notes. Molina
+has the thinnest cushion: its adjusted pre-tax margin was 0.6% in the third quarter, against 1.0% a year
+earlier, on premiums 4% lower, which leaves little room for a weak Medicaid rate round. Otherwise
+none of the six is under balance-sheet pressure; the constraint on buybacks is caution about 2027, not
+capacity, and a clean set of February guides would release it.
+Exhibit E. Valuation at the close of 29 December 2026
+
+Price
+
+YTD to 29 Dec
+
+Market value
+
+P/E 2026
+
+P/E 2027
+
+Cigna
+
+$266.40
+
+−3.2%
+
+$70bn
+
+8.7x
+
+7.9x*
+
+CVS Health
+
+$80.39
+
++1.3%
+
+$103bn
+
+9.8x
+
+n/a
+
+Centene
+
+$65.18
+
++58.4%
+
+$32bn
+
+12.5x
+
+n/a
+
+Elevance Health
+
+$394.92
+
++12.7%
+
+$85bn
+
+13.6x
+
+13.2x
+
+UnitedHealth
+
+$353.85
+
++7.2%
+
+$317bn
+
+17.1x
+
+15.1x
+
+Humana
+
+$445.49
+
++73.9%
+
+$54bn
+
+46.9x
+
+22.3x
+
+Molina Healthcare
+
+$232.46
+
++34.0%
+
+$12bn
+
+44.3x
+
+n/a
+
+Sources: Yahoo Finance closes; guides from Exhibit D; shares outstanding from the latest Forms 10-Q (SEC EDGAR; UnitedHealth 896
+million from 2026-241). *Cigna 2027 at 10% growth, Andra Markets arithmetic. Prices are three sessions on from 2026-369; every name
+is 1% to 5% higher, none materially. P/E on floors or midpoints, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MANAGED CARE BEYOND UNITEDHEALTH
+
+5 OF 6
+
+Humana 22x
+its 2027 target
+
+Cigna: debt
+41.8% of capital
+
+6.5 What to Watch
+
+January again
+
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Medicaid work requirements; Cigna off the exchanges
+
+Medicaid attrition and acuity
+
+15 Jan 2027
+
+2027 open enrolment ends
+
+first count at 13% higher premiums
+
+19 Jan 2027
+
+CRUSH comments close; 2028 rule soon after
+
+audit and stars risk
+
+Late Jan 2027
+
+Q4 results: UnitedHealth, Elevance, Cigna
+
+Q4 cost ratios; 2027 detail
+
+Feb 2027
+
+Humana, CVS, Centene, Molina results
+
+first formal 2027 guides
+
+Late Jan to Feb
+
+2028 MA Advance Notice
+
+the next rate book
+
+Sources: CMS; Federal Register; companies' usual reporting schedules, not yet confirmed. Andra Markets 2026-241 and 2026-369.
+
+7.0 Our Reading
+prefer Cigna,
+Elevance
+
+what would
+change it
+
+Prefer the far side of Medicare
+
+The repricing of 2026 worked, and the 2027 numbers published in December are better than the market
+feared in January. But the gains have gone where Medicare pays most, and that is now where the risk
+sits: an audit rule that reaches back, a star overhaul that reaches forward, and a 2028 rate book due
+within weeks. We prefer Cigna, the cheapest name with no Medicare Advantage book, where the
+pharmacy-benefit squeeze is known and the shares sit near their low, and Elevance, whose 2027 floor
+is modest and credible at 13 times. We are neutral on Humana: its star windfall is real, but at 22 times a
+2027 target it is priced, and the November proposals put its later years at risk. We would wait for
+February's guides on Centene and Molina.
+Two outcomes would change this. A final CRUSH rule that drops extrapolation, or a star proposal
+watered down in the comment period, would favour Humana and UnitedHealth most. A Medicaid
+disenrolment faster than this year's 6%, as work checks begin, would hurt Centene and Molina and is
+the risk we weight most for the Medicaid names.
+
+reading: 2027 is written down and better than feared, but medicare is
+where the risk now sits. prefer cigna and elevance; neutral on humana
+after its doubling; wait for february on centene and molina
+Methodology and Source Notes
+Method. Company figures come from results releases and Forms 8-K and 10-Q on SEC EDGAR: Elevance (28 January, 21 October,
+10 November 2026), Humana (11 February, 9 October, 6 November, 1 December), Centene (6 February, 27 October), Molina (5
+February, 21 October, 6 November), CVS Health (10 February, 4 November), Cigna (5 February, 30 September, 5 November, 11
+December) and UnitedHealth (15 December). Prices are Yahoo Finance closes to Tuesday 29 December 2026; YTD runs from the
+close of 31 December 2025. The basket is equal-weighted. Multiples use the floor or midpoint of the latest guide and are Andra
+Markets arithmetic, not consensus. Secondary, not checked against a transcript or the Federal Register: Humana's 2027 and 2028
+targets (Healthcare Dive, Fierce Healthcare); Centene's 2027 comment (call coverage); the share of members in four-star plans for
+Humana (Healthcare Dive) and Elevance (an analyst count, as reported); the 2028 proposed rule and its $107 billion estimate
+(American Hospital Association and Healthcare Dive); Medicaid and exchange aggregates from 2026-369. UnitedHealth's Medicare
+Advantage membership is from 2026-241. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary
+by the desk. This note is analysis, not investment advice.
+Principal sources. Elevance Health, Humana, Centene, Molina Healthcare, CVS Health, The Cigna Group, UnitedHealth Group
+(SEC EDGAR); CMS; American Hospital Association; Healthcare Dive; Fierce Healthcare; KFF; Yahoo Finance; Andra Markets
+2026-241, 2026-299, 2026-321 and 2026-369.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MANAGED CARE BEYOND UNITEDHEALTH
+
+6 OF 6
+
+Humana:
+neutral

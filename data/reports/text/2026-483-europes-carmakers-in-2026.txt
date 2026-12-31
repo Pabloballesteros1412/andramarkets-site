@@ -1,0 +1,926 @@
+Andra Markets · Global Markets Research
+Equities · European Autos
+
+Thematic Research
+
+Report No. 2026-483 · Wednesday, 30 December 2026
+
+Sector Review · Volkswagen, Stellantis, BMW, Mercedes-Benz and Renault, closes of Tuesday 29 December
+
+Europe’s Carmakers in 2026:
+Squeezed From Three Sides,
+Priced for the Worst
+Chinese brands doubled their share of Europe’s car market, Washington’s tariffs took more
+than a point of margin, and electric cars reached a quarter of sales at prices that earn less
+than petrol. Five of Europe’s volume makers lost between 18% and 69% this year while the
+market rose 12%. We read the competition, the tariffs, the CO2 rules, the restructuring, the
+results and the valuations, and what has changed since our December reviews.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. In the year to 29 December the STOXX Europe 600 rose 11.7% and the region’s
+
+three
+squeezes
+
+auto sector fund fell 17.1%, a gap of 29 points. Mercedes-Benz lost 33.9%, Volkswagen’s preference
+shares 32.8%, BMW 32.7% and Renault 18.2%, while Stellantis fell 69.2% after a closing low of
+€2.58 on 16 December. The year’s damage has three sources: Chinese makers, whose share of EU
+registrations nearly doubled to 7.9%; US tariffs, which cost BMW about 1.25 points of car margin and
+Stellantis about €1 billion; and an electric shift that lifts sales but not profits. Since our autos review of
+11 December (Andra Markets 2026-181) the German makers have rebounded 8% to 9%, Parliament
+has voted to soften the 2035 rule and Stellantis has denied a capital increase and sold a battery stake.
+Our reading: the shares already price a bad 2027; we prefer Renault and Mercedes-Benz, whose cash
+protects them, and stay cautious on Stellantis until its cash flow turns.
+STOXX 600 autos fund
+(EXV5), YTD to 29 Dec
+
+Stellantis, Milan, YTD to
+29 Dec
+
+Chinese brands’ EU share,
+Jan-Nov
+
+Battery-electric EU
+share, Jan-Nov
+
+−17.1%
+
+−69.2%
+
+7.9%
+
+24.2%
+
+€39.25; STOXX Europe
+600 +11.7%
+
+€2.91; closing low €2.58,
+16 Dec
+
+from 4.0%; BYD 2.6%
+(1.1%), ACEA
+
+from 16.9%; November
+alone 31.9%
+
+Exhibit 1. Volkswagen, Stellantis, BMW, Mercedes-Benz and Renault against the STOXX Europe 600 in 2026 (31
+December 2025 = 100), with the auto sector fund less the market below (points)
+STOXX 600 112
+
+RENAULT 82
+
+BMW 67
+
+VOLKSWAGEN 67
+
+MERCEDES 66
+
+STELLANTIS 31
+112
+
+100
+82
+80
+67
+66
+
+60
+
+write-downs, 6 Feb
+
+low €2.58, 16 Dec
+
+0
+
+Autos fund (EXV5) less STOXX 600, points
+
+29 points
+behind the
+market
+
+40
+
+31
+
+−20
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-29DEC2026, 31DEC2025 = 100
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in euros (Volkswagen preference shares and BMW and Mercedes-Benz on Xetra, Stellantis in Milan,
+Renault in Paris, ^STOXX), 30 December 2025 to 29 December 2026. Lower panel: iShares STOXX Europe 600 Automobiles & Parts
+(EXV5) rebased, less the rebased STOXX Europe 600; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S CARMAKERS IN 2026
+
+1 OF 6
+
+autos −17.1%,
+market +11.7%
+
+Dec bounce:
+Germans
++8% to 9%
+
+Renault 82,
+Germans 66-67,
+Stellantis 31
+
+1.0 The Year in the Shares
+all five
+peaked on
+2 January
+
+Two legs down, one December bounce
+
+All five shares set their highs for the year on 2 January and fell in two legs: through the March low,
+when the Gulf war, tariffs and the first warnings arrived together, and again from September, when
+Volkswagen, BMW and Mercedes-Benz cut their forecasts within seven weeks. The auto fund touched
+36.32 on 24 November, as our last review noted, and has since climbed 8.1% to 39.25. December split
+the group. Since our review of 11 December, BMW has risen 9.2%, Renault 8.9%, Mercedes-Benz
+8.2% and Volkswagen 8.0%, twice the market’s gain, as investors bought the cheapest large caps in
+Europe into the year-end. Stellantis went the other way: it fell 6.3%, touched a closing low of €2.58 on
+16 December amid talk of a share sale and has recovered 12.7% since it denied one. Since our Ferrari
+and Porsche report of 24 December (Andra Markets 2026-441), levels have barely moved, so the
+year’s ranking is set: Renault −18.2%, the Germans −33% and Stellantis −69%.
+Exhibit 2. Since our autos review: change in share prices from the close of 11 December to the close of 29 December
+2026 (%, local currency)
+Tesla
+BMW
+Renault
+Mercedes-Benz
+Porsche SE
+Volkswagen pref.
+General Motors
+Ford
+Porsche AG pref.
+Toyota
+STOXX 600 autos (EXV5)
+STOXX Europe 600
+Ferrari (Milan)
+BYD (Hong Kong)
+Stellantis (Milan)
+
++10.0%
++9.2%
++8.9%
++8.2%
++8.1%
++8.0%
++7.7%
++7.3%
+
+since 11 Dec:
+BMW +9.2%,
+Stellantis
+−6.3%
+only Stellantis
+and BYD fell
+
++5.8%
++5.6%
++4.3%
++2.9%
++1.6%
+−0.8%
+−6.3%
+
+−7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
++10.0%
+
+Source: Yahoo Finance closes; primary listings except Ferrari and Stellantis (Milan). Volkswagen and Porsche AG are preference shares;
+the autos fund is iShares EXV5. Four sessions in Europe were lost to holidays. Andra Markets arithmetic.
+
+2.0 China, at Home and in Europe
+BMW China:
+‘down by
+a quarter’
+
+November:
+10.2% Chinese
+
+Losing both markets
+
+China hurts Europe’s makers twice. At home, a market whose retail sales fell 22.3% in eleven months
+(Andra Markets 2026-378) has stopped buying German cars: BMW says its Chinese sales fell by a
+quarter in the third quarter, Mercedes-Benz’s fell 29% in nine months and Volkswagen’s deliveries
+there dropped 38.5% in the quarter, by press counts. In Europe, Chinese brands are taking the volume.
+ACEA’s figures of 22 December show BYD, SAIC, Chery, Leapmotor and XPeng with
+7.9% of EU registrations from January to November, against 4.0% a year earlier; BYD alone rose
+145% to 271,471 cars. In November BYD registered 34,318 cars in the EU, more than Tesla or Ford
+and close to two-thirds of Mercedes-Benz’s total. Volkswagen Group lost 1.6 points of share, to 26.1%,
+and Renault Group 1.1 points, while Stellantis, which sells Leapmotor, held 16.3% with it. Protection
+is slipping too: BYD’s plant in Szeged, which would put its cars inside the EU’s tariff wall, has been
+pushed to 2027, while the hybrid quota that began on 1 December lasts only until 18 June.
+The pace is still rising. In November alone the five Chinese groups registered 97,610 cars in the EU,
+10.2% of the market, against 5.4% a year earlier, and Tesla’s recovery added 3.1% more. The losses
+fall on the makers that sell cheap cars in volume: Dacia’s registrations fell 9.9% in eleven months,
+Seat’s 7.2% and Hyundai’s 13.5%, while the premium brands, whose buyers pay for the badge, held
+their ground in Europe and lost it in China instead. The EU’s hybrid quota will slow one channel for
+six months; it does nothing about battery cars, where Chinese makers pay the anti-subsidy duties and
+still undercut, or about cars built in Europe from 2027. Since our China report (Andra Markets 2026378) the home market has offered no relief and BYD’s Hong Kong shares have slipped a further 1.5%,
+to HK$55.70: a price war at home is why Chinese makers push exports so hard. For Europe’s groups
+the cost is not only lost units. To hold volume they have cut prices on small electric cars, and that
+discount shows up in the margins in section 4. Exhibit 3 shows where the share went: four of the five
+largest gains are Chinese, and the two largest losses are Volkswagen’s and Renault’s.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S CARMAKERS IN 2026
+
+2 OF 6
+
+BYD in Nov:
+34,318 cars,
++111%
+
+Exhibit 3. Change in EU market share by group, January to November 2026 against the same months of 2025
+(percentage points)
+BYD
+Chery
+Tesla
+Leapmotor
+SAIC Motor (MG)
+Geely Group (incl. Volvo)
+Mercedes-Benz
+BMW Group
+Stellantis
+Toyota Group
+Ford
+Renault Group
+Volkswagen Group
+
+four of the
+top five gains
+are Chinese
+
++1.48
++1.18
++0.88
++0.69
++0.33
++0.21
+−0.09
+−0.12
+−0.31
+−0.37
+−0.59
+−1.05
+−1.63
+
+−2.00
+
+−1.50
+
+−1.00
+
+−0.50
+
+0.00
+
++0.50
+
++1.00
+
++1.50
+
+Source: ACEA, new car registrations by manufacturer, European Union, January-November 2026 (release of 22 December 2026); shares
+computed on units, Andra Markets arithmetic. Geely Group includes Volvo Cars and Polestar; Leapmotor is distributed by a Stellantiscontrolled venture.
+
+Exhibit A. EU registrations of the five groups and their main brands, January to November 2026
+
+Group
+
+Units Change
+
+Share Brands (change in units)
+
+Volkswagen Group
+
+2,714,940
+
+−0.6%
+
+26.1% VW −2.9%, Skoda +4.0%, Audi +0.5%, Cupra
+(27.7%) +2.3%, Seat −7.2%
+
+Stellantis
+
+1,595,230
+
++3.5%
+
+15.3% Fiat +25.4%, Citroën +7.8%, Peugeot −2.0%, Alfa
+(15.6%) Romeo −27.5%
+
+Renault Group
+
+1,074,508
+
+−4.2%
+
+10.3% Renault +0.1%, Dacia −9.9%, Alpine +44.7%
+(11.4%)
+
+BMW Group
+
+721,317
+
++3.8%
+
+6.9% (7.0%) BMW +2.5%, MINI +10.9%
+
+Mercedes-Benz
+
+528,974
+
++3.7%
+
+5.1% (5.2%) November +9.5%
+
+Five Chinese
+groups*
+
+821,339
+
++112% 7.9% (4.0%) BYD +145%, Chery +228%, Leapmotor +318%,
+SAIC +24%
+
+EU market
+
+10,411,358
+
++5.6%
+
+100% battery-electric +51.4%, petrol −20.5%
+
+Source: ACEA, release of 22 December 2026, European Union, January-November; 2025 shares in brackets. *BYD, SAIC Motor, Chery,
+Leapmotor and XPeng; Geely Group, which owns Volvo Cars, is excluded. Andra Markets arithmetic for the Chinese total.
+
+3.0 Tariffs and the CO2 Rules
+BMW: tariffs
+≈ 1.25 pts
+of margin
+
+363-189-102,
+15 Dec
+
+Washington and Brussels
+
+US tariffs have become a fixed cost. European cars pay 15% under the Section 232 deal (Andra
+Markets 2026-181); BMW puts the toll at about 1.25 points of its car margin this year, Stellantis at a
+net €1.0 billion, €0.6 billion of it paid by September, and Porsche at about €200 million of cash in the
+third quarter alone (Andra Markets 2026-441). The open question in our last review was whether
+Washington’s new Section 301 proposal of 15% on EU goods would stack on top. The notice answers
+it, for now: goods already under Section 232 are excluded for every economy except China, according
+to law firm Davis Wright Tremaine’s reading, so cars would not pay twice. Comments are due on 5
+January and the hearing is on 25 January. The risk that remains is the 232 rate itself, which can be
+changed by proclamation.
+Brussels moved the other way. The 2025 targets, 93.6 grams of CO2 a kilometre, are averaged over
+2025 to 2027 under the flexibility adopted in 2025, and a fleet over its target pays €95 per gram for
+every car registered. The surge in electric sales has taken the fines out of the 2026 debate: battery cars
+took 24.2% of EU registrations in eleven months and 31.9% in November, helped by incentives in
+Germany and France and a wider range of cheaper models, many of them Chinese. The fight is now
+over 2035. On 15 December the European Parliament voted 363 to 189, with 102 abstentions, to cut
+the 2035 target to 95% from 100%, with up to 7.5 points of credit for European low-carbon steel and a
+1.4 weighting for small EU-built electric cars. EU ambassadors failed to agree a Council position on 17
+December, and the file passes to Lithuania’s presidency on 1 January. The rule will soften; it no longer
+decides 2026 profits, which electric cars are diluting anyway. What it decides is how much of Europe’s
+petrol and hybrid capacity can earn a return after 2030, which matters most to the volume makers,
+whose cheaper cars have the least margin to pay for batteries.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S CARMAKERS IN 2026
+
+3 OF 6
+
+301 hearing
+25 Jan
+
+€95 a gram,
+a car
+
+Exhibit 4. The EU powertrain mix: change in market share, January to November 2026 against 2025 (percentage
+points; 2026 share in brackets)
++7.3
+
+Battery electric (24.2%)
+Hybrid (35.7%)
+
++1.1
+
+Plug-in hybrid (10.2%)
+
++1.0
+−0.4
+
+Other fuels (2.8%)
+−2.3
+
+Diesel (6.8%)
+Petrol (20.3%)
+
+petrol lost
+what electric
+gained
+
+−6.7
+
+−7.5
+
+−5.0
+
+−2.5
+
+0.0
+
++2.5
+
++5.0
+
++7.5
+
+Source: ACEA, new car registrations by power source, European Union, January-November 2026 (release of 22 December 2026); shares
+computed on units, Andra Markets arithmetic. Hybrid includes full and mild hybrids.
+
+4.0 Results and Restructuring
+VW 9M
+op. result
+€71m
+
+Five warnings, one keeper
+
+The third quarter showed how thin the margins have become. Volkswagen made an operating loss of
+about
+€5.9
+billion
+after
+a
+€6.4
+billion
+write-down
+on
+Porsche,
+leaving
+€71 million of operating profit for nine months and a guide of up to 1% on about €315 billion of
+revenue; its automotive net cash flow of €4.4 billion is already inside its €3 to 6 billion range. BMW
+earned a 3.4% automotive margin and cut its full-year range to −0.5% to +0.5% to pay for faster
+restructuring, while keeping its free cash flow target above €2.5 billion. Mercedes-Benz Cars earned
+2.5% after 4.8% a year earlier and now guides to 2% to 3%. Stellantis earned €256 million of adjusted
+operating income on €37.6 billion of revenue, a 0.7% margin, and has burned €4.9 billion of industrial
+cash in nine months; it still promises positive cash flow in 2027. Renault is the exception: revenue rose
+7.1% in nine months and it confirmed an operating margin of about 5.5% and about €1 billion of free
+cash flow.
+
+Stellantis 9M
+cash burn
+€4.9bn
+
+Exhibit B. Third-quarter 2026 results and full-year guidance
+
+Company
+
+Q3 revenue Q3 profit measure
+
+Cash
+
+2026 guidance
+
+Volkswagen
+
+≈ €75.2bn op. loss ≈ €5.9bn
+(−6%)*
+
+auto net cash flow €4.4bn,
+9M
+
+op. margin up to 1%
+
+Stellantis
+
+€37.6bn (+1%) AOI €256m (0.7%)
+
+IFCF −€4.9bn, 9M
+
+AOI margin low single
+digit
+
+BMW
+
+€30.5bn (−6%) auto EBIT margin
+3.4%
+
+auto FCF −€566m (9M
+€724m)
+
+−0.5% to +0.5% (was
+1-3%)
+
+MercedesBenz
+
+€30.7bn (−4%) Cars adj. RoS 2.5%
+(4.8%)
+
+industrial FCF €172m (9M
+€3.1bn)
+
+Cars 2-3% (was 3-5%)
+
+auto FCF guide ≈ €1.0bn
+
+op. margin ≈ 5.5%
+
+Renault
+
+€11.6bn sales −6.0%; EV mix
+(+1.5%) 25.8%
+
+Sources: Stellantis interim report (Form 6-K, 28 October 2026, SEC EDGAR); BMW Group release, 4 November; Mercedes-Benz Group
+release and ad hoc statement, 27-28 October; Renault Group Q3 revenue release, 29 October. *Volkswagen figures from reporting on its
+29 October release (GoodCarBadCar, Investing.com), secondary. Renault reports revenue only in the third quarter.
+
+StarPlus:
+$812m, 30 Dec
+
+Restructuring is the common answer, and it is costly. Volkswagen’s board approved about 50,000 more
+job cuts in September, with the future of four German plants to be settled by mid-2027 and pay talks,
+in which it seeks a two-year wage freeze, resuming on 7 January, according to press reports; it is also
+selling its Osnabrück plant. BMW is phasing out older models early and shrinking management faster
+than planned, and Mercedes-Benz reopens its voluntary severance scheme for German office staff this
+month after €1.1 billion of restructuring cash in nine months. Stellantis is shrinking its electric bets: on
+17 December it said it was ‘not considering a capital increase’, and on Wednesday it agreed to sell its
+49% of the StarPlus battery venture to Samsung SDI for $812 million, to focus on hybrids and petrol
+engines. BMW’s range for the year also absorbs about 1.25 points from tariffs and 1.2 points of
+amortisation on its Chinese joint venture, BMW Brilliance. Each sale and each cut buys time, not
+margin.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S CARMAKERS IN 2026
+
+4 OF 6
+
+VW talks
+resume 7 Jan
+
+5.0 Valuation
+Mercedes:
+net cash 82%
+of its value
+
+Mostly cash, in two cases
+
+The market now values the five groups at about €124 billion together, less than five months of
+Volkswagen’s revenue. Two balance sheets stand out. Mercedes-Benz holds €31.0 billion of industrial
+net
+liquidity
+against
+a
+market
+value
+of
+about
+€38
+billion,
+so
+investors pay roughly €7 billion for the car, van and finance businesses that earned €1.8 billion of
+adjusted EBIT in the third quarter alone. Stellantis is worth about €8.4 billion; its industrial net
+financial position of €5.4 billion covers almost two-thirds of that and its €42.7 billion of industrial
+liquidity is five times as much, but it is burning cash. Renault, at about €8.3 billion, is the only one of
+the five still earning a mid-single-digit margin. These are prices for companies expected to shrink.
+They are cheap if margins stop falling in 2027, and not otherwise.
+Exhibit C. Share prices, market values and balance sheets, closes of 29 December 2026
+
+Company
+
+Close
+
+YTD to 29
+Dec
+
+From 2026
+high
+
+Market
+Balance sheet
+value
+
+Volkswagen (pref.)
+
+€69.58
+
+−32.8%
+
+−34.6%
+
+≈ €35bn auto net cash flow €4.4bn,
+9M
+
+BMW
+
+€62.68
+
+−32.7%
+
+−34.9%
+
+≈ €34bn auto FCF guide > €2.5bn
+
+Mercedes-Benz
+
+€39.72
+
+−33.9%
+
+−35.9%
+
+≈ €38bn net liquidity €31.0bn
+
+Renault
+
+€28.96
+
+−18.2%
+
+−20.4%
+
+≈ €8.3bn auto FCF guide ≈ €1.0bn
+
+Stellantis (Milan)
+
+€2.91
+
+−69.2%
+
+−70.0%
+
+≈ €8.4bn net financial position
+€5.4bn
+
+STOXX 600 autos
+(EXV5)
+
+€39.25
+
+−17.1%
+
+−18.8%
+
+STOXX Europe 600
+
+662.01
+
++11.7%
+
+−0.3%
+
+Sources: Yahoo Finance closes; company reports for the balance-sheet column (Mercedes-Benz and Stellantis at 30 September). Market
+values are CompaniesMarketCap estimates in dollars (secondary) converted at $1.068 per euro, except Stellantis, which is 2,902 million
+shares (weighted average, third quarter) at €2.91. Highs are 2026 closing highs.
+
+Exhibit D. What has changed since our earlier reports
+
+Report
+
+What it said
+
+What is new by 29 December
+
+2026-181, autos
+(11 Dec)
+
+autos fund −20.6%; Stellantis −68.4%, low
+€2.97
+
+fund −17.1%; Stellantis −69.2%, closing low
+€2.58 on 16 Dec
+
+2026-181
+
+BYD EU share 2.5%, Jan-Oct; Stellantis
+with Leapmotor 16.5%
+
+BYD 2.6% and Stellantis with Leapmotor
+16.3%, Jan-Nov
+
+2026-181
+
+unclear whether Section 301 duties stack on
+car tariffs
+
+notice excludes goods under Section 232,
+except China
+
+2026-181
+
+talk of a Stellantis capital increase
+
+denied on 17 Dec; StarPlus stake sold for
+$812m
+
+2026-378, China
+(24 Dec)
+
+BYD HK$56.55; China retail sales −22.3%,
+Jan-Nov
+
+BYD HK$55.70 (−1.5%); its Hungarian plant
+slips to 2027
+
+2026-441, Ferrari
+(24 Dec)
+
+Ferrari €385.35, a high; Porsche AG €47.99
+
+Ferrari new high €387.90 on 28 Dec,
+€386.20; Porsche AG €47.52
+
+Sources: Andra Markets 2026-181, 2026-378 and 2026-441; Yahoo Finance; ACEA; Stellantis (SEC EDGAR); Davis Wright Tremaine;
+Reuters via Nikkei Asia.
+
+6.0 Our Reading and What to Watch
+prefer
+Renault,
+Mercedes
+
+Margins, not volumes
+
+Volumes are not the problem: EU registrations rose 5.6% in eleven months. The problem is who earns
+on them. Chinese makers set the price of an electric car in Europe, Washington takes a slice of every
+export and Brussels, for now, still rewards electric cars that earn less than petrol ones. Against that, the
+shares price no recovery at all. We prefer Renault, which earns a mid-single-digit margin on a fresh
+range, and Mercedes-Benz, whose cash covers most of its value. BMW and Volkswagen are cheap but
+need 2027 guidance to show the restructuring paying. We stay cautious on Stellantis until industrial
+cash flow turns, which management promises for 2027; a positive surprise there would move the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S CARMAKERS IN 2026
+
+5 OF 6
+
+Stellantis:
+liquidity 5x
+market value
+
+shares more than anything else in the sector. The risks are a 232 tariff increase and a Chinese price war
+in hybrids once the quota lapses in June.
+Exhibit E. Three paths for Europe’s volume carmakers in 2027, with our odds
+
+Path
+
+Odds What it takes
+
+Shares
+
+Margins stop
+falling
+
+45% restructuring savings; 232 stays at 15%; EU
+softens 2035
+
+Germans re-rate; Renault holds
+
+Another year of
+cuts
+
+35% Chinese hybrid push after June; weak China; new
+warnings
+
+sector lags again; Stellantis tests
+lows
+
+Recovery
+
+10% Fed cuts; China stabilises; Stellantis cash turns
+early
+
+short squeeze, led by Stellantis
+
+Shock
+
+10% 232 rate raised or EU retaliation; Stellantis raises
+equity
+
+another leg down
+
+Source: Andra Markets judgement. Odds are not market prices.
+
+Exhibit F. What to watch, January to June 2027
+
+When
+
+Event
+
+Why it matters
+
+1 Jan
+
+Lithuania takes the EU Council presidency
+
+runs the 2035 CO2 talks with Parliament
+
+5 Jan
+
+Comments due on the Section 301 proposal
+
+confirms whether cars stay excluded
+
+7 Jan
+
+Volkswagen pay talks, third round
+
+wage freeze and plant closures
+
+13 Jan
+
+EU ambassadors return to the car package
+
+a Council position on 2035
+
+25 Jan
+
+Section 301 public hearing at USTR
+
+tariff rates for 2027
+
+Feb-Mar
+
+Full-year results and 2027 guidance
+
+Stellantis cash flow; German margins
+
+Monthly
+
+ACEA registrations; BYD and Chery sales
+
+the pace of Chinese share gains
+
+18 Jun
+
+EU hybrid import quota expires
+
+definitive measures or none
+
+Sources: USTR notice via Davis Wright Tremaine; Eunews and press reports on the Council (secondary); press reports on Volkswagen’s
+talks (secondary); European Commission; company calendars. Results dates are indicative.
+
+reading: demand held; margins went to china, washington and the
+electric shift. the shares price no recovery. prefer renault and
+mercedes, cautious on stellantis until cash turns
+Methodology and Source Notes
+Method. Market data are Yahoo Finance closes of Tuesday 29 December 2026; year-to-date changes run from the last close of 2025
+(30 December on Xetra and in Milan, 31 December in Paris) to 29 December and are labelled YTD to 29 Dec. EXV5 is used as a
+proxy for the STOXX Europe 600 Automobiles & Parts index. Read in the original: ACEA’s November release (22 December),
+Stellantis’s third-quarter interim report and its 17 December statement (SEC EDGAR), BMW’s 4 November release, Mercedes-Benz’s
+third-quarter release and ad hoc statement, and Renault’s third-quarter revenue release. Secondary, not checked against a primary
+source: Volkswagen’s third-quarter figures and China deliveries (GoodCarBadCar, Investing.com and others), its job cuts and pay
+talks, BYD’s Szeged delay (electrive), the StarPlus sale (Reuters via Nikkei Asia), the Section 301 exclusion (Davis Wright Tremaine),
+the Parliament vote and Council talks (Eunews, The Auto Wire), the €95 fine and 93.6 g/km target, and the market values of all but
+Stellantis (CompaniesMarketCap), which are approximate. Mercedes-Benz’s fall in Chinese sales and the Section 232 rate are from
+Andra Markets 2026-181. Chinese shares of EU registrations add BYD, SAIC Motor, Chery, Leapmotor and XPeng as ACEA reports
+them; the odds in Exhibit E are the desk’s judgement, not market prices. Data as of 30 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Yahoo Finance; ACEA; Stellantis (SEC EDGAR); BMW Group; Mercedes-Benz Group; Renault Group;
+Volkswagen Group via GoodCarBadCar and Investing.com; European Parliament via Eunews and The Auto Wire; Davis Wright
+Tremaine; Reuters via Nikkei Asia; electrive; CNBC; CompaniesMarketCap; Andra Markets 2026-181, 2026-378 and 2026-441.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPE’S CARMAKERS IN 2026
+
+6 OF 6

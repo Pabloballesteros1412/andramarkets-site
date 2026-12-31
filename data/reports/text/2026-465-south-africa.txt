@@ -1,0 +1,875 @@
+Andra Markets · Global Markets Research
+Macro · South Africa
+
+Thematic Research
+
+Report No. 2026-465 · Wednesday, 30 December 2026
+
+Analysis · South Africa’s economy, markets and reforms at the end of 2026
+
+The Lights Stayed On, the
+Mines Did Not: South Africa in
+2026
+Eskom has kept the power on for 587 days and Transnet is moving more freight, but growth
+is stuck near 1% because the mines are producing less. The rand ends the year at its
+weakest close of 2026 and the JSE is down 11% in dollars, while rand bonds pay more than
+three points over inflation. This report reads GDP, power and rail, the SARB, the rand, the
+bonds and the JSE.
+Global Markets Research · Global Macro Desk
+
+GDP +0.4%,
+mining −5.9%
+
+17.83:
+2026’s low
+for the rand
+
+Prepared by Andra Markets
+
+Coverage summary. South Africa’s economy grew 0.4% in the third quarter after shrinking 0.1% in
+the second, Statistics South Africa reported on 1 December; finance and trade led, while mining fell
+5.9% and took 0.4 points off growth. Unemployment is 33.7%. The reforms are working on the inputs:
+Eskom has gone 587 days without load-shedding and cut its diesel bill by two-thirds, and Transnet
+railed 3.4% more in the half to September, although its loss widened to R3.2 billion in results
+published on 22 December. Markets have not followed. The rand closed at 17.83 per dollar on Tuesday
+29 December, its weakest close of the year and 7.0% down on 2025; the ten-year bond yields about
+8.7% against inflation of 5.4%; the JSE All Share is down 4.1% in rand and 10.8% in dollars. Our
+reading: keep the bonds over the shares, neutral the rand, and inside the JSE prefer the domestic
+economy to the miners.
+GDP growth, Q3 (q/q)
+
+Days without load-
+
+USD/ZAR, 29 Dec close
+
+JSE All Share in dollars
+
++0.4%
+
+shedding
+
+17.83
+
+−10.8%
+
++7.5% YTD to 29 Dec;
+rand −7.0%
+
+−4.1% in rand, YTD to 29
+Dec
+
+−0.1% in Q2; mining
+−5.9%
+
+587
+to 28 Dec; plant
+availability 67.9%
+
+587 days
+of light
+
+Exhibit 1. Real value added by industry and GDP since the fourth quarter of 2023 (constant 2022 prices, seasonally
+adjusted; Q4 2023 = 100)
+Finance, real estate
+
+Trade
+
+GDP
+
+Manufacturing
+
+Mining
+
+110
+108
+106
+
+105
+
+103
+
+100
+
+96
+
+95
+
+90
+
+PGMs, iron ore, coal
+
+92
+
+Jan 2024 Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026
+
+Source: Statistics South Africa, P0441 Gross domestic product, third quarter 2026 (1 December 2026), Table 1. Rebasing is Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH AFRICA IN 2026
+
+1 OF 6
+
+mining:
+−8.4% in
+two quarters
+
+1.0 Growth
+1.1% from
+a year ago
+
+Banks and shops up, mines down
+
+The third quarter was a recovery from a soft second, not a break-out. Real GDP rose 0.4%, and 1.1%
+from a year earlier, slightly above the 0.3% economists expected (Reuters poll, via Daba Finance).
+Seven of ten industries grew. Finance, real estate and business services added 1.1% and 0.3 points,
+trade 2.0% and 0.2 points on stronger retail, motor and wholesale sales, and agriculture 2.9% on a good
+harvest. Mining fell 5.9%, the largest drag, on platinum group metals, iron ore and coal. Households
+lifted consumption 0.8%; net exports added 1.1 points only because imports fell faster than exports.
+Mining output is now 9.1% below a year earlier and Exhibit 1 shows the split: finance is 8% above the
+end of 2023 and mining 8% below. The labour market has not turned: unemployment rose to 33.7% in
+the third quarter, with 8.6 million people out of work (Stats SA, 10 November).
+
+jobless:
+33.7%
+
+Exhibit 2. Growth in real value added by industry, third quarter of 2026 (% change on the second quarter,
+seasonally adjusted)
+
++2.0%
+
+Trade, catering
+Finance, real estate
+
++1.1%
+
+Manufacturing
+
++1.0%
+
+Personal services
+
++0.9%
++0.6%
+
+General government
+
++0.4%
+
+GDP
+
++0.1%
+
+Electricity, gas, water
+−0.6%
+
+Transport, communication
+
+−0.8%
+
+Construction
+Mining
+
+seven of ten
+industries
+grew
+
++2.9%
+
+Agriculture
+
+−5.9%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
+Source: Statistics South Africa, P0441, Table 2. Mining contributed −0.4 points to GDP growth, finance +0.3 and trade +0.2.
+
+1.5 Power
+diesel:
+R6.23bn →
+R2.09bn
+
+Eskom solved last decade’s problem
+
+Electricity is no longer what holds the economy back. Eskom said on 28 December that South Africa
+had gone 587 consecutive days without load-shedding, since 16 May 2025, and that its plants were
+available 67.90% of the time in the financial year to date, the best in six years and 12.46 points above
+three years ago. Unplanned outages are 6,710MW lower, leaving about 12,449MW spare over the
+holidays, and diesel spending on the emergency gas turbines fell 66% to R2.09 billion. The constraint
+has moved to price and distribution: Transnet’s energy bill rose 19% in the half even though it used
+5.2% less electricity, municipalities owe Eskom R114 billion (Andra Markets 2026-303), and Eskom
+still cuts supply to about 102,551 customers in areas with high losses, down from 1.69 million.
+
+2.0 Rail and Ports
+84.2Mt,
++3.4%
+
+More tonnes, less money
+
+Transnet’s half-year results, published on 22 December, show what the second reform looks like
+halfway through. Rail volumes rose 3.4% to 84.2 million tonnes on better locomotive availability and
+joint maintenance shutdowns on the coal and iron-ore export lines, and petroleum volumes rose 2.6%.
+Container volumes fell, partly because Durban’s Pier 2 is no longer counted. Revenue rose only 0.8%,
+to R45.5 billion, while operating costs rose 8.2% on wages, maintenance and a 19% higher energy bill,
+so EBITDA fell to R13.7 billion and the margin to 30% from 34.8%. The loss widened to R3.2 billion.
+Cash from operations rose 63% to R15.6 billion and gearing eased to 50.4%, but capital spending fell
+20% to R8.8 billion, and the directors cite government guarantees in their going-concern statement.
+The eleven private train operators approved this year start in 2027; until then the gap between 84
+million tonnes in a half and the 250 million a year targeted for 2029 is the economy’s binding
+constraint, and the reason mining exports fell.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+12,449MW
+spare
+
+SOUTH AFRICA IN 2026
+
+2 OF 6
+
+loss R3.2bn
+from R1.8bn
+
+Exhibit A. Power and freight: the reform scorecard, December 2026
+
+Measure
+
+Latest
+
+Days without load-shedding (to 28 Dec)
+
+A year earlier Source
+
+587
+
+222 Eskom via SAnews
+
+Eskom plant availability (EAF), FY to date
+
+67.90%
+
+55.44% (3 years ago) Eskom via SAnews
+
+Eskom diesel spending, FY to date
+
+R2.09bn
+
+R6.23bn Eskom via SAnews
+
+Transnet rail volumes, H1 FY27
+
+84.2 Mt
+
+81.4 Mt Transnet results, 22 Dec
+
+Transnet EBITDA margin, H1
+
+30.0%
+
+34.8% Transnet results
+
+Transnet net loss, H1
+
+R3.2bn
+
+R1.8bn Transnet results
+
+Transnet cash from operations, H1
+
+R15.6bn
+
+R9.6bn Transnet results
+
+Transnet capital spending, H1
+
+R8.8bn
+
+R11.0bn Transnet results
+
+Sources: Eskom statement of 28 December 2026 as published by SAnews; Transnet interim results for the six months to 30 September
+2026 as reported by TimesLIVE and Bizcommunity (22-23 December); Statistics South Africa. The days count a year earlier and the
+2023/24 availability are Andra Markets arithmetic from Eskom’s figures; Transnet’s prior-year revenue and capital spending are implied
+by the growth rates it reported.
+
+2.5 The Rand
+weakest
+since Aug
+2025
+
+Oil and the Fed, not Pretoria
+
+The rand closed at 17.83 per dollar on Tuesday, its weakest close of 2026 and the weakest since 6
+August 2025, 7.0% down on the year after a 14% gain in 2025. Since our last report (Andra Markets
+2026-303, at 17.76 on 21 December) it has drifted a further 0.4%, with the dollar firm into the year-end
+and Brent at $89.37, up 47% this year. Its best days were in January, with gold and platinum near their
+peaks; its worst followed the war with Iran in March and the Fed’s two hikes in the autumn. Against
+the euro it is 2.5% stronger, which says the move is about the dollar and oil more than about South
+Africa. Its carry over the dollar is thin, at three points (repo 7.25% against a Fed upper bound of
+4.25%), so it offers little cushion if the dollar keeps rising.
+
+vs euro:
++2.5%
+
+Exhibit 3. USD/ZAR since January 2025, with Brent crude below (rand per dollar; $ a barrel)
+
+a rising line
+is a weaker
+rand
+
+USD/ZAR (R1) 17.83
+
+tariffs, Apr 2025
+
+20.00
+
+18.00
+17.83
+
+16.00
+
+15.71, 29 Jan 2026
+Brent ($)
+
+100
+50
+0
+
+Apr 2025
+
+Jul 2025
+
+YAHOO FINANCE, DAILY, 02JAN2025-29DEC2026
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (ZAR=X; BZ=F, front month), 2 January 2025 to 29 December 2026.
+
+3.0 The SARB and the Bonds
+repo 7.25%;
+held 4-3
+
+Three points of real yield
+
+Nothing has changed at the Reserve Bank since our last report. Its repo rate is 7.25% after hikes in
+May and September, and it held on 19 November by four votes to three, the minority wanting a third
+hike, against inflation of 5.4% in November and a 3% target with a one-point band that has applied
+since November 2025. The next decision is on 28 January, after December’s inflation figure. The
+bonds pay for that uncertainty. The ten-year yield averaged 8.76% in November and was about 8.7%
+on Tuesday on Trading Economics’ quotes, a little above the 8.6% of 21 December and 0.47 points
+above a year ago, but 3.4 points over current inflation and more than five over the SARB’s forecast of
+3.3% for late 2027. Exhibit 4 shows that real cushion, which was six points in early 2024 and narrowed
+as inflation rose with fuel. S&P’s BB+ rating, with an investment-grade BBB- on local-currency debt
+since November, has brought foreign buyers back: non-residents bought R54.7 billion of bonds in the
+third quarter.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH AFRICA IN 2026
+
+3 OF 6
+
+real yield:
+3.4 points
+
+Exhibit 4. South Africa’s ten-year bond yield, the SARB repo rate and CPI inflation since January 2024 (%,
+monthly)
+Ten-year yield
+
+Repo rate
+
+8.76% vs
+5.4%
+
+CPI inflation
+
+12%
+10%
+9%
+
+8%
+
+7%
+
+6%
+4%
+2%
+
+5%
+3% target
+
+Apr 2024 Jul 2024 Oct 2024 Jan 2025 Apr 2025 Jul 2025 Oct 2025 Jan 2026 Apr 2026 Jul 2026 Oct 2026
+
+Sources: OECD long-term interest rates for South Africa via FRED (IRLTLT01ZAM156N), monthly averages to November 2026; SARB
+MPC statements (effective dates); Statistics South Africa, P0141 CPI, November 2026.
+
+Exhibit B. What has moved since our report of 22 December (closes)
+
+Market
+
+21 Dec
+
+29 Dec
+
+Change
+
+YTD to 29 Dec
+
+USD/ZAR
+
+17.76
+
+17.83
+
++0.4%
+
++7.5%
+
+EUR/ZAR
+
+18.94
+
+19.02
+
++0.4%
+
+−2.4%
+
+JSE All Share
+
+109,436
+
+111,025
+
++1.5%
+
+−4.1%
+
++1.0%
+
+−10.8%
+
+JSE All Share in dollars
+Ten-year bond yield (approx.)
+
+8.6%
+
+8.7%
+
++0.1pt
+
++0.5pt (y/y)
+
+Gold ($/oz, front month)
+
+3,636
+
+3,564
+
+−2.0%
+
+−17.9%
+
+Platinum ($/oz, front month)
+
+1,316
+
+1,392
+
++5.8%
+
+−31.6%
+
+Brent ($/barrel, front month)
+
+90.61
+
+89.37
+
+−1.4%
+
++46.9%
+
+Sources: Yahoo Finance closes (ZAR=X, EURZAR=X, ^J203.JO, GC=F, PL=F, BZ=F); Trading Economics for the ten-year yield (overthe-counter quotes; the year-on-year change is its figure). Andra Markets arithmetic.
+
+3.5 The JSE: Two Markets
+SA Inc.
++6.6%
+
+South Africa Inc. against the miners
+
+The All Share closed at 111,025 on Tuesday, down 4.1% this year in rand and 10.8% in dollars, after a
+1.5% rise since 21 December as platinum recovered 5.8%. The index hides two markets. An equalweighted basket of ten domestic banks, retailers and telecoms, the companies that depend on South
+African spending and power, is up 6.6%, led by Vodacom (39%), Shoprite (33%) and MTN (33%).
+Eleven miners are down 20.3%, from a gain of 24% at the end of January, as gold fell 18% in dollars
+and platinum 32%; Sibanye-Stillwater and Kumba Iron Ore have lost 41% each, Kumba because
+Transnet cannot carry enough ore to Saldanha. The large offshore earners, Naspers, Prosus, Richemont,
+BAT, BHP and Glencore, are down 1.8% as a group, with Naspers and Prosus down 36% on Tencent.
+Sasol, up 90% on oil, is the year’s winner. The domestic basket has given back 4% since its peak of 10
+November, and the large banks have lagged it: Absa is down 5.2% and FirstRand 2.4%, while Capitec
+is up 10.6%. Foreign investors are still sellers: non-residents sold a net R18.5 billion of shares in the
+third quarter (Andra Markets 2026-303), and the iShares MSCI South Africa fund is down 12.8% in
+dollars this year. The JSE trades on the miners and Naspers; the economy is in the rest.
+
+miners
+−20.3%
+
+Exhibit 5. The JSE in 2026: domestic economy, miners and offshore earners (equal-weighted baskets, price in rand; 31
+December 2025 = 100)
+Domestic economy
+
+Miners
+
+Offshore earners
+
+All Share
+
+120
+107
+
+100
+
+98
+96
+
+80
+
+80
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance closes in rand. Domestic: FSR, SBK, ABG, NED, CPI, SHP, WHL, MRP, MTN, VOD; miners: GFI, ANG, HAR,
+DRD, PAN, VAL, IMP, NPH, SSW, KIO, AGL; offshore: NPN, PRX, CFR, BTI, BHG, GLN. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH AFRICA IN 2026
+
+4 OF 6
+
+miners: 124
+in January,
+80 now
+
+Exhibit 6. Selected JSE stocks, YTD to 29 December 2026 (% price change in rand)
+Sasol
+Vodacom
+Shoprite
+MTN
+Glencore (JSE)
+Capitec
+BAT (JSE)
+Anglo American
+Standard Bank
+FirstRand
+JSE All Share
+Absa
+AngloGold Ashanti
+Mr Price
+Gold Fields
+Valterra Platinum
+Harmony
+Impala Platinum
+Woolworths
+Naspers
+Kumba Iron Ore
+Sibanye-Stillwater
+
+−2.4%
+−4.1%
+−5.2%
+−6.1%
+−6.3%
+−10.3%
+−16.1%
+−24.6%
+−25.9%
+−35.6%
+−35.7%
+−41.3%
+−41.6%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
++89.5%
+
++38.9%
++33.2%
++32.6%
++22.2%
++10.6%
++10.3%
++6.3%
++0.4%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+phones,
+shops and
+oil on top
+
++100.0%
+
+Source: Yahoo Finance daily closes in rand, 31 December 2025 to 29 December 2026. Price returns, dividends excluded. Andra Markets
+arithmetic.
+
+4.0 The Miners
+gold in rand
+−12%
+
+Prices and the railway
+
+The miners face two problems, and only one is the price. Gold is down 17.9% in dollars this year and
+about 12% in rand (Exhibit 7), which still leaves South African producers well above their costs: Gold
+Fields realised more than $4,200 an ounce in the third quarter (Andra Markets 2026-366), and its
+shares are down only 10%. Platinum, down 32%, hurts more: Sibanye, Impala and Northam are down
+between 22% and 42%. The second problem is volume: mining value added fell 5.9% in the third
+quarter, its third fall in four, and iron ore and coal depend on rail capacity that Transnet is only slowly
+restoring. Kumba, which sends its ore to Saldanha by rail, is the year’s second-worst large stock, while
+Exxaro, up 14%, has raised coal exports as the line to Richards Bay improved (Bizcommunity, 1
+December). Anglo American, which owns most of Kumba and is waiting for China to clear its merger
+with Teck, is up 6% (Andra Markets 2026-414 and 2026-415).
+
+Kumba
+−41%
+
+Exhibit 7. Gold and platinum priced in rand since the end of 2024 (31 December 2024 = 100)
+Gold in rand
+
+Platinum in rand
+
+platinum:
+273 in Jan,
+148 now
+
+250
+200
+150
+
+148
+128
+
+100
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Yahoo Finance daily closes of COMEX gold and NYMEX platinum front-month futures (GC=F, PL=F) multiplied by USD/ZAR
+(ZAR=X), 31 December 2024 to 29 December 2026. Andra Markets arithmetic.
+
+5.0 Our Reading
+USD/ZAR
+17.0-18.5
+
+Bonds first, then the domestic shares
+
+South Africa ends 2026 with the reforms working faster than the economy. Power is fixed, rail is
+mending, the budget has turned and S&P has upgraded, but growth is about 1% because mining is
+shrinking and unemployment is a third of the labour force. We keep our order of preference from 2026303: rand bonds first, with a real yield above three points and a ten-year we see toward 8% if fuel
+inflation turns in the first quarter; the rand neutral at 17.0-18.5, now in the weak half of that range,
+because its carry is thin and it follows oil and the Fed; and inside the JSE the domestic banks, retailers
+and telecoms over the miners. We expect the SARB to hold on 28 January. The miners become
+interesting when private trains run and platinum stops falling. Among the domestic names we prefer
+the telecoms and food retailers, whose earnings do not depend on rates, to the banks, whose margins
+narrow when the SARB eventually cuts.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH AFRICA IN 2026
+
+5 OF 6
+
+10-year
+toward 8%
+
+5.5 What Would Change Our View
+core above
+4.5%
+
+Three signals
+
+Three things would make us rethink. First, inflation: if December’s figure surprises upward and core
+inflation, 4.3% in November, moves above 4.5%, the three members who wanted a hike become a
+majority and the bonds lose their case. Second, oil: Brent above $100 would push the rand toward 19
+and fuel inflation back up. Third, on the good side, a clean start for the private freight operators in
+2027 and a second quarter of positive mining output would tell us the logistics fix is reaching exports;
+that would make us buyers of the iron-ore and coal miners and raise our growth view above 1.5%. A
+split in the national unity government before February’s budget would undo much of the fall in bond
+spreads.
+Exhibit C. South Africa into mid-2027: desk scenarios from Tuesday’s closes
+
+Scenario
+
+Odds USD/ZAR
+
+10-year
+yield
+
+JSE (rand)
+
+Trigger
+
+Inflation turns; SARB
+holds
+
+55% 17.0-17.8
+
+8.0-8.5%
+
++5% to +10%
+
+fuel base effects from March
+
+Oil and the Fed push
+higher
+
+25% 18.3-19.0
+
+9.0-9.5%
+
+−5% to −10%
+
+Brent above $100; a third Fed
+hike
+
+Reforms reach exports
+
+20% 16.5-17.2
+
+7.6-8.0%
+
++10% to
++15%
+
+private trains run; Moody’s
+upgrade
+
+Source: Andra Markets Global Macro Desk. Ranges and odds are the desk’s judgement, not market pricing; the first two rows match the
+scenarios of Andra Markets 2026-303, updated for Tuesday’s closes.
+
+Exhibit D. The calendar for South Africa
+
+Date
+
+Event
+
+What to watch
+
+Mid-Jan
+
+Stats SA, December CPI
+
+the SARB expects about 5.0%
+
+28 Jan
+
+SARB decision
+
+a hold, or the hike three members wanted
+
+Feb
+
+Budget 2027
+
+the fiscal anchor; the fuel levy
+
+Feb
+
+Stats SA, Q4 labour force survey
+
+whether 33.7% unemployment turns
+
+Mar
+
+Stats SA, Q4 GDP
+
+mining after a 5.9% fall
+
+2027
+
+First private freight trains
+
+the eleven operators on Transnet’s network
+
+Sources: SARB 2027 MPC dates; Statistics South Africa; National Treasury; Transnet; Andra Markets 2026-303.
+
+reading: the power is on and the trains are slowly mending, but the
+mines are not. Rand bonds first, the rand neutral at 17.0–18.5,
+domestic shares over the miners
+Methodology and Source Notes
+Method. GDP and industry data are from Statistics South Africa’s P0441 release of 1 December 2026 (constant 2022 prices,
+seasonally adjusted); CPI from P0141. Exchange rates, commodities and JSE prices are Yahoo Finance daily closes to 29 December
+2026, measured from 31 December 2025; the baskets in Exhibit 5 are equal-weighted Andra Markets constructions. Bond yields are
+OECD monthly averages via FRED, with Tuesday’s level from Trading Economics’ over-the-counter quotes. Policy rates are from
+SARB statements. Eskom figures are its statement of 28 December as published by SAnews; Transnet’s results, the Reuters GDP poll,
+the unemployment release, foreign bond flows and ratings are from secondary sources as named. Scenarios are the desk’s judgement.
+Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Statistics South Africa; South African Reserve Bank; Eskom; Transnet; FRED and OECD; Yahoo Finance; Trading
+Economics; SAnews; TimesLIVE; Bizcommunity; Daba Finance via AllAfrica; Andra Markets 2026-303, 2026-366, 2026-414 and
+2026-415.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SOUTH AFRICA IN 2026
+
+6 OF 6
+
+rail:
+250Mt by
+2029?

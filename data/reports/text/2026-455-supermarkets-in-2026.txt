@@ -1,0 +1,877 @@
+Andra Markets · Global Markets Research
+Equities · Food Retail
+
+Thematic Research
+
+Report No. 2026-455 · Wednesday, 30 December 2026
+
+Sector Review · Seven supermarket groups, closes of Tuesday 29 December
+
+Supermarkets in 2026: Cheaper
+Food, Thinner Sales, and One
+Clear Winner
+Food inflation fell to between 1% and 3% in most of our markets this year, and with it went
+the price rises that had flattered grocers’ sales. Seven supermarket groups in America and
+Europe fell 3.1% on average while the Stoxx Europe 600 rose 11.7%. Tesco gained 19.8%;
+Albertsons lost 37.0%. This report covers food inflation, the price wars, the discounters,
+margins, results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of Kroger, Albertsons, Tesco, Sainsbury’s, Ahold
+
+food inflation
+1-3%
+
+Delhaize, Carrefour and Jerónimo Martins closed on Tuesday 3.1% below the end of 2025, against
+gains of 11.7% for the Stoxx Europe 600 and 8.0% for the S&P 500. Food inflation is the reason the
+year was hard: it fell to 1.5% in Britain, 1.4% in the euro area and 0.5% in Poland in November, so
+supermarkets could no longer grow on price. Like-for-like sales slowed to between −1.8% and +1.5%
+at five of the seven, and the differences came from share: Tesco matched Aldi’s prices, raised its profit
+guide and bought back more stock, while Albertsons withdrew its outlook and Carrefour cut its own
+after riots in France. This was a year for the grocer with scale, not for the grocer with debt or a weak
+home market. We prefer Kroger and Ahold Delhaize at about 13 times earnings; Tesco has earned its
+18 times.
+Seven grocers, equal
+weight, YTD to 29 Dec
+
+−3.1%
+Stoxx 600 +11.7%; S&P
+500 +8.0%
+
+Tesco, YTD to 29 Dec
+
++19.8%
+529.2p; guide raised to
+£3.15-3.30bn
+
+Albertsons, YTD to 29
+Dec
+
+UK food inflation,
+November
+
+−37.0%
+
+1.5%
+
+$10.82; outlook withdrawn
+13 Oct
+
+ONS; 4.5% in December
+2025
+
+basket −3.1%,
+Stoxx +11.7%
+
+Kroger, Ahold
+≈13x
+
+Exhibit 1. Seven supermarket groups in 2026, in local currency (31 December 2025 = 100); the basket relative to the
+Stoxx Europe 600 below (points)
+STOXX 600 112
+
+SEVEN GROCERS 97
+
+TESCO 120
+
+Tesco +19.8%:
+the only winner
+with size
+
+ALBERTSONS 63
+120
+120
+112
+
+100
+97
+80
+63
+
+60
+10
+
+Basket minus Stoxx 600 (points)
+
+0
+−10
+
+basket 14.8 pts
+behind Stoxx
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (KR, ACI, TSCO.L, SBRY.L, AD.AS, CA.PA, JMT.LS, ^STOXX), 31 December 2025 to 29 December
+2026. The basket is the equal-weighted average of the seven rebased prices. Price returns in local currency. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUPERMARKETS IN 2026
+
+1 OF 6
+
+1.0 A Bad Year to Sell Food
+basket peaked
+in March
+
+What is new since 2026-234, -235 and -329
+
+Our earlier reviews covered the American warehouse clubs, Walmart and the discount chains (2026234, 2026-235, 2026-329); this one covers the traditional supermarkets, and their year was worse. The
+basket was 12% up in mid-March, when investors bought grocers as a shelter in the war sell-off, and
+has fallen since. Only three of the seven are up: Tesco by 19.8%, Kroger by 9.6% and Ahold Delhaize
+by 3.9%. Jerónimo Martins fell 4.2%, Carrefour 6.6%, Sainsbury’s 6.9% and Albertsons 37.0%, to
+6.5% above its low of 16 December. The scale players did better: Costco is up 22.6% and Walmart
+11.8% to Tuesday, from 20.2% and 10.0% at the 14 December closes we used for them. The year
+rewarded size and price leadership and punished balance sheets and weak home markets.
+Exhibit 2. Food retailers and benchmarks, price change YTD to 29 Dec 2026 (%, local currency)
+Ocado
+Marks & Spencer
+Costco
+Tesco
+US staples (XLP)
+Walmart
+Stoxx Europe 600
+FTSE 100
+Kroger
+S&P 500
+Ahold Delhaize
+Jerónimo Martins
+Carrefour
+Sainsbury’s
+Dino Polska
+Albertsons
+
++28.6%
++27.6%
++22.6%
++19.8%
++14.9%
++11.8%
++11.7%
++10.2%
++9.6%
++8.0%
++3.9%
+
+Costco +22.6%,
+Walmart +11.8%
+Tesco near the
+top, Albertsons
+at the bottom
+
+−4.2%
+−6.6%
+−6.9%
+−7.7%
+−37.0%
+
+−40.0%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Source: Yahoo Finance closes, 31 December 2025 (the last 2025 session) to 29 December 2026. Price returns in local currency; XLP is
+the US consumer staples ETF. Andra Markets arithmetic.
+
+2.0 Food Inflation Went Away
+UK: 5.1% →
+0.9%
+
+And came back a little in November
+
+A grocer’s like-for-like sales are mostly volume plus food inflation, and inflation fell almost
+everywhere. In Britain the ONS food index rose 5.1% in the year to August 2025 and 0.9% in the year
+to October 2026, before ticking up to 1.5% in November. Euro-area food inflation fell from 2.0% in
+April to 0.8% in July and August and was 1.4% in November. Poland had outright food deflation from
+June to October, down to −1.3% in August, which matters for Jerónimo Martins’ Biedronka. America
+is the exception: food-at-home prices rose 3.1% in the year to November, the figure we gave in 2026288, after 1.8% in September; the October index was not published. Worldpanel’s measure of like-forlike grocery prices in Britain was 3.2% in the four weeks to 29 November. Low inflation moved sales
+from price to volume: Biedronka sold about 5% more items in the third quarter and still reported likefor-like sales 1.8% lower.
+
+Poland below
+zero June-Oct
+
+Exhibit 3. Food inflation, January 2025 to November 2026 (% change on a year earlier)
+United States (food at home)
+
+United Kingdom
+
+Euro area
+
+US the only
+market near 3%
+
+Poland
+
+6
+5
+4
+3
+
+3
+2
+
+21
+
+1
+
+0
+
+0
+−1
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: US BLS, CPI food at home (CUUR0000SAF11, not seasonally adjusted; October 2026 not published) via FRED; ONS, CPI food
+and non-alcoholic beverages (D7G8); Eurostat HICP food (CP0110) via FRED for the euro area (19 countries) and Poland. Andra
+Markets arithmetic on index levels.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUPERMARKETS IN 2026
+
+2 OF 6
+
+3.0 America: Kroger Gains, Albertsons Slides
+Kroger adj. EPS
++17% in Q3
+
+ACI −21.6%
+on 23 Jul
+
+Same market, opposite years
+
+Both American grocers had flat sales; only one made more money. Kroger’s identical sales without
+fuel rose 0.1% in the quarter to 7 November, held back by 1.43 points from lower Medicare drug prices
+under the Inflation Reduction Act, but adjusted EPS rose 17% to $1.23 on cost cuts, buybacks, ecommerce (+16%) and retail media (+27%). It raised its 2026 EPS guide to $5.20-5.35 and added a $2
+billion buyback. At its investor update on 20 October the chief executive, Greg Foran, set targets of
+about 3% comparable sales growth in 2029 and 7-11% a year growth in adjusted EPS, and promised a
+self-funded $5 billion of lower prices by 2029. In July it agreed to buy 197 Giant Eagle supermarkets
+for $1.65 billion, which awaits antitrust review.
+Albertsons went the other way. Identical sales fell 0.8% in each of its first two quarters, gross margin
+slipped 0.2 points to 26.8% and adjusted EPS fell to $0.36 from $0.44 in the quarter to 12 September.
+It cut its outlook in July, when the shares fell 21.6% in a day, and on 13 October withdrew it pending a
+review of the whole business, with an investor day in the spring. On 15 December the shares fell
+another 11.2% when Wells Fargo cut them to underweight. Its $8 billion-plus lawsuit against Kroger
+over their failed merger was tried in Delaware in October and awaits a ruling. Third-quarter results on
+12 January are the next test: the shares price in another cut, at 6.0 times the midpoint of the guide it
+withdrew.
+
+$5bn of price
+by 2029
+
+Q3 on 12 Jan
+
+Exhibit A. Latest results: sales growth, margins and guidance
+
+Company
+
+Period
+
+LFL sales Profit
+
+Margin Guidance
+
+Kroger
+
+Q3
+
++0.1% adj. EPS +17%
+
+3.2% EPS $5.20-5.35, raised
+
+Albertsons
+
+Q2
+
+−0.8% adj. EPS −18%
+
+4.1% withdrawn 13 Oct
+
+Tesco
+
+H1
+
++1.0% adj. op. profit +6.3%
+
+5.3% £3.15-3.30bn, raised
+
+Sainsbury’s
+
+H1
+
++1.9% und. op. profit +3.6%
+
+3.8% £1,025-1,065m
+
+Ahold Delhaize
+
+Q3
+
++1.2% und. EPS +1.4%
+
+4.1% EPS up low single digits, cut
+
+Carrefour
+
+Q3
+
++2.3% H1 adj. EPS +20%
+
+Jerónimo Martins
+
+9M
+
+−0.4% EBITDA +7.6%
+
+EPS stable to slightly up, cut
+7.0% reiterated
+
+Sources: Kroger and Albertsons Forms 8-K (3 December and 13 October 2026); Tesco and Sainsbury’s interim results (8 and 22 October
+2026, RNS); Ahold Delhaize Q3 release (4 November 2026); Carrefour Q3 sales and H1 results (20 October and 23 July 2026); Jerónimo
+Martins 9M results (28 October 2026). LFL excludes fuel; Jerónimo Martins LFL is Biedronka’s. Margins on each company’s own
+adjusted basis (Kroger FIFO operating profit; Albertsons and Jerónimo Martins EBITDA; others operating profit), so not strictly
+comparable.
+
+4.0 Britain: Tesco Wins the Price War
+guide raised
+to £3.15-3.30bn
+
+Lidl 8.5%,
+from 8.1%
+
+Aldi Price Match, 28% share
+
+Tesco did what the others could not: it held prices against the discounters and still grew profit. In the
+half to 29 August UK like-for-like sales rose 1.5%, food 2.4%, and adjusted operating profit 6.3% to
+£1.78 billion; adjusted diluted EPS 12.2%, helped by buybacks. It matches Aldi on about 700 products
+and uses Clubcard prices to keep shoppers, and it raised its profit guide to £3.15-3.30 billion and its
+buyback to £950 million. On 30 October it agreed to sell its Czech and Slovak stores to Ahold
+Delhaize for an enterprise value of €1.7 billion, most of the proceeds to go to further buybacks.
+Worldpanel puts its share at 28.0% in the 12 weeks to 29 November, with sales up 1.3%. Sainsbury’s
+slowed: its like-for-like sales growth fell from 4.8% a year earlier to 2.3% and then 1.2% in its second
+quarter, and it admits it is ‘inflating behind the market’ to protect volume. It is selling Argos for at least
+£120 million; the deal should complete in February.
+The discounters split. Lidl was the only store grocer to gain share, to 8.5% from 8.1%, with sales up
+6.4%; Aldi grew just 0.6% and its share slipped to 10.4%, a sign that Tesco’s price matching works.
+Ocado grew fastest for another quarter, and online took 13.2% of the market, the most since July 2021.
+Sainsbury’s sales grew 0.5%, behind the market’s 1.6%, and Asda, at 11.2%, kept losing ground. The
+FT reported in October that Sainsbury’s had held talks about combining with Morrisons; neither
+company has confirmed a deal. In a market growing 1.6% a year, a grocer that does not take share does
+not grow.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUPERMARKETS IN 2026
+
+3 OF 6
+
+£950m buyback
+
+Exhibit 4. British grocers: take-home sales growth in the 12 weeks to 29 November 2026 (%)
+
++6.4%
+
+Lidl
+Waitrose
+
++2.0%
+
+Morrisons
+
++1.8%
++1.3%
+
+Tesco
+
++0.6%
+
+Aldi
+
++0.5%
+
+Sainsbury’s
+Co-op
+
+Lidl and Ocado
+took the share
+
++13.0%
+
+Ocado
+
++0.2%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
++10.0%
+
++12.0%
+
++14.0%
+
+Source: Worldpanel by Numerator, Great Britain grocery market share, 12 weeks to 29 November 2026, as published in its press release
+of December 2026 and reported by the trade press. Asda and Iceland growth not given.
+
+5.0 Continental Europe: Three Different Problems
+Ahold: cyber
+hit €75-100m
+
+Cyber attack, riots, deflation
+
+Ahold Delhaize’s comparable sales rose 1.2% in the third quarter, only 0.5% in America, where SNAP
+benefit changes, a cyclospora recall, falling egg prices and the IRA took about 2.1 points off growth.
+An October cyber incident will cost €200-250 million of fourth-quarter sales and €75-100 million of
+operating income, so it cut its 2026 EPS growth guide to low single digits, yet the shares rose 6.6% on
+the day because it kept the margin close to 4% and promised a €1 billion buyback for 2027.
+Carrefour’s like-for-like sales grew 2.3%, but unrest in France led it to cut its profit and cash guidance
+on 20 October and the shares fell 13.8% the next day and have not recovered. Jerónimo Martins has the
+opposite problem to its peers: prices in Poland stopped rising. Biedronka’s like-for-like sales fell 1.8%
+in the third quarter on 0.8% food inflation over nine months, net profit fell 14.5%, and growth came
+from Portugal and from Ara in Colombia, up 11.0%.
+
+Carrefour
+−13.8% on 21 Oct
+
+Exhibit 5. Latest like-for-like sales growth by company and banner (%, excluding fuel)
+
+Biedronka LFL
+−1.8% in Q3
+
+Carrefour
+
++2.3%
+
+Ahold Delhaize Europe
+
++2.1%
++1.5%
+
+Tesco UK (H1)
+
++1.2%
+
+Sainsbury’s (Q2)
+
++0.5%
+
+Ahold Delhaize US
+
++0.1%
+
+Kroger
+
+0.0%
+
+Pingo Doce
+−0.8%
+
+Albertsons
+Biedronka
+
+Poland and
+the US weakest
+
++11.0%
+
+Ara (Colombia)
+
+−1.8%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
++10.0%
+
++12.0%
+
+Sources: company releases as in Exhibit A. Latest reported quarter: Kroger Q3 (identical sales), Albertsons Q2 (identical sales), Tesco
+and Sainsbury’s Q2 of the financial year, Ahold Delhaize and Carrefour Q3 (comparable or LFL), Jerónimo Martins Q3 by banner.
+
+6.0 Margins and What the Market Paid For
+cuts cost
+more than
+raises paid
+
+Guidance moved the shares
+
+Margins held better than sales. Kroger’s gross margin was 22.7% against 22.8%, Tesco’s operating
+margin rose to 5.3% and Ahold’s stayed at 4.1%, because all three paid for lower prices with cost
+savings, own-label sales and retail media. Albertsons, which lost 0.2 points of gross margin and 0.4
+points of EBITDA margin, is the exception that shows what happens when savings run out. The market
+reacted to guidance, not to sales: every big fall came from a cut to the outlook or a downgrade, and the
+biggest rises came when Ahold and Tesco kept or raised their targets. Investors are paying for
+confidence in next year’s profit, not this quarter’s sales.
+The growth that is left is online and in advertising. Kroger’s e-commerce sales rose 16% and its retail
+media 27% in the third quarter; Albertsons’ digital sales rose 11%; Tesco’s UK online sales rose 8.4%
+in the half and its rapid-delivery Whoosh service about 37%; Carrefour’s e-commerce grew 18%.
+Online takes 13.2% of British grocery spending. These lines cost money to build but carry advertising
+income with them, and they are where the cost of the price cuts is being recovered.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUPERMARKETS IN 2026
+
+4 OF 6
+
+online and ads:
+the growth left
+
+Exhibit 6. Share-price change on the first session after results and other news in 2026 (%)
++11.6%
+
+Ahold: FY2025 results (11 Feb)
++6.6%
+
+Ahold: Q3, cyber hit (4 Nov)
+Albertsons: Q2, outlook out (13 Oct)
+
++1.4%
+
+Kroger: Q3, EPS guide up (3 Dec)
+
++1.2%
+−2.2%
+
+Sainsbury’s: H1 (22 Oct)
+
+−4.8%
+
+Carrefour: H1 (24 Jul)
+−8.4%
+
+Kroger: Q1 (18 Jun)
+
+−11.2%
+
+Albertsons: downgrade (15 Dec)
+
+−13.8%
+
+Carrefour: guide cut (21 Oct)
+Albertsons: Q1, outlook cut (23 Jul)
+
+Albertsons and
+Carrefour: cuts
+
++5.2%
+
+Tesco: H1, guide up (8 Oct)
+
+−21.6%
+
+−25.0% −20.0% −15.0% −10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0% +15.0%
+
+Source: Yahoo Finance closes (local currency), change on the first trading session after each release; release dates from the companies.
+The Albertsons downgrade on 15 December is as reported by the financial press.
+
+7.0 Valuation
+Walmart 43x,
+grocers 6-18x
+
+Cheap for a reason, except two
+
+The supermarkets are cheap next to the scale retailers. Walmart trades at about 43 times earnings and
+Costco at about 47 times on the figures of our December reviews (2026-234, 2026-235); none of the
+seven is above 18 times. Tesco has re-rated to 18.2 times its 2025/26 EPS of 29.0p, which is about
+what a 28%-share grocer growing EPS at 10% a year is worth. Kroger at 13.0 times the midpoint of its
+2026 guide and Ahold at 13.6 times 2025 EPS are on the same multiple as Sainsbury’s, with better
+growth. Albertsons at 6.0 times and Carrefour at a 7.3% yield are priced for further cuts; a yield that
+high says the market doubts the dividend. Jerónimo Martins is the dearest, at about 22 times its ninemonth EPS annualised. The cheap ones are cheap because their earnings are falling.
+The year’s deals put a price on stores. Ahold Delhaize is paying an enterprise value of €1.7 billion,
+about £1.5 billion, for Tesco’s Czech and Slovak business, which had sales of £2.9 billion: about
+half a year’s sales. Kroger is paying $1.65 billion for 197 Giant Eagle supermarkets and 11
+pharmacies, about $8 million a store, and Sainsbury’s is selling Argos for at least £120 million.
+Albertsons’ whole equity is worth $5.1 billion. If the review ends in a sale of stores or of the company,
+that price is low; the risk is that its debt and its lawsuit keep buyers away.
+
+Carrefour
+yields 7.3%
+CZ/SK sale ≈
+0.5x sales
+
+Exhibit B. Valuation at the close of 29 December 2026
+
+Price
+
+YTD to 29 Dec
+
+P/E EPS basis
+
+Yield
+
+Kroger
+
+$68.46
+
++9.6%
+
+13.0x 2026 guide midpoint, $5.275
+
+2.3%
+
+Albertsons
+
+$10.82
+
+−37.0%
+
+6.0x withdrawn guide midpoint, $1.80
+
+6.3%
+
+Tesco
+
+529.2p
+
++19.8%
+
+18.2x 2025/26 adj. diluted, 29.0p
+
+2.7%
+
+Sainsbury’s
+
+302.5p
+
+−6.9%
+
+13.6x 2025/26 underlying, 22.3p
+
+4.5%
+
+Ahold Delhaize
+
+€36.24
+
++3.9%
+
+13.6x 2025 underlying diluted, €2.67
+
+3.4%
+
+Carrefour
+
+€13.29
+
+−6.6%
+
+n/a 2025 adjusted EPS not found
+
+7.3%
+
+Jerónimo Martins
+
+€19.40
+
+−4.2%
+
+22.0x 9M 2026 EPS ×4/3, €0.88
+
+3.3%
+
+Sources: Yahoo Finance closes; EPS and dividends from the company releases cited in Exhibit A and full-year 2025 reports. Yields on the
+last full-year dividend (Kroger and Albertsons on the current quarterly rate, annualised; Jerónimo Martins on dividends paid in 2026 per
+share; Carrefour on €0.97, as reported in the press). Andra Markets arithmetic.
+
+8.0 Our Reading
+prefer KR
+and AD
+
+Prefer scale and buybacks
+
+Low food inflation is the new normal for 2027 in Europe, and supermarkets will have to grow on
+volume and costs. That favours the large, cost-cutting grocers that buy back stock. We prefer Kroger, at
+13 times earnings with a clear cost plan, a $2 billion buyback and a merger lawsuit that could cost it
+money but not its strategy, and Ahold Delhaize, at 13.6 times with a 3.4% yield, a €1 billion buyback
+and the Czech and Slovak stores coming. Tesco is the best operator, but at 18 times the good news is
+priced. We would wait on Albertsons until its review and on Carrefour until France calms. The risk is a
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUPERMARKETS IN 2026
+
+5 OF 6
+
+risk: a real
+price war
+
+real price war: if Kroger’s $5 billion of price cuts or Tesco’s Aldi matching prompt the discounters to
+answer, margins would fall everywhere at once.
+What would change our mind is January’s trading. If Tesco and Sainsbury’s report Christmas like-forlike sales above 2% and hold their guides, the British grocers can keep growing on volume; if
+Albertsons reports sales falling faster than 1%, the American price war is spreading. We would rather
+own the grocer that can cut prices than the one that has to.
+
+Poland: the
+longer wait
+
+Jerónimo Martins is the one we would watch for a turn rather than buy now. Polish food prices rose
+again in November, by 0.5% on a year earlier, after five months of deflation, and Biedronka is still
+winning volume. If food inflation in Poland returns to 2-3% in 2027, like-for-like sales turn positive
+with no price investment; until then the shares, at about 22 times earnings, already pay for that
+recovery. In every market this year, the grocer’s fate was set by the inflation rate it could not control
+and the share it could.
+Exhibit C. What to watch
+
+When
+
+Event
+
+Why it matters
+
+8 Jan 2027
+
+Sainsbury’s Q3 and Christmas trading
+
+whether LFL growth stays above 1%
+
+12 Jan 2027
+
+Albertsons Q3 results
+
+first figures since the outlook was pulled
+
+14 Jan 2027
+
+Tesco Q3 and Christmas trading
+
+share against Lidl; the profit guide
+
+Jan 2027
+
+US and UK food CPI for December
+
+whether the November uptick lasts
+
+Feb 2027
+
+Ahold Delhaize and Carrefour full-year results
+
+2027 guides after the cuts
+
+Feb 2027
+
+Sainsbury’s completes the Argos sale
+
+a food-only Sainsbury’s
+
+17 Mar 2027
+
+Jerónimo Martins full-year results
+
+Biedronka LFL and 2027 margin
+
+Spring 2027
+
+Albertsons investor day; Delaware ruling
+
+the result of its review; damages from Kroger
+
+2027
+
+antitrust review of Kroger’s Giant Eagle deal
+
+Kroger’s first deal since the failed merger
+
+H2 2027
+
+Ahold completes Tesco CZ/SK purchase
+
+proceeds go to Tesco’s buyback
+
+Sources: Albertsons (12 January date as listed by StockTitan and MarketScreener), Jerónimo Martins financial calendar; the Sainsbury’s
+and Tesco dates are as reported by IG and Admirals and not confirmed by the companies; other months follow each company’s usual
+calendar.
+
+reading: cheaper food ended the easy growth. scale won. prefer kroger
+and ahold delhaize at about 13x; tesco has earned its 18x; wait on
+albertsons and carrefour
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance daily closes in local currency from 31 December 2025 to 29 December 2026; YTD figures
+run from the close of 31 December 2025 to the close of 29 December 2026. The basket is an equal-weighted average of the seven
+rebased prices. Company figures are from Kroger’s and Albertsons’ Forms 8-K and 10-Q on SEC EDGAR, Tesco’s and Sainsbury’s
+RNS announcements, and the releases of Ahold Delhaize, Carrefour and Jerónimo Martins. Food inflation is from the BLS and
+Eurostat (via FRED) and the ONS. Multiples and yields are Andra Markets arithmetic. Secondary: Worldpanel market shares and
+growth, as reported in the trade press; the Wells Fargo downgrade, the Albertsons-Kroger trial, the Morrisons talks, Carrefour’s 2025
+dividend, the reason given for Kroger’s fall on 18 June and the January results dates of Tesco and Sainsbury’s, all from the press. Data
+as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Kroger; Albertsons (SEC EDGAR, Forms 8-K and 10-Q); Tesco; Sainsbury’s (RNS via Investegate); Ahold
+Delhaize; Carrefour; Jerónimo Martins; BLS, Eurostat and FRED; ONS; Worldpanel by Numerator; Grocery Dive; Yahoo Finance;
+Andra Markets 2026-234, 2026-235, 2026-288 and 2026-329.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+SUPERMARKETS IN 2026
+
+6 OF 6
+
+Christmas trading
+in two weeks

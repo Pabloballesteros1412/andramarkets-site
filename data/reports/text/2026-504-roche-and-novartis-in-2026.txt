@@ -1,0 +1,866 @@
+Andra Markets · Global Markets Research
+Equities · Swiss Pharmaceuticals
+
+Thematic Research
+
+Report No. 2026-504 · Wednesday, 30 December 2026
+
+Company Review · Roche and Novartis, closes of Tuesday 29 December
+
+Roche and Novartis in 2026:
+One Paid for Its Launches, the
+Other for Its Bridge
+Basel’s two drugmakers end the year near their highs: Roche up 24.4% in francs, at a
+record on 28 December, and Novartis up 19.3%, 3.7% below its November peak. Roche
+grew on medicines it already sells and added launches in breast cancer and lupus;
+Novartis grew through the largest patent losses in its history and paid for three late-stage
+failures. This report covers the pipelines, obesity, the US price deals and tariffs, patent
+expiries, results, buybacks and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Roche’s participation certificate closed at CHF 408.40 on Tuesday, 24.4%
+
+generics: −12 pts
+at Novartis
+
+above the end of 2025, and Novartis at CHF 130.72, up 19.3%, against 13.9% for the SMI. Both have
+gained since our SMI review (2026-291) a week ago, Roche 1.1% and Novartis 2.8%, despite
+Novartis’s failed ianalumab trial on 21 December. The two years look alike on the surface: sales up
+about 6% at constant currencies at Roche and a raised profit guide at Novartis, both exempt from the
+Section 232 tariff after their December 2025 price deals. Underneath they differ. Roche’s five biggest
+growth drivers grew 12% and its old biosimilar-hit brands shrank only CHF 0.4 billion, while Novartis
+lost 12 points of growth to generics in nine months, chiefly Entresto, and wrote down $1.9 billion on a
+$12 billion acquisition. Roche earned its re-rating; Novartis is paid for a bridge it has mostly built. We
+prefer Novartis at 17 times core earnings to Roche at 21 times.
+Roche (ROP), 2026 to 29
+Dec
+
+Novartis, 2026 to 29 Dec
+
++19.3%
+
++24.4%
+CHF 408.40; record close
+28 Dec
+
+CHF 130.72; −3.7% from
+16 Nov high
+
+Novartis generic erosion,
+9M
+
+Novartis sales CAGR,
+2026–31
+
+−12 pts
+
++5%
+
+volume +14 pts; sales 0%
+at cc
+
+cc; core margin 40%+ by
+2029
+
+Roche +24.4%,
+NVS +19.3%
+
+17x v 21x
+
+Exhibit 1. Roche, Novartis and the SMI in 2026, in francs (30 December 2025 = 100); Roche relative to Novartis
+below (%)
+SMI 114
+
+ROCHE 124
+
+Roche a record
+on 28 Dec
+
+NOVARTIS 119
+124
+
+120
+119
+114
+
+110
+100
+90
+
+Roche relative to Novartis (%)
+
+0
+
+Roche behind by
+13.8% in March
+
+−10
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes on SIX Swiss Exchange (ROP.SW, NOVN.SW, ^SSMI), 30 December 2025, the last 2025 session, to 29
+December 2026. Price returns. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROCHE AND NOVARTIS IN 2026
+
+1 OF 6
+
+1.0 Two Good Years, Arrived at Differently
+NVS led to
+September
+
+What changed since 2026-291
+
+The two shares swapped the lead. Novartis held up better in the war sell-off: on 20 March, when the
+SMI made its low for the year, it was still 5.5% up while Roche was 8.3% down. Roche then outran it,
+rising 36% from that low, on a strong first half (+5.1% on results day) and a run of approvals, and
+closed at a record CHF 412.30 on 28 December. Novartis peaked on 16 November and has given back
+3.7%, most of it on pipeline news: −10.9% on 8 September when del-desiran failed, −3.2% on its midterm guide on 19 November and −2.2% on 21 December when ianalumab missed in first-line immune
+thrombocytopenia. In dollars the gains are smaller: the dollar gained 9.2% against the franc this year,
+so the Novartis ADR is up 9.6% and Roche’s 14.5%, against 25.7% for Eli Lilly (2026-281). Since our
+SMI review closed on 21 December, Roche has added 1.1%, Novartis 2.8% and the index 2.0%.
+Exhibit 2. Roche’s twenty best-selling medicines: sales growth in the first nine months of 2026 at constant exchange
+rates (%)
+
+Columvi (327)
+Enspryng (319)
+Polivy (1,302)
+Xolair (2,521)
+Phesgo (2,064)
+Evrysdi (1,470)
+Hemlibra (3,750)
+Vabysmo (3,196)
+Ocrevus (5,317)
+Gazyva (751)
+Alecensa (1,213)
+Activase (830)
+Tecentriq (2,615)
+MabThera (919)
+Perjeta (2,040)
+Kadcyla (1,339)
+Actemra (1,621)
+Herceptin (695)
+Avastin (639)
+Pulmozyme (303)
+
++67%
++28%
++24%
++20%
++18%
++18%
+
+since 21 Dec:
+ROP +1.1%,
+NOVN +2.8%
+new brands +1067%;
+old ones −8 to
+−12%
+
++12%
++10%
++7%
++7%
++6%
++6%
++5%
++3%
+−8%
+−9%
+−10%
+−12%
+−12%
+−12%
+
+−20%
+
+0%
+
++20%
+
++40%
+
++60%
+
+Source: Roche, nine-month sales release, 22 October 2026 (top 20 best-selling pharmaceuticals). Sales in CHF million in brackets.
+Products with expired patents or biosimilar competition at the bottom.
+
+2.0 Roche: Launches on Top of Growth
+Wilserdly,
+23 Nov
+
+Diagnostics
++4% at CER
+
+Breast cancer, lupus, MS
+
+Roche’s sales rose 6% at constant exchange rates in nine months to CHF 46.5 billion, and 7% in the
+third quarter. Its top five growth drivers, Xolair, Hemlibra, Ocrevus, Phesgo and Vabysmo, sold CHF
+16.8 billion, up 12%, while the products with expired patents lost only CHF 0.4 billion. The launches
+came late in the year. The FDA approved Wilserdly (giredestrant) on 23 November as an adjuvant pill
+for early ER-positive breast cancer, the first new endocrine therapy in that setting in over twenty years,
+and Gazyva for membranous nephropathy on 16 November and for systemic lupus on 4 December;
+Europe followed for lupus on 21 December. Next is multiple sclerosis: fenebrutinib, which cut relapses
+by 51% and 58% against teriflunomide and slowed disability in primary progressive disease, is under
+priority review in both forms. It would compete with Ocrevus, Roche’s largest drug, and with
+Novartis’s remibrutinib.
+The fifth of Roche that is not medicine grew more slowly. Diagnostics sales rose 4% at constant rates
+in nine months to CHF 10.3 billion, flat in francs: North America grew 9%, while Asia-Pacific fell 4%
+as China’s pricing reforms cut what hospitals pay for tests. The division is adding newer products, the
+Axelios 1 sequencing platform launched in the first half, FDA clearance for the Elecsys pTau217
+Alzheimer’s blood test in August and an agreement to buy PathAI for digital pathology. Diagnostics
+dilutes Roche’s growth but steadies it: it has no patents to lose, it is less exposed to US drug-pricing
+rules, and its installed base of more than 4,500 cobas instruments in the United States gives new tests
+such as pTau217 a ready market, and Roche says the blood test can be run on it with the same cut-offs
+in primary and specialty care.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROCHE AND NOVARTIS IN 2026
+
+2 OF 6
+
+Gazyva: SLE
+4 Dec; EU 21 Dec
+
+Exhibit A. Roche’s regulatory calendar: decided in 2026 and due in 2027
+
+Medicine
+
+Indication
+
+Status
+
+Data
+
+Wilserdly
+(giredestrant)
+
+early ER+ breast cancer
+
+US approved 23 Nov
+
+lidERA phase III
+
+Gazyva
+
+lupus (SLE); membranous
+nephropathy
+
+US 4 Dec, 16 Nov; EU SLE 21
+Dec
+
+phase III
+
+Tecentriq
+
+adjuvant dMMR colon cancer
+
+US approved Oct
+
+ATOMIC: −50% risk
+
+Enspryng
+
+thyroid eye disease; MOGAD
+
+US TED Oct; MOGAD priority
+review
+
+relapses −68%
+
+Fenebrutinib
+
+relapsing and progressive MS
+
+US priority review since 30 Sep
+
+relapses −51%,
+−58%
+
+Vamikibart
+
+uveitic macular edema
+
+US decision by July 2027
+
+MEERKAT,
+SANDCAT
+
+Sources: Roche media releases of 30 September, 16 and 23 November, 4 and 21 December 2026, and nine-month release of 22 October
+2026. Approval months as stated by Roche.
+
+3.0 Novartis: Growing Through the Cliff
+Entresto
+−$2.8bn in 9M
+
+Entresto out, Kisqali in
+
+Novartis set itself the harder year. Entresto lost US exclusivity in July 2025, and in the nine months its
+sales fell 44% to $3.65 billion; Promacta and Tasigna lost two-thirds and half. Generic competition
+took 12 percentage points off growth, volume added 14 and price took 2, so sales were flat at constant
+currencies at $42.0 billion. In the third quarter the replacements won: sales rose 4%, Kisqali 37%,
+Kesimpta 22%, Scemblix 67% and Leqvio 63%, the core margin reached 41.6% and the full-year
+profit guide was raised to growth. The pipeline had a harder year. Pelacarsen failed its heart-outcomes
+trial on 4 September, del-desiran, bought with Avidity for $12.0 billion, missed on 8 September and
+cost a $1.9 billion impairment, and ianalumab missed in first-line ITP on 21 December, six days after
+its first approval, in Sjögren’s disease. Remibrutinib carried the other side: positive in multiple
+sclerosis (+6.3% on 1 September) and now guided to $8 billion at peak.
+Exhibit 3. Novartis: change in sales by brand, first nine months of 2026 against 2025 ($ million)
+Kisqali
+Kesimpta
+Scemblix
+Pluvicto
+Leqvio
+Cosentyx
+Fabhalta
+Rhapsido
+Xolair
+Tasigna
+Promacta
+Entresto
+
+Entresto alone
+= Kisqali +
+Kesimpta
++ Leqvio
+
++1,570
++874
++694
++578
++575
++386
++281
++202
+−278
+−487
+−905
+−2,844
+
+−3,000
+
+−2,000
+
+−1,000
+
+0
+
++1,000
+
++2,000
+
+Source: Novartis, third-quarter and nine-month 2026 interim report (Form 6-K, 27 October 2026), net sales of the top 20 brands.
+Rhapsido launched in 2025 (prior-year sales not meaningful). Andra Markets arithmetic.
+
+Exhibit B. Novartis: estimated loss of exclusivity for its key brands (year of expiry)
+
+Change US
+
+Brand
+
+9M 2026 sales
+
+Entresto
+
+$3,651m
+
+−44% expired July 2025
+
+2026 (RDP)
+
+Cosentyx
+
+$5,247m
+
++8% 2029
+
+2030
+
+Kisqali
+
+$5,032m
+
++45% 2031
+
+2032
+
+Kesimpta
+
+$4,072m
+
++27% 2031
+
+expired, no biosimilar
+
+Mekinist / Tafinlar
+
+$1,644m
+
+−2% 2027 / 2030
+
+2029
+
+Pluvicto, Leqvio, Scemblix
+
+$4,993m
+
++42-78% 2034-2035
+
+EU
+
+2035-2037
+
+Sources: Novartis Form 20-F for 2025 (filed 4 February 2026), intellectual property table: basic patent or regulatory exclusivity,
+whichever lasts longer, as estimated by Novartis; sales from the 6-K of 27 October 2026. Changes in dollars.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROCHE AND NOVARTIS IN 2026
+
+three misses:
+HORIZON,
+HARBOR,
+VAYHIT1
+
+3 OF 6
+
+4.0 Obesity: Roche Bets, Novartis Abstains
+enicepatide
+15.5% at 48 wks
+
+Two phase III drugs, no launch
+
+Roche is the only one of the two in the obesity race. Enicepatide (CT-388), a once-weekly GLP-1/GIP
+drug from the Carmot purchase, is in two phase III weight-management trials, ENITH-1 and ENITH-2,
+and on 22 September cut weight by 15.5% at 48 weeks with no plateau in people with type 2 diabetes,
+where losses are usually smaller; 62% reached normal blood sugar. Petrelintide, the amylin drug
+licensed from Zealand, gave up to 10.7% at 42 weeks on 5 March with vomiting below placebo; Roche
+fell 2.0% that day and Zealand’s shares have lost 49.1% this year. Phase III for petrelintide and a
+combination trial with enicepatide were due to start in the second half of 2026. No Roche obesity drug
+is likely to reach the market before about 2028, by which time Lilly and Novo sell pills (2026-281,
+2026-25). Novartis has said it will not enter late with another GLP-1 or GIP drug. For Roche obesity is
+an option the price barely reflects; for Novartis it is a risk it chose not to take.
+
+Zealand −49%
+
+Exhibit C. Roche’s obesity programmes at the end of 2026
+
+Drug
+
+Mechanism
+
+Stage
+
+Latest result
+
+Next
+
+Enicepatide (CT-388)
+
+GLP-1/GIP,
+weekly
+
+phase III (ENITH-1,
+-2)
+
+−15.5% at 48 wks
+(T2D)
+
+diabetes, CV trials H1
+2027
+
+Petrelintide
+
+amylin, weekly
+
+phase III planned
+
+−10.7% at 42 wks
+
+ZUPREME-2 (T2D)
+data
+
+Enicepatide +
+petrelintide
+
+combination
+
+phase II
+
+none yet
+
+started H2 2026
+(planned)
+
+Sources: Roche media releases of 5 March and 22 September 2026; Zealand share price from Yahoo Finance (ZEAL.CO), 30 December
+2025 to 29 December 2026. Results are trial means at the top dose, efficacy estimand; trials differ in population and are not comparable
+with each other.
+
+5.0 Washington: Price Deals for a Zero Tariff
+0% to Jan 2029
+
+Paid in 2025, booked in 2026
+
+Both companies bought out of the 100% Section 232 duty in the White House round of 19 December
+2025 (2026-182, 2026-299). Genentech’s agreement gives a three-year tariff exemption, puts Xofluza
+on TrumpRx at $50 and lowers Medicaid prices, and rests on a $50 billion US investment plan;
+Novartis says its agreements exclude qualifying imports from Section 232 until January 2029, and that
+no duty has been assessed since the tariff took effect for it on 31 July. The terms are confidential.
+Without them Swiss medicines would pay up to 15%, the cap in the US-Swiss framework (2026-291).
+The stake is large: US medicines sales were 40.2% of Roche’s group sales in nine months and the US
+41.2% of Novartis’s, and Novartis puts pricing at −2 points of growth this year. The tariff is now a
+pricing cost, not a border cost, and both have kept guidance with it.
+Exhibit D. US exposure and the terms of tariff relief
+
+Roche
+
+Novartis
+
+US share of group sales, 9M
+
+40.2% (CHF 18.7bn of 46.5bn)
+
+41.2% ($17.3bn of $42.0bn)
+
+US sales growth, 9M
+
++5% at CER
+
+−4% (Entresto generics)
+
+US pricing agreement
+
+Genentech, 19 Dec 2025
+
+Dec 2025 round; agreements in 2026
+
+Section 232 tariff
+
+exempt for three years
+
+0% until January 2029
+
+US investment pledge
+
+$50bn (Holly Springs, Hillsboro)
+
+$23bn over five years
+
+Sources: Roche nine-month release (22 October 2026); Genentech release, 19 December 2025; Novartis 6-K of 27 October 2026 (Section
+232 note). Novartis’s $23 billion pledge is from its April 2025 announcement as reported in the press (secondary).
+
+6.0 Results, Dividends and Buybacks
+NVS: $4.7bn
+bought back
+
+Novartis returns more
+
+Both guide for growth this year, and both report full-year results and 2027 guidance in late January or
+early February. Roche expects mid-single-digit sales growth and high-single-digit growth in core EPS
+at constant rates; its first-half core EPS rose 9% at CER but fell 2% in francs, and the strong franc is
+the main risk to the reported number. Novartis’s core operating income rose 10% in the third quarter
+and core EPS 9% to $2.46; for the nine months core EPS was $6.85, down 1%. Cash returns differ.
+Roche pays CHF 9.80 a share, its 39th consecutive increase, and does not buy back stock. Novartis
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROCHE AND NOVARTIS IN 2026
+
+4 OF 6
+
+US ≈ 40% of
+sales at both
+
+pays CHF 3.70, its 29th increase, and bought 30.9 million shares for $4.7 billion in nine months, with
+$4.9 billion left of its $10 billion programme. Avidity and the dividend lifted its net debt to $37.4
+billion from $21.9 billion, about 1.7 times core operating income over four quarters.
+
+net debt
+$37.4bn
+
+Exhibit E. Latest results and 2026 guidance
+
+Period
+
+Sales
+
+9M
+
+CHF
+46.5bn
+
+Novartis Q3
+
+$14.5bn
+
++4% cc core EPS $2.46, +8% cc
+
+sales low single digit
+
+Novartis 9M
+
+$42.0bn
+
+0% cc core EPS $6.85, −3% cc
+
+core op. income up low single
+
+Roche
+
+Growth Core profit
+
+2026 guide
+
++6% H1 core EPS CHF 10.85, +9%
+CER CER
+
+sales mid, EPS high single
+digit
+
+Sources: Roche, half-year release (23 July 2026) and nine-month release (22 October 2026; Roche reports profits only half-yearly);
+Novartis, 6-K of 27 October 2026. CER and cc are constant exchange rates.
+
+Exhibit 4. Share-price reaction on the day of results and trial news in 2026 (%)
++6.2%
+
+Novartis: remibrutinib in MS (1 Sep)
+
++5.1%
+
+Roche: half-year results (23 Jul)
++2.6%
+
+Roche: 2025 results (29 Jan)
+
++1.0%
+
+Novartis: Q3 results (27 Oct)
+
++0.6%
+
+Roche: Wilserdly approval (23 Nov)
+−0.2%
+
+Roche: enicepatide phase II (22 Sep)
+
+−1.3%
+
+Novartis: pelacarsen fails (4 Sep)
+Roche: petrelintide phase II (5 Mar)
+
+−2.0%
+
+Novartis: ianalumab ITP miss (21 Dec)
+
+−2.2%
+−3.2%
+
+Novartis: 2031 guide (19 Nov)
+Novartis: del-desiran fails (8 Sep)
+
+misses cost
+more than wins
+paid
+
+−10.9%
+
+−12.5% −10.0% −7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
++2.5%
+
++5.0%
+
++7.5%
+
+Source: Yahoo Finance closes on SIX (ROP.SW, NOVN.SW), change on the day of each release; dates from the companies’ releases. The
+SMI moved by less than 1.6% on each of these days.
+
+7.0 Valuation
+ROP 21.0x,
+NOVN 16.8x
+
+Roche re-rated, Novartis did not
+
+Roche’s rise came mostly from its multiple. At CHF 408.40 it trades at 21.0 times 2025 core EPS of
+CHF 19.46, and at about 19.4 times if this year’s guided growth of about 8% at constant rates comes
+through, with a 2.4% yield. Novartis, at $151.08 for the ADR, trades at 16.8 times its 2025 core EPS of
+$8.98 and 17.0 times the last four quarters, with a 2.8% yield and buybacks worth another 2%. Roche
+is the larger company, about CHF 354 billion against 247 billion. At the end of 2025 the two traded at
+16.9 and 15.4 times the same earnings, so the gap has widened from 1.5 points to 4.2. Roche is now
+priced for launches that have not yet sold; Novartis for a cliff that is mostly behind it.
+Against the rest of big pharma Roche now sits at the sector’s multiple of about 19 to 20 times forward
+earnings (2026-182) and Novartis below it, next to AstraZeneca at about 16 times (2026-299). Both
+trade at a premium to the cliff names, Pfizer and Bristol Myers, at under 10 times, and at a large
+discount to Eli Lilly, whose obesity franchise Roche’s two drugs are chasing. Neither price includes
+much for obesity: Roche’s drugs will not show in sales before about 2028.
+Exhibit F. Valuation at the close of 29 December 2026
+
+Price
+
+2026
+
+Market value
+
+P/E, 2025 core EPS
+
+Yield
+
+Roche (ROP)
+
+CHF 408.40
+
++24.4%
+
+CHF 354bn
+
+21.0x
+
+2.4%
+
+Novartis
+
+CHF 130.72
+
++19.3%
+
+CHF 247bn
+
+16.8x
+
+2.8%
+
+15,106.60
+
++13.9%
+
+SMI
+
+Sources: Yahoo Finance closes (ROP.SW, RO.SW, NOVN.SW, NVS, ^SSMI); share counts: Roche 160.0m bearer shares and 702.6m
+participation certificates, Novartis 1,888.6m shares at 30 September (6-K). Novartis P/E on the ADR in dollars. Yield on the 2026
+dividend. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROCHE AND NOVARTIS IN 2026
+
+5 OF 6
+
+sector ≈ 19-20x
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Late Jan 2027
+
+Roche 2026 results, 2027 outlook, dividend
+
+the 40th increase; franc effect
+
+Early Feb 2027
+
+Novartis Q4, 2027 guide, buyback
+
+growth after Entresto
+
+H1 2027
+
+fenebrutinib FDA decision
+
+Ocrevus and remibrutinib
+
+2027
+
+enicepatide diabetes and CV trials start
+
+Roche’s obesity timeline
+
+20 Jan 2029
+
+MFN tariff exemption ends
+
+zero rate lapses unless renewed
+
+Sources: company releases; Proclamation 11020. Results months follow each company’s usual calendar and are not confirmed; the
+fenebrutinib timing is our estimate from a priority review accepted on 30 September.
+
+8.0 Our Reading
+prefer
+Novartis
+
+what would
+change our mind
+
+Prefer the bridge to the launch
+
+Both companies did what they promised in 2026, but the market paid Roche for it and charged
+Novartis for its misses. We prefer Novartis: its replacement brands already outgrow its losses,
+Entresto’s European exclusivity is the last large hole, it buys back stock and it trades four multiple
+points below Roche. Roche is a fine company at a full price; it needs fenebrutinib, Wilserdly and
+obesity to deliver to justify 21 times. The risks are a stronger franc, which cuts reported earnings at
+both, another Novartis trial failure, and any change to the MFN terms before 2029. A Medicare
+negotiation round that picked Ocrevus, Xolair or Kisqali would hit both; Medicare publishes its next
+list of selected drugs by 1 February.
+Evidence, not price, would change our view. For Roche it would be a 2027 outlook that keeps highsingle-digit core EPS growth through a stronger franc, a fast US launch of Wilserdly and a clean
+fenebrutinib approval in both forms of multiple sclerosis; then 21 times is paid for. For Novartis it
+would be the opposite: a 2027 guide that shows Entresto’s European generics eating more than Kisqali,
+Kesimpta and Scemblix add, or a fourth late-stage failure, would leave it cheap for a reason. Both
+answers arrive within five weeks, in Roche’s results in late January and Novartis’s in early February.
+Until then the franc matters most. Roche reports in francs, and in the first half the strong franc turned
+9% growth in core EPS at constant rates into a 2% fall; the dollar now buys 9.2% more francs than a
+year ago, which would help Roche’s reported 2027 numbers if it holds.
+
+reading: roche earned its re-rating and is priced for its launches.
+novartis is paid for a bridge it has mostly built. prefer novartis at 17x
+to roche at 21x
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes on SIX Swiss Exchange in francs (Roche: the non-voting participation certificate,
+ROP, as in 2026-291), from 30 December 2025, the last 2025 session, to 29 December 2026; returns are price returns. Company
+figures are from Roche’s releases of 29 January, 23 July and 22 October 2026 and its media releases, and from Novartis’s Form 20-F
+for 2025 and Forms 6-K on SEC EDGAR (27 October, 19 November, 15 and 21 December 2026 and earlier). Multiples and market
+values are Andra Markets arithmetic on reported core EPS; Roche’s 2026 figure applies its guided growth at constant rates and is our
+estimate. Secondary: Novartis’s $23 billion US pledge and its stance on obesity (press reports), the confidential terms of the US
+agreements as described in Genentech’s release and the trade press, and Lilly’s and Novo’s positions from 2026-281 and 2026-25.
+Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Roche; Genentech; Novartis (SEC EDGAR, Forms 20-F and 6-K); Zealand Pharma; Yahoo Finance; Federal
+Register; Fierce Pharma; Andra Markets 2026-25, 2026-182, 2026-281, 2026-291, 2026-299 and 2026-368.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ROCHE AND NOVARTIS IN 2026
+
+6 OF 6
+
+risks: franc,
+fenebrutinib

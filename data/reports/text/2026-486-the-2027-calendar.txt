@@ -1,0 +1,989 @@
+Andra Markets · Global Markets Research
+Macro · Rates
+
+Thematic Research
+
+Report No. 2026-486 · Wednesday, 30 December 2026
+
+Outlook · Central-bank meetings, data, elections, earnings, index reviews and Treasury dates for 2027
+
+The Week of 15 March: A
+Calendar for Markets in 2027
+Four central banks decide within two days in March, the day before US government
+funding runs out and weeks after the Treasury reaches its debt limit. This report sets out the
+dates of 2027 from the official calendars, what markets price for each, and the ones we
+think matter most.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. 2027 starts with central banks still tightening. Fed funds futures on Tuesday
+
+$393bn of
+headroom
+
+priced 84% of a quarter-point hike on 27 January and about 60 basis points by the summer; sterling
+swaps price two hikes, euro rates one, the yen curve one or two. The calendar crowds those decisions
+together: the Fed, the Bank of Japan, the ECB and the Bank of England all decide on 17 and 18 March,
+the ECB’s first meeting under Pablo Hernández de Cos, and the stopgap that funds most of Washington
+expires on 19 March. By then the Treasury will probably be at its $41.1 trillion debt limit: headroom
+was $393 billion on 28 December. France votes on 11 and 25 April. We think the dates that move
+markets most in 2027 are the March cluster, the debt-limit X-date in the second half and the French
+run-off, not the monthly data.
+Fed hike priced for 27
+January
+
+Headroom under the debt
+limit
+
+Central-bank decisions,
+17-18 Mar
+
+84%
+
+$393bn
+
+4
+
+fed funds futures, 29 Dec
+
+28 Dec; limit $41.1 trillion
+
+Fed, BoJ, ECB, BoE;
+funding ends 19 Mar
+
+S&P 500, YTD to 29 Dec
+
+four banks,
+two days
+
+France:
+11 and 25
+April
+
++8.0%
+7,393.40; strategists’
+average 8,496
+
+Exhibit 1. What fed funds futures price for 2027: implied average effective rate by month (%), 29 December 2026
+
+≈2.5 hikes
+by July,
+then flat
+
+Implied average rate, 2027 contracts
+4.71%
+
+4.70%
+median dot, end-2027 4.6%
+
+4.60%
+4.50%
+4.40%
+
+no Fed
+meeting in
+December
+
+4.30%
+
+27 Jan: 84% of a hike
+
+4.20%
+effective rate today 4.14%
+
+Jan
+
+Mar
+
+May
+
+Jul
+
+Sep
+
+Nov
+
+Source: CBOT 30-day fed funds futures, January to December 2027 contracts, settlement prices of 29 December 2026 via Yahoo Finance
+(100 minus price); effective fed funds rate from FRED (DFF, 28 December). Median dot from the Federal Reserve’s projections of 9
+December (Andra Markets 2026-154).
+
+1.0 Central Banks Still Hiking
+Jan 84%,
+Mar 75%
+of a hike
+
+What is priced, meeting by meeting
+
+The Federal Reserve meets eight times in 2027, the first on 26 and 27 January, and
+not at all in December: its last meeting is on 16 and 17 November, and the October meeting doubles as
+a review of its strategy. The futures strip is our cleanest read of what is priced. Taking each contract in
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 CALENDAR
+
+1 OF 6
+
+turn, the market sees the effective rate rising from 4.14% to about 4.35% after January, roughly 84% of
+a quarter point, and to about 4.54% after the March meeting, with its new projections. The peak is
+about 4.76% in August, 62 basis points above today, two and a half hikes, before a small easing is
+priced late in the year. That is a little more than the committee’s own median dot of 4.6% for the end of
+2027, so the market is not fighting the Fed, as we wrote after the 9 December hike. On Treasury’s par
+curve the two-year yielded 4.85% on Tuesday and the ten-year 5.07%, up 1.4 and 0.9 percentage points
+this year, a gap of only about 0.2 points.
+
+Lagarde’s
+last: 4 Feb
+
+Europe is a step behind. The ECB decides eight times, from 4 February to 16 December; 4 February is
+Christine Lagarde’s last meeting, and Pablo Hernández de Cos takes over on 8 February, so his first
+decision is on 18 March. The deposit rate is 2.75% and €STR fixed at 2.70% on 29 December; the oneyear AAA euro yield, at 3.00%, prices about one more hike, to 3.00%, which is what we expect in
+March. The Bank of England decides on eight Thursdays, the first on 4 February; its OIS curve on 17
+December priced Bank Rate near 4.6% a year ahead, from 4%, and swaps gave a February hike about
+60%. The Bank of Japan, at 1.5%, holds its first meeting on 21 and 22 January; the one-year JGB
+yields 1.78% and the one-year rate one year ahead about 2.0%, one or two more hikes.
+
+peak ≈4.76%
+in August
+
+BoJ: 1y1y
+2.0%
+
+Exhibit A. Central-bank decision days in 2027, from the official calendars
+
+Month
+
+Fed
+
+ECB
+
+January
+
+27 (Wed)
+
+February
+
+BoJ
+
+BoE
+
+RBA
+
+4 (Thu)*
+
+9 (Tue)
+23 (Tue)
+
+22 (Fri)*
+4 (Thu)
+
+March
+
+17 (Wed)†
+
+18 (Thu)*
+
+18 (Thu)
+
+18 (Thu)
+
+April
+
+28 (Wed)
+
+29 (Thu)
+
+28 (Wed)*
+
+29 (Thu)*
+
+May
+
+4 (Tue)
+
+June
+
+9 (Wed)†
+
+10 (Thu)*
+
+11 (Fri)
+
+17 (Thu)
+
+July
+
+28 (Wed)
+
+22 (Thu)
+
+22 (Thu)*
+
+29 (Thu)*
+
+22 (Tue)
+
+August
+
+10 (Tue)
+
+September
+
+15 (Wed)†
+
+9 (Thu)*
+
+22 (Wed)
+
+October
+
+27 (Wed)‡
+
+28 (Thu)
+
+29 (Fri)*
+
+November
+
+17 (Wed)†
+
+December
+
+none
+
+16 (Thu)*
+
+17 (Fri)
+
+16 (Thu)
+
+28 (Tue)
+
+4 (Thu)*
+
+2 (Tue)
+
+16 (Thu)
+
+14 (Tue)
+
+Sources: Federal Reserve (calendar updated 9 December 2026); ECB Governing Council calendar; Bank of Japan MPM schedule; Bank
+of England MPC dates; Reserve Bank of Australia board schedule. Second day of two-day meetings shown. † Fed projections; * ECB staff
+projections, BoJ Outlook Report or BoE Monetary Policy Report; ‡ Fed meeting with strategy review.
+
+Exhibit 2. Policy-rate changes delivered in 2026 and roughly priced for 2027 (basis points)
+Delivered in 2026
+80
+
+sterling
+prices the
+most
+
+Priced for 2027 (approx.)
+75
+
+75
+
+70
+
+64
+57
+
+60
+50
+
+50
+
+50
+
+40
+30
+
+30
+
+25
+
+20
+10
+0
+
+Fed
+
+ECB
+
+Bank of Japan
+
+Bank of England
+
+Sources: Federal Reserve, ECB, Bank of Japan and Bank of England decisions in 2026. Priced: Fed, December 2027 fed funds future less
+the effective rate; ECB, one-year AAA euro yield (ECB curve) less €STR; BoJ, one-year rate one year ahead from the 1- and 2-year JGB
+yields (Ministry of Finance, 25 Dec) less the policy rate; BoE, one-year OIS forward (Bank of England, 17 Dec) less Bank Rate. Andra
+Markets arithmetic; approximations, not a model.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 CALENDAR
+
+2 OF 6
+
+2.0 The Data Calendar
+8 Jan, then
+13 Jan:
+before the Fed
+
+Jobs, prices and growth
+
+The Bureau of Labor Statistics has fixed its 2027 dates: payrolls on the first Friday of most months,
+starting with December’s report on Friday 8 January, and consumer prices a week or so later, the first
+on 13 January. Both land before the January Fed meeting, and both have mattered more than usual
+since November’s surprise fall in payrolls and the 3.7% inflation print of 10 December. The Bureau of
+Economic Analysis now publishes GDP and personal income and outlays, with the PCE price index the
+Fed targets, on the same morning: the fourth-quarter advance estimate is on 28 January, the day after
+the Fed decides, and the first-quarter estimate on 29 April, the day after the April meeting. Three of the
+year’s GDP releases fall within 48 hours of a Fed decision.
+Exhibit B. US data release dates in 2027 (8:30 a.m. ET)
+
+Month
+
+Payrolls
+
+CPI
+
+GDP estimate and PCE
+
+Fed decision
+
+January
+
+Fri 8 (Dec)
+
+Wed 13 (Dec)
+
+Thu 28: Q4 advance
+
+27
+
+February
+
+Fri 5 (Jan)
+
+Thu 11 (Jan)
+
+Thu 25: Q4 second
+
+March
+
+Fri 5 (Feb)
+
+Wed 10 (Feb)
+
+Wed 31: Q4 third
+
+17
+
+April
+
+Fri 2 (Mar)
+
+Tue 13 (Mar)
+
+Thu 29: Q1 advance
+
+28
+
+May
+
+Fri 7 (Apr)
+
+Wed 12 (Apr)
+
+Thu 27: Q1 second
+
+June
+
+Fri 4 (May)
+
+Thu 10 (May)
+
+Fri 25: Q1 third
+
+9
+
+July
+
+Fri 2 (Jun)
+
+Wed 14 (Jun)
+
+Thu 29: Q2 advance
+
+28
+
+August
+
+Fri 6 (Jul)
+
+Wed 11 (Jul)
+
+Wed 25: Q2 second
+
+September
+
+Fri 3 (Aug)
+
+Tue 14 (Aug)
+
+Thu 30: Q2 third
+
+15
+
+October
+
+Fri 8 (Sep)
+
+Thu 14 (Sep)
+
+Thu 28: Q3 advance
+
+27
+
+November
+
+Fri 5 (Oct)
+
+Wed 10 (Oct)
+
+Wed 24: Q3 second
+
+17
+
+December
+
+Fri 3 (Nov)
+
+Fri 10 (Nov)
+
+Wed 22: Q3 third
+
+GDP and
+PCE on
+the same day
+
+Sources: Bureau of Labor Statistics release schedules for the Employment Situation and the Consumer Price Index, 2027; Bureau of
+Economic Analysis release calendar for 2027 (GDP and personal income and outlays). Reference month in brackets.
+
+payroll days
+0.82% vs
+0.72%
+
+Do the dates move markets? Less than the attention they get. On the eleven payroll days of 2026 the
+S&P 500 moved 0.82% on average, up or down, against 0.72% on days with no US release; on CPI
+days 0.68% and on Fed days 0.61%. The ten-year yield moved most on Fed days, 5.3 basis points
+against 3.6 on ordinary days. Of the ten largest daily moves of 2026 only two came on a US data day,
+the 2.9% fall on CPI day, 10 December, and the 2.6% fall on payrolls day in June, and one on 17
+December, when the ECB and the Bank of England decided. The rest were the Iran war, its ceasefire
+and the AI trade. The calendar tells you when to be ready, not where the risk is.
+
+2 of the 10
+biggest days
+
+Exhibit 3. The ten largest daily moves in the S&P 500 in 2026, and what drove them (%)
++4.7%
+
+23 Nov: Nvidia rebound
+5 Nov: AI sell-off
+20 Nov: Nvidia −14%
+
+−3.7%
++3.2%
+
+17 Dec: ECB and BoE day
+10 Dec: US CPI day
+
+seven of
+ten were
+unscheduled
+
+−4.4%
+
+−2.9%
++2.9%
+
+31 Mar: Brent’s war peak
+−2.6%
+
+5 Jun: US payrolls day
+8 Apr: Iran ceasefire
+
++2.5%
+
+9 Nov
+
++2.4%
+−2.1%
+
+20 Jan
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
++6.0%
+
+Sources: Yahoo Finance closes, 31 December 2025 to 29 December 2026; dates matched to the BLS, Federal Reserve, ECB and Bank of
+England calendars of 2026 and to Andra Markets reports for the unscheduled days (2026-138, 2026-142 and others). Event-day averages
+in the text: Andra Markets arithmetic on 249 sessions, with ten-year yield changes from the US Treasury’s daily par yield curve.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 CALENDAR
+
+3 OF 6
+
+3.0 The Treasury and the Debt Limit
+≈ $200bn
+a month
+
+February to March, then the X-date
+
+The One Big Beautiful Bill Act raised the debt limit by $5 trillion in July 2025, to $41.1 trillion. The
+Treasury’s own daily statement shows how fast that was used: debt subject to the limit was $40.71
+trillion on 28 December, $393 billion below it, against $2.76 trillion of room at the end of 2025.
+Borrowing has run at about $200 billion a month, so the limit binds in February or March, as the
+Bipartisan Policy Center expects; the Treasury then turns to extraordinary measures, which with its
+cash should last six to nine months, putting the X-date in the second half. It comes with a new
+Congress: Democrats take both chambers on 3 January, and the stopgap Trump signed on 12 December
+funds most agencies only to 19 March, so a shutdown fight and a debt-limit fight can merge in the
+same weeks.
+Exhibit 4. Federal debt subject to the statutory limit and the limit itself, month-ends, January 2025 to December
+2026 ($ trillion)
+
+Statutory limit
+
+Debt subject to limit
+
+funding
+ends
+19 March
+$2.76tn of
+room a year
+ago
+
+41.1
+
+41.0
+
+40.7
+
+40.0
+
+39.0
+
+38.0
+
+$393bn left
+
+37.0
+
+36.0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: US Treasury, Daily Treasury Statement, debt subject to limit (Fiscal Data API), last business day of each month; December 2026
+is 28 December. Debt subject to limit is total public debt less debt not subject to it.
+
+refunding:
+3 February
+
+The quarterly refunding is the Treasury’s own calendar. It announces its borrowing estimates on 1
+February and the refunding on 3 February; in November it expected to borrow $800 billion in the first
+quarter and said coupon auction sizes would stay unchanged ‘for the next several quarters’, while the
+seven-year note becomes a quarterly new issue from March. With the limit near, bill supply is the
+variable to watch: once extraordinary measures start, the Treasury runs down its cash and cuts bills,
+which drains less from money markets in the spring and floods them after a deal, when the Treasury
+rebuilds its cash.
+
+4.0 Elections
+brought
+forward a
+week
+
+France is the one that counts
+
+The Élysée confirmed on 23 December that France’s presidential election will be held on Sunday 11
+April, with the run-off on 25 April, a week earlier than the dates set in July so as to avoid the May
+holidays; the decree calling the election is due at the end of January. With France’s ten-year spread
+over Bunds near 144 basis points, wider than Italy’s 107 (Andra Markets 2026-411),
+the run-off is the euro area’s biggest scheduled risk. Nigeria votes first, on 16 January, after INEC
+brought the election forward from February; Kenya votes on 10 August; and on 24 October both
+Switzerland and Argentina hold general elections, Argentina’s without primaries after this month’s
+electoral reform. Italy and Poland must hold parliamentary elections by late 2027, but neither has set a
+date, so we do not list one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 CALENDAR
+
+4 OF 6
+
+Italy and
+Poland: no
+date yet
+
+Exhibit C. Fiscal, political and electoral dates in 2027
+
+Date
+
+Event
+
+What it decides
+
+Source
+
+3 Jan
+
+New US Congress; Democratic majorities
+
+appropriations and the debt
+limit
+
+Andra Markets 2026444
+
+16 Jan
+
+Nigeria: presidential and National
+Assembly
+
+naira and Eurobonds
+
+INEC
+
+1 and 3 Feb
+
+Treasury borrowing estimates; refunding
+
+coupon sizes, buybacks
+
+US Treasury
+
+7-8 Feb
+
+Lagarde leaves; Hernández de Cos at the
+ECB
+
+a new reaction function
+
+European Council
+
+Feb-Mar
+
+Debt limit reached; extraordinary
+measures
+
+bill supply, X-date
+
+Treasury data; BPC*
+
+19 Mar
+
+US stopgap funding expires
+
+a partial shutdown from 20
+Mar
+
+enacted law*
+
+11 and 25
+Apr
+
+France: presidential election, two rounds
+
+OAT spreads, the euro
+
+Élysée
+
+10 Aug
+
+Kenya: general election
+
+shilling and Eurobonds
+
+IEBC*
+
+24 Oct
+
+Switzerland: federal election; Argentina:
+general
+
+franc; peso and bonds
+
+ch.ch; Electoral Code
+
+Sources: as shown; Élysée communiqué of 23 December; INEC election calendar; Swiss Federal Chancellery (ch.ch); Argentina’s
+Electoral Code (fourth Sunday of October). *Secondary or estimated: Bipartisan Policy Center brief of 18 November; IEBC date via the
+Standard; the stopgap’s date via Federal News Network and AP.
+
+5.0 Earnings, Index Reviews and Holidays
+JPMorgan:
+14 Jan
+
+The plumbing of the year
+
+Earnings season opens with JPMorgan Chase on Thursday 14 January, then on 13 April, 13 July and 12
+October. Strategists’ targets for the S&P 500 average 8,496 for the end of 2027 (Andra Markets 2026216), 14.9% above Tuesday’s 7,393.40, a level 5.9% higher than when we wrote, and rest on earnings
+of about $423 a share; the first-quarter season will test them. MSCI has published its four reviews:
+announcements on 9 February, 10 May, 12 August and 11 November, effective 1 March, 28 May, 1
+September and 1 December; the May review moves Greece to developed-market status. S&P’s
+quarterly rebalances take effect after the third Friday of March, June, September and December. FTSE
+Russell, which now reconstitutes its US indexes in June and December, has not yet published its 2027
+dates.
+Exhibit D. Earnings, index and market-structure dates in 2027
+
+Date
+
+Event
+
+Note
+
+1 Jan; 18 Jan; 15 Feb
+
+NYSE closed: New Year, MLK Day,
+Presidents’ Day
+
+US holidays
+
+14 Jan
+
+JPMorgan Chase Q4 2026 results
+
+the season opens
+
+9 Feb / 1 Mar
+
+MSCI February review: announced /
+effective
+
+close of 26 Feb
+
+19 Mar
+
+Quarterly expiry; S&P index rebalance
+
+same day as funding expiry
+
+26 Mar
+
+NYSE closed: Good Friday
+
+Easter; European markets
+also shut
+
+13 Apr; 13 Jul; 12 Oct
+
+JPMorgan Q1, Q2, Q3 results
+
+company IR
+
+10 May / 28 May
+
+MSCI May review: Greece to developed
+
+close of 27 May
+
+31 May; 18 Jun; 5 Jul; 6 Sep; 25
+Nov; 24 Dec
+
+NYSE closed: Memorial Day to Christmas
+
+18 Jun is expiry Friday
+
+12 Aug / 1 Sep
+
+MSCI August review
+
+close of 31 Aug
+
+11 Nov / 1 Dec
+
+MSCI November review
+
+close of 30 Nov
+
+Sources: NYSE holiday calendar 2027-2029; JPMorgan Chase investor relations (18 December and 27 October 2026); MSCI,
+‘Announces the next eight index review dates’, 11 November 2026; S&P Dow Jones Indices methodology (third-Friday rule); FTSE
+Russell (no 2027 schedule published).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 CALENDAR
+
+5 OF 6
+
+Greece to
+developed
+in May
+
+6.0 The Dates That Matter Most
+17-19 Mar:
+the week
+
+Our ranking
+
+We rank the year’s dates by how much they could change prices rather than by how much attention
+they get. The week of 15 March comes first: a Fed meeting with new projections on Wednesday, the
+Bank of Japan, the ECB under its new president and the Bank of England on Thursday, and on Friday
+the end of government funding, a quarterly expiry and S&P’s rebalance, probably with the Treasury
+already using extraordinary measures. If one week of 2027 deserves a hedge booked in advance, it is
+that one. The 27 January Fed decision, the French run-off and the X-date follow.
+Exhibit E. Ten dates for 2027, ranked, with what is priced and our view
+
+Rank Date
+
+Event
+
+What is priced
+
+Our view
+
+1 17-19
+Mar
+
+Fed, BoJ, ECB, BoE; funding
+ends
+
+Fed ≈75% of a hike; ECB
+about one
+
+Fed and ECB both hike
+
+2 27 Jan
+
+First Fed decision of 2027
+
+84% of a hike
+
+hike to 4.25-4.50%
+
+3 25 Apr
+
+French presidential run-off
+
+OAT spread ≈144bp
+
+spread risk into April
+
+4 2H 2027
+
+Debt-limit X-date
+
+no date set yet
+
+deal late, after a scare
+
+5 8 and 13
+Jan
+
+December payrolls and CPI
+
+set the January odds
+
+CPI matters more
+
+6 4 Feb
+
+ECB and BoE; Lagarde’s last
+
+BoE ≈60% hike
+
+BoE hikes, ECB waits
+
+7 3 Feb
+
+Treasury refunding
+
+sizes unchanged
+
+no change; bills fall
+
+8 14 Jan
+
+Earnings season opens
+
+EPS ≈$423 for 2027
+
+banks strong, guidance
+cautious
+
+9 28 Apr
+
+Fed, BoJ; Q1 GDP next day
+
+Fed ≈40% of a hike
+
+BoJ to 1.75%
+
+10 16 Dec
+
+ECB and BoE; no Fed
+meeting
+
+late-year easing priced
+
+rates on hold by then
+
+Sources: official calendars as in Exhibits A to D; pricing from fed funds futures, ECB, Ministry of Finance and Bank of England curves
+(29 December, or the latest published). Ranking and views are Andra Markets judgement, not market prices.
+
+reading: book the week of 15 march now. two fed hikes are priced, the
+debt limit binds within weeks, and france votes in april; the monthly
+data matter less than they look
+Methodology and Source Notes
+Method. Every 2027 date in this report is taken from the calendar of the institution that sets it: the Federal Reserve, ECB, Bank of
+Japan, Bank of England and Reserve Bank of Australia; the BLS and BEA release schedules; the US Treasury’s refunding statement of
+November; the Élysée (France), INEC (Nigeria) and the Swiss Federal Chancellery; NYSE; JPMorgan Chase; and MSCI. Two dates
+follow a published rule rather than a calendar: Argentina’s election (the Electoral Code fixes the fourth Sunday of October) and S&P’s
+rebalances (the third Friday of the quarter’s last month); the June expiry falls on the Juneteenth holiday, and we expect it to move to
+Thursday 17 June. Market data are closes of Tuesday 29 December 2026: fed funds futures and the S&P 500 from Yahoo Finance; the
+two- and ten-year yields (4.85% and 5.07%) from the US Treasury’s daily par yield curve; the effective fed funds rate from FRED (28
+December, the latest); €STR and the AAA curve from the ECB; JGB yields from Japan’s Ministry of Finance (25 December, the latest
+published); and the Bank of England’s OIS curve (17 December, the latest published). Debt figures are from the Daily Treasury
+Statement. Secondary, not checked against a primary source: the Bipartisan Policy Center’s timing of the limit and X-date, Kenya’s
+date (the Standard, citing IEBC), the 19 March funding date (Federal News Network, AP), Argentina’s suspension of primaries
+(Chequeado, La Tercera), Lagarde’s departure date (the European Council confirms only her successor’s start) and the 2026 market
+context drawn from earlier Andra Markets reports. Rankings, odds and calls are our judgement. Data as of 30 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Federal Reserve; ECB; Bank of Japan; Bank of England; Reserve Bank of Australia; Bureau of Labor Statistics;
+Bureau of Economic Analysis; US Treasury (daily par yield curve, Daily Treasury Statement, refunding statement); FRED; Japan
+Ministry of Finance; European Council; Élysée; INEC; Swiss Federal Chancellery; NYSE; JPMorgan Chase; MSCI; S&P Dow Jones
+Indices; FTSE Russell; Yahoo Finance; Bipartisan Policy Center; Federal News Network; AP; the Standard (Kenya); Andra Markets
+2026-61, 2026-154, 2026-216, 2026-274, 2026-275, 2026-276, 2026-381, 2026-411 and 2026-444.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE 2027 CALENDAR
+
+6 OF 6
