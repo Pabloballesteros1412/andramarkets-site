@@ -300,7 +300,7 @@ Owner-approved, 30 Dec 2026, after thirteen rounds (`docs/proposals/home-idea.ht
 
 Seven scenes stand on one fixed stage and the page scrolls under them:
 
-1. **Cover.** "Close the information gap." on one line and "Create a free account", nothing else, over the Earth from space (NASA imagery), low on the screen. Fine dust keeps lifting off its edge.
+1. **Cover.** "Close the information gap." on one line and "Create a free account", nothing else, over the Earth from space (NASA imagery), low on the screen. No dust rises from it: the horizon is one clean line of light under the stars (owner, 31 Dec 2026: the dots over the line had to go).
    - **The opening (owner, 30 Dec 2026: "me gustaba más el halo de luz que se abre desde el centro"; an Earth that came forward from far away was turned down):** the dark, a point of light at the top of the world, and the light running along its edge from the middle to both sides (two soft-edged dark curtains draw apart over the picture); then the stars, the phrase and the header (4.3s the first time in a visit, 2.3s after; none with reduced motion or on a link to a scene). `HOME_BOOT` marks it before the first paint, and it waits until the pictures are decoded. Opacity and transform only: never an animated mask, and nothing heavy (decoding, shaders, films) while it runs.
 2. **Statement.** "Markets pay whoever knows first.", lit word by word by itself, beside the horse (on phones under it).
 3. **Market Map.** The site's own map; scrolling dives from the world to the Strait of Hormuz, where a line draws the ships a day ("In February, 78 ships a day. In March, 3."; IMF PortWatch, `data/home_strait.json`, dated on the page).

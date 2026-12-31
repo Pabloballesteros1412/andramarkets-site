@@ -9,7 +9,7 @@
 .s .pin a{pointer-events:auto!important}
 .w{color:var(--ink-head)!important}
 .tl li span{position:static!important;display:block;opacity:1!important}
-#mo,#am,#hz,#gl,.here,.lv,.sh,.scr{display:none!important}
+#am,#hz,#gl,.here,.lv,.sh,.scr{display:none!important}
 .s img:not([src]){display:none!important}
 .tl li{display:block!important}
 .tl li a{display:block!important}

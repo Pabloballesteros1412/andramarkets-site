@@ -80,9 +80,13 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 /* phone menu */
 .menu-btn{display:none;margin:0;padding:12px 0;border:0;background:none;color:var(--ink);font:400 .8125rem/1 var(--display);letter-spacing:.02em;cursor:pointer}
 .menu-btn:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
-.sheet{position:fixed;inset:0;z-index:19;display:flex;flex-direction:column;justify-content:center;gap:20px;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px));background:#000;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s}
+/* the links stay clear of the bar on any screen: they shrink with its height, sit in the middle of the room left under the
+   bar and, if they still do not fit, scroll behind its black strip (::before) */
+.sheet{position:fixed;inset:0;z-index:19;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;gap:clamp(8px,1.9svh,20px);padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px));background:#000;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s}
 .sheet.open{opacity:1;visibility:visible}
-.sheet a{font-size:2.5rem;font-weight:300;letter-spacing:-.035em;line-height:1.1}
+.sheet::before{content:"";position:sticky;top:0;z-index:1;flex:none;height:72px;background:#000}
+.sheet>*{flex:none}.sheet>a:first-of-type{margin-top:auto}.sheet>.langs{margin-bottom:auto}
+.sheet a{font-size:clamp(1.5rem,4.6svh,2.5rem);font-weight:300;letter-spacing:-.035em;line-height:1.1}
 /* the account link: "Sign in", or "Account" for a signed-in reader (html.signed, set in the head) */
 .acct-in,html.signed .acct-out{display:none}html.signed .acct-in{display:inline}
 @media(min-width:861px){.sheet{display:none}}
@@ -151,8 +155,9 @@ h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
 .langs a[aria-current]{color:var(--ink);text-decoration:underline 1px;text-underline-offset:.45em}
 /* the two small links at the sheet's foot: Contact us and the account */
 .sheet>a:nth-last-of-type(-n+2){font-size:1rem;letter-spacing:.02em;color:var(--ink-2)}
-.sheet>a:nth-last-of-type(2){margin-top:18px}
-.sheet .langs{margin-top:22px;padding-top:10px;border-top:1px solid var(--rule-strong,rgba(242,243,243,.26))}
+.sheet>a:nth-last-of-type(2){margin-top:clamp(6px,1.7svh,18px)}
+.sheet .langs{margin-top:clamp(8px,2svh,22px);padding-top:10px;border-top:1px solid var(--rule-strong,rgba(242,243,243,.26))}
+.sheet>.langs{padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
 .sheet .langs a{font-size:.875rem;font-weight:400;letter-spacing:.02em;line-height:1;min-height:44px}
 /* the one line offered on the English homepage to a reader who chose another language before (assets/lang.js) */
 .lang-hint{margin:26px 0 0;font-size:.875rem;color:var(--ink-2);opacity:0;transition:opacity .6s ease}

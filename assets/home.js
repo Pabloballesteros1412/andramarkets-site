@@ -481,7 +481,6 @@
     F0 = [parseFloat(hs.left) / W, parseFloat(hs.top) / H];
     if (G) G.size();
     if (AM) AM.size();
-    if (LI) LI.size();
     S = -1;
     pos = secs.map(function (s) {
       return [s.offsetTop, s.offsetHeight];
@@ -563,72 +562,6 @@
       last = d;
     }
   }
-  /* the fine dust that keeps lifting off the edge of the world on the cover */
-  var LI = null;
-  (function () {
-    var c = $("#mo"),
-      g = !calm && c.getContext("webgl", { alpha: true, antialias: false, premultipliedAlpha: true });
-    if (!g) return;
-    var n = innerWidth <= 860 ? 1800 : 4500,
-      d = new Float32Array(n * 4),
-      w = 0,
-      h = 0,
-      T1 = 0,
-      U,
-      E;
-    for (var i = 0; i < n * 4; i++) d[i] = Math.random();
-    var me = {
-      size: function () {
-        w = innerWidth;
-        h = c.clientHeight || innerHeight;
-        c.width = w;
-        c.height = h;
-        g.viewport(0, 0, w, h);
-        /* where the edge is in the picture as it is shown: its centre and radius, in heights of the stage */
-        var im = $(".hero .dy img"),
-          nw = im.naturalWidth,
-          nh = im.naturalHeight,
-          tall = nh > nw,
-          s = Math.max(w / nw, h / nh) || 0,
-          oy = (h - nh * s) * (tall ? 0.58 : 0.5),
-          r = ((tall ? 0.5682 : 0.713) * nh * s) / h;
-        E = s && [w / h / 2, ((tall ? 1.219 : 1.4594) * nh * s + oy) / h, r, Math.asin(Math.min(0.98, (w / h / 2 / r) * 1.04))];
-      },
-      draw: function (T) {
-        if (!E) return;
-        if (!T1) T1 = T;
-        g.clearColor(0, 0, 0, 0);
-        g.clear(g.COLOR_BUFFER_BIT);
-        g.uniform4f(U.u, 0, T, 0, 1.2);
-        g.uniform4f(U.e, E[0], E[1], E[2], E[3]);
-        g.uniform1f(U.A_, w / h);
-        g.uniform1f(U.G_, sm(0, 3, T - T1));
-        g.drawArrays(g.POINTS, 0, n);
-      },
-    };
-    compile(
-      g,
-      [
-        [
-          "precision highp float;attribute vec4 r;uniform vec4 u,e;uniform float A_,G_;varying vec4 v;vec3 nz(vec3 p){return vec3(sin(p.y*2.1+p.z*1.3)+sin(p.z*3.7+p.x*1.9),sin(p.z*2.3+p.x*1.7)+sin(p.x*3.1+p.y*2.9),sin(p.x*2.7+p.y*1.1)+sin(p.y*3.3+p.z*2.2));}void main(){float T=u.y,li=fract(r.x+T*(.028+.03*r.z)),s=(r.y*2.-1.);s=s*(.35+.65*abs(s));float th=s*e.w;float up=li*li*(.05+.30*r.w*r.w)*(1.+u.x*.8)+.0015;vec2 o=vec2(e.x+(e.z+up)*sin(th),e.y-(e.z+up)*cos(th));vec3 n=nz(vec3(o*3.1,r.z*5.+T*.11));o+=n.xy*(.001+.055*li);o.x+=li*li*.05;vec2 c_=o-e.xy;float q_=length(c_);o=e.xy+c_/q_*max(q_,e.z+.0008);gl_Position=vec4(o.x/A_*2.-1.,1.-o.y*2.,0.,1.);gl_PointSize=max(1.,u.w*(1.+.5*r.z*r.w));float al=smoothstep(0.,.05,li)*pow(1.-li,1.6)*(.30+.70*r.w)*(.42+.58*exp(-abs(s)*2.4))*(.8+.2*sin(T*1.3+r.z*40.));v=vec4(mix(vec3(.74,.85,1.),vec3(1.),exp(-abs(s)*4.)),al*G_);}",
-          "precision mediump float;varying vec4 v;void main(){vec2 d=gl_PointCoord-.5;float m=(1.-smoothstep(0.,1.,dot(d,d)*4.))*v.a;gl_FragColor=vec4(v.rgb*m,0.);}",
-          ["r"],
-        ],
-      ],
-      function (ps) {
-        U = ps[0];
-        g.useProgram(U.p);
-        g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer());
-        g.bufferData(g.ARRAY_BUFFER, d, g.STATIC_DRAW);
-        g.enableVertexAttribArray(0);
-        g.vertexAttribPointer(0, 4, g.FLOAT, false, 0, 0);
-        g.enable(g.BLEND);
-        g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA);
-        me.size();
-        LI = me;
-      },
-    );
-  })();
   wd.forEach(function (e, i) {
     e.style.transitionDelay = (calm ? 0 : 0.25 + i * 0.14) + "s";
   });
@@ -832,12 +765,10 @@
     done = mov;
     if (play[S] && (!still || (S === 3 && !(lite && fr % 2)) || (S === 5 && tn !== tv))) play[S](pd[S], t, S === 3 && lite ? dt * 2 : dt);
     if (!still) space(sy, !cover);
-    /* the dust takes turns, and waits while a scene is changing */
+    /* the dust is drawn every other frame, and waits while a scene is changing */
     if (!up || cover || t - since < 0.8 || (calm && still)) return;
     if (lite && AM && AM.on()) return;
-    if (fr % 2) {
-      if (AM) AM.draw(calm ? 0 : t, px, py);
-    } else if (S === 0 && LI) LI.draw(t);
+    if (fr % 2 && AM) AM.draw(calm ? 0 : t, px, py);
   }
   /* the opening (assets/home-scenes.css, html.opening): it starts once the Earth is here and decoded, so it never begins half drawn, and it
      moves nothing but opacity and size, which the browser does on its own whatever the page is busy with */
