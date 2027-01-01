@@ -4,7 +4,7 @@
    are layers of one WebGL map, and the page itself writes nothing while the map moves but the scale.
    data.js, beside the page, comes with it (window.MMDATA, tools/page_market_map.py). The lines (lines.js), the
    sea network of the route planner (net.js), the ships (ships.js), the countries with their borders and trade
-   (world.js) and the heat seen from space (heat.js) come later, each when it is first needed. The photographs of
+   (world.js), the heat seen from space (heat.js) and the cameras (cams.js, and Windy's in camw.js) come later, each when it is first needed. The photographs of
    the time machine come from Esri's archive, only when it is opened. */
 (function () {
 "use strict";
@@ -53,6 +53,20 @@ var K={
 var ON={strait:1,refinery:1,lng:1,mine:1,steel:0,port:1,air:1,power:0,coal:0,field:0,plat:0,store:0,fab:1,exch:1,cbank:0,sea:1,pipe:1,rail:1,river:0,ship:0,lane:1,name:1},MK='All';
 var MAIN=['Hormuz','Bosporus','Bab el-Mandeb','Suez Canal','Good Hope','Gibraltar','Dover','Malacca','Taiwan','Panama Canal'];
 var IT=[],PI=[];
+/* -- cameras (owner-approved sketch, 1 Jan 2027: docs/proposals/market-map-cams-src/): public cameras and live streams, each played or
+   fetched from its own source by the reader's browser; only where they are comes with the page (tools/cams_data.py) -- */
+var CAMC='#e58cff',CG='M2 4.5h8.5v7H2zM11.5 7l3-2v6l-3-2z',CK={war:'Conflict',gov:'Government',city:'Cities',sea:'Ports and straits',air:'Airports and launch pads',rail:'Freight rail',fire:'Volcanoes'};
+var CS={yt:{n:'Live streams',o:'Live stream'},
+ windy:{n:'Windy webcams',o:'Webcam',by:'Windy.com',u:function(r){return'https://www.windy.com/webcams/'+r}},
+ tfl:{n:'London',o:'Traffic camera',by:'Transport for London, Open Government Licence',im:function(r){return'https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/'+r+'.jpg'}},
+ nyc:{n:'New York',o:'Traffic camera',by:'New York City Department of Transportation',im:function(r){return'https://webcams.nyctmc.org/api/cameras/'+r+'/image'}},
+ ca:{n:'California',o:'Traffic camera',by:'Caltrans',im:function(r){var p=r.split('/');return'https://cwwp2.dot.ca.gov/data/d'+p[0]+'/cctv/image/'+p[1]+'/'+p[1]+'.jpg'}},
+ wa:{n:'Washington State',o:'Traffic camera',by:'Washington State Department of Transportation',im:function(r){return'https://images.wsdot.wa.gov/'+r}},
+ hk:{n:'Hong Kong',o:'Traffic camera',by:'Transport Department, Hong Kong',im:function(r){return'https://tdcctv.data.one.gov.hk/'+r+'.JPG'}},
+ sg:{n:'Singapore',o:'Traffic camera',by:'Land Transport Authority, Singapore'},
+ fi:{n:'Finland',o:'Road camera',by:'Fintraffic, CC BY 4.0',im:function(r){return'https://weathercam.digitraffic.fi/'+r+'.jpg'}},
+ nz:{n:'New Zealand',o:'Traffic camera',by:'NZ Transport Agency',im:function(r){return'https://trafficnz.info/camera/'+r+'.jpg'}}};
+var CAM={a:[],on:{},k:'war',ok:0,sel:-1,n:P.cam||{}};Object.keys(CS).forEach(function(k){if(CAM.n[k]&&k!=='windy')CAM.on[k]=1});/* Windy's, six times the rest together, wait to be asked for */
 function add(t,x,name,sub,imp,d){IT.push({i:IT.length,t:t,x:x[0],la:x[1],n:name,s:sub,r:imp,d:d,m:tag(t,d)})}
 function has(s,w){return s.toLowerCase().indexOf(w)>=0}
 function tag(t,d){var m={};if(t==='refinery')m.Oil=1;if(t==='lng')m[d[7]==='LNG'?'Gas':'Oil']=1;if(t==='strait'){m.Oil=1;if(/Bosporus/.test(d.name))m.Grain=1;if(/Hormuz|Suez|Bab|Panama/.test(d.name))m.Gas=1}
@@ -288,7 +302,7 @@ function way(go){var o=$('#mm-ro'),had=WAY;WAY=null;if(!WR.a||!WR.b){if(o)o.inne
 $('#mm-dd').addEventListener('input',function(e){var t=e.target;if(t.id!=='mm-ra'&&t.id!=='mm-rb')return;pk=t.id;var q=t.value.trim().toLowerCase(),l=q.length<2?[]:IT.filter(function(i){return i.t==='port'&&(i.n+' '+i.d[3]).toLowerCase().indexOf(q)>=0}).sort(function(a,b){return(a.n.toLowerCase().indexOf(q)===0?0:1)-(b.n.toLowerCase().indexOf(q)===0?0:1)||a.r-b.r}).slice(0,6);$('#mm-rs').innerHTML=l.map(function(i){return row(i).replace('data-i=','data-p=')}).join('')||(q.length>1?'<p style="margin:8px 0">No port by that name.</p>':'')});
 $('#mm-dd').addEventListener('keydown',function(e){if((e.target.id==='mm-ra'||e.target.id==='mm-rb')&&e.key==='Enter'){var b=$('#mm-rs [data-p]');if(b)b.click()}});
 function span(){return'<h2>Ships a day, against a year ago</h2>'+IT.filter(function(i){return i.t==='strait'&&i.r<0}).sort(function(a,b){return a.d.ch-b.d.ch}).map(function(i){return'<button class="rw" data-i="'+i.i+'">'+sv('strait')+'<b data-i18n-run>'+i.d.nm+'</b><span class="n">'+f1(i.d.now)+' &nbsp;'+sg(i.d.ch)+'</span></button>'}).join('')}
-function dd(k,h){var was=open;open=k;var e=$('#mm-dd');bar();if(k!=='r'&&WAY){WAY=null;show();if(!sel)back()}if(!k){e.classList.remove('on');if(was==='n'||was==='p')show();return}if(X.tm)tmoff();if(X.st)story(null);if(X.rp)replay(false);if(phone()&&sel)choose(null);if(k!==was||h||k!=='q')e.innerHTML=h||{m:mpan,l:lpan,s:function(){return xpan()+span()},r:function(){return seatab('r')+rpan()},n:npan,e:epan,p:ppan}[k]();e.scrollTop=0;e.classList.add('on');e.classList.toggle('rt',k==='r'||k==='p'||k==='s'&&!!shutn().length);if(k==='n'||was==='n'||k==='p'||was==='p')show();if(k==='r'){net(function(){});way()}}
+function dd(k,h){var was=open;open=k;var e=$('#mm-dd');bar();if(k!=='r'&&WAY){WAY=null;show();if(!sel)back()}if(!k){e.classList.remove('on');if(was==='n'||was==='p')show();return}if(X.tm)tmoff();if(X.st)story(null);if(X.rp)replay(false);if(phone()&&sel)choose(null);if(k!==was||h||k!=='q')e.innerHTML=h||{m:mpan,l:lpan,s:function(){return xpan()+span()},r:function(){return seatab('r')+rpan()},n:npan,e:epan,p:ppan,c:cpan}[k]();e.scrollTop=0;e.classList.add('on');e.classList.toggle('rt',k==='r'||k==='p'||k==='s'&&!!shutn().length);if(k==='n'||was==='n'||k==='p'||was==='p')show();if(k==='r'){net(function(){});way()}}
 function tool(k){if(k==='d'){ME_ON=!ME_ON;if(!ME_ON)MP=[];dd(null);choose(null);meas();bar();return}dd(open===k?null:k)}
 $('.mm .bar').addEventListener('click',function(e){var b=e.target.closest('[data-d]');if(b)tool(b.dataset.d)});
 $('#mm-dd').onclick=$('#mm-cd').onclick=function(e){var b=e.target.closest('button');if(!b)return;var d=b.dataset;if(extra(d,b))return;if(d.p){WR[pk==='mm-rb'?'b':'a']=IT[+d.p];$('#'+pk).value=IT[+d.p].n;$('#mm-rs').innerHTML='';if(pk==='mm-ra'&&!WR.b)$('#mm-rb').focus();way(1)}else if(d.x){WR.s[d.x]=WR.s[d.x]?0:1;b.setAttribute('aria-pressed',!!WR.s[d.x]);way(1)}else if(d.v){WR.v=+d.v;b.parentNode.querySelectorAll('button').forEach(function(q){q.setAttribute('aria-pressed',q===b)});way()}else if(d.r){WR[d.r==='1'?'b':'a']=sel;var both=WR.a&&WR.b;choose(null);dd('r');if(both)way(1);else $(d.r==='1'?'#mm-ra':'#mm-rb').focus()}else if(d.s){Object.keys(ON).forEach(function(k){ON[k]=SET[d.s].indexOf(k)>=0?1:0});var st=$('#mm-dd').scrollTop;dd('l');$('#mm-dd').scrollTop=st;show();hash()}else if(d.i){var i=d.i[0]==='p'?PI[+d.i.slice(1)]:IT[+d.i];$('#mm-q').value='';choose(i)}else if(d.l){ON[d.l]=ON[d.l]?0:1;b.setAttribute('aria-checked',!!ON[d.l]);show();hash()}else if(d.m){MK=d.m;var s=$('#mm-dd').scrollTop;dd('m');show();hash()}else if(b.className==='x')choose(null)};
@@ -304,11 +318,11 @@ $('#mm-mc').onclick=function(){MP=[];meas()};
 function hit(p,r){if(!ready)return null;var q=[[p.x-r,p.y-r],[p.x+r,p.y+r]],has=function(a){return a.filter(function(l){return map.getLayer(l)&&last['v'+l]!=='none'})},f=map.queryRenderedFeatures(q,{layers:has(['strait','icon','ship','dot','strait-n','label'])}),m=1e9,h=null;
  f.forEach(function(x){var o=IT[x.properties.i];if(!o)return;var c=x.geometry.coordinates,s=map.project(c),W=512*Math.pow(2,map.getZoom()),dx=((s.x-p.x)%W+W*1.5)%W-W/2,d=Math.hypot(dx,s.y-p.y),l=x.layer.id;if(l==='dot')d+=4;else if(l==='label'||l==='strait-n')d=9;if(d<m){m=d;h=o}});
  if(h)return h;f=map.queryRenderedFeatures([[p.x-r-1,p.y-r-1],[p.x+r+1,p.y+r+1]],{layers:has(['sea','rail','ln'])});return f.length?PI[f[0].properties.i]:null}
-function tip(h,p){var t=$('#mm-tip');if(!h||h===sel){t.style.opacity=0;return}t.innerHTML=esc(h.t==='strait'||h.t==='sea'?T(h.n):h.n)+'<small>'+esc(sub(h))+'</small>';t.style.opacity=1;var w=t.offsetWidth;t.style.transform='translate('+Math.min(innerWidth-w-8,p.x+16)+'px,'+Math.min(box.clientHeight-60,p.y+16)+'px)'}
+function tip(h,p){var t=$('#mm-tip');if(!h||h===sel){t.style.opacity=0;return}t.innerHTML=esc(h.t==='strait'||h.t==='sea'?T(h.n):h.n)+'<small>'+esc(h.t==='cam'?T(h.s==='yt'?CK[h.r[4]]:CS[h.s].o):sub(h))+'</small>';t.style.opacity=1;var w=t.offsetWidth;t.style.transform='translate('+Math.min(innerWidth-w-8,p.x+16)+'px,'+Math.min(box.clientHeight-60,p.y+16)+'px)'}
 var hq=null,mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
-if(mouse){map.on('mousemove',function(e){var had=hq;hq=e;if(!had)requestAnimationFrame(function(){var e=hq;hq=null;if(!e||ME_ON||map.isMoving())return;var h=hit(e.point,3);if(h!==hov){hov=h;pick();cvs.style.cursor=h?'pointer':''}tip(h,e.originalEvent.clientX!=null?{x:e.originalEvent.clientX,y:e.originalEvent.clientY}:e.point)})});
+if(mouse){map.on('mousemove',function(e){var had=hq;hq=e;if(!had)requestAnimationFrame(function(){var e=hq;hq=null;if(!e||ME_ON||map.isMoving())return;var h=hit(e.point,3),cm=h?null:camhit(e.point,3);if(h!==hov||cm!==CAM.h){hov=h;CAM.h=cm;pick();cvs.style.cursor=h||cm?'pointer':''}tip(h||cm,e.originalEvent.clientX!=null?{x:e.originalEvent.clientX,y:e.originalEvent.clientY}:e.point)})});
  var off=function(){hq=null;tip(null);if(hov){hov=null;pick();cvs.style.cursor=ME_ON?'crosshair':''}};map.on('mouseout',off);map.on('movestart',off)}
-map.on('click',function(e){if(ME_ON){MP.push([e.lngLat.lng,e.lngLat.lat]);meas();return}if(X.rp||X.tm)return;if(X.off){offtap(e.lngLat);return}var ef=map.queryRenderedFeatures([[e.point.x-10,e.point.y-10],[e.point.x+10,e.point.y+10]],{layers:['ev']})[0];if(ef&&ef.properties.e!=null){sheet('ev',EV.filter(function(v){return v.i===ef.properties.e})[0]);return}var h=hit(e.point,mouse?4:11);if(h)choose(h,h.t==='ship'||!h.g&&map.getZoom()>=fit(h)-1);else if(open)dd(null);else if(sel)choose(null);else if(!X.rp&&!X.st&&!SHK&&map.getZoom()<5.4)world(function(){var ct=inside([((e.lngLat.lng+540)%360+360)%360-180,e.lngLat.lat]);if(ct&&!sel)sheet('ct',ct)})});
+map.on('click',function(e){if(ME_ON){MP.push([e.lngLat.lng,e.lngLat.lat]);meas();return}if(X.rp||X.tm)return;if(X.off){offtap(e.lngLat);return}var ef=map.queryRenderedFeatures([[e.point.x-10,e.point.y-10],[e.point.x+10,e.point.y+10]],{layers:['ev']})[0];if(ef&&ef.properties.e!=null){sheet('ev',EV.filter(function(v){return v.i===ef.properties.e})[0]);return}var h=hit(e.point,mouse?4:11),cm=h?null:camhit(e.point,mouse?5:12);if(cm){sheet('cam',cm,map.getZoom()>=11);return}if(h)choose(h,h.t==='ship'||!h.g&&map.getZoom()>=fit(h)-1);else if(open)dd(null);else if(sel)choose(null);else if(!X.rp&&!X.st&&!SHK&&map.getZoom()<5.4)world(function(){var ct=inside([((e.lngLat.lng+540)%360+360)%360-180,e.lngLat.lat]);if(ct&&!sel)sheet('ct',ct)})});
 map.on('dblclick',function(e){if(ME_ON||hit(e.point,4))e.preventDefault()});
 $('.mm .zm').onclick=function(e){var b=e.target.closest('[data-z]');if(!b)return;var z=+b.dataset.z;if(!z){choose(null);var h=home();map.flyTo({center:h.center,zoom:h.zoom,speed:1.8,maxDuration:1800})}else map.easeTo({zoom:map.getZoom()+z,duration:260})};
 addEventListener('keydown',function(e){if(e.key==='Escape'){if(X.st){story(null);return}if(X.rp){replay(false);return}if(X.tm){tmoff();return}if(open)dd(null);else if(ME_ON){ME_ON=false;MP=[];meas();bar()}else if(sel)choose(null);return}if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){e.preventDefault();$('#mm-q').focus()}});
@@ -348,8 +362,8 @@ function evcard(e){var c=cap(e.near),h='<div class="ty">'+esv(e.k)+'<span data-i
  return h+'<p class="s" style="margin-top:12px">'+(e.k==='quake'?'USGS':'NASA EONET')+'. <span data-i18n-run>Being near is not being hit: it says where to look.</span></p>'}
 /* -- a sheet that is not a place: an event, a company, a country -- */
 var CX='<button class="x" aria-label="Close"><svg viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13"/></svg></button>';
-function sheet(kind,o,stay){if(!WORLD&&(kind==='ct'||kind==='off')){world(function(){sheet(kind,o,stay)});return}clearTimeout(qT);$('#mm-q').value='';dd(null);tip(null);var was=kind!=='off'&&X.off;X.co=X.ct=X.ev=X.off=null;X[kind]=o;if(kind==='off')X.offk=o;sel={t:'x',x:0,la:0,n:o.n};var c=$('#mm-cd');box.classList.add('has');c.innerHTML=CX+(kind==='co'?cocard(o):kind==='ct'?ctcard(o):kind==='off'?offcard():evcard(o));if(was)c.insertAdjacentHTML('beforeend','');if(was){var bb=document.createElement('button');bb.className='bk';bb.dataset.bk='off';bb.setAttribute('translate','no');bb.textContent='\u2039 '+offn();c.insertBefore(bb,c.children[1])}c.scrollTop=0;c.classList.add('on');
- if(!stay){if(kind==='off'){var hm=home();room();map.easeTo({center:[wideC(),phone()?0:hm.center[1]],zoom:Math.min(hm.zoom,phone()?.35:hm.zoom),duration:900})}else if(kind==='co')fitb(box4(o.i.map(function(i){return[i.x,i.la]})));else if(kind==='ct')fitb(box4(big2(o)));else fly(e2(o),Math.max(Z(o.k==='storm'?22:60),zmin()))}show()}
+function sheet(kind,o,stay){if(!WORLD&&(kind==='ct'||kind==='off')){world(function(){sheet(kind,o,stay)});return}clearTimeout(qT);$('#mm-q').value='';dd(null);tip(null);var was=kind!=='off'&&X.off;camstop();X.co=X.ct=X.ev=X.off=X.cam=null;X[kind]=o;if(kind==='off')X.offk=o;sel={t:'x',x:0,la:0,n:o.n};var c=$('#mm-cd');box.classList.add('has');c.innerHTML=CX+(kind==='co'?cocard(o):kind==='ct'?ctcard(o):kind==='off'?offcard():kind==='cam'?camcard(o):evcard(o));if(kind==='cam')camrun(o);if(was)c.insertAdjacentHTML('beforeend','');if(was){var bb=document.createElement('button');bb.className='bk';bb.dataset.bk='off';bb.setAttribute('translate','no');bb.textContent='\u2039 '+offn();c.insertBefore(bb,c.children[1])}c.scrollTop=0;c.classList.add('on');
+ if(!stay){if(kind==='off'){var hm=home();room();map.easeTo({center:[wideC(),phone()?0:hm.center[1]],zoom:Math.min(hm.zoom,phone()?.35:hm.zoom),duration:900})}else if(kind==='co')fitb(box4(o.i.map(function(i){return[i.x,i.la]})));else if(kind==='ct')fitb(box4(big2(o)));else if(kind==='cam')fly([o.x,o.la],Math.max(map.getZoom(),o.s==='yt'?11:13));else fly(e2(o),Math.max(Z(o.k==='storm'?22:60),zmin()))}show()}
 function e2(o){return o.p}
 function big2(o){var m=o.g[0],s=0;o.g.forEach(function(p){var b=box4(p[0]),a=(b[2]-b[0])*(b[3]-b[1]);if(a>s&&b[2]-b[0]<200){s=a;m=p}});return m[0]}
 function cocard(o){var a=cap(o.i);return'<div class="ty"><span>Company</span></div><h2 translate="no">'+esc(o.n)+'</h2><p style="margin-top:4px" translate="no">'+esc(o.k)+'</p>'+
@@ -423,7 +437,7 @@ function ctrow(c){return'<button class="rw" data-ct="'+c.k+'"><b translate="no">
 function corow(c){return'<button class="rw" data-co="'+c.s+'"><b translate="no">'+esc(c.n)+'<small>'+esc(c.k)+'</small></b><span class="n" translate="no">'+c.i.length+'</span></button>'}
 function xfind(q){var m=function(s){s=s.toLowerCase();return s.indexOf(q)===0||s.indexOf(' '+q)>=0},a=Object.keys(CT).map(function(k){return CT[k]}).filter(function(c){return m(c.n)||m(land(c.n))}).slice(0,3),b=Object.keys(CO).map(function(k){return CO[k]}).filter(function(c){return c.i.length&&(m(c.n)||c.k.toLowerCase()===q)}).slice(0,3);return a.map(ctrow).join('')+b.map(corow).join('')}
 /* -- what the card of a place gains -- */
-function choose(i,stay){var keep=i&&(X.co||X.ct||X.ev),k=X.co?'co':X.ct?'ct':'ev';if(!i){X.co=X.ct=X.ev=X.off=null;OFF={}}if(X.tm&&i)tmoff();if(X.st&&i)story(null);if(X.rp&&i)replay(false);choose0(i,stay);if(!i||i.g)return;var c=$('#mm-cd');
+function choose(i,stay){var keep=i&&(X.co||X.ct||X.ev||X.cam),k=X.co?'co':X.ct?'ct':X.ev?'ev':'cam';camstop();if(!i){X.co=X.ct=X.ev=X.off=X.cam=null;OFF={}}if(X.tm&&i)tmoff();if(X.st&&i)story(null);if(X.rp&&i)replay(false);choose0(i,stay);if(!i||i.g)return;var c=$('#mm-cd');
  if(keep){var b=document.createElement('button');b.className='bk';b.dataset.bk=k;b.setAttribute('translate','no');b.textContent='\u2039 '+(k==='ct'?land(X.ct.n):X[k].n);c.insertBefore(b,c.children[1])}
  if(i.t==='ship')return;var h='';if(i.o&&i.o.length)h+=sec('Listed owner',i.o.map(corow2).join(''),1);
  h+='<div class="ch" style="padding-top:12px">'+(i.t==='strait'&&PSN[i.d.nm]?'<button data-sh="'+PSN[i.d.nm]+'" aria-pressed="'+!!X.shut[PSN[i.d.nm]]+'">Close it</button>':'')+(TMK[i.t]?'<button data-tm="'+i.i+'">Go back in time</button>':'')+(weigh(i)?'<button data-w="'+i.i+'" aria-pressed="false">Turn it off</button>':'')+'<button data-fo="'+i.i+'"'+(ALERTS?'':' disabled')+' aria-pressed="'+!!FOL[i.i]+'">'+(FOL[i.i]?'Following':'Follow')+'</button></div><p class="s" id="mm-fn">'+(ALERTS?'':'Email alerts, coming soon.')+'</p><div id="mm-w"></div>';
@@ -436,7 +450,7 @@ function save(){map.once('render',function(){var W=cvs.width,H=cvs.height,c=docu
   c.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='andra-market-map.png';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)},'image/png')});map.triggerRepaint()}
 /* -- what is drawn: the base first, then what the mode asks for -- */
 function show(){show0();if(!ready)return;var pf=open==='p'&&PF.length,ids=pf?pfi():null,play=!!(X.rp||X.tm||X.off),sh=SHK&&!play&&!foc()&&!X.co&&!X.ct;
- if(X.co)ids=X.co.i;else if(X.ct&&!X.st)ids=X.ct.i;
+ if(X.co)ids=X.co.i;else if(X.ct&&!X.st)ids=X.ct.i;camshow(!play&&!X.co&&!X.ct&&!X.st);
  if(ids){var l=['in',['get','i'],['literal',ids.map(function(i){return i.i})]];flt('icon',l);flt('dot',l);flt('label',['all',l,['>=',['zoom'],4]].slice(0,2));['ln','ln-c','rail','rail-c','sea','sea-c','strait','strait-n','ship'].forEach(function(k){vis(k,false)});vis('lane',false)}
  if(play){['ln','ln-c','rail','rail-c','sea','sea-c','strait','strait-n','icon','dot','label','ship'].forEach(function(k){vis(k,false)})}else['icon','dot','label'].forEach(function(k){vis(k,true)});
  ['rp-a','rp-b','rp-n'].forEach(function(k){vis(k,!!X.rp)});offdraw();if(play)vis('lane',false);if(X.tm)vis('name',false);else if(X.tn){vis('name',ON.name!==0)}X.tn=!!X.tm;
@@ -456,6 +470,8 @@ function extra(d,b){if(more(d,b))return true;if(d.ev!=null){sheet('ev',EV.filter
  else if(d.heat){X.heat=!X.heat;b.setAttribute('aria-checked',X.heat);show()}else if(d.tab){TAB=d.tab;var o=$('#mm-dd');o.innerHTML=epan();o.scrollTop=0}else if(d.sy)story(+d.sy,0)
  else if(d.sh){var was=X.shut[d.sh];X.shut[d.sh]=!was;if(open!=='s'){choose(null);if(!was){dd('s');var h=home();map.easeTo({center:h.center,zoom:h.zoom,duration:900})}}else if(!was&&map.getZoom()>home().zoom+.6){var h2=home();map.easeTo({center:h2.center,zoom:h2.zoom,duration:900})}reshut()}
  else if(d.play)replay(true);else if(d.fo)follow(IT[+d.fo],b)
+ else if(d.cs){CAM.on[d.cs]=CAM.on[d.cs]?0:1;b.setAttribute('aria-checked',!!CAM.on[d.cs]);if(d.cs==='windy'&&CAM.on.windy)camw();show()}else if(d.ck){CAM.k=d.ck;var cs=$('#mm-dd').scrollTop;dd('c');$('#mm-dd').scrollTop=cs}else if(d.cam)sheet('cam',CAM.a[+d.cam])
+ else if(d.cv){var ci=$('#mm-cd .cam img');if(ci&&X.cam){X.cam.v=+d.cv;ci.src=camsrc(X.cam);b.parentNode.querySelectorAll('button').forEach(function(q){q.setAttribute('aria-pressed',q===b)})}}
  else return false;return true}
 /* -- following a place: kept in the reader's account (docs/market-map.sql), which gets an email when something happens there -- */
 var LG=window.AndraLeague,signed=!!(LG&&LG.ready&&LG.signed()),FKEY={};
@@ -554,6 +570,44 @@ function more(d,b){if(d.off){OFF={};OFF[d.off]=1;GD=d.g||null;offset2()}else if(
  else if(d.w){var i=IT[+d.w],on=!X.w;X.w=on?i:null;b.setAttribute('aria-pressed',on);b.textContent=on?'Turn it on':'Turn it off';$('#mm-w').innerHTML=on?wcard(i):'';show()}
  else if(d.pa){if(PF.indexOf(d.pa)<0)PF.push(d.pa);$('#mm-pq').value='';$('#mm-pr').innerHTML='';pre()}else if(d.px){PF=PF.filter(function(s){return s!==d.px});pre()}
  else if(d.tm){var p=IT[+d.tm];tmopen({n:p.n,x:p.x,la:p.la,z:p.t==='air'||p.t==='port'||p.t==='mine'?13.4:14.4,p:p})}else if(d.tq)tmopen(Q.tm[+d.tq]);else if(d.sea)dd(d.sea);else return false;return true}
+
+/* -- cameras: the lists come when the menu is first opened; the map draws them as one more layer -- */
+function camsv(){return'<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="'+CG+'" fill="'+CAMC+'"/></svg>'}
+function campic(on){return pic(30,30,function(g){g.beginPath();g.arc(15,15,13,0,7);g.fillStyle=on?CAMC:'#0a0d11';g.fill();g.lineWidth=1.500;g.strokeStyle=on?'#0a0d11':CAMC;g.stroke();g.translate(7,7);g.fillStyle=on?'#0a0d11':CAMC;g.fill(new Path2D(CG))})}
+function camadd(src,rows){rows.forEach(function(r){CAM.a.push({t:'cam',i:CAM.a.length,s:src,r:r,x:r[0],la:r[1],n:r[2],v:0})})}
+function camdata(){map.getSource('cams').setData(FC(CAM.a.map(function(c){return{type:'Feature',geometry:{type:'Point',coordinates:[c.x,c.la]},properties:{i:c.i,s:c.s,l:c.s==='yt'?1:0}}})))}
+function camload(cb){late('cams',function(){if(!CAM.ok){var d=window.MMCAMS;['yt'].concat(Object.keys(d).filter(function(k){return k!=='yt'})).forEach(function(k){if(CS[k])camadd(k,d[k])});
+  map.addImage('cam',campic(0),{pixelRatio:RT});map.addImage('cam-on',campic(1),{pixelRatio:RT});map.addSource('cams',{type:'geojson',data:FC([])});
+  map.addLayer({id:'cam-dot',type:'circle',source:'cams',paint:{'circle-radius':['interpolate',['linear'],['zoom'],1,1.400,6,2.400,11,4.500],'circle-color':CAMC,'circle-opacity':.85,'circle-stroke-width':['interpolate',['linear'],['zoom'],5,0,8,1],'circle-stroke-color':'#0a0d11'}});
+  map.addLayer({id:'cam-icon',type:'symbol',source:'cams',layout:{'icon-image':'cam','icon-size':['interpolate',['linear'],['zoom'],1,.62,6,.8,12,1],'icon-allow-overlap':['step',['zoom'],false,13,true],'symbol-sort-key':['case',['==',['get','l'],1],0,1]}});
+  camdata();CAM.ok=1;if(CAM.on.windy)camw()}cb()})}
+function camw(){if(CAM.w||!P.late.camw)return;CAM.w=1;late('camw',function(){camadd('windy',window.MMCAMW);camdata();show();if(open==='c'){var st=$('#mm-dd').scrollTop;dd('c');$('#mm-dd').scrollTop=st}})}
+/* the streams show from afar, the rest as points until the map is near; the chosen one is always an icon */
+function camshow(on){if(!CAM.ok)return;on=on&&CAM.show;vis('cam-dot',on);vis('cam-icon',on);if(!on)return;var ks=Object.keys(CAM.on).filter(function(k){return CAM.on[k]}),key=ks.join()+'|'+CAM.sel;if(CAM.f===key)return;CAM.f=key;
+ var src=['in',['get','s'],['literal',ks]],me=['==',['get','i'],CAM.sel];map.setFilter('cam-dot',['all',src,['==',['get','l'],0],['<',['zoom'],11],['!',me]]);map.setFilter('cam-icon',['any',me,['all',src,['any',['==',['get','l'],1],['>=',['zoom'],11]]]]);map.setLayoutProperty('cam-icon','icon-image',['case',me,'cam-on','cam'])}
+function camhit(p,r){if(!CAM.ok||!CAM.show||last['vcam-icon']==='none')return null;var f=map.queryRenderedFeatures([[p.x-r,p.y-r],[p.x+r,p.y+r]],{layers:['cam-icon','cam-dot']})[0];return f?CAM.a[f.properties.i]:null}
+function cpan(){if(!CAM.ok){camload(function(){CAM.show=1;if(open==='c')dd('c');show()});return'<p style="margin:10px 0 4px">Loading the cameras</p>'}
+ CAM.show=1;var row=function(k){var n=k==='windy'?CAM.n.windy:CAM.a.filter(function(c){return c.s===k}).length;return n?'<button class="rw" role="switch" aria-checked="'+!!CAM.on[k]+'" data-cs="'+k+'">'+camsv()+'<b><span data-i18n-run>'+CS[k].n+'</span> <small class="n" style="display:inline;margin-left:4px">'+nf(n)+'</small></b><span class="sw"></span></button>':''};
+ var h='<h2>Show on the map</h2>'+row('yt')+row('windy')+'<h2>Traffic and road cameras, a picture every few minutes</h2>'+Object.keys(CS).filter(function(k){return k!=='yt'&&k!=='windy'}).map(row).join('');
+ var ks=Object.keys(CK).filter(function(k){return CAM.a.some(function(c){return c.s==='yt'&&c.r[4]===k})});if(ks.indexOf(CAM.k)<0)CAM.k=ks[0];
+ if(ks.length)h+='<h2>Live now, by what they watch</h2><div class="ch">'+ks.map(function(k){return'<button data-ck="'+k+'" aria-pressed="'+(k===CAM.k)+'">'+CK[k]+'</button>'}).join('')+'</div>'+CAM.a.filter(function(c){return c.s==='yt'&&c.r[4]===CAM.k}).map(function(c){return'<button class="rw" data-cam="'+c.i+'">'+camsv()+'<b translate="no">'+esc(c.n)+'<small>'+esc(c.r[5])+'</small></b><span></span></button>'}).join('');
+ return h+'<p class="s" style="margin-top:12px">Each camera is played from its own source. Nothing is recorded or kept here.</p>'}
+function camsrc(o){var r=o.s==='fi'?o.r[3].split('.')[o.v||0]:o.r[3];return CS[o.s].im(r)+(o.s==='nyc'||o.s==='ca'||o.s==='wa'||o.s==='hk'||o.s==='nz'?'?t='+Math.floor(Date.now()/6e4):'')}
+function camcard(o){var q=CS[o.s],r=o.r,live=o.s==='yt',m,u,by=q.by,fr='allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="'+esc(o.n)+'"';
+ if(live){m='<iframe src="https://www.youtube-nocookie.com/embed/'+r[3]+'?autoplay=1&mute=1&playsinline=1&rel=0" '+fr+'></iframe>';u='https://www.youtube.com/watch?v='+r[3];by='YouTube, '+esc(r[5])}
+ else if(o.s==='windy'){m='<iframe src="https://webcams.windy.com/webcams/public/embed/player/'+r[3]+'/'+(r[4]?'live':'day')+'" '+fr+'></iframe>';u=q.u(r[3])}
+ else if(o.s==='tfl'){u=q.im(r[3]);m='<video src="'+u.replace(/jpg$/,'mp4')+'" poster="'+u+'" autoplay muted loop playsinline></video>'}
+ else if(o.s==='sg'){m='<img alt="" hidden>';u='https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/traffic_information/traffic-cameras.html'}
+ else{u=camsrc(o);m='<img src="'+u+'" alt="" referrerpolicy="no-referrer">'}
+ var vs=o.s==='fi'?r[3].split('.'):[];
+ return'<div class="ty">'+camsv()+'<span data-i18n-run>'+(live?CK[r[4]]:q.o)+'</span>'+(live||o.s==='windy'&&r[4]?'<span class="lv" data-i18n-run>Live</span>':'')+'</div><h2 translate="no">'+esc(o.n)+'</h2><p style="margin-top:4px"'+(live?' translate="no"':' data-i18n-run')+'>'+(live?esc(r[5]):q.n)+'</p><div class="cam">'+m+'<p class="s" hidden>No picture from the source just now.</p></div>'
+ +(vs.length>1?'<div class="ch">'+vs.map(function(v,j){return'<button data-cv="'+j+'" aria-pressed="'+(j===(o.v||0))+'">View '+(j+1)+'</button>'}).join('')+'</div>':'')
+ +'<p class="s cr"><span'+(live?' translate="no"':'')+'>'+by+'</span><a href="'+esc(u)+'" target="_blank" rel="noopener">Open at the source</a></p>'+near(o)}
+/* a picture is asked again every minute while its card is open; Singapore's changes address, so its list is asked first */
+function camrun(o){CAM.sel=o.i;CAM.f=null;var c=$('#mm-cd'),im=c.querySelector('.cam img'),no=c.querySelector('.cam .s');if(!im)return;im.onerror=function(){im.hidden=true;no.hidden=false};im.onload=function(){im.hidden=false;no.hidden=true};
+ var go=function(){if(X.cam!==o)return;if(o.s==='sg')js('https://api.data.gov.sg/v1/transport/traffic-images').then(function(d){var f=d&&d.items&&d.items[0]&&d.items[0].cameras.filter(function(q){return q.camera_id===o.r[3]})[0];if(X.cam!==o)return;if(f&&/^https:\/\/images\.data\.gov\.sg\//.test(f.image))im.src=f.image;else im.onerror()});else im.src=camsrc(o)};
+ if(o.s==='sg')go();CAM.t=setInterval(go,6e4)}
+function camstop(){clearInterval(CAM.t);if(CAM.sel<0)return;CAM.sel=-1;CAM.f=null;var m=$('#mm-cd .cam');if(m)m.innerHTML=''}
 
 window.AndraMap={map:map,hit:hit,X:X,EV:EV,CO:CO,CT:CT,off:function(){return offcalc()},shk:function(){return SHK},ST:ST};
 })();

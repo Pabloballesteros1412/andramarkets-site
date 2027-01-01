@@ -4598,6 +4598,14 @@ DATA_SOURCES = [
     ("CEPII, BACI", "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
      "What each country sells abroad and who buys it, 2024, reconciled by CEPII from UN Comtrade and published under the Etalab "
      "Open Licence 2.0; shares worked out by Andra Markets.", "Market Map", "A fixed copy"),
+    ("Public cameras", "https://tfl.gov.uk/info-for/open-data-users/",
+     "Traffic and road cameras of Transport for London (Open Government Licence), New York City DOT, Caltrans, Washington State DOT, "
+     "Hong Kong's Transport Department, Singapore's Land Transport Authority, Fintraffic (Creative Commons Attribution 4.0) and the "
+     "NZ Transport Agency. Each picture comes from its source; none is kept.", "Market Map", "Live, in your browser"),
+    ("Windy.com webcams", "https://www.windy.com/webcams",
+     "Webcams around the world, played in Windy's own player.", "Market Map", "Live, in your browser"),
+    ("YouTube live streams", "https://www.youtube.com/live",
+     "Live cameras streamed by their owners, each named on its card and played in YouTube's own player.", "Market Map", "Live, in your browser"),
     ("Esri World Imagery Wayback", "https://livingatlas.arcgis.com/wayback/",
      "Earlier versions of the satellite imagery and the day each photograph was taken. Imagery Esri, Vantor, Earthstar Geographics.",
      "Market Map", "Live, in your browser"),
@@ -8774,17 +8782,22 @@ def csp_policy(page_html):
                   | {"https://gibs.earthdata.nasa.gov"}
                   # The Market Map's time machine: Esri's archive of its imagery and the day each photograph was taken.
                   | ({"https://wayback.maptiles.arcgis.com", "https://metadata.maptiles.arcgis.com"} if "assets/market-map.js" in page_html else set())) if (m := re.search(r'<meta name="hf-tiles" content="([^"]*)">', page_html)) else []
+    # The Market Map's cameras (tools/cams_data.py): each picture, film or player comes from its own source, and from nowhere else.
+    cams = "assets/market-map.js" in page_html
+    cam_img = (" https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/ https://webcams.nyctmc.org/api/cameras/ https://cwwp2.dot.ca.gov/data/ https://images.wsdot.wa.gov"
+               " https://tdcctv.data.one.gov.hk https://images.data.gov.sg/api/traffic-images/ https://weathercam.digitraffic.fi https://trafficnz.info/camera/") if cams else ""
     return "; ".join([
         "default-src 'self'",
         # Third-party scripts by exact path, not their whole host.
         " ".join(["script-src 'self'"] + ([BEACON_SRC] if counted else []) + ([GA_SCRIPT] if measured else [])
                  + inline_hashes(page_html)),
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + photos + "".join(f" {h}" for h in maps),
+        "img-src 'self' data: blob:" + (f" {GA_REPORT}" if measured else "") + photos + "".join(f" {h}" for h in maps) + cam_img,
         "font-src 'self'",
         "connect-src 'self'" + (f" {api_origin}" if api_origin else "") + (f" {BEACON_REPORT}" if counted else "") + (f" {GA_REPORT}" if measured else "") + accounts + feeds
-        + "".join(f" {h}" for h in maps),
+        + "".join(f" {h}" for h in maps) + (" https://api.data.gov.sg/v1/transport/traffic-images" if cams else ""),
         *(["worker-src blob:", "child-src blob:"] if maps else []),
+        *(["frame-src https://www.youtube-nocookie.com https://webcams.windy.com", "media-src 'self' https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/"] if cams else []),
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",

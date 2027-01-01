@@ -23,6 +23,8 @@ name: Hedge Fund Data
 #   and TSA checkpoint numbers; every six hours.
 #   Insiders (tools/insiders_data.py): SEC EDGAR Form 4 open-market trades
 #   (SEC_CONTACT_EMAIL, which the SEC requires in every request).
+#   Cameras (tools/cams_data.py): where public traffic cameras, Windy's webcams
+#   (WINDY_API_KEY) and the live streams placed by hand are; a day or a week apart.
 #   From orbit (tools/orbit_data.py): NASA FIRMS heat anomalies
 #   (NASA_FIRMS_MAP_KEY); every three hours. Night lights
 #   (tools/nightlights_data.py): NASA Black Marble monthly radiance over 13
@@ -52,6 +54,8 @@ on:
       - "tools/power_data.py"
       - "tools/insiders_data.py"
       - "tools/orbit_data.py"
+      - "tools/cams_data.py"
+      - "data/market-map/cams.json"
       - "tools/nightlights_data.py"
       - ".github/workflows/hedgefund-data.yml"
 
@@ -140,6 +144,14 @@ jobs:
         continue-on-error: true
         timeout-minutes: 3
         run: python3 tools/events_data.py
+      # Where public cameras are (the Market Map's Cameras). Each list is asked again only when its copy is old:
+      # a day for most, a week for Windy's (WINDY_API_KEY, free; without it Windy's are left out).
+      - name: Cameras
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          WINDY_API_KEY: ${{ secrets.WINDY_API_KEY }}
+        run: python3 tools/cams_data.py
       # Emails to the readers who follow a place on the Market Map; without the secret it sends nothing.
       - name: Market Map alerts
         if: ${{ github.ref == 'refs/heads/main' }}
