@@ -1228,18 +1228,15 @@ HOME_ARROW = ('<svg class="arr" viewBox="0 0 64 10" aria-hidden="true"><path d="
               'stroke="currentColor" stroke-width="1"/></svg>')
 
 
-# The homepage's tools, in its order: address, name, line, the film in assets/home/, and whether the film is shown whole.
-HOME_TOOLS = (
-    ("live-markets/", "Live Markets", "Shares, indices, currencies and crypto, live.", "live-markets", False),
-    ("companies/", "Companies", "Every US-listed company, and how they connect.", "companies", True),
-    ("hedge-fund-data/orbit/", "From Orbit", "Fires, gas flares and night lights, seen from space.", "orbit", False),
-    ("hedge-fund-data/positioning/", "Positioning", "Where the big money is crowded, week by week.", "positioning", False),
-    ("world/", "World Markets", "Fifty markets on one globe.", "world", True),
-    ("crypto/bitcoin/", "Bitcoin", "Every rise and fall since 2010, beside gold and shares.", "bitcoin", False),
-    ("simulators/trading-simulator/", "Simulator", "One real session, hidden, and $100,000 of paper money.", "simulator", False),
-    ("careers/", "Careers", "Interviews, firms and dates: the way into the industry.", "careers", True))
-HOME_ZOOMS = (2.4, 3.6, 4.8, 6, 7.2, 7.2)  # the map zoom of each picture of the dive (assets/home/map-0 to map-5)
-HOME_POINTS = (7923, 4000, 6415, 7948, 687)  # in assets/home/points.bin: land, heat, aircraft, ships, business jets
+HOME_TOOLS = (  # the eight named on the homepage: address and name
+    ("live-markets/", "Live Markets"),
+    ("companies/", "Companies"),
+    ("hedge-fund-data/orbit/", "From Orbit"),
+    ("hedge-fund-data/positioning/", "Positioning"),
+    ("world/", "World Markets"),
+    ("crypto/bitcoin/", "Bitcoin"),
+    ("simulators/trading-simulator/", "Simulator"),
+    ("careers/", "Careers"))
 
 
 def home_src(name):
@@ -1247,54 +1244,43 @@ def home_src(name):
 
 
 def home_film(name):
-    """The address of a picture or film the script fetches after the page; phones get the smaller copy beside it (-s)."""
+    """The address of a picture the script fetches after the page; phones get the smaller copy beside it (-s)."""
     return f'data-src="{home_src(name)}"'
 
 
 def page(notes):
-    """The homepage (owner-approved, 30 Dec 2026: docs/proposals/home-idea.html): what Andra is for, told in seven
-    scenes that turn into one another (assets/home.css, assets/home-scenes.css, assets/home.js). Its figures are read from
-    the same caches as the pages they link to; one whose data is missing is left out."""
-    strait = json.loads((ROOT / "data" / "home_strait.json").read_text(encoding="utf-8"))
-    # strait: ships a day through Hormuz from 23 Nov 2025 (IMF PortWatch); the line starts on 1 Dec 2025
-    data = {"strait": strait, "from": 8, "points": HOME_POINTS, "world": home_src("points.bin")}
+    """The homepage (owner-approved, 1 Jan 2027: the look of the page before it, black and figures drawn in light, with the
+    words that say what Andra is for): six scenes that fade into one another (assets/home.css, assets/home-scenes.css,
+    assets/home.js). Its figures are read from the same caches as the pages they link to; one whose data is missing is left out."""
     # the bar's group words open each group's map, as the site header does (owner, 7 Dec 2026)
     menu = "".join(f'<a href="{GROUP_MAPS[key][0] if key in GROUP_MAPS else links[0][1]}">{name}</a>' for key, name, _, links in NAV_GROUPS)
     go = lambda href, words: f'<a class="go" href="{href}">{words}{HOME_ARROW}</a>'
     lit = lambda text: " ".join(f'<span class="w">{w}</span>' for w in text.split())
-    figures = "".join(f'<li><a href="hedge-fund-data/{slug}/" data-l="{kind}"><b>{value}</b><span>{label}</span></a></li>'
-                      for slug, label, value, kind in page_hedgefund.home_figures(sys.modules[__name__]))
-    zooms = "".join(f'<img data-z="{z}" {home_film(f"map-{i}.webp")} alt="" decoding="async">' for i, z in enumerate(HOME_ZOOMS))
-    films = "".join(f'<video class="{"on" if i == 0 else ""}{" c" if whole else ""}" {home_film(f"tool-{film}.mp4")} muted loop playsinline '
-                    f'preload="none" tabindex="-1"></video>' for i, (_, _, _, film, whole) in enumerate(HOME_TOOLS))
-    tools = "".join(f'<li class="{"on" if i == 0 else ""}"><a href="{href}"><b>{name}</b><span>{line}</span></a></li>'
-                    for i, (href, name, line, _, _) in enumerate(HOME_TOOLS))
+    figures = "".join(f'<li><a href="hedge-fund-data/{slug}/"><b>{value}</b><span>{label}</span></a></li>'
+                      for slug, label, value, _ in page_hedgefund.home_figures(sys.modules[__name__]))
+    tools = "".join(f'<li><a href="{href}">{name}</a></li>' for href, name in HOME_TOOLS)
+    fig = lambda name: f'<img class="fi" {home_film(f"fig-{name}.webp")} alt="" width="1200" height="1200" decoding="async">'
     documents = len(universe_docs(load_library(), notes))
     earth = lambda name, first: (f'<source media="(max-aspect-ratio:4/5)" srcset="{home_src(f"earth-{name}-s.webp")}">'
                                  f'<img src="{home_src(f"earth-{name}.webp")}" alt=""{first}>')
     year = dt.datetime.now(dt.timezone.utc).year
     return shell(
         title="Andra Markets: close the information gap",
-        desc="Markets pay whoever knows first. Andra Markets puts the map, the hedge fund data, the research and the tools professionals use in the hands of retail investors, free.",
+        desc="Markets pay whoever knows first. Andra Markets puts the hedge fund data, the research and the tools professionals use in the hands of private investors, free.",
         body=f"""<canvas id="am" aria-hidden="true"></canvas>
 <header class="bar"><a class="brand" href="#top" aria-label="Andra Markets, home"><img src="assets/andra-mark-dark.png" alt="" width="140" height="160"><span>Andra Markets</span></a>
 <nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a></nav>{gear_menu("")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <main id="main">
-<section class="s hero" id="top"><div class="pin live"><div class="bgs"><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture><i class="sun" aria-hidden="true"></i></div>
+<section class="s hero" id="top"><div class="pin live"><div class="bgs"><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture><i class="sun" aria-hidden="true"></i><i class="arc" aria-hidden="true"></i></div>
 <div class="mid"><h1>Close the information gap.</h1><p class="gos">{go("account/", "Create a free account")}</p></div></div></section>
-<section class="s say" id="record"><div class="pin"><img id="hs" src="{home_src("horse.webp")}" alt="" width="681" height="774"><div class="state"><p class="st1" data-i18n-words>{lit("Markets pay whoever knows first.")}</p></div></div></section>
-<section class="s dive" id="map"><div class="pin"><div class="lv" aria-hidden="true">{zooms}</div><i class="sh sh0"></i><i class="sh sh1"></i><i class="sh sh2"></i><p class="here" aria-hidden="true">Strait of Hormuz</p><canvas id="hz" role="img" data-title="ships" aria-label="Ships a day through the Strait of Hormuz, December 2025 to December 2026: 78 a day on average in February, 3 in March"></canvas>
-<div class="tx t0"><h2><a href="market-map/">Market Map</a></h2><p class="copy">The ports, mines, pipelines and sea routes that move prices.</p>{go("market-map/", "Open the map")}</div>
-<div class="tx t1" id="strait"><h2>In February, 78 ships a day. In March, 3.</h2><p class="copy">Before the war, a fifth of the oil the world uses went through here.</p>{go("hedge-fund-data/ships/", "See the ships")}</div>
-<p class="src">Seven-day average to 20 December 2026. Source: IMF PortWatch. <span>Map imagery: Esri, Maxar, Earthstar Geographics.</span></p></div></section>
-<section class="s hfd" id="data"><div class="pin"><canvas id="gl" aria-hidden="true"></canvas><div class="tx"><h2><a href="hedge-fund-data/">Hedge Fund Data</a></h2><p class="copy">Ships, jets, satellites, filings, bets and readers.</p>{f'<ul class="hf">{figures}</ul>' if figures else ""}{go("hedge-fund-data/", "See the data")}</div></div></section>
-<section class="s lib" id="library"><div class="pin"><div class="bg" aria-hidden="true"><img {home_film("galaxy.webp")} alt="" decoding="async"></div><div class="tx"><h2><a href="research/">Research Library</a></h2><p class="copy">{documents:,} documents, each one a star.</p>{go("research/", "Enter the library")}</div></div></section>
-<section class="s tools" id="tools"><div class="pin"><div class="scr" aria-hidden="true">{films}</div><div class="tx"><h2>Then make up your own mind.</h2><ul class="tl">{tools}</ul>{go("tools-map/", "All the tools")}</div></div></section>
-<section class="s end" id="contact"><div class="pin"><div class="bg" aria-hidden="true"><img {home_film("earth-close.webp")} alt="" decoding="async"></div><div class="mid"><h2>Now you know where to look.</h2><p class="lead">The map, the data and the library are all here. Free to use.</p><p class="gos">{go("account/", "Create a free account")}</p></div>
+<section class="s say" id="record"><div class="pin"><img id="hs" src="{home_src("horse.webp")}" alt="" width="681" height="774"><div class="state"><p class="st1" data-i18n-words>{lit("Markets pay whoever knows first.")}</p><p class="st-sub">Andra gives private investors the data and research that funds pay for. Free.</p></div></div></section>
+<section class="s fg" id="data"><div class="pin">{fig("globe")}<div class="fx"><h2><a href="hedge-fund-data/">Hedge Fund Data</a></h2><p class="copy">Ships, jets, satellites, filings, bets and readers.</p>{f'<ul class="nums">{figures}</ul>' if figures else ""}{go("hedge-fund-data/", "See the data")}</div></div></section>
+<section class="s fg" id="library"><div class="pin">{fig("star")}<div class="fx"><h2><a href="research/">Research Library</a></h2><p class="copy">{documents:,} documents, each one a star.</p>{go("research/", "Enter the library")}</div></div></section>
+<section class="s fg" id="tools"><div class="pin">{fig("candles")}<div class="fx"><h2>Then make up your own mind.</h2><ul class="names">{tools}</ul>{go("tools-map/", "All the tools")}</div></div></section>
+<section class="s end" id="contact"><div class="pin"><i class="hzn" aria-hidden="true"></i><div class="mid"><h2>Now you know where to look.</h2><p class="lead">The data, the library and the tools are all here. Free to use.</p><p class="gos">{go("account/", "Create a free account")}</p></div>
 <footer class="foot"><span>&copy; {year} Andra Markets</span><span><a href="privacy/">Privacy and cookies</a></span></footer></div></section>
-</main>
-<script type="application/json" id="home-data">{json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")}</script>""",
+</main>""",
         home="",
         base="",
         scripts=("home.js",),
