@@ -1739,49 +1739,6 @@ html.opening.is-live .bar {
   }
 }
 
-/* the opening, 1 Jan 2027 (owner: "que el mapa del mundo se abra como el anterior, del centro hacia los lados"): a line of light runs
-   along the edge of the world from the middle to both sides, as the horizon of the page before did, and the world shows behind it.
-   --limb and --rad: where the top of the world is and its radius on this screen (assets/home.js) */
-.arc {
-  display: none;
-}
-html.opening .arc {
-  display: block;
-  position: absolute;
-  z-index: 2;
-  left: 50%;
-  top: var(--limb, 74svh);
-  width: calc(var(--rad, 71svh) * 2);
-  height: calc(var(--rad, 71svh) * 2);
-  margin-left: calc(var(--rad, 71svh) * -1);
-  border-radius: 50%;
-  border-top: 2px solid #fff;
-  box-shadow:
-    0 -1px 8px rgba(215, 230, 255, 0.95),
-    0 -4px 30px rgba(140, 185, 255, 0.6);
-  opacity: 0;
-  -webkit-mask: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent) 50% 0 / 0% 100% no-repeat;
-  mask: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent) 50% 0 / 0% 100% no-repeat;
-}
-html.opening.is-live .arc {
-  animation: o-arc calc(3.6s * var(--k)) cubic-bezier(0.38, 0.22, 0.4, 1) calc(0.45s * var(--k)) both;
-}
-@keyframes o-arc {
-  from {
-    opacity: 1;
-    -webkit-mask-size: 0% 100%;
-    mask-size: 0% 100%;
-  }
-  72% {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-    -webkit-mask-size: 100% 100%;
-    mask-size: 100% 100%;
-  }
-}
-
 /* the horse's scene: its words keep to their side of the horse in every language, and a short phone gives the horse less room */
 @media (min-width: 861px) and (min-height: 561px) {
   .state {

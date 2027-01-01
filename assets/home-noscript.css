@@ -5,7 +5,7 @@
 .s .fx,.s .mid,.s .state{opacity:1!important;visibility:visible!important;pointer-events:auto!important}
 .s .pin a{pointer-events:auto!important}
 .w{color:var(--ink-head)!important}
-#am,.arc{display:none!important}
+#am{display:none!important}
 .st-sub{opacity:1!important;translate:none!important}
 .fx,.fi{position:relative!important;inset:auto!important;transform:none!important;translate:none!important}
 .fg .pin{display:flex;flex-direction:column;justify-content:center;padding:96px var(--gut) 64px}

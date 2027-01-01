@@ -1272,7 +1272,7 @@ def page(notes):
 <nav class="nav" aria-label="Sections">{menu}<a href="forum/">Forum</a></nav>{gear_menu("")}<button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet">Menu</button></header>
 <nav class="sheet" id="sheet" aria-label="Menu">{menu}<a href="forum/">Forum</a><a href="contact/">Contact us</a><a href="account/">{ACCOUNT_WORDS}</a>{lang_row("langs sheet__langs")}</nav>
 <main id="main">
-<section class="s hero" id="top"><div class="pin live"><div class="bgs"><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture><i class="sun" aria-hidden="true"></i><i class="arc" aria-hidden="true"></i></div>
+<section class="s hero" id="top"><div class="pin live"><div class="bgs"><picture class="bg dy">{earth("day", ' fetchpriority="high"')}</picture><i class="sun" aria-hidden="true"></i></div>
 <div class="mid"><h1>Close the information gap.</h1><p class="gos">{go("account/", "Create a free account")}</p></div></div></section>
 <section class="s say" id="record"><div class="pin"><img id="hs" src="{home_src("horse.webp")}" alt="" width="681" height="774"><div class="state"><p class="st1" data-i18n-words>{lit("Markets pay whoever knows first.")}</p><p class="st-sub">Andra gives private investors the data and research that funds pay for. Free.</p></div></div></section>
 <section class="s fg" id="data"><div class="pin">{fig("globe")}<div class="fx"><h2><a href="hedge-fund-data/">Hedge Fund Data</a></h2><p class="copy">Ships, jets, satellites, filings, bets and readers.</p>{f'<ul class="nums">{figures}</ul>' if figures else ""}{go("hedge-fund-data/", "See the data")}</div></div></section>

@@ -349,7 +349,6 @@
         if (nh) {
           var bs = $(".hero .bgs").style;
           bs.setProperty("--limb", ((b - k) * (tall ? 0.58 : 0.5) + k * (tall ? 0.6508 : 0.7464)).toFixed(1) + "px");
-          bs.setProperty("--rad", (k * (tall ? 0.5682 : 0.713)).toFixed(1) + "px");
         }
         requestAnimationFrame(function () {
           root.classList.add("is-live");
