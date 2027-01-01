@@ -1,0 +1,916 @@
+Andra Markets · Global Markets Research
+China Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-501 · Wednesday, 30 December 2026
+
+Sector Review · SMIC, Hua Hong, Cambricon, Hygon, Huawei’s Ascend, Naura and AMEC after the exportcontrol law
+
+China’s Chipmakers in 2026:
+Record Sales, Half the June
+Price
+Every Chinese chipmaker here sold more in 2026 than ever before, and their shares have
+about halved since June. A US export-control law takes effect on 1 January without the
+President’s signature. We read the controls, Nvidia’s China sales, domestic AI-chip
+demand, capacity, the toolmakers, results and price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The accounts and the share prices have parted. SMIC’s third-quarter revenue
+
+law on 1 Jan,
+no signature
+
+rose 33.9% to a record $3.19 billion with its fabs 97.3% full, Cambricon’s nine-month revenue
+doubled and Hygon’s rose 57.6%; yet the CSI Semiconductor index is 46.5% below its July high and
+has lost 10.4% since Congress passed the Export Controls Modernization Act on 21 December.
+President Trump said on 24 December he would sign it and on 27 December that he would not, so it
+becomes law on 1 January: no licences for Nvidia’s most powerful chips, and allies pressed to stop
+servicing Chinese fabs. The law takes foreign supply away, which is the bull case for domestic chips,
+and the tools to make them, which is the bear case. SMIC’s Shanghai shares now cost 3.0 times its
+Hong Kong shares. We prefer the Hong Kong lines of SMIC and Hua Hong, at about 31 times
+earnings, to the A shares at 93 to 113 times.
+CSI Semiconductor, YTD
+to 29 Dec
+
+SMIC third-quarter
+
+Cambricon nine-month
+
+revenue
+
+revenue
+
+Since the House vote, 21–
+29 Dec
+
++23.0%
+
+$3.19bn
+
+¥9.53bn
+
+−10.4%
+
+6,086.82; −46.5% from
+11,377.82 (9 Jul)
+
++33.9% y/y; utilization
+97.3%
+
++106.8%; 2026 target ≥
+¥13.5bn
+
+CSI Semiconductor; CSI
+300 −1.9%
+
+record sales,
+half the price
+
+SMIC A = 3.0x H
+
+Exhibit 1. SMIC (Shanghai and Hong Kong), Cambricon, Naura, AMEC, CSI Semiconductor and CSI 300 in 2026 (31
+Dec 2025 = 100); SMIC’s A-share premium over its H share below (%)
+CSI 300 84
+
+CSI SEMI 123
+
+SMIC SH 88
+
+SMIC HK 59
+
+CAMBRICON 92
+
+NAURA 109
+
+AMEC 130
+250
+200
+150
+
+130
+123
+109
+100
+92
+88
+84
+59
+
+50
+200
+
+SMIC A-share premium over H share (%)
+
+A over H:
+179% → 202%
+since 21 Dec
+
+100
+0
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, CSI, DAILY, 31DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (688981.SS, 0981.HK, 688256.SS, 002371.SZ, 688012.SS, HKD=X); China Securities Index
+(931865, CSI 300); Federal Reserve H.10 yuan to 24 Dec, Yahoo after. Shanghai trading days; Hong Kong carried over holidays. Panel:
+A price in HK$ over H price, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CHIPMAKERS IN 2026
+
+1 OF 6
+
+all peak
+30 Jun–9 Jul
+
+1.0 A Year in Two Halves
+CSI Semi
++23.0%, −46.5%
+from high
+
+Up 130% to July, down half since
+
+China’s chip shares rose together into the summer and fell together after it. The CSI Semiconductor
+index closed at a record 11,377.82 on 9 July, 129.9% above where it began the year, as investors
+bought the companies meant to replace Nvidia, Applied Materials and Lam inside China. Since then it
+has lost 46.5%, through the AI sell-off of November, the record one-day rally that followed the State
+Council’s pledge of 27 November (Andra Markets 2026-147) and the export-control bill of December.
+At 6,086.82 on Tuesday it is still 23.0% up on the year, against a 15.5% fall for the CSI 300 and a
+36.0% gain for the US semiconductor index. Most of the large names have done worse than the index:
+SMIC’s Shanghai shares are down 11.8% this year and its Hong Kong shares 41.0%, Cambricon 7.5%
+and Hygon 18.0%, while the toolmakers AMEC and Naura are up 29.6% and 8.5%. Every one of them
+is 37% to 69% below its summer high. Our report of 22 December (2026-290) priced the group a week
+ago; since then the CSI Semiconductor index has lost another 10.4%, SMIC’s Hong Kong shares
+14.4% and AMEC 11.5%.
+
+SMIC HK
+−41.0%
+
+Exhibit 2. Change in share price in 2026 to 29 December: Chinese chipmakers, toolmakers, Nvidia and the indices (%)
+Hua Hong (Shanghai)
+SOX, US chips
+AMEC
+CSI Semiconductor
+Naura
+Cambricon
+STAR 50
+Hua Hong (Hong Kong)
+SMIC (Shanghai)
+Hang Seng
+CSI 300
+Hygon
+Nvidia
+SMIC (Hong Kong)
+
++52.5%
++36.0%
++29.6%
++23.0%
++8.5%
+
+tools up,
+foundry H shares
+down
+
+−7.5%
+−9.5%
+−10.9%
+−11.8%
+−12.2%
+−15.5%
+−18.0%
+−24.9%
+−41.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Sources: Yahoo Finance and China Securities Index daily closes, 31 December 2025 and 29 December 2026; price returns in local
+currency (Nvidia and the PHLX semiconductor index in dollars). Andra Markets arithmetic.
+
+2.0 Washington: A Law, a Truce and a Reversal
+331–0, then
+“I’ll sign it”,
+then no
+
+−4.3%, −2.7%,
+−4.0% on 25 Dec
+
+Nine days in December
+
+The policy news of the past fortnight came in the wrong order for investors. Congress passed the
+Export Controls Modernization Act by unanimous consent in the Senate on 20 December and 331 to 0
+in the House the next day. It bars licences for the most powerful AI chips, Nvidia’s Blackwell among
+them, to China and other countries of concern; lets lesser chips be licensed with 15 days’ notice to
+Congress; requires location checks on advanced chips; and, through the MATCH Act folded into it,
+gives allies 150 days to align their controls on chipmaking tools and servicing or face US controls
+themselves (Andra Markets 2026-296). On 23 December Washington and Beijing extended their trade
+truce by six months, to 10 July 2027, keeping tariffs capped and rare earths flowing. On 24 December
+President Trump said ‘I’ll sign it’; on Sunday 27 December he said he would not, calling the bill
+unnecessary and damaging to relations with China, but would let it become law without his signature
+on 1 January. China’s foreign ministry has promised ‘resolute countermeasures’, and Reuters reports
+that Beijing is weighing a ban on rare-earth exports. The law ends the President’s discretion to trade
+chips for soybeans, which is what Chinese buyers had been pricing.
+Shanghai traded every step. The CSI Semiconductor index fell 4.28% on 22 December, the first session
+after the House vote, and 2.65% the next day; it rose 0.64% on 24 December as the truce was
+confirmed, then fell 3.95% on 25 December, the morning after the President said he would sign, while
+Hong Kong and New York were closed. On 28 December, the first session after his reversal, SMIC’s
+Shanghai shares fell 5.15% and Hua Hong’s 2.34%, JM Financial reports, and the Shanghai Composite
+slipped 0.11% to 3,553.7. The allies object too: the Netherlands and Japan have both criticised rules
+that reach their companies’ servicing of Chinese fabs, and China’s semiconductor industry association
+called the bill ‘extreme legislation’. The market reads the law as a cost to China’s fabs before it is a
+gain to its designers.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CHIPMAKERS IN 2026
+
+2 OF 6
+
+truce to
+10 Jul 2027
+
+Exhibit A. The rules on chips for China in 2026
+
+Date
+
+Event
+
+What it means
+
+Jan 2026
+
+China customs told to stop H200 imports
+
+US approval met a Chinese block
+
+May 2026
+
+US licenses about ten Chinese firms for H200
+
+up to 75,000 chips each; none shipped then
+
+Aug 2026
+
+first H200s reach ByteDance and Tencent
+
+about 10,000 each, kept outside the mainland
+
+19 Nov
+
+remote-access rule in force
+
+cloud capacity for Chinese labs needs a licence
+
+15 Dec
+
+Nvidia halts four China chips
+
+L20, RTX Pro 6000D among them
+
+20–21 Dec
+
+Export Controls Modernization Act passes
+
+Blackwell ban in law; MATCH on tools
+
+23 Dec
+
+trade truce extended to 10 Jul 2027
+
+tariff caps and rare earths kept
+
+27 Dec
+
+Trump will not sign; law on 1 Jan
+
+China threatens countermeasures
+
+Sources: Reuters via Dawn, News Tribune and Business Day (truce, customs, rare earths); Financial Times via The Next Web (H200
+deliveries); Andra Markets 2026-147 and 2026-286 (19 November rule, 15 December halt); NBC, AP and Sinclair (24 and 27 December
+statements); StockAnalysis (bill provisions).
+
+Exhibit 3. Change since the House vote: closes of 21 December to 29 December 2026 (%)
+Hang Seng
+Nvidia
+CSI 300
+Hygon
+SOX, US chips
+SMIC (Shanghai)
+Cambricon
+STAR 50
+Hua Hong (Hong Kong)
+Hua Hong (Shanghai)
+Naura
+CSI Semiconductor
+AMEC
+SMIC (Hong Kong)
+
+SMIC −5.2%
+on 28 Dec
+
++1.3%
+−0.9%
+−1.9%
+−2.8%
+−4.8%
+−7.7%
+−8.2%
+−8.5%
+−8.9%
+−9.1%
+−9.9%
+−10.4%
+−11.5%
+−14.4%
+
+−15.0%
+
+−12.5%
+
+−10.0%
+
+−7.5%
+
+−5.0%
+
+−2.5%
+
+0.0%
+
++2.5%
+
+Sources: Yahoo Finance and China Securities Index daily closes. Shanghai traded on 25 December, Hong Kong and New York did not.
+Andra Markets arithmetic.
+
+3.0 Nvidia’s China Sales
+China + HK
+$11.05bn in Q3
+
+Bigger, and now capped by law
+
+Nvidia’s own numbers show how much China still buys from it. Its 10-Q for the quarter to 25 October
+reports $11.05 billion of revenue from customers headquartered in China and Hong Kong, against
+$2.97 billion a year earlier, including $2.4 billion of Hopper data-centre chips sold under licence
+(Andra Markets 2026-286). The H200, licensed in May for about ten Chinese companies, has arrived
+in small numbers: the Financial Times counted about 10,000 each for ByteDance and Tencent by
+August, kept outside the mainland at Beijing’s request, and Washington takes 25% of the revenue.
+Nvidia’s guide for the January quarter assumes no Chinese data-centre compute at all, and on 15
+December it halted four chips it is allowed to sell there. The law changes little in Nvidia’s numbers,
+which already exclude China, and much in China’s: without Blackwell and with a 15-day
+congressional clock on everything else, domestic chips are the only supply that can be planned. Nvidia
+closed at $140.11 on Tuesday, down 24.9% this year and 0.9% since 21 December; the US chip index
+fell 4.8% in the same days.
+
+4.0 Domestic Demand: Huawei, Cambricon, Hygon
+Ascend $12bn
+expected 2026
+
+Sales doubled, cash did not
+
+The demand that Nvidia lost has gone to three companies. Huawei, which is not listed, expects about
+$12 billion of AI-chip revenue in 2026 against $7.5 billion last year, according to reports in May, and
+its Ascend 950PR is made by SMIC on a 7-nanometre-class process without EUV; DeepSeek’s V4
+model was tuned for it. Cambricon’s revenue rose 104.5% in the third quarter to ¥3.53 billion and
+106.8% in nine months to ¥9.53 billion, with net profit of ¥3.71 billion and a 56.5% gross margin; its
+share plan targets at least ¥13.5 billion this year, which needs ¥3.97 billion in the fourth quarter, and
+¥100 billion over 2026–2028. Hygon, which sells x86 server processors and the DCU accelerators,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CHIPMAKERS IN 2026
+
+3 OF 6
+
+Q4 guide:
+no China
+
+grew nine-month revenue 57.6% to ¥14.95 billion and profit 45.1%, and on 14 December began
+sampling its fourth-generation DCU. The balance sheets are less comfortable than the income
+statements. Cambricon’s inventory has risen to ¥11.66 billion from ¥4.94 billion at the end of 2025 and
+its prepayments to ¥3.04 billion; Hygon’s operating cash flow was −¥2.44 billion in nine months as its
+customer advances fell from ¥2.02 billion to ¥12 million. Both are buying scarce wafers and memory
+ahead of sales, which is what a supply shortage looks like, and also what a stock build looks like.
+
+Cambricon
+inventory +136%
+
+Exhibit 4. Third-quarter 2026 revenue growth, year on year (%)
++104.5%
+
+Cambricon
++45.5%
+
+Hygon
++33.9%
+
+SMIC
++19.9%
+
+Hua Hong
+
++17.2%
+
+AMEC
+Naura
+
+chips up,
+tools slower
+
++1.3%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
++120.0%
+
+Sources: SMIC and Hua Hong releases (HKEX, 12 and 5 November; Hua Hong restated to include Huali Micro); Cambricon, Hygon,
+Naura and AMEC third-quarter reports (cninfo, October 2026). Local-currency figures; SMIC and Hua Hong in dollars.
+
+5.0 Capacity: The Foundries Are Full
+1.12m wafers
+a month
+
+SMIC 97%, Hua Hong 103%
+
+The foundries are the bottleneck, and they are running flat out. SMIC’s capacity rose 9.2% in a year to
+1,116,750 eight-inch-equivalent wafers a month, its utilization reached 97.3% and its gross margin
+29.9%, from 22.0%, on better prices and mix; 90.8% of its revenue now comes from China. It guides
+fourth-quarter revenue 4–6% higher at a 26–28% margin, which puts 2026 at about $12.05 billion,
+29% above 2025’s $9.33 billion. Capital spending is lagging the plan: $4.49 billion in nine months
+against $8.1 billion in 2025 and a guide of ‘roughly flat’, and the co-chief executive warned on the call
+of long delivery times for tools. Hua Hong, which completed its purchase of Huali Micro in the third
+quarter, sold a record $987.1 million at a 24.6% margin with its fabs at 102.9% and guides $1.08–1.09
+billion for the fourth quarter. The MATCH provisions bite here: servicing of installed foreign tools is
+what keeps these utilization rates, and the law asks the Dutch and Japanese to stop it within 150 days.
+
+Q4 guide
++4–6%
+
+Exhibit 5. SMIC: revenue by quarter, with the midpoint of the fourth-quarter guide ($ million)
+
++42% in
+six quarters
+
+Revenue
+3,006
+
+3,000
+2,247
+
+2,209
+
+Q1 25
+
+Q2 25
+
+2,382
+
+2,489
+
+2,505
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+3,190
+
+3,350
+
+2,000
+1,000
+0
+
+Q2 26
+
+Q3 26
+
+Q4 26 g
+
+Source: SMIC quarterly results announcements (HKEX), first quarter 2025 to third quarter 2026; Q4 2026 is the midpoint of +4–6%
+guidance. Gross margin by quarter: 22.5%, 20.4%, 22.0%, 19.2%, 20.1%, 25.3%, 29.9%.
+
+Exhibit B. Results for the third quarter of 2026
+
+Company
+
+Q3 revenue
+
+Change
+
+9M net profit
+
+$3,190m
+
++33.9%
+
+$1,105m
+
+Hua Hong
+
+$987m
+
++19.9%
+
+Q3 $123m
+
+Cambricon
+
+¥3.53bn
+
++104.5%
+
+¥3.71bn
+
+56.5% (9M) inventory ¥11.7bn
+
+Hygon
+
+¥5.86bn
+
++45.5%
+
+¥2.85bn
+
+56.6% (9M) 9M cash flow −¥2.4bn
+
+Naura
+
+¥11.31bn
+
++1.3%
+
+¥5.39bn
+
+39.4% (9M) 9M revenue +15.3%
+
+AMEC
+
+¥3.63bn
+
++17.2%
+
+¥4.13bn
+
+40.4% (9M) ¥1.62bn ex gains
+
+SMIC
+
+Gross margin Note
+29.9% Q4 guide +4–6%
+24.6% Q4 guide $1.08–1.09bn
+
+Sources: SMIC and Hua Hong Grace releases on HKEX (12 and 5 November 2026); Cambricon, Hygon, Naura and AMEC third-quarter
+reports (cninfo). Net profit attributable to shareholders; Hua Hong’s is the third quarter alone. Gross margins for the A-share companies
+are Andra Markets arithmetic from nine-month revenue and cost of sales.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CHIPMAKERS IN 2026
+
+4 OF 6
+
+6.0 The Toolmakers: Naura and AMEC
+Naura Q3
++1.3%
+
+Winners from a ban, slower in the accounts
+
+China’s toolmakers are the obvious winners from a law that pushes foreign equipment and service out
+of Chinese fabs, and their shares were the year’s best in the group. Their accounts are less exciting.
+Naura, the largest, grew third-quarter revenue just 1.3% to ¥11.31 billion and nine-month profit 5.1%,
+and its gross margin slipped to 39.4% from 41.4% as new tools were qualified at customers; inventory
+is ¥33.9 billion, more than a year of cost of sales. AMEC grew revenue 17.2% in the quarter and
+spends 31.2% of it on research, but more than half of its ¥4.13 billion nine-month profit came from
+¥1.94 billion of gains on its equity stakes and ¥0.95 billion from selling Piotech shares; excluding oneoffs it earned ¥1.62 billion. The substitution is real but gradual: SMIC and Hua Hong still run mostly
+on American, Dutch and Japanese machines, which is why Lam, KLA and Tokyo Electron report 34–
+36% of their sales from China (Andra Markets 2026-296).
+
+7.0 Valuation
+A shares
+93–113x
+
+AMEC profit:
+half is gains
+
+The same company, two prices
+
+The market pays for substitution, not for this year’s earnings, and it pays most in Shanghai. On ninemonth profit annualized, Hygon trades at 113 times, Cambricon at 107 times and SMIC’s Shanghai
+line at 94 times; Naura is on 50 times and AMEC on 41 times, or 105 times excluding its investment
+gains. The CSI Semiconductor index is on 79.8 times trailing earnings, China Securities Index reports,
+against 13.1 for the CSI 300. The Hong Kong lines of the same companies are far cheaper: SMIC at
+HK$42.12 is on 31 times, and Hua Hong at HK$66.05 on 32 times third-quarter earnings annualized,
+against 93 times for its Shanghai shares. The A-share premium over the H share has risen to 202% for
+SMIC, from 179% on 21 December, and is 193% for Hua Hong. Cambricon, at ¥529 billion, is worth
+39 times its own revenue target for 2026. Mainland money pays three times what Hong Kong pays for
+the same profits, and only mainland investors can arbitrage it, through Stock Connect.
+
+H shares
+≈ 31x
+
+Exhibit 6. Price to earnings at the close of 29 December 2026: Shanghai and Hong Kong lines, and the indices (times)
+
+same profits,
+three prices
+
+112.7
+106.8
+
+Hygon
+Cambricon
+SMIC (Shanghai)
+Hua Hong (Shanghai)
+CSI Semiconductor
+Naura
+AMEC
+Hua Hong (Hong Kong)
+SMIC (Hong Kong)
+CSI 300
+
+94.3
+93.4
+79.8
+50.4
+41.2
+31.9
+31.2
+13.1
+
+0.0
+
+20.0
+
+40.0
+
+60.0
+
+80.0
+
+100.0
+
+120.0
+
+Sources: Yahoo Finance closes; company reports (nine-month attributable profit times 4/3; Hua Hong third-quarter EPS times four);
+China Securities Index (trailing P/E of CSI Semiconductor and CSI 300). Andra Markets arithmetic.
+
+Exhibit C. Valuation at the close of 29 December 2026
+
+Price
+
+2026
+
+From high
+
+Market
+value
+
+P/E (9M ann.)
+
+SMIC (Shanghai)
+
+¥108.28
+
+−11.8%
+
+−37.4%
+
+$139bn
+
+94x
+
+SMIC (Hong Kong)
+
+HK$42.12
+
+−41.0%
+
+−52.9%
+
+$46bn
+
+31x
+
+Hua Hong (Shanghai /
+HK)
+
+¥164.50 /
+HK$66.05
+
++52.5% /
+−10.9%
+
+−58.9% /
+−69.3%
+
+$48bn /
+$16bn
+
+93x / 32x
+
+Cambricon
+
+¥841.47
+
+−7.5%
+
+−47.3%
+
+$79bn
+
+107x
+
+Hygon
+
+¥184.00
+
+−18.0%
+
+−50.3%
+
+$64bn
+
+113x
+
+Naura
+
+¥498.30
+
++8.5%
+
+−46.7%
+
+$54bn
+
+50x
+
+AMEC
+
+¥237.21
+
++29.6%
+
+−49.7%
+
+$34bn
+
+41x (105x ex
+gains)
+
+Company
+
+Sources: Yahoo Finance closes; share counts from HKEX monthly returns for November (SMIC 8,562m; Hua Hong 1,928m) and thirdquarter balance sheets (A shares). Market values at each line’s price for all shares, at ¥6.672 and HK$7.838 per dollar. Earnings: ninemonth attributable profit times 4/3; Hua Hong third-quarter EPS times four. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CHIPMAKERS IN 2026
+
+5 OF 6
+
+7.5 What Is New, and What to Watch
+
+January decides the list
+
+Exhibit D. What is new since our earlier reports, and the calendar
+
+Subject
+
+What we reported
+
+New since / next
+
+Chip stocks
+
+CSI Semi +37.2% to 21 Dec (2026-290)
+
++23.0% to 29 Dec; −10.4% in six sessions
+
+The bill
+
+passed 331–0 on 21 Dec (2026-296)
+
+Trump will not sign; law on 1 Jan
+
+Trade truce
+
+expires 10 Jan (2026-290)
+
+extended to 10 Jul 2027 on 23 Dec
+
+SMIC A/H
+
+2.8 times (2026-290)
+
+3.0 times
+
+1 Jan 2027
+
+law takes effect
+
+Commerce lists covered tools; 150-day ally clock
+
+Mid-Jan 2027
+
+remote-access licence window; TSMC capex
+
+Southeast Asian compute for Chinese labs
+
+Feb 2027
+
+SMIC, Hua Hong Q4 results
+
+2027 capex and tool deliveries
+
+Any day
+
+China’s countermeasures
+
+rare earths, probes of US chip firms
+
+Sources: Andra Markets 2026-147, 2026-286, 2026-290 and 2026-296; AP, Reuters and NBC as cited above. Results months follow the
+companies’ usual timetable and are not confirmed.
+
+8.0 Our Reading
+prefer SMIC H,
+Hua Hong H
+
+Own the supply, not the story
+
+The law settles one question and opens another. It settles demand: with Blackwell banned and
+everything else on a congressional clock, Chinese AI labs will buy Huawei, Cambricon and Hygon,
+which sell all they can make. It opens supply: those chips are made by SMIC on foreign tools, and if
+allies stop servicing them the bottleneck tightens. We prefer the foundries, which are full, price their
+wafers higher and are cheap in Hong Kong: SMIC and Hua Hong’s H shares at about 31 times. We
+would not pay 107 to 113 times for Cambricon and Hygon while their inventories grow faster than
+their sales.
+Two things would change this. A wide Commerce list that reaches servicing of mature-node tools
+would cut SMIC’s utilization before Naura and AMEC can fill the gap. And a Chinese rare-earth ban in
+reply would end the truce early and take the whole market lower. The first evidence will be SMIC’s
+2027 capital spending guide in February.
+
+reading: record accounts, half the june price. the law secures domestic
+demand and threatens the tools; prefer the foundries in hong kong at
+about 31 times to the a-share designers at over 100
+Methodology and Source Notes
+Method. This report is based on SMIC’s and Hua Hong Grace’s quarterly results announcements and November monthly returns
+(HKEX), the third-quarter 2026 reports of Cambricon, Hygon, Naura and AMEC, Cambricon’s operating update of 24 October and
+Hygon’s product notice of 14 December (cninfo), and Nvidia’s figures as read in Andra Markets 2026-286. Prices are Yahoo Finance
+closes and China Securities Index levels to 29 December; the yuan is the Federal Reserve’s H.10 rate to 24 December and Yahoo’s
+intraday rate after it (¥6.672). Multiples annualize nine-month profit and are Andra Markets arithmetic, not consensus. Secondary: the
+bill’s provisions and the 24 and 27 December statements (NBC, AP, Sinclair, StockAnalysis, Al Jazeera), the truce and rare-earth
+reports (Reuters via Dawn and News Tribune), the H200 deliveries (Financial Times via The Next Web), Huawei’s revenue and
+Ascend output (Tom’s Hardware, 5 May), SMIC’s full-year comment (investingLive) and the 28 December moves (JM Financial).
+Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. SMIC; Hua Hong Grace; HKEX; Cambricon; Hygon; Naura; AMEC; cninfo; China Securities Index; Federal
+Reserve; Yahoo Finance; Reuters; AP; NBC; Al Jazeera; The Next Web; Tom’s Hardware; investingLive; StockAnalysis; Andra
+Markets 2026-147, 2026-286, 2026-290 and 2026-296.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S CHIPMAKERS IN 2026
+
+6 OF 6
+
+watch the
+service ban
+two risks

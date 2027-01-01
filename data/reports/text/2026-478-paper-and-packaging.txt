@@ -1,0 +1,970 @@
+Andra Markets · Global Markets Research
+Global Equities · Paper and Packaging
+
+Thematic Research
+
+Report No. 2026-478 · Wednesday, 30 December 2026
+
+Sector Review · Box demand, containerboard prices, mill closures, aluminium cans and tariffs, results and valuation
+
+Paper and Packaging in 2026:
+Box Prices Rose, Boxes Did Not
+US corrugated box prices are up 16% since December, the fastest rise in years, and the
+mills say they are sold out. Yet box shipments fell, freight and energy ate the price rises,
+and the paper companies’ shares lost ground while the can makers rose. This report covers
+International Paper, Smurfit Westrock, Packaging Corp, Mondi, Amcor and Ball.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The packaging year split in two. The can makers did well: Ball rose 24.2% to
+
+box PPI
++16.2%
+
+Tuesday’s close and Crown 18.7%, as aluminium shipments grew and the tariff on the metal was
+passed to customers. The paper side did not. International Paper fell 22.3% even counting the DS
+Smith shares it handed out on 7 December, Mondi 17.3%, Smurfit Westrock rose 1.6% and Amcor fell
+1.1%; only Packaging Corp, up 14.0%, beat the S&P 500. Prices were not the problem. The US
+producer price of corrugated boxes rose 16.2% between December and November, most of it after
+April, as the mills passed on the costs of the war. But International Paper’s box shipments fell 2% a
+day, and Smurfit Westrock expects to absorb about $700 million of extra freight and energy. The price
+rises are real but have only caught up with costs. We prefer Packaging Corp and Ball; Smurfit
+Westrock is the cheap recovery.
+US corrugated box PPI,
+Nov (BLS)
+
+Ball, best of the six, 2026
+
++24.2%
+
++16.2%
+on December 2025; +6.1%
+in November alone
+
+IP −22.3%, Mondi
+−17.3%; S&P 500 +8.0%
+
+Smurfit Westrock, 2026
+EBITDA
+
+$4.7bn
+2025: $4.94bn; ≈$700m
+more freight, energy
+
+cans +19 to
++24%
+paper −22 to
++14%
+
+price caught
+up with cost
+
+IP box shipments a day, Q3
+
+−2%
+Packaging Corp legacy
+−0.5%; Ball cans +4.7%
+
+Exhibit 1. Ball, Packaging Corp, Smurfit Westrock, International Paper, Mondi and the S&P 500 in 2026 (31
+December 2025 = 100); US Midwest aluminium premium below ($ a tonne)
+S&P 500 108
+
+MONDI 83
+
+BALL 124
+
+PACKAGING CORP 114
+
+SMURFIT WESTROCK 102
+
+INTL PAPER 78
+130
+
+124
+
+120
+
+114
+110
+108
+102
+
+100
+90
+
+83
+80
+78
+
+premium $2,616,
+1 June
+
+Midwest aluminium premium ($/t)
+2,000
+1,000
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only; Mondi in pence on the London Stock
+Exchange, carried forward on UK holidays. International Paper is adjusted by Yahoo for the DS Smith distribution of 7 December. Lower
+panel: CME Midwest aluminium premium (Platts) front-month futures (AUP=F), converted at 2,204.62 lb a tonne.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAPER AND PACKAGING IN 2026
+
+1 OF 6
+
+paper peaked
+in February
+
+1.0 The Year in the Shares
+IP −37.8%
+from February
+
+Cans up, paper down
+
+Packaging was two industries this year. The can makers rose: Ball gained 24.2% to $65.77 and Crown
+Holdings 18.7%, both within 4% of their highs. The paper and board companies peaked in February,
+when the mills were raising prices into a recovery that did not come, and fell. International Paper is
+37.8% below its 11 February high and down 22.3% this year on Yahoo’s adjusted series, which counts
+the DS Smith shares distributed on 7 December; the share price alone fell about 30%. Mondi fell
+17.3% in London, Graphic Packaging 29.9% and Greif 13.5%, while Smurfit Westrock ended 1.6%
+higher but 24.2% below its February peak. Packaging Corp was the exception, up 14.0%, because it
+bought Greif’s containerboard business and ran its mills full. The worst was the glass maker O-I, down
+70.9%. The market paid for volume growth, and only the cans had it.
+
+O-I −70.9%:
+glass lost
+
+Exhibit 2. Change in share price in 2026 to 29 December: paper, board and can makers, the materials fund and the
+indices (%)
+Ball
+Crown Holdings
+Packaging Corp
+XLB materials fund
+FTSE 100
+S&P 500
+Sonoco
+Smurfit Westrock
+Amcor
+Silgan
+Greif
+Mondi
+International Paper
+Graphic Packaging
+O-I Glass
+
++24.2%
++18.7%
++14.0%
++10.2%
++10.2%
++8.0%
++2.6%
++1.6%
+
+the six:
+−22.3 to +24.2%
+
+−1.1%
+−4.6%
+−13.5%
+−17.3%
+−22.3%
+−29.9%
+−70.9%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only; Mondi in pence. International Paper adjusted
+by Yahoo for the DS Smith distribution (the price alone: about −30%). Amcor adjusted for its 1-for-5 reverse split of 14 January. XLB is
+the Materials Select Sector SPDR. Andra Markets arithmetic.
+
+2.0 Box Demand
+IP −2% a day,
+PKG legacy −0.5%
+
+Flat at best
+
+Boxes are a measure of the goods economy, and it was soft. International Paper’s North American box
+shipments fell about 2% a day in the third quarter, which it blamed on West Coast fresh produce,
+weaker protein markets and lower exports. Packaging Corp’s legacy business shipped 0.5% fewer
+boxes, after a record second quarter; with Greif’s plants it shipped 10.6% more. Smurfit Westrock’s
+North American volumes rose in the third quarter but are lower for nine months, costing $196 million
+of sales. Parcels tell the same story: the Postal Service handled 5.3% fewer parcels in its year to
+September (Andra Markets 2026-383), and freight volume rose only 2.3% (2026-387). The bright
+spots were cans and Europe’s flexible paper: Ball’s shipments rose 4.7%, Amcor’s volumes 1%, and
+Mondi reported good order books. Nobody is shipping more boxes; they are charging more for them.
+Exhibit A. Volumes in the third quarter of 2026 against a year earlier
+
+Company
+
+Measure
+
+Change What the company said
+
+International Paper
+
+N. American box shipments, per day
+
+≈ −2% produce, protein, exports weaker
+
+Packaging Corp
+
+Corrugated shipments, legacy
+
+−0.5% weakness in agricultural markets
+
+Packaging Corp
+
+Corrugated shipments, with Greif
+
++10.6% mills at full capacity
+
+Smurfit Westrock
+
+N. America sales from volume
+
++$62m nine months: −$196m
+
+Mondi
+
+Group
+
+n.a. good order books, maintenance shuts
+
+Amcor
+
+Group volumes
+
++1% September quarter
+
+Ball
+
+Global aluminium packaging shipments
+
++4.7% new capacity in Europe and India
+
+Sources: International Paper 10-Q (30 September); Packaging Corp release (8-K, 21 October); Smurfit Westrock 10-Q; Mondi Q3
+trading update (15 October); Amcor release (8-K, 4 November); Ball release (8-K, 3 November).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAPER AND PACKAGING IN 2026
+
+2 OF 6
+
+fewer parcels,
+fewer boxes
+
+3.0 Containerboard Prices
+box PPI +16.5%
+since April
+
+Cost push, not demand pull
+
+The price rises came in two waves. The US producer price of corrugated shipping containers was flat
+from January to April, then rose 16.5% in seven months, 6.1% in November alone; recycled
+paperboard rose 13.1% since December and unbleached kraft board, the linerboard family, 6.7%.
+Packaging Corp realised its first announced increase in the second quarter and began the second in the
+third, and price and mix added 79 cents a share to its quarter. The reason was cost, not demand. The
+war in the Gulf lifted diesel, energy and freight: Smurfit Westrock says it will absorb about $700
+million more freight and energy in 2026, its North American costs rose $157 million in the quarter, and
+it has raised prices to recover them in 2027. In Europe Mondi and Smurfit Westrock have pushed
+containerboard prices through with the usual lag. Margins will widen only if the prices stick after costs
+ease.
+
+SW: ≈$700m
+freight, energy
+
+Exhibit 3. US producer prices for corrugated boxes and containerboard, monthly (December 2025 = 100)
+Corrugated boxes
+
+Recycled paperboard
+
+All paperboard
+
+Unbleached kraft board
+116
+
+115
+113
+
+110
+
+the war’s
+costs arrive
+
+109
+107
+
+105
+
+100
+
+95
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: US Bureau of Labor Statistics, producer price indexes WPU09150301 (corrugated shipping containers), WPU09141105 (recycled
+paperboard), WPU09141107 (unbleached kraft packaging paperboard) and WPU0914 (all paperboard), January 2025 to November
+2026; the last four months are preliminary. Andra Markets arithmetic.
+
+4.0 Mill Closures and Deals
+IP shut 3 mills
+in 2025
+
+Less capacity, fewer owners
+
+The industry is shrinking its capacity to protect the price. International Paper closed its Red River,
+Savannah and Riceboro containerboard mills in 2025, then bought the NORPAC mill in Washington
+for $362 million in June and converted a paper machine at Riverdale. Smurfit Westrock closed about
+600,000 tons of high-cost capacity in 2025 and more European mill capacity this year, and is buying
+CMPC’s Chilean containerboard business for $420 million. Packaging Corp stopped the No. 2 machine
+and kraft pulping at Wallula, a $60 million charge, and Mondi is closing six converting plants. The
+largest change is International Paper’s: it spun off its European business as DS Smith on 7 December,
+keeping 19.9%, expects to write down $4.1–5.0 billion, and left the London market on 22 December.
+Closures support prices, but they also show the industry does not expect demand to fill the mills.
+Exhibit B. Capacity, closures and portfolio changes, 2025–26
+
+Company
+
+Closed or cut
+
+Bought or built
+
+Sold or spun
+
+International
+Paper
+
+Red River, Savannah, Riceboro mills
+(2025)
+
+NORPAC mill, $362m
+
+DS Smith (EMEA),
+80.1%
+
+Smurfit Westrock
+
+≈600,000 t (2025); EU mills
+($108m)
+
+CMPC Chile, $420m
+
+loss-making units
+
+Packaging Corp
+
+Wallula No. 2 machine; box plants
+
+Greif containerboard
+
+closed plant sites
+
+Mondi
+
+six converting plants (≈580 jobs)
+
+expansions largely complete
+
+two solid board plants
+
+Ball
+
+plant closures (charges)
+
+Baruth, Germany; India;
+Benepack
+
+Saudi business (2025)
+
+Sources: International Paper 10-Q and 8-Ks (22 November, 7 December); Smurfit Westrock 2025 results (11 February) and 10-Q;
+Packaging Corp releases (January–October); Mondi half-year results (30 July) and Q3 update; Ball release (3 November).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAPER AND PACKAGING IN 2026
+
+3 OF 6
+
+DS Smith out,
+7 December
+
+5.0 Cans, Aluminium and Tariffs
+Ball sales +24%,
+profit +2.5%
+
+Passed through, and growing
+
+The can makers carried the tariff without keeping it. Aluminium in the US costs the world price plus
+the Midwest premium, which carries the 50% Section 232 duty; the premium peaked at about $2,616 a
+tonne on 1 June and was $1,896 on Tuesday, little changed from the $1,910 in our aluminium report
+(2026-352). Ball passes metal through to its customers, so its third-quarter sales rose 24% to $4.19
+billion while comparable operating earnings rose 2.5%; in North America they fell to $210 million
+from $215 million on start-up costs and the higher metal price. Ball also reversed tariff accruals after a
+favourable Commerce Department ruling. Its GAAP loss came from a $475 million charge to buy out
+its UK pension. Demand is the case: global shipments rose 4.7%, and Ball guides to comparable EPS
+growth above 10%. The open risk is the US trade proposal of up to 35% on 14 economies (2026-387).
+For cans, tariffs raise revenue, not profit.
+
+premium ≈$1,900,
+50% tariff
+
+Exhibit C. Cans and aluminium: what the tariff did to Ball in the third quarter
+
+Measure
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+Net sales
+
+$4,190m
+
+$3,380m
+
++24%
+
+Comparable operating earnings
+
+$451m
+
+$440m
+
++2.5%
+
+North and Central America segment
+
+$210m
+
+$215m
+
+−2.3%
+
+Global aluminium packaging shipments
+
++4.7%
+
+Midwest premium, 29 Dec ($/t)
+
+1,896
+
+1,969*
+
+−3.7%
+
+Sources: Ball release (8-K, 3 November 2026); Midwest premium from CME futures (AUP=F) via Yahoo Finance. *31 December 2025,
+so the change is for the year to 29 December. Andra Markets arithmetic.
+
+6.0 Results
+PKG EBITDA
++14.7%
+
+Greif and
+price
+
+Packaging Corp up, Europe down
+
+Third-quarter EBITDA rose only at Packaging Corp, by 14.7% to $577 million, on Greif and prices.
+International Paper’s fell 1.9% to $843 million, though its North American segment profit recovered to
+$427 million from a loss and it guides to $2.27–2.31 billion of North American EBITDA this year.
+Smurfit Westrock’s fell 7.5% to $1,205 million and it puts 2026 at about $4.7 billion, below 2025’s
+$4.94 billion. Mondi earned €196 million, 12.1% less. Amcor’s fell 3% with only $50 million of the
+$650 million of Berry synergies yet, and it lowered its July–December EPS guidance to $1.70–1.80.
+Ball’s comparable operating earnings rose 2.5%. Only the company with a deal and full mills grew.
+
+Amcor cut
+its guidance
+
+Exhibit 4. Adjusted EBITDA, third quarter of 2026 against the third quarter of 2025 (%)
+20.0
+
++14.7
+
+10.0
+
++2.5
+
+0.0
+−1.9
+
+−3.0
+
+−10.0
+
+−7.5
+−12.1
+
+−20.0
+
+Packaging Corp
+
+Ball
+
+Amcor
+
+Intl Paper
+
+Smurfit Westrock
+
+Mondi
+
+Sources: third-quarter releases (8-Ks, 21 October to 4 November) and Mondi’s Q3 trading update. Each company’s own adjusted
+measure; Ball is comparable operating earnings; Amcor is the September quarter; Mondi in euros, including forestry fair value. Andra
+Markets arithmetic.
+
+Exhibit D. The six companies: third quarter and guidance
+
+Company
+
+Q3 sales
+
+Adj. EBITDA
+
+y/y
+
+Margin Guidance
+
+International Paper
+
+$6,197m
+
+$843m
+
+−1.9%
+
+13.6% N. America EBITDA $2.27–2.31bn
+
+Smurfit Westrock
+
+$8,161m
+
+$1,205m
+
+−7.5%
+
+14.8% 2026 EBITDA ≈$4.7bn
+
+Packaging Corp
+
+$2,602m
+
+$577m
+
++14.7%
+
+22.2% Q4 EPS $2.81 ex-special
+
+Mondi
+
+n.a.
+
+€196m
+
+−12.1%
+
+n.a. higher paper prices in Q4
+
+Amcor
+
+$6,129m
+
+$883m
+
+−3.0%
+
+14.4% Jul–Dec EPS $1.70–1.80 (cut)
+
+Ball
+
+$4,190m
+
+$451m*
+
++2.5%
+
+10.8% comparable EPS +10%+; FCF ≈$900m
+
+Sources: as Exhibit 4. *Comparable operating earnings, not EBITDA. Amcor moved its year-end to December; July–December 2026 is a
+transition period. International Paper includes its European business, spun off on 7 December.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAPER AND PACKAGING IN 2026
+
+4 OF 6
+
+Exhibit 5. Mondi: underlying EBITDA by quarter, including forestry fair value (€ million)
+290
+
+300
+
+H1 2026
+−33% on 2025
+
+274
+
+250
+
+223
+
+214
+
+212
+
+196
+
+200
+
+167
+
+150
+100
+50
+0
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: Mondi Q3 2026 trading update (15 October 2026), quarterly table. The second quarter of 2026 includes a forestry fair value loss
+of €43 million.
+
+7.0 Valuation
+EV/EBITDA
+7.2x to 12.0x
+
+Smurfit cheapest, Packaging Corp dearest
+
+The six are worth about $98 billion together, and the market pays for reliability. Packaging Corp trades
+at 12.0 times its trailing EBITDA and 22 times this year’s earnings, the price of full mills and a clean
+balance sheet. Smurfit Westrock, at 7.2 times its 2026 estimate and with a 4.6% yield, is the cheapest
+on earnings that are depressed by costs it says it will recover. Mondi trades at 8.4 times trailing
+EBITDA after a year of cuts, Amcor at 8.5 times with a 6.4% yield and 3.6 times leverage, and
+International Paper at about 10 times this year’s North American EBITDA. Ball is priced as a grower,
+at about 17 times our reading of its 2026 earnings, with a 1.2% yield because it returns cash mainly
+through buybacks. International Paper’s 6.0% yield is on its last rate before the spin-off, which the
+smaller company has yet to confirm. The paper names are cheap on this year’s numbers; they need
+2027’s prices to stick.
+
+Amcor yields
+6.4%
+
+Exhibit E. Valuation at the close of 29 December 2026
+
+Company
+
+Price
+
+2026
+
+From high
+
+Market value
+
+EV/EBITDA
+
+P/E
+
+Yield
+
+International Paper
+
+$30.61
+
+−22.3%
+
+−37.8%
+
+$16.2bn
+
+≈ 10.0x
+
+—
+
+6.0%†
+
+Smurfit Westrock
+
+$39.29
+
++1.6%
+
+−24.2%
+
+$20.6bn
+
+7.2x
+
+—
+
+4.6%
+
+Packaging Corp
+
+$235.01
+
++14.0%
+
+−9.3%
+
+$20.9bn
+
+12.0x
+
+22.2x
+
+2.6%
+
+Mondi
+
+751.4p
+
+−17.3%
+
+−21.6%
+
+£3.3bn
+
+8.4x
+
+—
+
+1.6%
+
+Amcor
+
+$41.26
+
+−1.1%
+
+−18.4%
+
+$19.1bn
+
+8.5x
+
+11.8x
+
+6.4%
+
+Ball
+
+$65.77
+
++24.2%
+
+−3.4%
+
+$17.1bn
+
+—
+
+16.7x
+
+1.2%
+
+Sources: Yahoo Finance closes; shares and net debt from September filings (Mondi: June). EBITDA: International Paper North America
+2026 guidance midpoint, net of its DS Smith stake; Smurfit Westrock 2026 estimate; Packaging Corp, Mondi and Amcor last four
+quarters. P/E: Packaging Corp 9M plus Q4 guidance; Amcor July–December guidance × 2; Ball 2025 × 1.10. †Last rate before the spinoff. Andra Markets arithmetic, not consensus.
+
+Exhibit 6. Enterprise value over EBITDA at the close of 29 December (times)
+
+10.0x
+
+International Paper
+
+Amcor
+
+8.5x
+
+Mondi
+
+8.4x
+
+7.2x
+
+Smurfit Westrock
+0.0x
+
+reliability
+costs 5 turns
+
+12.0x
+
+Packaging Corp
+
+2.0x
+
+4.0x
+
+6.0x
+
+8.0x
+
+10.0x
+
+12.0x
+
+Source: Exhibit E. Ball is not shown: it does not publish a comparable EBITDA. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAPER AND PACKAGING IN 2026
+
+5 OF 6
+
+8.0 What to Watch
+
+Whether 2027’s prices stick
+
+Exhibit F. The calendar for paper and packaging
+
+Date
+
+Event
+
+Why it matters
+
+Mid-January
+
+US producer prices for December (BLS)
+
+whether box prices keep rising
+
+Late Jan–Feb
+
+Q4 results: Packaging Corp, IP, Smurfit Westrock, Ball
+
+2027 guidance; price realisation
+
+February
+
+Amcor’s first December year-end results
+
+Berry synergies; leverage 3.6x
+
+Feb–Mar
+
+Mondi full-year results
+
+final dividend; plant closures done
+
+H1 2027
+
+Smurfit Westrock–CMPC closes
+
+Latin American containerboard
+
+2027
+
+US tariff proposal on 14 economies (2026-387)
+
+aluminium, can and box costs
+
+Sources: company filings (SEC EDGAR, October–December 2026); Mondi; BLS release schedule. Results dates are not yet confirmed.
+
+9.0 Our Reading
+prefer PKG,
+Ball; SW cheap
+
+what would
+change our view
+
+Own the full mills and the cans
+
+This is the library’s first look at paper and packaging. It connects to the aluminium report (2026-352),
+which showed the tariff sitting in the Midwest premium, and to the parcel and trucking reports (2026383, 2026-387), which showed fewer packages and dearer freight; this report shows who pays for both.
+What is new this month is the DS Smith spin-off and November’s 6.1% jump in box prices. We prefer
+Packaging Corp, the one company growing earnings, and Ball, whose volumes grow and whose tariff
+costs pass through. Smurfit Westrock is the cheap recovery: at 7.2 times, it needs only part of its price
+rises to stick. We would wait on International Paper until its smaller, North American company shows
+a clean quarter, with box shipments steady and the $4.1–5.0 billion write-down behind it; its 6.0%
+yield is attractive only if the new board keeps the rate. Mondi needs Europe’s energy costs to fall
+before its paper price rises turn into margin. The risk is that when diesel and energy fall, buyers ask for
+the price rises back.
+Two things would make us more positive on the paper side: box shipments growing again, which no
+company reported this year, and the December and January producer prices holding November’s level.
+Amcor is the one we would watch for a change of view: at 8.5 times with a 6.4% yield it is cheap, but
+it has cut its guidance and must show that the Berry synergies arrive before its leverage of 3.6 times
+can fall. Until then, price is carrying the sector, not volume.
+
+reading: box prices rose 16% on war costs while boxes shipped fewer;
+cans grew and passed the tariff through. prefer packaging corp and
+ball; smurfit westrock is the cheap recovery
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 releases and 10-Qs of International Paper, Smurfit Westrock, Packaging Corp, Amcor
+and Ball (SEC EDGAR), their fourth-quarter 2025 releases, International Paper’s DS Smith 8-Ks, and Mondi’s half-year results and
+Q3 trading update (mondigroup.com). Producer prices are BLS series from its flat files. Share prices and the aluminium premium are
+Yahoo Finance closes; International Paper and Amcor are as adjusted by Yahoo for the spin-off and the reverse split. Valuations are
+Andra Markets arithmetic, not consensus; Ball’s P/E uses its own growth guidance. Secondary: the parcel, freight and tariff context
+from Andra Markets 2026-383 and 2026-387, and no industry box shipment data, which we could not obtain. Data as of 30 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. International Paper, Smurfit Westrock, Packaging Corp, Amcor, Ball (SEC EDGAR); Mondi; US Bureau of Labor
+Statistics; Yahoo Finance; Andra Markets 2026-352, 2026-383, 2026-387.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAPER AND PACKAGING IN 2026
+
+6 OF 6
+
+risk: cost falls,
+prices follow

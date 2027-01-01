@@ -1,0 +1,862 @@
+Andra Markets · Global Markets Research
+Macro · Russia and Ukraine
+
+Thematic Research
+
+Report No. 2026-485 · Wednesday, 30 December 2026
+
+Outlook · The Russian economy, the rouble, oil revenue under sanctions, Ukraine’s financing and the talks
+
+Truces, Not Peace: Russia,
+Ukraine and the Rouble at the
+End of 2026
+Russia ends 2026 with inflation rising again, a central bank that discussed a hike this
+month and oil revenue at a six-year low despite a 47% rise in Brent. Ukraine has its 2026
+money and half of what it needs for 2027. Three holiday truces are the most the talks have
+produced. This report reads what is new since our October note on sanctions and sets out
+what we expect for 2027.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The Bank of Russia held its key rate at 14% on 18 December for the third
+revenue
+−10.2%,
+Brent +47%
+
+meeting running, and the summary published this morning shows the Board weighed a hike, not a cut:
+inflation is close to 7.9% and ten-year OFZ yields have risen three points this year to 17.4%. Oil and
+gas revenue fell 10.2% in the eleven months to November, as a strong rouble, wide Urals discounts and
+Ukrainian drone strikes on refineries offset dear crude. Brussels has frozen its $44.10 price cap until
+July 2027 and adopted a 22nd package; Washington’s waiver of the Graham Act still stands. Ukraine
+received €44.7 billion of the EU’s €45 billion for 2026, but the extra €45 billion for 2027 waits on a
+January summit. Moscow accepts 48-hour truces and rules out a lasting one. We expect the war to run
+through 2027, the rouble to drift weaker and the Bank of Russia to stay at 14% or higher into the
+spring.
+Bank of Russia key rate
+
+14%
+held 18 Dec; a hike was
+discussed
+
+Official USD/RUB, set 29
+Dec
+
+Oil and gas revenue, JanNov
+
+EU loan paid to Ukraine
+in 2026
+
+82.08
+
+−10.2%
+
+€44.7bn
+
+rouble −4.7% against the
+dollar in 2026
+
+RUB 7.21 trillion (Minfin)
+
+of €45bn; 2027 gap ≈
+€70bn (EC)
+
+Exhibit 1. The Bank of Russia’s official dollar rate, roubles per dollar, with its key rate below (%), January 2025
+to December 2026
+USD/RUB, OFFICIAL (R1) 82
+
+rouble weakens from May
+
+100
+90
+82
+
+80
+70
+20
+
+KEY RATE, %
+
+five cuts,
+then three
+holds
+
+10
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+BANK OF RUSSIA, DAILY, 10JAN2025-30DEC2026
+
+Andra Markets
+
+Source: Bank of Russia official rates by date of validity, 10 January 2025 to 30 December 2026 (the rate for 30 December was set on 29
+December); key rate effective from the Monday after each decision. A higher line means a weaker rouble.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RUSSIA, UKRAINE AND THE ROUBLE
+
+1 OF 6
+
+hold, but a
+hike was
+on the table
+
+€45bn for
+2027 still
+unsigned
+
+strongest:
+70.79 on
+22 May
+
+1.0 The Central Bank Turns Hawkish
+core 8.8%
+annualised,
+Oct-Nov
+
+10-year
+17.37%,
++2.9 pts
+
+From cuts to a hike debate
+
+The Bank of Russia cut five times in the first seven months, from 16% to 14% in July, and has held
+since. What changed is inflation. Prices rose at a seasonally adjusted annualised 9.2% in October and
+November and core prices at 8.8%, against 6.3% in the third quarter; annual inflation reached 7.8% by
+14 December and, by Rosstat’s weekly data, about 7.9% a week later, with prices up 7.82% since
+January against the bank’s October range of 7.1-7.6%. Governor Nabiullina blamed one-off rises in
+utility tariffs and meat, and a ‘temporary reduction in production capacity’, chiefly in refining. The
+summary of the discussion, published this morning, says the Board considered only two options,
+holding or raising, and a majority chose to wait for data on underlying inflation and the recovery of
+capacity. Nabiullina’s warning is explicit: without signs of slowing inflation, there may be no room to
+cut in 2027, or a need to raise.
+
+2 options:
+hold or
+hike
+
+The bond market had moved first. The zero-coupon OFZ curve the central bank publishes has
+steepened all year: the one-year yield is 14.00%, close to the key rate, but the ten-year rose from
+14.44% at the end of 2025 to 17.37% on 29 December. Nabiullina called the point ‘critical’: a lower
+key rate has not made long-term money cheaper, because markets expect inflation and rates to stay
+high. Growth is close to the 1% the bank expects for 2026: Rosstat puts third-quarter GDP 1.0% above
+a year earlier and the first nine months 0.8%, after a contraction of 0.2% in the first quarter.
+Unemployment was 2.2% in September.
+Exhibit 2. The OFZ zero-coupon yield curve at the end of 2025 and on 29 December 2026, by maturity (% a year)
+30 Dec 2025
+
+short end
++1 pt, long
+end +3 to +4
+
+29 Dec 2026
+17.7%
+
+17.0%
+16.0%
+15.0%
+14.0%
+
+key rate 14%
+
+13.8%
+
+13.0%
+
+the long end prices risk
+
+12.0%
+3m
+
+9m
+
+2y
+
+5y
+
+10y
+
+20y
+
+Source: Bank of Russia, zero-coupon yield curve of Russian government bonds (OFZ), 30 December 2025 and 29 December 2026.
+
+Exhibit A. Russia’s economy at the end of 2026, against our October note
+
+Measure
+
+Latest
+
+Key rate
+
+14.00% (held 18 Dec)
+
+14.00% Bank of Russia
+
+7.8% (14 Dec); ≈7.9% (21
+Dec)
+
+6.35% (Sep) Bank of Russia;
+Rosstat*
+
+Annual inflation
+Real GDP, on a year
+
++1.0% (Q3); +0.8% Jan-Sep
+
+In 2026-60 (19 Oct) Source
+
+0.6-0.9% forecast Rosstat*
+
+Ten-year OFZ zero-coupon
+yield
+
+17.37% (29 Dec)
+
+n/a Bank of Russia
+
+USD/RUB, official
+
+82.08 (set 29 Dec)
+
+83.62 Bank of Russia
+
+Oil and gas revenue
+
+RUB 7.21tn Jan-Nov,
+−10.2%
+
+RUB 5.47tn Jan-Sep, Minfin
+−17%
+
+Federal deficit, Jan-Nov
+
+RUB 4.72tn
+
+RUB 5.19tn (Jan-Sep) Minfin
+
+2027 budget: revenue /
+spending
+
+RUB 43.3tn / 48.7tn
+
+draft budget law*
+
+Sources: Bank of Russia (decision, statement, summary of the discussion of 30 December, OFZ curve, official rates); Ministry of Finance,
+monthly budget execution data to November (preliminary); *Rosstat via Interfax and AK&M, and the 2027 budget law via Interfax and
+Meduza (secondary).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RUSSIA, UKRAINE AND THE ROUBLE
+
+2 OF 6
+
+2.0 Oil Revenue Under Sanctions
+Urals $72.4
+in Nov, cap
+$44.10
+
+Dear crude, thin receipts
+
+The Gulf war has been good for oil prices and less good for Moscow’s budget. Brent’s front month
+ended Tuesday at $89.37, about 47% above its close of 2025, yet the Finance Ministry collected RUB
+7.21 trillion of oil and gas revenue in the eleven months to November, 10.2% less than a year earlier.
+Three things ate the windfall: a rouble that was 10% stronger in May than in January, discounts on
+Urals, and ‘damper’ payments to refiners, which Reuters reports rose to about RUB 2 trillion. CREA, a
+Finnish research group, puts Urals at $72.4 a barrel in November, down 28% in a month and still 64%
+above the $44.10 cap, and estimates the war added €41 billion to Russia’s seaborne export revenue
+between March and November. Ukrainian drones are the other constraint: refinery runs in November
+were about a fifth below a year earlier, Tuapse has loaded no products since June and Novorossiysk’s
+product loadings were 83% lower. The diesel deal of October has not delivered: CREA found no
+Russian diesel unloaded in US ports in November.
+Exhibit 3. Russia’s federal oil and gas revenue by month, 2025 and 2026 (RUB billion)
+2025
+
+Oct: 971bn,
+quarterly
+tax
+
+2026
+
+1,200
+1,086
+
+1,081
+
+1,000
+
+971
+
+934
+
+889
+
+856
+
+800
+
+789
+
+787
+
+771
+
+769
+
+684
+
+679
+617
+
+582
+
+600
+400
+
+513
+393
+
+66% on
+sanctioned
+tankers
+
+531
+
+505
+
+495
+
+432
+
+424
+
+452
+
+200
+0
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Source: Ministry of Finance of Russia, brief information on federal budget execution (cumulative data, differenced by Andra Markets);
+November 2026 is preliminary. December 2026 is due on 13 January.
+
+cap frozen
+to July
+2027
+
+Europe has tightened while Washington paused. On 23 July the Council froze the dynamic price cap at
+$44.10 for a year, so that Russia ‘does not benefit from the closure of the Strait of Hormuz’; the next
+recalculation is due on 15 July 2027. The 22nd package of 17 December extends EU economic
+sanctions to 19 December 2029, adds 161 listings, lifts the list of shadow-fleet vessels to 735, bars
+crypto providers in Kyrgyzstan from 7 January and, from 19 March, closes EU ports to tankers insured
+in Russia. The EU ban on Russian LNG takes effect on Friday. In Washington, the 16 October waiver
+of the Graham Act has no expiry date, and we found no decision announced after the 60-day review
+that Andra Markets 2026-60 flagged for mid-December, so the Act’s tariffs on buyers of Russian oil
+remain suspended. China (€8.4 billion) and India (€4.0 billion) remained the largest buyers in
+November.
+Exhibit B. Russian oil and gas under sanctions, latest month
+
+Measure
+Urals crude price
+
+Latest Period
+$72.4 a barrel (−28% m/m) November
+
+EU/UK crude price cap
+Fossil-fuel export revenue
+
+$44.10, frozen to July 2027
+
+Source
+CREA
+European Commission
+
+€689m a day (−7% m/m) November
+
+CREA
+
+66% November
+
+CREA
+
+Oil and gas budget revenue
+
+RUB 768.6bn (+44.8% y/y) November
+
+Minfin
+
+Tax price of Russian crude
+
+$70.82 a barrel November
+
+Seaborne oil on sanctioned tankers
+
+Vessels on the EU list
+
+735 22nd package
+
+Minfin, via Reuters*
+EU Council*
+
+Sources: CREA, November 2026 monthly analysis of Russian fossil fuel exports; European Commission guidance on the oil price cap;
+Ministry of Finance; *Reuters via Eurasia Business News and Morgan Lewis’s summary of the 22nd package (secondary).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RUSSIA, UKRAINE AND THE ROUBLE
+
+3 OF 6
+
+735 listed
+vessels
+
+3.0 Ukraine’s Money
+€44.7bn of
+€45bn paid
+
+IMF: −0.8%
+in 2026,
+−1.0% in
+2027
+
+2026 paid, 2027 half-funded
+
+Ukraine’s 2026 was financed, mostly by Europe. The €90 billion Ukraine Support Loan, agreed in
+December 2025 and funded by EU borrowing rather than Russian assets, paid out €44.7 billion of the
+€45 billion due this year, the last €9.8 billion on 23 December; €256 million was withheld for missed
+reform steps. The Council has released the second €45 billion for 2027, €31.7 billion for defence and
+€13.3 billion for the budget. That is not enough. Ukraine’s 2027 budget, signed this month, plans
+spending of UAH 7.22 trillion against revenue of UAH 5.6 trillion, a deficit of 14.9% of GDP, with
+UAH 4.86 trillion, 43.5% of GDP, for defence. The Commission puts the remaining gap for 2027 at
+about €70 billion and proposed a further loan of up to €45 billion on 18 November; Hungary, Slovakia
+and Czechia have refused to join, and leaders put the decision off to a summit in the second half of
+January, tied to the EU’s 2028-2034 budget.
+
+defence
+43.5% of
+GDP
+
+The IMF completed its second and third reviews on 22 December, releasing about $1.6 billion and
+taking disbursements under the $8.1 billion programme to $3.9 billion. Its forecasts have darkened: the
+Fund now assumes the war lasts through 2027, sees GDP shrinking 0.8% this year and 1.0% next,
+inflation at 12% at the end of 2026 and public debt rising from 107.1% of GDP in 2025 to 127.2% in
+2027. Russia’s frozen reserves are a smaller source than once hoped: Euroclear, which holds €204
+billion of them, earned €3.6 billion on them in the first nine months, and its windfall payments to the
+EU total €8 billion since 2024, mostly committed to servicing the G7’s $50 billion loans. EU leaders
+shelved a reparations loan in December 2025 and have not revived it. The hryvnia, at 44.97 a dollar on
+29 December, has lost 5.7% this year, and the central bank has held its rate at 16.5% after three hikes.
+Exhibit C. Ukraine’s external financing, 2026 and 2027
+
+Source
+EU Ukraine Support Loan
+
+2026
+€44.7bn paid
+
+Extra EU loan proposed 18 Nov
+
+2027 Status
+€45bn approved 23 Nov
+up to €45bn January summit; three states out
+
+IMF EFF ($8.1bn, 2026-29)
+
+$3.9bn paid to date
+
+Windfall from frozen assets
+
+€1.4bn paid in Aug
+
+Remaining 2027 gap
+Ukraine’s own estimate of need
+
+reviews next review in 2027
+≈ €3-4bn a year services G7 loans
+≈ €70bn (EC) before the extra loan
+€115bn Koretskyi*
+
+Sources: European Commission (disbursement notice of 23 December); IMF press release of 22 December via Interfax-Ukraine;
+Euroclear nine-month results via the Kyiv Independent; European Pravda and Euromaidan Press (secondary, marked *). Windfall per
+year is our estimate from Euroclear’s 2026 interest.
+
+Cargill:
+last loan
+left
+
+On debt, the first restructuring is nearly done. Official creditors agreed in April to suspend Ukraine’s
+debt service until February 2030, and the IMF says that after Ukrenergo’s guaranteed eurobonds were
+restructured in October only a $0.72 billion loan from Cargill remains outside the deal. The Fund still
+calls the debt unsustainable without ‘sufficiently deep’ treatments and notes that the authorities ‘remain
+committed to a second restructuring of commercial debt if needed’; it treats the $4.65 billion US loan
+of 2024 as a contingent liability. A second eurobond restructuring is the likeliest debt event of 2027 or
+2028 if the war runs on, as the IMF’s own baseline now assumes.
+
+4.0 The Talks
+1,702
+prisoners
+each way
+
+Prisoners and truces, no deal
+
+A year of US-brokered talks has produced exchanges of prisoners and short truces, not a settlement.
+Three trilateral rounds in Abu Dhabi and Geneva in January and February ended on Russia’s demand
+for the rest of Donetsk; the Iran war then stalled the process until a round in Abu Dhabi on 10 and 11
+November, which agreed the war’s largest exchange, 1,702 prisoners from each side, the last 700 of
+them due on 30 and 31 December. Zelensky offered in November to freeze the war on the current line
+and on 15 December to step down if that ended it; Trump said at the G20 that ‘Putin wants to make a
+deal’ and Zelensky does not. Three 48-hour truces, for Christmas, New Year and Orthodox Christmas,
+run to 7 January; the first held only partly. Kyiv and five European governments want them extended,
+but Lavrov said on 28 December that Russia ‘will not consent’ to a permanent ceasefire, and Russian
+missiles struck Kyiv overnight into today, hours before the second truce.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RUSSIA, UKRAINE AND THE ROUBLE
+
+4 OF 6
+
+Lavrov: no
+permanent
+ceasefire
+
+Exhibit D. The Russia-Ukraine talks in 2026
+
+Date
+
+Event
+
+Result
+
+23-24 Jan, 4-5 Feb
+
+First trilateral rounds, Abu Dhabi
+
+314 prisoners swapped; no territory deal
+
+17-18 Feb
+
+Geneva round; US sets a June deadline
+
+ends early; Donbas unresolved
+
+28 Feb
+
+US and Israel strike Iran
+
+talks postponed
+
+11 Apr, 6-9 May
+
+Easter and Victory Day truces
+
+partial; violations on both sides
+
+Oct
+
+Zelensky proposes 60-day truce for elections
+
+Kremlin rejects
+
+10-11 Nov
+
+Abu Dhabi round
+
+deal to swap 1,702 prisoners each
+
+15-16 Dec
+
+Zelensky offers to step down; 1,002 swapped
+
+no response on terms
+
+23 Dec-7 Jan
+
+Three 48-hour holiday truces
+
+Lavrov: no permanent ceasefire
+
+Sources: Kyiv Independent, Anadolu Agency, Reuters, AP and the BBC, compiled via Wikipedia’s account of the negotiations (all
+secondary); Andra Markets 2026-195 and 2026-393.
+
+5.0 Markets
+rouble −9.2%
+against the
+yuan
+
+The peace trade has faded
+
+The rouble’s year had two halves. It strengthened to 70.79 a dollar on 22 May, as high oil and a 16%
+key rate drew in exporters’ dollars, then weakened as Urals discounts widened and rates fell; at 82.08 it
+is 4.7% weaker against the dollar for the year and 9.2% weaker against the yuan, the currency in which
+most of Russia’s trade is now settled, but 5.1% stronger against a euro that fell 9.1% against the dollar.
+Banks with Russian or regional exposure did well: Raiffeisen rose 63.7% and OTP 14.4%. The peace
+trade has faded rather than reversed. Rheinmetall, the stock most sensitive to a ceasefire, is down
+44.8% in 2026 and rose 1.3% on Tuesday; Ukraine’s listed farmers, Kernel and Astarta, are down 6.2%
+and 38.5%, a sign of how little reconstruction the market prices.
+
+Rheinmetall
+−44.8%
+
+Exhibit 4. Currencies and assets exposed to Russia and Ukraine: change in 2026 (%, YTD to 29 Dec)
+
++63.7%
+
+Raiffeisen Bank Intl
++46.9%
+
+Brent crude, front month
++16.9%
+
+UniCredit
+
++14.4%
+
+OTP Bank
++5.1%
+
+Rouble against the euro
+−4.7%
+
+Rouble against the dollar
+Hryvnia against the dollar
+
+−5.7%
+
+Kernel (Warsaw)
+
+−6.2%
+−9.2%
+
+Rouble against the yuan
+−38.5%
+
+Astarta (Warsaw)
+Rheinmetall
+
+−44.8%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Sources: Bank of Russia and National Bank of Ukraine official rates (end-2025 against the rates set on 29 December; currencies shown
+as their own change); Yahoo Finance closes in local currency for the rest, 31 December 2025 to 29 December 2026.
+
+6.0 What We Expect for 2027
+USD/RUB
+88-92 by
+year-end
+
+A long war, a weaker rouble
+
+Our central case is that the truces end on 7 January, talks resume in Abu Dhabi without a ceasefire and
+the war runs through 2027. For Russia that means a budget built on $50 oil under the fiscal rule,
+spending of RUB 48.7 trillion and a deficit near RUB 5.4 trillion, financed with OFZs at 17%. We
+expect the Bank of Russia to hold at 14% in February and to hike if January’s utility indexation pushes
+inflation higher; we see USD/RUB at 88-92 at the end of 2027 as oil falls back. For Ukraine, the
+January summit decides whether 2027 is funded. A ceasefire would be the largest upside risk for
+European assets and the largest downside for defence stocks, but Moscow’s stated terms make it the
+less likely path.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RUSSIA, UKRAINE AND THE ROUBLE
+
+5 OF 6
+
+banks up,
+defence and
+farmers down
+
+Exhibit E. Four paths for 2027, with our odds
+
+Path
+
+Odds What it takes
+
+Markets
+
+War through 2027, talks
+continue
+
+55% truces end 7 Jan; no deal on
+Donbas
+
+rouble drifts weaker; defence steady
+
+Ceasefire on the current line
+
+20% truces extended; US pressure on
+Moscow
+
+defence −10-15%; euro and Ukraine
+bonds up
+
+Framework peace deal
+
+10% territory and guarantees agreed
+
+rouble stronger; Brent −$3-5
+
+Escalation; US sanctions
+revived
+
+15% talks collapse; Graham Act tariffs
+
+Brent +$5-10; rouble weaker
+
+Source: Andra Markets judgement. Odds are not market prices; market effects are our estimates.
+
+Exhibit F. What to watch
+
+When
+
+Event
+
+Why it matters
+
+30 Dec-1 Jan
+
+New Year truce; last 700-for-700 prisoner swap
+
+whether the truce holds
+
+1 Jan
+
+EU ban on Russian LNG takes effect
+
+Yamal cargoes go to Asia
+
+5-7 Jan
+
+Orthodox Christmas truce; extension or not
+
+the first test of a longer pause
+
+13 Jan
+
+Minfin: December oil and gas revenue
+
+the 2026 total, lowest since 2020?
+
+Second half of Jan
+
+European Council: extra €45bn for Ukraine
+
+whether 2027 is funded
+
+21 Jan
+
+National Bank of Ukraine decision (16.5%)
+
+hryvnia and inflation
+
+12 Feb
+
+Bank of Russia decision and new forecast
+
+a hike or a longer hold
+
+19 Mar
+
+EU port ban on Russian-insured tankers
+
+shadow-fleet costs
+
+7 Apr
+
+US licence for Russian diesel imports expires
+
+the October deal, renewed or not
+
+15 Jul
+
+Next EU price-cap calculation, if not sooner
+
+a higher cap would help Moscow
+
+Wednesdays
+
+Rosstat weekly consumer prices
+
+the case for a hike in February
+
+Sources: Bank of Russia; National Bank of Ukraine; Ministry of Finance of Russia (via Reuters); EU Council (22nd package); OFAC
+General License 135 (Andra Markets 2026-60); European Commission; European Pravda; Kyiv Independent.
+
+reading: truces, not peace. russia pays for the war with dearer money,
+ukraine with europe’s. watch the january summit, the 12 february rate
+decision and whether any truce outlives 7 january
+Methodology and Source Notes
+Method. Market data are closes of Tuesday 29 December 2026. Exchange rates are the official rates of the Bank of Russia and the
+National Bank of Ukraine (the rouble’s change runs from the rate valid on 31 December 2025 to the rate set on 29 December); Yahoo
+Finance closes are used for Brent and shares, with year-to-date changes from 31 December 2025. There is no daylight-saving shift in
+December and bar dates were checked; the rouble’s official rate for 31 December, set on the afternoon of 30 December, falls after our
+cut-off and is not used, and Yahoo’s RUB=X quote (81.95 on 29 December), which differs from the official rate, is not used either.
+Read in the original: the Bank of Russia’s decision, statement, summary of the discussion (published in Russian on 30 December),
+OFZ curve and rates; the Russian Finance Ministry’s budget execution tables; CREA’s November report; the European Commission’s
+price-cap guidance and its disbursement notice of 23 December; and the NBU’s rates. Secondary, not checked against a primary
+source: Rosstat GDP and weekly prices (Interfax, AK&M), the damper total and the tax price (Reuters), the 2027 budget laws of
+Russia and Ukraine (Interfax, Meduza, Interfax-Ukraine), the IMF review (via Interfax-Ukraine and Mirage), Euroclear’s nine-month
+figures (Kyiv Independent), the 22nd package (Morgan Lewis), the EU summit timing (European Pravda) and the talks and truces
+(Kyiv Independent, Anadolu, Wikipedia). The scenarios and forecasts are our judgement. Data as of 30 December 2026. Handwritten
+notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Bank of Russia; Ministry of Finance of Russia; Rosstat; National Bank of Ukraine; European Commission; EU
+Council; IMF; CREA; Euroclear; Yahoo Finance; Reuters; Interfax; Interfax-Ukraine; AK&M; Meduza; Kyiv Independent; Anadolu
+Agency; European Pravda; Euromaidan Press; Eurasia Business News; Morgan Lewis; Wikipedia; Andra Markets 2026-60, 2026-195,
+2026-273 and 2026-393.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+RUSSIA, UKRAINE AND THE ROUBLE
+
+6 OF 6

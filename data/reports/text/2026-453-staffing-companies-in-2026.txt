@@ -1,0 +1,911 @@
+Andra Markets · Global Markets Research
+Equities · Staffing and Recruitment
+
+Thematic Research
+
+Report No. 2026-453 · Wednesday, 30 December 2026
+
+Sector Review · Randstad, Adecco, ManpowerGroup, Robert Half and Recruit, closes of Tuesday 29 December
+
+Staffing in 2026: More Hours,
+Fewer Desks, and Indeed Paid
+Best
+The staffers end the year near their highs in Europe and well off them in America.
+Temporary hours rose in the warehouse and fell in the office, permanent hiring barely
+moved, and the biggest winner was Recruit, which charges 39% more per job ad in the
+United States. This report reads temp hours, permanent placements, AI, the results and the
+valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. 2026 paid for prices, not volumes. Recruit is up 84.9% this year because
+
+industrial +20%,
+office −7%
+
+Indeed’s US revenue rose 36.6% in its September quarter while US job postings were flat;
+ManpowerGroup is up 49.5%, Randstad 34.8%, Robert Half 27.5% and Adecco 15.5%, against 8.0%
+for the S&P 500. Under the shares, the work split by type. US temp hours were 14% higher than a
+year earlier in the first week of December on the Bullhorn sample, with light industrial up 20% and
+office and clerical down 7%; permanent placement fees rose 6.2% at Robert Half and fell 4% at
+Randstad. AI is taking the routine office temp, and the companies that sell access to job seekers are
+pricing it. We prefer Randstad and Adecco for the turn and are neutral on Recruit at 30 times earnings.
+Recruit, 2026 to 29 Dec
+
++84.9%
+¥16,360; 30.1x FY3/27
+EPS guide
+
+Indeed US revenue, Q2
+FY26
+
+US temp hours, week to 5
+Dec
+
+US temporary help jobs,
+Nov
+
++36.6%
+
++14%
+
+2.51m
+
+$1.82bn; revenue per job
++39%
+
+y/y, Bullhorn sample; office
+−7%
+
++2.4% since Dec 2025
+(BLS)
+
+Recruit +84.9%,
+S&P +8.0%
+
+price, not
+volume
+
+Exhibit 1. Indeed job postings in the United States: all jobs, software development, logistics support and
+administrative assistance, January 2025 to 11 December 2026 (1 February 2020 = 100)
+ALL JOBS 108
+
+LOGISTICS SUPPORT 126
+
+ADMIN ASSISTANCE 95
+
+SOFTWARE DEV 82
+
+postings flat;
+revenue +37%
+
+126
+
+120
+110
+
+108
+
+February 2020
+
+100
+95
+
+software
+−18% vs 2020
+
+90
+82
+
+80
+70
+60
+
+Jan 2025
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+FRED / INDEED HIRING LAB, DAILY SA, 01JAN2025-11DEC2026
+
+Andra Markets
+
+Source: Indeed Hiring Lab job postings indexes via FRED (IHLIDXUS and occupational series), seasonally adjusted, seven-day average;
+weekly points. Not a measure of hiring.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING COMPANIES IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+Recruit +22.8%
+on 10 Aug
+
+Tokyo first, then Amsterdam
+
+Every large staffer rose this year, but for different reasons and on different calendars. Recruit made its
+year on two results days: it rose 16.6% on 18 May and 22.8% on 10 August, the first session after firstquarter results that lifted Indeed’s outlook, and reached ¥19,200 on 30 October, more than three times
+its February low. It fell 5.6% on 12 November although it raised its outlook for HR Technology,
+because the group guide stayed where it was. ManpowerGroup and Robert Half peaked in late summer
+and autumn and have since given back 29.4% and 24.5%; Randstad, Adecco and Hays closed on
+Tuesday at their highs for the year. Since our report of 24 December (2026-429), with closes of 23
+December, the group rose another 1% to 3%: Robert Half 3.1%, Adecco 3.0%, Randstad 2.1% and
+ManpowerGroup 1.4%, while Recruit slipped 0.2%. Europe’s staffers are being paid for a recovery
+America’s have stopped believing in.
+
+MAN −29.4%
+from Aug high
+
+Exhibit 2. Change in share price in 2026 to 29 December: staffing, recruitment and job-search companies, with three
+indices (%, local currency)
+
++65.0%
+
+Kforce
++49.5%
+
+ManpowerGroup
+
++44.2%
+
+Hays
+Kelly Services
+
++35.0%
+
+Randstad
+
++34.8%
++27.5%
+
+Robert Half
+
++20.7%
+
+Nikkei 225
+
++15.5%
+
+Adecco
+
++8.6%
+
+Euro Stoxx 50
+
++8.0%
+
+S&P 500
+
++4.0%
+
+Korn Ferry
+
++2.0%
+
+PageGroup
+Persol
+
+only Persol
+down
+
++84.9%
+
+Recruit
+
+−5.4%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only. Recruit and Persol in yen (Tokyo), Randstad
+in euros, Adecco in Swiss francs, Hays and PageGroup in pence, the others in dollars. Andra Markets arithmetic.
+
+2.0 Temp Hours
+2.51m temps,
++44,600 y/y
+
+The warehouse hires, the office does not
+
+The volume that staffers bill is hours, and the hours rose. The official count of US temporary help jobs
+reached 2.51 million in November, 44,600 more than a year earlier and 2.4% more than in December
+2025, though still 20.6% below its 2022 peak (2026-429). The Bullhorn Staffing Industry Indicator,
+which counts hours billed by the staffing firms that use its software, is stronger: in the week to 5
+December total hours were 14% above the same week of 2025, which Bullhorn calls the best
+comparison of the year. The split is the story. Light industrial hours rose 20%, commercial 15% and
+professional 12%, IT only 6%, and office and clerical hours fell 7%. The recovery is in loading bays
+and production lines, which is also where the margins are thinnest: Randstad’s and Adecco’s gross
+margins fell to 17.8% and 18.9% in the third quarter.
+
+light ind.
++20%
+
+Exhibit 3. US staffing hours billed in the week to 5 December 2026, change on the same week of 2025, by segment
+(%)
+
+office: the
+only fall
+
++20%
+
+Light industrial
++15%
+
+Commercial
+
++14%
+
+All US staffing
++12%
+
+Professional
++6%
+
+IT
+−7%
+
+Office and clerical
+−10%
+
+−5%
+
+0%
+
++5%
+
++10%
+
++15%
+
++20%
+
+Source: Bullhorn Staffing Industry Indicator (with Staffing Industry Analysts), read at source on 30 December 2026. A sample of
+Bullhorn’s customers, not the whole industry; the last four weeks are preliminary.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING COMPANIES IN 2026
+
+2 OF 6
+
+3.0 Permanent Placements
+hires rate
+3.4%
+
+Flat hiring, mixed fees
+
+Permanent placement is the most profitable thing a staffer does, a one-off fee with almost no cost of
+sale, and it depends on employers hiring and workers moving. Neither moved much. US hires were
+5.37 million in October, a rate of 3.4%, against 5.18 million a year earlier, near the lows of the past
+decade (2026-218). The fees split accordingly. Robert Half’s permanent placement revenue rose 6.2%
+to $116.9 million in the third quarter, its gross margin 99.8%, while contract talent grew 1.7% and
+Protiviti consulting fell 2.9%. Adecco said permanent placement returned to growth; Randstad’s
+permanent fees fell 4%. In Japan, Recruit’s domestic staffing grew 3.5%. Fee income is not yet the
+engine of a recovery: it needs workers to quit, and quits are low.
+
+RHI perm
++6.2%
+
+Exhibit A. Temporary and permanent business in the third quarter of 2026
+
+Company
+
+Revenue
+
+Temp or contract
+
+Robert Half
+
+$1,359m
+
++1.7%
+
+$4.8bn
+
++6% organic cc
+
+n/a US Experis back to growth
+
+Randstad
+
+€6,115m
+
++3.9% organic
+
+−4% operational +6%, digital −2%
+
+Adecco
+
+n/a
+
++3.7% organic
+
+¥462.3bn
+
++9.7%
+
+ManpowerGroup
+
+Recruit, staffing
+
+Permanent Comment
++6.2% Protiviti −2.9%
+
+growth Americas +9%
+n/a Japan +3.5%; EU, US, Aus +15.8%
+
+Sources: Robert Half Form 8-K of 22 October 2026 (reported revenue by line; changes are Andra Markets arithmetic); ManpowerGroup
+Form 8-K of 15 October; Recruit Q2 FY2026 release of 11 November (quarter to September); Randstad and Adecco as reported in Andra
+Markets 2026-429 (secondary). Robert Half’s total revenue rose 0.4% reported.
+
+4.0 Indeed: Charging More for the Same Jobs
+postings +0.3%;
+US rev. +36.6%
+
+Recruit’s year
+
+Recruit owns Indeed and Glassdoor, and its quarter shows what a labour market without hiring is worth
+to a marketplace. In the three months to September Indeed’s US revenue rose 36.6% to $1.82 billion,
+while the average number of US postings on the Hiring Lab index was only 0.3% higher than a year
+earlier. The difference is price: US average revenue per job posting rose 39%, which Recruit attributes
+to higher-value services, new ways of charging and new business clients, and it wrote ‘despite stagnant
+hiring demand’. HR Technology revenue grew 27.5% in dollars and its EBITDA+S margin reached
+47.6%, with personnel costs flat in the half. Recruit raised its full-year outlook for the segment to
+$11.92 billion (+23.2%) but kept group guidance at ¥4.23 trillion of revenue and ¥543 of EPS. Indeed
+has turned a weak labour market into pricing power: employers who post fewer jobs are paying more
+to be seen.
+Exhibit B. Recruit Holdings: first half of the fiscal year to March 2027 and full-year outlook
+
+Segment or region
+
+H1 revenue
+
+Change
+
+FY outlook
+
+Margin (EBITDA+S)
+
+HR Technology (US$)
+
+$5,934m
+
++24.2%
+
+$11,922m, +23.2%
+
+47.5%
+
+of which United States
+
+$3,460m
+
++33.4%
+
+$6,970m, +31.2%
+
+ARPJ +37%
+
+of which Europe and others
+
+$1,260m
+
++28.8%
+
+$2,530m, +24.1%
+
+of which Japan (yen)
+
+¥191.4bn
+
++9.8%
+
+¥380.0bn, +9.1%
+
+Staffing
+
+¥917.5bn
+
++10.6%
+
+unchanged
+
+6.0%
+
+Group
+
+¥2,139.9bn
+
++19.3%
+
+¥4,230bn, +14.4%
+
+27.6%
+
+Source: Recruit Holdings, Q2 FY2026 summary and earnings release (11 November 2026), read at source. ARPJ: US revenue divided by
+average daily US postings on Indeed. Fiscal year to 31 March 2027; average rate ¥159.2 to the dollar in H1.
+
+5.0 AI and the Office
+software
++23.6% y/y
+
+Admin down, software off the floor
+
+The occupational postings put numbers on the AI story. Over the year to 11 December, US postings for
+administrative assistants fell 0.4%, to 5.3% below their February 2020 level, and for accounting 2.0%.
+Software development postings, the most watched, rose 23.6%, but from a low of 61.1 in May 2025:
+they are still 17.6% below February 2020, while logistics support is 26.1% above it. The staffers’ own
+lines say the same. Robert Half’s administrative and customer-support contractors fell 2.7% in the third
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING COMPANIES IN 2026
+
+3 OF 6
+
+HR Tech margin
+47.5%
+
+quarter while its technology contractors grew 4.6%, and the office and clerical hours in Exhibit 3 fell
+7%. AI is not cutting jobs wholesale; it is removing the routine office temp, the work staffers used to
+place by the thousand. The firms use the same tools on themselves: Randstad and Adecco credit
+agentic AI with lower costs to serve.
+
+admin and
+accounting −
+
+Exhibit 4. Indeed US job postings by occupation: change in the year to 11 December 2026 (%)
++23.6%
+
+Software development
+Human resources
+Logistics support
+Legal
+Construction
+All jobs
+Customer service
+Nursing
+Medical technicians
+Marketing
+Driving
+Admin assistance
+Media and communications
+Accounting
+
++19.0%
++14.6%
++7.3%
++7.2%
++5.2%
++4.4%
++3.0%
++1.6%
++1.1%
++0.7%
+
+office work
+at the bottom
+
+−0.4%
+−1.1%
+−2.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
++15.0%
+
++20.0%
+
++25.0%
+
+Source: Indeed Hiring Lab occupational postings indexes via FRED, 11 December 2026 against 12 December 2025, seven-day averages.
+Andra Markets arithmetic.
+
+6.0 Europe: Shares Up, Postings Down
+France −12.6%,
+Germany −9.5%
+
+A turn the ads do not show
+
+The paradox of the year is in Europe. Randstad and Adecco closed at their highs on Tuesday, yet
+Indeed’s postings fell 12.6% in France, 9.5% in Germany and 6.5% in Britain over the year to 11
+December, while they rose in the United States, Canada and Australia. Two things reconcile them. The
+European staffers’ growth came from industrial and logistics work, which is filled through agencies
+rather than job ads, and from North America, where Randstad grew 9% and Adecco’s Americas 9%.
+And the shares started from deep lows: Randstad was at €21.61 on 13 April, Adecco at CHF14.86 on
+26 June. The market has paid for the bottom, not yet for growth, and with the ECB at 2.75% after three
+hikes (2026-276) Europe’s factories are a thin base for more.
+Exhibit 5. Indeed job postings by country: change in the year to 11 December 2026 (%)
++8.2%
+
+Canada
+United States
+
++5.2%
+
+Australia
+
++4.8%
+−6.5%
+
+United Kingdom
+−9.5%
+
+Germany
+France
+
+−12.6%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Indeed Hiring Lab national postings indexes via FRED (IHLIDXUS, IHLIDXCA, IHLIDXAU, IHLIDXGB, IHLIDXDE,
+IHLIDXFR), seven-day averages, 11 December 2026 against 12 December 2025. Andra Markets arithmetic.
+
+7.0 Results and Valuation
+REC 30.1x,
+ADEN 9.2x
+
+Quality at 30 times, cyclicals at 9 to 26
+
+Recruit is priced as a technology company: 30.1 times its fiscal-year EPS guide of ¥543, a market
+value of about ¥22.7 trillion ($139 billion), with ¥988 billion of cash and a ¥350 billion buyback,
+extended to March, of which ¥177.6 billion was spent by September. The others are priced on
+depressed earnings. Robert Half’s 26.4 times reflects a profit near a cyclical low; ManpowerGroup at
+12.4 times its adjusted nine months plus its fourth-quarter guide, Randstad at 14.6 times and Adecco at
+9.2 times annualized third-quarter earnings price a recovery that has barely begun. ManpowerGroup
+changes chief executive on Friday, when Becky Frankiewicz succeeds Jonas Prising, who becomes
+executive chair. If hours keep rising, the cheap cyclicals have the most earnings to recover; if they do
+not, only Recruit’s pricing grows without them.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING COMPANIES IN 2026
+
+4 OF 6
+
+MAN: new CEO
+1 January
+
+Exhibit C. Prices and earnings multiples at the closes of 29 December 2026
+
+Company
+
+Price
+
+2026
+
+From 2026 high
+
+Recruit Holdings
+
+¥16,360
+
++84.9%
+
+−14.8%
+
+Robert Half
+
+$34.63
+
++27.5%
+
+−24.5%
+
+≈ 26.4x 9M $0.90 + Q4 guide midpoint
+
+Randstad
+
+€43.65
+
++34.8%
+
+0.0%
+
+≈ 14.6x Q3 underlying EPS €0.75 ×4
+
+ManpowerGroup
+
+$44.46
+
++49.5%
+
+−29.4%
+
+≈ 12.4x adj. 9M $2.51 + Q4 midpoint $1.08
+
+CHF26.70
+
++15.5%
+
+0.0%
+
+≈ 9.2x Q3 adj. EPS €0.79 ×4 at 0.9229
+
+Adecco
+
+P/E Earnings basis
+30.1x FY3/27 EPS guide ¥543
+
+Sources: Yahoo Finance closes and EUR/CHF; Recruit release of 11 November (shares outstanding 1,386m net of treasury);
+ManpowerGroup and Robert Half Forms 8-K; Randstad and Adecco EPS as in 2026-429 (secondary). Multiples marked ≈ annualize partyear earnings and are Andra Markets arithmetic.
+
+Exhibit 6. Five staffing shares in 2026 (31 December 2025 = 100; local currency)
+Recruit
+
+ManpowerGroup
+
+Randstad
+
+Robert Half
+
+Adecco
+
+200
+185
+
+Recruit doubled,
+then paused
+
+175
+150
+
+150
+
+125
+
+135
+128
+116
+
+100
+75
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026; Recruit in yen, Randstad in euros, Adecco in Swiss francs,
+ManpowerGroup and Robert Half in dollars. Missing local holidays carried forward. Rebased by Andra Markets.
+
+Exhibit 7. Share-price change on the first session after each company’s latest results, 2026 (%)
++22.8%
+
+Recruit, Q1 (10 Aug)
+
++21.7%
+
+Robert Half, Q3 (23 Oct)
+
++20.2%
+
+Randstad, Q3 (21 Oct)
++14.7%
+
+Adecco, Q3 (12 Nov)
+−5.6%
+
+Recruit, Q2 (12 Nov)
+ManpowerGroup, Q3 (15 Oct)
+
+growth paid,
+guides punished
+
+−15.8%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Source: Yahoo Finance closes, change on the day; local currency. Results dates from the companies’ releases: Recruit 7 August and 11
+November, ManpowerGroup 15 October, Randstad 21 October, Robert Half 22 October (after the close), Adecco 12 November.
+
+8.0 Our Reading
+prefer RAND,
+ADEN
+
+new since
+2026-429
+
+Hours first, fees later
+
+The staffing recovery of 2026 is real in hours and absent in hiring. We prefer Randstad and Adecco,
+whose industrial staffing is growing and whose multiples still assume little; Adecco is the cheapest and
+the most indebted, at 2.5 times EBITDA. We are neutral on Recruit: Indeed’s pricing is the best
+business in the sector, but at 30 times the shares need US revenue per job to keep rising by a third, and
+price increases of that size invite clients to post elsewhere. Robert Half and ManpowerGroup need the
+January payroll report: both depend on US office and professional work, the part of the market that AI
+and weak hiring hit first.
+What is new since our earlier reports. On 15 December we read November’s payrolls as a market short
+of workers rather than work (2026-218), and on 24 December we called this a blue-collar, rate-fuelled
+recovery and preferred ADP and the European staffers (2026-429). This report adds the hours, which
+Bullhorn’s sample shows rising fastest in light industrial work and falling in the office, and Recruit,
+which 2026-429 did not cover and which shows how a marketplace earns more from fewer jobs. Three
+sessions later the European pair are at new highs. Two things would change our view: a December
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING COMPANIES IN 2026
+
+5 OF 6
+
+REC: neutral
+at 30x
+
+what would
+change it
+
+report with temp help falling again, which would make the turn a pause, and a slowdown in Indeed’s
+US revenue per job when Recruit reports in February.
+Recruit carries three risks the European staffers do not. The first is the currency: HR Technology earns
+in dollars and reports in yen, and its first half was converted at ¥159.2 against ¥145.9 a year earlier,
+which turned 24.2% growth in dollars into 35.6% in yen; the yen is at 162.58 now, but a stronger yen
+would cut the reported numbers. The second is regulatory: Japan’s Fair Trade Commission inspected
+two of its Japanese staffing subsidiaries on 2 June on suspicion of breaching the Antimonopoly Act,
+and Recruit says it cannot yet estimate the outcome. The third is its own success: a 39% rise in revenue
+per job is a price increase that clients notice, and the segment’s outlook for the second half already
+slows to 22.3% growth in dollars.
+Exhibit D. The calendar for staffing
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Frankiewicz becomes ManpowerGroup CEO
+
+transformation beyond the US
+
+8 Jan
+
+BLS employment report, December
+
+temp help: rise or a second fall?
+
+Late January
+
+Robert Half and ManpowerGroup Q4
+
+perm fees; Q1 guides
+
+Mid-February
+
+Randstad Q4; Recruit Q3 FY2026
+
+industrial hours; US ARPJ
+
+Early March
+
+Adecco Q4 and full year
+
+debt toward 1.5x EBITDA
+
+31 Mar 2027
+
+Recruit buyback period ends
+
+¥172bn left at end-September
+
+Sources: ManpowerGroup Form 8-K of 15 October 2026; BLS release schedule (2026-218); Recruit release of 11 November. Company
+reporting dates follow each company’s pattern in earlier years and are not confirmed.
+
+Exhibit E. Three cases for staffing in 2027
+
+Case
+
+What happens
+
+Best placed
+
+Worst placed
+
+Industrial turn
+holds
+
+temp hours keep rising; Europe’s
+factories steady
+
+Randstad, Adecco
+
+Recruit (multiple)
+
+Office hiring
+returns
+
+rate hikes end; perm fees and quits rise
+
+Robert Half,
+ManpowerGroup
+
+none
+
+Stall
+
+temp help falls again; AI cuts more
+office roles
+
+Recruit (pricing)
+
+Robert Half, Adecco
+(debt)
+
+Source: Andra Markets desk judgement, not a forecast of data. The cases follow the drivers set out in sections 2.0 to 6.0.
+
+reading: more hours, fewer desks. prefer randstad and adecco for the
+industrial turn; neutral on recruit at 30x; robert half and manpower
+need january’s payrolls
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to Tuesday 29 December 2026, price only, in local currency; EUR/CHF 0.9229 and
+USD/JPY 162.58 are Yahoo closes. Labour data are BLS series via FRED (TEMPHELPS, JTSHIL, JTSHIR) and Indeed Hiring Lab
+postings indexes via FRED, as published by 30 December. Read at source: Recruit’s Q2 FY2026 summary and earnings release; the
+Robert Half and ManpowerGroup releases (Forms 8-K, SEC EDGAR); the Bullhorn Staffing Industry Indicator page. Secondary:
+Randstad’s and Adecco’s third-quarter figures, gross margins, EPS and AI comments, taken from Andra Markets 2026-429, which
+relied on Staffing Industry Analysts and newswire copies. Bullhorn’s hours are a sample of its customers, not the industry. Multiples,
+market values and the postings changes are Andra Markets arithmetic. Data as of 30 December 2026. Handwritten notes and
+highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Recruit Holdings; SEC EDGAR (Robert Half, ManpowerGroup); Bullhorn; Staffing Industry Analysts; FRED
+(BLS, Indeed Hiring Lab); Yahoo Finance; Andra Markets 2026-218, 2026-276 and 2026-429.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STAFFING COMPANIES IN 2026
+
+6 OF 6
+
+Recruit’s
+three risks

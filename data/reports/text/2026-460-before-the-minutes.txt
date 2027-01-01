@@ -1,0 +1,979 @@
+Andra Markets · Global Markets Research
+Macro · Federal Reserve
+
+Thematic Research
+
+Report No. 2026-460 · Wednesday, 30 December 2026
+
+Outlook · The Fed Into 2027 · Minutes Preview
+
+Before the Minutes: The Fed
+Into 2027, a New Set of Voters
+and a Chair Who Says Less
+The minutes of the Fed’s December meeting come out at 2 p.m. today, three weeks after a
+unanimous hike to 4.00-4.25% that Chair Kevin Warsh called ‘a good family fight’. The
+futures have not moved in three sessions and still price two and a half more hikes. This
+report previews the minutes, counts the votes that change in January, reads Warsh’s way of
+running the committee and sets the market’s 2027 against our scenarios.
+Global Markets Research · Global Macro Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The December minutes are the last word on 2026 and the first on 2027. They
+
+7 of 8 hawkish
+dissents rotate
+off
+
+will tell us how close the committee came to half a point, how many officials want to hike again in
+January, whether the bill purchases that keep reserves ample are up for review, and what ‘a different
+practice’ for the dots means. The market is not waiting for them: on Tuesday fed funds futures priced a
+January hike at 84% and 62 basis points of increases by July, against 50 in the median dot, almost
+exactly what they priced on 23 December (Andra Markets 2026-305). The committee that votes from
+January is different: seven of the eight hawkish dissents of 2026 were cast by presidents who lose their
+vote, and the governors who keep theirs set the pace. Warsh says less than his predecessor, writes
+statements less than half as long and promises changes to communications next year. We still expect
+hikes in January and March and then a hold; the minutes matter more for the balance sheet than for the
+rate.
+Target range, since 10
+Dec
+
+4.00-4.25%
++25bp, 12-0; IORB 4.15%
+
+Median dot, end-2027
+
+Futures peak, 29 Dec
+
+December minutes
+
+4.6%
+
+4.76%
+
+30 Dec
+
+9 of 18 at 4.625%, 8 at
+4.875%
+
+Aug-Oct 2027 contracts;
++62bp
+
+2 p.m. ET; meeting of 8-9
+December
+
+futures +62bp
+dots +50bp
+
+minutes:
+2 p.m. today
+
+Exhibit 1. Cumulative change in the federal funds rate priced after each 2027 decision, 29 December (basis points,
+from an effective rate of 4.14%)
+70bp
+60bp
+
+median dot: +50bp by the end of 2027
+
++62bp
+
+a small cut
+priced for
+November
+
++62bp
++57bp
+
++49bp
+
+50bp
++40bp
+
+40bp
+
+Jan: 84%
+of a hike
+
++59bp
+
+30bp
++21bp
+
+20bp
+10bp
+0bp
+
+Jan
+
+Mar
+
+Apr
+
+Jun
+
+Jul
+
+Sep
+
+Nov
+
+Sources: CBOT 30-day fed funds futures (ZQF27 to ZQZ27), Yahoo Finance settlements of 29 December 2026; Federal Reserve 2027
+meeting calendar and Summary of Economic Projections of 9 December 2026. March and June are backed out of their monthly averages;
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEFORE THE MINUTES
+
+1 OF 6
+
+1.0 The December Decision
+‘a good
+family fight’
+
+Unanimous vote, divided dots
+
+On 9 December the committee raised its target range by a quarter point to 4.00-4.25%, its second
+increase after September, by 12 votes to none, with interest on reserves at 4.15% (Andra Markets
+2026-154). The vote hid a wider argument. Asked why the Fed had not moved by half a point, as a
+reporter said some officials had suggested, Warsh did not answer; he described the two days as ‘a good
+family fight’ in which ‘people are putting their notes down and engaging in real time’. The projections
+show the range of views: for the end of 2027 nine officials wrote 4.625%, two more hikes, eight wrote
+4.875%, three more, and one wrote 3.625%, a point of cuts. The median of 4.6% is half a point above
+September’s, and the longer-run rate rose to 3.4%. The minutes will put names of quantity, not of
+people, on that argument: ‘a few’, ‘several’ or ‘many’ who wanted more.
+
+one dot
+at 3.625%
+
+Exhibit A. The federal funds rate in the December projections, and what the market prices (%)
+
+2026
+
+2027
+
+2028
+
+2029
+
+Longer run
+
+Median, December
+
+4.1
+
+4.6
+
+4.1
+
+3.6
+
+3.4
+
+Median, September
+
+4.1
+
+4.1
+
+3.9
+
+3.6
+
+3.2
+
+Central tendency, December
+
+4.1
+
+4.6-4.9
+
+3.9-4.6
+
+3.4-3.9
+
+3.1-3.6
+
+Range, December
+
+4.1
+
+3.6-4.9
+
+3.6-4.9
+
+3.1-4.1
+
+3.0-4.0
+
+Futures, 29 Dec (Dec contract)
+
+4.07*
+
+4.71
+
+—
+
+—
+
+—
+
+Core PCE inflation, median
+
+3.3
+
+2.7
+
+2.3
+
+2.0
+
+—
+
+Sources: Federal Reserve, Summary of Economic Projections, Table 1, 9 December 2026 (midpoints of the target range; dot counts from
+Figure 2 as reported in Andra Markets 2026-154); CBOT fed funds futures via Yahoo Finance, 29 December. *Average effective rate for
+December, including nine days before the hike.
+
+1.5 Since Our Last Note
+Dec 2027:
+4.71% on
+23 and 29 Dec
+
+Three quiet sessions
+
+Our outlook of 24 December used closes of 23 December (Andra Markets 2026-305). In the three
+sessions since, on 24, 28 and 29 December, almost nothing in the front end moved. The February
+contract, which settles on the average rate after the January meeting, implies 4.35% against 4.355%;
+the December 2027 contract is unchanged at 4.71%; the two-year Treasury yield is 4.85%, one basis
+point lower. What moved was the long end and credit. The ten-year rose four basis points to 5.07% as
+the term premium recovered and a seven-year auction on Tuesday drew a bid-to-cover of 2.30, the
+lowest at that maturity since at least January 2025, and the high-yield spread narrowed from 3.58
+percentage points on 22 December to 3.51, its lowest since 3 December. The market has priced the
+committee’s argument already; the minutes can move it only by changing the count of hawks.
+
+HY spread
+3.58 → 3.51
+
+Exhibit 2. The fed funds rate priced for each month of 2027 by 30-day fed funds futures, on three dates (%)
+29 Dec 4.70%
+
+15 Dec 4.50%
+
+9 Dec, day of the hike 4.62%
+
+29 Dec = 23 Dec
+to the basis
+point
+
+4.70%
+4.70%
+
+median dot, end-2027 (4.625% midpoint)
+
+4.62%
+
+4.60%
+
+4.50%
+4.50%
+
+15 Dec: cuts
+by late 2027
+
+4.40%
+4.30%
+4.20%
+Jan 27
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+CBOT ZQ · settlements · 29DEC2026
+
+Jan 28
+Andra Markets
+
+Source: CBOT 30-day federal funds futures (ZQF27 to ZQF28), Yahoo Finance settlements; implied rate is 100 minus the price, a monthly
+average of the effective rate. The strip of 23 December is within one basis point of 29 December at every month. Median dot: Federal
+Reserve SEP, 9 December 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEFORE THE MINUTES
+
+2 OF 6
+
+2.0 The Minutes, Previewed
+October:
+‘almost all’
+saw more
+
+Five questions for 2 p.m.
+
+The October minutes were more hawkish than the vote: ‘some’ participants wanted to hike, more than
+the two dissenters, ‘almost all’ expected further increases and ‘a couple’ were open to more than 25
+basis points in December (Andra Markets 2026-129). December’s will be read against that. The first
+question is size: whether more than a couple argued for half a point, and whether the case for a backto-back hike in January, on which Warsh gave no guidance, was made by many. The second is the
+balance sheet. In October the Desk reported reserve management purchases held at zero, yet bill
+holdings have risen $34 billion since, about twice the run-off of mortgage securities, and overnight
+repo has traded above interest on reserves; any discussion of slowing or stopping bill purchases would
+be a tightening the futures do not price. The third is communication: Warsh said he expects ‘changes in
+communications in 2027’ and ‘a different practice’ for the dots, with task forces reporting from
+January. The fourth is the staff forecast, which in October did not see inflation at 2% until 2028. The
+fifth is financial stability: in October most participants flagged rapid, opaque growth of AI-related debt,
+and on 9 December Warsh said conditions were ‘substantially tighter’ for some sectors and firms.
+
+reserve
+purchases
+at zero
+
+Exhibit B. What we will read for in the December minutes
+
+Question
+
+What we know
+
+Hawkish read
+
+Dovish read
+
+Size of the hike
+
+12-0 for 25bp; Warsh did not say
+why not 50
+
+‘several’ or ‘many’ for
+50bp
+
+50bp ‘briefly’ discussed
+
+January
+
+84% priced; dots imply two more
+
+‘most’ see a hike as likely
+soon
+
+‘meeting by meeting’
+language
+
+Balance sheet
+
+bills $606bn, +$34bn since October
+
+review of bill purchases
+
+purchases to continue
+
+Communications
+
+no chair dot; changes promised for
+2027
+
+fewer projections, less
+guidance
+
+dots kept, with context
+
+Staff and
+stability
+
+Oct: 2% only in 2028; AI debt
+flagged
+
+later return to 2%
+
+credit risks emphasised
+
+Sources: Federal Reserve Board (statement and Chair Warsh’s press conference, preliminary transcript, 9 December 2026; H.4.1); Andra
+Markets 2026-129 (October minutes) and 2026-154; CBOT fed funds futures via Yahoo Finance, 29 December. Hawkish and dovish
+readings are the desk’s.
+
+Exhibit 3. Change in the two-year Treasury yield on the day of each FOMC minutes release in 2026 (basis points)
+5bp
+
++4bp
+
+minutes days
+move less than
+an average day
+
++2bp
+0bp
+
+0bp
+−2bp
+
+0bp
+−2bp
+
+−5bp
+
+−9bp
+
+−10bp
+
+18 Feb
+
+8 Apr
+
+20 May
+
+8 Jul
+
+19 Aug
+
+7 Oct
+
+18 Nov
+
+Sources: U.S. Treasury daily par yield curve; Federal Reserve Board minutes release dates. The average absolute daily change in the twoyear in 2026 is 4.0 basis points; on minutes days it was 2.7. Other news moved yields on the same days. Andra Markets arithmetic.
+
+3.0 The 2027 Rotation
+Hammack 3,
+Kashkari 2,
+Logan 2
+
+The hawks rotate off
+
+Membership changes at the first meeting of the year, on 26-27 January. The presidents of Cleveland,
+Philadelphia, Dallas and Minneapolis give up their votes to Chicago, Richmond, Atlanta and San
+Francisco; New York votes every year. The arithmetic of 2026 is stark. There were eight dissents on
+the hawkish side, in April against an easing bias and in July and October for a hike, and seven were
+cast by Beth Hammack, Neel Kashkari and Lorie Logan, who all rotate off. The only hawkish dissent
+that keeps its vote is Governor Lisa Cook’s in October. The incoming presidents did not vote this year:
+Austan Goolsbee of Chicago has argued that the AI build-out raises prices (Andra Markets 2026-123),
+and Atlanta is represented by its interim president, Cheryl Venable. A less hawkish rotation does not
+make a dovish committee: the seven governors and New York’s John Williams, eight of twelve votes,
+all supported both hikes, and Cook and Waller have called for two or three more. What changes is the
+cost of a hold: next year there is no bloc of presidents ready to dissent against one.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEFORE THE MINUTES
+
+3 OF 6
+
+Atlanta:
+interim
+president
+
+Exhibit C. The FOMC votes of 2026, and who keeps a vote in 2027
+
+Meeting
+
+Decision
+
+Vote Dissents
+
+Dissenters vote in
+2027?
+
+27-28 Jan
+
+hold, 3.50-3.75%
+
+10-2 Miran, Waller: cut
+
+Waller yes; Miran left
+
+17-18 Mar
+
+hold
+
+11-1 Miran: cut
+
+no
+
+28-29 Apr
+
+hold
+
+8-4 Miran: cut; Hammack, Kashkari, Logan: no
+easing bias
+
+no
+
+16-17 Jun
+
+hold (Warsh’s
+first)
+
+12-0 —
+
+—
+
+28-29 Jul
+
+hold
+
+9-3 Hammack, Kashkari, Logan: hike
+
+no
+
+15-16 Sep
+
+hike to 3.754.00%
+
+12-0 —
+
+—
+
+27-28 Oct
+
+hold
+
+10-2 Cook, Hammack: hike
+
+Cook yes; Hammack
+no
+
+8-9 Dec
+
+hike to 4.004.25%
+
+12-0 —
+
+—
+
+2027
+voters
+
+7 governors; NY
+
+Chicago, Richmond, Atlanta, San Francisco
+
+Sources: Federal Reserve Board, FOMC statements of 2026 and About the FOMC (2026 members and alternates; rotation for 20272029; Atlanta’s interim president). Andra Markets 2026-305 for the Board.
+
+3.5 Warsh’s Approach
+statements:
+~300 words
+→ ~150
+
+Say less, decide more
+
+Seven months in, the chair’s method is clear. He submits no dot and will not ‘read out’ his colleagues’
+dots; he does not promise the next move, only that the committee will apply what he calls the Jackson
+Hole standard, acting until it is ‘confident that underlying inflation is moving to our objective clearly
+and at sufficient speed’. His statements are less than half the length of Jerome Powell’s, have dropped
+the paragraph on how the committee will judge the outlook and name only dissenters, and the 2027
+calendar sets aside the October meeting for strategy, leaving seven decisions. More change is coming:
+he told reporters on 9 December that communications would change in 2027, not ‘without advance
+notice’, that task forces will report to the committee from January, and their reports will be published.
+For markets that means fewer signposts and more weight on the data and on the minutes, which
+become the only place the committee’s balance of views is written down.
+
+Oct 2027:
+strategy, no
+decision
+
+Exhibit 4. Length of each FOMC statement in 2026 (words, including the vote)
+341
+
+300
+
+292
+
+Warsh from
+June
+
+306
+
+200
+
+173
+
+167
+131
+
+132
+
+131
+
+100
+0
+
+Jan
+
+Mar
+
+Apr
+
+Jun
+
+Jul
+
+Sep
+
+Oct
+
+Dec
+
+Source: Federal Reserve Board, FOMC statements, 28 January to 9 December 2026. Jerome Powell chaired the first three meetings and
+Kevin Warsh the last five. Andra Markets word counts.
+
+4.0 What the Market Prices
+Mar: +40bp
+cumulative
+
+Two and a half hikes, then a pause
+
+Meeting by meeting, the futures price a January hike with a probability of 84%, a second by March,
+most of a third by June and nothing after July, for 62 basis points by the summer against the median
+dot’s 50 by the end of the year (Exhibit D). Then a small cut is priced for November. Against 9
+December, the day of the hike, the path is five basis points higher by the summer; against 15
+December, when the market priced cuts in late 2027, it is twenty higher by November. The market has
+bought the dots and added half a hike, and it has not yet priced the possibility that the committee slows
+or ends its bill purchases.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEFORE THE MINUTES
+
+4 OF 6
+
+dots +50,
+futures +62
+
+Exhibit D. The 2027 decisions as priced by fed funds futures on 9, 23 and 29 December
+
+Meeting
+
+SEP
+
+Rate after, 29
+Dec (%)
+
+Change
+(bp)
+
+Cumulative
+(bp)
+
+Cumulative, 23
+Dec
+
+Cumulative, 9
+Dec
+
+4.35
+
++21.0
+
++21
+
++22
+
++19
+
+4.54
+
++18.8
+
++40
+
++40
+
++37
+
+4.63
+
++9.2
+
++49
+
++49
+
++46
+
+4.73
+
++10.0
+
++59
+
++59
+
++56
+
+4.76
+
++3.0
+
++62
+
++62
+
++57
+
+26-27 January
+16-17 March
+
+yes
+
+27-28 April
+8-9 June
+
+yes
+
+27-28 July
+14-15
+September
+
+yes
+
+4.76
+
+0.0
+
++62
+
++63
+
++58
+
+16-17
+November
+
+yes
+
+4.71
+
+−5.0
+
++57
+
++57
+
++50
+
+Sources: CBOT 30-day fed funds futures via Yahoo Finance (settlements of 9, 23 and 29 December 2026); Federal Reserve 2027 calendar
+(26-27 October is a strategy meeting with no decision). Rates after each meeting use the February, May, August, October and December
+contracts and back out March and June from their monthly averages; changes are relative to an effective rate of 4.14%. Andra Markets
+arithmetic.
+
+Jan odds
+80-86% since
+11 Dec
+
+The January decision is the one the minutes can most easily move, because it is priced as likely but not
+certain. The February contract, which settles on the average rate after the 27 January meeting, implied
+between 4.09% and 4.15% in the first week of November, when a December hike was still in doubt; it
+rose to 4.33% by the middle of the month and has traded between 4.33% and 4.36% since the
+December decision, odds of a January hike of 80% to 86% since 11 December. A full hike would put it
+near 4.39%. A minutes text in which ‘most’ or ‘many’ see a January move as likely would close most
+of the gap; one that stresses waiting for the data would reopen the question the market thinks it has
+answered.
+
+4.5 The Balance Sheet Question
+about +$4bn
+a week since
+November
+
+4.39% =
+a sure hike
+
+The tightening nobody prices
+
+The rate is set; the balance sheet is not. Bill holdings have risen every week but one since October, by
+$34 billion in the eight weeks to 23 December, to $606 billion, against $234 billion at the end of 2025,
+while reserves have stayed near $3 trillion, $2.95 trillion in the latest week. The pace is about a third of
+the first quarter’s, when additions averaged $12 billion a week, but still about twice the run-off of
+mortgage securities. Warsh has long argued for a smaller Fed, and his committee has not said what
+‘ample’ means. If the minutes show a discussion of letting bill holdings run off, the front end would
+have to absorb more Treasury bills just as the Treasury plans $800 billion of borrowing in the first
+quarter (Andra Markets 2026-220), and money-market rates, already a few basis points above interest
+on reserves, would move first.
+
+reserves
+$2.95trn
+
+Exhibit 5. Federal Reserve holdings of Treasury bills, weekly in 2026 ($ billion), with the weekly change below
+Treasury bills held, $bn
+606
+
+600
+
+400
+
+Weekly change, $bn
+10
+0
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Federal Reserve H.4.1 via FRED (WSHOBL), Wednesday levels, 7 January to 23 December 2026. Andra Markets arithmetic.
+
+5.0 Scenarios for 2027
+8 Jan: jobs
+13 Jan: CPI
+
+Unchanged, with the balance sheet added
+
+Our scenarios are unchanged (Andra Markets 2026-165 and 2026-305): a tight landing at 55%, with
+hikes on 27 January and 17 March to 4.50-4.75% and then a hold; an AI credit bust at 25%, with cuts
+from the summer; and a productivity boom at 20% that lets the Fed stop after January. Our base case is
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEFORE THE MINUTES
+
+5 OF 6
+
+slower, but
+still buying
+
+half a hike below the futures, best expressed in the June 2027 contract. The minutes can add a quiet
+tightening through the balance sheet; then core inflation below 0.2% a month would make March the
+marginal hike, and above 0.3% would put June back in play.
+Exhibit E. Andra Markets scenarios for the Fed in 2027, against the market
+
+Probability Path
+
+Upper bound, end2027
+
+2-year, end2027
+
+Base: tight landing
+
+55% hikes in Jan and Mar, then
+hold
+
+4.75%
+
+about 4.6%
+
+Bear: AI credit bust
+
+25% Jan hike, cuts from the
+summer
+
+3.75%
+
+about 3.6%
+
+Bull: productivity
+boom
+
+20% one more hike, in January
+
+4.50%
+
+about 4.6%
+
+4.71% effective
+
+4.85% today
+
+Futures, 29 Dec
+
+— two and a half hikes by July
+
+Sources: Andra Markets 2026-165 and 2026-305 (probabilities, paths, upper bounds and two-year levels, 11 and 24 December 2026);
+CBOT fed funds futures via Yahoo Finance and the U.S. Treasury par curve, 29 December. These are the desk’s scenarios, not forecasts by
+the Federal Reserve.
+
+Exhibit F. The Fed’s calendar to the March meeting
+
+Date
+
+Event
+
+What it can change
+
+Wed 30 Dec, 2
+p.m.
+
+Minutes of the 8-9 December meeting
+
+count of hawks; bill purchases; dots practice
+
+Fri 8 Jan
+
+Employment report, December
+
+January odds, 84% on 29 December
+
+Wed 13 Jan
+
+Consumer prices, December
+
+the March hike; January data follow on 5 and 11
+Feb
+
+Tue-Wed 26-27
+Jan
+
+FOMC; new voters; first task force report
+
+the rate, and how it is explained
+
+Tue-Wed 16-17
+Mar
+
+FOMC with projections, perhaps in a new
+form
+
+the dots for 2027-2029
+
+Sources: Federal Reserve Board (calendar of events; 2027 FOMC calendar; press conference of 9 December 2026); Bureau of Labor
+Statistics release schedules for the Employment Situation and CPI; CBOT fed funds futures via Yahoo Finance (Andra Markets
+arithmetic).
+
+reading: the market has already priced the hawks; the minutes matter
+for the balance sheet and the new rules of communication. we expect
+january and march, then a hold, with fewer voters to argue against it
+Methodology and Source Notes
+Method. This report is based on the Federal Reserve’s FOMC statements of 2026, the Summary of Economic Projections and the
+preliminary transcript of Chair Warsh’s press conference of 9 December, the Board’s 2027 meeting calendar, its calendar of events
+(which sets the release of the December minutes at 2 p.m. on 30 December) and its page on FOMC membership and rotation; the
+H.4.1 balance sheet, SOFR, IORB and the high-yield spread via FRED; the U.S. Treasury’s daily par yield curve; CBOT fed funds
+futures from Yahoo Finance (settlements to 29 December); and the Bureau of Labor Statistics release schedules. The December
+minutes had not been published when this report was written, so Section 2 is a preview. Rates after each meeting, hike counts, dissent
+counts, statement word counts and yield changes on minutes days are Andra Markets arithmetic; implied rates carry no adjustment for
+term premium. Secondary and not checked against a primary source here: the October minutes as read in Andra Markets 2026-129; the
+dot counts for 2027, from Andra Markets 2026-154; Goolsbee’s view, from 2026-123; and the scenarios, from 2026-165 and 2026305. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. Federal Reserve Board (statements, SEP, press conference, 2027 calendar, calendar of events, FOMC membership,
+H.4.1); Federal Reserve Bank of New York (SOFR); Federal Reserve Bank of St. Louis (FRED); U.S. Treasury; Bureau of Labor
+Statistics; CME Group via Yahoo Finance; Andra Markets 2026-123, 2026-129, 2026-154, 2026-165 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+BEFORE THE MINUTES
+
+6 OF 6
+
+base 55%
+bear 25%
+bull 20%

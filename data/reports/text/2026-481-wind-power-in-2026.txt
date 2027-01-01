@@ -1,0 +1,947 @@
+Andra Markets · Global Markets Research
+Equities · Wind power
+
+Thematic Research
+
+Report No. 2026-481 · Wednesday, 30 December 2026
+
+Sector Review · Vestas, Ørsted, Siemens Gamesa, Nordex and GE Vernova Wind, closes of Tuesday 29 December
+
+Wind Power in 2026: Better
+Margins, Broken Blades and a
+Hostile Washington
+The turbine makers earned more on each machine this year, Siemens Gamesa stopped
+losing money and Nordex rose 45%, yet Vestas ends the year where it began. In America
+the courts kept five offshore farms alive while Washington paid developers to give up their
+leases; in Europe the auctions that pay a fixed price drew bids and the rest did not. This
+report covers orders, prices, margins, US offshore, European auctions and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Wind made money for its makers in 2026 and less for their shareholders than the
+
+Vestas
+flat; −18.5%
+on 7 Dec
+
+order books suggest. Nordex raised its 2026 EBITDA margin guidance to 11.5-12.5% and its shares
+rose 44.9%; Siemens Gamesa moved from a €1.5 billion loss to break-even; Vestas’ margin rose to
+8.5% on an order price of €1.22 million a megawatt, but two broken V236 blades cost it 18.5% on 7
+December and the shares are flat on the year. GE Vernova’s wind arm will lose $400-500 million. In
+the United States the 90-day stop-work orders of December 2025 were overturned in court and
+Revolution Wind now runs, yet Washington paid RWE $1.22 billion to give up three leases. We prefer
+Nordex and Vestas to Siemens Energy as a wind play, and Ørsted to all three for 2027.
+Nordex EBITDA margin,
+Q3
+
+12.7%
+8.0% a year earlier; 2026
+guide 11.5-12.5%
+
+Vestas order price, Q3
+
+€1.22m/MW
+orders 3,377 MW, −27%;
+Nordex €0.90m
+
+Siemens Gamesa margin,
+FY to Sep
+
+US offshore lease
+buyouts, 2026
+
+0.1%
+
+≈ $2.1bn+
+
+from a €1.5bn loss; target
+8-10% by 2030
+
+TotalEnergies $0.93bn,
+RWE $1.22bn, Duke
+
+GEV Wind
+−$400-500m
+
+Exhibit 1. Vestas, Ørsted, Siemens Energy, Nordex, GE Vernova and the STOXX Europe 600 in 2026 (30 December
+2025 = 100, local currency); below, Vestas’ distance from its highest close to date (%)
+NORDEX (R1) 145
+
+ØRSTED (R1) 128
+
+GE VERNOVA (R1) 124
+
+SIEMENS ENERGY (R1) 117
+
+Vestas DKK 219.10, 8 Sep
+
+VESTAS (R1) 100
+180
+160
+145
+
+140
+
+128
+124
+120
+117
+112
+100
+100
+
+0%
+
+Vestas below its 2026 high close (%)
+
+blade breaks:
+7 Dec,
+−31.3% from
+Sep high
+
+−10%
+−20%
+−30%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 30DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (VWS.CO, ORSTED.CO, ENR.DE, NDX1.DE, ^STOXX on Copenhagen trading days; GEV from 31
+December 2025), 30 December 2025 to 29 December 2026. Price returns; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WIND POWER IN 2026
+
+Nordex
++44.9%
+
+1 OF 6
+
+Nordex best,
+Vestas back
+to 100
+
+1.0 The Year: Makers Up, Except the Largest
+Nordex
++12.3% on
+16 Oct
+
+Nordex +44.9%
+
+The turbine makers did better as businesses than as shares. Nordex, which sells onshore turbines in
+Europe, Turkey and now America, rose 44.9% to €42.20 and jumped 12.3% on 16 October after raising
+its margin guidance. Siemens Energy, which since 1 December trades as Omterra, gained 16.6%, but
+on gas turbines and grids; its wind arm, Siemens Gamesa, merely stopped losing money (Andra
+Markets 2026-374). GE Vernova rose 23.8% despite, not because of, its wind segment. Ørsted, the
+largest offshore developer, recovered 28.3% after its 2025 rights issue as its American farms reached
+power. Vestas, the largest maker outside China, closed on Tuesday at DKK 173.35, exactly where it
+ended 2025: it rose 26% to 8 September, lost 31% to 8 December on a second broken offshore blade
+and has recovered 15% since. In our report on European utilities (2026-355) it was 2.7% down on the
+year at the close of 23 December; three sessions later the gap has closed. Gas, still 127% up on the
+year, lifted the value of wind power.
+
+2.0 US Offshore: Stopped, Restarted, Bought Out
+5 farms,
+5.8 GW
+paused
+
+SE +10.8%
+on results,
+gas not wind
+
+Courts v Interior
+
+On 22 December 2025 the Interior Department ordered a 90-day pause on the five offshore wind farms
+then under construction, citing radar risks in classified reports: Dominion’s 2.6 GW Coastal Virginia,
+Ørsted’s 924 MW Sunrise Wind and 704 MW Revolution Wind, Equinor’s 810 MW Empire Wind 1
+and the 800 MW Vineyard Wind 1. All five won injunctions early in 2026; Sunrise was cleared on 2
+February. Revolution Wind reached commercial operation in October, Vineyard Wind 1 is complete,
+Sunrise sent first power on 10 December with 38 of 84 turbines up, and on 15 December the Justice
+Department defended the Virginia farm’s permit in court. The administration changed tactics: in
+October it asked judges to send back the permits of Revolution Wind, New England Wind and
+Maryland’s project for review, and it paid developers to walk away, $928 million to TotalEnergies in
+April and $1.22 billion to RWE on 6 August for leases off New York, California and Louisiana. Eight
+states sued over the RWE deal on 14 December. What is built gets finished; nothing new gets started.
+
+Sunrise:
+cleared 2 Feb
+
+Exhibit A. US offshore wind in 2026: orders, courts and buyouts
+
+When
+
+Event
+
+Effect
+
+22 Dec
+2025
+
+Interior pauses five farms for 90 days
+
+stop-work at 5.8 GW under
+construction
+
+Jan-Feb
+
+injunctions for all five; Sunrise cleared 2 Feb
+
+construction resumes
+
+Apr
+
+TotalEnergies paid $928m to drop two Atlantic leases
+
+first buyout
+
+Jun
+
+Duke gives up a lease for ‘partial’ reimbursement
+
+second buyout
+
+6 Aug
+
+RWE paid $1.22bn for New York, California,
+Louisiana leases
+
+RWE to invest €17bn in US onshore
+and gas
+
+Oct
+
+remand sought for Revolution, New England Wind,
+Maryland
+
+Revolution operating anyway
+
+10-15 Dec
+
+Sunrise first power; DOJ defends Virginia farm
+
+built projects survive
+
+14 Dec
+
+eight states sue over the RWE settlement
+
+buyouts in court
+
+Sources: Rigzone; KEYT and Snopes (RWE, TotalEnergies); Utility Dive (Duke); AP via Twin Cities (October remands); Yahoo News
+(Sunrise); WHRO (Virginia); US News, USA Today and Bloomberg Law (state lawsuits). Andra Markets compilation.
+
+3.0 Europe’s Auctions: Fixed Prices Clear
+AR8: >17 GW
+eligible
+
+Germany the exception
+
+Europe drew one lesson from the failed auctions of 2025: developers will build offshore only if the
+state fixes the price. Britain’s seventh round in January awarded a record 8.4 GW at £91.20 a
+megawatt-hour on two-sided contracts (2026-355), and for the eighth, whose rules were set in
+November, the government will see the bids before setting a budget; more than 17 GW of offshore
+wind is eligible. Denmark awarded 1.8 GW in August on contracts for difference and is nearly
+quadrupling support for its Nordsøen Syd tender. The Netherlands, where Nederwiek drew no bids in
+2025, received multiple bids for 2 GW at IJmuiden Ver Gamma on 10 December under a temporary
+price-certainty scheme. Germany is the exception. No one bid in August 2025, the 2026 tenders moved
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WIND POWER IN 2026
+
+2 OF 6
+
+Germany:
+no offshore
+auction to
+Aug 2027
+
+to 2027, the cabinet agreed on 2 December to let BP, TotalEnergies and others hand back 9.5 GW of
+sites bought for record sums in 2023 and 2024, and on 10 December the Bundestag pushed the next bid
+deadline from June to August 2027. The industry body BWO says Germany will go more than two
+years without a successful offshore auction.
+Exhibit B. European offshore wind auctions and tenders, 2026
+
+Market
+
+When
+
+Outcome
+
+Support
+
+UK, AR7
+
+Jan
+
+8.4 GW at £91.20/MWh; RWE 6.9 GW
+
+two-sided CfD
+
+UK, AR8
+
+rules
+Nov
+
+> 17 GW eligible; budget after bids
+
+two-sided CfD
+
+Denmark
+
+Aug;
+Dec
+
+1.8 GW awarded; Nordsøen Syd support ≈ ×4
+
+two-sided CfD
+
+Netherlands
+
+10 Dec
+
+multiple bids for 2 GW, result early 2027
+
+temporary price
+certainty
+
+UK seabed,
+Morgan
+
+17 Dec
+
+Ørsted wins 1.5 GW lease
+
+£8m a year option fee
+
+Germany
+
+2026
+
+no auction; 9.5 GW may be returned; next bids Aug
+2027
+
+reform pending
+
+Sources: Andra Markets 2026-355 (AR7, Denmark); Riviera Maritime Media (AR8, 19 November; Netherlands, 10 December; Germany
+and Denmark, 10 December); Reuters via Oilprice (German return window, 2 December); Ørsted (Morgan, 17 December).
+
+4.0 Turbine Prices and Margins
+Vestas Q3
+€1.22m/MW
+
+Price holds, mix decides
+
+The makers have stopped cutting prices to win volume, and it shows in the margins. Vestas’ thirdquarter orders fell 27% to 3,377 MW, mostly in American onshore, but at an average of
+€1.22 million a megawatt, helped by EMEA and Asia-Pacific; its EBIT margin before special items
+rose to 8.5% from 7.8% and it narrowed 2026 guidance to €20.5-21.5 billion of revenue at 7.5-8.5%.
+Earnings per share over twelve months reached a record €1.14, though revenue and profit missed
+forecasts and a European offshore project added costs. Nordex sells smaller onshore machines at €0.90
+million a megawatt, against €0.93 million a year earlier, a matter of mix, it says; its orders rose 29.5%
+to 2,810 MW, its EBITDA margin to 12.7% and its cash to €2.33 billion. Siemens Gamesa grew
+revenue 7% in the year to September and installed a record 5 GW, but its orders were weak and its cash
+flow negative. GE Vernova’s wind revenue rose 4% to $2.74 billion in the third quarter, yet it now
+expects the segment to lose $400-500 million in 2026, and wind was 6% of its orders in nine months.
+The makers also carried the American risk: Siemens Gamesa supplies Coastal Virginia, Sunrise and
+Revolution, Vestas Empire Wind 1 and GE Vernova Vineyard Wind 1 (Exhibit 3).
+
+SGRE FCF
+positive only
+in FY2028
+
+Exhibit 2. Change in wind turbine orders from a year earlier (%)
+
+Europe and
+Turkey up,
+US onshore
+down
+
++29.5%
++16.1%
+
+20.0%
+
++1.0%
+
+0.0%
+−20.0%
+
+−27.0%
+
+Nordex, Q3 (MW)
+
+Nordex, 9M (MW)
+
+GE Vernova Wind, 9M ($)
+
+Vestas, Q3 (MW)
+
+Sources: Vestas interim report Q3 2026 (firm orders, MW); Nordex order-intake release of 12 October 2026 (Projects, MW); GE Vernova
+Wind orders by value as reported by The Motley Fool (29 December 2026). Siemens Gamesa gave no comparable figure.
+
+Exhibit 3. The five US offshore wind farms paused on 22 December 2025, by capacity (megawatts)
+3,000
+
+two running,
+three close
+
+2,600
+
+2,000
+1,000
+0
+
+Coastal Virginia
+(near complete)
+
+924
+
+810
+
+800
+
+704
+
+Sunrise
+(first power)
+
+Empire 1
+(building)
+
+Vineyard 1
+(complete)
+
+Revolution
+(operating)
+
+Sources: Rigzone (6 November 2026), citing Equinor’s and Ørsted’s third-quarter reports; Yahoo News on Sunrise Wind (30 December
+2026); WHRO on Coastal Virginia (16 December). Status at the end of 2026.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WIND POWER IN 2026
+
+3 OF 6
+
+Exhibit C. The turbine makers’ latest results and guidance
+
+Company
+
+Period
+
+Revenue Margin
+
+Orders
+
+Price
+
+Guidance
+
+Vestas
+
+Q3 2026
+
+€5,677m 8.5% EBIT bsi
+(+6%) (7.8%)
+
+3,377 MW
+(−27%)
+
+€1.22m/MW €20.5-21.5bn;
+7.5-8.5%
+
+Nordex
+
+Q3 2026
+
+€2,187m 12.7% EBITDA
+(+28%) (8.0%)
+
+2,810 MW
+(+29.5%)
+
+€0.90m/MW 11.5-12.5%
+EBITDA
+
+Siemens
+Gamesa
+
+FY to Sep
+26
+
++7% 0.1% bsi (loss
+€1.5bn)
+
+weak
+
+n/a
+
+8-10% by
+FY2030
+
+GE Vernova
+Wind
+
+Q3 2026
+
+$2.74bn loss
+(+4%)
+
+9M +1%
+
+n/a
+
+EBITDA −$400500m
+
+Ørsted
+(developer)
+
+9M 2026
+
+Q3 DKK EBITDA DKK
+21.2bn 20.2bn
+
+EBITDA > DKK
+28bn
+
+Sources: Vestas interim report (10-11 November 2026) and Investing.com; Nordex releases (12 and 15 October 2026, preliminary);
+Siemens Energy fiscal-year call (11 November) as summarised by The Globe and Mail; GE Vernova third-quarter results as reported by
+247 Wall St and The Motley Fool; Ørsted via Rigzone and Andra Markets 2026-355. Secondary where not the company’s own release. bsi:
+before special items.
+
+5.0 Offshore: Blades, Commissioning and Ørsted’s Year
+7 Dec:
+−18.5%
+
+V236 twice
+
+Offshore is where both the makers and the developers took their risks this year. Vestas’ new V236-15
+MW turbine broke a blade during installation at He Dreiht in Germany in July, traced to an Italian
+factory, and a second in operation at Hollandse Kust West in the Netherlands on 6 December.
+The shares fell 18.5% the next day; JPMorgan estimated the cost in the mid- to high double-digit
+millions of euros and said it put at risk the ‘solid black’ offshore margin Vestas expects for 2027. On 15
+December Vestas said handling damage, not design, was the cause and found no other case in its V236
+blades; the shares rose 5.0% the next day. Ørsted had a better December: Hornsea 3, the world’s largest
+offshore farm at 2.9 GW, sent first power to Britain, Greater Changhua 2b and 4 in Taiwan began
+commercial operation, it won the 1.5 GW Morgan lease and agreed on 22 December to sell its half of
+Poland’s Baltica 3 to PGE at about book value. It still booked DKK 3.4 billion of US impairments in
+the third quarter on higher long-term US rates, and pays no dividend.
+
+6.0 Shares and Valuation
+
+Hornsea 3
+first power,
+2.9 GW
+
+Wind cheapest at the makers
+
+Exhibit 4. Price change in 2026 to 29 December: wind makers, developers and indices (%)
++44.9%
+
+Nordex
++34.3%
+
+RWE
++28.3%
+
+Ørsted
+
++23.8%
+
+GE Vernova ($)
+
++23.6%
+
+SSE (pence)
+
++20.8%
+
+STOXX Europe 600 Utilities (ETF)
+EDP Renováveis
+
++17.9%
+
+Siemens Energy (Omterra)
+
++16.6%
++11.7%
+
+STOXX Europe 600
+
++8.0%
+
+S&P 500
+
++7.1%
+
+Global wind ETF (FAN, $)
+0.0%
+
+Vestas
+Global clean energy ETF (ICLN, $)
+
+−9.5%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Vestas
+flat, clean
+energy down
+
+Source: Yahoo Finance daily closes, 30 December 2025 (Copenhagen, Frankfurt, Lisbon, Madrid) or 31 December 2025 (London, New
+York) to 29 December 2026; local currency, price only. FAN is the First Trust Global Wind Energy ETF, ICLN the iShares Global Clean
+Energy ETF.
+
+Vestas
+20.3x
+
+The wind makers are cheaper than the power-equipment makers they are often lumped with. Vestas
+trades at 20.3 times its record rolling earnings of €1.14 a share, and Nordex at about 24 times its ninemonth earnings annualised, after a 45% rise. Siemens Energy, at €140.34, is 23.6 times the €5 billion
+of net income it guides for the year to September 2027 and GE Vernova 30.6 times analysts’ 2027
+earnings (2026-374), but in both wind is the drag, not the attraction. We prefer Vestas and Nordex as
+wind plays: the order price is holding, margins are rising and neither depends on new US offshore.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WIND POWER IN 2026
+
+4 OF 6
+
+SE 23.6x
+FY27 guide
+
+Ørsted is the cleaner 2027 story: the American farms are built or nearly so, Hornsea 3 and Changhua
+start earning, and each completed project lowers the risk that a court or an agency stops it.
+Exhibit D. Valuation at the closes of 29 December 2026
+
+Close
+
+2026
+
+From 2026
+high
+
+Since 23
+Multiple Basis
+Dec
+
+Vestas
+
+DKK
+173.35
+
+0.0%
+
+−20.9%
+
++2.8%
+
+20.3x rolling 12m EPS €1.14
+
+Nordex
+
+€42.20 +44.9%
+
+−15.6%
+
++3.3%
+
+≈ 24x 9M EPS €1.32, annualised
+
+Siemens
+Energy
+
+€140.34 +16.6%
+
+−25.2%
+
++2.6%
+
+23.6x FY27 net income ≈ €5bn
+
+GE Vernova
+
+$809.29 +23.8%
+
+−31.1%
+
+−0.7%
+
+30.6x 2027 consensus (2026374)
+
+Ørsted
+
+DKK +28.3%
+157.00
+
+−7.8%
+
++0.1%
+
+n.m. no dividend while
+building
+
+Sources: Yahoo Finance closes; company reports as in Exhibit C; Vestas converted at 7.475 kroner per euro. Siemens Energy and GE
+Vernova multiples on the share counts and consensus used in Andra Markets 2026-374 (secondary). Andra Markets arithmetic.
+
+Exhibit 5. Price-to-earnings multiples on the bases in Exhibit D, 29 December (x)
+
+the wind
+makers are
+the cheap end
+
+30.6
+
+30.0
+20.0
+
+23.6
+
+24.0
+
+Siemens Energy
+
+Nordex
+
+20.3
+
+10.0
+0.0
+
+Vestas
+
+GE Vernova
+
+Sources: as Exhibit D. Vestas on twelve-month reported EPS, Nordex on nine-month EPS annualised, Siemens Energy on guided FY2027
+net income, GE Vernova on 2027 consensus. Bases differ; Andra Markets arithmetic.
+
+7.0 What Is New Since Our Earlier Reports
+
+Since 23-24 December
+
+Exhibit E. What has changed since Andra Markets 2026-189, 2026-355, 2026-357, 2026-374 and 2026-436
+
+Item
+
+Then
+
+Now (29 Dec)
+
+Vestas
+
+−2.7% YTD, low 8 Dec (2026-355)
+
+flat on the year; blade cause found
+
+Nordex
+
+not covered
+
++44.9%; 550 MW of US orders in the last week
+
+Siemens Energy
+
+€136.84; Omterra brand (2026-374)
+
+€140.34; Gamesa break-even
+
+US wind credits
+
+start by 4 Jul 2026 (2026-357)
+
+deadline passed; repowering orders
+
+US offshore
+
+Revolution remand risk (2026-355)
+
+Revolution and Vineyard running
+
+UK offshore
+
+AR7 8.4 GW at £91.20 (2026-355)
+
+AR8: >17 GW eligible, budget after bids
+
+Germany offshore
+
+no bids in 2025 (2026-355)
+
+9.5 GW may be returned; next auction Aug 2027
+
+Ørsted
+
+DKK 156.85
+
+Hornsea 3, Changhua, Morgan; Baltica 3 sold
+
+Sources: Andra Markets 2026-189, 2026-355, 2026-357, 2026-374 and 2026-436 (where ABB, Siemens and Wärtsilä are covered); Yahoo
+Finance; IWR (Nordex US orders, 28 December 2026); company releases.
+
+8.0 Our Reading: 2027
+Vestas FY:
+early Feb
+
+Margins over volumes
+
+Three things decide next year. The first is whether the makers keep their prices as volumes fall in
+America: Vestas lost 27% of its order volume in a quarter and still raised its average price, and
+Nordex’s 550 MW of US orders this month, one of 407 MW its largest in North America, show that
+repowering and onshore build go on without offshore. The second is execution offshore: Vestas expects
+offshore to turn profitable in 2027, and one more blade failure would end that. The third is policy:
+Germany must pass its offshore reform in January to hold an auction in August, Britain sets the AR8
+budget after it sees the bids, and the US courts rule on the buyouts and the permit remands. We would
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WIND POWER IN 2026
+
+5 OF 6
+
+Germany
+WindSeeG
+in January?
+
+own Nordex and Vestas, prefer Ørsted among the developers, and treat Siemens Energy and GE
+Vernova as gas-and-grid stocks with a wind problem attached.
+
+what would
+change
+our view
+
+What would change our view? On the makers, a return to price cuts: if Vestas’ order price falls back
+below €1.1 million a megawatt with no change of mix, or Nordex’s margin guidance for 2027 starts
+below this year’s, the case for owning them on 20-24 times earnings goes. On Ørsted, a court ruling
+that lets Interior reopen an operating farm’s permit would undo the argument that what is built is safe;
+so far none has. On the policy side, a German reform that slips past the spring would leave the largest
+offshore market in Europe without an auction until 2028, and a British AR8 budget below AR7’s
+would tell the makers that the offshore pipeline of 2028-2030 is thinner than their factories assume.
+None of these is our central case, but each is dated, and each would be visible in the first half of 2027.
+Exhibit F. Three cases for wind equities in 2027
+
+Case
+
+Odds What it takes
+
+For the group
+
+Weak
+
+25% price cuts return; another blade failure; US permits revoked
+
+Vestas re-tests DKK 150
+
+Central
+
+55% prices hold; AR8 and Dutch awards; Germany reforms
+
+makers earn into their multiples
+
+Strong
+
+20% German and UK offshore orders; rates fall
+
+Ørsted and Vestas re-rate
+
+Source: Andra Markets estimates. Reference points from Vestas, Nordex and Siemens Energy guidance and the auction calendar in Exhibit
+B.
+
+Exhibit G. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Jan 2027
+
+WindSeeG amendment in the Bundestag
+
+an August German offshore auction
+
+Early 2027
+
+Dutch IJmuiden Ver Gamma award; AR8 bids
+
+offshore demand outside the US
+
+Late Jan-Feb
+
+GE Vernova Q4; Vestas, Nordex, Ørsted full year
+
+2027 guidance and order prices
+
+Feb
+
+Siemens Energy (Omterra) Q1 FY2027
+
+Gamesa margin after break-even
+
+Q1 2027
+
+Hollandse Kust West commissioning
+
+Vestas offshore costs
+
+2027
+
+court rulings on remands and buyouts
+
+Revolution Wind; state suits
+
+Sources: Riviera Maritime Media; company calendars as usually published (exact 2027 dates not all confirmed); court filings as reported.
+
+reading: wind earned its margin back in 2026; washington took the
+growth. own nordex and vestas, prefer ørsted among developers, and
+buy siemens energy and ge vernova for gas, not wind
+Methodology and Source Notes
+Method. Share prices, indices, ETFs and gas are Yahoo Finance daily closes to 29 December 2026; returns are price returns in local
+currency from 30 December 2025 for Copenhagen, Frankfurt, Lisbon and Madrid and 31 December 2025 for London and New York,
+labelled YTD to 29 Dec. Vestas and Nordex figures are from their own releases; Siemens Gamesa’s from Siemens Energy’s results call
+as summarised by The Globe and Mail, and GE Vernova Wind’s from press reports of its third-quarter release, both secondary. US
+offshore events are from Rigzone, AP, Utility Dive, KEYT, WHRO and court reporting; auctions from Riviera Maritime Media,
+Reuters via Oilprice and Andra Markets 2026-355. Valuation multiples are Andra Markets arithmetic; Siemens Energy and GE
+Vernova use the bases of 2026-374. Cases and odds are the desk’s. Not verified against a primary source: Siemens Gamesa’s and GE
+Vernova Wind’s segment figures, the US court and lease events, the auction results outside Britain and the 2027 calendar. Data as of
+30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment
+advice.
+Principal sources. Yahoo Finance; Vestas; Nordex; Siemens Energy; GE Vernova; Ørsted; Investing.com; The Globe and Mail;
+Rigzone; Riviera Maritime Media; AP; Utility Dive; IWR; Andra Markets 2026-189, 2026-355, 2026-357, 2026-374 and 2026-436.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+WIND POWER IN 2026
+
+6 OF 6
+
+Ørsted:
+no dividend
+yet

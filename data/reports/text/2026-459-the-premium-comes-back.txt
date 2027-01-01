@@ -1,0 +1,1001 @@
+Andra Markets · Global Markets Research
+Rates · US Treasuries
+
+Thematic Research
+
+Report No. 2026-459 · Wednesday, 30 December 2026
+
+Outlook · US Treasuries Into 2027
+
+The Premium Comes Back: US
+Treasuries Into 2027, the Curve,
+the Auctions and the Buyers
+The ten-year Treasury yield ends 2026 at 5.07%, 89 basis points higher on the year, and for
+the first time since October the rise of the last fortnight is term premium rather than the
+Fed. A seven-year auction with the weakest demand in two years, foreign official holders
+still selling and a February refunding that may raise coupon sizes are the reasons. This
+report reads the curve, the premium, supply, foreign demand and the Fed’s balance sheet,
+and sets out three paths for 2027.
+Global Markets Research · Rates Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Treasuries end the year with the front end priced for the Fed and the long end
+
+premium:
+0.54 → 0.67
+
+starting to price the deficit. On Tuesday the two-year yielded 4.85% and the ten-year 5.07%, up 138
+and 89 basis points since 31 December 2025, with the thirty-year at 5.46%. Since the low of 14
+December the ten-year has risen 21 basis points while the two-year has barely moved, and the New
+York Fed’s model puts 14 of those points in the term premium, which is back at 0.67 percentage points
+after we wrote on 15 December that it was waiting for February (Andra Markets 2026-220). The
+supply has started to show: on 29 December $44 billion of seven-year notes drew a bid-to-cover of
+2.30, the lowest at that maturity since at least January 2025, and dealers took 15.5%. Foreign official
+holdings are $177 billion lower this year, and the Fed buys bills, not duration. We keep 4.8% as our
+end-2027 ten-year, below the forwards, but the way there runs through a higher premium first.
+10-year Treasury, 29 Dec
+
+2s10s curve
+
+ACM 10y term premium
+
+7-year auction, 29 Dec
+
+5.07%
++89bp YTD to 29 Dec;
+high 5.31% on 5 Oct
+
+22bp
+
+0.67pp
+
+2.30x
+
+14bp on 9 Dec; 71bp at
+end-2025
+
+28 Dec; 0.54 on 14 Dec,
+0.75 end-2025
+
+bid-to-cover; dealers
+15.5%, both 2-year
+extremes
+
+10y +89bp
+2y +138bp
+
+7y: 2.30
+bid-to-cover
+
+Exhibit 1. Two-, ten- and thirty-year Treasury yields since January 2025 (%), with the ten-year less the two-year
+below (bp)
+UST 30Y (R1) 5.46
+
+UST 10Y (R1) 5.07
+
+UST 2Y (R1) 4.85
+
+5 Oct: 10y 5.31%
+
+the front end
+caught up
+
+5.46
+5.07
+5.00
+4.85
+
+4.00
+
+2s10s: 74bp
+in Feb, 14bp
+on 9 Dec
+
+2s10s curve (bp)
+50
+
+0
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+US TREASURY PAR CURVE, DAILY, 02JAN2025-29DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: U.S. Treasury, daily par yield curve rates, 2 January 2025 to 29 December 2026. Lower panel: ten-year minus two-year par yield.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PREMIUM COMES BACK
+
+1 OF 6
+
+1.0 The Curve in 2026
+real 10y
+1.93 → 2.89
+
+The front end paid for the Fed
+
+The year had two halves. Until February yields fell, and the ten-year touched 3.97% on 27 February
+with the curve at its steepest, 74 basis points between two and ten years on 9 February. Then the war,
+the oil shock and a Fed that turned from cutting to hiking took every maturity higher: the ten-year
+closed at 5.31% on 5 October and the thirty-year at 5.67% on 7 October, the highest since 2002 (Andra
+Markets 2026-205). Since then the long end has given back 24 to 21 basis points while the two-year,
+which follows the policy rate, has held near 4.85%. The result is the flattest curve of the year, 14 basis
+points on the day of the December hike and 22 today, against 71 at the end of 2025. Almost all of the
+ten-year’s rise is real yield: the ten-year TIPS yield is up 96 basis points to 2.89%, while breakeven
+inflation is 2.18%, seven basis points lower than a year ago (Andra Markets 2026-221). The market has
+priced a Fed that wins, not inflation that lasts.
+
+20y above
+30y on half
+the days
+
+Exhibit A. The Treasury curve at five dates in 2026 (%; changes in basis points)
+
+31 Dec 2025
+
+5 Oct 2026
+
+9 Dec 2026
+
+23 Dec 2026
+
+29 Dec 2026
+
+YTD to 29 Dec
+
+3-month bill
+
+3.67
+
+4.22
+
+4.38
+
+4.46
+
+4.47
+
++80
+
+2-year
+
+3.47
+
+4.84
+
+4.78
+
+4.86
+
+4.85
+
++138
+
+5-year
+
+3.73
+
+5.06
+
+4.78
+
+4.87
+
+4.89
+
++116
+
+10-year
+
+4.18
+
+5.31
+
+4.92
+
+5.03
+
+5.07
+
++89
+
+20-year
+
+4.79
+
+5.70
+
+5.35
+
+5.45
+
+5.49
+
++70
+
+30-year
+
+4.84
+
+5.66
+
+5.31
+
+5.42
+
+5.46
+
++62
+
+10-year TIPS real yield
+
+1.93
+
+2.95
+
+2.81
+
+2.86
+
+2.89
+
++96
+
+10-year breakeven
+
+2.25
+
+2.36
+
+2.11
+
+2.17
+
+2.18
+
+−7
+
+2s10s (bp)
+
+71
+
+47
+
+14
+
+17
+
+22
+
+−49
+
+10s30s (bp)
+
+66
+
+35
+
+39
+
+39
+
+39
+
+−27
+
+Sources: U.S. Treasury daily par yield and real yield curves; FRED (T10YIE, Federal Reserve Bank of St. Louis) for the breakeven. 9
+December is the day of the Fed’s second hike; 23 December the closes used in our library notes of 24 December. Andra Markets
+arithmetic.
+
+1.5 Since the Last Hike
+since 14 Dec:
+2y +13
+10y +21
+
+Three weeks ago we described a Fed hiking into a falling ten-year (Andra Markets 2026-164). That has
+reversed. The ten-year bottomed at 4.86% on 14 December and has risen 21 basis points since, the
+thirty-year 22, while the two-year has added 13 and the fed funds futures for 2027 are where they were
+on 23 December (Andra Markets 2026-305). Half the move is real yield and half breakeven, as oil and
+the November inflation data lifted the market’s inflation compensation by ten basis points from its low.
+Over the three sessions since our notes of 24 December, which used closes of 23 December, the tenyear is four basis points higher and the two-year one lower; the curve has steepened eight basis points
+in a fortnight without any change in the expected path of the Fed. That is the signature of term
+premium, and the model estimates agree.
+
+2.0 The Term Premium
+ACM 0.54
+→ 0.67
+
+The long end moved; the front end waited
+
+Back from its December low
+
+The New York Fed’s ACM model splits the ten-year into the average short rate investors expect and a
+premium for holding duration. On 15 December we noted that its premium, 0.56 percentage points,
+was below the 0.75 of the end of 2025, so that the year’s rise was all expected policy (Andra Markets
+2026-220). It fell further, to 0.54 on 14 December, and has since risen to 0.67 on 28 December, the
+latest estimate, while the expected path rose only 5 basis points, to 4.39%. At two and five years the
+premium rose by 6 and 11 basis points. The Board’s Kim-Wright model, which uses surveys and
+moves more slowly, rose from 0.85 on 11 December to 0.90 on 24 December, 33 basis points above a
+year ago. Neither model is high by the standard of October, when ACM reached 0.98, but the direction
+has turned and it turned before the supply decision, not after it.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+vs our notes
+of 24 Dec:
+10y +4bp
+
+THE PREMIUM COMES BACK
+
+2 OF 6
+
+Kim-Wright
+0.85 → 0.90
+
+Exhibit 2. ACM ten-year fitted yield and expected-path yield since September 2026 (%), with the term premium
+below (pp)
+ACM 10Y FITTED (R1) 5.06
+
+the gap
+widens again
+
+EXPECTED PATH 10Y (R1) 4.39
+
+7 Oct: premium 0.98
+
+5.06
+
+5.00
+
+4.50
+
+4.39
+
+4.00
+1.0
+
+ACM ten-year term premium (pp)
+
+0.5
+0.0
+Sep
+
+Oct
+
+Nov
+
+NY FED ACM, DAILY, 01SEP2026-28DEC2026
+
+Dec
+
+Andra Markets
+
+Source: Federal Reserve Bank of New York, ACM term structure model, daily estimates, 1 September to 28 December 2026 (the latest
+published). The expected path is the model’s risk-neutral ten-year yield.
+
+Exhibit B. What moved yields since the December low, ACM model (basis points)
+
+Yield, 28
+Dec (%)
+
+Change since
+14 Dec
+
+of which
+expected path
+
+of which term
+premium
+
+Premium, 28 Dec
+(pp)
+
+2-year
+
+4.76
+
++13
+
++7
+
++6
+
+0.11
+
+5-year
+
+4.84
+
++17
+
++6
+
++11
+
+0.30
+
+10-year
+
+5.06
+
++19
+
++5
+
++14
+
+0.67
+
+10-year, YTD to
+28 Dec
+
+5.06
+
++82
+
++89
+
+−7
+
+0.75 at end-2025
+
+Source: Federal Reserve Bank of New York, ACM model (fitted yields, risk-neutral yields and term premia), 31 December 2025, 14
+December and 28 December 2026. Components may not add because of rounding. Andra Markets arithmetic.
+
+2.5 Supply and Auction Sizes
+$950bn a
+quarter of
+coupons
+
+Same sizes, softer bids
+
+Coupon sizes have not changed since 2024: $69 billion of two-year notes a month, $58 billion of threeyear, $70 billion of five-year and $44 billion of seven-year, with ten-, twenty- and thirty-year issues of
+$42, $16 and $25 billion in the months of a new issue and smaller reopenings in between, about $950
+billion of nominal coupons a quarter. The deficit has been filled with bills, which reached 23.4% of
+marketable debt in November, and debt held by the public has risen by $2.26 trillion this year to
+$33.10 trillion on 28 December. Treasury said in November it would keep coupon sizes for ‘the next
+several quarters’ but is evaluating ‘potential future changes’, and plans to borrow $800 billion from
+January to March; the next refunding statement is due on 3 February (Andra Markets 2026-220). The
+auctions of the last fortnight are the first sign that the buyers want a price for it. Three of the four held
+since 22 December drew less demand than this year’s average, and the seven-year on Tuesday was
+the weakest at that maturity in two years.
+
+refunding
+3 Feb 2027
+
+Exhibit 3. Seven-year note auctions since January 2025: bid-to-cover ratio (left) and share left with primary dealers
+(%, right)
+Bid-to-cover
+
+Dec: lowest
+cover, most
+left to dealers
+
+Dealer share, % (right)
+
+2.80
+
+15%
+
+2.70
+
+12%
+
+2.60
+10%
+2.50
+8%
+2.40
+5%
+2.30
+
+2.30
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: U.S. Treasury auction results via Fiscal Data and TreasuryDirect, 24 monthly seven-year auctions, January 2025 to 29 December
+2026; all $44 billion.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PREMIUM COMES BACK
+
+3 OF 6
+
+Exhibit C. Nominal coupon auctions: sizes and the latest results against the 2026 average
+
+Maturity
+
+Size
+Latest auction
+($bn)
+
+High
+yield
+
+Bid-toDealers
+cover
+
+2026 average: cover /
+dealers
+
+2-year
+
+69 28 Dec
+
+4.864%
+
+2.47
+
+9.9%
+
+2.61 / 11.9%
+
+3-year
+
+58 7 Dec
+
+4.819%
+
+2.74
+
+7.9%
+
+2.63 / 12.4%
+
+5-year
+
+70 28 Dec
+
+4.888%
+
+2.26
+
+9.8%
+
+2.32 / 12.2%
+
+7-year
+
+44 29 Dec
+
+4.985%
+
+2.30
+
+15.5%
+
+2.46 / 11.7%
+
+10-year
+
+42 / 39 8 Dec (reopening)
+
+4.977%
+
+2.64
+
+4.0%
+
+2.54 / 8.4%
+
+20-year
+
+16 / 13 22 Dec
+(reopening)
+
+5.440%
+
+2.80
+
+6.3%
+
+2.65 / 11.2%
+
+30-year
+
+25 / 22 10 Dec
+(reopening)
+
+5.300%
+
+2.57
+
+8.1%
+
+2.46 / 9.6%
+
+Source: U.S. Treasury auction results (TreasuryDirect and Fiscal Data), twelve auctions of each maturity in 2026. Sizes for the ten-,
+twenty- and thirty-year are new issue / reopening. Dealer shares are of competitive awards. Andra Markets arithmetic.
+
+3.0 Foreign Demand
+official
+−$177bn
+in 2026
+
+Japan came back; the central banks did not
+
+The October data on foreign holdings, published since our December notes, complicate the story a
+little. Foreign investors held $9.33 trillion of Treasuries at the end of October, $85 billion more than in
+September and $55 billion more than at the end of 2025, so foreigners in total are still buying. The
+buyers are private and price-sensitive. Holdings in the United Kingdom, the Cayman Islands, Belgium,
+Luxembourg and Ireland, the custody and hedge-fund centres, are up $229 billion this year; foreign
+official holdings, mostly central banks, are down $177 billion to $3.70 trillion, $111 billion of it in
+bills. Japan, the largest holder, added $31 billion in October after five months of sales, but is still $92
+billion lower on the year with the yen at 162.6 per dollar, and China is down $126 billion to $559
+billion, its lowest in the thirteen months Treasury’s table shows. A buyer base that trades rather than
+holds will clear more supply, but at a price, which is what the seven-year auction showed.
+
+Japan +$31bn
+in October
+
+Exhibit 4. Change in Treasury holdings by country, end-December 2025 to end-October 2026 ($ billion)
+−92
+
+Japan
+
+custody centres
+up; China and
+Japan down
+
+−126
+
+China
+
+−38
+
+Canada
+
+−28
+
+Saudi Arabia
+
+−17
+
+Taiwan
+
+−6
+
+France
+Ireland
+
++26
+
+Luxembourg
+
++26
+
+Belgium
+
++26
++40
+
+India
+
++69
+
+Cayman Islands
+
++82
+
+United Kingdom
+−150
+
+−100
+
+−50
+
+0
+
++50
+
++100
+
+Source: U.S. Treasury, Treasury International Capital (TIC) system, Major Foreign Holders of Treasury Securities (Table 5), holdings at
+end of period, published December 2026. Total foreign holdings +$55.5bn; foreign official −$177.0bn.
+
+3.5 The Fed’s Balance Sheet
+bills
+$234bn →
+$606bn
+
+A buyer of bills, not of duration
+
+The Fed is the one buyer that does not need a price, and it is buying only the short end. Its Treasury
+holdings were $4.61 trillion on 23 December, up $386 billion this year, and all of the rise is bills: $606
+billion against $234 billion at the end of 2025, while notes and bonds are $3.62 trillion, $51 billion
+more, and mortgage securities have run off by $172 billion to $1.87 trillion (Andra Markets 2026-305).
+Since the October meeting bills have risen $34 billion, about twice the run-off of mortgages. Reserves
+are $2.95 trillion and the overnight reverse repo facility held $0.7 billion on Tuesday, so the cushion is
+gone: secured overnight funding has traded at or above interest on reserves on 120 of 247 days this
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PREMIUM COMES BACK
+
+4 OF 6
+
+SOFR 4.21%,
+IORB 4.15%
+
+year, by 13 basis points at the end of November and by 6 to 7 since Christmas Eve. That is an argument
+for the Fed to keep buying bills, not to stop, and it means the balance sheet will help Treasury finance
+the deficit at the front end while doing nothing for the long end, which has to find private buyers.
+Exhibit 5. Secured overnight financing rate less interest on reserve balances, daily in 2026 (basis points)
+
+month-ends
+bite
+
+SOFR less IORB, bp
+
+10
+6
+
+5
+0
+−5
+−10
+−15
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Federal Reserve Bank of New York (SOFR) and Federal Reserve Board (IORB) via FRED, 2 January to 29 December 2026.
+Andra Markets arithmetic.
+
+4.0 Scenarios for 2027
+forward 10y
+≈5.15%
+
+Below the forwards, after a detour
+
+The curve already prices a lot. Read from Tuesday’s par yields, the forwards put the two-year near
+4.9% and the ten-year near 5.15% a year from now, above the levels in all three of the scenarios in our
+2027 outlook (Andra Markets 2026-165). Our base case, at 55%, is a tight landing: the Fed hikes in
+January and March to 4.50-4.75% and holds, growth slows to about 1.5%, and the ten-year ends 2027
+near 4.8%, with a curve that steepens from the long end as Treasury raises coupon sizes. The bear case,
+at 25%, is an AI credit bust in which the Fed cuts from the summer and Treasuries are the hedge again;
+the ten-year falls towards 4%. The bull case, at 20%, is a productivity boom that keeps real yields high
+and takes the ten-year to about 5%. The risk none of them captures is the premium: an increase in
+coupon sizes on 3 February, with official buyers still selling and auctions like Tuesday’s, could add 25
+basis points to the long end before the economy takes it away. We would buy duration after the
+refunding, not before it, and prefer the five-year, which carries most of the Fed and least of the supply.
+Exhibit D. Andra Markets scenarios for Treasuries at the end of 2027, against the forwards
+
+Probability
+
+Fed, upper bound
+
+2-year
+
+Base: tight landing
+
+55%
+
+4.75%
+
+about
+4.6%
+
+Bear: AI credit bust
+
+25%
+
+Bull: productivity
+boom
+
+20%
+
+Forwards, one year
+ahead
+
+—
+
+4.71% (Dec 2027
+futures)
+
+Spot, 29 Dec 2026
+
+—
+
+4.25%
+
+10year
+
+30-year
+
+2s10s
+
+about
+5.3%
+
+about
++20bp
+
+3.75% about 3.6%
+
+4.0% about 4.7%
+
+about
++40bp
+
+4.50% about 4.6%
+
+5.0% about 5.4%
+
+about
++40bp
+
+4.92%
+
+5.15%
+
+5.48%
+
++23bp
+
+4.85%
+
+5.07%
+
+5.46%
+
++22bp
+
+4.8%
+
+Sources: Andra Markets 2026-165 and 2026-305 (probabilities, Fed path, two- and ten-year levels, 11 and 24 December 2026); thirtyyear levels and the 2s10s are new Andra Markets estimates. Forwards are approximate one-year forward par yields from the 29
+December par curve (Andra Markets arithmetic) and the CBOT December 2027 fed funds contract. These are the desk’s scenarios, not
+forecasts by the Treasury or the Federal Reserve.
+
+4.5 What to Watch
+minutes:
+today, 2pm
+
+Five dates before the refunding
+
+The next five weeks decide the first leg. The minutes of the December meeting, due at 2 p.m. today,
+will show whether the committee discussed ending its bill purchases, which would add to the supply
+private buyers must take; the December payrolls and consumer prices test the hikes the front end has
+priced; and the Fed meets on 26-27 January, a week before Treasury says what it will sell. For the long
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PREMIUM COMES BACK
+
+5 OF 6
+
+base: 4.8%
+bear: 4.0%
+bull: 5.0%
+
+end the refunding matters more than the Fed: an increase in coupon sizes, or a firm promise of one, is
+what the premium has started to price, and a decision to hold them for another quarter would take some
+of it back.
+
+3 Feb: sizes
+
+Exhibit E. The calendar for Treasuries into February 2027
+
+Date
+
+Event
+
+What it decides for the curve
+
+Wed 30 Dec
+
+FOMC minutes, 8-9 December meeting
+
+bill purchases and reserves; how many wanted
+more than 25bp
+
+Fri 8 Jan
+
+Employment report, December
+
+the January hike, 84% priced on 29 December
+
+Wed 13 Jan
+
+Consumer prices, December
+
+breakevens, now 2.18% at ten years
+
+Tue-Wed 26-27
+Jan
+
+FOMC decision; communications task
+force reports
+
+the two-year and the front of the curve
+
+Wed 3 Feb
+
+Quarterly refunding statement
+
+coupon sizes; the term premium
+
+Sources: Federal Reserve Board (calendar of events; 2027 FOMC calendar; Chair Warsh’s press conference of 9 December); Bureau of
+Labor Statistics release schedules; Andra Markets 2026-220 (refunding date); CBOT fed funds futures via Yahoo Finance (January hike
+probability, Andra Markets arithmetic).
+
+wrong if:
+premium falls
+with sizes up
+
+What would change our view is the premium’s answer to the refunding. If Treasury raises coupon sizes
+and the ACM premium does not rise, the buyers we describe here are deeper than we think and the tenyear can reach our 4.8% without a detour; if the premium rises with sizes unchanged, the problem is
+demand, not supply, and our base case is too low. Two other gauges matter. Inflation breakevens of
+2.18% at ten years leave little room for an oil rebound like the one that took them to 2.50% in May,
+and the share of auctions left with dealers, 15.5% at the seven-year on Tuesday, is the quickest read of
+whether private buyers are keeping up. Our trade is the five-year against the thirty-year: it gains if the
+Fed stops and the long end has to absorb the coupons. The curve already shows where supply bites: the
+twenty-year yields 5.49%, three basis points more than the thirty-year, as it has on 121 of the 248
+trading days of 2026.
+
+reading: the premium has come back before the supply. we keep 4.8% for
+the ten-year at the end of 2027, below the forwards, but would buy it
+after the february refunding, not before; the five-year is the cleaner
+trade
+Methodology and Source Notes
+Method. This report uses the U.S. Treasury’s daily par and real yield curves to 29 December 2026; the New York Fed’s ACM term
+structure model (daily, to 28 December, the latest published); the Board’s Kim-Wright term premium, breakevens, SOFR, IORB, the
+overnight reverse repo and the H.4.1 balance sheet via FRED; auction results from TreasuryDirect and Fiscal Data for every nominal
+coupon auction of 2025 and 2026; the Monthly Statement of the Public Debt for November and Debt to the Penny for 28 December;
+and the Treasury International Capital Table 5 for holdings to October 2026. CBOT fed funds futures and the yen are Yahoo Finance
+closes of 29 December. Curve changes, dealer shares (of competitive awards), the decomposition of yield changes, the approximate
+forward yields (from par, not zero-coupon, rates) and the quarterly coupon total are Andra Markets arithmetic. Secondary to this
+report: Treasury’s November refunding guidance, its $800 billion borrowing estimate and the 3 February refunding date, taken from
+Andra Markets 2026-220; the scenarios and their probabilities, from Andra Markets 2026-165 and 2026-305; the thirty-year and 2s10s
+scenario levels are desk estimates. Auction demand is judged against averages, not against when-issued yields, which we do not have,
+so tails are not measured. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. U.S. Treasury (daily yield curves, TreasuryDirect auction results, Fiscal Data, Monthly Statement of the Public
+Debt, Debt to the Penny, TIC); Federal Reserve Bank of New York (ACM model, SOFR); Federal Reserve Board (H.4.1, Kim-Wright
+model, IORB); Federal Reserve Bank of St. Louis (FRED); CME Group via Yahoo Finance; Andra Markets 2026-164, 2026-165,
+2026-205, 2026-220, 2026-221 and 2026-305.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+THE PREMIUM COMES BACK
+
+6 OF 6
+
+breakevens
+2.18%

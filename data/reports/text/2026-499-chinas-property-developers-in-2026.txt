@@ -1,0 +1,823 @@
+Andra Markets · Global Markets Research
+Credit · China Property
+
+Thematic Research
+
+Report No. 2026-499 · Wednesday, 30 December 2026
+
+Sector Review · Prices, sales, completions, Vanke, Country Garden, Evergrande and the market, to 29 December
+
+China’s Property Developers in
+2026: Smaller Falls, a Bigger
+Default
+Home prices fell for a fifth year, but more slowly: the average new home in the bureau’s 70
+cities is 2.5% cheaper than a year ago, against 6.2% in late 2024. The builders got no
+relief. Vanke missed a bond payment this month and is studying a restructuring of ¥13
+billion of bonds; its shares lost 54% this year. We read the data, the defaults, the state’s
+purchases and the prices.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The housing market is shrinking more slowly, not recovering. New-home prices
+
+Vanke:
+RD on
+17 Dec
+
+fell on the month in 49 of 70 cities in November, as in every month since August, though the average
+city is now only 2.5% cheaper than a year earlier. Sales of new buildings fell 14.7% by value in eleven
+months and completions 27.7%. New since our China reports of 21 and 24 December (Andra Markets
+2026-290 and 2026-379) is the credit event: Vanke, whose largest shareholder is the Shenzhen Metro,
+did not repay a ¥1.2 billion note on 15 December, was cut to restricted default by Fitch and on Monday
+said it is studying ‘an overall solution’ for 13 bonds worth ¥13.03 billion. The state supports the
+market, not the builders. We expect a Vanke restructuring without a rescue of its equity, prefer the
+state-owned builders and see no floor in prices before the second half of 2027.
+New-home prices, 70 cities,
+Nov
+
+New-building sales, JanNov
+
+Floor space completed,
+Jan-Nov
+
+Vanke H share, YTD to 29
+Dec
+
+−2.5%
+
+−14.7%
+
+−27.7%
+
+−54.0%
+
+average y/y; 49 of 70 down
+m/m
+
+¥6.35trn by value (NBS)
+
+285m sq m; starts −24.8%
+
+HK$1.51; −13.6% on 28
+Dec
+
+Exhibit 1. Home prices in 70 cities: average change on a year earlier (%), with the cities where new-home prices fell
+on the month below
+
+NEW HOMES, Y/Y % −2.5
+
+RESALE HOMES, Y/Y % −4.0
+−2.5
+−4.0
+−4.0
+
+narrows to Oct 2025, widens to Apr 2026
+
+−6.0
+
+49 of 70
+since August
+
+−8.0
+
+Cities falling m/m (of 70)
+
+60
+40
+20
+0
+
+Oct 24
+
+Jan 25
+
+Apr 25
+
+Jul 25
+
+Oct 25
+
+Jan 26
+
+Apr 26
+
+Jul 26
+
+Oct 26
+
+NBS, MONTHLY, OCT2024-NOV2026
+
+Andra Markets
+
+Source: NBS 70-city releases, Tables I and II, October 2024 to November 2026; simple averages and counts are Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S PROPERTY DEVELOPERS IN 2026
+
+1 OF 6
+
+49 of 70
+cities down
+
+H share
+−54%
+in 2026
+
+new −2.5%,
+resale −4.0%
+
+1.0 Sales and Prices
+Shanghai
++3.1% new,
++3.3% resale
+
+Falling more slowly
+
+The price data improved through the year without turning. On our arithmetic from the bureau’s tables,
+the average new home in the 70 cities was 3.7% cheaper than a year earlier in April and 2.5% cheaper
+in November; for resale homes the fall narrowed from 6.3% in March to 4.0%. But the monthly count
+has not moved: new-home prices fell in 49 of the 70 cities in each of the last four months, and resale
+prices in 63 in November. The big cities have split from the rest. Shanghai’s resale prices are 3.3%
+higher than a year ago and Shenzhen’s 0.4%, the only resale gains on a year in the survey since at least
+2024; Beijing is still 2.3% lower for new homes and Guangzhou flat. Buyers have moved to finished
+homes. Resale transactions registered online rose 11.7% by floor area in eleven months, the housing
+ministry says, while new sales fell 14.6%, so second-hand homes are now 52.9% of the total. The
+developer’s product, a flat sold before it is built, is the one losing share.
+
+resale:
+52.9% of
+deals
+
+Exhibit A. The 70-city survey, November 2025 and November 2026
+
+Measure
+
+Nov 2025
+
+Nov 2026 Change
+
+New homes: cities falling on the month
+
+59
+
+49 fewer, but steady since April
+
+New homes: cities lower than a year earlier
+
+64
+
+61 little changed
+
+New homes: average change on a year
+
+−2.8%
+
+−2.5% smallest fall since 2024
+
+Resale: cities falling on the month
+
+70
+
+63 first rises in Shanghai, Shenzhen
+
+Resale: average change on a year
+
+−5.7%
+
+Shanghai, new / resale, on a year
+
++5.1% / −4.6%
+
++3.1% / +3.3% resale turned up
+
+Beijing, new / resale, on a year
+
+−2.1% / −6.8%
+
+−2.3% / −0.6% resale near flat
+
+−4.0% still twice the new-home fall
+
+Source: National Bureau of Statistics of China, 70-city releases of 15 December 2025 and 15 December 2026, Tables I and II. Counts and
+simple averages are Andra Markets arithmetic on the bureau’s city indices.
+
+≈ ¥7.1trn
+in 2026,
+−61% on
+2021
+
+Volumes tell the harsher story. Sales of new commercial buildings were ¥6.35 trillion in the first eleven
+months, 14.7% less than a year earlier, and the floor area sold fell 14.6% to 664 million square metres.
+If December falls as much as the year so far, 2026 will close near ¥7.1 trillion, about 61% below the
+¥18.2 trillion of 2021, the peak; it would be the fifth annual fall in a row. Developers’ funding fell
+faster still, by 22.5%: deposits and advance payments from buyers, which used to finance construction,
+were down 15.4%, mortgage lending to buyers 23.2% and domestic loans to the builders 34.6%. The
+unsold stock of finished new buildings, 740 million square metres at the end of November, is 1.8%
+lower than a year ago, the ninth monthly fall in a row, but at this year’s sales pace it would still take
+about a year to clear.
+Exhibit 2. Sales of new commercial buildings in China, 2021 to 2026 (¥ trillion)
+
+fifth
+annual fall
+
+20.00
+18.19
+
+17.50
+15.00
+13.33
+
+12.50
+
+11.66
+9.68
+
+10.00
+
+8.39
+
+7.50
+
+7.10
+
+6.35
+
+5.00
+2.50
+0.00
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+Jan-Nov 2026
+
+2026 est.
+
+Source: National Bureau of Statistics of China, annual releases on real-estate development (2024 and 2025 read in the original; 20212023 as published by the bureau) and the January-November 2026 release of 16 December 2026. The 2026 full-year estimate assumes
+December falls 14.7% on December 2025; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S PROPERTY DEVELOPERS IN 2026
+
+2 OF 6
+
+2.0 Completions: The Promise Behind the Pre-Sales
+
+Finishing slower than
+starting
+
+completed
+285m sq m,
+−27.7%
+
+Finishing homes already sold was Beijing’s first demand of the builders when the crisis began, and it is
+slipping. Floor space completed fell 27.7% in eleven months to 285 million square metres, a faster fall
+than in the first half (23.7%) and faster than new starts (24.8%). Residential completions fell 28.9%.
+Some of that is arithmetic: fewer homes were started in 2022-2024, so fewer are due. But the stock still
+under construction is 5.71 billion square metres, twenty times this year’s completions, and most of it
+belongs to the private builders with no money to finish it. The rules tightened in December: the
+housing ministry’s work conference of 23-24 December said project companies must hold buyers’
+money in a dedicated account at a lead bank, and about 70 cities have issued sales rules to that effect.
+Unsold finished stock is falling, but the pipeline behind it is not being finished at the pace it was sold.
+Ring-fenced pre-sale cash protects buyers and starves the parent companies that issue the bonds.
+
+under
+construction
+5.7bn sq m
+
+Exhibit 3. China’s property activity in 2026: cumulative change on a year earlier, January-February to JanuaryNovember (%)
+COMPLETIONS −28
+
+STARTS −25
+
+INVESTMENT −22
+
+FUNDS −22
+
+completions
+worsen from
+July
+
+SALES, VALUE −15
+−12
+−15
+−15
+
+−18
+−20
+−22
+−22
+−22
+−25
+−25
+
+−28
+−28
+Feb
+
+Mar
+
+Apr
+
+May
+
+NBS, CUMULATIVE Y/Y, JAN-FEB TO JAN-NOV 2026
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Andra Markets
+
+Source: National Bureau of Statistics of China, monthly releases ‘Investment in Real Estate Development’, March to December 2026
+(comparable basis). The first reading covers January and February together.
+
+3.0 Vanke: Support for the Company, Not for the Bonds
+
+Shenzhen Metro’s
+limit
+
+9M loss
+¥23.9bn;
+sales −48%
+
+≈ ¥20bn due
+by Nov 2027
+(Fitch)
+
+Vanke was the test of whether the state would stand behind a big developer it partly owns. The answer
+this month was: behind the company, not its bondholders. Shenzhen Metro, its largest shareholder, lent
+it about ¥4.5 billion in the first three quarters, the press reports, after more than ¥30 billion in 2025,
+and Vanke has spent a year asking bondholders to wait: ten onshore issues worth about ¥18.1 billion
+agreed first extensions. Contracted sales fell 48.2% to ¥52.0 billion in nine months and the net loss was
+¥23.9 billion, against interest-bearing debt of ¥348.8 billion and cash of ¥52.5 billion. In December the
+second round of extensions failed. Vanke did not repay a ¥1.2 billion medium-term note due on 15
+December, Fitch cut it to restricted default on the 17th, and on 24 December holders of a ¥2.2 billion
+note due on the 28th voted 95.7% against a plan to pay 5% now and the rest in 2029. They granted 30working-day grace periods instead, to 27 January and 15 February. On Monday Vanke said it was
+studying ‘an overall solution’ for all 13 of its onshore public bonds, ¥13.03 billion in total, the
+language of a restructuring, not of another rollover.
+The line Shenzhen drew is consistent with Beijing’s priorities. The work report of March and the
+economic work conference of December both put the delivery of homes, the clearing of stock and the
+control of new supply first; neither mentions developers’ bonds. A shareholder loan keeps Vanke’s sites
+working and its pre-sold flats on the way to completion, which is what the state is judged on. The city
+has already lent more than ¥34 billion in two years. The arithmetic does not close without creditors:
+Fitch counts about ¥20 billion of capital-market debt due between December 2026 and November
+2027, against sales running at half last year’s pace. A restructuring that cuts what bondholders are paid,
+while the company keeps building, is now the central case, and it would be the first at a developer with
+a state shareholder of this size.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S PROPERTY DEVELOPERS IN 2026
+
+3 OF 6
+
+Metro loans
+≈ ¥4.5bn
+in 2026
+
+Exhibit B. Vanke’s year of extensions, and December
+
+Date
+
+Event
+
+Source
+
+Dec 2025
+
+First onshore extension requests; bonds fall and are suspended
+
+Reuters via TradingView
+
+2026
+
+Ten issues, ≈ ¥18.1bn, extended once; Metro lends ≈ ¥4.5bn by Sept
+
+First Financial Daily*
+
+Late Oct
+
+Q3 loss ¥8.99bn; nine-month loss ¥23.94bn; sales −48.2%
+
+Vanke, via press*
+
+15 Dec
+
+¥1.2bn note (MTN004) not repaid; grace to 27 Jan
+
+Vanke; Fitch
+
+17 Dec
+
+Fitch: ‘CC’ to ‘RD’ (restricted default)
+
+Fitch, via press*
+
+24 Dec
+
+MTN005 (¥2.2bn) extension rejected, 95.7% against
+
+Vanke, via VOCO*
+
+28 Dec
+
+‘Overall solution’ for 13 bonds, ¥13.03bn; H share −13.6%
+
+Vanke filing; HKEX
+
+29 Dec
+
+Record low HK$1.505 intraday; close HK$1.51
+
+The Standard; Yahoo
+
+Sources: Vanke announcement to HKEX, 28 December 2026; *secondary: The Standard (29 December), Investing.com, VOCO News (29
+December), Nikkei Asia, First Financial Daily via VOCO, Reuters via TradingView (December 2025). Yahoo Finance closes.
+
+Exhibit 4. Vanke’s Hong Kong and Shenzhen shares in 2026 against state-owned builders, Longfor and the Hang
+Seng, rebased to 100 at the end of 2025
+CHINA RES. LAND 99
+
+HANG SENG 88
+
+CHINA OVERSEAS 89
+
+VANKE A 52
+
+VANKE H 46
+
+LONGFOR 39
+140
+
+Vanke H:
+−63% from
+29 Jan high
+
+120
+100
+99
+89
+88
+
+80
+60
+52
+46
+40
+39
+
+missed payment, 15 Dec
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency (2202.HK, 000002.SZ, 1109.HK, 0688.HK, 0960.HK, ^HSI), 31 December 2025 to
+29 December 2026. China Resources Land from 21 December uses Yahoo’s hourly closes, as the daily series is mis-scaled. Andra Markets
+arithmetic.
+
+4.0 Country Garden and Evergrande
+CG: ¥82.4bn
+in default
+at June
+
+Restructured, and liquidated
+
+The two largest failures show where a restructuring ends. Country Garden completed its offshore
+restructuring on 30 December 2025, and a Hong Kong court dismissed the last winding-up petition in
+February. Its first-half accounts still carry ¥82.4 billion of borrowings in default or cross-default out of
+¥142.7 billion, against ¥5.7 billion of cash; revenue fell 39.3% and the net loss attributable to
+shareholders was ¥15.6 billion, and its auditor drew no conclusion on the interim figures. Creditors
+took new shares and convertibles; the stock is down 79.5% this year. Evergrande is the end state.
+Founder Hui Ka Yan was sentenced to life on 20 August, and a Guangzhou court accepted a liquidation
+case against the mainland development company the next day. The Hong Kong liquidators reported on
+22 October that they had recovered $435.9 million against $46 billion of claims, about 1%, with no
+distribution before the first half of 2027; on 30 October they agreed to sell 51% of Evergrande Property
+Services to PAG for HK$4.0 billion. Offshore creditors of a private builder recover cents, and slowly.
+Exhibit C. Three developers at the end of 2026
+
+Developer
+
+Owner
+
+Status
+
+Latest figures
+
+Shares, 2026
+
+Vanke
+
+Shenzhen Metro, ≈ 27%
+
+RD (Fitch); 13 bonds
+
+9M loss ¥23.9bn
+
+−54.0%
+
+Country Garden
+
+private
+
+restructured Dec 2025
+
+H1 loss ¥15.6bn
+
+−79.5%
+
+Evergrande
+
+liquidation
+
+HK 2024; Guangzhou Aug 2026
+
+$435.9m recovered
+
+delisted
+
+Sources: Country Garden interim results announcement (28 August 2026), read in the original; Vanke as in Exhibit B; Evergrande
+liquidators’ report via The Epoch Times and AP (secondary); Yahoo Finance closes (H shares; Vanke H share). Shenzhen Metro’s stake as
+last reported, secondary.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S PROPERTY DEVELOPERS IN 2026
+
+4 OF 6
+
+Evergrande:
+$435.9m
+recovered
+
+5.0 The State as Buyer
+homes:
+> ¥10bn of
+bonds
+
+Land, yes; homes, barely
+
+Beijing’s answer to unsold stock is to let local governments buy it, and they have bought land far more
+readily than homes. The March work report brought back ‘de-stocking’ for the first time in a decade
+and asked cities to buy existing homes for affordable housing, and the special-bond quota was kept at
+¥4.4 trillion. Through November, by the China Index Academy’s count, 28 provinces and cities had
+announced more than ¥820 billion of special bonds to buy back idle land, of which about ¥530 billion
+has been issued since 2025, some ¥230 billion of it this year. For finished homes the figure is small:
+just over ¥10 billion of special bonds by the end of November, the housing ministry’s conference was
+told, against ¥6.35 trillion of new sales this year. Land buy-backs repay developers for plots they
+cannot build on, which helps the state-owned builders that hold the best sites. Buying the homes
+themselves would help the private builders, and that is what local budgets, in a year when public
+revenue rose 4.5% and spending 0.7%, have not funded.
+
+6.0 Bonds and Shares
+CR Land
+−1.3%,
+Country
+Garden −79.5%
+
+land:
+≈ ¥230bn
+in 2026
+
+Paid by the owner
+
+The market has priced the sector by who owns each builder. The state-owned developers with banks
+behind them barely moved this year: China Resources Land is down 1.3% and China Overseas 10.7%,
+close to the Hang Seng’s 12.2% fall. The private and mixed names fell by half or more, Longfor by
+61.1%, and the restructured ones, Sunac and Country Garden, by about four-fifths. Vanke has moved
+from the first group to the second: its H shares are 54.0% lower this year and 62.6% below their
+January high, and the A shares in Shenzhen are 48.4% lower at ¥2.40, near twenty-year lows. In credit,
+the onshore market had already marked Vanke’s bonds to distress in December 2025, when several fell
+by a fifth or more in a day and trading was halted. The offshore dollar market for private builders has
+been all but shut since 2022; what trades are restructuring notes. Asian credit as a whole has not been
+infected: the ICE BofA Asia corporate spread is 115 basis points, 23 wider this year on rates and the
+Gulf, not on the builders.
+Exhibit 5. Chinese developers and the Hang Seng in 2026: price change, 31 December 2025 to 29 December 2026 (%)
+China Resources Land
+China Overseas Land
+China Jinmao
+Hang Seng index
+Poly Developments (A)
+Evergrande Property Services
+C&D International
+Yuexiu Property
+Seazen Group
+Greentown
+Vanke (A share)
+Vanke (H share)
+Longfor
+Sunac
+Country Garden
+
+−1.2%
+
+state-owned
+hold; private
+fall
+
+−10.7%
+−11.7%
+−12.2%
+−12.8%
+−17.4%
+−18.8%
+−31.3%
+−40.7%
+−47.0%
+−48.4%
+−54.0%
+−61.1%
+−79.4%
+−79.5%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
+Source: Yahoo Finance closes in local currency (1109, 0688, 0817, 6666, 1908, 0123, 1030, 3900, 2202, 0960, 1918, 2007.HK;
+600048.SS; 000002.SZ; ^HSI). China Resources Land uses Yahoo’s hourly close of HK$26.86 on 29 December. Restructured names reflect
+new shares issued to creditors.
+
+7.0 Our Reading and What to Watch
+27 Jan,
+15 Feb:
+grace ends
+
+No floor before mid-2027
+
+Prices are falling more slowly, and the monthly count says the fall is not over: as long as 49 of 70 cities
+record declines, the average will not turn positive. We expect the new-home average to reach a 1% to
+2% fall a year from now and no national floor before the second half of 2027, with Shanghai and
+Shenzhen leading. For Vanke we expect a negotiated restructuring of the onshore bonds in the first
+quarter, with Shenzhen Metro keeping the company running and bondholders taking longer maturities,
+low coupons and some cash, as offered in December. A court-led process is the risk case. We prefer the
+state-owned builders and would avoid the private and mixed-owner equity until the sales decline ends.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S PROPERTY DEVELOPERS IN 2026
+
+5 OF 6
+
+Exhibit D. Scenarios for Vanke over the next six months, with our odds
+
+Path
+
+Odds What it takes
+
+For bonds and shares
+
+Negotiated onshore
+restructuring
+
+55% longer terms, small cash; Metro funds
+ops
+
+bonds recover a little; H share
+flat
+
+Rollover with state cash
+
+20% a new Shenzhen or bank facility pays
+the notes
+
+relief rally in bonds and
+shares
+
+Court-led restructuring
+
+20% a creditor files; talks fail by February
+
+bonds lower; H share falls
+further
+
+Liquidation
+
+5% Metro withdraws
+
+an Evergrande outcome
+
+Source: Andra Markets Credit Desk judgement. Odds are not market prices.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+31 Dec
+
+December PMIs; developers’ December sales
+
+the year-end selling push
+
+Mid-Jan
+
+December 70-city prices; full-year property data
+
+whether 2026 sales close near ¥7.1trn
+
+27 Jan
+
+Grace period ends on Vanke’s ¥1.2bn note
+
+pay, restructure or default
+
+15 Feb
+
+Grace period ends on Vanke’s ¥2.2bn note
+
+the plan for all 13 bonds
+
+H1 2027
+
+Evergrande liquidators’ first distribution
+
+what offshore creditors recover
+
+Early Mar
+
+National People’s Congress
+
+home purchases and the bond quota
+
+Sources: Vanke filings and VOCO News on grace periods; Evergrande liquidators via The Epoch Times; NBS release calendar; Andra
+Markets 2026-379. Mid-month dates follow past practice.
+
+risks run
+both ways
+
+The risks run both ways. A Vanke default that reached its bank loans, or a court case brought by a
+creditor, would test the banks and the city-owned groups that lend to other builders, and would push
+the private names lower again. On the other side, a national programme in March to buy unsold homes
+at scale, financed by central rather than local bonds, would be the first policy aimed at the developers’
+inventory rather than their land, and the private builders’ shares would rise first. Neither is our central
+case; the data argue for patience, not for a bottom.
+
+reading: the market falls more slowly, the builders still fail. the state
+buys land and keeps companies alive, not bonds; prefer the state-owned
+names, avoid private equity until sales stop falling
+Methodology and Source Notes
+Method. Home prices, sales, starts, completions, funding and inventory are from the National Bureau of Statistics of China’s English
+releases, read in the original; counts of cities and averages across the 70 are Andra Markets arithmetic on the bureau’s city tables, and
+are simple, not weighted, averages. Sales values for 2021-2023 are as the bureau published them and were not re-read for this report;
+the 2026 estimate is ours. Share prices are Yahoo Finance closes of 29 December 2026 in local currency (CR Land from hourly data,
+as its daily series is mis-scaled after 21 December, which also explains the HK$26.18 in Andra Markets 2026-290); the Asia corporate
+spread is from FRED. Country Garden’s interim results and Vanke’s 28 December filing were read in the original. Secondary, not
+checked against a primary source: Fitch’s action, Vanke’s results, Shenzhen Metro loans and vote counts (The Standard, VOCO News,
+Investing.com, Nikkei Asia), Evergrande’s recoveries, sentencing and PAG sale (AP, The Epoch Times, The Standard), special-bond
+and housing-ministry figures (China Index Academy, Asia Daily, BigGo), and resale share of transactions. Scenarios and odds are the
+desk’s judgement. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. National Bureau of Statistics of China; Ministry of Housing and Urban-Rural Development; Country Garden
+Holdings; China Vanke; HKEX; Yahoo Finance; FRED (ICE BofA); Fitch Ratings via press; The Standard; Nikkei Asia;
+Investing.com; VOCO News; AP via Fortune; The Epoch Times; Reuters via TradingView; China Index Academy; Asia Daily; Andra
+Markets 2026-269, 2026-290, 2026-379 and 2026-420.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S PROPERTY DEVELOPERS IN 2026
+
+6 OF 6

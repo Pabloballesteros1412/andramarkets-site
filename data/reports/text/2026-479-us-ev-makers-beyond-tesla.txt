@@ -1,0 +1,928 @@
+Andra Markets · Global Markets Research
+US Equities · Autos
+
+Thematic Research
+
+Report No. 2026-479 · Wednesday, 30 December 2026
+
+Sector Review · Rivian, Lucid, GM and Ford after the tax credit, closes of 29 December
+
+America’s Other EV Makers:
+Rivian Grows, Lucid Borrows,
+Detroit Writes It Off
+Fifteen months after the $7,500 federal credit ended, Americans buy 40% fewer electric
+cars and Detroit has booked more than $30 billion of charges to build fewer of them.
+Rivian is the exception: deliveries are up 46% on its new R2, paid for with Volkswagen,
+Uber and new shares. Lucid has lost 73% this year and lives on Saudi loans. We read the
+market, the cash, the partners and the prices.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Kelley Blue Book counts 262,649 electric cars sold in America in the third
+Detroit:
+> $30bn
+of charges
+
+quarter, 39.5% fewer than a year earlier and 6.4% of the market. The losses fell on Detroit: GM’s US
+electric sales fell 61.7% and it has charged $11.5 billion to its electric plans since mid-2025; Ford took
+$19.5 billion and expects Model e to lose about $4 billion this year. Rivian grew against the tide: thirdquarter deliveries rose 46% to 19,248 and R2 is now its best seller, but it burned $3.0 billion in nine
+months. Lucid burned $4.0 billion, is worth $1.1 billion beneath $7.7 billion of debt and Saudi
+preferred stock, down 73.3% this year. We prefer GM, at 6.8 times this year’s earnings, to the start-ups;
+Rivian is the only one with a path to scale, and the price already assumes it.
+US EV sales, third
+quarter 2026
+
+Rivian deliveries, third
+quarter
+
+Rivian and Lucid free
+cash flow, 9M
+
+262,649
+
++45.8%
+
+−$7.0bn
+
+−39.5% y/y; 6.4% share
+(KBB)
+
+19,248; 2026 guide
+67,000-70,000
+
+Rivian −$3.05bn; Lucid −
+$3.95bn
+
+S&P 500 108
+
+FORD 95
+
+TESLA 85
+
+RIVIAN 65
+
+−73.3%
+$2.82; Rivian −35.1% to
+$12.80
+
+LUCID 27
+
+share sale, 7 Jul: −18%
+
+125
+111
+108
+100
+95
+85
+
+75
+
+65
+
+50
+
+Rivian’s
+high: $20.14
+on 6 July
+
+AI Day, 9 Dec
+
+27
+25
+
+0
+
+Rivian less the S&P 500 (points)
+
+−20
+−40
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026, 31DEC2025 = 100
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only. Lower panel: rebased Rivian less rebased S&P
+500; Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Lucid
+−73.3%
+
+Lucid, YTD to 29 Dec
+
+Exhibit 1. Rivian, Lucid, GM, Ford and Tesla in 2026 against the S&P 500 (31 December 2025 = 100), with Rivian
+less the S&P 500 below (points)
+GM 111
+
+US EVs
+−39.5% in Q3
+
+US EV MAKERS BEYOND TESLA
+
+1 OF 6
+
+GM +11.4%,
+the only
+winner
+
+1.0 The Market Without the Credit
+30D, 45W:
+ended
+30 Sep 2025
+
+Smaller, and Tesla’s
+
+The 2025 budget law ended the $7,500 credit for electric cars bought or leased after 30 September
+2025, zeroed the fines for missing fuel-economy targets and, with a separate act, took away
+California’s power to require zero-emission sales; only the 45X credit for batteries made in America
+survives. Buyers rushed before the deadline, so the third quarter of 2025 was a record and the
+comparison is brutal: Kelley Blue Book counts 262,649 electric cars sold in the third quarter of 2026,
+39.5% fewer, for a 6.4% share of the market. It was still the best quarter of the year, up 6.1% on the
+second, and with hybrids almost a quarter of sales were electrified in some way.
+What shrank was Detroit. Tesla, down about 20% in America, still sold 54% of the country’s electric
+cars; GM’s electric sales fell 61.7% to 25,473, or 3.8% of its sales, and Electrek counts the Detroit
+three at 106,661 in nine months, down 54%. Rivian, up 46%, is now the second-largest electric brand.
+Demand followed the products that kept coming, not the brands that withdrew them.
+Exhibit 2. Third quarter of 2026 against the third quarter of 2025: deliveries, sales and wholesales (% change)
++45.8%
+
+Rivian deliveries (world)
+
+Rivian the
+one riser
+
+−2.1%
+
+Tesla deliveries (world)
+
+−6.7%
+
+Lucid deliveries (world)
+−20.0%
+
+Tesla, US sales (KBB)
+−31.0%
+
+Ford Model e wholesales
+
+−39.5%
+
+US EV market (KBB)
+GM, US EV sales
+
+Tesla 54%
+of US EVs
+
+−61.7%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Sources: company releases (Rivian, Lucid, Tesla deliveries; Ford Model e wholesales, Ford 8-K of 28 October); Kelley Blue Book Q3
+2026 EV sales report as corrected (US market and Tesla’s US sales, rounded); GM US EV sales as reported by GM Authority and Electrek
+(secondary). Andra Markets arithmetic.
+
+Exhibit A. The rules that changed the US electric-car business, 2025 to 2027
+
+Date
+
+Measure
+
+Effect on EV makers
+
+30 Sep 2025
+
+30D and 45W credits end (Public Law 119-21)
+
+$7,500 off the price gone; Q3 2025 pullforward
+
+2025
+
+CAFE fines set at zero; California waiver
+revoked
+
+regulatory-credit sales shrink
+
+2025-2026
+
+Section 232 tariffs on cars and parts
+
+higher costs for imported parts and cars
+
+20 Feb 2026
+
+Supreme Court strikes down IEEPA tariffs
+
+refunds: Rivian books a receivable in Q3
+
+Still in force
+
+45X credit for US-made cells and modules
+
+rewards local batteries, not local cars
+
+16-17 Dec
+2026
+
+Connected Vehicle Security Act passes
+Congress
+
+would bar Chinese-controlled makers from
+2027
+
+Sources: Rivian Form 10-Q for the third quarter of 2026 and Ford’s 8-K of 15 December 2025 (credits, 45X, IEEPA refunds, California);
+Morgan Lewis (IEEPA ruling); Electrek (Connected Vehicle Security Act, not yet signed when published). Secondary sources not checked
+against the statutes.
+
+2.0 Rivian: R2 Arrives
+R2 the best
+seller in
+its first
+quarter
+
+Growth, at a cost
+
+Rivian began delivering the R2, its smaller and cheaper SUV, in June, and in the third quarter it outsold
+both the R1 and the delivery van. Deliveries rose to a record 19,248 from 12,194 in the second quarter
+and 13,201 a year earlier, and revenue rose 38% to $2.155 billion. The company raised the bottom of
+its 2026 delivery guide to 67,000-70,000, which implies 25,193 to 28,193 in the fourth quarter, two
+and a half to three times the 9,745 of a year earlier, and 59% to 66% more for the year than 2025’s
+42,247. The margin is the cost of the ramp. Gross profit was $176 million, 8% of revenue, against 11%
+in the second quarter, and the car business lost $80 million at the gross level as the R2 ramped;
+software and services earned $256 million, a 42% margin, of which 59% of revenue came from the
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US EV MAKERS BEYOND TESLA
+
+2 OF 6
+
+Q4 implied:
+25,19328,193
+
+Volkswagen joint venture. Adjusted EBITDA was −$435 million and the guide for the year is −$1.75 to
+−1.85 billion, $100 million better than before.
+Exhibit 3. Rivian and Lucid: vehicles delivered by quarter, third quarter 2025 to third quarter 2026
+Rivian
+
+19,248
+
+20,000
+
+15,000
+
+Lucid: fewer
+cars than a
+year ago
+
+Lucid
+
+13,201
+
+12,194
+
+10,000
+
+5,345
+
+4,078
+
+5,000
+
+0
+
+10,365
+
+9,745
+
+Q3 2025
+
+3,953
+
+3,093
+
+Q4 2025
+
+Q1 2026
+
+3,806
+
+Q2 2026
+
+Q3 2026
+
+Sources: Rivian and Lucid production and delivery releases and quarterly results (Forms 8-K, SEC EDGAR); Lucid’s fourth quarter of
+2025 as reported by the company.
+
+Exhibit B. Rivian by quarter ($ million unless stated)
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Deliveries (vehicles)
+
+13,201
+
+9,745
+
+10,365
+
+12,194
+
+19,248
+
+Revenue
+
+1,558
+
+1,286
+
+1,381
+
+1,658
+
+2,155
+
+of which software and services
+
+416
+
+447
+
+473
+
+515
+
+605
+
+Gross margin
+
+2%
+
+9%
+
+9%
+
+11%
+
+8%
+
+Adjusted EBITDA
+
+−602
+
+−465
+
+−472
+
+−379
+
+−435
+
+Free cash flow
+
+−421
+
+−1,144
+
+−1,075
+
+−849
+
+−1,124
+
+Cash and short-term investments
+
+7,088
+
+6,082
+
+4,830
+
+5,310
+
+5,502
+
+Source: Rivian third-quarter 2026 shareholder letter, quarterly financial performance table (Form 8-K, 29 October 2026). Free cash flow
+is operating cash flow less capital expenditure, as Rivian defines it.
+
+3.0 Paid For by Partners
+≈ $3.9bn
+raised in
+2026
+
+Point to
+Point: mid2027 for all
+
+Volkswagen, Uber and the market
+
+Rivian has spent $3.05 billion of free cash in nine months and replaced it from three sources.
+Volkswagen paid $1.0 billion in April for about 63 million shares when the joint venture’s testing
+milestones were met, and in October lent $1.0 billion for ten years at about 6%, through the venture; it
+also prepays engineering work, so $1.17 billion of Rivian’s deferred revenue is Volkswagen money.
+Uber, which will put Rivian’s driverless D2 on its network from 2028, paid $300 million in May at
+$15.34 a share and $250 million on 8 December at $12.50, after a second autonomy milestone. In
+between, Rivian sold 86.25 million shares at $15.50 in July for net proceeds of $1.32 billion; the stock
+fell 18% the next day from its 2026 high of $20.14. The price is dilution: about 1.48 billion shares are
+now outstanding, against 1.24 billion at the end of 2025. The Department of Energy loan for the
+Georgia plant was amended in April to up to $4.0 billion of principal, but it can be drawn only once
+Rivian shows a positive gross margin and sales targets.
+The partners are buying technology as much as cars. Volkswagen’s first car on the joint venture’s
+electrical architecture and software, its cheapest electric model, is due in Europe in 2027, and the
+venture already provides most of Rivian’s high-margin revenue. At its Autonomy and AI Day on 9
+December Rivian began rolling out supervised ‘Point to Point’ driving to early-access customers, with
+a general release in mid-2027, put its own RAP1 chip into volume production and showed the D2
+robotaxi for Uber’s 25-city launch from 2028. The shares fell 8.7% that day to $10.81, then rallied with
+no fresh news to $13.86 on 21 December; they closed on Tuesday at $12.80, 35.1% lower on the year.
+Rivian also holds assets that are not cars: a receivable for refunds of the tariffs the Supreme Court
+struck down in February and 31.2% of Mind Robotics, its industrial-robot spin-off. The milestones
+keep the partners paying; the R2 margin has to keep the market paying.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US EV MAKERS BEYOND TESLA
+
+3 OF 6
+
+shares
+1,240m →
+≈ 1,480m
+
+−8.7% on
+AI Day
+
+Exhibit C. Where Rivian’s money came from in 2026
+
+When
+
+From
+
+Instrument
+
+Amount Terms
+
+Apr
+
+Volkswagen Group
+
+Class A shares
+
+$1,000m ≈ 63m shares; testing milestone
+
+May
+
+Uber
+
+Class A shares
+
+$300m ≈ 20m shares at $15.34
+
+Jul
+
+Public offering
+
+86.25m shares
+
+$1,317m $15.50 a share, net of fees
+
+Oct
+
+Volkswagen Group
+
+10-year loan via JV
+
+$1,000m 5.93-6.03%; due Oct 2036
+
+8 Dec
+
+Uber
+
+Class A shares
+
+2026
+
+$250m 20.0m shares at $12.4967
+$3,867m vs free cash flow of −$3,048m in 9M
+
+Sources: Rivian Form 10-Q for the third quarter of 2026 and Forms 8-K of 6 July, 29 October and 9 December 2026 (SEC EDGAR).
+Andra Markets arithmetic; the offering is net of underwriting discounts.
+
+4.0 Lucid: A Reset on Saudi Credit
+gross margin
+−74% in Q3
+
+Fewer cars, more debt
+
+Lucid spent the year shrinking to survive. A seat-supplier fault stopped Gravity deliveries in the first
+quarter, inventory swelled, and in June the company dropped a shift at its Arizona plant; in August the
+new chief executive, Silvio Napoli, launched a reset with $1.4 billion of cash savings, of which $0.8
+billion was achieved by September, and the shares fell 13.9%. Deliveries have hovered near 3,000 to
+4,000 a quarter: 3,806 in the third quarter, below the 4,078 of a year earlier, while production was cut
+to 2,954. Revenue was $350 million, up 4%, but cost of revenue was $609 million, a
+gross loss of $259 million, and the net loss to shareholders was $1.08 billion. Free cash flow improved
+30% on the quarter to −$1.04 billion, still −$3.95 billion in nine months. The Public Investment Fund
+pays: it raised its delayed-draw loan by $1.75 billion in November, Lucid drew $750 million of it on 4
+December, and the company says its cash lasts into the fourth quarter of 2027, just past the midsize car
+it plans to build from the second half.
+
+DDTL: $2.88bn
+drawn, $1.4bn
+left
+
+Exhibit D. What stands ahead of Lucid’s shareholders ($ million, 30 September 2026 unless stated)
+
+Claim
+
+Amount Holder
+
+Note
+
+Debt, current and long-term
+
+4,449 PIF loans; convertible notes
+
++$750m drawn on 4 Dec
+
+Series A, B, C preferred (liquidation)
+
+3,205 PIF (Ayar)
+
+Ayar, a PIF affiliate
+
+Cash and short-term investments
+
+−936
+
+pro forma liquidity $3.75bn
+
+Common equity at $2.82
+
+1,117 396.3m shares
+
+−73.3% YTD
+
+Enterprise value incl. preferred
+
+7,835
+
+5.0x TTM revenue of $1,560m
+
+Sources: Lucid third-quarter 2026 results and Form 10-Q (balance sheet, related-party debt, share count), Form 8-K of 8 December 2026
+(DDTL draw); fourth-quarter 2025 revenue of $522.7m as reported by the company. Andra Markets arithmetic; the December draw adds
+equal debt and cash.
+
+5.0 Detroit: Writing It Off
+GM: $7.9bn
+2025, $3.6bn
+9M 2026
+
+Charges, not cars
+
+GM and Ford have answered the lost credit by shrinking their electric plans and charging the cost to
+‘special items’. GM recorded $7.91 billion of ‘EV strategic realignment’ in 2025, including about $4.2
+billion of supplier settlements and cancellation fees paid in cash, and another $3.59 billion in the first
+nine months of 2026; it turned its Orion plant over to petrol trucks and sold its stake in the Lansing cell
+plant to LG Energy Solution. Its electric sales have collapsed, but its profits have not: third-quarter
+EBIT-adjusted rose 22% to $4.1 billion and it is buying back $20 billion of stock. Ford went further. In
+December 2025 it ended the F-150 Lightning as built, cancelled its next large electric pickup and
+electric vans, broke up its BlueOval SK battery venture and booked about $19.5 billion of charges.
+Model e still lost $1.06 billion in the third quarter on 34,000 wholesales, 31% fewer, and
+Ford expects about $4 billion of losses this year. Both now sell batteries to the grid as much as to
+drivers: Ford Energy will build storage systems from 2027 in its Kentucky plant with cell technology
+licensed from CATL. The rest of Ford pays for it: Ford Pro earned $1.7 billion in the third quarter, a
+9.4% margin, the company held $25.3 billion of cash, and on 15 December it extended a $3.0 billion
+term loan to April 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US EV MAKERS BEYOND TESLA
+
+4 OF 6
+
+Ford Model e
+−$2.75bn
+in 9M
+
+Exhibit E. The electric businesses of GM and Ford in 2026
+
+General Motors
+
+Ford
+
+EV charges since mid2025
+
+$11.5bn ($7.91bn in 2025, $3.59bn in 9M
+2026)
+
+≈ $19.5bn announced Dec 2025
+
+US EV sales or
+wholesales, Q3
+
+25,473, −61.7%; 3.8% of US sales
+
+Model e 34,000 wholesales, −31%
+
+Segment result
+
+not disclosed
+
+Model e EBIT −$2.75bn in 9M; ≈ −
+$4bn in 2026
+
+Battery plants
+
+Lansing stake sold to LGES; Indiana stake
+to Samsung SDI
+
+Kentucky kept for Ford Energy;
+Tennessee to SK On
+
+Next cars
+
+Bolt (limited run to Q1 2027)
+
+UEV platform: Fathom pickup, ≈
+$30,000, 2027
+
+Group guide, 2026
+
+EBIT-adj. $14.5-15.5bn; $20bn buyback
+
+adj. EBIT $10.5-11bn; Cologne closing
+2028
+
+Sources: GM Forms 8-K of 8 January, 27 January and 20 October 2026; Ford Forms 8-K of 15 December 2025, 28 October and 1
+December 2026 (SEC EDGAR). GM’s Q3 EV sales via GM Authority; the Indiana stake sale via the Korea Herald; the Fathom’s price
+and timing via Electrek (secondary).
+
+6.0 Valuation
+Rivian 2.9x
+sales; GM
+6.8x earnings
+
+Paying for scale
+
+The market has sorted the group by who pays for the transition. GM, which is making money and
+buying back stock with it, is the only one up this year, by 11.4% to $90.62, and trades at 6.8 times the
+midpoint of its 2026 adjusted-earnings guide. Ford, down 4.6% at $12.52, yields 4.8% on its dividend.
+Rivian, at about $18.9 billion, is valued at 2.9 times its last four quarters of revenue with roughly as
+much cash as debt, a price that assumes the R2 takes it to break-even. Lucid is the opposite case:
+an equity worth $1.1 billion beneath $7.7 billion of debt and preferred stock, an option on the PIF’s
+patience. Tesla, at about $1.5 trillion, is priced on autonomy, robots and storage rather than on the cars
+(Andra Markets 2026-230).
+Exhibit 4. Share prices in 2026: US electric-car makers, Detroit, Volkswagen and the market (% change, YTD to 29
+Dec)
++11.4%
+
+General Motors
+
++8.0%
+
+S&P 500
+−4.6%
+
+Ford
+
+−7.7%
+
+Global X Autonomous & EV ETF (DRIV)
+
+−14.6%
+
+Tesla
+−32.8%
+
+Volkswagen (pref., Xetra)
+
+−35.1%
+
+Rivian
+Lucid
+
+−73.3%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 29 December 2026 (Volkswagen from 30 December 2025, Xetra’s last session of
+2025). Price returns, dividends excluded. Andra Markets arithmetic.
+
+Exhibit F. Prices and valuation at the close of 29 December 2026
+
+Company
+
+Close
+
+YTD to 29 Dec
+
+From 2026 high
+
+Market value Measure
+
+Rivian
+
+$12.80
+
+−35.1%
+
+−36.4%
+
+Lucid
+
+$2.82
+
+−73.3%
+
+−75.9%
+
+$1.1bn EV incl. preferred 5.0x revenue
+
+General Motors
+
+$90.62
+
++11.4%
+
+−2.0%
+
+$76.4bn 6.8x 2026 EPS-adj. guide
+
+Ford
+
+$12.52
+
+−4.6%
+
+−28.2%
+
+$50.0bn dividend yield 4.8%
+
+Tesla
+
+$384.24
+
+−14.6%
+
+−14.9%
+
+≈ $18.9bn 2.9x TTM revenue ($6.48bn)
+
+≈ $1.52trn see Andra Markets 2026-230
+
+Sources: Yahoo Finance closes; shares outstanding from the latest Forms 10-Q and 8-K (Rivian ≈ 1,480m after the 15 November
+conversion and the 8 December issue; Lucid 396.3m; GM 843.5m; Ford 3,993m; Tesla 3,953m). GM’s guide is $12.75-13.75. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US EV MAKERS BEYOND TESLA
+
+5 OF 6
+
+only GM beat
+the market
+
+7.0 What to Watch, and Our Reading
+
+January sets the volumes
+
+Exhibit G. Calendar for US electric-car makers
+
+When
+
+Event
+
+Why it matters
+
+Early Jan
+
+Q4 deliveries: Tesla, Rivian, Lucid; US Q4 sales
+
+Rivian needs 25,193 to meet its guide
+
+Jan
+
+President’s signature on the Connected Vehicle Security Act
+
+Chinese makers kept out until the 2040s
+
+Jan-Feb
+
+Q4 results: Tesla, GM, Ford, Rivian (about 11 Feb), Lucid
+
+2027 guides; Ford’s Model e loss
+
+Q1 2027
+
+Lucid midsize reveal; AMP-2 opening in Saudi Arabia
+
+whether the turnaround has a product
+
+Mid-2027
+
+Point to Point for all Rivian Autonomy+ owners
+
+the software case for the R2
+
+2027
+
+VW’s first car on the joint-venture platform; Ford’s Fathom
+
+the first affordable EVs since the credit
+
+Sources: company releases and 10-Q filings; Unusual Whales (Rivian’s results date); Electrek (Fathom, the Act). Dates are indicative.
+
+Three things could make 2027 kinder than 2026. The base is low: since October, American electric
+sales compare with months without the credit, and Electrek counts November’s 42% higher than a year
+earlier. Competition is being legislated away: the Connected Vehicle Security Act, passed by the Senate
+without dissent on 16 December and by the House 405 to 7 a day later, would bar Chinese-controlled
+makers for fifteen years from 1 January 2027 once signed. And cheaper cars arrive: the R2 at full
+volume, Ford’s Fathom and Volkswagen’s first joint-venture model. Against that, regulatory credits,
+once almost free margin, fade with the rules that created them, and Tesla, with 54% of the market, has
+a scale that no one else in this report can match.
+
+the risk:
+another
+share sale
+
+Our reading is that the American electric-car market has become smaller, more Tesla-dominated and
+less profitable for anyone who is not already at scale. Rivian is the only newcomer whose volumes and
+partnerships point to scale; the R2 makes the growth real, but each quarter of the ramp costs about $1
+billion and so far has been paid with new shares. Lucid’s equity is a sliver beneath Saudi claims. We
+prefer GM, whose electric losses are already written off and whose buyback is funded, and would buy
+Rivian only on evidence of a positive gross margin in 2027. The first test comes within days: fourthquarter deliveries below 25,193 would miss the guide and say the R2 ramp is slower than promised;
+above 28,193 would be the first sign that the guide was set low.
+
+reading: the credit is gone and detroit has written off the bill. rivian is
+the one start-up with a path to scale, paid for with partners and
+dilution; lucid is an option on riyadh
+Methodology and Source Notes
+Method. Results and capital figures are from company filings on SEC EDGAR: Rivian’s third-quarter 2026 shareholder letter, Form
+10-Q and Forms 8-K of 6 July, 2 and 29 October, 17 November and 9 December; Lucid’s results, Form 10-Q and Forms 8-K of 1 July,
+4 August, 5 October, 9 November and 8 December; GM’s and Ford’s Forms 8-K cited in the exhibits. Share prices are Yahoo Finance
+closes of Tuesday 29 December 2026; year-to-date changes run from the close of 31 December 2025 (30 December for Xetra). Market
+values multiply those closes by the latest reported share counts. Secondary, not checked against a primary source: Kelley Blue Book’s
+market and Tesla figures (published by Cox Automotive), GM’s US electric sales (GM Authority, Electrek), the Detroit three’s ninemonth total and the Fathom (Electrek), the Connected Vehicle Security Act and the IEEPA ruling (Electrek, Morgan Lewis), Lucid’s
+fourth-quarter 2025 figures, Samsung SDI’s Indiana purchase (Korea Herald), Ford Energy’s details, Volkswagen’s 2027 launch and
+Rivian’s results date. Since our autos report of 11 December (Andra Markets 2026-181), GM has risen 7.7%, Ford 7.3% and Tesla
+10.0%. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. SEC EDGAR (Rivian, Lucid, General Motors, Ford, Tesla); Yahoo Finance; Cox Automotive and Kelley Blue
+Book; GM Authority; Electrek; Unusual Whales; Morgan Lewis; The Korea Herald; Rivian and Business Wire (Autonomy & AI Day
+release); Andra Markets 2026-181, 2026-230, 2026-253 and 2026-378.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+US EV MAKERS BEYOND TESLA
+
+6 OF 6
+
+November
+BEV sales
++42% y/y

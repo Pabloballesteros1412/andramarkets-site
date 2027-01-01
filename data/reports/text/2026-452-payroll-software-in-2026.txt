@@ -1,0 +1,904 @@
+Andra Markets · Global Markets Research
+Equities · Payroll and HR Software
+
+Thematic Research
+
+Report No. 2026-452 · Wednesday, 30 December 2026
+
+Sector Research · ADP, Paychex, Paycom, Paylocity and Dayforce: pays per control, float income, AI and seats,
+results and valuation
+
+Payroll Software in 2026: Paid
+per Head, Paid on the Float
+The companies that pay America’s workers charge by the head and earn interest on the
+money in between. In 2026 heads barely grew, short-term rates fell and then rose, and AI
+threatened every business that sells by the seat. Yet ADP, Paycom and Paylocity are up
+20% to 57%. This report reads pays per control, who gains from the float and when, what
+AI is doing to these companies’ costs and their clients’ headcount, the results, and what
+Dayforce’s exit at $70 a share says about the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The payroll processors have had a better year than the software industry around
+
+PPC +2%;
+payrolls
++0.55%
+
+them. To the close of Tuesday Paycom is up 57.4%, ADP 24.9% and Paylocity 19.6%, against 8.0%
+for the S&P 500, 21.9% down for Workday and 41.0% down for Salesforce; only Paychex, up 1.8%,
+lags. Three things explain it. Clients kept their staff: ADP’s US pays per control rose 2% in the
+September quarter, while private payrolls grew 0.55% a year. The float is turning: ADP, which invests
+client cash in a ladder of bonds, earned 15% more on it, while Paycom and Paylocity, which hold it
+short, earned 7% to 9% less until the Fed’s hikes reach them in 2027. And AI has so far cut the
+vendors’ costs faster than their clients’ headcount: Paycom halved its R&D expense and lifted its
+margin to 49%. This is a sector paid per head that has not lost heads. We prefer Paylocity and ADP;
+Paycom has used most of its cheap buyback, and Paychex needs its core business to stop slowing.
+Paycom shares, YTD to 29
+Dec
+
+ADP US pays per control,
+Sep qtr
+
+ADP interest on client
+
+Dayforce taken private
+
+funds
+
++57.4%
+
++2%
+
+$329m
+
+$12.3bn
+
+$250.88; ADP +24.9%,
+Paylocity +19.6%, Paychex
++1.8%
+
+0% a year earlier; fullyear guide about 1%
+
++15%; yield 3.6%; new
+money at a blended 5.3%
+
+PAYC +57.4%;
+WDAY −21.9%
+
+Paycom R&D
+−48%
+
+$70 a share, closed 4 Feb;
+≈ 21x annualised EBITDA
+
+Exhibit 1. ADP, Paychex, Paycom, Paylocity, Workday and the S&P 500 in 2026 (31 December 2025 = 100); the
+average of the four payroll shares minus Workday in points below
+PAYC (R1) 157
+
+10 April:
+all at their
+lows
+
+ADP (R1) 125
+
+PCTY (R1) 120
+
+PAYX (R1) 102
+
+WDAY (R1) 78
+
+S&P 500 (R1) 108
+157
+
+150
+
+125
+120
+108
+102
+100
+78
+
+50
+
+Payroll four average minus Workday (pts)
+
+per head
+beat per
+seat by
+48 pts
+
+40
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (ADP, PAYX, PAYC, PCTY, WDAY, ^GSPC), 31 December 2025 to 29 December 2026, price only.
+Dayforce left the market on 4 February. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYROLL AND HR SOFTWARE IN 2026
+
+1 OF 6
+
+1.0 The Shares
+PAYC 6 Aug:
++23.6%
+
+Per head beat per seat
+
+All four listed payroll companies made their lows of the year on 10 April, in the first-quarter software
+sell-off, and three of them recovered on results. Paycom rose 23.6% on 6 August after a second quarter
+that beat its guide and raised it, and 9.6% on 7 May; ADP rose 8.0% on 29 April. Paychex went the
+other way, falling 8.8% on 23 September after its first quarter, and is the only one of the four still near
+where it started. The contrast with the companies that price by the user is the point of Exhibit 1:
+Workday, which sells HR software by the employee to large companies, is down 21.9%, and the
+average of the four payroll shares has beaten it by 48 points. The last three sessions added to the lead.
+Since the closes of 23 December used in our staffing and payroll report (Andra Markets 2026-429),
+ADP has risen 2.8% to $321.36, a hair below its high for the year of $321.89 on 9 December, Paylocity
+and Paychex 3.1% each and Paycom 2.6%, while the S&P 500 rose 0.2%. Investors are paying for
+payroll as the part of software that AI cannot yet do without.
+
+since 23 Dec:
+all four
++2.6% to
++3.1%
+
+Exhibit 2. Change in share price, YTD to 29 December: payroll processors, seat-priced software and benchmarks (%)
+Paycom
+ADP
+Paylocity
+Technology (XLK)
+S&P 500
+TriNet
+Paychex
+Software (IGV)
+Workday
+Salesforce
+Intuit
+
++57.4%
++24.9%
++19.6%
++15.5%
++8.0%
++3.4%
++1.8%
+
+payroll up,
+seats down
+
+−1.0%
+−21.9%
+−41.0%
+−58.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only. IGV is the iShares expanded tech-software
+ETF; XLK the technology sector fund. Andra Markets arithmetic.
+
+2.0 Pays per Control
+Sep 2025: 0%
+Sep 2026: +2%
+
+Clients hired more than the country
+
+Pays per control, the number of employees on each ADP client’s payroll, is the cleanest measure of
+what the labour market does to these companies’ revenue, and Exhibit 3 shows its whole cycle. It grew
+6% to 7% a year in 2022 as the economy reopened, slowed with private payrolls to 1% by the end of
+2024 and to nothing in the quarter to September 2025. Then it turned before the national count did: 1%
+for three quarters and 2% in the quarter to September 2026, while private payrolls grew only 0.55%
+over the year to September. ADP still guides to about 1% for the fiscal year to June, so it expects the
+second half to be slower, as its weekly count of private hiring, 4,750 jobs a week in early December,
+suggests (Andra Markets 2026-429). The gap between ADP’s clients and the country is probably mix:
+smaller employers, ADP’s core, have kept hiring while large companies and the public sector have not.
+The large-company end shows the risk. Dayforce, whose clients are big, told investors in its last public
+quarter that ‘declining employment levels’ at its customers had cut its recurring revenue. Per-head
+pricing is a seat model; it has simply been selling to employers who kept their seats.
+
+Dayforce:
+‘declining
+employment’
+at clients
+
+Exhibit 3. ADP US pays per control and US private payrolls: growth over a year, quarters ending December 2021 to
+September 2026 (%)
+ADP US pays per control
+
+US private payrolls
+
+ADP clients
+turned first
+
+6.0%
+
+4.0%
+
+2.0%
+
+2.0%
+
+0.6%
+
+0.0%
+Dec 21
+
+Sep 22
+
+Jun 23
+
+Mar 24
+
+Dec 24
+
+Sep 25
+
+Jun 26
+
+Sources: ADP quarterly earnings releases (Forms 8-K, Item 2.02), key statistics, fiscal second quarter 2022 to fiscal first quarter 2027,
+via SEC EDGAR (pays per control is reported in whole percentage points); BLS private nonfarm payrolls via FRED (USPRIV),
+seasonally adjusted, change from the same month a year earlier.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYROLL AND HR SOFTWARE IN 2026
+
+2 OF 6
+
+3.0 Float Income
+ADP +15%;
+Paycom −9%;
+Paylocity −7%
+
+Ladders gain now, deposits gain later
+
+Every payroll company holds its clients’ wages and taxes for days or weeks and keeps the interest, but
+they invest it differently, and 2026 split them. ADP buys a ladder of bonds out to several years. Its
+yield on client funds kept rising through the Fed’s cuts of 2024 and 2025, because maturing bonds
+were reinvested above their old coupons, and interest on client funds rose 15% to $329 million in the
+September quarter; ADP now expects $1.59-1.61 billion for the year, with new money going in at a
+blended 5.3%. Paycom and Paylocity keep client money short: Paylocity in bank demand deposits.
+Their float income tracks the overnight rate, which averaged 3.67% in the third quarter against 4.30% a
+year earlier, so Paycom’s fell 9% to $24.5 million and Paylocity’s 7% to $27.2 million. Paychex’s fell
+8%, but most of that is gains it realised a year ago; the yield on its client funds rose to 3.8% from 3.5%.
+The Fed’s hikes of September and December have now lifted overnight rates to about 4.14%, above
+Exhibit 4’s third-quarter average, so the short holders gain first in 2027. ADP’s float rises slowly
+whatever the Fed does; the others swing with it.
+
+new money
+5.3% vs
+3.6% book
+
+Exhibit 4. ADP average yield on client funds against the effective federal funds rate, quarterly average, quarters
+ending December 2021 to September 2026 (%)
+Effective fed funds rate
+
+ADP yield on client funds
+
+a ladder
+lags both
+ways
+
+5.0%
+4.0%
+
+3.7%
+3.6%
+
+3.0%
+2.0%
+1.0%
+0.0%
+Dec 21
+
+Sep 22
+
+Jun 23
+
+Mar 24
+
+Dec 24
+
+Sep 25
+
+Jun 26
+
+Sources: ADP quarterly earnings releases via SEC EDGAR (average interest yield on client funds); Federal Reserve effective federal
+funds rate via FRED (DFF), daily, averaged by calendar quarter. ADP’s fiscal quarters end in September, December, March and June.
+
+Exhibit A. Interest on funds held for clients in the latest quarter
+
+Company
+
+Quarter
+to
+
+Float
+Change How it is held
+income
+
+ADP
+
+Sep 2026
+
+$329.3m
+
++15% bond ladder; yield 3.6%
+
+$1,590-1,610m (FY Jun
+27)
+
+Paychex
+
+Nov 2026
+
+$49.9m
+
+−8% short and long; yield
+3.8%
+
+$210-220m (FY May 27)
+
+Paycom
+
+Sep 2026
+
+$24.5m
+
+−9% cash and short securities
+
+Paylocity
+
+Sep 2026
+
+$27.2m
+
+−7% bank demand deposits
+
+≈ $118m (FY Jun 27)*
+
+Dayforce (last
+public)
+
+Sep 2025
+
+$42.2m
+
+n/a $4.54bn at 3.7%
+
+private since Feb 2026
+
+Full-year guide
+
+≈ $107m (2026)
+
+Sources: ADP, Paychex, Paycom, Paylocity and Dayforce Forms 8-K and 10-Q via SEC EDGAR. Paychex’s prior-year quarter included
+$7.1m of realised gains (10-Q). *Paylocity guides adjusted EBITDA with and without float income; the difference of the midpoints is
+Andra Markets arithmetic.
+
+4.0 AI, Seats and Costs
+R&D
+$74m → $39m
+
+So far it cuts the vendors’ costs
+
+The fear that sank Workday, Salesforce and Intuit (Andra Markets 2026-185) is that AI agents will do
+the work of the people a client pays for. For payroll the exposure is indirect: a processor is paid per
+employee paid, not per HR clerk who logs in, so it loses only if clients employ fewer people. What AI
+has visibly changed this year is the vendors’ own costs. Paycom, which says automating its systems
+has ‘led to reductions in headcount’, cut research and development expense by 48% and sales and
+marketing by 14% in the third quarter while revenue grew 10%, and adjusted EBITDA rose 38% to a
+49% margin. Each company now sells an AI layer: Paycom’s IWant, Paylocity’s Ignite AI and the
+Aidora leave-management business it bought in July, Paychex’s WISE engine and two ‘agentic’
+compliance products launched this quarter, and ADP’s purchase of ZenBusiness, an AI-driven
+company-formation service, on 19 November. Paycom has also turned its savings into a smaller share
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYROLL AND HR SOFTWARE IN 2026
+
+3 OF 6
+
+Paycom: 11m
+shares at
+
+count: it bought 11.0 million shares this year at an average of $128.56, half today’s price, partly with
+$900 million borrowed under its credit line. AI has been a margin story for payroll, not a revenue
+threat.
+
+$128.56
+
+Exhibit 5. Paycom, third quarter of 2026 against a year earlier: revenue, costs and profit (% change)
+Adjusted EBITDA
+General and administrative
+Recurring revenue
+Total revenue
+Operating expenses (cost of revenue)
+Interest on client funds
+Sales and marketing
+Research and development
+
++38.0%
++22.7%
++11.3%
++10.2%
+−2.3%
+
+fewer people
+building the
+software
+
+−8.6%
+−14.1%
+−48.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
+Source: Paycom Form 10-Q for the quarter to 30 September 2026 and earnings release of 4 November (adjusted EBITDA, non-GAAP),
+via SEC EDGAR. Andra Markets arithmetic. Expense lines are GAAP and include stock-based compensation.
+
+5.0 Results
+
+Ten per cent growth at the small end
+
+Exhibit B. The latest reported quarter
+
+Company
+
+Quarter
+to
+
+Revenue Growth Core growth
+
+Margin
+
+EPS Outlook
+
+ADP
+
+Sep 2026
+
+$5,491m
+
++6% ES +6%; PPC
++2%
+
+adj. EBIT
+26.8%
+
+$2.82 adj. FY adj. EPS
++10-12%
+
+Paychex
+
+Nov 2026
+
+$1,626m
+
++4% Mgmt Solutions
++3%
+
+adj. op. 40.4%
+
+$1.30 adj. FY adj. EPS
++8-9%
+
+Paycom
+
+Sep 2026
+
+$543.8m
+
++10.2% recurring
++11.3%
+
+adj. EBITDA
+49.3%
+
+$3.37 non- 2026 rev. ≈
+GAAP +8%
+
+Paylocity
+
+Sep 2026
+
+$451.7m
+
++10.7% recurring
++12.0%
+
+adj. EBITDA
+35.3%
+
+Dayforce
+
+Sep 2025
+
+$481.6m
+
++9.5% recurring ex
+float +14%
+
+adj. EBITDA
+30.6%
+
+$1.07 FY rev. ≈ +8%
+GAAP
+$0.37 adj. private
+
+Sources: ADP release of 28 October 2026; Paychex release of 22 December 2026; Paycom release of 4 November 2026; Paylocity release
+of 5 November 2026; Dayforce release of 29 October 2025 (its last as a public company); all Forms 8-K via SEC EDGAR. ES is ADP
+Employer Services; PPC US pays per control.
+
+Paychex: core
+guide cut to
+4-4.5%
+
+The results divide the group by size of client. The two that sell to mid-sized employers grew fastest:
+Paylocity’s recurring revenue rose 12.0% and Paycom’s 11.3%, and both raised their full-year guides
+in November. Paylocity converted 23% of trailing revenue into free cash flow, against 20.5% a year
+earlier, bought back $152.5 million of stock in the quarter and in September replaced its credit line
+with a $1.75 billion facility. ADP grew 6% with margin up 130 basis points and raised its guide to
+about 6% revenue growth and 10-12% higher adjusted EPS, helped by the float; it bought back 2.9
+million shares in the quarter. Paychex, the small-business specialist, is the weak one. Its Management
+Solutions revenue grew 3% in the quarter to November, and on 22 December it cut that line’s full-year
+guide to 4-4.5% from 5-6%, while raising its PEO and insurance guide to 8.5-9.5% and its float guide
+to $210-220 million (Andra Markets 2026-429). Its adjusted operating margin fell to 40.4% from
+41.7%, and it carries $4.6 billion of debt from its purchase of Paycor. Growth is in the mid-market and
+in services, not in the smallest employers.
+
+5.5 Services and Buybacks
+Paychex PEO
++11%; ADP
+WSEs 771k
+
+Selling help, shrinking the count
+
+Two levers have carried earnings where heads did not. The first is outsourcing. Small employers facing
+more rules on pay, benefits and leave are buying the whole HR function rather than software:
+Paychex’s professional employer and insurance revenue rose 11% to $374.5 million in the quarter to
+November, far faster than its software, and ADP’s PEO revenue rose 7%, with average worksite
+employees up 2% to about 771,000. The second lever is the share count, shown in Exhibit 6. Paycom’s
+diluted shares fell 21% in a year, which is why its non-GAAP EPS rose 74% on revenue up 10%;
+Paylocity’s fell 3.8%, ADP’s 2.2% and Paychex’s 1.1%; Paychex has bought no stock this fiscal year.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYROLL AND HR SOFTWARE IN 2026
+
+4 OF 6
+
+Paylocity
+TTM free cash
+23% of sales
+
+Paycom still has $1.65 billion left under its $2 billion authorisation, but at twice the price it paid this
+year each dollar now retires half as many shares. Buybacks flattered Paycom’s 2026; they cannot do as
+much again in 2027.
+
+Paycom
+shares −21%
+in a year
+
+Exhibit 6. Change in diluted weighted-average shares over a year, latest quarter (%)
+0.0%
+−1.1%
+
+−2.2%
+
+−5.0%
+
+11m shares
+bought at
+$128.56
+
+−3.8%
+
+−10.0%
+−15.0%
+−20.0%
+−21.1%
+
+Paychex
+
+ADP
+
+Paylocity
+
+Paycom
+
+Sources: Paycom and Paylocity Forms 10-Q (quarters to 30 September 2026 against 2025); ADP release of 28 October 2026; Paychex
+Form 10-Q (quarter to 30 November 2026), via SEC EDGAR. Andra Markets arithmetic.
+
+6.0 Dayforce and the Valuation
+DAY: 6.4x
+sales, ≈ 21x
+EBITDA
+
+What a buyer paid, what the market pays
+
+Dayforce gives the sector a private-market price. Thoma Bravo agreed in August 2025 to buy it for $70
+a share, an enterprise value of about $12.3 billion, and closed on 4 February; the shares no longer
+trade. On Dayforce’s last public quarter that was about 6.4 times annualised revenue and 21 times
+annualised adjusted EBITDA. The listed mid-market pair trade at a little less on sales, about 5 times,
+but at roughly half on profit, because they are far more profitable: Paycom at 11.0 times its guided
+2026 adjusted EBITDA and Paylocity at 13.6 times its fiscal 2027 guide, or 16.3 times excluding float
+income. ADP, at 26.0 times its guided fiscal 2027 earnings, is priced as the safe compounder; Paychex,
+at 19.1 times with a 4.2% dividend yield, as a slowing one. On our reading Paylocity offers the best
+mix of growth, cash and price; Paycom’s re-rating from 113.59 in April has already paid for its
+buyback; and Paylocity, at $9.8 billion, is smaller than Dayforce was.
+
+PAYC 11.0x;
+PCTY 13.6x
+
+Exhibit C. Prices and multiples at the close of 29 December 2026
+
+Price
+
+YTD to 29
+Dec
+
+Since 23
+Dec
+
+Market
+Multiple Basis
+value
+
+Div.
+yield
+
+ADP
+
+$321.36
+
++24.9%
+
++2.8%
+
+$127bn
+
+26.0x P/E, FY27 adj. EPS
+guide $12.34
+
+2.1%
+
+Paychex
+
+$114.23
+
++1.8%
+
++3.1%
+
+$41bn
+
+19.1x P/E, FY27 adj. EPS
+guide $5.98
+
+4.2%
+
+Paycom
+
+$250.88
+
++57.4%
+
++2.6%
+
+$11.3bn
+
+11.0x EV/EBITDA, 2026 guide
+$1.07bn
+
+0.6%
+
+Paylocity
+
+$182.40
+
++19.6%
+
++3.1%
+
+$9.8bn
+
+13.6x EV/EBITDA, FY27
+guide $717m
+
+n/a
+
+Dayforce
+(deal)
+
+$70.00
+
+n/a
+
+n/a
+
+EV
+$12.3bn
+
+≈ 21x EV/annualised Q3 2025
+EBITDA
+
+n/a
+
+Company
+
+Sources: Yahoo Finance closes; company guidance, share counts, debt and cash from Forms 8-K and 10-Q via SEC EDGAR; ADP and
+Paychex EPS bases of $11.12 and $5.51 (fiscal 2026) grown at the guide midpoints; dividends at the latest quarterly rate ($1.70, $1.19,
+$0.375). Dayforce from its Q3 2025 release and closing 8-K of 4 February 2026. Andra Markets arithmetic.
+
+7.0 Our Reading
+prefer PCTY,
+ADP
+
+The mid-market and the ladder
+
+Payroll software was the part of the application-software market that AI did not hurt in 2026, because it
+is paid for heads its clients kept and for interest on their cash. We expect 2027 to test the first and
+reward the second. If hiring stays near zero, pays per control drifts back toward ADP’s 1% guide, and
+growth must come from new clients and new products. The float, by contrast, has a tailwind from both
+directions: ADP’s ladder keeps reinvesting above its book yield, and the short holders, Paycom and
+Paylocity, get the December hike in full. We prefer Paylocity, for its growth, cash and price, and ADP,
+for the most predictable earnings in the group. We are neutral on Paycom after a 57% year and on
+Paychex until its core business stops slowing. On our arithmetic the group needs very little from the
+economy in 2027: pays per control near 1%, revenue growth of 6% at ADP and 8% to 10% in the midmarket, wider margins as AI lowers costs, and float income that rises with rates already set. What it
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYROLL AND HR SOFTWARE IN 2026
+
+5 OF 6
+
+risk: payrolls
+fall for
+months
+
+cannot absorb easily is a labour market that sheds jobs for several months, because per-head pricing
+then works in reverse, as Dayforce found in 2025.
+
+new since
+2026-429
+
+What is new since our earlier reports. On 24 December we read staffing and payroll together through
+the labour market (2026-429), on 11 December the split between seat-priced and usage-priced software
+(2026-185) and on 15 December the shrinking workforce (2026-218). This report adds the payroll
+processors’ own cycle: pays per control running ahead of private payrolls, the split between laddered
+and short floats, the cost cuts that AI has allowed at Paycom, the price Thoma Bravo paid for Dayforce,
+and three sessions in which all four shares rose about 3%. Two things would change our view: a run of
+negative payroll prints that pushes pays per control below zero, or Fed cuts that reverse the float before
+it reaches the short holders.
+
+8.0 What to Watch
+ADP FQ2:
+PPC vs ≈ 1%
+
+Two payroll reports and a Fed
+
+January brings the numbers that matter most for these shares: the December payroll reports from ADP
+and the BLS, a Fed meeting that could lift overnight rates again, and ADP’s fiscal second quarter,
+where pays per control will show whether the 2% of the autumn held. Paycom and Paylocity follow in
+early February with their 2027 guides.
+Exhibit D. The calendar for payroll and HR software
+
+Date
+
+Event
+
+Why it matters
+
+early Jan
+
+ADP National Employment Report, December
+
+private hiring at ADP’s own clients
+
+8 Jan
+
+BLS employment report, December
+
+a second negative print after November?
+
+12 Jan
+
+ADP weekly NER Pulse resumes
+
+hiring after 4,750 a week in early December
+
+26-27 Jan
+
+FOMC
+
+a third hike lifts short float yields
+
+late Jan
+
+ADP fiscal Q2 results
+
+pays per control vs the 2% of the autumn
+
+early Feb
+
+Paylocity FQ2; Paycom Q4 and 2027 guide
+
+mid-market growth; buybacks
+
+late Mar
+
+Paychex fiscal Q3
+
+Management Solutions after the cut
+
+Sources: BLS release schedule and Federal Reserve calendar (Andra Markets 2026-429); ADP’s next weekly estimate date as reported by
+press summaries of its 22 December release (secondary). Company dates follow each company’s pattern in 2026 and are not announced.
+
+reading: paid per head and paid on the float, payroll kept both in 2026.
+heads are the risk for 2027, the float the cushion; we prefer paylocity
+and adp
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to Tuesday 29 December 2026, price only; year-to-date figures run from the close of
+31 December 2025. Company figures are read at source in SEC EDGAR filings: ADP’s quarterly releases from fiscal 2022 to its first
+quarter of fiscal 2027 (28 October 2026), its 10-Q and its 8-K of 19 November (ZenBusiness); Paychex’s releases of 24 June and 22
+December 2026 and its 10-Q; Paycom’s releases of 5 August and 4 November, its 10-Q and its 8-Ks of 18 February and 2 November;
+Paylocity’s release of 5 November, its 10-Q and its 8-K of 17 September; Dayforce’s release of 29 October 2025 and its closing 8-K of
+4 February 2026. Labour and rate data are BLS and Federal Reserve series via FRED (USPRIV, DFF). Multiples, market values,
+enterprise values, the Dayforce multiples, Paylocity’s float guide and the Paycom percentage changes are Andra Markets arithmetic.
+Not verified against a primary source: the date of ADP’s next weekly estimate (press summaries of its 22 December release) and the
+reason we give for pays per control running ahead of payrolls, which is our interpretation; ADP’s weekly hiring figure is carried from
+Andra Markets 2026-429. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This
+note is analysis, not investment advice.
+Principal sources. Yahoo Finance; SEC EDGAR (ADP, Paychex, Paycom, Paylocity, Dayforce); FRED (BLS, Federal Reserve);
+Andra Markets 2026-185, 2026-218 and 2026-429.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PAYROLL AND HR SOFTWARE IN 2026
+
+6 OF 6

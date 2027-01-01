@@ -1,0 +1,903 @@
+Andra Markets · Global Markets Research
+Equities · Transport Infrastructure
+
+Thematic Research
+
+Report No. 2026-454 · Wednesday, 30 December 2026
+
+Sector Review · Aena, Vinci, Ferrovial, Groupe ADP, Transurban and Mundys, closes of Tuesday 29 December
+
+Airports and Toll Roads in 2026:
+Price Beat Traffic, and Paris
+Taxed It
+Fewer cars and fewer planes than planned, and higher revenue anyway: the toll roads
+raised prices by 10% or more while traffic stalled, and Spain’s airports kept growing. Then
+the French budget tripled the tax on motorway concessions and Vinci cut its outlook. This
+report reads passenger traffic, tariffs, inflation-linked tolls, rates and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Concessions earned their keep in 2026 through price. Toll revenue per trip on
+
+Aena +18.1%,
+Vinci −3.2%
+
+Ferrovial’s 407 ETR rose 20.7% in nine months while kilometres driven fell 1.7%, and every one of its
+US managed lanes raised revenue per transaction by 10% to 17%. Airports had a weaker year: Spain’s
+grew 3.9%, Paris shrank 0.7% and Vinci Airports 0.4% as dear jet fuel and the Gulf war cut capacity.
+The shares followed the regulators. Aena is up 18.1% after Madrid granted tariffs of +0.33% a year
+for 2027–2031, less than it asked but more than the CNMC wanted; Vinci is down 3.2% after France
+raised its motorway tax from 4.6% to up to 12.2%, costing it €460 million this year. Pricing power is
+worth what the state lets you keep. We prefer Ferrovial and Aena to Vinci and ADP.
+Aena, 2026 to 29 Dec
+
+Aena tariffs, DORA III
+
++18.1%
+
++0.33%
+
+€28.14; Spain traffic
++3.9% to Nov
+
+a year, 2027–31; €12.9bn
+of investment
+
+407 ETR: price
++20.7%, km
+−1.7%
+
+tax: 4.6% →
+12.2%
+
+407 ETR revenue per trip,
+9M
+
+French concession tax
+(TEITLD)
+
++20.7%
+
+12.2%
+
+C$20.14; kilometres
+−1.7%
+
+max. rate, from 4.6%; Vinci
+−€460m
+
+Exhibit 1. Aena, Vinci, Ferrovial, Groupe ADP, Transurban and the Euro Stoxx 50 in 2026 (31 December 2025 =
+100); the euro-area AAA ten-year yield below (%)
+EURO STOXX 50 109
+
+AENA 118
+
+ADP 109
+
+TRANSURBAN 108
+
+FERROVIAL 105
+
+VINCI 97
+
+Vinci: −18.4%
+from February
+
+120
+118
+110
+109
+108
+105
+100
+
+97
+
+90
+80
+70
+
+AAA 10y
+2.95% → 3.34%
+
+Euro-area AAA ten-year yield (%)
+
+3.0
+2.0
+1.0
+0.0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, ECB, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, local currency, price only; ECB Data Portal, euro-area
+AAA government yield curve, ten-year spot rate. Missing local holidays carried forward. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRPORTS AND TOLL ROADS IN 2026
+
+1 OF 6
+
+1.0 The Year in the Shares
+8 Apr: all
+up together
+
+Madrid up, Paris down
+
+Transport infrastructure was not a single trade this year. Vinci, Ferrovial and Eiffage peaked in the last
+week of February, as the war in the Gulf began; the group fell into the spring as fuel and yields rose
+and rallied together on 8 April. From there it parted, and Aena and ADP made their highs in November
+and December. Aena is up 18.1% to €28.14, ahead of the IBEX 35’s 13.0%, and was among the index’s
+larger contributors (2026-284); Groupe ADP is up 8.8%, Transurban 7.7% and Ferrovial 5.0%, while
+Vinci is down 3.2% and 18.4% below its February high. Airports with weak traffic fared worse: Zurich
+is down 20.6%, Frankfurt 9.4%, and the three Mexican groups, after their February highs (2026-347),
+between 9.1% and 23.2%. Getlink, the Channel Tunnel, rose 32.9%. Since our reports of 23 and 24
+December, three sessions have changed little: Vinci closed on Tuesday at €116.15, the same price as on
+23 December (2026-437), and Aena slipped 0.7%.
+
+ASUR −23.2%,
+Zurich −20.6%
+
+Exhibit 2. Change in share price in 2026 to 29 December: airports, toll roads and their home indices (%, local
+currency)
++32.9%
+
+Getlink
+Aena
+IBEX 35
+ADP
+Euro Stoxx 50
+Transurban
+Ferrovial
+S&P/ASX 200
+CAC 40
+Vinci
+Eiffage
+Fraport
+Grupo OMA
+Grupo Aeroportuario del Pacífico
+Flughafen Zürich
+ASUR
+
++18.1%
++13.0%
++8.8%
++8.6%
++7.7%
++5.0%
++4.2%
++3.0%
+
+Aena: best of
+the large ones
+
+−3.2%
+−7.8%
+−9.4%
+−9.1%
+−15.7%
+−20.6%
+−23.2%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only; Mexican groups as US ADRs (ASR, PAC,
+OMAB). Andra Markets arithmetic. Mundys has not been listed since 2022.
+
+2.0 Passenger Traffic
+Spain +3.9%,
+Paris −0.7%
+
+Spain grew, Paris and Vinci did not
+
+The war in the Gulf and jet fuel at more than twice its 2025 price in September (2026-196) took seats
+out of airline schedules, and the airports felt it in proportion to their exposure. Aena’s Spanish network
+handled 310.7 million passengers from January to November, 3.9% more than a year earlier;
+November alone grew only 1.9%, and Aena says 1.3 points of that came from extra flights between
+Madrid and Andalusia after the rail accident of 28 October. Madrid-Barajas grew 9.2% in November
+and Barcelona fell 5.7%. Paris did worse: its airports handled 97.7 million passengers in eleven
+months, 0.7% fewer, and in November traffic fell 4.1%, with Orly down 11.0% and the Middle East
+down 15.8%; ADP blamed fuel prices, airline capacity cuts and weaker demand. Vinci Airports’
+passengers fell 1.7% in November and 0.4% in eleven months, with France down 5.4%. Spain kept
+growing because its traffic is short-haul and European, the part of the market the war touched least.
+
+Orly −11.0%;
+Madrid +9.2%
+
+Exhibit 3. Passengers and motorway traffic in November 2026, change on November 2025 (%)
+Madrid-Barajas
+Aena, Spain
+Transurban, group
+Aena, group
+CDG
+Vinci Airports
+Paris Aéroport
+ADP, group
+Barcelona-El Prat
+Vinci Autoroutes
+Orly
+
++9.2%
++1.9%
++1.6%
++1.3%
+
+French roads
+−6.2%
+
+−1.0%
+−1.7%
+−4.1%
+−5.0%
+−5.7%
+−6.2%
+−11.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Sources: Aena press release of 14 December 2026, read at source; Groupe ADP (15 December), Vinci (17 December) and Transurban
+(November update) as reported by Option Finance, Idéal Investisseur, Air Journal and Kalkine (secondary). Transurban is average daily
+traffic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRPORTS AND TOLL ROADS IN 2026
+
+2 OF 6
+
+Exhibit A. Traffic in the year to date, 2026
+
+Operator
+
+Period
+
+Traffic
+
+Change
+
+Latest month
+
+Aena, Spanish network
+
+Jan–Nov
+
+310.7m pax
+
++3.9%
+
+Nov +1.9%
+
+Aena, group (incl. Brazil, Luton)
+
+Jan–Nov
+
+374.8m pax
+
++3.8%
+
+Nov +1.3%
+
+Paris Aéroport (ADP)
+
+Jan–Nov
+
+97.7m pax
+
+−0.7%
+
+Nov −4.1%
+
+Groupe ADP, all airports
+
+Jan–Nov
+
+349.6m pax
+
+−0.5%
+
+Nov −5.0%
+
+Vinci Airports
+
+Jan–Nov
+
+n/a
+
+−0.4%
+
+Nov −1.7%
+
+Vinci Autoroutes (France)
+
+Jan–Nov
+
+n/a
+
+−3.7%
+
+Nov −6.2%
+
+407 ETR, kilometres (Toronto)
+
+Jan–Sep
+
+2,067m km
+
+−1.7%
+
+Q3 −7.1%
+
+Transurban, average daily trips
+
+Jul–Sep
+
+2.58m
+
++3.1%
+
+Nov +1.6%
+
+Sources: Aena (14 December), Ferrovial 9M report (Form 6-K, 27 October) and Transurban (ASX, 21 October), read at source; ADP,
+Vinci and Transurban’s November figures as reported by the press (secondary). ADP group change is like-for-like.
+
+3.0 Airport Tariffs: Madrid Splits the Difference
+asked +3.82%,
+got +0.33%
+
+DORA III
+
+Airport charges are regulated, and for Aena the regulator decided the next five years in September. On
+15 September the Council of Ministers approved DORA III for 2027–2031: tariffs rise 0.33% a year
+from 2026 levels, against the 3.82% a year Aena had proposed and the 0.59% annual cut the
+competition authority, the CNMC, had recommended. In return Aena will invest €12.9 billion, €10.0
+billion of it regulated, about €2 billion a year against an average of €450 million in the past five years,
+on a traffic assumption of 1.8% growth a year. The market took it calmly; the shares rose 1.1% that
+day. With euro-area inflation forecast at 3.1% in 2027 (2026-276), a 0.33% tariff path is a real cut in
+the price of a landing, so Aena’s growth now depends on passengers and on shops: commercial
+revenue rose 7.4% in nine months, faster than traffic. Paris is in a different place: ADP pays an extra
+€40 million under the new French concession tax and €40 million of corporate surtax this year.
+
+capex ×4:
+€2bn a year
+
+Exhibit 4. Aena’s regulated tariffs for 2027–2031: what was asked, recommended and approved, against the ECB
+staff inflation forecast for 2027 (% a year)
+4.00%
+
++3.82%
++3.10%
+
+3.00%
+2.00%
+1.00%
+
++0.33%
+
+0.00%
+−0.59%
+
+−1.00%
+
+Aena proposal (Feb)
+
+CNMC recommendation
+
+Approved DORA III
+
+ECB inflation, 2027
+
+Sources: La Moncloa, Council of Ministers of 15 September 2026, and Aena nine-month report (28 October), read at source; Aena’s
+proposal and the CNMC recommendation as reported by the press (secondary); ECB staff projection from Andra Markets 2026-276.
+
+4.0 Inflation-Linked Tolls
+NTE +17.1%;
+US CPI +2.7%
+
+Price up, kilometres down
+
+Toll roads did what they are built to do: raise prices faster than inflation when traffic is flat. Ferrovial’s
+407 ETR in Toronto, of which it owns 48.29%, lost 1.7% of its kilometres in nine months and 7.1% in
+the third quarter, yet revenue rose 18.4% to C$1.79 billion because new toll rates took effect on 1
+January; revenue per trip rose 20.7%. On Ferrovial’s Texas managed lanes revenue per transaction rose
+17.1% on the NTE, 15.6% on NTE 35W and 12.0% on LBJ, against US inflation of 2.7% in 2025.
+Transurban’s Virginia express lanes charge by congestion: average tolls rose 20.0% to $15.82 on the 95
+and 47.4% to $12.36 on the 495. In Australia more than 90% of Transurban’s revenue is linked to
+inflation or fixed escalators, passed through within about 18 months. The limit is political, not
+contractual: Victoria’s parties campaigned on state-funded toll caps, and France has just taxed what it
+cannot cap.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRPORTS AND TOLL ROADS IN 2026
+
+3 OF 6
+
+495 lanes:
++47.4%
+
+Exhibit 5. Toll roads in 2026: change in revenue per trip or transaction (price) and in traffic, on a year earlier (%)
+
+−1.7%
+
+407 ETR: traffic
+
++17.1%
+
+NTE: price
+−2.2%
+
+NTE: traffic
+
++15.6%
+
+NTE 35W: price
+−0.2%
+
+NTE 35W: traffic
+
++12.0%
+
+LBJ: price
++3.9%
+
+LBJ: traffic
+
++11.0%
+
+I-77: price
+I-77: traffic
+
+−5.2%
++10.0%
+
+I-66: price
+
++7.0%
+
+I-66: traffic
+
++20.0%
+
+95 Express: price
+95 Express: traffic
+
+traffic flat,
+price up
+
++20.7%
+
+407 ETR: price
+
+−3.1%
++47.4%
+
+495 Express: price
++17.3%
+
+495 Express: traffic
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Sources: Ferrovial, 9M 2026 operating report (Form 6-K, 27 October; nine months); Transurban, September quarter 2026 update (ASX,
+21 October; quarter, average dynamic toll and average daily traffic). Read at source.
+
+5.0 France: The Tax on Concessions
+€600m →
+€1.4bn a year
+
+Vinci pays, and wants to pass it on
+
+Article 22 of the 2027 finance law raises the tax on long-distance transport infrastructure, the TEITLD,
+from 4.6% of revenue to up to 12.2%, lifting its yield from about €600 million to €1.4 billion a year.
+The budget was adopted on 18 December when the last censure motions failed; the Constitutional
+Council must still rule before it is published. That evening Vinci said the tax would cost it €460 million
+of operating and net profit for 2026, and a corporate-tax surcharge another €365 million of net profit
+over 2026 and 2027; it now expects lower profits in 2026 rather than growth, and motorway traffic
+down about 4%. Eiffage put its cost at €210 million of operating profit. Vinci fell 3.75% on Monday 21
+December and Eiffage 2.2%. Vinci’s concessions head has threatened to sue for breach of contract, and
+the company has asked for longer concessions or higher tolls, which the transport minister has rejected.
+This is new since 2026-437, which treated the tax as a proposal costing about €450 million.
+
+Vinci −3.75%
+on 21 Dec
+
+Exhibit B. What the 2027 French budget costs the concession owners (€ million)
+
+Company
+
+TEITLD, 2026
+
+Corporate surtax Guidance now
+
+Share move, 21 Dec
+
+Vinci
+
+460 (operating and net)
+
+365 (2026–27; 180 in 2026) lower 2026 profit
+
+−3.75%
+
+Eiffage
+
+210 operating; 110 net
+
+30 (2026) lower 2026 profit
+
+−2.2%
+
+Groupe ADP
+
+40
+
+40 n/a
+
++0.3%
+
+Sources: company statements of 18 December 2026 as reported by Tradingsat/BFM Bourse (secondary); TEITLD rates and yield from the
+same report and the finance bill as reported. Share moves: Yahoo Finance closes, 18 to 21 December. The law awaits the Constitutional
+Council.
+
+6.0 Rates: The Long-Duration Problem
+UST 4.18% →
+5.07%
+
+Ten-year yields up as much as 89bp
+
+Concessions are long bonds with traffic attached, and the bonds sold off. The US ten-year yield rose
+from 4.18% to 5.07% this year as the Fed raised rates twice, and peaked at 5.31% on 5 October; the
+euro-area AAA ten-year rose from 2.95% to 3.34% and the all-issuer curve from 3.32% to 3.95% as
+the ECB hiked three times to 2.75% (2026-276); Australia’s ten-year was 4.82% on 23 December
+against 4.74% a year earlier. Two things softened the blow. Debt is long and fixed: 407 ETR’s C$10.9
+billion costs 4.37% on average and 62% of it matures after 2038, and the NTE’s $1.6 billion costs
+4.46%. And inflation that raises yields also raises tolls. Airports, whose charges are set by regulators
+rather than indexed, carry the duration risk without that hedge, one reason Zurich and Frankfurt fell.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRPORTS AND TOLL ROADS IN 2026
+
+4 OF 6
+
+407 debt
+4.37%, 62%
+>2038
+
+Exhibit 6. Ten-year government yields in 2026: United States, euro area (AAA and all issuers) and Australia (%)
+United States
+
+Australia
+
+Euro area, all issuers
+
+Euro area, AAA
+
+5.50%
+5.07%
+4.82%
+
+5.00%
+
+US peak 5.31%,
+5 October
+
+4.50%
+4.00%
+
+3.95%
+
+3.50%
+
+3.34%
+
+3.00%
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: US Treasury, daily par yield curve rates (ten-year), to 29 December; ECB Data Portal yield curves (spot ten-year); Reserve
+Bank of Australia table F2, to 23 December. Daily.
+
+7.0 Results and Valuation
+
+Aena at 18 times, Vinci at 13
+
+Exhibit C. Latest results
+
+Company
+
+Period
+
+Revenue Profit
+
+Note
+
+Aena
+
+9M 2026
+
+€5,284m, +10.4% net €1,775m, +12.4%
+
+Ferrovial
+
+9M 2026
+
+€7,402m, +10.8% LfL adj. EBITDA +21.8% LfL
+
+Vinci
+
+Q3 2026
+
+€20.4bn, +4.9% 2026 profit now to fall
+
+Transurban
+
+Q1 FY27
+
+traffic +3.1% FY27 distribution 72c
+
+Groupe ADP
+
+9M 2026
+
++1.4% n/a
+
+EBITDA €3,078m; Galeão bought
+net cash ex-projects €1.7bn
+outside France +10%
+36c paid for H1
+Paris traffic −0.7% YTD
+
+Sources: Aena (28 October) and Ferrovial (Form 6-K, 27 October), read at source; Transurban ASX release of 21 October; Vinci as in
+2026-437 and its statement of 18 December, Transurban’s distribution guide and ADP’s revenue as reported (secondary). LfL: like-forlike.
+
+AENA 18.1x,
+DG 13.4x
+
+Aena trades at 18.1 times its trailing twelve-month profit of €2.33 billion, a market value of €42.2
+billion, and yields 3.9% on the €1.09 dividend it pays out of 80% of profit. Vinci, at 13.4 times 2025
+earnings and a 4.3% yield (2026-437), looks cheaper, but its 2026 earnings will fall by at least the €640
+million of tax it booked this year. Ferrovial is valued on its concessions rather than earnings: its 407
+ETR stake and US lanes are most of the group, and it has net cash outside them. Transurban, at
+A$15.31, yields 4.7% on the 72 cents it guides for this fiscal year, with free cash coverage slightly
+below its target range; ADP yields 3.1%. Mundys, the old Atlantia, owner of Abertis and the Rome
+airports, has been private since 2022 and prices nothing. The market pays most for growth the
+regulator has already granted.
+Exhibit D. Valuation at the closes of 29 December 2026
+
+Company
+
+Price
+
+2026
+
+From 2026 high
+
+P/E or yield Basis
+
+Aena
+
+€28.14
+
++18.1%
+
+−3.6%
+
+18.1x TTM net profit; yield 3.9%
+
+Vinci
+
+€116.15
+
+−3.2%
+
+−18.4%
+
+13.4x 2025 EPS €8.65; yield 4.3%
+
+Ferrovial
+
+€58.10
+
++5.0%
+
+−8.0%
+
+n.m. valued on concessions
+
+Groupe ADP
+
+€121.20
+
++8.8%
+
+−2.3%
+
+3.1% yield on €3.80 dividend
+
+Transurban
+
+A$15.31
+
++7.7%
+
+−1.9%
+
+4.7% yield on FY27 guide of 72c
+
+Sources: Yahoo Finance closes and dividends; Aena 2025 and nine-month results (net profit €1,774.7m in 9M 2026 plus €557.3m in Q4
+2025; 1,500m shares); Vinci EPS from 2026-437. Andra Markets arithmetic. Transurban went ex-distribution around 29 December.
+
+8.0 Our Reading
+prefer FER,
+AENA
+
+Buy the contract, not the traffic
+
+2026 sorted the concessions by the strength of their contracts. Ferrovial is our first choice: its 407 ETR
+and Texas lanes raise prices freely, its new lanes in Nashville and Atlanta add growth, and it carries net
+cash outside its projects. Aena is second: DORA III fixes its tariffs to 2031, Spanish traffic grows and
+commercial revenue grows faster, though at 18 times the shares already know it. We are cautious on
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRPORTS AND TOLL ROADS IN 2026
+
+5 OF 6
+
+TCL 4.7%
+yield
+
+Vinci and ADP, whose French businesses face a tax that their contracts did not foresee and a state that
+will not let them raise tolls to pay it. Transurban is a hold: its inflation link is the best in the group, but
+its yield barely beats the Australian ten-year and its payout is not fully covered by free cash.
+
+cautious DG,
+ADP
+
+Exhibit E. The calendar for airports and toll roads
+
+Date
+
+Event
+
+Why it matters
+
+By 31 Dec
+
+Constitutional Council on the 2027 budget
+
+does the TEITLD rise stand?
+
+1 Feb 2027
+
+French annual toll increase
+
+can Vinci pass any tax on?
+
+Mid-January
+
+Aena and ADP December traffic
+
+Spain’s growth; Paris’s fall
+
+11 Feb 2027
+
+Transurban half-year results
+
+distribution cover, toll caps
+
+Late February
+
+Vinci, Aena, Ferrovial full-year results
+
+2027 guides after the tax
+
+March 2027
+
+NTO at JFK, phase A
+
+Ferrovial’s airport growth
+
+Sources: Groupe ADP (December traffic due 18 January, as reported); Transurban (as reported); Ferrovial 9M report (NTO). Other dates
+follow each company’s pattern in earlier years and are not confirmed.
+
+new since
+437, 196, 333
+
+What is new since our earlier reports. We covered the airlines’ fuel bill (2026-196), the online agencies
+and hotels (2026-333) and Vinci and Ferrovial as builders (2026-437), placed Aena and Ferrovial
+within the IBEX 35 (2026-284), and read a CAC 40 held back by French politics (2026-313), up 3.0%
+now against 2.5% on 23 December. This report adds the owners of the infrastructure travellers use, and
+three things since then: the French budget’s final adoption on 18 December and Vinci’s profit warning
+that evening, which 2026-437 did not include; Aena’s and ADP’s November traffic; and the evidence
+from Ferrovial and Transurban that tolls are rising faster than traffic is falling.
+Three things would change our reading. If the Constitutional Council struck out the TEITLD rise,
+Vinci would recover most of the €460 million and the case for caution would go; if Paris instead let the
+companies recover the tax through tolls from 1 February, the tax would pass to drivers and Vinci would
+be the cheapest name here. A ceasefire in the Gulf that brought jet fuel back toward its 2025 level
+would restore capacity to the long-haul routes where Paris and Vinci Airports lost traffic, the reverse of
+this year. And a further rise in long yields, with the US ten-year back above its October peak of 5.31%,
+would hurt Aena and Transurban, priced as bonds, more than Ferrovial, whose prices reset every year.
+France’s presidential election in April (2026-313) is the larger political risk for the French concessions.
+
+reading: price beat traffic. prefer ferrovial and aena, whose contracts
+let them charge; cautious on vinci and adp until france settles the tax;
+transurban a hold
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to Tuesday 29 December 2026, price only, local currency. Yields: the US Treasury
+daily par yield curve, the ECB Data Portal yield curves and Reserve Bank of Australia table F2. Read at source: Aena’s November
+traffic release and nine-month results; La Moncloa’s summary of the Council of Ministers of 15 September; Ferrovial’s nine-month
+report and release (Forms 6-K, SEC EDGAR); Transurban’s September quarter update (ASX). Secondary: ADP’s and Vinci’s
+November traffic, Transurban’s November traffic and distribution guidance, ADP’s nine-month revenue, Vinci’s third quarter (2026437), Aena’s DORA proposal and the CNMC recommendation, and the TEITLD, the companies’ tax estimates and the transport
+minister’s position (Tradingsat/BFM Bourse and other French press). The Mundys ownership is background. Multiples and yields are
+Andra Markets arithmetic. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Aena; La Moncloa; Ferrovial (SEC EDGAR); Transurban (ASX); Groupe ADP; Vinci; Eiffage; US Treasury;
+ECB; Reserve Bank of Australia; Yahoo Finance; Option Finance; Idéal Investisseur; Air Journal; Kalkine; Tradingsat; Andra Markets
+2026-196, 2026-276, 2026-284, 2026-313, 2026-333, 2026-347 and 2026-437.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AIRPORTS AND TOLL ROADS IN 2026
+
+6 OF 6
+
+what would
+change it

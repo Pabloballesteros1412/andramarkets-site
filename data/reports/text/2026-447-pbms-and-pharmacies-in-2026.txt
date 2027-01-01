@@ -1,0 +1,875 @@
+Andra Markets · Global Markets Research
+US Equities · Pharmacy Benefit Managers and Pharmacies
+
+Thematic Research
+
+Report No. 2026-447 · Wednesday, 30 December 2026
+
+Sector Review · Caremark, Express Scripts, Optum Rx, Walgreens, PBM reform, drug-price deals and GLP-1 cover
+
+PBMs and Pharmacies in 2026:
+The Middlemen Gave Ground
+and Kept the Cash
+Congress, the FTC and the drugmakers all came for the pharmacy middlemen this year,
+and none of them broke the model. Optum Rx grew its profit 11% and Caremark 3%; only
+Express Scripts, which repriced early, lost ground. CVS is up 1.3% and plans to split,
+Cigna is down 3.2% and UnitedHealth is up 7.2%, all behind the health-care fund’s 17.4%.
+This report reads the results, the law, the settlements, GLP-1 coverage, the stores and the
+multiples.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The pharmacy benefit managers spent 2026 conceding on paper. On 3 February
+
+Optum Rx
++11% profit
+
+Congress delinked their Medicare Part D pay from drug prices, from 2028, and ordered full rebate
+pass-through to employer plans from about 2029; Express Scripts, Caremark and Optum Rx each
+agreed to settle the FTC’s insulin case. The profits barely noticed: Optum Rx earned $1.72 billion in
+the third quarter, up 11%, and CVS’s Health Services segment $2.11 billion, up 3%. Express Scripts
+paid in advance, with pharmacy profit down 22% on renewed contracts. GLP-1s returned to
+Caremark’s lists and Medicare now pays for them, but employers are trimming obesity cover. The
+stocks trade on insurance, not on the PBM. Cigna at 8.7 times this year’s guide is the cheapest way to
+own the reform risk; CVS’s split, due in 2028, is the catalyst.
+CVS / Cigna / UnitedHealth, YTD to 29 Dec
+
+Optum Rx
+
+Express Scripts
+
+Part D PBM pay
+
++1.3% / −3.2% / +7.2%
+
+operating
+
+pharmacy profit,
+
+delinked from
+
+earnings, Q3
+
+Q3
+
+$80.39, $266.40, $353.85; XLV +17.4%
+
+$1.72bn
+
+−22%
+
+1 Jan 2028
+
++10.9%; margin
+4.3% from 3.9%
+
+$765m pre-tax;
+client renewals
+
+Part D delinked
+from 1 Jan 2028
+
+Express Scripts
+−22%
+
+flat fees; employer
+pass-through ≈ 2029
+
+Exhibit 1. CVS, Cigna, UnitedHealth, the XLV health-care fund and the S&P 500 in 2026 (31 December 2025 =
+100); the three PBM owners relative to the XLV below (%)
+S&P 500 108
+
+XLV 117
+
+CVS 101
+
+CIGNA 97
+
+all three peaked
+by October
+
+UNITEDHEALTH 107
+140
+120
+117
+108
+107
+101
+100
+97
+
+80
+
+PBM owners relative to the XLV (%)
+
+20
+
+13 points behind
+health care
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only. Lower panel: equal-weighted average of CVS,
+Cigna and UnitedHealth over the XLV, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PBMS AND PHARMACIES IN 2026
+
+1 OF 6
+
+1.0 A Year Set by Insurance
+27 Jan: CVS
+−14.2%,
+UNH −19.6%
+
+The PBM was the quiet part
+
+The three companies that own America’s largest pharmacy benefit managers ended the year where they
+started, after a round trip set mostly by their insurance arms. All three fell on 27 January, when
+Medicare proposed a 0.09% rate rise for 2027, rallied to midsummer highs once the final rate came in
+at 2.48%, and fell again in November on the ‘CRUSH’ audit proposal (2026-241, 2026-369). CVS
+peaked at $110.60 on 21 July, the same day as UnitedHealth, and is 27.3% below that high at $80.39; it
+lost 12.5% on 4 November when it announced a split. Cigna, with the least Medicare exposure, moved
+least, made its high of $315.88 on 22 October and its low of $247.40 on 16 December, and has
+recovered 7.7% since. Together the three are 13 points behind the XLV, which is up 17.4%, and the
+S&P 500 is up 8.0%. Since 2026-241, UnitedHealth has gained 4.1% to $353.85.
+
+4 Nov: CVS
+−12.5%
+on the split
+
+Exhibit 2. Change in share price YTD to 29 December: PBM owners, insurers, distributors, retailers and GLP-1
+names (%)
+Humana
+Centene
+Cardinal Health
+McKesson
+Eli Lilly
+Amazon
+XLV health care
+Elevance
+Walmart
+Kroger
+Cencora
+S&P 500
+UnitedHealth
+CVS Health
+Cigna
+Novo Nordisk (ADR)
+GoodRx
+Hims & Hers
+
+distributors
+beat the PBMs
+
++73.9%
++58.4%
++37.3%
++34.9%
++25.7%
++18.7%
++17.4%
++12.7%
++11.8%
++9.6%
++8.6%
++8.0%
++7.2%
++1.3%
+−3.2%
+
+cash-pay sellers
+lost most
+
+−20.8%
+−25.8%
+−61.2%
+
+−80.0%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only, US listings (Novo Nordisk ADR). Andra
+Markets arithmetic.
+
+2.0 Three PBMs, Three Directions
+Optum Rx scripts
+393m, −5%
+
+Optum up, Caremark flat, Express down
+
+The third-quarter accounts show three different years. Optum Rx sold almost the same amount, $39.9
+billion, filled 5% fewer adjusted scripts as UnitedHealthcare shed members, and still lifted operating
+earnings 10.9% to $1.72 billion, a 4.3% margin, on biosimilar adoption and cost cuts. CVS’s Health
+Services segment, which holds Caremark and the Oak Street clinics, grew revenue 9.5% on drug mix
+and brand price rises but adjusted operating income only 2.7%, to $2.11 billion, because of ‘continued
+pharmacy client price improvements’, the industry’s phrase for giving money back to employers.
+Cigna’s Evernorth split in two: Express Scripts’ pharmacy benefit profit fell 22% to $765 million after
+it renewed large contracts on thinner terms and invested in its rebate-free model, while the specialty
+pharmacy and distribution business rose 15% to $1.06 billion. Customer counts tell the same story:
+Cigna served 117.7 million pharmacy customers at the end of September, 5% fewer than at the start of
+the year, as expected client transitions went through, and it still raised its 2026 guide to at least $30.60
+a share.
+Exhibit A. The PBM businesses in the third quarter of 2026 ($ unless stated)
+
+Business
+
+Revenue
+
+Change
+
+Profit
+
+Change
+
+Margin (2025)
+
+Optum Rx (UnitedHealth)
+
+39.9bn
+
++0.6%
+
+1.72bn
+
++10.9%
+
+4.3% (3.9%)
+
+CVS Health Services (Caremark)
+
+54.0bn
+
++9.5%
+
+2.11bn
+
++2.7%
+
+3.9% (4.2%)
+
+Express Scripts, pharmacy benefits
+
+37.3bn
+
++9.3%
+
+765m
+
+−21.5%
+
+2.1% (2.9%)
+
+Evernorth specialty and care
+
+26.5bn
+
++0.8%
+
+1.06bn
+
++14.7%
+
+4.0% (3.5%)
+
+CVS Pharmacy & Consumer Wellness
+
+35.5bn
+
+−2.0%
+
+1.64bn
+
++10.6%
+
+4.6% (4.1%)
+
+Sources: UnitedHealth 8-K of 13 October 2026 (earnings from operations); CVS Health 8-K of 4 November 2026 (adjusted operating
+income); Cigna 8-K of 5 November 2026 (adjusted revenues and pre-tax adjusted income from operations). Definitions differ; compare
+each business with itself. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PBMS AND PHARMACIES IN 2026
+
+2 OF 6
+
+Caremark claims
+481.7m, +1.3%
+
+Exhibit 3. Third-quarter 2026 operating profit, change on a year earlier, by business (%)
++14.7%
+
+Evernorth specialty and care
+Optum Rx
+
++10.9%
+
+CVS stores (PCW)
+
++10.6%
+
+Express Scripts PBM
+
+Express Scripts
+paid in advance
+
++2.7%
+
+CVS Health Services
+−21.5%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
+Sources: as Exhibit A. Optum Rx: earnings from operations; CVS: adjusted operating income; Cigna: pre-tax adjusted income from
+operations.
+
+3.0 Reform Arrived, Slowly
+signed
+3 Feb 2026
+
+A law for 2028, settlements for 2027
+
+Washington finally legislated. The Consolidated Appropriations Act, signed on 3 February, ends the
+link between a PBM’s Medicare Part D pay and a drug’s list price: from 1 January 2028 the PBM may
+take only a flat ‘bona fide service fee’ and must pass manufacturer rebates through to the plan, with
+drug-level reporting to the government from July 2028. For employer plans covered by ERISA, it must
+remit 100% of rebates and fees and report every six months, effectively from 1 January 2029. The FTC
+settled instead of suing to the end. Express Scripts agreed on 4 February to offer every client a model
+priced on net cost, without rebate guarantees or spread pricing, which the FTC values at up to $7
+billion of patient savings over ten years; Caremark followed in July, with insulin copay caps worth up
+to $8.5 billion, and on 12 June the Commission withdrew its case against Optum Rx to consider a
+settlement. Nothing bites before 2027, and the big payments arrive in 2028.
+
+FTC: up to $7bn
+(ESI), $8.5bn
+(CVS)
+
+Exhibit B. What the law and the settlements change, and when
+
+Measure
+
+What changes
+
+From
+
+CAA 2026, Part D
+
+flat service fee; rebates passed to plans
+
+1 Jan 2028
+
+CAA 2026, ERISA plans
+
+100% rebate pass-through; semi-annual reports
+
+≈ 1 Jan 2029
+
+FTC and Express Scripts
+
+net-cost standard offer; no spread pricing
+
+Feb 2026; offer 2027
+
+FTC and Caremark
+
+insulin copay caps; hub access
+
+Jul 2026; final order pending
+
+FTC and Optum Rx
+
+case withdrawn to consider a consent
+
+12 Jun 2026; terms not public
+
+Sources: Consolidated Appropriations Act, 2026 (H.R. 7148) as summarised by Sidley Austin and KFF; FTC releases of 4 February and
+14 July 2026; FTC order of 12 June as reported by Healthcare Dive; CVS Health 10-Q of 4 November 2026; Cigna 10-Q of 5 November
+2026.
+
+4.0 GLP-1s and the Drug-Price Deals
+
+More cover, cheaper doses
+
+Exhibit 4. Eli Lilly, Novo Nordisk (ADR), Hims & Hers, GoodRx and the S&P 500 in 2026 (31 December 2025 =
+100); Lilly relative to Novo below (%)
+S&P 500 108
+
+LILLY 126
+
+NOVO (ADR) 79
+
+HIMS & HERS 39
+
+Lilly won the
+formulary fight
+
+GOODRX 74
+140
+126
+
+120
+
+108
+
+100
+
+79
+80
+74
+
+60
+39
+40
+
+Lilly relative to Novo Nordisk (%)
+
+50
+
+Lilly 59 points
+ahead of Novo
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only, US listings. Lower panel: Lilly over Novo
+Nordisk ADR, minus one. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PBMS AND PHARMACIES IN 2026
+
+3 OF 6
+
+Zepbound back
+on 1 Oct
+
+The obesity drugs tested who decides what a patient gets. Caremark had dropped Lilly’s Zepbound in
+July 2025 for Novo Nordisk’s Wegovy; on 28 May it reversed itself, ending the block on Lilly’s pill
+Foundayo from 1 June and restoring Zepbound as a co-preferred option from 1 October, for plans that
+cover obesity at all. The government built a second channel beside the PBMs: under the deals of
+November 2025, Medicare pays $245 a month for Zepbound and patients no more than $50, cover that
+began on 1 July, and cash buyers use TrumpRx.gov and the makers’ own sites (2026-281, 2026-25). 26
+drugmakers have signed price agreements to escape the 100% tariff (2026-299). Employers moved the
+other way: 67% of 105 large employers surveyed by the Business Group on Health cover GLP-1s for
+weight loss, and one in ten of those expects to stop in 2027. For the PBM a GLP-1 is volume at a thin
+margin; for the cash-pay sellers it was a lost market: Hims & Hers is down 61.2%.
+
+employers: 1 in 10
+may drop cover
+
+Exhibit C. GLP-1 coverage and price milestones of 2026
+
+Date
+
+Event
+
+Source
+
+Feb
+
+TrumpRx.gov sells GLP-1s at cash prices
+
+2026-281, 2026-299
+
+May
+
+67% of large employers cover obesity; 10% of them may drop
+
+Business Group on Health
+
+1 Jun
+
+Caremark lifts the block on Foundayo
+
+CVS Health, 28 May
+
+1 Jul
+
+Medicare covers obesity GLP-1s: $245 a month, $50 copay
+
+2026-281
+
+1 Oct
+
+Zepbound co-preferred again on Caremark lists
+
+CVS Health, 28 May
+
+Q3
+
+Cencora: GLP-1 sales +22% in fiscal 2026
+
+Cencora 10-K
+
+Sources: CVS Health release of 28 May 2026; Business Group on Health survey (May 2026) as reported by SHRM; Cencora 10-K of 24
+November 2026; Andra Markets 2026-25, 2026-281 and 2026-299.
+
+5.0 The Stores: CVS Splits, Walgreens Goes Dark
+
+Fewer counters, more scripts
+
+Exhibit D. Walgreens since the buyout
+
+Date
+
+Event
+
+Source
+
+28 Aug 2025
+
+Sycamore completes purchase: $11.45 a share plus VillageMD proceeds right
+
+Walgreens 8-K
+
+2025–26
+
+split into Walgreens, Boots, Shields and CareCentrix units
+
+Cencora 10-K
+
+1 Jul 2026
+
+Walgreens buys less outside its Cencora prime-vendor deal
+
+Cencora 10-K
+
+2026
+
+fewer than 100 US closures, against about 700 planned
+
+as reported (Inc.)
+
+7 Oct 2026
+
+Boots sold to Wittington and Fairfax for $8.9bn incl. debt
+
+as reported
+
+2029
+
+Cencora distribution and generics deals run to 2029; 23% of its revenue
+
+Cencora 10-K
+
+Sources: Walgreens Boots Alliance 8-K of 28 August 2025; Cencora 10-K of 24 November 2026; Boots sale as reported by ITV and
+Bloomberg Law (7 October 2026); store closures as reported by Inc. and local press (August 2026). Shields and CareCentrix named from
+press reports.
+
+CVS split:
+H1 2028
+
+Retail pharmacy shrank and the survivors gained. CVS filled 1.9% more prescriptions in the quarter,
+helped by the Rite Aid files it bought in 2025, and its store segment earned 10.6% more even as
+revenue fell 2.0% on Medicare’s negotiated prices, generic launches and tighter reimbursement; samestore pharmacy and front-store sales both slipped 0.6%. On 4 November CVS said it will separate into
+a health-care company (Aetna, Caremark, CVS Specialty, Oak Street and Signify) and CVS Pharmacy,
+about 9,000 stores, by the first half of 2028, tax-free; both are meant to be investment grade. Walgreens
+has been private since Sycamore Partners paid $11.45 a share plus a VillageMD proceeds right on 28
+August 2025. Sycamore agreed on 7 October to sell Boots to the Weston family’s Wittington for $8.9
+billion including debt, closing in the first quarter, and the US chain is closing fewer than 100 stores this
+year rather than the hundreds planned, as reported. Walgreens is still 23% of Cencora’s revenue, and
+from 1 July bought less off-contract from it. A private Walgreens matters to the listed companies in two
+ways: its closures send prescriptions to CVS and Walmart, and its buying power, now pooled with
+Boots’ former owners rather than shareholders, sets the terms that Cencora must renew before 2029.
+Fewer counters means more scripts per store, which is why CVS’s store profit grew while its sales fell,
+and why its same-store prescription volume rose 3.9% on a 30-day basis in the quarter.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PBMS AND PHARMACIES IN 2026
+
+4 OF 6
+
+Boots: $8.9bn
+to the Westons
+
+5.5 Specialty: Where the Margin Moved
+specialty: 64%
+of Evernorth
+profit
+
+Biosimilars pay the PBM
+
+The profit inside these groups has moved from processing claims to dispensing expensive drugs. In the
+first nine months Evernorth’s specialty and care business earned $3.19 billion before tax, 64% of the
+segment, against $1.77 billion for Express Scripts’ pharmacy benefits, and Cigna credits the growth to
+‘higher biosimilar and specialty generic adoption’, which lowers the bill for clients and raises the
+margin for the pharmacy that switches the patient. Optum Rx gives the same reason for its 10.9% gain.
+Copies of Humira and Stelara are the pattern: the PBM steers patients to a cheaper biosimilar, often
+one it sources itself, and keeps part of the saving. That is also what reform does not touch: the law
+delinks fees from list prices, but a specialty pharmacy still earns a dispensing margin, and the FTC
+settlements address insulin and rebates, not ownership of the pharmacy.
+
+biosimilars
+lift margins
+
+Exhibit 5. Profit by business, first nine months of 2026 ($ billion)
+6.00
+
+Caremark and its
+clinics: the biggest
+pool
+
+5.33
+
+5.00
+
+4.40
+
+4.31
+
+4.00
+
+3.19
+
+3.00
+1.77
+
+2.00
+1.00
+0.00
+
+CVS Health Services
+
+Optum Rx
+
+CVS stores (PCW)
+
+Evernorth specialty
+
+Express Scripts PBM
+
+Sources: CVS Health and Cigna 8-Ks of 4 and 5 November 2026; UnitedHealth 8-K of 13 October 2026. Optum Rx: earnings from
+operations; CVS: adjusted operating income; Cigna: pre-tax adjusted income from operations. Definitions differ.
+
+6.0 Valuation
+CI 8.7x,
+CVS 9.8x
+
+Cheap insurers wrapped round a PBM
+
+The market prices the PBM owners as troubled insurers, not as middlemen at risk. Cigna trades at
+8.7 times its 2026 guide of at least $30.60 and has set a 10% to 14% annual growth target to 2030; it
+reaffirmed the guide on 11 December. CVS, at 9.8 times its floor of $8.20, has raised its guide 13.7%
+since the first of the year (2026-369) and expects at least $15.5 billion of operating cash flow.
+UnitedHealth is dearer: on 15 December it put 2026 at about $20.75 and gave 2027 for the first time,
+adjusted earnings of more than $23.50, above the $23.17 that 2026-241 worked out from its long-term
+target, so it trades at 17.1 times this year and 15.1 times next. The shares barely moved on the guide.
+The cheapness says investors expect the reform to cost money in 2028; the accounts so far say it costs
+less than feared.
+Exhibit E. Valuation at the close of 29 December 2026
+
+Price
+
+YTD to 29 Dec
+
+Market value P/E (basis)
+
+Cigna
+
+$266.40
+
+−3.2%
+
+$70.2bn 8.7x (2026 guide floor $30.60)
+
+CVS Health
+
+$80.39
+
++1.3%
+
+$102.9bn 9.8x (2026 guide floor $8.20)
+
+UnitedHealth
+
+$353.85
+
++7.2%
+
+≈ $317bn 17.1x (2026 ≈ $20.75); 15.1x 2027
+
+Walgreens
+
+private
+
+n/a
+
+$10bn equity paid Sycamore, Aug 2025
+
+Sources: Yahoo Finance closes; shares from 10-Q covers (CVS 1,279.5m, Cigna 263.5m; UnitedHealth 896m as in 2026-241); company
+guides (CVS 8-K of 4 November, Cigna 8-Ks of 5 November and 11 December, UnitedHealth 8-K of 15 December 2026). Adjusted EPS;
+Andra Markets arithmetic, not consensus.
+
+7.0 Our Reading
+prefer Cigna,
+then CVS
+
+The reform is priced, the profit is not gone
+
+Two years of hearings ended with a law that starts in 2028 and three settlements that mostly
+standardise what the big PBMs were already selling. The money moves from rebates to fees, but the
+fees are still paid to the same three companies, which fill four in five American prescriptions through
+their networks. We would own Cigna for its 8.7 multiple and a specialty business growing 15%,
+accepting that Express Scripts’ 2026 is the cost of repricing first. CVS is the catalyst story: the split
+should let the market value a pharmacy chain and an insurer separately, but not before 2028.
+UnitedHealth has the best PBM and the worst Washington exposure: at 15.1 times a 2027 guide it has
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PBMS AND PHARMACIES IN 2026
+
+5 OF 6
+
+UNH 15.1x
+2027 floor
+
+just given, it is the one to buy if the audit rule is softened, not before. Walgreens is no longer a listed
+choice, and its slow retreat is quietly helping CVS’s stores.
+
+what would
+change it
+
+Three things would change this. If the Caremark or Optum Rx final orders reach into specialty
+pharmacy ownership, the margin that is growing fastest would be at risk. If employers drop GLP-1
+cover faster than Medicare adds it, scripts fall and so do fees. And a split of PBMs from pharmacies by
+law, as Arkansas tried, would hit CVS most. Its 2025 law barring PBM owners from running
+pharmacies in the state was blocked in court and is on appeal; a ruling for Arkansas would invite
+copies in other states, and the split CVS has planned would not, on its own, take Caremark out of the
+pharmacy business.
+
+8.0 What to Watch
+1 Jan: first
+rebate-free plans
+
+January sets 2027
+
+The first test comes on New Year’s Day, when Cigna moves its own insured plans to the rebate-free
+model and Express Scripts must offer every client the net-cost option it agreed with the FTC. The
+fourth-quarter results in January and February will show whether Express Scripts’ profit has found a
+floor after the renewals, and Cigna and CVS will give their first 2027 guides; UnitedHealth already
+has. The CRUSH comment period closes on 19 January, and it matters more to Aetna and
+UnitedHealthcare than any PBM rule. The FTC’s final orders for Caremark and Optum Rx can come at
+any time.
+Exhibit F. The calendar for PBMs and pharmacies
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Cigna rebate-free plans; Express Scripts FTC offer
+
+first clients off rebates
+
+19 Jan 2027
+
+CRUSH comment period closes
+
+Medicare audit risk for CVS, UNH
+
+Jan–Feb 2027
+
+Q4 results; Cigna and CVS 2027 guides
+
+PBM profit after renewals
+
+Q1 2027
+
+Boots sale to Wittington closes
+
+Sycamore’s Walgreens exit path
+
+Any day
+
+FTC orders for Caremark and Optum Rx
+
+terms of the last settlement
+
+H1 2028
+
+CVS separation; Part D delinking
+
+the two big structural dates
+
+Sources: Cigna 10-Q; FTC; Federal Register 2026-23461 (CRUSH); CVS Health 8-K of 4 November 2026; Wittington and Sycamore
+announcement of 7 October 2026 as reported. Results dates follow each company’s usual schedule and are not confirmed.
+
+reading: the middlemen gave ground on paper and kept the cash. prefer
+cigna at 8.7x, hold cvs for the 2028 split; the law bites in 2028, not
+2027
+Methodology and Source Notes
+Method. This report is based on the third-quarter results releases (8-K exhibit 99.1) and 10-Qs of CVS Health (4 November 2026),
+The Cigna Group (5 November) and UnitedHealth Group (13 October, 3 November), CVS’s separation release of 4 November,
+Cigna’s investor-day release of 30 September and outlook 8-K of 11 December, UnitedHealth’s 8-K of 15 December, Walgreens’
+closing 8-K of 28 August 2025 and Cencora’s 10-K, all via SEC EDGAR, the FTC’s releases and CVS Health’s release of 28 May.
+Prices are Yahoo Finance closes to 29 December. Multiples use guide floors or the stated figure and are Andra Markets arithmetic, not
+consensus. Secondary: the summary of the Consolidated Appropriations Act (Sidley Austin, KFF), the Optum Rx withdrawal order
+(Healthcare Dive), the Business Group on Health survey (SHRM), the Boots sale (ITV, Bloomberg Law), Walgreens’ store closures
+(Inc. via local press), the PBMs’ share of prescriptions and the Arkansas law (press reports). Data as of 30 December 2026.
+Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. CVS Health, The Cigna Group, UnitedHealth Group, Walgreens Boots Alliance, Cencora (SEC EDGAR); Federal
+Trade Commission; CVS Health newsroom; Sidley Austin; KFF; Healthcare Dive; SHRM; ITV; Bloomberg Law; Yahoo Finance;
+Andra Markets 2026-25, 2026-241, 2026-281, 2026-299 and 2026-369.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+PBMS AND PHARMACIES IN 2026
+
+6 OF 6

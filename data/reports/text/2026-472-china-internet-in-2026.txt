@@ -1,0 +1,990 @@
+Andra Markets · Global Markets Research
+Equities · China Internet
+
+Thematic Research
+
+Report No. 2026-472 · Wednesday, 30 December 2026
+
+Sector Review · PDD, JD, Meituan, Baidu, NetEase, Kuaishou and ByteDance, closes of Tuesday 29 December
+
+China’s Internet Beyond
+Alibaba and Tencent: Rich in
+Cash, Priced for Nothing
+The delivery war is over and paid off: Meituan is back in profit and JD’s losses have
+shrunk. The money now goes to AI, where Baidu’s cloud nearly doubled and Kuaishou’s
+video model raised $3 billion. Yet the six listed names lost a third of their value, and
+ByteDance’s own buyback price is worth more than all of them together. We read results,
+the delivery truce, AI spending, the private marks and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of PDD, JD, Meituan, Baidu, NetEase and Kuaishou
+
+ByteDance
+≈ $400bn
+
+is down 33.7% in 2026 to 29 December, against 12.2% for the Hang Seng and a rise of 8.0% for the
+S&P 500. Kuaishou lost 65.3% and Baidu 54.5%, which closed at its low of the year on Tuesday; JD
+fell least, 7.0%. The businesses are not failing. The delivery war ended in a truce: JD cut marketing
+26.2% in the third quarter and Meituan’s core unit earned RMB5.70 billion after losing RMB14.07
+billion a year earlier. Spending moved to AI: Baidu’s AI cloud grew 94% and Kuaishou’s R&D 41.9%.
+The market pays little for it. Baidu’s cash and investments are twice its market value, PDD trades at 3
+times earnings net of cash, and ByteDance’s ~$400 billion buyback price exceeds the $320 billion of
+all six. We prefer PDD and NetEase for cash, and Baidu as the AI option the market gives away.
+Six-stock basket, 2026
+
+Meituan core profit, Q3
+
+Baidu AI Cloud Infra, Q3
+
+ByteDance buyback mark
+
+−33.7%
+
+RMB5.7bn
+
++94%
+
+≈ $400bn
+
+equal-weighted; −39.9%
+from the 12 Jan high
+
+loss of RMB14.1bn a year
+earlier
+
+RMB8.2bn; online
+marketing −22%
+
+$241.35 a share, Nov;
++20% on 2025
+
+six −33.7%
+Hang Seng
+−12.2%
+
+Baidu: cash
+2× its value
+
+Exhibit 1. Six Chinese platforms and the Hang Seng in 2026 (31 December 2025 = 100), with the six from their 2026
+high
+
+JD 93
+
+NTES 80
+
+PDD 78
+
+MEITUAN 67
+
+BIDU 45
+
+KUAISHOU 35
+
+low 20 Nov:
+−43.0%
+
+HSI 88
+
+21 Dec: Kling 4.5, KS +12.4%
+
+120
+100
+
+93
+88
+80
+80
+78
+67
+
+60
+
+45
+40
+35
+
+0
+
+Six from their 2026 high (%)
+
+JD held up;
+Kuaishou lost
+two-thirds
+
+−20
+−40
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Oct 2026
+Andra Markets
+
+Source: Yahoo Finance daily closes to 29 December 2026: PDD, JD, Baidu and NetEase ADSs in New York; Meituan (3690), Kuaishou
+(1024) and the Hang Seng Index in Hong Kong; prices carried over each market’s holidays. Lower panel: equal-weighted six against
+their running 2026 high (%). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S INTERNET BEYOND ALIBABA AND TENCENT
+
+1 OF 6
+
+1.0 The Year in the Shares
+Baidu: year
+low 29 Dec,
+$59.39
+
+A third off, worst in AI names
+
+The year began with China’s AI trade and ended with its bill. The six peaked together on 12 January,
+then fell with Alibaba and Tencent as spending on chips and data centres rose (Andra Markets 2026244). The stocks most bought for AI fell most: Kuaishou is 73.3% below its January high and Baidu
+63.5%, while JD, whose story is retail and logistics, is 21.0% below a May high. The basket bottomed
+on 20 November, 43.0% off. The last week was weak: since 23 December Baidu lost 5.5%, Meituan
+3.0% and Kuaishou 2.8%, and Baidu closed on Tuesday at $59.39, its lowest of the year, three weeks
+after declaring its first dividend. Hong Kong is not the explanation: the Hang Seng fell 0.4% in those
+sessions and the ADSs fell as much as the shares.
+
+since 23 Dec:
+BIDU −5.5%
+BILI −10.9%
+
+Exhibit 2. Change in 2026 to 29 December: China’s platforms, indices and the S&P 500 (%, local currency)
+S&P 500
+JD.com
+Hang Seng
+NetEase
+PDD
+Meituan
+Hang Seng Tech ETF
+Trip.com
+Tencent
+Tencent Music
+Alibaba
+Bilibili
+Baidu
+Kuaishou
+
++8.0%
+
+cash returners
+fell least
+
+−7.0%
+−12.2%
+−20.0%
+−22.3%
+−33.1%
+−35.8%
+−41.8%
+−41.9%
+−41.9%
+−43.3%
+−52.7%
+−54.5%
+−65.3%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
+Source: Yahoo Finance daily closes from the last close of 2025. JD, PDD, NetEase, Baidu, Trip.com, Tencent Music and Bilibili are New
+York ADSs; Meituan, Kuaishou, Tencent and Alibaba are Hong Kong shares; the Hang Seng Tech index is its tracker ETF (3032). Andra
+Markets arithmetic.
+
+2.0 The Delivery War Ends in a Truce
+S&M: JD −26%
+Meituan −20%
+PDD −17%
+
+Regulators stopped the coupons
+
+The most expensive fight in China’s consumer internet ended by order rather than victory. Alibaba,
+Meituan and JD spent about RMB220 billion on selling and marketing in 2025 (Tech Buzz China), and
+the regulator named the takeaway price war an ‘involution’ case in January and summoned seven
+platforms in February. The third quarter shows the truce. JD cut marketing 26.2% to RMB15.5 billion
+and its New Businesses, which hold food delivery, lost RMB9.6 billion against RMB15.7 billion a year
+earlier; Meituan’s selling costs fell 20.1% and its core unit earned RMB5.70 billion, a 7.3% margin
+(Andra Markets 2026-431); PDD cut marketing 16.5%. Nobody won the war, but everybody stopped
+paying for it.
+Exhibit 3. Third-quarter 2026 change on a year in marketing and in research spending (%)
++41.9%
+
+Kuaishou R&D
+
++18.6%
+
+PDD R&D
++3.4%
+
+NetEase R&D
+Baidu R&D
+
+−7.0%
+
+NetEase marketing
+
+−8.2%
+−16.5%
+
+PDD marketing
+
+−17.0%
+
+Baidu SG&A
+Meituan marketing
+JD marketing
+
+coupons out,
+models in
+
++36.9%
+
+JD R&D
+
+−20.1%
+−26.2%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Sources: third-quarter 2026 releases of JD.com, PDD, NetEase and Baidu (6-K, SEC EDGAR) and Kuaishou (19 November, via PR
+Newswire); Meituan selling and marketing as reported (secondary). Baidu reports selling, general and administrative costs together.
+Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S INTERNET BEYOND ALIBABA AND TENCENT
+
+JD new
+businesses
+−RMB9.6bn
+
+2 OF 6
+
+Exhibit A. China’s delivery war, from coupons to truce
+
+When
+
+Event
+
+What it did
+
+Apr 2025
+
+JD enters food delivery
+
+three-way subsidy race begins
+
+Q3 2025
+
+Meituan core unit loses RMB14.07bn
+
+group’s largest loss since listing
+
+Jan-Feb 2026
+
+SAMR names ‘involution’ case; summons seven
+
+coupons curbed
+
+5 Feb 2026
+
+Meituan buys Dingdong’s China arm, ≈ $717m
+
+grocery consolidates
+
+Q3 2026
+
+Meituan core +RMB5.70bn; JD loss −39%
+
+profits return, war over
+
+Now
+
+spending moves to AI agents, warehouses
+
+competition by other means
+
+Sources: Meituan results of 27 November 2026 (secondary, as in Andra Markets 2026-431); JD.com third-quarter release, 6-K of 17
+November 2026 (SEC EDGAR); Tech Buzz China (15 May 2026) and Sixth Tone (2 December 2025), secondary, for the regulatory steps,
+the Dingdong deal and 2025 spending.
+
+3.0 AI Spending: Who Pays, Who Earns
+GPU cloud
++191%
+
+Baidu earns, Kuaishou pays
+
+The money saved on coupons is going into models and chips, with opposite results. Baidu earns from
+it: AI Cloud Infra revenue rose 94% to RMB8.2 billion, GPU cloud 191%, and AI businesses are now
+53% of its general business revenue, while online marketing fell 22%, partly by choice as AI search
+puts users before ads. Kuaishou pays for it: R&D rose 41.9% to RMB5.2 billion, largely to train its
+Kling video models, revenue fell 11.1% and adjusted profit fell 84% to RMB790 million. JD raised
+R&D 36.9% and launched an AI shopping assistant. Baidu is the only one of the six whose AI line
+already pays, and the market values it at half its cash.
+Exhibit 4. Baidu: online marketing against AI Cloud Infra revenue, third quarter 2025 and 2026 (RMB billion)
+Q3 2025
+
+Kuaishou:
+adj. profit −84%
+gap closed
+from 11.1 to 3.7
+
+Q3 2026
+
+15.3
+
+15.0
+11.9
+
+10.0
+
+8.2
+4.2
+
+5.0
+
+2.6
+
+0.0
+
+Online marketing
+
+AI Cloud Infra
+
+2.6
+
+AI applications
+
+Source: Baidu third-quarter 2026 release, 6-K of 16 November 2026 (SEC EDGAR). Revenue of Baidu General Business; AI Cloud Infra
+figures are from management accounts, unaudited.
+
+Kling ≈ $18bn
+post-money
+
+Private money values the same AI more highly than the stock market. Beijing Kling closed a round of
+about RMB19.8 billion on 30 October, reported at roughly $18 billion after the money, with Alibaba,
+Tencent and Baidu among its backers; Kuaishou keeps about two-thirds of the equity (secondary). That
+stake alone is worth about $12 billion, the whole market value of Kuaishou, whose shares jumped
+12.4% on 21 December when Kling 4.5 Preview was released. Kuaishou also reports RMB127.2
+billion of available funds. The market prices Kuaishou’s video app and its advertising at about nothing.
+
+4.0 ByteDance’s Private Marks
+$241.35 a share
++20% on 2025
+
+Bigger than the six combined
+
+The largest Chinese internet company does not trade. In November ByteDance offered to buy back up
+to $6 billion of shares from investors at $241.35 each, which values it at about $400 billion, 20%
+above the $200.41 of its 2025 buyback, and asked holders to push the deadline for a listing or a sellback to 11 December 2030 (Bloomberg and The Information, via ValueAdd VC). A secondary trade in
+November 2025 priced it at $480 billion. Its first-half 2026 revenue rose about 30% to some $120
+billion and net profit was about $20 billion, after heavy AI spending. TikTok’s US arm is now a
+venture in which it holds 19.9% (2026-426). A company-set price is not a market price, but it is the
+only one there is.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Kuaishou
+≈ $12bn
+
+CHINA’S INTERNET BEYOND ALIBABA AND TENCENT
+
+3 OF 6
+
+IPO deadline
+→ Dec 2030
+
+Exhibit 5. Market value of the six at 29 December against ByteDance’s and Kling’s private marks ($ billion)
+400
+
+ByteDance (buyback, Nov)
+
+six together
+$320bn
+
+125
+
+PDD
+71
+
+NetEase
+54
+
+Meituan
+38
+
+JD.com
+Baidu
+
+20
+
+Kling (round, Oct)
+
+18
+12
+
+Kuaishou
+0
+
+100
+
+200
+
+300
+
+400
+
+Sources: Yahoo Finance closes; shares from company filings: PDD 1.42bn ADS equivalents, JD 1.41bn diluted ADSs, Baidu 341m ADS
+equivalents (from its $150m dividend), NetEase 644m ADSs, Meituan 6.18bn and Kuaishou about 4.30bn shares (HKEX monthly returns,
+via press, secondary). ByteDance: November 2026 buyback price; Kling: October round, post-money (secondary). HK$7.838 per dollar.
+
+5.0 Results
+
+Profit back, growth gone
+
+Exhibit B. The six in the third quarter of 2026 (RMB)
+
+Company
+
+Revenue
+
+Change
+
+Operating profit
+
+Margin
+
+Adj. net profit
+
+Change
+
+PDD
+
+108.3bn
+
+0.0%
+
+31.2bn
+
+28.8%
+
+31.0bn
+
+−1.3%
+
+JD.com
+
+309.6bn
+
++3.5%
+
+5.2bn
+
+1.7%
+
+8.3bn
+
++44%
+
+Meituan
+
+115.6bn
+
++21.6%
+
+2.74bn
+
+2.4%
+
+1.85bn
+
+from loss
+
+NetEase
+
+27.9bn
+
+−1.8%
+
+9.43bn
+
+33.8%
+
+9.2bn
+
+n.a.
+
+Baidu
+
+30.8bn
+
+−1%
+
+0.63bn
+
+2%
+
+2.4bn
+
+n.a.
+
+Kuaishou
+
+31.6bn
+
+−11.1%
+
+−0.64bn
+
+−2.0%
+
+0.79bn
+
+−84%
+
+Sources: third-quarter 2026 releases: PDD (19 November), JD.com (17 November), Baidu (16 November) and NetEase (19 November)
+via 6-K on SEC EDGAR; Kuaishou (19 November, PR Newswire); Meituan (27 November, secondary, as in Andra Markets 2026-431).
+Adjusted net profit is each company’s non-GAAP measure attributable to shareholders. Margins and Kuaishou’s revenue change are
+Andra Markets arithmetic.
+
+PDD: Temu
+fees −12%
+
+JD: €1,335m
+for 59.8%
+
+Profits are back; growth is not. PDD earned RMB31.0 billion of adjusted profit on flat revenue, as
+Temu’s fees fell 12% after America closed the duty-free door (Andra Markets 2026-332); its finance
+head, Jun Liu, leaves on 31 December and Jiong Li succeeds her. JD’s adjusted profit rose 44% on
+revenue up 3.5%, though its quarterly operations used RMB18.7 billion of cash. NetEase’s operating
+profit rose 17.6% while revenue slipped, and its next big game, Ananta, launches worldwide on 15
+January. Meituan grew fastest, 21.6%, but kept only 2.4% of it. The market has stopped paying for
+revenue growth it cannot see turning into cash.
+With the home market slow, growth is being bought abroad. JD completed its offer for Ceconomy, the
+owner of MediaMarkt and Saturn, on 12 November, paying €1,335 million for 59.8%; with its partner
+Convergenta’s 25.4% the two hold 85.2%, and on 15 December JD offered €4.60 a share in cash to
+delist the rest, with no minimum, closing on 12 January. Meituan’s Keeta was profitable in Saudi
+Arabia for the whole third quarter (2026-431), and PDD shows the limit: Temu’s fees fell 12% when
+America closed the duty-free door. Abroad is where the six still invest for growth; at home they
+defend.
+
+6.0 Valuation
+PDD 3× ex-cash
+
+Keeta: Saudi
+profitable
+
+Cash worth half or more
+
+The cheapness is extreme because the cash is real. PDD holds RMB455.4 billion, $67.9 billion, more
+than half its value, and trades at about 3 times earnings net of it. JD’s cash covers 85% of its value.
+Baidu’s cash and investments, $41.3 billion, are twice its market value; it declared its first dividend,
+$0.44 an ADS or about $150 million, on 10 December, payable to holders of 31 December, and has
+returned $373 million through buybacks this year. NetEase pays quarterly and has $2.7 billion left on
+its buyback. What holds the multiples down is the doubt that the cash will reach shareholders.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NetEase:
+Ananta
+15 Jan
+
+CHINA’S INTERNET BEYOND ALIBABA AND TENCENT
+
+4 OF 6
+
+Baidu dividend
+$0.44 an ADS
+
+Exhibit C. The six at the close of 29 December 2026
+
+Company
+
+Close
+
+2026
+
+From high
+
+Value
+
+Net cash*
+
+P/E, Q3 ann.
+
+PDD
+
+$88.15
+
+−22.3%
+
+−28.1%
+
+$125.2bn
+
+$67.9bn
+
+6.8× (3.1× ex-cash)
+
+NetEase
+
+$110.09
+
+−20.0%
+
+−25.4%
+
+$70.9bn
+
+$26.1bn
+
+12.9× (8.2×)
+
+Meituan
+
+HK$68.80
+
+−33.1%
+
+−35.2%
+
+$54.2bn
+
+n.a.
+
+16.0× core profit
+
+JD.com
+
+$26.685
+
+−7.0%
+
+−21.0%
+
+$37.7bn
+
+$32.0bn
+
+7.6×
+
+Baidu
+
+$59.39
+
+−54.5%
+
+−63.5%
+
+$20.2bn
+
+$41.3bn
+
+14.1×
+
+HK$22.12
+
+−65.3%
+
+−73.3%
+
+$12.1bn
+
+$19.0bn
+
+25.7×
+
+Kuaishou
+
+Sources: Yahoo Finance closes; company releases for cash and profit. *Cash and short-term investments (PDD; JD), net cash (NetEase),
+total cash and investments including long-term holdings (Baidu) and total available funds (Kuaishou), as each defines them, at 30
+September; JD’s and PDD’s are gross of debt. P/E: market value over third-quarter adjusted net profit times four; Meituan over core local
+commerce operating profit times four. RMB6.705 and HK$7.838 per dollar. Andra Markets arithmetic.
+
+Exhibit 6. Cash and investments as a share of market value, 29 December 2026 (%)
+
+Baidu and
+Kuaishou: more
+cash than value
+
+204%
+
+Baidu
+156%
+
+Kuaishou
+85%
+
+JD.com
+54%
+
+PDD
+37%
+
+NetEase
+
+0%
+50%
+100%
+150%
+200%
+Sources: as in Exhibit C. Cash as each company defines it at 30 September 2026 (Baidu includes long-term investments; Kuaishou’s
+available funds include money raised by Kling); market values at 29 December closes. Meituan excluded: cash not read in its filing.
+Andra Markets arithmetic.
+
+7.0 What Is New Since Our Earlier Reports
+
+Since 15 and 24 December
+
+Exhibit D. What is new since our earlier reports
+
+Then
+
+Now
+
+Source
+
+Alibaba HK$85.20 (14 Dec, 2026-244)
+
+HK$80.90, −5.0%
+
+Yahoo Finance
+
+Meituan −31.0% (23 Dec, 2026-431)
+
+−33.1%; HK$68.80
+
+Yahoo Finance
+
+PDD $89.88 (23 Dec close)
+
+$88.15; AGM re-elected board, 18 Dec
+
+Yahoo; PDD 6-K
+
+JD owns 59.8% of Ceconomy
+
+€4.60 delisting offer, ends 12 Jan
+
+JD 6-K, 15 Dec
+
+Baidu: no dividend
+
+first dividend, record 31 Dec
+
+Baidu 6-K, 10 Dec
+
+Kuaishou HK$21.32 (18 Dec)
+
++12.4% on Kling 4.5; HK$22.12
+
+Yahoo, Longbridge
+
+Sources: Andra Markets 2026-244, 2026-332 and 2026-431; PDD 6-Ks of 9 and 18 December, JD.com 6-K of 15 December and Baidu 6K of 10 December 2026 (SEC EDGAR); Longbridge/Zhitong market report of 21 December (secondary); Yahoo Finance closes.
+
+8.0 Our Reading
+prefer PDD,
+NetEase, Baidu
+
+Buy the cash, take the AI free
+
+We prefer PDD and NetEase for cash and earnings that need no recovery, and Baidu as the AI option
+the market gives away at half its cash, now paying a dividend. JD is cheap and its delivery losses are
+falling, but Europe’s MediaMarkt adds a low-margin retailer to a low-margin retailer. Kuaishou is
+worth its Kling stake and little else; the shares will follow Kling’s next round. Meituan earns again but
+at 16 times core profit is the dearest, and the first to suffer if the truce breaks. The view breaks if
+Beijing loosens the subsidy rules or if US delisting fears return.
+Exhibit E. Three cases for 2027
+
+Case
+
+What it takes
+
+Odds Best placed
+
+Truce and returns
+
+subsidies stay curbed; more dividends
+
+50% PDD, NetEase, Baidu
+
+War resumes
+
+Alibaba or JD restart coupons
+
+20% NetEase; Meituan worst
+
+Consumer recovers
+
+stimulus lifts retail sales
+
+30% Meituan, JD, PDD
+
+Source: Andra Markets assumptions, not company or consensus forecasts.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S INTERNET BEYOND ALIBABA AND TENCENT
+
+5 OF 6
+
+avoid paying
+for Meituan’s
+growth
+
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+31 Dec 2026
+
+Baidu dividend record date; PDD finance head leaves
+
+first payout; new VP finance
+
+12 Jan 2027
+
+JD’s Ceconomy delisting offer closes
+
+MediaMarkt fully in JD
+
+15 Jan 2027
+
+NetEase launches Ananta worldwide
+
+first big title of 2027
+
+29 Jan 2027
+
+Baidu dividend paid (ADSs ~3 Feb)
+
+cash reaches holders
+
+Mar 2027
+
+Q4 results; China’s National People’s Congress
+
+AI capex; consumer stimulus
+
+Sources: Baidu 6-K of 10 December, PDD 6-K of 9 December, JD.com 6-K of 15 December and NetEase third-quarter release (SEC
+EDGAR); Andra Markets 2026-379 for the congress. Result dates are the usual months, not confirmed.
+
+risks: subsidies,
+AI capex,
+delisting
+
+Three risks would change the reading. First, the truce: the regulator curbed coupons, but Alibaba’s AI
+milk-tea giveaway of February showed that subsidies can return under another name, and Meituan’s
+margin already slipped from 7.9% to 7.3% in the third quarter. Second, AI spending: ByteDance
+considered up to $70 billion of capital spending this year (Bloomberg, secondary) and borrowed from
+28 banks, and if the listed six try to match it their cash piles will shrink. Third, Washington: the de
+minimis rule and US listing rules can still move PDD and the ADSs. None of the three shows up in
+third-quarter results, so we watch them directly.
+Exhibit G. Signals that would change our view
+
+Signal
+
+Where to look
+
+Our reading would turn
+
+Meituan core margin below 5%
+
+Q4 results, March
+
+negative: the war is back
+
+Baidu AI Cloud growth below 50%
+
+Q4 results
+
+negative on Baidu
+
+PDD announces a buyback or dividend
+
+6-K
+
+positive on PDD
+
+Kling raises at a higher mark
+
+Kuaishou filings
+
+positive on Kuaishou
+
+ByteDance lists or buys back above $241
+
+press, shareholder letters
+
+re-rates the private marks
+
+New US limits on Chinese ADSs
+
+SEC, Congress
+
+negative on all six
+
+Retail sales growth above 4%
+
+China statistics bureau
+
+positive on Meituan and JD
+
+Source: Andra Markets. Thresholds are our judgement against the third-quarter 2026 figures in Exhibits B and C.
+
+reading: the delivery war is over and the cash is piling up; the market
+pays for neither. prefer pdd and netease, take baidu’s ai for free;
+meituan is the dearest
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes to 29 December 2026, price returns from the last close of 2025; the basket is our
+equal-weighted average. Results, cash, buybacks, dividends and corporate events of PDD, JD.com, Baidu and NetEase are from their
+releases and 6-Ks on SEC EDGAR; Kuaishou’s from its release via PR Newswire. Secondary: Meituan’s results and selling costs (as
+in Andra Markets 2026-431), Kuaishou’s and Meituan’s share counts, the Kling round and its valuation, ByteDance’s buyback,
+valuation, results and loan (Bloomberg and The Information via ValueAdd VC and Proactive), the regulators’ steps and 2025 spending
+in the delivery war (Tech Buzz China, Sixth Tone) and the 21 December market report (Longbridge). Market values, multiples,
+margins and changes are Andra Markets arithmetic; the cases are our assumptions. Data as of 30 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. PDD Holdings, JD.com, Baidu, NetEase (SEC EDGAR: 6-K); Kuaishou Technology (PR Newswire); Yahoo
+Finance; ValueAdd VC; Proactive; Tech Buzz China; Sixth Tone; Longbridge; Andra Markets 2026-244, 2026-290, 2026-332, 2026379, 2026-426 and 2026-431.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S INTERNET BEYOND ALIBABA AND TENCENT
+
+6 OF 6

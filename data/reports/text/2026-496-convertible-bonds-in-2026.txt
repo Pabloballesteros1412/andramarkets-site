@@ -1,0 +1,982 @@
+Andra Markets · Global Markets Research
+Credit · Convertible Bonds
+
+Thematic Research
+
+Report No. 2026-496 · Wednesday, 30 December 2026
+
+Thematic Research · Supply, the big deals, returns, Strategy, the arbitrage funds and 2027
+
+Convertible Bonds in 2026:
+Record Supply, a Lost Autumn
+Companies sold more convertible bonds in 2026 than in any year on record, to pay for data
+centres, power and, at the start of the year, bitcoin. Investors were paid handsomely until
+June and have given most of it back since. This report reads the supply, the largest deals,
+the returns, the bitcoin treasury companies whose bonds no longer convert, the hedge funds
+that own most of the market and the $103 billion that falls due in 2027.
+Global Markets Research · Credit Desk
+
+Prepared by Andra Markets
+
+Coverage summary. US companies sold $126 billion of convertibles in the first nine months, beating
+
+CWB +24.9%
+on 2 Jun →
++5.1%
+
+2025’s full-year record of $119 billion, and global issuance passed $200 billion; the fourth quarter
+added Amazon’s $13 billion, its first convertible since 2000, and a run of utility and software deals.
+Returns did not keep up. The SPDR Bloomberg Convertible fund was 24.9% up on 2 June and has
+returned 5.1% for the year, against 9.3% for the S&P 500 with dividends, after an 8.3% loss in the
+fourth quarter as AI shares fell. The bitcoin treasury companies show the other extreme: Strategy’s $6.7
+billion of notes convert at $150 to $672 a share, against $62.61, and $5.9 billion can be put back to it
+by September 2028. This year’s supply was sold on equity upside; next year’s question is repayment.
+We prefer balanced, investment-grade convertibles to the zero-coupon AI and crypto paper.
+US convertible issuance,
+9M
+
+Convertible fund CWB,
+2026
+
+$126bn
+
++5.1%
+
+a record; $119bn in all of
+2025
+
+total return; +24.9% at 2
+Jun; Q4 −8.3%
+
+Global redemptions, 2027
+
+$103bn
+BofA via Mirabaud;
+$115bn in 2028
+
+Strategy notes putable by
+Sep 2028
+
+$5.9bn
+
+CONVERTIBLES ICVT (R1) 105
+
+HIGH YIELD HYG (R1) 100
+
+S&P 500 TR (R1) 109
+
+120
+110
+109
+105
+100
+100
+
+CWB minus S&P 500 TR (pts)
+10
+
+gap: +14.8 pts
+in June, −4.1 now
+
+0
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance adjusted closes (dividends reinvested), 31 December 2025 to 29 December 2026: SPDR Bloomberg Convertible
+Securities (CWB), iShares Convertible Bond (ICVT), iShares iBoxx High Yield (HYG), S&P 500 Total Return (^SP500TR). Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+MSTR notes:
+all out of the
+money
+
+of $6.7bn; first put 15 Sep
+2027
+
+Exhibit 1. Total return in 2026: two convertible bond funds, US high yield and the S&P 500 (31 December 2025 =
+100); convertibles minus the S&P 500 in points below
+CONVERTIBLES CWB (R1) 105
+
+US: $126bn
+to Sep, a record
+
+CONVERTIBLE BONDS IN 2026
+
+1 OF 6
+
+2 Jun: CWB
++24.9%
+
+1.0 The Supply
+US: $36bn
+(2016)
+→ $126bn (9M
+2026)
+
+A record by September
+
+A convertible bond pays a low coupon in exchange for the right to swap the bond for shares above a set
+price, typically 25% to 40% above the share price on the day it is sold. It suits companies with volatile
+shares and large plans, and 2026 had plenty of both. US issuance reached $126 billion by the end of
+September on ICE data compiled by Calamos, above 2025’s full-year record of $119 billion and more
+than three times the $36 billion of 2016; Calamos puts global issuance at about $204 billion, a record
+with a quarter to go. Nomura’s count, which leaves out mandatory convertibles, had $147 billion in
+eight months, against $160 billion in all of 2025. The terms moved to the issuers: half of this year’s
+new bonds pay no coupon at all, against 17% in 2023, and the average coupon fell from 2.9% to 1.8%
+while policy rates rose. Investors accepted a zero coupon because they were buying the shares, not the
+bond.
+
+half pay
+no coupon
+
+Exhibit 2. US convertible issuance by year ($ billions; 2026 to 30 September)
+119
+
+2026: a record
+by September
+
+126
+
+106
+
+100
+53
+
+51
+
+50
+
+0
+
+85
+
+84
+
+36
+
+37
+
+2016
+
+2017
+
+53
+29
+
+2018
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+9M 26
+
+Source: Calamos, US Convertible Market Snapshot, data as of 30 September 2026, from ICE BofA Global Research. Includes mandatory
+convertibles as ICE counts them.
+
+capex 22%,
+refinancing 17%
+
+The money went into the ground. For the first time, more convertible money funded capital spending
+than refinanced old debt: 22% of 2026 issuance against 17%, after 5% against 25% in 2025, BofA’s
+data show. Artificial intelligence was 43% of the year’s issuance on Mirabaud’s mapping, but mostly
+the plumbing rather than the chipmakers: neocloud operators, networking, power and cooling. Nvidia,
+AMD and Intel have no convertibles at all. Supply also spread beyond America. Asia excluding Japan
+issued $35.8 billion in eight months, against $25.0 billion in 2025, and Japan $8.4 billion against $2.2
+billion, as Bank of Japan rate rises, to 1.5% this month, made straight debt dearer (Andra Markets
+2026-274). The Americas were 61% of supply, from 75%, although counting the mandatory
+convertibles of Alphabet and Meta would restore most of the gap.
+
+Asia ex-Japan
+24% of supply
+
+Exhibit A. Global convertible issuance by region ($ billions; deals in brackets)
+
+Region
+
+2023
+
+2024
+
+2025
+
+2026, Jan-Aug
+
+Americas
+
+53.1 (86)
+
+78.9 (125)
+
+120.1 (162)
+
+90.3 (118)
+
+Asia ex-Japan
+
+7.2 (16)
+
+14.5 (22)
+
+25.0 (45)
+
+35.8 (51)
+
+Europe
+
+14.1 (27)
+
+5.8 (17)
+
+12.2 (26)
+
+12.9 (26)
+
+Japan
+
+3.6 (17)
+
+6.4 (18)
+
+2.2 (6)
+
+8.4 (15)
+
+Global
+
+78.1 (146)
+
+105.6 (182)
+
+159.5 (239)
+
+147.4 (210)
+
+Source: Nomura data to 31 August 2026, as published by Mirabaud Asset Management (‘The primary market: record issuance is not a
+reason to buy everything’, Q4 2026). Excludes preferred shares and mandatory convertibles.
+
+2.0 The Big Deals
+AMZN: $13bn,
+0.75%, +30%
+
+Hyperscalers, neoclouds and utilities
+
+The largest issues came from companies that do not need to borrow this way. Alphabet sold $19.0
+billion of 6.25% mandatory convertible preferred stock in June and Meta $12.5 billion at 6.50% in the
+autumn, instruments that become shares by 2029 whatever the price (Andra Markets 2026-266 and
+2026-228). On 1 December Amazon priced $13 billion of 0.75% notes due 2030, convertible at about
+$341.23, 30% above its $262.48 close, and spent $1.39 billion of the proceeds on capped calls that
+limit dilution (Andra Markets 2026-229); it is the largest ordinary convertible on record by the press’s
+count. Amazon closed on Tuesday at $273.99, still 19.7% below the conversion price. Below them
+come the neoclouds that build the capacity: CoreWeave raised $4.0 billion at 1.75% in April and $4.2
+billion at 2.875% in September, before its unsecured bonds traded near 16% (Andra Markets 2026-81
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONVERTIBLE BONDS IN 2026
+
+2 OF 6
+
+GOOGL $19.0bn;
+META $12.5bn
+
+and 2026-239), Nebius $3.45 billion and IREN $3.0 billion. The cheapest money of the cycle went to
+the riskiest builders as well as the richest buyers.
+Exhibit B. Large convertible issues of 2026
+
+Issuer
+
+Size
+
+Coupon Due
+
+Month
+
+Shares, 2026
+
+Alphabet (mandatory preferred)
+
+$19.0bn
+
+6.25% 2029
+
+Jun
+
+−8.8%
+
+Amazon
+
+$13.0bn
+
+0.75% 2030
+
+Dec
+
++18.7%
+
+Meta (mandatory preferred)
+
+$12.5bn
+
+6.50% 2029
+
+Oct
+
++9.4%
+
+CoreWeave (two issues)
+
+$8.2bn
+
+1.75% / 2.875% 2032 / 2033
+
+Apr, Sep
+
+−21.2%
+
+Nebius
+
+$3.45bn
+
+0.5% 2030
+
+Jan-Aug
+
++8.8%
+
+Moderna
+
+$3.0bn
+
+0% 2032
+
+Jan-Aug
+
++751%
+
+IREN
+
+$3.0bn
+
+1.0% 2033
+
+Jan-Aug
+
+−62.6%
+
+Robinhood
+
+$2.2bn
+
+0% 2029
+
+Jun
+
+−36.3%
+
+Xcel Energy
+
+$2.2bn
+
+2.625% Dec 2027
+
+Nov
+
++8.0%
+
+Southern Company
+
+$1.9bn
+
+3.5% 2029
+
+Jan-Aug
+
++7.9%
+
+Sources: Amazon and Xcel Energy pricing releases (Form 8-K via SEC EDGAR); Alphabet, Meta and CoreWeave from Andra Markets
+2026-266, 2026-228 and 2026-239; Nebius, Moderna, IREN, Robinhood and Southern from Mirabaud’s list of the largest issues to 31
+August (Nomura data). Share prices: Yahoo Finance, price only. Jan-Aug: priced by 31 August, month not given.
+
+XEL: 10%
+premium, 1 year
+
+The autumn brought a different borrower. Utilities, which must fund the power for data centres and
+dislike issuing shares, used convertibles as cheap bridges: Southern sold $1.9 billion at 3.5% earlier in
+the year, and in November Xcel Energy sold $2.2 billion at 2.625% due December 2027, convertible
+only 10% above the share price, to repay short-term debt; Spire, a gas distributor, followed with $450
+million at 3.75% on 30 November. Software and services companies used them to refinance and buy
+back stock: SS&C sold $1.05 billion at 2.75% to retire 5.5% notes due 2027, GoDaddy $2.2 billion at
+0.75% alongside a $750 million buyback, and Akamai, Dropbox, SentinelOne, Charles River and
+Guardant $500 million to $2.2 billion each. The utility deals are debt with an option attached; the AI
+deals were options with debt attached.
+
+Q4: software,
+labs, gas
+
+Exhibit C. Fourth-quarter pricings filed with the SEC
+
+Issuer
+
+Priced
+
+Size
+
+Coupon Due
+
+Premium
+
+Amazon
+
+1 Dec
+
+$13.0bn
+
+0.75% 2030
+
+30%
+
+Xcel Energy
+
+2 Nov
+
+$2.2bn
+
+2.625% 2027
+
+10%
+
+Akamai (two series)
+
+9 Nov
+
+$2.2bn
+
+1.00% 2028 / 2031
+
+40% / 27.5%
+
+GoDaddy (two series)
+
+7 Dec
+
+$2.2bn
+
+0.75% 2032 / 2033
+
+25% / 20%
+
+SentinelOne
+
+13 Oct
+
+$1.25bn
+
+0% 2031
+
+30%
+
+SS&C Technologies
+
+4 Nov
+
+$1.05bn
+
+2.75% 2031
+
+25%
+
+Charles River Laboratories
+
+8 Dec
+
+$1.0bn
+
+0.50% 2032
+
+32.5%
+
+Spire
+
+30 Nov
+
+$0.45bn
+
+3.75% 2029
+
+15%
+
+Sources: company pricing releases filed on Form 8-K, October to December 2026, via SEC EDGAR full-text search; sizes before options
+to purchase additional notes. Spire’s premium is Andra Markets arithmetic from its $98.12 conversion price and $85.32 close on 30
+November.
+
+3.0 The Returns
+Apr +10.5%;
+May +7.1%
+
+Up 25%, then the autumn
+
+Convertibles behave like their shares when the shares are near the conversion price, and this year’s
+shares were mostly AI. The SPDR Bloomberg Convertible fund, which tracks the ICE BofA index
+closely, returned 10.5% in April and 7.1% in May and was 24.9% up on 2 June, almost 15 points ahead
+of the S&P 500. The index itself, VXA0, had returned 13.6% to September. Then the AI reset of July,
+which cost the fund 5.5%, and the selling of October and November, 6.3% and 4.0%, took the gain
+down to 5.1% for the year to Tuesday, against 9.3% for the S&P 500 with dividends and 0.5% for high
+yield. The fourth quarter cost 8.3%, more than twice the S&P 500’s 3.1%: the convertible market is
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONVERTIBLE BONDS IN 2026
+
+3 OF 6
+
+Q4: −8.3%
+vs S&P −3.1%
+
+heavier in mid-sized growth companies and neoclouds than the index is. The bond floor did its job: the
+fund fell 15.8% from its June high while many of its underlying shares fell twice as far.
+Exhibit 3. Monthly total return of the SPDR Bloomberg Convertible Securities fund (CWB), 2026 (%; December
+to the 29th)
+
+Oct-Nov:
+−10.0%
+
++10.5%
+
+10.0%
+5.0%
+
++7.1%
++4.7%
++1.1%
+
++1.9%
+
++0.5%
+
+0.0%
+
+−0.1%
+
+−0.8%
+
+−2.9%
+
+−5.0%
+
+−4.0%
+
+−5.5%
+
+01
+
+02
+
+03
+
+04
+
+05
+
+06
+
+07
+
+−6.3%
+
+08
+
+09
+
+10
+
+11
+
+12
+
+Source: Yahoo Finance adjusted closes (dividends reinvested), month-ends 31 December 2025 to 29 December 2026. Andra Markets
+arithmetic. The ICE BofA US Convertible Index (VXA0) returned 4.6%, 1.7%, −2.5%, 10.5%, 6.1%, −0.4%, −5.3%, 0.6% and −1.6%
+from January to September (Calamos).
+
+busted: 36%
+of the market
+
+The fall has changed what the market holds. At the end of September, before the worst of the selling,
+Calamos counted 36% of US convertibles as ‘fixed-income alternatives’, bonds whose shares are so far
+below the conversion price that they trade on credit, against 30% in June, and only 22% as equity
+alternatives, against 32%. The average conversion premium of the index widened from 30.2% to
+34.2%. Four-fifths of the market has no credit rating. A busted convertible is an unrated bond with a
+low coupon, and the fourth quarter will have added to their number.
+
+4.0 Strategy and Its Peers
+855,000 BTC;
+equity 0.69x
+
+Convertibles that no longer convert
+
+Strategy, formerly MicroStrategy, built the bitcoin treasury model on convertibles: between 2020 and
+early 2025 it sold zero- and low-coupon notes convertible at prices that its rising shares made look
+modest. With bitcoin at $48,033 on Tuesday, 45.1% lower this year, and the shares at $62.61, every
+series is far out of the money: the conversion prices run from $149.77 to $672.40, 2.4 to 10.7 times the
+share price. The notes have become plain debt, $6.71 billion of it after Strategy bought back $1.5
+billion of its 2029 notes for $1.38 billion in May. Holders can demand repayment of $1.01 billion on
+15 September 2027 and of $4.90 billion more by September 2028. Strategy’s 855,000 bitcoin are worth
+$41.1 billion and its equity about $28.5 billion, 0.69 times the coins, a little better than the 0.68 of last
+week (Andra Markets 2026-297). It is covering the near maturities in dollars: its reserve held $3.64
+billion and its cash a further $1.14 billion on 27 December. Last week it sold $300 million of shares,
+used $242.6 million to buy back its STRC preferred and bought no bitcoin. The 2027 put is covered;
+the 2028 wall needs bitcoin, new shares or a refinancing.
+Exhibit D. Strategy’s convertible notes at 30 September 2026
+
+Notes
+
+Principal
+
+Coupon Holder put
+
+Conversion price
+
+× share price
+
+2028
+
+$1,010m
+
+0.625% 15 Sep 2027
+
+$183.19
+
+2.9x
+
+2030B
+
+$2,000m
+
+0% 1 Mar 2028
+
+$433.43
+
+6.9x
+
+2029
+
+$1,500m
+
+0% 1 Jun 2028
+
+$672.40
+
+10.7x
+
+2030A
+
+$800m
+
+0.625% 15 Sep 2028
+
+$149.77
+
+2.4x
+
+2031
+
+$604m
+
+0.875% 15 Sep 2028
+
+$232.72
+
+3.7x
+
+2032
+
+$800m
+
+2.25% 15 Jun 2029
+
+$204.33
+
+3.3x
+
+Total
+
+$6,714m
+
+$5,914m by Sep 2028
+
+MSTR $62.61
+
+Sources: Strategy Inc, Form 10-Q for the quarter to 30 September 2026 (convertible notes table) and Form 8-K of 28 December 2026
+(USD Reserve, share sales, STRC repurchases, 855,000 bitcoin); Yahoo Finance close of 29 December. × share price is the conversion
+price divided by $62.61.
+
+MARA: 15,133
+BTC
+for ≈ $1.0bn
+
+The peers are paying down rather than rolling over. MARA, the largest listed miner, sold 15,133
+bitcoin to retire about $1.0 billion of convertibles at a discount, has cut total debt by $1.4 billion, or
+37%, this year, and says it is keeping bitcoin to meet the puts on its remaining notes that become
+exercisable in 2027; its shares are down 47.2%. Metaplanet in Tokyo is down 60.5%, BitMine 53.0%
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONVERTIBLE BONDS IN 2026
+
+4 OF 6
+
+USD reserve
+$3.64bn
+
+and Strive 18.9%, and press tallies put most treasury companies below the value of their coins in midDecember. The convertible was the engine of the treasury model, and the engine has stopped; what
+remains is the debt, and how much of it the coins can repay.
+
+Metaplanet
+−60.5%
+
+Exhibit 4. Share price in 2026 to 29 December: convertible issuers in crypto and AI infrastructure (%)
+Amazon
+Ciena
+Nebius
+S&P 500
+Strive
+CoreWeave
+Robinhood
+Bitcoin
+MARA
+BitMine
+Coinbase
+Strategy
+Metaplanet
+IREN
+
++18.7%
++13.3%
++8.8%
++8.0%
+
+the coin
+−45.1%
+
+−18.9%
+−21.2%
+−36.3%
+−45.1%
+−47.2%
+−53.0%
+−57.4%
+−58.8%
+−60.5%
+−62.6%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
++20.0%
+
+Source: Yahoo Finance closes, 31 December 2025 to 29 December 2026, price only, local currency (Metaplanet in yen). Bitcoin is BTCUSD. Moderna (+751%) is left out of the scale. Andra Markets arithmetic.
+
+5.0 The Arbitrage Funds
+hedge funds:
+68% of US
+
+Two-thirds of the market, a weaker year
+
+The record supply found a buyer in convertible arbitrage: hedge funds that buy the bond, sell the shares
+short against it and earn the coupon, the short rebate and the volatility. They own 68% of US
+convertibles, BofA estimates, the highest share since 2004, against about 25% in 2017; in Asia the
+figure is 88% and in Europe outright investors still dominate. That demand is why $147 billion cleared
+in eight months on such generous terms for issuers. The strategy had a modest year. BarclayHedge’s
+convertible arbitrage index returned 4.55% to November, after 10.88% in 2025, with losses of 1.54%
+in September and 0.88% in October, and HFR’s HFRX index fell 1.52% in November ‘amid elevated
+volatility’. In 2005 and 2008 the same funds, then levered, became forced sellers. A market two-thirds
+owned by arbitrage capital is liquid on the way in and correlated on the way out.
+
+6.0 The 2027 Maturities
+2027: $103bn;
+2028: $115bn
+
+Barclay arb
++4.55% to Nov
+
+$103 billion falls due
+
+The bill for the boom arrives next year. Convertible redemptions are due to reach $103 billion
+worldwide in 2027 and $115 billion in 2028, on BofA’s data, and the growth is almost entirely in Asia;
+American redemptions are roughly flat. Most issuers will refinance with another convertible because
+the saving is large: Mirabaud models a single-A issuer paying 5.0% on five-year straight debt and 0.5%
+on a convertible, and a single-B paying 7.5% against 2.0%. The difficulty is the bonds whose shares
+have fallen. With a ten-year Treasury at 5.07% and the high-yield spread at 351 basis points, a busted
+0% convertible of a single-B company refinances near the 8.4% that the high-yield index yields, or
+with a new convertible whose premium has to be paid in dilution at a low share price. 2027 is the year
+the zero coupons are repaid in cash, and the issuers whose shares never recovered from 2022 are the
+ones to watch.
+
+A-rated: 0.5%
+vs 5.0% straight
+
+Exhibit 5. Global convertible redemptions by year ($ billions; 2026 is September to December only)
+
+the wave is
+Asian
+
+115
+
+120
+
+103
+
+100
+80
+60
+40
+20
+0
+
+12
+
+2026 (Sep-Dec)
+
+2027
+
+2028
+
+Source: BofA Global Research via Mirabaud Asset Management, as of 31 August 2026. Notional amounts due at final maturity; holder
+puts can bring repayment earlier.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONVERTIBLE BONDS IN 2026
+
+5 OF 6
+
+Exhibit E. The calendar for convertibles
+
+Date
+
+Event
+
+Why it matters
+
+Jan 2027
+
+Q4 issuance tallies; Calamos snapshot
+
+the final 2026 record
+
+Jan-Feb
+
+Q4 results of AI and crypto issuers
+
+whether busted bonds stay busted
+
+27 Jan
+
+FOMC
+
+funding costs for arbitrage and refinancing
+
+2027
+
+MARA puts exercisable
+
+cash or coins for the notes
+
+15 Sep 2027
+
+Strategy 2028 notes put, $1.01bn
+
+the first test of the treasury model
+
+Dec 2027
+
+Xcel 2.625% notes mature, $2.2bn
+
+a utility bridge to refinance
+
+Sources: Strategy 10-Q; MARA Q3 2026 shareholder letter; Xcel Energy pricing release; Federal Reserve. Other dates indicative.
+
+7.0 Our Reading
+prefer IG,
+balanced
+
+what would
+change it
+
+Own the bond, not the option
+
+2026 was the year companies discovered how much investors would pay for an option on AI: half of
+the new bonds pay nothing and the average premium is above 30%. The investors were paid in the
+spring and lost most of it in the autumn. From here we prefer the convertibles that are bonds first: the
+investment-grade issues of Amazon, the utilities and the profitable software companies, which pay a
+coupon, sit close enough to their conversion prices to rise with the shares, and will be repaid if they do
+not. We would avoid busted zero-coupon paper of unprofitable issuers, whose refinancing in 2027 and
+2028 will be expensive. Strategy’s 2028 notes, putable in September 2027 and covered more than four
+times by its dollars, are the exception: a short credit, not a bitcoin bet.
+Two things would change this. A recovery in AI shares would put the balanced bonds of 2026 back in
+the money, and the convertible index would again beat the S&P 500 on the way up, as it did in the first
+half. And a rise in bitcoin above $100,000 would revive the treasury model and its convertibles at once.
+Against both stands the crowding: the funds that took this year’s supply would sell together in a credit
+shock.
+
+reading: record supply, an option on ai sold at a full price. own
+investment-grade, balanced convertibles; avoid busted zero coupons;
+strategy’s 2027 put is a short credit, not a bitcoin bet
+Methodology and Source Notes
+Method. This report is based on the pricing releases of Amazon, Xcel Energy, Akamai, GoDaddy, SentinelOne, Dropbox, SS&C,
+Charles River, Cipher Digital, Snowflake, Spire, Insight and Guardant (Form 8-K exhibits via SEC EDGAR, read for the terms cited),
+Strategy Inc’s Form 10-Q for the third quarter and Form 8-K of 28 December 2026, and MARA’s third-quarter shareholder letter; fund
+returns are Yahoo Finance adjusted closes to 29 December 2026 (CWB, ICVT, HYG, ^SP500TR), share prices Yahoo Finance closes,
+price only, the high-yield spread the ICE BofA index from FRED, and the ten-year yield the US Treasury daily par yield curve.
+Secondary, not checked against the original: the US issuance series, VXA0 returns and market composition (Calamos, from ICE
+BofA, data to 30 September); the Nomura regional issuance, BofA use-of-proceeds, ownership and redemption data, the largest-deal
+list and the coupon-saving model (Mirabaud Asset Management, Q4 2026); the BarclayHedge and HFR hedge-fund index returns;
+press tallies of treasury companies’ value against their coins; and the ‘largest ordinary convertible’ claim (press reports citing
+Bloomberg). Strategy’s equity value uses 450.7 million shares from Andra Markets 2026-297 plus 4.87 million sold to 27 December.
+Figures for Alphabet, Meta and CoreWeave are carried from earlier library reports. Data as of 30 December 2026. Handwritten notes
+and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. SEC EDGAR (Amazon, Xcel Energy, Akamai, GoDaddy, SentinelOne, Dropbox, SS&C, Charles River, Cipher
+Digital, Snowflake, Spire, Strategy, MARA); Calamos; ICE BofA; Mirabaud Asset Management; Nomura; BofA Global Research;
+BarclayHedge; HFR; FRED; US Treasury; Yahoo Finance; Andra Markets 2026-222, 2026-228, 2026-229, 2026-239, 2026-266,
+2026-274 and 2026-297.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CONVERTIBLE BONDS IN 2026
+
+6 OF 6
+
+avoid: busted
+zero coupons

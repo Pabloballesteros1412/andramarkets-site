@@ -1,0 +1,919 @@
+Andra Markets · Global Markets Research
+Equities · Information Services
+
+Thematic Research
+
+Report No. 2026-491 · Wednesday, 30 December 2026
+
+Equity Research · RELX, Thomson Reuters, Wolters Kluwer, Gartner, Verisk and FactSet, closes of Tuesday 29
+December
+
+Information Services in 2026:
+The Agents Scared the Shares,
+Not the Customers
+The six companies that sell expert answers to lawyers, doctors, scientists, accountants,
+insurers and investors were sold in February on the fear that AI agents would give those
+answers away. Five of them then grew as fast as before, built agents of their own and
+bought back stock, and two now trade at or near their highs of the year. This report reads
+the fear, the products, growth, margins, the derating and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of RELX, Thomson Reuters, Wolters Kluwer,
+
+3 Feb:
+−10% to −21%
+
+Gartner, Verisk and FactSet closed on Tuesday 4.6% lower in 2026, against a gain of 8.0% for the S&P
+500, after a low of −33.5% on 14 May. The fall began on 3 February, when Anthropic’s legal plug-in
+for its Cowork agent took 10% to 21% off each of the six in a day. The businesses never showed the
+damage: RELX’s underlying growth is 7% this year and Legal’s 10%, Thomson Reuters’ organic
+growth reached 10% in the third quarter, Verisk’s 7.4% and FactSet’s subscriptions 7.0%. Each now
+sells its own agents, built on content the labs cannot copy. The exception is Gartner, whose contract
+value grew 2.5% and whose shares are down 29.9%. Since 30 September RELX has risen 34.7% and
+Wolters Kluwer 44.3%. The fear was right about the threat and wrong about the timing: we prefer
+RELX and FactSet, and Gartner at 12.6 times earnings as the contrarian.
+Six, 2026, equal weight
+
+3 February, one day
+
+−4.6%
+
+−10% to −21% +10%
+
++44.3%
+
+YTD to 29 Dec; low
+−33.5% on 14 May
+
+Gartner −20.9%, Thomson
+Reuters −15.7%
+
+Wolters Kluwer; RELX
++34.7%, Gartner −5.2%
+
+1.0 A Year Priced on One Tuesday
+basket low
+66.5, 14 May
+
+RELX Legal, 9M
+
+underlying; group +7%
+
+RELX at a
+2026 high
+
+Since 30 September
+
+Down a third by May
+
+The six were already 13% lower on 2 February, after a weak January; then the market met the plug-ins.
+Anthropic’s legal plug-in for Claude Cowork, released on 30 January, was a few connectors and
+workflow templates, but on 3 February Gartner fell 20.9%, Thomson Reuters 15.7% in New York,
+RELX 14.4% in London, Wolters Kluwer 12.7%, FactSet 10.5% and Verisk 10.1%, while the S&P 500
+lost 0.8% (Andra Markets 2026-185 and 2026-419). The argument was the one our software report
+described: if an agent can read the case law, the filing or the medical literature, the customer needs
+fewer licences. It kept being renewed. Anthropic launched Claude for Legal on 12 May, and by 14 May
+the basket was 33.5% down on the year, 43 points behind the S&P 500. Gartner and Thomson Reuters
+bottomed on 22 June, at half and 58% of their opening prices. The recovery came in two steps: a
+rotation back into software in the summer, and a fourth quarter in which the European pair rose by a
+third or more while Gartner kept falling. RELX and Wolters Kluwer end the year about level with the
+STOXX Europe 600, up 11.7%; the four American companies trail the S&P 500 by between one and
+38 points, and the further a company’s product resembles a chatbot’s answer, the further it trails.
+Exhibit 1 shows the path.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+six −4.6%
+S&P 500 +8.0%
+
+INFORMATION SERVICES IN 2026
+
+1 OF 6
+
+Gartner −50.2%
+at 22 Jun
+
+Exhibit 1. The six in 2026 (31 December 2025 = 100), with the equal-weighted basket minus the S&P 500 below
+(points)
+RELX (R1) 111
+
+WKL (R1) 111
+
+FDS (R1) 107
+
+VRSK (R1) 96
+
+TRI (R1) 77
+
+RELX 111,
+Wolters 111
+
+IT (R1) 70
+120
+
+3 Feb: plug-ins
+
+111
+107
+
+100
+
+96
+
+80
+77
+70
+60
+0
+
+Six, equal weight, minus S&P 500 (pts)
+
+−43 pts,
+14 May
+
+−20
+−40
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, local currency (RELX in London, Wolters Kluwer in Amsterdam, carried forward on US trading
+days; TRI Thomson Reuters, IT Gartner). Lower panel: equal-weighted six minus the S&P 500, points. Andra Markets arithmetic.
+
+Exhibit 2. Change in share price on Tuesday 3 February 2026 (%)
+Gartner
+
+a day that
+set the year
+
+−20.9%
+−15.7%
+
+Thomson Reuters
+
+−14.4%
+
+RELX
+
+−12.7%
+
+Wolters Kluwer
+FactSet
+
+−10.5%
+
+Verisk
+
+−10.1%
+−4.6%
+
+iShares software ETF (IGV)
+
+−0.8%
+
+S&P 500
+−20.0%
+
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
+Source: Yahoo Finance closes, 2 and 3 February 2026 (RELX in London, Wolters Kluwer in Amsterdam, Thomson Reuters on Nasdaq;
+−15.8% in Toronto). Andra Markets arithmetic.
+
+2.0 The Labs Came for Legal
+
+And the incumbents built agents
+
+Exhibit A. What each company sells against the agents
+
+Company
+
+Own AI products
+
+Evidence in the latest results
+
+RELX
+
+Lexis+ with Protégé; LeapSpace; Scopus
+AI
+
+Legal +10%, ‘a further step up’; STM +6%
+
+Thomson
+Reuters
+
+CoCounsel Legal and Tax; Thomson legal
+model
+
+Big 3 +10% organic; Reuters +12% on AI
+licensing
+
+Wolters Kluwer
+
+UpToDate Expert AI; CCH Axcess agents;
+Libra
+
+> 95% US enterprise adoption; 400 firms; 17,000
+licences
+
+Gartner
+
+advice on AI spending and business cases
+
+contract value +2.5%; ‘a real uptick’ in AI work
+
+Verisk
+
+anti-fraud analytics; ‘AI-powered
+innovation’
+
+subscriptions +8.2%; adj. EBITDA margin 56.7%
+
+FactSet
+
+AI solutions for analysts
+
+AI a double-digit share of new ASV
+
+Sources: RELX interim results (23 July) and trading update (22 October), Thomson Reuters, Gartner, Verisk and FactSet results releases,
+all via SEC EDGAR; Wolters Kluwer nine-month trading update (4 November, via Yahoo Finance UK); Gartner’s comments from its call
+as reported by The Motley Fool; Thomson’s training cost from LawSites (secondary).
+
+Claude, Gemini,
+Astra, Copilot
+
+The threat was real and it grew all year. After Claude for Legal in May, Google launched Gemini
+Enterprise for Legal on 25 August, OpenAI Astra for Law on 17 September, Microsoft Copilot for
+Legal on 15 October and Amazon legal agents on 30 November, LawSites recorded in its review of the
+year on 29 December; Harvey raised money at $15.5 billion in September and Legora at $8.5 billion in
+October. The incumbents answered with agents of their own. RELX rebuilt Lexis+ around Protégé, its
+agentic legal assistant, and launched LeapSpace for researchers; Thomson Reuters rebuilt CoCounsel
+Legal on Anthropic’s agent toolkit and trained its own legal model, which it says cost under $450,000
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INFORMATION SERVICES IN 2026
+
+2 OF 6
+
+Harvey
+$15.5bn
+
+of computing in its final run; Wolters Kluwer reports more than 95% adoption of UpToDate Expert AI
+among its American enterprise customers. The labs need the content, and the content is licensed:
+Reuters’ organic growth of 12% in the third quarter came mainly from generative-AI licensing, and
+LSEG sells data to the same models (Andra Markets 2026-419).
+
+3.0 Growth Held, Except at Gartner
+TRI organic
++10%, Q3
+
+Five of six at 6% to 10%
+
+The numbers moved the wrong way for the bears. RELX’s underlying revenue grew 7% in nine
+months, with Risk up 8% and Legal 10%, ‘a further step up’; Thomson Reuters’ organic growth rose to
+10% in the third quarter and it now guides to 8.5% to 9.0% for 2026, without print; Wolters Kluwer’s
+organic growth picked up from 5% in the first half to 6% over nine months, with cloud software up
+15%; Verisk grew 7.4% on an organic constant-currency basis and FactSet’s subscription value 7.0%.
+Gartner is the one business where the fear shows. It sells research seats to technology and business
+executives, and its contract value rose only 2.5% to $5.3 billion; its finance chief said 4% by year-end
+was unlikely, and the shares fell 13.2% on the day of the results, 3 November. Gartner’s product is the
+most like a chatbot’s answer, and its customers are the ones cutting technology staff.
+
+Gartner CV
++2.5%
+
+Exhibit 3. Latest organic or underlying growth, by company and business (%)
++15.0%
+
+Wolters Kluwer cloud software (9M)
++10.0%
+
+RELX Legal (9M)
+
++10.0%
+
+Thomson Reuters Big 3 (Q3)
++7.4%
+
+Verisk (Q3, OCC)
+
++7.0%
+
+RELX group (9M)
+
++7.0%
+
+FactSet organic ASV (Nov)
+
++6.0%
+
+Wolters Kluwer group (9M)
+Gartner adjusted revenue (Q3)
+
++2.6%
+
+Gartner contract value (Sep)
+
++2.5%
+
+0.0%
+
+cloud and law
+lead; seats lag
+
++2.0%
+
++4.0%
+
++6.0%
+
++8.0%
+
++10.0% +12.0% +14.0% +16.0%
+
+Sources: RELX trading update (nine months to September, underlying); Wolters Kluwer nine-month update (organic); Thomson Reuters,
+Verisk and Gartner third-quarter releases; FactSet first fiscal quarter to November (organic ASV). Gartner adjusted revenue is FXneutral, excluding Digital Markets, sold in February.
+
+Exhibit 4. Gartner contract value, FX-neutral growth on a year earlier, second quarter of 2025 to third quarter
+of 2026 (%)
+5.0%
+
++4.9%
+
+a floor at 1%,
+then +2.5%
+
+4.0%
++3.0%
+
+3.0%
+
++2.5%
++1.7%
+
+2.0%
+1.0%
+0.0%
+
+Q2 2025
+
+Q3 2025
+
++1.0%
+
++1.0%
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Sources: Gartner quarterly results releases (Form 8-K, SEC EDGAR). The fourth quarter of 2025 was given as 1%. Contract value is the
+annual value of subscription research contracts; $5.3 billion in September 2026.
+
+4.0 Margins: Paying for the Agents
+TRI Legal
+49.0% → 46.6%
+
+Legal margins fell at Thomson
+
+Building agents costs money, and the margins show where. Thomson Reuters’ Legal Professionals
+margin fell to 46.6% from 49.0% on higher technology costs, its group margin slipped 30 basis points
+to 35.5% and the company signalled that operating leverage in 2027 may be reinvested in AI, sales and
+international expansion; the shares fell 9.9% on 3 November, the day of a quarter with 10% organic
+growth. Wolters Kluwer is raising product development to 12% to 13% of revenue this year while still
+guiding its margin up to about 28.0%. RELX has done the opposite of what the bears expected: its
+adjusted operating margin rose to 35.5% in the first half from 34.8%, because it uses AI to hold costs
+below revenue. Verisk’s margin rose to 56.7% and FactSet’s to 37.9%, helped by lower pay. The cost
+of the agents is real but small, and it buys growth that the seat model could not, as Exhibit 5 shows for
+Thomson Reuters.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INFORMATION SERVICES IN 2026
+
+3 OF 6
+
+Wolters R&D
+12-13% of sales
+
+Exhibit 5. Thomson Reuters adjusted EBITDA margin by segment, third quarter of 2025 and 2026 (%)
+
+Legal pays
+for CoCounsel
+
+Q3 2025
+
+Q3 2026
+
+49.0
+
+50.0
+
+46.6
+36.3
+
+40.0
+
+36.2
+
+35.8
+30.6
+
+30.0
+
+35.5
+
+30.2
+19.9
+
+20.0
+
+24.3
+
+10.0
+0.0
+
+Corporates
+
+Legal Professionals
+
+Tax, Audit & Accounting
+
+Reuters
+
+Total
+
+Source: Thomson Reuters third-quarter 2026 release (Form 6-K, SEC EDGAR); 2025 revised for the current presentation. Margins
+exclude fair-value adjustments to acquired deferred revenue.
+
+Exhibit B. Latest results
+
+Company (period)
+
+Revenue
+
+Growth*
+
+Margin
+
+RELX (H1; growth 9M)
+
+£4,871m
+
++7%
+
+35.5% op.
+
+Thomson Reuters (Q3)
+
+$1,833m
+
++10%
+
+35.5% EBITDA
+
+Wolters Kluwer (9M)
+
+n.a.
+
++6%
+
+29.4% op. (H1)
+
+Gartner (Q3)
+
+$1,505m
+
++2.6%
+
+24.2% EBITDA
+
+$3.59, +30% raised in November
+
+Verisk (Q3)
+
+$809m
+
++7.4%
+
+56.7% EBITDA
+
+$1.96, +14% EPS $7.45-7.75
+
+$643.8m
+
++6.1%
+
+37.9% op.
+
+FactSet (Q1 to Nov)
+
+Adj. EPS Guide
+68.6p, +11%† strong growth, reaffirmed
+$0.81, +14% organic 8.5-9.0%
+n.a. EPS up high single digits
+
+$5.25, +16% EPS $19.25-19.65
+
+Sources: RELX interim results and October trading update; Thomson Reuters, Gartner, Verisk and FactSet releases via SEC EDGAR;
+Wolters Kluwer nine-month update and, for its first-half margin, Simply Wall St (secondary). *Organic, underlying or OCC revenue
+growth. †Constant currency. Margins are adjusted; Gartner’s is adjusted EBITDA excluding divested businesses over revenue, Andra
+Markets arithmetic.
+
+5.0 The Fourth-Quarter Turn
+RELX 3,361p:
++67% from Feb
+
+Bought back in Europe
+
+Since the end of September the market has paid again for the European pair. RELX closed on Tuesday
+at 3,361p in London, its highest close of 2026, 67% above its February low and 34.7% higher in the
+quarter; in Amsterdam it is €40.28, from €39.92 on 23 December (Andra Markets 2026-409). Wolters
+Kluwer rose 44.3% to €97.74, close to its 2026 high, and said on 29 December that it had completed its
+€500 million buyback for the year and the purchase of AgileMD, a clinical AI company. Both kept
+buying their own shares through the fall: RELX is spending £2.25 billion this year, Gartner bought
+$1.7 billion in four quarters, cutting its diluted share count to 63.9 million from 75.0 million. The
+American pair did not share the turn: Thomson Reuters is up 5.0% since September and Gartner down
+5.2%, both after results that met growth targets and raised costs or missed on contract value.
+
+Wolters done:
+€500m buyback
+
+Exhibit 6. Change in share price since 30 September 2026, to the close of 29 December (%)
++44.3%
+
+Wolters Kluwer
++34.7%
+
+RELX
++28.0%
+
+Verisk
++14.8%
+
+FactSet
+Thomson Reuters
+
++5.0%
+
+STOXX Europe 600
+
++4.3%
+
+S&P 500
+Gartner
+
+−3.4%
+−5.2%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Source: Yahoo Finance daily closes, local currency; RELX in London (+37.3% in Amsterdam). Changes for 2026 as a whole are in
+Exhibit C. Andra Markets arithmetic.
+
+6.0 Valuation After the Derating
+Gartner 12.6x;
+FCF yield ≈ 10%
+
+From 12 to 28 times
+
+The year re-sorted the group by multiple. Verisk, the least exposed to agents because insurers build
+policies on its standard forms and loss data, trades at 28.3 times the midpoint of its 2026 guide;
+Thomson Reuters at 26.5 times trailing adjusted earnings and RELX at 25.2 times, multiples that again
+price steady growth. FactSet is on 15.9 times its fiscal 2027 guide, against the 16 times our ratings
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INFORMATION SERVICES IN 2026
+
+4 OF 6
+
+Europe up,
+Gartner down
+
+report gave it on 23 December (Andra Markets 2026-419), and Gartner on 12.6 times the $14 it guided
+to in August, which it raised again in November. At about $11.3 billion of market value and a free cash
+flow guide of $1.19 billion, Gartner yields roughly 10%, and it is using that cash to shrink. Wolters
+Kluwer is about 19 times its first-half earnings doubled, on an IFRS basis that understates its adjusted
+figure. The market now pays for proprietary data and punishes the seat, which is the right ranking, but
+the gap between Gartner and Verisk prices in a decline that Gartner’s numbers do not show.
+
+Verisk 28.3x
+the dearest
+
+Exhibit C. The six at the close of 29 December 2026
+
+Company
+
+Close
+
+2026
+
+From 2026 high EPS basis
+
+P/E
+
+RELX (London)
+
+3,361p
+
++11.3%
+
+0.0% trailing 12m adj., 133.6p
+
+25.2x
+
+Thomson Reuters
+
+$102.17
+
+−22.5%
+
+−21.7% trailing 12m adj., $3.85
+
+26.5x
+
+Wolters Kluwer
+
+€97.74
+
++10.6%
+
+−0.1% H1 IFRS × 2, €5.16
+
+≈ 18.9x
+
+Gartner
+
+$176.91
+
+−29.9%
+
+−28.7% 2026 guide (Aug), $14.00
+
+12.6x
+
+Verisk
+
+$214.82
+
+−4.0%
+
+−4.5% 2026 guide midpoint, $7.60
+
+28.3x
+
+FactSet
+
+$309.96
+
++6.8%
+
+−9.8% FY Aug 2027 guide, $19.45
+
+15.9x
+
+S&P 500
+
+7,393.40
+
++8.0%
+
+−5.4%
+
+Sources: Yahoo Finance closes; RELX FY2025 adjusted EPS of 128.5p and H1 figures from its interim results; Thomson Reuters Q4 2025
+($1.07) and nine-month 2026 ($2.78) adjusted EPS from its releases; Gartner’s August guide as reported by The Motley Fool via Yahoo
+Finance (secondary); Verisk and FactSet guidance from their releases; Wolters Kluwer H1 basic EPS of €2.58 from Simply Wall St
+(secondary). Andra Markets arithmetic.
+
+Exhibit 7. Price to earnings at the close of 29 December 2026 (times)
+30.0
+
+28.3
+
+26.5
+
+data costs
+more than seats
+
+25.2
+18.9
+
+20.0
+
+15.9
+12.6
+
+10.0
+
+0.0
+
+Verisk
+
+Thomson Reuters
+
+RELX
+
+Wolters Kluwer
+
+FactSet
+
+Gartner
+
+Sources: as Exhibit C. Bases differ: trailing adjusted earnings (RELX, Thomson Reuters), guidance (Gartner, Verisk, FactSet) and
+annualised first-half IFRS earnings (Wolters Kluwer).
+
+7.0 What Is New Since Our Earlier Reports
+IGV −8.1%
+→ −1.0%
+
+Three sessions and a review
+
+Our software report of 11 December (Andra Markets 2026-185) had the software ETF down 8.1% for
+the year; it closed on Tuesday at 104.66, down 1.0%, and the seat-priced companies have recovered
+with it. The ratings and index report of 24 December (2026-419) left FactSet at $303.12 and S&P
+Global at $468.76; they closed at $309.96 and $471.05. Since then Wolters Kluwer has finished its
+buyback and closed the AgileMD deal, RELX has made a new 2026 high and LawSites has counted
+five frontier-lab legal products launched this year. Our Dutch market report (2026-409) found the
+information groups dear after their rally; at 25 and 19 times we agree for RELX, less so for Wolters
+Kluwer. And unlike Chegg in our education report (2026-428), none of the six has yet lost revenue to a
+free answer.
+
+8.0 Three Cases for 2027, and Our Reading
+prefer RELX,
+FactSet
+
+Renewals decide it
+
+Next year will be decided at renewal time. Our central case, with half the weight, is that organic
+growth for the six stays between 6% and 8% while AI spending holds margins flat, which would leave
+the present ranking about right. We prefer RELX, whose legal and risk businesses are accelerating with
+the highest share of proprietary data, and FactSet, which is cheap for 7% subscription growth. Gartner
+is the contrarian choice: at 12.6 times and a 10% cash yield it needs only stable contract value. We are
+neutral on Wolters Kluwer after a 44% quarter and on Verisk at 28 times, and would wait on Thomson
+Reuters until its 2027 guide shows how much of its margin goes to AI. The weak case is a large law
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INFORMATION SERVICES IN 2026
+
+5 OF 6
+
+Gartner:
+the contrarian
+
+firm, hospital group or bank replacing a research licence with a lab’s agent, which would show first in
+renewals and in Gartner’s contract value.
+
+risks: renewals,
+licensing, rates
+
+The risks run both ways. Against us: a lab agent that reaches the same verified content through a
+licence, so that the incumbent becomes a wholesaler at lower margins; a law-firm or hospital budget
+squeezed by the labs’ own fees, which Gartner’s chief executive says many clients are paying for ‘no
+tangible benefits’; and the cost of the agents themselves, which Thomson Reuters has warned may
+absorb its operating leverage next year. For us: renewals so far, licensing income from the labs, which
+lifted Reuters this year, and buybacks that turn flat profits into rising earnings per share. The test is not
+whether AI can answer a legal question but whether a customer will pay less for the answer, and in
+2026 none of the six reported that it had.
+Exhibit D. Three cases for 2027
+
+Case
+
+Organic growth
+
+Odds What it takes
+
+Best placed
+
+Weak
+
+2-4%
+
+25% labs win renewals; seats cut
+
+Verisk (insurance data)
+
+Central
+
+6-8%
+
+50% agents sold on top of content
+
+RELX, FactSet
+
+Strong
+
+9-11%
+
+25% AI licensing and agent pricing add revenue
+
+Thomson Reuters, Gartner
+
+Source: Andra Markets estimates; growth is the six companies’ average organic revenue growth.
+
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+4 Jan to 22 Feb
+
+Wolters Kluwer €75m buyback mandate
+
+support after a 44% quarter
+
+Early Feb
+
+Thomson Reuters and Gartner Q4; 2027 guides
+
+AI costs; contract value
+
+Mid-Feb
+
+RELX full-year results
+
+Legal growth; 2027 buyback
+
+24 Feb
+
+Wolters Kluwer full-year results
+
+2027 guide and buyback
+
+Late Feb
+
+Verisk Q4
+
+2027 guide at 28 times
+
+Late Mar
+
+FactSet second fiscal quarter
+
+ASV against 5.0-6.5% guide
+
+Sources: Wolters Kluwer financial calendar (confirmed); other dates are the companies’ usual months and are not yet confirmed.
+
+reading: the agents scared the shares, not the customers. five of six
+grew 6-10%; prefer RELX and FactSet, Gartner as the contrarian at
+12.6x; neutral Wolters and Verisk
+Methodology and Source Notes
+Method. Company figures are from RELX’s interim results of 23 July and trading update of 22 October 2026, Thomson Reuters’
+third-quarter and 2025 releases, Gartner’s quarterly releases, Verisk’s third-quarter release and FactSet’s first-quarter fiscal 2027
+release, all on SEC EDGAR, and Wolters Kluwer’s nine-month trading update of 4 November as reprinted by Yahoo Finance UK.
+Secondary, not checked against the original: Wolters Kluwer’s first-half margin and EPS (Simply Wall St), its buyback and AgileMD
+completion (StockTitan and TradingView headlines), Gartner’s August EPS and cash flow guides and its call comments (The Motley
+Fool, via Yahoo Finance), Thomson Reuters’ 2027 investment comments (Morningstar) and the dates of the labs’ legal products,
+Harvey’s and Legora’s valuations and Thomson’s training cost (LawSites). Share prices are Yahoo Finance closes to 29 December
+2026, price only. Price to earnings uses different bases, as shown; the cases in Exhibit D are our judgement. Data as of 30 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. RELX, Thomson Reuters, Gartner, Verisk and FactSet (SEC EDGAR); Wolters Kluwer; Yahoo Finance; LawSites;
+The Motley Fool; Morningstar; Simply Wall St; Andra Markets 2026-185, 2026-331, 2026-409, 2026-419 and 2026-428.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+INFORMATION SERVICES IN 2026
+
+6 OF 6

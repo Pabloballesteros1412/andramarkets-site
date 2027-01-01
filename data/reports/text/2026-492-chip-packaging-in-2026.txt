@@ -1,0 +1,899 @@
+Andra Markets · Global Markets Research
+Equities · Semiconductors
+
+Thematic Research
+
+Report No. 2026-492 · Wednesday, 30 December 2026
+
+Equity Research · TSMC’s CoWoS, ASE, Amkor, BE Semiconductor, Advantest and Teradyne, closes of Tuesday 29
+December
+
+Chip Packaging and Test in
+2026: Sold Out, Then Sold Off
+The AI chip is no longer made only in the fab: it is stacked, bonded and tested after it, and
+the companies that do that work had their best year on record. Their shares doubled by
+June and gave back 40% by December. This report reads the capacity race, the results,
+hybrid bonding, the test boom and what the six are worth after the fall.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. An equal-weighted basket of TSMC, ASE, Amkor, BE Semiconductor (Besi),
++117.9% on
+22 June
+
+Advantest and Teradyne closed on Tuesday 30.2% higher in 2026, behind the Philadelphia
+semiconductor index at 36.0%, after standing 117.9% higher on 22 June. The fall has nothing to do
+with demand. TSMC is still short of CoWoS, the packaging every large AI accelerator needs, and is
+raising its price; ASE’s packaging and test sales rose 66.1% in November with its plants full; Besi’s
+orders rose 96.1% in the third quarter; Advantest raised its forecast for operating profit to ¥967 billion
+and says supply will stay short through 2027. The shares fell with the AI trade, in the chip routs of
+November, not on any result. Amkor is the exception, with sales flat on a year and its shares down
+23.4%. We prefer ASE and Advantest, the owners of the bottleneck; Besi is the long option on hybrid
+bonding; Amkor is cheap for a reason.
+Six, 2026, equal weight
+
+From the June peak
+
++30.2%
+
+−40.3%
+
+YTD to 29 Dec; +117.9%
+on 22 Jun
+
+basket; Amkor −67.7%
+from its high
+
+1.0 A Year in Two Halves
+basket peak
+217.9, 22 Jun
+
+ASE packaging and test,
+Nov
+
+Advantest operating
+
++66.1%
+
+¥967bn
+
+sales on a year; plants
+‘fully loaded’
+
+forecast to March 2027,
++93.7%
+
+demand still
+above supply
+
+profit
+
+Doubled by June, then down 40%
+
+The six had one market until June and another after it. By 22 June the basket had more than doubled,
+carried by Amkor and Besi, which were up 137% and 139%, and by Teradyne, which peaked on 30
+June at 2.5 times its opening price. Each had a share in the same story: AI accelerators are now several
+chips and eight to sixteen stacks of memory joined on one package, and the work of joining and testing
+them grows faster than the chips themselves. The second half priced the cost of the AI build-out
+instead. The chip index fell 11.4% in the week to 16 October (Andra Markets 2026-206), 12.2% on 5
+November and 17.1% in the week to 20 November, when Nvidia’s governance crisis and a reported
+accounting probe hit the whole chain (2026-135). The packaging and test six fell further than the
+index: they had risen further, and they are where capacity is added last and cut first if the cycle turns.
+Since 23 December, when our Taiwan report used ASE’s close, the index has lost 2.0%; ASE has
+gained 4.7% and TSMC 3.6%. The spread inside the group is wide: ASE has more than doubled on the
+year and Amkor has lost almost a quarter, although both package and test chips for the same AI
+customers. The difference, as the sections below show, is who owns the scarce capacity and who is still
+building it, and who is paid for it today rather than in two years’ time. On that test the year’s winners
+were the companies with the margins to show for it, and the losers those still asking investors to wait
+for theirs.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+six +30.2%
+SOX +36.0%
+
+CHIP PACKAGING AND TEST IN 2026
+
+1 OF 6
+
+SOX −12.2%,
+5 Nov
+
+Exhibit 1. The six in 2026 (31 December 2025 = 100), with the equal-weighted basket minus the Philadelphia
+semiconductor index below (points)
+ASE (R1) 208
+
+ADVANTEST (R1) 139
+
+TSMC (R1) 138
+
+TER (R1) 114
+
+BESI (R1) 106
+
+AMKR (R1) 77
+300
+
+22 Jun: the peak
+
+ASE 208,
+the only double
+
+208
+
+200
+
+139
+138
+114
+106
+
+100
+
+77
+
+Six, equal weight, minus SOX (pts)
+20
+
+ahead by 35
+in April
+
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes, local currency (TSMC and ASE in Taipei, Advantest in Tokyo, Besi in Amsterdam, carried forward on
+US trading days). Lower panel: equal-weighted six minus the PHLX semiconductor index (SOX) rebased, points. Andra Markets
+arithmetic.
+
+Exhibit 2. Change in share price in 2026 and from the 2026 high, to the close of 29 December (%)
+ASE, 2026
+Advantest, 2026
+TSMC, 2026
+SOX, 2026
+Teradyne, 2026
+Besi, 2026
+Amkor, 2026
+TSMC, from high
+ASE, from high
+SOX, from high
+Advantest, from high
+Teradyne, from high
+Besi, from high
+Amkor, from high
+
++107.6%
++38.5%
++38.1%
++36.0%
++13.8%
++6.4%
+
+five of six
+30% or more
+off the top
+
+−23.4%
+−17.2%
+−31.8%
+−34.2%
+−35.0%
+−54.5%
+−55.6%
+−67.7%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
+Source: Yahoo Finance daily closes, local currency; TSMC and ASE in Taipei (ADRs +12.7% and +91.6% in dollars). Highest closes:
+TSMC 6 Oct, ASE 12 Oct, Advantest 6 Oct, Teradyne 30 Jun, Besi and Amkor 22 Jun, SOX 22 Jun. Andra Markets arithmetic.
+
+2.0 The Bottleneck Is CoWoS
+up to +20%
+on price
+
+Capacity doubles, price rises
+
+Every leading AI accelerator, Nvidia’s and most custom chips, is built on TSMC’s CoWoS, which sets
+the logic and its memory side by side on a silicon interposer. It has been short for three years and still
+is. TSMC is weighing price rises of up to 20%, TrendForce and the Commercial Times reported in
+October; analysts they cite put its monthly capacity above 130,000 wafers this year with a target of
+200,000 in 2027, and Goldman Sachs expects 1.3 million wafers in 2026 and 2.7 million in 2027, up
+114%. The packages keep growing: TechInsights expects Nvidia’s Rubin Ultra, due in 2027, to carry
+two GPU dies and 16 HBM stacks on an interposer of about nine and a half reticles. TSMC cannot
+build it alone, and the overflow goes to ASE, its neighbour in Kaohsiung, and to Amkor, which
+packages for TSMC in Arizona. On 10 November TSMC’s board approved $40.93 billion of new
+investment, including advanced packaging, and on 17 December it announced a $22.6 billion fab in
+Texas. The bottleneck has moved from the lithography tool to the package, and the companies that own
+it are setting the price.
+
+16 HBM stacks
+on Rubin Ultra
+
+Exhibit 3. TSMC CoWoS capacity, Goldman Sachs estimates (thousand wafers a year)
+4,000
+
+3,480
+
+2,000
+
++114% in 2027
+
+2,730
+
+3,000
+
+1,275
+
+1,000
+0
+
+2026
+
+2027
+
+2028
+
+Source: Goldman Sachs estimates as reported by TrendForce, October 2026 (secondary). TSMC does not publish CoWoS capacity.
+TrendForce’s own sources put monthly capacity above 130,000 wafers in 2026 and 200,000 targeted in 2027.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP PACKAGING AND TEST IN 2026
+
+2 OF 6
+
+3.0 The Results: Records Across the Chain
+
+Five of six grew 50% or more
+
+Exhibit A. Latest results
+
+Revenue
+
+On a
+year
+
+TSMC (Q3)
+
+NT$1,494bn
+
++50.9%
+
+66.4% NT$29.43 $52.3-54.3bn; GM 65-67%
+
+ASE (Q3)
+
+NT$244.2bn
+
++44.8%
+
+22.1%
+
+ASE packaging and test
+(Q3)
+
+NT$151.5bn
+
++51.0%
+
+30.6%
+
+Amkor (Q3)
+
+$1,991m
+
++0.2%
+
+18.3%
+
+$0.76 $1.9-2.0bn; GM 18-19%
+
+Besi (Q3)
+
+€283.4m
+
++113.6%
+
+65.2%
+
+€1.33 flat ± 5%; GM 63-65%
+
+Advantest (H1 to Sep)
+
+¥845.2bn
+
++60.5%
+
+> 70% (Q2)
+
+Teradyne (Q3)
+
+$1,306m
+
++70%
+
+Company (period)
+
+Gross
+margin
+
+EPS Next quarter guide
+
+NT$5.84 +6-8% q/q; GM 23-24%
++11-13% q/q; GM +1-2 pts
+
+¥506.12 FY ¥1,863bn; op. ¥967bn
+$2.29* $1.25-1.35bn; EPS $1.952.25*
+
+Sources: TSMC, ASE, Amkor and Teradyne releases (Forms 6-K and 8-K, SEC EDGAR); Besi Q3 2026 press release; Advantest FY2026
+Q2 financial results and briefing notes (28 October). EPS diluted; *Teradyne non-GAAP. ASE’s packaging and test revenue includes
+intercompany sales.
+
+ASE Nov
++61.6%
+
+The results were the best these companies have reported. TSMC’s sales rose 50.9% in the third quarter
+at a 66.4% gross margin and it guided the fourth quarter to as much as $54.3 billion. ASE’s packaging
+and test sales rose 51.0% and its group sales 61.6% in November, from monthly figures filed on 9
+December; in its October filing it wrote that ‘market demand far exceeds supply and capacity remains
+fully loaded’, as our Taiwan report quoted (Andra Markets 2026-397), and it spent $2.1 billion on
+equipment in the third quarter alone, half of it on testing. Besi’s revenue more than doubled and
+Teradyne’s rose 70%. Amkor is the outlier: third-quarter sales were $1,991 million, against $1,987
+million a year earlier, because its largest customer group, phones, fell from 51% to 37% of revenue
+while computing rose from 19% to 26%. It has record computing sales and a margin that rose to 18.3%
+from 14.3%, but the market wanted AI growth and saw a phone packager in transition. The shares fell
+24.7% the day after its second-quarter results, on 28 July, despite record second-quarter sales.
+
+Amkor: phones
+51% → 37%
+
+Exhibit 4. Latest revenue growth on a year earlier (%)
++113.6%
+
+Besi (Q3)
++70.0%
+
+Teradyne (Q3)
+
++66.1%
+
+ASE packaging and test (Nov)
+
++61.6%
+
+ASE group (Nov)
+
++60.5%
+
+Advantest (H1)
+
++51.0%
+
+ASE packaging and test (Q3)
+
++50.9%
+
+TSMC (Q3)
+Amkor (Q3)
+
++0.2%
+
+0.0%
+
++20.0%
+
++40.0%
+
++60.0%
+
++80.0%
+
++100.0%
+
++120.0%
+
+Sources: as Exhibit A; ASE November from its monthly revenue filing (Form 6-K, 9 December). Local currency.
+
+4.0 ASE Turns Demand Into Margin
+ATM margin
+22.6% → 30.6%
+
+And Amkor does less
+
+The two independent packagers had the same customers and different years. ASE’s packaging and test
+gross margin rose from 22.6% a year earlier to 30.6% in the third quarter, its operating margin to
+20.0%, and it guides another one to two points higher for the fourth quarter; net profit rose 148%. Its
+leading-edge work, CoWoS-like packaging taken on from TSMC and the final test of AI chips, is
+priced as scarce capacity. Amkor’s margin rose too, to 18.3%, but from a lower base and on flat sales,
+and it will spend about $2.5 billion this year, a year’s EBITDA and more, much of it on the Arizona
+plant that will package TSMC’s American output. The market rewards the margin it can see now, and
+ASE’s shares more than doubled while Amkor’s fell by a quarter. If Amkor’s Arizona plant fills in
+2027 and its computing share keeps rising, the gap could narrow quickly; until then it is a bet on
+execution, and ASE is a bet on a shortage that is already in the numbers.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP PACKAGING AND TEST IN 2026
+
+3 OF 6
+
+Amkor alone
+flat
+
+Exhibit 5. ASE packaging and test (ATM) gross margin by quarter (%)
+
++8 points
+in a year
+
+30.6
+
+30.0
+22.6
+
+21.9
+
+22.6
+
+Q1 25
+
+Q2 25
+
+Q3 25
+
+26.3
+
+26.0
+
+27.3
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+20.0
+10.0
+0.0
+
+Q3 26
+
+Source: ASE Technology third-quarter 2026 results presentation (Form 6-K, SEC EDGAR, 29 October). The fourth-quarter guide is a rise
+of 1 to 2 percentage points on the third quarter.
+
+5.0 Hybrid Bonding: Besi’s Long Option
+orders +96.1%;
+215 systems
+
+Besi makes the machines that place dies on wafers and on each other, and it leads in hybrid bonding,
+which joins copper to copper without solder bumps and lets chips and memory stack closer. Thirdquarter orders rose 96.1% to €342.6 million, above the €298 million analysts expected; hybrid bonding
+orders so far this year are more than double all of 2025, from 23 customers, with cumulative demand
+above 215 systems; and the net margin reached 37.8%. Yet the shares are 55.6% below their June high,
+for two reasons. Memory makers have kept lower stacks, built with thermal compression bonding, in
+current HBM for longer than expected, as Besi itself says, which delays hybrid bonding in memory,
+and analysts suggested in the autumn that ASML might enter the market. Besi answered that it does not
+see ASML as a competitor and that the two work together. The orders say the technology is coming;
+the price says investors want to see it in memory first.
+
+6.0 Test: More Time per Chip
+SoC tester
+market ≈
+$11.5bn
+
+Orders up, shares halved
+
+Advantest guides higher again
+
+Testing is the quietest part of the boom and among the most profitable. Each new AI chip takes far
+longer to test than the last; Nomura estimates Nvidia’s Blackwell at three to four times Hopper’s test
+time and Rubin at up to seven times. Advantest, which sells most of the testers for these chips, raised
+its forecast for the year to March 2027 on 28 October to sales of ¥1,863 billion and operating profit of
+¥967 billion, a 51.9% margin; its gross margin passed 70% in the second quarter. It calls this a
+‘megacycle’, expects the SoC tester market to reach about $11.5 billion this year, already builds more
+than 5,000 systems a year and will reach 10,000 well ahead of plan, and expects supply to stay short in
+2027. Its shares still fell 15.0% on 15 October and 12.9% on 25 November. Teradyne, which tests more
+memory and custom chips, reported 70% growth in the third quarter, but the shares fell 19.4% on 29
+April when it guided its second quarter below a record first, and are 54.5% below their June high. Test
+is also where a slowdown would show first, since testers are bought as capacity ahead of each chip’s
+ramp.
+
+7.0 Valuation After the Fall
+
+From 12 to 39 times
+
+Exhibit B. The six at the close of 29 December 2026
+
+Company
+
+Besi −55.6%
+from June
+
+Close
+
+2026
+
+Since 30 Sep EPS basis
+
+P/E
+
+TSMC (Taipei)
+
+NT$2,140
+
++38.1%
+
+−13.7% Q3 × 4, NT$117.7
+
+18.2x
+
+ASE (Taipei)
+
+NT$520
+
++107.6%
+
+−26.0% Q3 × 4, NT$23.36
+
+22.3x
+
+Amkor
+
+$30.24
+
+−23.4%
+
+−42.3% 2026 with Q4 guide, $2.49
+
+12.1x
+
+Besi (Amsterdam)
+
+€142.25
+
++6.4%
+
+−25.8% trailing 12m, €3.63
+
+39.2x
+
+Advantest (Tokyo)
+
+¥27,200
+
++38.5%
+
+−20.6% FY Mar 2027 forecast, ¥1,027
+
+26.5x
+
+Teradyne
+
+$220.31
+
++13.8%
+
+−45.0% trailing 12m non-GAAP, $9.12
+
+24.2x
+
+PHLX semiconductor index
+
+9,634.80
+
++36.0%
+
+−23.7%
+
+Sources: Yahoo Finance closes; EPS from the companies’ releases (Amkor Q1 $0.33, Q2 $0.70, Q3 $0.76 and the $0.70 midpoint of its Q4
+guide; Besi Q4 2025 to Q3 2026 €0.54, €0.65, €1.11, €1.33; Teradyne Q4 2025 to Q3 2026 $1.80, $2.56, $2.47, $2.29; Advantest’s
+forecast basic EPS). Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP PACKAGING AND TEST IN 2026
+
+4 OF 6
+
+Teradyne −19.4%
+on 29 Apr
+
+Amkor 12.1x;
+Besi 39.2x
+
+The fall has left the bottleneck cheap. TSMC trades at 18.2 times its third-quarter earnings multiplied
+by four, at NT$2,140, 6.5% above the NT$2,010 of 11 December in our TSMC report (Andra Markets
+2026-184), and ASE at 22.3 times. Advantest is on 26.5 times its own forecast and Teradyne on 24.2
+times trailing earnings, both for companies growing 60% to 70%. Besi is the dearest at 39.2 times
+trailing earnings, but 26.7 times its third quarter annualised, and the orders point higher. Amkor is the
+cheapest at 12.1 times this year’s earnings, a discount for flat sales and heavy spending that its first full
+year of AI packaging in Arizona would have to close. On these numbers the market is pricing a turn in
+AI spending in 2027, not the shortages the companies describe.
+
+TSMC 18x
+the cheapest
+bottleneck
+
+Exhibit 6. Price to earnings at the close of 29 December 2026 (times)
+40.0
+
+growth of 50-70%
+at 18-26x
+
+39.2
+
+30.0
+
+26.5
+
+24.2
+
+22.3
+18.2
+
+20.0
+
+12.1
+
+10.0
+0.0
+
+Besi
+
+Advantest
+
+Teradyne
+
+ASE
+
+TSMC
+
+Amkor
+
+Sources: as Exhibit B. Bases differ: annualised third quarter (TSMC, ASE), 2026 with guidance (Amkor), trailing twelve months (Besi,
+Teradyne) and the company forecast (Advantest).
+
+8.0 What Is New Since Our Earlier Reports
+SOX +43.0%
+→ +36.0%
+
+Levels updated to 29 December
+
+Our equipment report used the close of 21 December (Andra Markets 2026-296), when the chip index
+was 43.0% higher on the year; it has since lost 4.8% and is up 36.0%. Our Taiwan report (2026-397)
+had ASE up 98.2% at NT$496.5 on 23 December; it is NT$520 and up 107.6%. Our TSMC report
+(2026-184) had the stock at NT$2,010 on 11 December; it is NT$2,140. Since those reports TSMC has
+announced its Texas fab and ASE filed its November sales. What we add is the packaging and test
+chain itself: the CoWoS shortage, the margin gap between ASE and Amkor, Besi’s hybrid bonding
+orders and Advantest’s upgrade. None of the six has reported a cancelled order; the fall since June is in
+the price investors pay for a dollar of AI demand, not in the demand itself.
+Exhibit E. Levels in our earlier reports and at the close of 29 December
+
+Report
+
+Level then
+
+Date
+
+29 Dec
+
+Change
+
+2026-296: PHLX semiconductor index
+
+10,125.62
+
+21 Dec
+
+9,634.80
+
+−4.8%
+
+2026-397: PHLX semiconductor index
+
+9,831.27
+
+23 Dec
+
+9,634.80
+
+−2.0%
+
+2026-397: ASE (Taipei)
+
+NT$496.5
+
+23 Dec
+
+NT$520
+
++4.7%
+
+2026-184: TSMC (Taipei)
+
+NT$2,010
+
+11 Dec
+
+NT$2,140
+
++6.5%
+
+Sources: Andra Markets 2026-184, 2026-296 and 2026-397; Yahoo Finance closes. Andra Markets arithmetic.
+
+9.0 Three Cases for 2027, and Our Reading
+prefer ASE,
+Advantest
+
+risks: capex,
+export rules,
+TSMC in-house
+
+Capacity or cycle
+
+Since our earlier reports the six have kept falling with the index while the evidence of shortage has
+grown: ASE’s November sales, TSMC’s price rise, Advantest’s second upgrade and Besi’s orders. Our
+central case, with half the weight, is that the hyperscalers’ 2027 spending plans hold, CoWoS capacity
+roughly doubles and still sells out, and packaging and test sales grow 25% to 35%. We prefer ASE and
+Advantest, which own the scarce capacity and show it in their margins, and hold TSMC as the cheapest
+share in the chain. Besi is the long option on hybrid bonding in memory; Teradyne is fairly priced;
+Amkor needs its computing sales to outgrow the fall in phones. The weak case is a pause in AI
+spending, which would hit test and bonding orders first, as in the autumn sell-offs, and leave Amkor
+and Besi most exposed.
+The risks are concentrated. The first is the customers’ spending: almost all of the growth comes from a
+few cloud companies and Nvidia, and the autumn showed how quickly the market prices a pause. The
+second is policy: the export bill the House passed on 21 December (Andra Markets 2026-296) leaves
+the list of covered tools to the Commerce Department, and Advantest sells into China, where its sales
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP PACKAGING AND TEST IN 2026
+
+5 OF 6
+
+risk: an AI
+capex pause
+
+of both kinds of tester rose in the second quarter. The third is TSMC itself, which keeps the most
+profitable packaging in-house and could take back work from ASE and Amkor once its own capacity
+catches up. The fourth is the yen, at 162.6 to the dollar, which flatters Advantest’s profits in yen. None
+of these is in the results yet; all of them are in the prices. Against them stand the customers’ own plans:
+the cloud companies’ spending guides for 2027, the memory makers’ sold-out HBM and TSMC’s new
+fabs, each of which needs more packaging and more test than the last generation. We would buy the
+shortage, and size each holding for the chance that the market is right about the cycle a year early.
+Exhibit C. Three cases for 2027
+
+Case
+
+Sales growth
+
+Odds What it takes
+
+Best placed
+
+Weak
+
+0-10%
+
+25% AI capex pause; orders cut
+
+TSMC (lowest multiple)
+
+Central
+
+25-35%
+
+50% CoWoS doubles and sells out
+
+ASE, Advantest
+
+Strong
+
+40%+
+
+25% hybrid bonding enters HBM
+
+Besi, Teradyne
+
+Source: Andra Markets estimates; growth is the six companies’ average sales growth in 2027.
+
+Exhibit D. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Early Jan
+
+TSMC and ASE December sales
+
+Q4 against guidance
+
+Mid-Jan
+
+TSMC Q4 results; 2027 capital spending
+
+CoWoS capacity, packaging spend
+
+Late Jan
+
+Teradyne, Advantest, Amkor Q4
+
+test orders; 2027 tester market
+
+Late Jan
+
+Besi Q4 orders
+
+hybrid bonding in memory
+
+Feb
+
+Nvidia results
+
+Rubin ramp and its packages
+
+Feb
+
+Advantest and Besi buyback progress
+
+support after the fall
+
+Mar
+
+SEMI equipment and packaging data
+
+test and assembly tool spending
+
+Mar
+
+Nvidia GTC conference
+
+Rubin Ultra package and HBM stacks
+
+Sources: the companies’ usual reporting months; dates are not yet confirmed.
+
+reading: demand did not break, the shares did. the bottleneck is the
+package; prefer ASE and Advantest, hold TSMC, Besi the hybridbonding option, Amkor cheap for a reason
+Methodology and Source Notes
+Method. Company figures are from TSMC’s and ASE’s third-quarter results and monthly revenue filings (Form 6-K), Amkor’s and
+Teradyne’s results releases (Form 8-K), all on SEC EDGAR, Besi’s third-quarter press release and Advantest’s FY2026 second-quarter
+results and briefing notes, from the companies’ websites. Secondary, not checked against the original: CoWoS capacity and the price
+rise (TrendForce, Commercial Times and Goldman Sachs estimates via TrendForce), Rubin Ultra’s package (TechInsights), test-time
+multiples (Nomura via Seoul Economic Daily), analysts’ Besi order expectations (Visible Alpha via Reuters) and the causes of the
+November sell-offs (our earlier reports). Share prices are Yahoo Finance closes to 29 December 2026, price only. Price to earnings
+uses different bases, as shown; the cases in Exhibit C are our judgement. The basket in Exhibit 1 weights the six equally in local
+currency and is not rebalanced; Taipei, Tokyo and Amsterdam closes are carried forward on days those markets were shut and New
+York was open. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. TSMC, ASE, Amkor and Teradyne (SEC EDGAR); BE Semiconductor Industries; Advantest; Yahoo Finance;
+TrendForce; TechInsights; Reuters; Andra Markets 2026-135, 2026-184, 2026-206, 2026-296 and 2026-397.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHIP PACKAGING AND TEST IN 2026
+
+6 OF 6

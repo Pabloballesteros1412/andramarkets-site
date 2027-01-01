@@ -1,0 +1,1070 @@
+Andra Markets · Global Markets Research
+North American Equities · Midstream
+
+Thematic Research
+
+Report No. 2026-477 · Wednesday, 30 December 2026
+
+Sector Review · Gas demand from LNG and data centres, new pipelines, dividends, leverage and valuation
+
+North American Pipelines in
+2026: Gas for Power Paid the
+Toll Roads
+The pipeline companies rose about a quarter this year, three times the S&P 500, while the
+ten-year Treasury yield climbed to 5.07%. The market stopped pricing them as bonds and
+started pricing the gas they will carry to LNG terminals and data centres. This report
+covers Enbridge, TC Energy, Kinder Morgan, Williams, Energy Transfer, Enterprise
+Products and ONEOK.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The pipelines had the year the power producers were promised. Six of the seven
+
+10-year
+4.18 → 5.07%
+
+companies here rose between 18.1% and 29.8% to Tuesday’s close, against 8.0% for the S&P 500, and
+three of them are within 3% of their 2026 highs; only Enbridge, the most bond-like, lagged, up 3.8% in
+New York. They did it with the ten-year yield up from 4.18% to 5.07%, which should have hurt
+income stocks. The reason is volume. US LNG exports averaged 17.3 Bcf/d in the first nine months,
+21% more than in 2025, gas burned for power hit a record in the third quarter, and the companies
+sanctioned new pipes for both: Kinder Morgan’s backlog rose $4.7 billion in a quarter to $14.4 billion.
+Pipelines are being valued as growth businesses again, which leaves less room in the price. We prefer
+Kinder Morgan and Enterprise, and Enbridge for income.
+Pipeline shares, median of
+the seven, 2026
+
+US LNG exports, Jan–Sep
+(EIA)
+
+Kinder Morgan backlog,
+30 Sep
+
+US 10-year Treasury, 29
+Dec
+
++23.9%
+
+17.3 Bcf/d
+
+$14.4bn
+
+5.07%
+
+S&P 500 +8.0%; Alerian
+MLP fund +9.9%
+
++21% on 2025; power
+burn +4.2%
+
++$4.7bn in a quarter;
+$13.2bn of it gas
+
+4.18% at end-2025; ET
+yields 7.0%
+
++18 to +30%
+S&P +8.0%
+
+growth now
+in the price
+
+Exhibit 1. TC Energy, Kinder Morgan, Williams, Enbridge, the Alerian MLP fund and the S&P 500 in 2026 (31
+December 2025 = 100); US ten-year Treasury yield below (%)
+S&P 500 108
+
+AMLP 110
+
+TC ENERGY 125
+
+KINDER MORGAN 124
+
+WILLIAMS 124
+
+ENBRIDGE 104
+130
+125
+124
+
+120
+110
+110
+108
+104
+
+100
+
+US 10-year Treasury yield (%)
+4.00
+
+10-year 5.31%,
+5 Oct
+
+2.00
+0.00
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes, 31 December 2025 to 29 December 2026, price only, New York listings in US dollars; AMLP is the
+Alerian MLP ETF. Lower panel: US Treasury daily par yield curve, ten-year constant maturity (home.treasury.gov), carried forward on
+bond-market holidays.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN PIPELINES IN 2026
+
+1 OF 6
+
+May peak, then
+yields bit
+
+1.0 The Year in the Shares
+ONEOK +29.8%,
+TC +25.4%
+
+Growth stocks with a coupon
+
+Pipelines are supposed to behave like bonds, and this year they did not. The ten-year Treasury yield
+rose 89 basis points to 5.07%, peaking at 5.31% on 5 October, and the companies that pay the steadiest
+dividends in North America rose anyway. ONEOK gained 29.8%, TC Energy 25.4% in New York
+(31.7% in Toronto), Kinder Morgan 24.0%, Williams 23.9%, Enterprise Products 20.0% and Energy
+Transfer 18.1%. Since our gas report (Andra Markets 2026-417), which used the closes of 23
+December, Kinder Morgan and Williams have added about another point each, to $34.10 and $74.47.
+Enbridge is the exception: up 8.9% in Canadian dollars and 3.8% in US dollars, it peaked on 24 July
+and fell 14.5% in New York as yields rose and it sold C$3.0 billion of new shares in September to fund
+the Tallgrass purchase. The best performer in the wider group was Targa, up 73.5%, a Permian gas
+processor. The market paid for gas volume and growth, not for the yield.
+
+Enbridge
+−14.5% from high
+
+Exhibit 2. Change in share price in 2026 to 29 December: pipeline companies, the energy and MLP funds and the S&P
+500 (%)
++73.5%
+
+Targa Resources
+Cheniere
+XLE energy fund
+South Bow
+TC Energy (C$)
+ONEOK
+TC Energy
+Kinder Morgan
+Williams
+Enterprise Products
+Energy Transfer
+S&P/TSX composite
+MPLX
+Alerian MLP fund
+Enbridge (C$)
+S&P 500
+DT Midstream
+Enbridge
+
++63.7%
++41.2%
+
+the seven:
++3.8 to +29.8%
+
++35.0%
++31.7%
++29.8%
++25.4%
++24.0%
++23.9%
++20.0%
++18.1%
++12.0%
++11.3%
++9.9%
++8.9%
++8.0%
++6.7%
++3.8%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
++60.0%
+
++70.0%
+
++80.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only; US dollar listings except where marked (C$,
+Toronto). XLE is the Energy Select Sector SPDR, AMLP the Alerian MLP ETF. Andra Markets arithmetic.
+
+2.0 Where the Gas Goes
+LNG +3.0 Bcf/d
+in a year
+
+LNG first, power second
+
+The demand that filled the pipes came from two places. LNG exports averaged 17.3 Bcf/d in the first
+nine months of 2026, 3.0 Bcf/d more than a year earlier, as Plaquemines and the Corpus Christi
+midscale trains ramped up; feedgas reached about 20 Bcf/d in December (2026-417). Gas burned for
+power averaged 38.4 Bcf/d over the same months, 4.2% more, and 47.8 Bcf/d in the third quarter,
+6.3% above 2025, on a hot summer and data centres (2026-189). Dry production rose 4.7 Bcf/d to
+112.2, so supply kept up and Henry Hub fell: the January contract expired on Tuesday at $3.08, down
+from $3.54 on 23 December, and February trades at $2.77. That is the point for pipelines. They are
+paid by the volume and the contract, not by the price, and cheap gas makes more of it flow into
+turbines and export terminals. A glut that hurts the producers fills the pipes.
+
+Q3 power burn
+47.8 Bcf/d
+
+Exhibit 3. US LNG exports and gas burned for electric power, January to September of each year (Bcf/d)
+LNG exports
+40.0
+
+LNG +50% on
+2023
+
+Power burn
+37.9
+
+36.4
+
+38.4
+
+36.8
+
+30.0
+20.0
+
+17.3
+
+14.3
+
+11.7
+
+11.5
+
+10.0
+0.0
+
+2023
+
+2024
+
+2025
+
+2026
+
+Source: US Energy Information Administration, monthly series N9133US2 (LNG exports) and N3045US2 (deliveries to electric power
+consumers), converted to Bcf/d; data to September 2026, downloaded for Andra Markets 2026-417. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN PIPELINES IN 2026
+
+2 OF 6
+
+Exhibit A. Gas volumes on the main systems, third quarter of 2026 against a year earlier
+
+System
+
+Company
+
+Q3 2026
+
+Q3 2025
+
+Change
+
+Transco
+
+Williams
+
+15.4 MMdth/d
+
+14.9
+
++3.4%
+
+Interstate gas transport
+
+Kinder Morgan
+
+49.3 TBtu/d
+
+47.9
+
++2.8%
+
+Texas intrastate
+
+Energy Transfer
+
+15.8 TBtu/d
+
+13.9
+
++13.7%
+
+Gas pipelines
+
+Enterprise
+
+22.7 TBtu/d
+
+21.0
+
++8%
+
+US gas pipelines
+
+TC Energy
+
+27.0 Bcf/d
+
+26.2
+
++3%
+
+Canadian deliveries / Mexico
+
+TC Energy
+
+24.3 / 3.7 Bcf/d
+
++6% / +8%
+
+Permian gas processing
+
+Enterprise
+
+4.6 Bcf/d
+
+record
+
+Sources: third-quarter 2026 releases and supplements of Williams (2 November), Kinder Morgan (21 October), Energy Transfer (3
+November), Enterprise (29 October) and TC Energy (6-K, 5 November). Enterprise and TC Energy year-earlier volumes are derived from
+the reported change.
+
+3.0 New Pipes for Data Centres
+>75% of KMI
+backlog: power
+
+Contracts first, steel later
+
+What is new this year is who signs the contracts. More than 75% of Kinder Morgan’s $14.4 billion
+backlog serves power plants and local gas utilities, and in the third quarter it added the
+Southeast Connector, 2.6 Bcf/d for Southeastern utilities from 2030, and the NGPL Permian Link, 2.8
+Bcf/d over 434 miles for an A-rated hyperscaler. TC Energy has sanctioned about C$6 billion of
+projects this year at about 6.5 times EBITDA, among them the 1.4 Bcf/d Crossroads expansion to
+serve data centres, and sees demand on its Alberta system rising from 14.4 to about 18 Bcf/d by 2031.
+Williams went further and builds the power itself: five projects totalling about 2.6 gigawatts for data
+centres in Ohio and Utah, the first of which entered service in July. It sold a minority stake in them for
+$5.34 billion of committed capital. These pipes take four years to build, so the volumes arrive in 2029–
+30 while the shares have paid for them now.
+
+Williams builds
+2.6 GW itself
+
+Exhibit B. Gas pipeline and power projects sanctioned or advanced in 2026
+
+Project
+
+Company
+
+Size
+
+Cost In service
+
+Southeast Connector
+
+Kinder Morgan
+
+2.6 Bcf/d
+
+$3.1bn* Q4 2030
+
+utilities, power
+
+NGPL Permian Link
+
+Kinder Morgan
+
+2.8 Bcf/d
+
+≈ $4.2bn Q3 2030
+
+hyperscaler
+power
+
+Southeast Supply
+Enhancement
+
+Williams
+
+1.6 Bcf/d
+
+from Q3 2027
+
+Southeast utilities
+
+Power innovation (5 sites)
+
+Williams
+
+2.6 GW
+
+2026–28
+
+data centres
+
+South Mississippi Pipeline
+
+Energy
+Transfer
+
+1.2 Bcf/d
+
+Crossroads Expansion
+
+TC Energy
+
+1.4 Bcf/d US$1.8bn 2030
+
+Coastal GasLink Phase 2
+
+TC Energy
+
++2.0
+Bcf/d
+
+Customer
+
+$1.6bn 2030
+
+utilities, power
+data centres
+
+C$4.9bn with LNG Canada
+2
+
+LNG export
+
+Sources: Kinder Morgan (8-K, 21 October), Williams (8-K and 10-Q, 2–3 November), Energy Transfer (8-K, 3 November), TC Energy (6Ks, 5 and 16 November). *Kinder Morgan’s share. Costs are blank where the company has not published one.
+
+4.0 Results and Guidance
+ET +31%,
++19% ex Sunoco
+
+Every one raised or reaffirmed
+
+Third-quarter results were good and the guidance went up. Energy Transfer’s adjusted EBITDA rose
+31% to $5.03 billion, mostly because Sunoco bought Parkland; without Sunoco it rose 18.9%, with its
+Texas intrastate business up half on higher volumes and spreads, and it raised 2026 guidance to $19.7–
+19.9 billion. Enterprise rose 16% on record Permian processing and new plants. TC Energy rose 13%
+and Kinder Morgan 9.5%; Kinder now expects to beat its 2026 EBITDA budget by more than 6% and
+its EPS budget by more than 13%. Williams rose 6% and guides to the upper half of $8.3–8.5 billion;
+ONEOK rose 6% after the Brazos purchase. Enbridge grew least, 3.9%, but guided on 2 December to
+C$21.2–22.0 billion of EBITDA in 2027, 5.5% more at the midpoint, and TC Energy to C$12.3–12.5
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN PIPELINES IN 2026
+
+3 OF 6
+
+Enbridge 2027
++5.5%
+
+billion. Mid-to-high single-digit growth, sanctioned and contracted, is what the market is now paying
+for.
+Exhibit 4. Adjusted EBITDA, third quarter of 2026 against the third quarter of 2025 (%)
+
+Sunoco’s
+Parkland deal
+
++31.1
+
+30.0
+20.0
+
++16.0
+
++13.2
++9.5
+
+10.0
+0.0
+
+Enterprise
+
+Energy Transfer
+
+TC Energy
+
+Kinder Morgan
+
++6.2
+
++5.6
+
+Williams
+
+ONEOK
+
++3.9
+
+Enbridge
+
+Sources: third-quarter 2026 releases (8-K and 6-K exhibits, 21 October to 6 November). Each company’s own adjusted or comparable
+EBITDA; Enbridge and TC Energy in Canadian dollars. Andra Markets arithmetic.
+
+Exhibit C. The seven companies: third quarter and guidance
+
+Company
+
+Q3 adj.
+EBITDA
+
+y/y
+
+Enbridge
+
+C$4,434m
+
++3.9%
+
+C$20.2–20.8bn 2027 C$21.2–22.0bn; C$38bn backlog
+
+TC Energy
+
+C$3,004m +13.2%
+
+C$11.8–12.0bn 2027 C$12.3–12.5bn; 5–7% a year to
+2031
+
+Kinder Morgan
+
+$2,180m
+
++9.5%
+
+>6% above $8.6bn backlog $14.4bn at ≈5.7x EBITDA
+
+Williams
+
+$2,039m
+
++6.2%
+
+$8.3–8.5bn, upper 11%+ a year to 2030
+half
+
+Energy Transfer
+
+$5,031m +31.1%
+
+$19.7–19.9bn growth capex ≈$7bn in 2027
+
+Enterprise
+Products
+
+$2,789m +16.0%
+
+not given $6.3bn under construction
+
+ONEOK
+
+$2,238m
+
++5.6%
+
+2026 guidance Growth ahead
+
+$8.55bn midpoint capex ≈$3.5bn; Brazos added
+
+Sources: third-quarter releases and Enbridge’s 2027 guidance (8-K, 2 December); TC Energy outlook (6-K, 5 November). Adjusted
+measures are the companies’ own; Kinder Morgan’s 2026 figure is its budget and its stated beat.
+
+5.0 Dividends Against a 5% Treasury
+ET 7.0%,
+EPD 5.8%
+
+Three of seven still beat it
+
+Every company raised its dividend, by 2–5%, and every one covers it. Enbridge lifted its quarterly
+payout to C$1.00 from March, its 32nd annual increase, and pays about two-thirds of distributable cash
+flow. Energy Transfer raised its distribution for the 20th consecutive time and covers it 2.1 times;
+Enterprise covers its own 1.9 times and still bought back $437 million of units in twelve months.
+Williams’ cash flow covers its dividend 2.4 times. The price rise has thinned the yields, though. With
+the ten-year Treasury at 5.07%, only Energy Transfer (7.0%), Enterprise (5.8%) and Enbridge (5.4%)
+yield more; ONEOK yields 4.5%, Kinder Morgan and TC Energy 3.5% and Williams 2.8%. For the
+four below the Treasury, the case is growth, not income.
+Exhibit 5. Dividend yield at the close of 29 December: latest quarterly dividend × 4 over price, against the US tenyear Treasury (%)
+7.0%
+
+Energy Transfer
+
+5.4%
+
+Enbridge
+
+5.1%
+
+US 10-year Treasury (5.07)
+4.5%
+
+ONEOK
+Kinder Morgan
+
+3.5%
+
+TC Energy
+
+3.5%
+2.8%
+
+Williams
+0.0%
+
+Treasury
+5.07%
+
+5.8%
+
+Enterprise Products
+
+1.0%
+
+2.0%
+
+3.0%
+
+4.0%
+
+5.0%
+
+6.0%
+
+7.0%
+
+8.0%
+
+Sources: company dividend declarations (8-K, 6-K and press releases, October to December 2026); Yahoo Finance closes; ten-year yield
+from the US Treasury daily par yield curve. Enbridge and TC Energy in Canadian dollars on Toronto prices; Enbridge at the C$0.97 rate
+paid in 2026 (C$1.00 from March: 5.6%).
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN PIPELINES IN 2026
+
+ENB’s 32nd
+annual raise
+
+4 OF 6
+
+Exhibit D. Dividends: latest rate, latest increase and cover
+
+Company
+
+Quarterly
+
+Raised
+
+Annual
+
+Yield Cover (own measure)
+
+Enbridge
+
+C$0.97 → 1.00
+
++3.1%
+
+C$4.00
+
+5.6% ≈ 66% of DCF/share
+
+TC Energy
+
+C$0.8775
+
++3.2%
+
+C$3.51
+
+3.5% 42% of 9M funds from operations
+
+Kinder Morgan
+
+$0.2975
+
++2.0%
+
+$1.19
+
+3.5% 9M free cash 1.1x dividends
+
+Williams
+
+$0.525
+
++5.0%
+
+$2.10
+
+2.8% AFFO 2.42x
+
+Energy Transfer
+
+$0.3425
+
++3%
+
+$1.37
+
+7.0% DCF 2.1x (Q3)
+
+Enterprise Products
+
+$0.56
+
++2.8%
+
+$2.24
+
+5.8% operational DCF 1.9x
+
+ONEOK
+
+$1.07
+
++3.9%
+
+$4.28
+
+4.5% 68% of 2026 EPS guidance
+
+Sources: company releases. Raised: latest declared rate against the rate a year earlier. Yield on 29 December closes; Enbridge at the
+2027 rate. Cover is each company’s own measure, so it does not compare across rows. Andra Markets arithmetic.
+
+6.0 Leverage and Valuation
+EV/EBITDA
+7.7x to 15.5x
+
+Energy Transfer cheapest, Williams dearest
+
+The seven are worth about $560 billion in shares and about $930 billion with debt. On our arithmetic
+Williams trades at 15.5 times its 2026 EBITDA guidance and TC Energy at 14.9, the price of the two
+with the most contracted gas growth; Enbridge is at 13.6, Kinder Morgan 11.9, ONEOK 11.4,
+Enterprise 10.5 and Energy Transfer 7.7, though its figure flatters it because the listed Sunoco and
+USA Compression stakes sit at book value. Leverage is under control in the US: Kinder Morgan 3.5
+times, Williams 3.8, Enterprise about 3.0. ONEOK sold Apollo $9 billion of nonvoting equity, retired
+about $5 billion of debt and was raised to BBB+. The Canadians carry more, above five times on our
+count, which treats hybrid notes as debt; Enbridge targets 4.5–5.0 times on its own measure. The cheap
+names are the ones with commodity exposure; the dear ones sell certainty.
+
+ONEOK to BBB+,
+Apollo $9bn
+
+Exhibit E. Valuation at the close of 29 December 2026
+
+Company
+
+Price
+
+2026
+
+From
+high
+
+Market
+value
+
+Net
+EV/EBITDA Yield
+debt/EBITDA
+
+Enbridge
+
+C$71.55
+
++8.9%
+
+−10.8%
+
+$111bn
+
+5.3x*
+
+13.6x
+
+5.4%
+
+TC Energy
+
+C$99.52 +31.7%
+
+−0.1%
+
+$72bn
+
+5.2x*
+
+14.9x
+
+3.5%
+
+Kinder Morgan
+
+$34.10 +24.0%
+
+−1.0%
+
+$76bn
+
+3.5x
+
+11.9x
+
+3.5%
+
+Williams
+
+$74.47 +23.9%
+
+−6.2%
+
+$93bn
+
+3.8x
+
+15.5x
+
+2.8%
+
+Energy Transfer
+
+$19.47 +18.1%
+
+−10.4%
+
+$67bn
+
+3.4x
+
+7.7x†
+
+7.0%
+
+Enterprise
+Products
+
+$38.48 +20.0%
+
+−3.3%
+
+$83bn
+
+3.0x
+
+10.5x
+
+5.8%
+
+ONEOK
+
+$95.40 +29.8%
+
+−2.2%
+
+$60bn
+
+3.3x
+
+11.4x
+
+4.5%
+
+Sources: Yahoo Finance closes; shares, debt, cash, preferreds and minority interests from 30 September balance sheets (10-Q, 6-K, 8-K).
+EV = market value + net debt + preferreds + minority interests at book; EBITDA = 2026 guidance midpoint (Kinder Morgan and
+Enterprise: last four quarters). *Hybrids counted in full. †Listed subsidiaries at book. Market values in US$ at C$1.435. Andra Markets
+arithmetic, not consensus.
+
+Exhibit 6. Enterprise value over 2026 EBITDA at the close of 29 December (times)
+
+14.9x
+
+TC Energy
+13.6x
+
+Enbridge
+11.9x
+
+Kinder Morgan
+
+11.4x
+
+ONEOK
+
+10.5x
+
+Enterprise Products
+7.7x
+
+Energy Transfer
+0.0x
+
+certainty
+costs double
+
+15.5x
+
+Williams
+
+2.0x
+
+4.0x
+
+6.0x
+
+8.0x
+
+10.0x
+
+12.0x
+
+14.0x
+
+16.0x
+
+Source: Exhibit E. Energy Transfer is flattered because its listed Sunoco and USA Compression stakes are counted at book value; Kinder
+Morgan and Enterprise on the last four quarters. Andra Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN PIPELINES IN 2026
+
+5 OF 6
+
+7.0 What to Watch
+
+The first quarter of 2027
+
+Exhibit F. The calendar for pipelines
+
+Date
+
+Event
+
+Why it matters
+
+1 Jan 2027
+
+Michele Harradence becomes Enbridge CEO
+
+Greg Ebel retires 31 December
+
+Late Jan–Feb
+
+Q4 results; Kinder Morgan’s 2027 budget
+
+backlog additions; 2027 guidance
+
+Q1 2027
+
+Hugh Brinson Phase II (Energy Transfer)
+
+Permian gas to the Dallas area
+
+Late Q1–Q2
+
+Enbridge–Tallgrass closes after FTC review
+
+second request issued 23 November
+
+2027
+
+EIA: LNG exports 19.2 Bcf/d (2026-417)
+
+Golden Pass, CP2, Plaquemines 2
+
+H2 2027
+
+Williams Apollo and Aquila power plants
+
+1 GW more for data centres
+
+Sources: Enbridge, Energy Transfer, Williams and Kinder Morgan filings (SEC EDGAR, October–December 2026); EIA outlook as
+reported in Andra Markets 2026-417. Results dates are not yet confirmed.
+
+8.0 Our Reading
+prefer KMI,
+EPD; ENB income
+
+what would
+change our view
+
+Own the backlog, not the yield
+
+Our gas report (2026-417) said the glut would hurt producers and help those who move and export the
+gas; the pipelines confirm it, and the power report (2026-189) showed the generators losing the datacentre premium that the pipelines have kept. What is new since is a lower Henry Hub, $3.08 at the
+January expiry, and Enbridge’s 2027 guidance. We prefer Kinder Morgan, whose backlog grew by
+half in a quarter at about 5.7 times EBITDA and whose valuation has not caught up with Williams’,
+and Enterprise, which yields 5.8% with 1.9 times cover and the least debt. Enbridge, the laggard, is
+the income choice at 5.6% on its new rate. Williams is the best business at the highest price. The risk is
+yields: at 5.5% Treasuries the low-yield names would lose their support.
+Two things would make us more cautious: a hyperscaler cancelling or deferring a contracted lateral,
+which would show the data-centre demand is less firm than the backlogs say, and a delay to the 2027
+LNG trains. A third would make us more positive on the laggards: a clean close of Tallgrass and a first
+quarter under Enbridge’s new chief executive that keeps the 2027 guidance, which would narrow its
+gap with TC Energy, now 1.3 turns of EBITDA. Energy Transfer is cheap for a reason, its commodity
+exposure and its complexity, but at 7.0% it is paid to wait for the Permian volumes of Hugh Brinson.
+Until then, the volumes carry the sector.
+
+reading: pipelines rose a quarter as gas for lng and data centres filled
+them, despite a 5% treasury. growth is now in the price. prefer kinder
+morgan and enterprise, enbridge for income
+Methodology and Source Notes
+Method. This report uses the third-quarter 2026 releases of Enbridge, TC Energy, Kinder Morgan, Williams, Energy Transfer,
+Enterprise Products and ONEOK (8-K and 6-K exhibits via SEC EDGAR), their September balance sheets and 10-Q cover pages,
+Enbridge’s 2027 guidance (2 December), ONEOK’s Apollo 8-K and the companies’ dividend declarations. Share prices and Henry
+Hub futures are Yahoo Finance closes; the ten-year yield is from the US Treasury’s daily par yield curve. Valuations are Andra
+Markets arithmetic on company guidance, not consensus; enterprise values take minority interests at book. Secondary: the EIA
+monthly gas data were downloaded for 2026-417 because the EIA site now refuses automated requests, and the EIA’s 2027 export
+forecast and December feedgas come from that report. Data as of 30 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. Enbridge, TC Energy, Kinder Morgan, Williams, Energy Transfer, Enterprise Products, ONEOK (SEC EDGAR);
+US Treasury; US Energy Information Administration; Yahoo Finance; Andra Markets 2026-189, 2026-417.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NORTH AMERICAN PIPELINES IN 2026
+
+6 OF 6
+
+risk: 5.5%
+Treasuries

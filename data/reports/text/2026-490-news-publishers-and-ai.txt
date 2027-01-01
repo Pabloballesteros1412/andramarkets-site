@@ -1,0 +1,931 @@
+Andra Markets · Global Markets Research
+Global Equities · Media · Publishing
+
+Thematic Research
+
+Report No. 2026-490 · Wednesday, 30 December 2026
+
+Equity Research · NYT, News Corp, Thomson Reuters, Axel Springer, DMG Media and the wires, to the closes of
+29 December
+
+News Publishers and AI in 2026:
+Paid for Their Archives, Losing
+Their Readers
+In 2026 nearly every large AI company paid a newspaper for its content, and this month
+Google signed The New York Times. Over the same year Google Search sent publishers
+40% fewer readers. This report covers the deals, the lawsuits, the traffic, subscriptions, the
+results and valuation.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. Licence fees from AI are real and small next to what search is taking away.
+
+NYT +13.8%,
+TRI −22.5%
+
+Meta, Microsoft, Apple and Anthropic all paid news publishers this year, and on 15 December The
+New York Times signed with Google. Over the same year Chartbeat measured Google Search referrals
+to publishers down 40.2%. The winners are publishers that readers pay directly: the Times added 1.01
+million digital subscribers in nine months and is up 13.8%. The losers sell advertising against search
+traffic: DMG Media’s digital advertising fell 15.8%. Thomson Reuters is down 22.5% because
+investors fear AI will replace Westlaw, not Reuters. The Times’ deal with Google shows that suing one
+AI company and licensing to another now go together. A licence fee is worth having; a subscriber who
+comes straight to the site is worth more.
+New York Times, 2026 to
+29 Dec
+
+Google Search referrals
+
+NYT digital-only
+
+to publishers
+
+subscribers
+
+NYT licensing and
+affiliate, 9 months
+
++13.8%
+
+−40.2%
+
+13.22m
+
+$149.7m
+
+$78.98; News Corp +2.0%,
+Thomson Reuters −22.5%
+
+July 2025 to July 2026
+(Chartbeat)
+
++1.01m in 2026 to
+September
+
+digital affiliate and
+licensing, Jan-Sep
+
+Google Search
+referrals −40.2%
+
+woo and sue
+
+Exhibit 1. News and information shares and Alphabet in 2026 (close of 31 December 2025 = 100)
+USA TODAY CO 117
+
+NY TIMES 114
+
+NEWS CORP A 102
+
+ALPHABET 91
+
+THOMSON REUTERS 77
+
+NYT-Google deal, 15 Dec
+
+TRI −15.7%
+on 3 Feb
+
+180
+160
+140
+120
+117
+114
+102
+100
+91
+
+NYT −13.4%
+on 5 Aug
+
+80
+77
+
+Anthropic legal plug-ins
+Jan 2026
+
+Apr 2026
+
+60
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes to 29 December 2026, New York listings (News Corp Class A). USA TODAY Co. is the former
+Gannett. The S&P 500 rose 8.0% over the same period. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEWS PUBLISHERS AND AI
+
+1 OF 6
+
+1.0 The Year of the Licence
+Meta: up to
+$50m a year
+
+Every large AI company is now paying
+
+Two years ago OpenAI was almost the only AI company paying news publishers. By the end of 2026
+nearly all of them were. Microsoft opened a content marketplace in February with AP, Condé Nast,
+Hearst, People Inc., USA TODAY Co. and Vox. Meta signed News Corp in March, for up to
+$50 million a year for at least three years, The Wall Street Journal reported, then Le Figaro, Prisa,
+Süddeutsche Zeitung and, on 30 November, Condé Nast. Anthropic made its first deal, with AP, on 4
+November, and on 30 November Apple signed more than 20 publishers for Siri, among them the BBC,
+CNN, The Guardian, The Washington Post and USA TODAY Co. Google, which had paid for pilots
+rather than licences, began paying about 100 publishers in September according to how much their
+articles ‘meaningfully contributed’ to AI answers, and on 15 December signed a multiyear deal with
+The New York Times covering summaries and excerpts in its AI products. The prices are modest:
+Amazon’s licence with the Times is reported at $20-25 million a year, and OpenAI pays the Times of
+India about $5 million a year.
+
+Anthropic’s
+first: AP
+
+Exhibit A. The main news licensing deals of 2026
+
+Date
+
+Publisher
+
+Buyer
+
+What it covers
+
+Reported value
+
+3 Feb
+
+AP, Condé Nast, Hearst, Vox, others
+
+Microsoft
+
+marketplace, pay per use
+
+not disclosed
+
+Mar
+
+News Corp
+
+Meta
+
+news in Meta AI
+
+≤ $50m a year
+
+14 Sep
+
+about 100 publishers
+
+Google
+
+pay per AI answer (pilot)
+
+< $1k to > $1m
+
+23 Sep
+
+Times of India
+
+OpenAI
+
+content in ChatGPT
+
+≈ $5m a year
+
+4 Nov
+
+Associated Press
+
+Anthropic
+
+election news in Claude
+
+not disclosed
+
+30 Nov
+
+Condé Nast
+
+Meta
+
+news in Meta AI
+
+not disclosed
+
+30 Nov
+
+BBC, CNN, Guardian, 20+
+
+Apple
+
+current news in Siri
+
+not disclosed
+
+15 Dec
+
+The New York Times
+
+Google
+
+summaries, excerpts
+
+not disclosed
+
+Sources: Digiday timeline of 2026 AI deals (28 December); The Wall Street Journal via secondary reports (Meta-News Corp value); The
+New York Times Company (Google deal); Press Gazette. Values are press reports, not company disclosures.
+
+2.0 Woo and Sue
+first appellate
+AI ruling
+
+Courts are getting to the merits
+
+Robert Thomson, News Corp’s chief executive, described the strategy in November: ‘we will woo and
+we will sue.’ The Times is suing OpenAI and Microsoft, Perplexity, and since this autumn Brave and
+Elon Musk’s company that runs Grok; both sides filed for summary judgment in the OpenAI case on 4
+September, so a ruling on fair use could come in 2027. USA TODAY Co. sued OpenAI on 9 October
+for $250 million over 19 titles, CNN sued Perplexity in May and Newsweek filed a proposed class
+action against OpenAI on 17 December. News Corp settled with Brave on 4 December, four months
+after suing. The first appeals ruling went the publishers’ way: on 29 September the Third Circuit held,
+in Thomson Reuters v Ross, that copying Westlaw’s headnotes to train an AI tool was not fair use. The
+tool was not generative, so the ruling does not settle the newspaper cases, but it removes the argument
+that any training is automatically fair. The cost is visible: the Times spent $8.4 million on generativeAI litigation in the second and third quarters. The pattern is the music industry’s (Andra Markets 2026335): license, and sue those who will not.
+
+3.0 The Traffic That Is Not Coming Back
+click-through
+25.2% → 2.8%
+
+Search answers the question itself
+
+The deals are small because the bigger change is in search. Chartbeat, which measures traffic for
+thousands of sites, found Google Search referrals 40.2% lower in July 2026 than a year earlier, and
+Google Discover’s 34.3% lower; Google Search fell to about 5% of publishers’ page views from 9%
+two years earlier. Total page views barely moved, at 31.1 billion a month against 32 billion, because
+readers came by other routes, and AI chatbots sent just 0.01% of traffic. The Reuters Institute put the
+fall in search referrals at 33% worldwide and 38% in the US in the year to November 2025. DMG
+Media told Britain’s competition regulator that the click-through rate on a desktop search fell from
+25.2% to 2.8% when an AI Overview appeared. Small publishers lost most. Google released its own AI
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NYT v OpenAI:
+summary judgment
+briefed
+
+NEWS PUBLISHERS AND AI
+
+2 OF 6
+
+chatbots: 0.01%
+of traffic
+
+search click data worldwide this month after the CMA required it in Britain, and the first figures will
+be read closely. This is the other side of what we wrote on Alphabet (Andra Markets 2026-266): AI
+Mode keeps the reader on Google, which earns less from it for now, and so do publishers.
+Exhibit 2. Google referrals to publishers, year-on-year change in July (%)
+
+Google Search, Jul 2025 to Jul 2026
+
+the fall
+nearly doubled
+
+−21.9%
+
+Google Search, Jul 2024 to Jul 2025
+−40.2%
+
+−6.6%
+
+Google Discover, Jul 2024 to Jul 2025
+Google Discover, Jul 2025 to Jul 2026
+
+−34.3%
+
+−40.0%
+−30.0%
+−20.0%
+−10.0%
+0.0%
+Source: Chartbeat 2026 Publisher Playbook (October 2026), as reported by trade press; Chartbeat’s panel of publisher sites. Each bar
+compares July with July of the year before.
+
+Exhibit B. Publishers’ AI lawsuits
+
+Plaintiff
+
+Defendant
+
+Filed
+
+Status at 29 December
+
+New York Times
+
+Microsoft, OpenAI
+
+Dec 2023
+
+summary judgment briefed (4 Sep)
+
+New York Times
+
+Perplexity
+
+Dec 2025
+
+pending
+
+CNN
+
+Perplexity
+
+May 2026
+
+pending; 17,000+ works
+
+News Corp
+
+Brave
+
+Jul 2026
+
+settled 4 Dec
+
+USA TODAY Co.
+
+OpenAI
+
+Oct 2026
+
+pending; $250m claimed
+
+New York Times
+
+Brave
+
+Nov 2026
+
+pending
+
+New York Times
+
+Grok operator (Musk)
+
+Dec 2026
+
+pending
+
+Newsweek (class)
+
+OpenAI
+
+Dec 2026
+
+pending
+
+Thomson Reuters
+
+Ross Intelligence
+
+2020
+
+not fair use (3rd Cir., 29 Sep)
+
+Sources: The New York Times Company 10-Q for the third quarter of 2026 (its cases); Digiday; Press Gazette; court reporting. Status as
+reported; not checked against court dockets.
+
+Exhibit C. What the measures of search traffic say
+
+Source
+
+Period
+
+Measure
+
+Change
+
+Chartbeat
+
+Jul 2025 to Jul 2026
+
+Google Search referrals
+
+−40.2%
+
+Chartbeat
+
+Jul 2025 to Jul 2026
+
+Google Discover referrals
+
+−34.3%
+
+Chartbeat
+
+Jul 2024 to Jul 2026
+
+Search share of page views
+
+9% → 5%
+
+Reuters Institute
+
+Nov 2024 to Nov 2025
+
+search referrals, world / US
+
+−33% / −38%
+
+DMG Media to the CMA
+
+with AI Overview
+
+desktop click-through rate
+
+25.2% → 2.8%
+
+Sources: Chartbeat 2026 Publisher Playbook; Reuters Institute; DMG Media submission to the UK Competition and Markets Authority.
+All as reported by trade press; panels and definitions differ.
+
+4.0 Subscriptions Carry the Strong
+13.76m total;
+15m goal by 2027
+
+Readers who come straight to the site
+
+The Times is the clearest case of a publisher that no longer depends on search. It added 420,000 net
+digital subscribers in the third quarter, after 310,000 and 280,000 in the first two, for 13.22 million
+digital-only and 13.76 million in all; average revenue per digital user rose 1.4% to $9.93 a month and
+digital subscription revenue 14.6%. Its games, cooking and sports apps bring readers in directly, and it
+aims for 15 million subscribers by the end of 2027. The weak second quarter cost the shares 13.4% on
+5 August, and Meredith Kopit Levien warned that big technology moves mean ‘less traffic to
+publishers’ and that the Times ‘isn’t immune’. Dow Jones grew too: Wall Street Journal subscriptions
+rose 9% to 5.0 million and its professional information arm 11%. The Daily Mail shows the other
+model: in DMG Media’s year to September digital advertising fell 15.8% to £124.8 million, and
+subscriptions, at £138 million, overtook it for the first time; MailOnline’s British audience was down
+23.1% in October. The Mail now has more than 400,000 paying digital readers and targets a million by
+2028.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEWS PUBLISHERS AND AI
+
+3 OF 6
+
+WSJ 5.0m,
++9%
+
+Exhibit 3. The New York Times: net new digital-only subscribers by quarter (thousands)
+Net additions
+460
+
+450
+
+back above
+400k
+
+420
+
+400
+
+310
+
+280
+
+200
+
+0
+
+Q3 2025
+
+Q4 2025
+
+Q1 2026
+
+Q2 2026
+
+Q3 2026
+
+Source: The New York Times Company quarterly results (SEC EDGAR, 8-K). Net additions to digital-only subscribers.
+
+Dow Jones
++8%
+
+Dow Jones is the other publisher that has outgrown search. Its revenue rose 8% to $630 million in the
+quarter to September and its EBITDA 11% to $160 million; circulation revenue, which includes
+content licensing, rose 7%, and its risk and compliance data business 11% to $104 million. The Journal
+has 4.66 million digital subscribers, and Dow Jones 6.9 million across its news titles. Its Factiva
+database already licenses the content of more than 8,000 publishers to companies, and now to AI
+systems, which makes Dow Jones a seller of other people’s news as well as its own. News Corp’s
+weakness is its papers: News Media revenue fell 1% and its EBITDA 40%, to $18 million, as
+advertising in Britain and Australia slipped.
+
+5.0 Axel Springer, the Mail and the Wires
+Telegraph:
+£575m
+
+Private owners, same choices
+
+The two big private groups have chosen opposite ends of the deal. Axel Springer, which signed the first
+big licence with OpenAI in December 2023 and with Microsoft in 2024, bought The Telegraph for
+£575 million after beating DMG Media, completing on 30 June, and has promised an AI-led overhaul
+of the paper. DMG Media, owner of the Mail, has instead invested in ProRata, whose answer engine
+shares revenue with publishers, and has argued to the CMA that Google should let publishers opt out of
+AI Overviews without leaving search. The wire services are the most natural sellers, because their
+product is already licensed news. AP has deals with OpenAI, Google, Microsoft and now Anthropic;
+AFP with Mistral. At Thomson Reuters, the Reuters News segment grew 13% at constant currency in
+the third quarter, ‘driven by higher generative-AI content licensing revenue’, which the company
+called ‘largely transactional’, and its EBITDA rose 37% to $56 million. Reuters is now a growth
+business, but a small one: about 13% of Thomson Reuters’ revenue.
+
+Reuters: AI
+licensing +13%
+
+Exhibit D. Results of the listed publishers, latest quarter
+
+Company (period)
+
+Revenue Change
+
+Profit measure Change Notable line
+
+NYT (Q3 2026)
+
+$768.5m
+
+AOP $149.6m
+
+digital subs revenue +14.6%
+
+News Corp (Q1 FY27, Sep)
+
+$2,281m
+
++6% EBITDA $403m
+
++19% Dow Jones EBITDA +11%
+
+−1%
+
+−40% UK and Australian papers
+
+of which News Media
+
+$540m
+
++9.7%
+
+EBITDA $18m
+
+Thomson Reuters (Q3 2026)
+
+$1,833m
+
++10% EBITDA $651m
+
++10% margin 35.5%
+
+of which Reuters News
+
+≈ $230m
+
++13%*
+
+EBITDA $56m
+
++37% GenAI licensing
+
+£597m
+
+−1%
+
+op. profit £54m
+
+−4% digital ads −15.8%
+
+DMG Media consumer (FY Sep)
+
+Sources: The New York Times Company, News Corp and Thomson Reuters releases for the latest quarter (SEC EDGAR); DMGT results
+for the year to 30 September 2026 as reported by Press Gazette. *Constant currency. Reuters News revenue is Andra Markets arithmetic
+from EBITDA and margin. Adjusted measures as each company defines them.
+
+6.0 The Shares
+TRI −15.7%
+on 3 Feb
+
+Westlaw fears, not news fears
+
+The biggest moves this year had little to do with licensing. Thomson Reuters fell 15.7% on 3 February,
+when Anthropic released legal plug-ins for Claude (we rounded it to 15.8% in Andra Markets 2026185), and another 9.9% on its third-quarter results on 3 November; it is 22.5% down for the year
+because investors fear AI will do what Westlaw does, even as organic growth runs at 10%. The Times
+rose 8.3% on its first-quarter results and fell 13.4% on its second, then rose 2.9% the day after the
+Google deal. News Corp fell 13.4% on 5 November, after its first-quarter results, on a day the S&P 500
+fell 4.4%, and is up only 2.0% for the year. USA TODAY Co., formerly Gannett, is up 17.1% at $6.03,
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEWS PUBLISHERS AND AI
+
+4 OF 6
+
+News Corp
+−13.4% on 5 Nov
+
+and Alphabet, the biggest new licensee, is down 8.8%, though 8.8% above the $262.57 low of our
+report on it (Andra Markets 2026-266). The market pays for direct subscribers and has not yet put any
+value on licensing income.
+Exhibit 4. The largest share moves on AI news and results in 2026 (% change on the day)
+Thomson Reuters, 3 Feb, AI plug-ins
+
+results, not
+licences, moved
+the shares
+
+−15.7%
+
+NYT, 5 Aug, Q2
+
+−13.4%
+
+News Corp, 5 Nov, Q1 FY27
+
+−13.4%
+−9.9%
+
+Thomson Reuters, 3 Nov, Q3
+
+−6.3%
+
+NYT, 4 Feb, Q4 2025
+
++2.9%
+
+NYT, 16 Dec, Google deal
+
++8.3%
+
+NYT, 6 May, Q1
+−15.0%
+
+−10.0%
+
+−5.0%
+
+0.0%
+
++5.0%
+
++10.0%
+
+Source: Yahoo Finance daily closes, New York listings. Triggers: Anthropic legal plug-ins (TRI, 3 February); NYT second-quarter results
+(5 August); News Corp first-quarter results, S&P 500 −4.4% (5 November); TRI third-quarter results (3 November); NYT fourth-quarter
+2025 results (4 February); day after the NYT-Google deal (16 December); NYT first-quarter results (6 May).
+
+7.0 Valuation
+NYT 27.5x
+trailing
+
+News Corp is mostly REA
+
+The Times is worth about $12.8 billion, 27.5 times its adjusted earnings of the last four quarters, with
+$1.26 billion of cash and no debt; its free cash flow of $593 million over the same period is a yield of
+4.6%. News Corp’s two share classes are worth about $13.75 billion, but its 61% of REA Group, the
+Australian property portal, is worth about $8.6 billion at A$164.60, leaving about $5.1 billion for Dow
+Jones, HarperCollins, the papers and Foxtel together; that discount is why it keeps buying back shares,
+$614 million so far under its $1 billion programme. Thomson Reuters, at $44.3 billion with $2.7 billion
+of net debt, is about 16.7 times its trailing adjusted EBITDA, down from about 23 at the start of the
+year. Licensing income does not yet drive any of the three valuations: the Times’ licensing, affiliate
+and other line is $78 million a quarter, about 10% of revenue, and only part of it comes from AI.
+
+REA ≈ $8.6bn
+of $13.75bn
+
+Exhibit E. The listed publishers at the close of 29 December 2026
+
+Measure
+
+NYT
+
+News Corp A
+
+Thomson Rtrs
+
+USA TODAY
+
+Alphabet
+
+Close
+
+$78.98
+
+$26.63
+
+$102.17
+
+$6.03
+
+$285.55
+
+Change, YTD to 29 Dec
+
++13.8%
+
++2.0%
+
+−22.5%
+
++17.1%
+
+−8.8%
+
+From 2026 closing high
+
+−8.0%
+
+−14.6%
+
+−22.5%*
+
+−33.2%
+
+−29.1%
+
+≈ $12.8bn
+
+≈ $13.75bn**
+
+≈ $44.3bn
+
+Valuation
+
+27.5x adj. EPS
+
+REA ≈ 63%
+
+16.7x EBITDA
+
+AI stance
+
+license, sue
+
+license, sue
+
+license
+
+license, sue
+
+pays
+
+Market value
+
+Sources: Yahoo Finance closes; company releases (cash, debt, EBITDA, share counts: NYT 162.3 million diluted, News Corp 356.6
+million Class A and 141.2 million Class B, Thomson Reuters 434.0 million diluted). *Never closed above its 2025 close. **Both classes at
+their own prices; REA stake at A$164.60, about 132 million REA shares (third-party) and AUD/USD 0.651. Andra Markets arithmetic.
+
+≈ $100m a year
+for News Corp
+
+A rough sum shows the scale. News Corp’s two big AI licences, OpenAI’s reported $250 million over
+five years and Meta’s up to $50 million a year, come to about $100 million a year, about 1% of its
+revenue but some 6% of its annual segment EBITDA, since a licence costs almost nothing to deliver.
+The Times’ digital affiliate and licensing revenue, $149.7 million in nine months, is on course for about
+$200 million a year, around 7% of revenue, and includes Wirecutter’s affiliate commissions as well as
+Amazon and now Google. A licence is high-margin income, but it is a fixed fee negotiated every few
+years, while a subscriber pays every month and renews. That is why we value the subscription base
+first and treat licences as a cushion against lost search traffic, not a replacement for it.
+
+8.0 What to Watch, and Our Reading
+licensing
+low-to-mid single
+digits in Q4
+
+February results, a fair-use ruling
+
+The Times reports in early February, when it will give the first numbers that include the Google deal; it
+has guided fourth-quarter licensing and other revenue up only low-to-mid single digits and digital
+subscription revenue up 12-15%. News Corp and Thomson Reuters also report in early February. The
+ruling to watch is summary judgment in the Times’ case against OpenAI and Microsoft, which could
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEWS PUBLISHERS AND AI
+
+5 OF 6
+
+prefer NYT,
+then News Corp
+
+come at any point in 2027 and would be the first on generative AI and news. The first figures from
+Google on clicks from AI answers, and the CMA’s rules on letting publishers opt out of AI Overviews,
+will show whether the 40% fall has a floor. We prefer the Times, whose subscribers come to it directly
+and which can now negotiate from both sides of the court; then News Corp, for the discount to its REA
+stake. We would wait on Thomson Reuters until its February guidance shows whether AI tools slow
+Westlaw’s growth or speed it.
+
+risks: a fairuse ruling, ads
+
+The risks run both ways. A ruling that training on news is fair use would end most of the litigation and
+cut the price of every licence; a ruling against would raise it, and would also strengthen the case
+against Thomson Reuters’ AI rivals. Reach, the largest British regional publisher, is down 8.0% this
+year. For the subscription publishers the larger risk is not AI but price: the Times’ average revenue per
+user rose only 1.4%, and its growth depends on keeping new subscribers once their discounts expire. A
+slower year for net additions, like the 280,000 of the second quarter, costs the shares more than any
+lawsuit has.
+Exhibit F. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+Early Feb
+2027
+
+NYT fourth-quarter results
+
+first quarter with Google licence income
+
+Early Feb
+2027
+
+News Corp Q2 FY27; Thomson Reuters Q4
+
+Dow Jones growth; Westlaw and Reuters
+outlook
+
+2027
+
+SDNY ruling on summary judgment, NYT v
+OpenAI
+
+first fair-use ruling on generative AI and news
+
+2027
+
+CMA conduct rules for Google search
+
+opt-out from AI Overviews for UK publishers
+
+Early Feb
+2027
+
+Alphabet fourth-quarter results
+
+how fast AI Mode replaces classic search
+
+Mar 2027
+
+Reach plc 2026 results
+
+an advertising-led publisher after the traffic
+fall
+
+Ongoing
+
+Google AI click data
+
+first measured view of AI answers’ referrals
+
+Oct 2028
+
+Daily Mail target of 1m digital subscribers
+
+test of the shift from ads to subscriptions
+
+Sources: company releases; The New York Times Company 10-Q; Press Gazette; UK Competition and Markets Authority. Dates in 2027
+follow the usual timetables and are not confirmed.
+
+reading: licences are real but small; search traffic fell 40% in a year.
+the market pays for subscribers who come direct, not for licence fees.
+prefer the Times, then News Corp for the REA discount
+Methodology and Source Notes
+Method. This report is based on the results and filings of The New York Times Company (third-quarter 8-K and 10-Q), News Corp
+(first quarter of fiscal 2027 and buyback disclosures) and Thomson Reuters (third-quarter 6-K), all from SEC EDGAR. Secondary
+sources: Digiday’s timeline of 2026 deals; The Wall Street Journal’s reported deal values, read in other outlets; Chartbeat, the Reuters
+Institute and Axios on search traffic; Press Gazette on DMGT, the Daily Mail, the Telegraph sale and the Grok lawsuit; court status as
+reported, not checked against dockets. DMGT and Axel Springer are private and their figures are as reported. Share prices are Yahoo
+Finance closes to 29 December 2026. Market values and multiples are Andra Markets arithmetic; REA’s share count is from thirdparty data. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is
+analysis, not investment advice.
+Principal sources. The New York Times Company, News Corp and Thomson Reuters (SEC EDGAR); Digiday; Press Gazette;
+Chartbeat; Reuters Institute; Axios; The Wall Street Journal; Yahoo Finance; Andra Markets 2026-185, 2026-266, 2026-335 and 2026373.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+NEWS PUBLISHERS AND AI
+
+6 OF 6

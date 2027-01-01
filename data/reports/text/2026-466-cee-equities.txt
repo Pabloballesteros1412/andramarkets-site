@@ -1,0 +1,905 @@
+Andra Markets · Global Markets Research
+Equities · Central and Eastern Europe
+
+Thematic Research
+
+Report No. 2026-466 · Wednesday, 30 December 2026
+
+Analysis · Warsaw, Budapest, Prague and Bucharest at the end of 2026
+
+Up a Third, Except Prague:
+Central and Eastern European
+Shares in 2026
+Warsaw and Budapest have risen a third this year and Bucharest more, on banks, oil,
+power and shoppers, while Prague has slipped after its best year in two decades. This
+report reads the four markets through their banks, defence money, EU funds, the hope of
+rebuilding Ukraine, their currencies and what the shares now cost.
+Global Markets Research · Equity Research Desk
+
+WIG20
++33.0%
+
+CSG: −65%
+from €25
+
+Prepared by Andra Markets
+
+Coverage summary. Three of the four main markets of central and eastern Europe are up by a third
+or more. To Tuesday 29 December the WIG20 in Warsaw has risen 33.0%, Budapest’s BUX 33.5%
+and Bucharest’s BET about 45%, while Prague’s PX is down 2.1% after gaining 52.6% in 2025. In
+euros the order holds: Budapest +41%, Bucharest about +38%, Warsaw +27%, Prague −3%. The gains
+came from banks, oil, power and retailers, not from defence or Ukraine: Allegro is up 140%, Romgaz
+116%, PGE 102% and MOL 70%, while the listed reconstruction and arms plays have lagged and CSG
+trades 65% below its January listing price. Since our report of 23 December the WIG20 has added
+2.9% and the Polish banks 3.1%; Romania passed its 2027 budget on 23 December. Our reading: we
+keep the Polish banks and Hungary, are neutral on Romania, which is cheap only if its rating holds,
+and stay underweight Prague until the sector-tax debate ends.
+WIG20 (Warsaw), YTD to
+29 Dec
+
+BUX (Budapest), YTD to
+29 Dec
+
+BET (Bucharest), YTD to
+29 Dec
+
+PX (Prague), YTD to 29
+Dec
+
++33.0%
+
++33.5%
+
++45%
+
+−2.1%
+
+4,234.61; +26.7% in euros
+
+148,257; +40.9% in euros
+
+approx. 35,540; leu −4.9%
+v euro
+
+2,628.27; +52.6% in 2025
+
+Exhibit 1. The four markets in 2026 (price index in local currency, end-2025 = 100)
+BET (ETF)
+
+BUX
+
+WIG20
+
+BET via its
+ETF: +48%
+
+PX
+
+160
+150
+
+Iran war, March
+
+Prague:
++52.6% in 2025,
+−2.1% in 2026
+
+148
+
+140
+133
+
+130
+
+PX low:
+91.6, 5 May
+
+120
+110
+100
+
+98
+
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Sources: Prague Stock Exchange (official PX closes); Yahoo Finance hourly bars for the WIG20 and BUX, last bar of each day (the
+WIG20 matches its official close; the BUX line runs about 0.4% from the official close and ends at 133.4 against an official +33.5%); for
+the BET, the Patria-TradeVille BET ETF (TVBETETF), which tracks it. Bases: 30 December 2025 for Warsaw and Budapest. Andra
+Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEE EQUITIES IN 2026
+
+1 OF 6
+
+1.0 Four Markets, Three Winners
+2025: all
+four up
+46-53%
+
+Prague the exception
+
+Central and eastern Europe had a second strong year, but not an even one. The WIG20 closed at
+4,234.61 on Tuesday, 33.0% above its 2025 close of 3,184.02, and the broad WIG is up 38.2% at
+162,042. The BUX closed at 148,257, up 33.5%. Bucharest’s BET, which the exchange does not
+publish in a form we can chart, stood at about 35,540 on our arithmetic from its constituents, some
+45% above its end-2025 level, and the ETF that tracks it has made 48.3%. Prague is the exception. The
+PX rose 52.6% in 2025 but is down 2.1% this year at 2,628.27, below its high of 2,817.81 on 7
+September; its two heaviest sectors, banks and power, have fallen while the new government argued
+about taxing them. The pattern of the year is that markets rewarded governments that cut risk and
+punished those that added it: Hungary’s change of government in April lifted Budapest, and Romania’s
+political crisis in May only paused Bucharest.
+
+Bucharest
+leads
+
+Exhibit A. Returns and valuation (YTD to 29 December 2026; valuation from MSCI at 30 November)
+
+Local
+
+In
+euros
+
+In
+dollars
+
+MSCI
+P/E
+
+Fwd
+P/E
+
+Div.
+yield
+
+Poland (WIG20)
+
+4,234.61 +33.0%
+
++26.7%
+
++15.1%
+
+13.9
+
+10.6
+
+3.8%
+
+Hungary (BUX)
+
+148,257 +33.5%
+
++40.9%
+
++28.2%
+
+n/a
+
+n/a
+
+n/a
+
+Romania (BET)
+
+≈35,540
+
++45%
+
++38%
+
++26%
+
+16.3
+
+n/a
+
+2.8%
+
+Czech Republic (PX)
+
+2,628.27
+
+−2.1%
+
+−3.2%
+
+−12.1%
+
+16.3
+
+15.0
+
+5.3%
+
+MSCI EM Eastern Europe ex
+Russia
+
+12.3
+
+9.9
+
+3.9%
+
+MSCI Emerging Markets
+
+12.1
+
+8.1
+
+2.3%
+
+Market
+
+Index
+
+Sources: index closes from GPW via Yahoo Finance, BÉT, PSE; BET from BVB constituent capitalisation and divisor (approximate); end2025 bases from xyz.pl, Pénzcentrum, PSE and Profit.ro. Currency returns use Yahoo Finance closes. P/E, forward P/E and dividend yield
+from MSCI index factsheets dated 30 November 2026 (the MSCI Hungary factsheet was not available to us). Andra Markets arithmetic.
+
+1.5 Currencies
+forint
++5.5%
+
+The forint up, the zloty and leu down
+
+For a euro investor the currencies changed the ranking. The forint is the year’s best performer, 5.5%
+stronger against the euro at 365.24 after the April election, though below its mid-June peak; the koruna
+is 1.0% weaker at 24.49, and the zloty 4.8% weaker at 4.4300, close to the low it touched on 11
+December. The leu, held near 5.09 for months, slipped to a record 5.14 at the end of April and fell
+further when the Bolojan government was ousted in May; it now sits at 5.345, 4.9% down; the central
+bank’s spokesman said simply that ‘we have no answer to the political crisis’. Against the dollar every
+one of them is weaker, because the euro itself has fallen 9.1% this year. Hungary is the only market
+where the currency added to the return.
+
+leu: record
+low in May
+
+Exhibit 2. Four currencies against the euro in 2026 (value of the currency in euros, 31 December 2025 = 100)
+Forint
+110.0
+
+Koruna
+
+Zloty
+
+Leu
+
+Hungary votes, April
+
+107.5
+105.5
+
+105.0
+102.5
+100.0
+
+99.0
+
+97.5
+95.2
+95.1
+
+95.0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes (EURHUF=X, EURCZK=X, EURPLN=X, EURRON=X), 31 December 2025 to 29 December 2026. A
+rise is a stronger currency. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEE EQUITIES IN 2026
+
+2 OF 6
+
+zloty:
+2026 low on
+11 Dec
+
+2.0 The Banks
+CIT
+19% → 30%
+
+Higher taxes, higher profits
+
+Banks are the largest part of every one of these indices, and they explain most of the gap between
+them. An equal-weighted basket of seven Polish lenders is up 26.9% this year, against 8.2% for
+European banks, even though their corporate tax rose from 19% to 30% in January; mBank is up
+41.8% and ING Bank Śląski 35.1%, and PKO BP, the largest, earns a return on equity of 19.0% (Andra
+Markets 2026-308). The NBP has held at 3.75% while Europe hikes, which keeps margins wide.
+Elsewhere the banks have done less. OTP, the largest stock in the region’s MSCI index at 14.2%, is up
+only 14.4% as Hungarian rates were cut four times to 5.50%; Banca Transilvania is up 39.6%, but
+BRD only 11.5%, and Romania has kept its bank levy in the new budget. In Prague, Komerční banka
+is down 13.8% and Moneta 5.9% as the government debated a sector tax, though the industry minister
+has said it is not being considered for now.
+
+OTP +14%,
+KB −14%
+
+Exhibit 3. Banks in 2026: Poland, the rest of the region and Europe (31 December 2025 = 100)
+Polish banks
+
+Other CEE banks
+
+16 Nov peak:
+140
+
+Europe banks
+
+140
+130
+
+127
+
+120
+110
+
+108
+
+100
+90
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes. Polish banks: equal-weighted PKO BP, Pekao, mBank, ING Bank Śląski, Millennium, Alior and
+Handlowy, as in Andra Markets 2026-308. Other CEE banks: OTP, Erste (Prague line), Komerční banka, Moneta, Banca Transilvania
+and BRD, in local currency. Europe: iShares STOXX Europe 600 Banks (EXV1). Andra Markets arithmetic.
+
+2.5 Defence and EU Money
+Poland:
+4.68% of GDP
+
+Paid to governments, not yet to shareholders
+
+The region is where Europe’s defence money goes first. Poland spends 4.68% of GDP on core defence,
+the highest in NATO, and took €43.7 billion of the EU’s SAFE defence loans; Romania took €19.3
+billion and Hungary €7.1 billion (Andra Markets 2026-393). Little of it reaches the listed shares. Most
+of the orders go to state-owned groups such as PGZ, which are not listed, or to foreign suppliers:
+Romania’s largest SAFE tranche, €5.7 billion, went to Rheinmetall. Lubawa, a small Polish supplier, is
+up 25.8%, while Primoco UAV in Prague is down 50.2% and Czechoslovak Group, which listed in
+Amsterdam at €25 in January, closed at €8.84 after cutting its margin target. EU recovery funds are the
+other source of money. Hungary has met 126 of 127 milestones and waits for the cash; Romania’s 2027
+budget is the first without them, which is one reason its deficit stays at 5.3% of GDP.
+Exhibit B. Defence and EU money by country, end-2026
+
+Country
+Poland
+
+Core defence, %
+GDP
+
+SAFE
+What changed in 2026
+loans
+
+Listed exposure
+
+4.68%
+
+€43.7bn deficit about 7% of GDP;
+Moody’s cut
+
+Lubawa +26%; banks fund
+it
+
+Romania
+
+2.1% (2027
+budget)
+
+€19.3bn government fell in May; budget
+23 Dec
+
+none of size
+
+Hungary
+
+n/a
+
+€7.1bn Tisza two-thirds majority; RRF
+unblocked
+
+4iG −63%
+
+Czech
+Republic
+
+n/a
+
+€2.3bn Babiš government; 2027 deficit
+CZK 386bn
+
+CSG −65% v IPO;
+Primoco −50%
+
+Sources: NATO estimates of 7 July 2026 for Poland; Romanian 2027 budget as reported by Agerpres and Reuters (23 December; the
+NATO commitment is 2.5%); SAFE allocations as compiled in Andra Markets 2026-393 (second round tentative); Czech budget via CTK;
+share prices from Yahoo Finance. n/a: no comparable estimate to hand.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEE EQUITIES IN 2026
+
+3 OF 6
+
+SAFE:
+€43.7bn
+
+3.0 Ukraine: The Trade That Did Not Come
+$588bn
+of needs
+
+Builders flat, farmland down
+
+The hope of rebuilding Ukraine has done little for the shares this year. The fifth damage assessment
+puts the cost at about $588 billion over ten years, with $96 billion for transport and $91 billion for
+energy (Andra Markets 2026-437), and the Ukraine Recovery Conference in Gdańsk in June brought
+pledges, but there is no ceasefire and talks are not expected before early 2027. The shares have priced a
+delay, not a deal: Budimex is up 21.8%, below the WIG20, Mirbud 1.2%, Erbud is down 0.7% and
+Astarta, the Ukrainian farmer listed in Warsaw, 38.5%. A ceasefire would move these first, and also the
+zloty and the forint, but it is an option rather than a forecast.
+
+3.5 Winners and Losers
+Allegro
++140%
+
+Shoppers, oil and power
+
+The year’s leaders were not the obvious ones. In Warsaw, Allegro, the online marketplace, is up
+140.1%, Pepco 65.8% and LPP 56.4%; PGE, the power utility, has doubled, and Orlen added 38.2% on
+refining margins after the Iran war lifted oil. In Budapest MOL is up 69.9%, Magyar Telekom 69.3%
+and Richter 54.5%. In Bucharest the energy companies led: Romgaz 115.7%, Electrica 85.6%,
+Hidroelectrica 67.9%. The losers were copper, debt collectors and the state’s own favourites: KGHM is
+down 13.9%, Kruk 30.3%, and 4iG, the Hungarian telecom and defence group close to the old
+government, 63.3%.
+Exhibit 4. Selected central and eastern European stocks, YTD to 29 December 2026 (% price change in local
+currency)
+
+Allegro
+Romgaz
+PGE
+Electrica
+MOL
+Magyar Telekom
+Hidroelectrica
+Pepco
+LPP
+Richter Gedeon
+mBank
+Banca Transilvania
+Orlen
+PKO BP
+Lubawa
+Budimex
+OTP Bank
+BRD
+Erste (Prague)
+ČEZ
+Moneta
+Dino
+Komerční banka
+KGHM
+Kruk
+Astarta
+Primoco UAV
+4iG
+
+Astarta
+−38.5%
+
+Romgaz
++116%
+
+energy and
+shops on top
+
++140.1%
++115.7%
++102.4%
++85.6%
++69.9%
++69.3%
++67.9%
++65.8%
++56.4%
++54.5%
++41.8%
++39.6%
++38.2%
++27.8%
++25.8%
++21.8%
++14.4%
++11.5%
++5.4%
+
+Prague banks
+and power
+below zero
+
+−1.2%
+−5.9%
+−7.7%
+−13.8%
+−13.9%
+−30.3%
+−38.5%
+−50.2%
+−63.3%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance daily closes, 30 December 2025 (31 December for Bucharest, Prague and Vienna) to 29 December 2026. Price
+returns, dividends excluded. Raiffeisen is its Vienna listing; Erste its Prague listing. Andra Markets arithmetic.
+
+4.0 Valuation
+fwd P/E
+10.6
+
+Cheap in Warsaw, dear in Prague
+
+After two years of gains the region is no longer cheap, but it is not dear either. MSCI’s Eastern Europe
+index traded on 12.3 times trailing and 9.9 times forward earnings at the end of November, with a
+dividend yield of 3.9%, against 12.1 and 8.1 for emerging markets as a whole. Poland is on 10.6 times
+forward earnings; the Czech market, after its fall, is the most expensive on 15.0 times, held up by ČEZ,
+and pays the highest yield at 5.3%. Romania trades on 16.3 times trailing earnings, high for a market
+that yields 2.8% and is rated one notch above junk with a negative outlook by all three agencies.
+Valuation favours Warsaw; the risk is in Bucharest.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEE EQUITIES IN 2026
+
+4 OF 6
+
+ČEZ yield
+holds Prague
+
+4.5 Bucharest’s Budget, Prague’s Tax Debate
+deficit
+5.3% in 2027
+
+What is new since 23 December
+
+Two fiscal stories decide the weakest markets. On 23 December Romania’s minority government under
+Luca Niculescu, confirmed by parliament on 20 October, passed its 2027 budget by assuming
+responsibility for it. It targets a deficit of 5.3% of GDP after about 6.2% this year and 4.4% in 2028,
+with growth of 1.9%; it raises pensions and the minimum wage, scraps an extra turnover tax on
+companies and keeps the levies on the extra profits of energy companies and banks, and it sets defence
+at 2.1% of GDP against the 2.5% promised to NATO. All three agencies rate Romania at the lowest
+investment grade with a negative outlook, so the first reviews of 2027 matter more to Bucharest than
+any earnings season. In Prague, Andrej Babiš’s government proposes a 2027 deficit of CZK 386 billion
+and has floated, then played down, taxes on particular sectors; a windfall tax on refineries is already
+before parliament. Until the debate ends, the banks and ČEZ, which make up most of the PX, carry a
+tax discount.
+
+CZK 386bn
+deficit
+
+Exhibit 5. Prague in 2026: the PX, ČEZ, Komerční banka and Moneta (31 December 2025 = 100)
+PX
+
+ČEZ
+
+Komerční banka
+
+Moneta
+
+KB: −21%
+from its
+Feb peak
+
+110
+
+100
+
+99
+98
+94
+
+90
+86
+
+80
+Apr 2026
+
+Oct 2026
+
+Jul 2026
+
+Sources: Prague Stock Exchange (PX); Yahoo Finance daily closes (CEZ.PR, KOMB.PR, MONET.PR), 31 December 2025 to 29
+December 2026. Andra Markets arithmetic.
+
+Exhibit C. What has moved since our report of 23 December (closes)
+
+Market
+
+23 Dec
+
+29 Dec
+
+Change
+
+YTD to 29 Dec
+
+WIG20
+
+4,116.81
+
+4,234.61
+
++2.9%
+
++33.0%
+
+WIG
+
+157,630
+
+162,042
+
++2.8%
+
++38.2%
+
+BUX
+
+145,730
+
+148,257
+
++1.7%
+
++33.5%
+
+PX
+
+2,609.31
+
+2,628.27
+
++0.7%
+
+−2.1%
+
+BET ETF (TVBETETF)
+
+59.30
+
+60.39
+
++1.8%
+
++48.3%
+
+Polish banks (basket)
+
+123.1
+
+126.9
+
++3.1%
+
++26.9%
+
+EUR/PLN (zloty)
+
+4.4377
+
+4.4300
+
++0.2%
+
+−4.8%
+
+EUR/HUF (forint)
+
+366.52
+
+365.24
+
++0.4%
+
++5.5%
+
+EUR/CZK (koruna)
+
+24.43
+
+24.49
+
+−0.2%
+
+−1.0%
+
+EUR/RON (leu)
+
+5.3432
+
+5.3452
+
+−0.0%
+
+−4.9%
+
+Sources: GPW, BÉT and PSE closes via Yahoo Finance and pse.cz; Yahoo Finance FX closes. Currency changes are for the currency
+against the euro. Andra Markets arithmetic.
+
+5.0 Our Reading
+PL banks
+over WIG20
+
+Banks in Warsaw, Hungary over Romania
+
+The region ends 2026 with good earnings, fair valuations and three political questions. We keep our
+preference from 2026-308 for the Polish banks over the wider WIG20: their profits rise with rates held
+at 3.75%, the tax rate falls to 26% in 2027, and the basket is still 9% below its November peak.
+Hungary is our second choice: the forint pays carry and recovery money should start to flow, though
+OTP is cheaper than the index for a reason. We are neutral on Romania, where the energy companies
+are strong but the leu, the rating and a minority government all carry risk; the new budget helps only if
+the agencies accept it. We stay underweight Prague until the sector-tax debate is settled, and treat
+Ukraine as an option to own through Polish builders rather than a reason to buy the region.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEE EQUITIES IN 2026
+
+5 OF 6
+
+Prague:
+underweight
+
+5.5 What Would Change Our View
+NBP cut =
+banks out
+
+Three signals
+
+Three things would make us rethink. First, an NBP cut in the first half: it would take away the margin
+that carries the Polish banks, and we would rotate into the retailers. Second, a downgrade of Romania
+to junk by any agency: forced selling of its bonds would push the leu toward 5.5 and take the BET
+down with it, and we would move to underweight; equally, a stable outlook would make Bucharest our
+first choice, given its energy earnings. Third, a ceasefire in Ukraine that holds: it would lift the zloty,
+the forint and the builders at once, and we would add Budimex and the Polish cement and steel names.
+A Czech government statement ruling out sector taxes would end our underweight in Prague, where
+ČEZ pays the region’s highest dividend. On the other side, a fall in the WIG20 back toward 3,900 on
+no change in earnings would leave Poland on about nine times forward profits, a level at which we
+would buy the index as well as the banks.
+Exhibit D. Central and eastern European equities into mid-2027: desk scenarios from Tuesday’s closes
+
+Scenario
+
+Odds WIG20
+
+BUX
+
+EUR/PLN
+
+Trigger
+
+Earnings carry it
+
+50% 4,300-4,700
+
+150-165k
+
+4.40-4.55
+
+NBP holds; bank tax falls to 26%
+
+Fiscal and political stress
+
+30% 3,700-4,000
+
+135-145k
+
+4.55-4.70
+
+Romania cut to junk; Polish deficit
+
+Ceasefire in Ukraine
+
+20% 4,800+
+
+165k+
+
+4.25-4.35
+
+talks in early 2027 succeed
+
+Source: Andra Markets Equity Research Desk. Ranges and odds are the desk’s judgement, not market pricing; the EUR/PLN range of the
+base case matches Andra Markets 2026-308.
+
+Exhibit E. The calendar for the region
+
+Date
+
+Event
+
+What to watch
+
+Jan
+
+NBP, MNB and CNB meetings
+
+whether Warsaw holds at 3.75%
+
+Jan-Feb
+
+Ratings reviews of Romania
+
+the investment-grade rating
+
+15 Feb
+
+SAFE national plans due
+
+second-round loans confirmed
+
+Feb-Mar
+
+Bank results for 2026
+
+profits after the 30% tax
+
+2027
+
+Ukraine Recovery Conference, Tallinn
+
+pledges turning into orders
+
+Sources: European Commission; Andra Markets 2026-308 and 2026-393. Meeting dates to be confirmed by each central bank.
+
+reading: three markets up a third, Prague down. Polish banks first,
+Hungary second, Romania neutral on its rating, Prague underweight
+until the tax debate ends; Ukraine is an option, not a thesis
+Methodology and Source Notes
+Method. Index returns are price returns in local currency from the 2025 year-end close (30 December for Warsaw and Budapest, 31
+December for Bucharest and Prague) to Tuesday 29 December 2026. The WIG20 and PX are official closes (the PX from pse.cz);
+daily WIG20 and BUX lines are the last hourly bar of each day from Yahoo Finance, and the BUX line is a secondary source that
+differs from the official close by about 0.4%. The BET level is our approximation from BVB constituent data and its year-end base is
+from the press; its chart uses the TradeVille BET ETF as a stand-in. Currency and stock returns use Yahoo Finance closes. Valuations
+are MSCI factsheets of 30 November. Defence and SAFE figures are from NATO and the Commission as compiled in Andra Markets
+2026-393; Romanian, Czech and Hungarian budget and political facts are from Agerpres, Reuters, CTK and other press reports.
+Scenarios are the desk’s judgement. Handwritten notes and highlights are informal commentary. This note is analysis, not investment
+advice. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis,
+not investment advice.
+Principal sources. GPW; BÉT; Prague Stock Exchange; Bucharest Stock Exchange; MSCI; Yahoo Finance; NATO; European
+Commission; Agerpres; Reuters; CTK; Forbes Česko; Andra Markets 2026-195, 2026-308, 2026-393 and 2026-437.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CEE EQUITIES IN 2026
+
+6 OF 6

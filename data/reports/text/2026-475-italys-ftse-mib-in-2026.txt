@@ -1,0 +1,913 @@
+Andra Markets · Global Markets Research
+European Equities · Italy
+
+Thematic Research
+
+Report No. 2026-475 · Wednesday, 30 December 2026
+
+Equity Strategy · The FTSE MIB, its banks and their bids, Enel, Eni, Stellantis, Ferrari, results and the price,
+closes of Tuesday 29 December
+
+Italy’s FTSE MIB in 2026: A
+Record Above 2000, Built on
+Banks and Oil
+Milan finally passed the high it set in March 2000 and ends a fourth year of double-digit
+gains, ahead of Europe again. Eni and UniCredit did most of the work, Stellantis took two
+points away, and the banks spent the year bidding for each other while their shareholders
+said no to the defence. This report reads the index, the banks and their mergers, Enel, Eni,
+Stellantis and Ferrari, the results and the price.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The FTSE MIB closed on Tuesday 29 December at 51,583, up 14.8% this year
+
+first close
+above 2000:
+25 May
+
+7 Aug:
+53,717,
+12th record
+
+and 4.0% below the record close of 53,717 it set on 7 August. On 25 May it closed above 50,109, the
+high of March 2000, for the first time, and it made twelve record closes by August. The STOXX
+Europe 600 is up 11.7%, the IBEX 35 13.0%, the DAX 8.2% and the CAC 40 3.0%. Eni, up 55.4%,
+added about 2.7 points to the index, UniCredit 2.5 and STMicroelectronics 2.0; Stellantis, down
+69.2%, took away about 2.2 and Intesa Sanpaolo, under its own bid for Monte dei Paschi, slightly less
+than nothing. Banks are 38% of the index. By Monday 21.8% of MPS had been tendered to Intesa,
+Delfin included, three weeks before the offer closes. Milan is a bank and energy index priced at about
+11 times earnings with a 4.5% yield. We would own UniCredit and Eni, wait for the MPS result before
+adding Intesa, and leave Stellantis until it shows cash.
+FTSE MIB, 29 Dec close
+
+Lead over the STOXX 600
+
+Banks, index weight
+
+Forward P/E; dividend
+
+51,583
+
++3.1 pts
+
+38.0%
+
+yield
+
++14.8% YTD to 29 Dec;
+record 53,717 on 7 Aug
+
+STOXX 600 +11.7%; CAC
+40 +3.0%
+
+eight banks, 30 Nov;
+UniCredit 14.4%, Intesa
+12.8%
+
+MIB +14.8%,
+Europe +11.7%
+
+MPS: 21.8%
+tendered
+
+11.3x; 4.5%
+end-Nov; DAX 14.3x, CAC
+13.4x
+
+Exhibit 1. The FTSE MIB since January 2025, and its distance from its all-time closing high below (%; the high of
+March 2000 until 25 May 2026)
+FTSE MIB (R1) 51,583
+51,583
+
+50,000
+45,000
+40,000
+35,000
+0
+
+Below the all-time closing high (%)
+
+−20
+
+Apr 2025
+
+Jul 2025
+
+Oct 2025
+
+YAHOO FINANCE FTSEMIB.MI, DAILY, 02JAN2025-29DEC2026
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+20 Mar low
+42,841
+
+Andra Markets
+
+Source: Yahoo Finance daily closes for the FTSE MIB (FTSEMIB.MI), 2 January 2025 to 29 December 2026. Lower panel: Andra
+Markets arithmetic against 50,109, the March 2000 high, until it was passed on 25 May 2026, and against the running record since.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ITALY’S FTSE MIB IN 2026
+
+1 OF 6
+
+1.0 The Year: Past the 2000 High
+4th year of
+double digits
+
+Twelve records, a war and three hikes
+
+The FTSE MIB began the year at 44,945 after a 31.5% gain in 2025, and it is on course for its fourth
+straight year of double-digit gains. Its low was 42,841 on 20 March, three weeks into the war with
+Iran; on 25 May, as hopes of a peace lifted Europe, it closed above the 50,109 it reached in March
+2000, and it set the last of twelve record closes, 53,717, on 7 August. It has gone nowhere since:
+51,372 at the end of September, 51,583 on Tuesday. The index has beaten the STOXX Europe 600 by
+3.1 points, the DAX by 6.6 and the CAC 40 by 11.8, a little ahead of Madrid (Andra Markets 2026284). On Wednesday 23 December, when we put it at 13.9% (Andra Markets 2026-349), the gain was a
+point smaller; Milan was shut on Christmas Eve and has risen 0.8% in the two sessions since. The ECB
+raised its deposit rate three times, to 2.75%, and the ten-year BTP ended at 4.31% on Monday, 105.8
+basis points over the Bund, ANSA reported, almost unchanged from the 4.32% and 107 of our BTP
+report (Andra Markets 2026-306). The record came from what Milan owns, not from Italy’s economy,
+which grew 0.1% in the third quarter (Andra Markets 2026-381).
+
+since 23 Dec:
++0.8%
+
+Exhibit 2. The FTSE MIB against Europe’s other main indices in 2026 (end-2025 = 100)
+FTSE MIB
+
+STOXX Europe 600
+
+IBEX 35
+
+DAX
+
+CAC 40
+
+120
+115
+
+115
+113
+112
+
+110
+
+MIB 115,
+CAC 103
+
+108
+
+105
+
+103
+
+100
+95
+90
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+Source: Yahoo Finance daily closes for FTSEMIB.MI, ^STOXX, ^GDAXI, ^FCHI and ^IBEX, last close of 2025 (30 December for Milan,
+the STOXX 600 and the DAX; 31 December for Paris and Madrid) to 29 December 2026; rebased by Andra Markets. Price indices; the
+DAX is a total-return index.
+
+2.0 Who Moved the Index
+Saipem
++127.5%
+
+28 out,
+14 in
+
+Oil, one bank and a chipmaker
+
+Ten companies are 71.6% of the FTSE MIB on FTSE Russell’s count for 30 November: UniCredit
+14.4%, Intesa Sanpaolo 12.8%, Enel 10.8%, Eni 6.7%, Ferrari 6.4% and Generali 6.2% lead it, and the
+eight banks together are 38.0%. Weighting each by its November share, carried back to the start of the
+year, Eni added about 2.7 points to the index’s 14.8%, UniCredit 2.5, STMicroelectronics 2.0, Generali
+1.6, Enel 1.4 and Ferrari 1.3. The best performers were the oil-service names and the chipmakers:
+Saipem more than doubled while its merger with Subsea7 sits in an EU in-depth review, Tenaris rose
+78.4% on offshore pipe (Andra Markets 2026-416), STMicroelectronics 87.4% and Technoprobe
+64.9%, though both are a third or more below their summer highs. Stellantis lost 69.2% and was the
+heaviest loss: about 3% of the index at the start of the year and about 1% now, it took away roughly 2.2
+points. Generali rose 28.9% as nine-month operating profit grew 8.5% to €6.45 billion and the contest
+for Siena became one over Trieste, where Mediobanca holds its stake.
+Below the index the market shrank. Teleborsa counts 28 delistings this year worth about €27.1 billion,
+led by Recordati (€11 billion), Popolare di Sondrio (€8.1 billion) and Telecom Italia’s savings shares
+(€4.6 billion), against 14 listings that raised just €215.6 million; twenty-nine takeover bids were
+launched or completed. By Teleborsa’s sector count to 18 December, energy shares had risen 45.4%
+and banks only 4.9%, while carmakers fell 12.9%, which is the year in three numbers: oil paid, the
+banks were held back by their own bids, and Stellantis sank. Milan is richer and smaller: its blue chips
+are worth more and there are fewer companies to buy, and the index leans harder on its two largest
+banks each time a mid-cap is taken private. Recordati, which left the exchange on 19 November, is the
+latest. With the ten largest members at 71.6% of the index and the eight banks at 38.0%, a buyer of the
+FTSE MIB is buying a bank and energy fund with a few industrial and luxury names around it, and
+that is the right way to compare it with Paris or Frankfurt, where the weights sit in luxury, software and
+industrials instead. Over twelve months that mix paid; it also means the index will follow the MPS
+vote and the oil price in January more than it will follow Italy’s economy.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ITALY’S FTSE MIB IN 2026
+
+2 OF 6
+
+Stellantis:
+−2.2 pts
+
+Exhibit A. The heavyweights
+
+Company
+
+Weight, 30 Nov
+
+30 Dec 2025 (€)
+
+29 Dec 2026 (€)
+
+YTD to 29 Dec
+
+Since 30 Sep
+
+UniCredit
+
+14.36%
+
+70.92
+
+82.94
+
++16.9%
+
++0.0%
+
+Intesa Sanpaolo
+
+12.82%
+
+5.921
+
+5.840
+
+−1.4%
+
+−12.1%
+
+Enel
+
+10.75%
+
+8.877
+
+10.034
+
++13.0%
+
++14.7%
+
+Eni
+
+6.71%
+
+16.14
+
+25.08
+
++55.4%
+
++4.4%
+
+Ferrari
+
+6.38%
+
+318.70
+
+386.20
+
++21.2%
+
++11.5%
+
+Generali
+
+6.24%
+
+35.75
+
+46.07
+
++28.9%
+
++7.8%
+
+Prysmian
+
+4.55%
+
+86.38
+
+106.35
+
++23.1%
+
+−14.2%
+
+STMicroelectronics
+
+3.62%
+
+22.48
+
+42.12
+
++87.4%
+
+−10.1%
+
+Monte dei Paschi
+
+3.11%
+
+9.130
+
+11.112
+
++21.7%
+
+−5.4%
+
+≈ 1% (est.)
+
+9.461
+
+2.910
+
+−69.2%
+
+−25.3%
+
+100%
+
+44,945
+
+51,583
+
++14.8%
+
++0.4%
+
+Stellantis
+FTSE MIB index
+
+Sources: FTSE Russell, FTSE MIB factsheet at 30 November 2026 (weights of the ten largest); Stellantis’s weight is an Andra Markets
+estimate; Yahoo Finance closes, Borsa Italiana (the last session of 2025 was 30 December). Price only. Andra Markets arithmetic.
+
+Exhibit 3. Twenty-four FTSE MIB members in 2026, with the index and the STOXX Europe 600 (% change, end2025 to 29 December)
+
+Saipem
+STMicroelectronics
+Tenaris
+Technoprobe
+Eni
+Mediobanca
+Unipol
+Generali
+Leonardo
+Prysmian
+Monte dei Paschi
+Ferrari
+UniCredit
+Poste Italiane
+FTSE MIB index
+Enel
+Banco BPM
+STOXX Europe 600
+BPER
+Banca Mediolanum
+Snam
+Terna
+Intesa Sanpaolo
+FinecoBank
+Moncler
+Stellantis
+
+−69.2%
+
+−34.6%
+
++87.4%
++78.4%
++64.9%
++55.4%
++50.7%
++42.9%
++28.9%
++27.7%
++23.1%
++21.7%
++21.2%
++16.9%
++15.5%
++14.8%
++13.0%
++11.8%
++11.7%
++10.8%
++10.8%
++6.1%
++5.0%
+
+−1.4%
+−1.9%
+
+−50.0%
+
+0.0%
+
++50.0%
+
++127.5%
+
++100.0%
+
++150.0%
+
+Source: Yahoo Finance closes (Borsa Italiana), 30 December 2025 to 29 December 2026 (STOXX 600 from 31 December). Price only.
+Members are the twenty-four largest by market value in Borsa Italiana’s November 2026 statistics. Andra Markets arithmetic.
+
+Exhibit 4. Estimated contribution of the ten largest members and Stellantis to the FTSE MIB’s 14.8% in 2026
+(percentage points)
++2.7
+
+Eni
+
++2.5
+
+UniCredit
++2.0
+
+STMicroelectronics
++1.6
+
+Generali
+
++1.4
+
+Enel
+
++1.3
+
+Ferrari
++0.9
+
+Prysmian
+
++0.9
+
+Leonardo
+
++0.6
+
+Monte dei Paschi
+−0.2
+
+Intesa Sanpaolo
+Stellantis (est.)
+
+−2.2
+
+−2.0
+
+−1.0
+
+0.0
+
++1.0
+
++2.0
+
++3.0
+
+Sources: FTSE Russell weights at 30 November 2026, carried back to 30 December 2025 by each share’s price change relative to the
+index, and Yahoo Finance closes to 29 December 2026. Weight times price change; it ignores the quarterly reviews. Stellantis’s weight is
+an Andra Markets estimate from FTSE Russell’s autos supersector. The eleven sum to about 11.5 points. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ITALY’S FTSE MIB IN 2026
+
+3 OF 6
+
+oil service
+and chips
+on top
+
+Stellantis:
+worst large
+carmaker
+
+Eni +2.7,
+UniCredit +2.5
+
+3.0 The Banks and Their Mergers
+8 Jun: Intesa
+bids €30.6bn
+
+Three bids, one vote that said no
+
+Italian banking was rearranged in 2026, mostly by Intesa Sanpaolo, its first bid since it bought UBI in
+2020. On 8 June it offered 1.6 of its shares and €1 in cash for each Monte dei Paschi share, about €30.6
+billion and a 12.5% premium, promising €2.9 billion of yearly synergies by 2029. MPS, which had
+won Mediobanca in 2025 and agreed in March to absorb it at 2.45 MPS shares for each Mediobanca
+share, answered with a defence: exchange offers for Banco BPM and Banca Generali and the
+Mediobanca merger. Its shareholders rejected all three on 29 October, more than 90% against the two
+offers and 63.65% of votes cast against the merger, with Delfin and Caltagirone among the noes. The
+competition authority cleared Intesa on 2 December on condition that 635 MPS branches go to Unipol,
+the government waived its golden power and on 8 December Intesa set its last terms,
+1.664 shares and €1.25, €1.55 if it reaches 90% (Andra Markets 2026-265). Mediobanca, still listed,
+trades 1.5% below 2.45 MPS shares, so the market still values it through Siena.
+
+29 Oct: MPS
+holders vote
+no
+
+Exhibit 5. Monte dei Paschi against the value of Intesa Sanpaolo’s final offer since 5 June 2026 (€ a share), with
+MPS’s premium or discount to the base offer below (%)
+
+June: 16%
+below today’s
+terms
+
+Monte dei Paschi
+
+Intesa offer, base
+
+Intesa offer, at 90%
+
+12.00
+11.27
+11.11
+10.97
+
+10.00
+
+MPS against the base offer (%)
+
+0
+
++1.3% over
+the base offer
+
+−10
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec
+
+Sources: Yahoo Finance daily closes for BMPS.MI and ISP.MI, 5 June to 29 December 2026. Offer value = 1.664 Intesa shares plus
+€1.25, or €1.55 if acceptances reach 90%, the terms set on 8 December, applied to every day for comparison; the June terms were 1.6
+shares and €1. Andra Markets arithmetic.
+
+Delfin’s 17.6%
+in on 23 Dec
+
+What is new since our banks report of 24 December (Andra Markets 2026-411) is the size of the
+tender. Acceptances were 7.33% on 22 December; on 23 December Delfin told its banks to tender its
+whole 17.6%, Radiocor reported, and by Monday Borsa Italiana counted 660,988,244 shares, 21.76%
+of those under offer, with Edizione’s stake already in. Intesa needs 66.67%, a threshold it may lower,
+by 22 January. At Tuesday’s prices the base offer is worth €10.97 and the 90% offer €11.27, against
+MPS at €11.11, so the market expects more than a bare majority but not quite 90%. UniCredit has done
+the opposite of bidding at home: it holds 47.6% of Commerzbank’s votes, has called a vote of no
+confidence in its board for 4 February, earned a 24.3% return on tangible equity in the third quarter and
+pays out 80%; at €82.94 it trades at 1.91 times tangible book and Intesa at 2.01. Crédit Agricole
+proposed on 9 November to merge its Italian bank into Banco BPM, lifting its 29.6% to about 45%
+with a €1 billion special dividend; BPM’s board opened talks on 13 November.
+Exhibit B. Italy’s bank deals at 29 December 2026
+
+Deal
+
+Terms
+
+Where it stands
+
+Next
+
+Intesa / Monte dei Paschi
+
+1.664 ISP + €1.25 (€1.55 at
+90%)
+
+21.76% tendered, 28 Dec
+
+closes 22 Jan; pays
+29 Jan
+
+MPS / Mediobanca merger
+
+2.45 MPS per Mediobanca
+
+rejected by MPS holders,
+29 Oct
+
+Mediobanca still
+listed
+
+MPS / Banco BPM and Banca
+Generali
+
+exchange offers
+
+rejected, >90% against
+
+withdrawn
+
+Crédit Agricole Italia / Banco
+BPM
+
+merger; CA to ≈ 45%; €1bn
+dividend
+
+talks since 13 Nov
+
+terms in 2027
+
+UniCredit / Commerzbank
+
+0.485 UCG per share
+
+47.6% of votes
+
+EGM 4 Feb
+
+Sources: Intesa Sanpaolo (8 June 2026); Borsa Italiana acceptance data as reported by Teleborsa (28 December) and Radiocor (23
+December); Il Foglio and Il Sole 24 Ore (29 October); Andra Markets 2026-265 and 2026-411. MPS’s stake in Mediobanca is as reported
+after its 2025 offer. Secondary where not a company document.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ITALY’S FTSE MIB IN 2026
+
+4 OF 6
+
+UniCredit:
+1.91x book
+
+4.0 Enel and Eni
+Enel: EPS
+≈ €0.74
+
+The grid and the windfall
+
+Enel is the index’s defensive heavyweight, and it had a quiet year with a sharp autumn. In the nine
+months to September ordinary EBITDA rose 4% to €17.9 billion and ordinary net income 6% to €6.0
+billion, with Spain and Latin America making up for lower margins in Italy, where prices for fixed-rate
+household customers fell and dry weather cut hydro output. Net debt rose to €66.2 billion from €57.2
+billion. Enel expects earnings of about €0.74 a share, the top of its range, and pays a 7% higher interim
+dividend of €0.245 from 20 January. The shares fell to €8.67 on 1 October and have risen 14.7% since
+the end of September, to 13.6 times this year’s earnings. Eni did more for the index than any other
+company. Its third-quarter adjusted net profit was €2.80 billion against €1.25 billion a year earlier, and
+€6.44 billion in nine months; it paid a €0.46 extraordinary dividend in December, raised its buyback to
+€3.8 billion with gearing at 9%, and deconsolidated Plenitude (Andra Markets 2026-388). At €25.08 it
+is 2.5% higher than on 23 December and trades at about 8.6 times its nine-month earnings annualised.
+
+5.0 Stellantis and Ferrari
+6 Feb:
+−25.2%
+
+The year’s worst and its steadiest
+
+Stellantis lost a quarter of its value on 6 February, when it booked about $26 billion of impairments,
+reported a €22.3 billion net loss for 2025 and dropped its dividend (Andra Markets 2026-181).
+Moody’s moved its Baa3 rating to negative on 7 December. The shares made their low of €2.58 on 16
+December; the next day Stellantis said it ‘firmly denies the rumors of a capital increase’, though it did
+not deny reports that it had asked suppliers to wait for payment until 2027, and the shares rose 2.0%.
+At €2.91 it is worth about an eighth of Ferrari. Ferrari is the opposite case. It shipped 10,170 cars in
+nine months, 318 fewer than a year earlier, earned more on each, and raised its 2026 forecast twice to
+earnings of at least €9.85 a share (Andra Markets 2026-441). It closed at a record €387.90 on Monday
+and at €386.20 on Tuesday, up 21.2% this year from a low of €273.80 in March, about 39 times this
+year’s earnings.
+
+6.0 Earnings and Valuation
+
+Cheap, and paid to wait
+
+Exhibit C. What the market and its heavyweights cost, late 2026
+
+Market or company
+
+Measure
+
+Value Source
+
+FTSE MIB
+
+forward P/E, end-Nov
+
+11.3x Siblis Research
+
+FTSE MIB
+
+dividend yield, 30 Nov
+
+4.53% FTSE Russell
+
+IBEX 35 / DAX / CAC 40
+
+forward P/E, end-Nov
+
+12.2x / 14.3x / 13.4x Siblis Research
+
+Intesa Sanpaolo
+
+price to tangible book
+
+2.01x Andra Markets
+
+UniCredit
+
+price to tangible book
+
+1.91x Andra Markets
+
+Enel
+
+P/E on 2026 EPS of €0.74
+
+13.6x Andra Markets
+
+Eni
+
+P/E, 9M earnings annualised
+
+8.6x Andra Markets
+
+Ferrari
+
+P/E on 2026 EPS of €9.85
+
+39x Andra Markets
+
+Sources: Siblis Research as reported in Andra Markets 2026-313; FTSE Russell factsheet (30 November 2026); tangible book per share of
+€2.9 (Intesa, excluding AT1) and €43.50 (UniCredit) from Andra Markets 2026-411; Enel guidance; Eni earnings per share from Andra
+Markets 2026-388; prices of 29 December. Measures differ in basis and date.
+
+11.3x and
+4.5% yield
+
+Earnings did more of the work than the multiple. At about 11.3 times forward earnings at the end of
+November, Milan is the cheapest of Europe’s large markets, a little below London and about a point
+below Madrid, with a 4.5% dividend yield; the index rose 14.8% while the multiple stayed near where
+it began, because banks and Eni earned far more. The cheapness is mostly composition. Banks at two
+times tangible book earning 24% to 26% on it, and an oil major at about nine times a war-year profit,
+cannot carry the multiples of software or luxury. What Milan lacks is growth it can pay for: Ferrari at
+39 times is the only large company priced for it, and the chip and cable names that were,
+STMicroelectronics and Prysmian, are a third and a fifth below their highs. Earnings growth for 2027
+will have to come from somewhere other than oil and net interest income, which is why we read 2027
+as a year for dividends more than for multiples.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Eni: €2.80bn
+in Q3
+
+ITALY’S FTSE MIB IN 2026
+
+5 OF 6
+
+Ferrari: record
+€387.90, 28 Dec
+
+7.0 Our Reading and the Outlook
+own UniCredit
+and Eni
+
+Own the payers, wait for Siena
+
+We start 2027 with the index where it has been since August and the decisions in a few weeks. We
+would own UniCredit and Eni: UniCredit for an 80% payout at 1.9 times book with Commerzbank as
+an option, Eni for the windfall it is still returning, though it is the heavyweight most exposed to a
+lasting peace in the Gulf. We would wait for the MPS result before adding Intesa, whose shares carry
+the dilution of a €30 billion offer; once it closes, at 21.8% and rising, Intesa is again a bank that pays
+out 95% of what it earns. Enel at 13.6 times is a fair price for 6% dividend growth. Ferrari is the
+quality the index lacks and is priced for it. Stellantis is cheap only on revenue; we would wait for fullyear cash flow and its 2027 guidance before calling a bottom.
+Exhibit D. The calendar for Italian equities
+
+Date
+
+Event
+
+Why it matters
+
+Early Jan
+
+US chip export law takes effect
+
+STMicroelectronics, Technoprobe
+
+20 Jan
+
+Enel interim dividend, €0.245
+
+first of the 2026 payout
+
+22 Jan
+
+Intesa offer for MPS closes
+
+66.67% and the 90% price
+
+4 Feb
+
+Commerzbank EGM; ECB decision
+
+UniCredit’s motion; deposit 2.75%
+
+Early Feb
+
+UniCredit and Intesa Q4 results
+
+2027 payouts
+
+February
+
+Ferrari full year and 2027 view
+
+pricing after two raises
+
+Late Feb
+
+Stellantis and Eni full year
+
+cash flow; buyback at lower oil
+
+Mid-Mar
+
+FTSE MIB quarterly review
+
+Stellantis’s weight
+
+Stellantis:
+wait for cash
+
+Sources: Intesa Sanpaolo offer document (22 and 29 January); Enel (20 January); Commerzbank and ECB as in Andra Markets 2026411. Results dates marked by month are estimates based on 2026 timing.
+
+Three things would change our reading. An MPS offer that fails to reach two thirds would leave Siena
+half-owned and Generali’s ownership open. A spread over Bunds above 150 basis points would hit
+UniCredit’s €43 billion and Intesa’s €39 billion of Italian government bonds. And a peace that took
+Brent below $70 would remove the year’s largest contributor. The first is the one to watch: in 2026
+Milan’s record was built on banks and oil, and in January the largest bank decides how big it wants to
+be.
+
+reading: a record built on banks and oil, at 11 times earnings and a
+4.5% yield. own unicredit and eni, add intesa after siena, leave stellantis
+until it shows cash
+Methodology and Source Notes
+Method. Index and share prices are Yahoo Finance closes (Borsa Italiana) to Tuesday 29 December 2026, price only; Milan’s last
+session of 2025 was 30 December and it was closed on 24 and 25 December 2026. Weights of the ten largest members are FTSE
+Russell’s at 30 November 2026, read at source; contributions carry those weights back by relative price change and ignore the
+quarterly reviews; Stellantis’s weight (about 1.05%) is our estimate from FTSE Russell’s autos supersector, so its contribution is
+approximate. Member market values are Borsa Italiana’s November statistics. Enel’s nine-month release and Intesa’s offer
+announcement were read at source. Secondary, not checked against the original: MPS acceptances and Delfin’s tender (Teleborsa,
+Radiocor), the 29 October votes (Il Foglio, Il Sole 24 Ore), Crédit Agricole’s terms, Stellantis’s supplier talks, Generali’s nine months,
+the Saipem review, the BTP close of 28 December (ANSA via SoldiOnline) and the forward multiples (Siblis Research via Andra
+Markets 2026-313). Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note
+is analysis, not investment advice.
+Principal sources. Yahoo Finance; FTSE Russell; Borsa Italiana; Enel; Intesa Sanpaolo; Stellantis; Teleborsa; Radiocor; Il Foglio; Il
+Sole 24 Ore; ANSA; Siblis Research; Andra Markets 2026-181, 2026-265, 2026-284, 2026-306, 2026-313, 2026-349, 2026-381,
+2026-388, 2026-411, 2026-416 and 2026-441.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+ITALY’S FTSE MIB IN 2026
+
+6 OF 6
+
+what would
+change it

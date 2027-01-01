@@ -1,0 +1,970 @@
+Andra Markets · Global Markets Research
+Equities · European Real Estate
+
+Thematic Research
+
+Report No. 2026-500 · Wednesday, 30 December 2026
+
+Sector Review · Vonovia, Segro, URW, Landsec, British Land and Merlin: rents, values, yields and debt, to 29
+December
+
+European Real Estate in 2026:
+Rents Up, Rates Up, Shares
+Split
+Rents rose at every one of the six big European landlords we follow, and their valuations
+held. What moved the shares was the price of money: the ECB raised rates three times, the
+ten-year Bund yield rose 46 basis points to 3.40% and Vonovia, the most rate-sensitive of
+them, lost 27%. London did better, helped by a bid for Segro. We read rents, values, yields,
+refinancing and discounts.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The landlords’ businesses had a good year and their shares a mixed one. Like-
+
+Vonovia at
+39% of NTA
+
+for-like rents rose 3.4% to 12% across the six, vacancy is near record lows and the latest valuations
+moved between −1.2% and +1.5%. But the ten-year Bund yield ended Tuesday at 3.40%, 46 basis
+points higher this year and 15 above the 3.25% of our ECB report (Andra Markets 2026-276), and the
+shares traded on it. Vonovia is down 26.6% at €18.02, 39% of its net tangible assets; Merlin is down
+6.3% and URW up 4.1%. The UK names gained: Segro 35.6% on Prologis’s agreed offer, Landsec
+18.0% and British Land 10.4%. The landlords refinanced at 3-4% and kept leverage stable, so the
+discount is a bet on rates, not on solvency. We prefer the London landlords with rising rents and long
+debt, and see Vonovia as the cheapest way to own a fall in Bund yields, not a credit risk.
+10-year Bund yield, 29
+Dec
+
+3.40%
+
+Vonovia, YTD to 29 Dec
+
+Segro, YTD to 29 Dec
+
+Median discount to NTA,
+
+−26.6%
+
++35.6%
+
+six names
+
+€18.02; NTA €46.31
+
+977p; Prologis offer,
+0.0920 shares
+
++46bp in 2026; peak
+3.69% on 28 Sep
+
+LAND 118
+
+BLND 110
+
+URW 104
+
+Prologis bid, July
+
+EUR FUND 96
+
+from +8% (Segro) to
+−61% (Vonovia)
+
+MRL 94
+
+VNA 73
+140
+
+136
+
+120
+118
+110
+104
+100
+96
+94
+80
+
+73
+
+10-year Bund, %
+
+Bund 3.40%,
+low 2.73%
+on 2 Mar
+
+2.0
+
+0.0
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, BUNDESBANK, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes in local currency (VNA.DE, SGRO.L, URW.PA, LAND.L, BLND.L, MRL.MC; IQQP.DE, the iShares
+European Property Yield fund), 30-31 December 2025 to 29 December 2026; Deutsche Bundesbank Svensson curve, 10 years.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Segro
++35.6%
+
+−21%
+
+Exhibit 1. Six European landlords and a European property fund in 2026, rebased to 100 at the end of 2025, with the
+ten-year Bund yield below (%)
+SGRO 136
+
+Bund 10y
+3.40%,
++46 bp
+
+EUROPEAN REAL ESTATE IN 2026
+
+1 OF 6
+
+London up,
+Germany
+down
+
+1.0 The Year: Dearer Money
+deposit
+2.00% →
+2.75%
+
+Three hikes, higher yields
+
+Real estate is a long-duration asset financed with debt, and 2026 raised the price of both. The ECB
+lifted its deposit rate in June, September and December, to 2.75% from 2.00%, as an energy shock that
+began in March kept inflation up (Andra Markets 2026-276). The ten-year Bund, which ended 2025 at
+2.94% on the Bundesbank’s curve, fell to 2.73% on 2 March, rose to 3.69% on 28 September and
+closed at 3.40% on Tuesday, its highest since early October and 23 basis points above the 3.17% of our
+Bund report of 16 December (Andra Markets 2026-267). The five-year, which sets the cost of most
+new property debt, is 67 basis points higher this year at 3.11%. In London, Bank Rate stayed at 4% on
+a 5-4 vote (Andra Markets 2026-275), but the ten-year gilt reached 5.00% on 17 December, 53 basis
+points up on the year. The landlords’ own markets did not weaken; their valuers held yields steady, and
+the shares, not the buildings, took the repricing.
+
+gilt 10y
+5.00%
+(17 Dec)
+
+Exhibit A. The rates behind the year: end-2025 against 29 December 2026
+
+Rate
+
+End-2025
+
+29 Dec 2026
+
+Change
+
+ECB deposit rate
+
+2.00%
+
+2.75%
+
++75bp
+
+Bund, 2-year
+
+2.11%
+
+3.10%
+
++99bp
+
+Bund, 5-year
+
+2.44%
+
+3.11%
+
++67bp
+
+Bund, 10-year
+
+2.94%
+
+3.40%
+
++46bp
+
+Gilt, 10-year (17 Dec)
+
+4.47%
+
+5.00%
+
++53bp
+
+EUR/GBP
+
+0.872
+
+0.835
+
+−4.2%
+
+Sources: Deutsche Bundesbank, Svensson term structure (Bund yields; end-2025 is 30 December); Bank of England database, IUDMNPY,
+latest available 17 December; ECB; Yahoo Finance (EUR/GBP); Andra Markets 2026-275 and 2026-276 for policy rates.
+
+2.0 Rents: Still Rising
+British Land
++12% LFL;
+campuses
++25%
+
+Scarce space, few new buildings
+
+Every one of the six reported higher like-for-like rents, which is why the operating results and the
+share prices tell different stories. British Land grew net rents 12% in the six months to September, 25%
+on its London campuses, and raised its earnings guidance to 31.0p a share. Landsec’s like-for-like
+income rose 6.2%, with relettings 16% above previous rents and occupancy at 97.7% in offices and
+97.8% in retail, its highest in twenty years. Segro grew net rents 5.3% in the first half and captured a
+44% uplift on UK rent reviews. Unibail-Rodamco-Westfield’s shopping-centre rents rose 3.8% in nine
+months on tenant sales up 5.2%, and its vacancy fell to 3.9%. Vonovia’s German flats are 97.7% let,
+with organic rent growth of 3.8%, trimmed from 4%. Merlin’s rents rose 3.4% like for like and its data
+centres added €46.5 million of rent. Rental growth of 3-6% a year is above inflation in the euro area
+and close to it in Britain, which is what a landlord is for.
+Exhibit 2. Like-for-like rental growth at six European landlords in the latest reported period (%)
+
+12.0%
+
+all
+positive
+
++12.0%
+
+10.0%
+8.0%
++6.2%
+
+6.0%
+
++5.3%
+
+4.0%
+
++3.8%
+
++3.8%
+
+Vonovia
+
+URW
+
++3.4%
+
+2.0%
+0.0%
+
+British Land
+
+URW vacancy
+3.9%,
+a record low
+
+Landsec
+
+Segro
+
+Merlin
+
+Sources: company results. British Land, Landsec: net rental income, six months to 30 September 2026; Segro: net rental income, H1
+2026; Vonovia: organic rent growth, 12 months to 30 September; URW: shopping-centre gross rental income, 9M 2026; Merlin: gross
+rents, 9M 2026. Measures differ by company.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN REAL ESTATE IN 2026
+
+2 OF 6
+
+3.0 Valuations and the Discount
+values
+−1.2% to
++1.5%
+
+Books held, prices did not
+
+Valuers did not follow the bond market. Over the latest half-year, Segro’s portfolio fell 1.2%, mostly
+because a new UK valuer used higher yields, while URW’s rose 0.9%, Landsec’s 0.8% on a like-forlike basis and British Land’s 1.5%; Vonovia’s €85.75 billion portfolio is 1.5% higher than at the end of
+2025. Net tangible assets per share were flat to higher: €46.31 at Vonovia, €115.60 at URW, €16.13 at
+Merlin, 599p at British Land and 863p at Landsec after its share issue. The market disagrees. On
+Tuesday’s closes the six trade between 8% above and 61% below their last reported NTA, with a
+median discount of 21%. Vonovia’s 61% is the widest; the company itself measured a correlation of
+−0.81 between its shares and the ten-year Bund to September, and on our arithmetic it is −0.90 for the
+full year. Only Segro, with a bid, trades above book.
+Exhibit B. Six landlords: results, balance sheets and price at the end of 2026
+
+Company
+
+NTA/share
+
+Price, 29 Dec
+
+Premium
+
+Valuation
+
+LTV
+
+Cost of debt
+
+Vonovia (Sep)
+
+€46.31
+
+€18.02
+
+−61.1%
+
++1.5% (9M)
+
+46.1%
+
+3.2%*
+
+Segro (Jun)
+
+902p
+
+977p
+
++8.3%
+
+−1.2% (H1)
+
+31%
+
+2.8%
+
+URW (Jun)
+
+€115.60
+
+€96.58
+
+−16.5%
+
++0.9% (H1)
+
+41.9%
+
+2.3%
+
+Landsec (Sep)
+
+863p**
+
+734p
+
+−14.9%
+
++0.8% (H1)
+
+37.1%**
+
+3.8%
+
+599p
+
+445.8p
+
+−25.6%
+
++1.5% (H1)
+
+39.6%
+
+3.8%
+
+€16.13
+
+€11.65
+
+−27.8%
+
+none in Q3
+
+24.9%
+
+2.71%
+
+British Land (Sep)
+Merlin (Sep)
+
+Vonovia
+−61% to
+NTA
+
+Sources: company results (Vonovia Q3 2026 statement; Segro, URW H1 2026; Landsec, British Land half-year to 30 September 2026;
+Merlin 9M 2026 summary), read in the original; Yahoo Finance closes. *Average coupon on 2026 refinancing. **Pro forma for the
+£500m equity issue. LTV is each company’s own measure.
+
+Exhibit 3. Premium (+) or discount (−) of the share price to last reported EPRA net tangible assets per share, 29
+December 2026 (%)
+8.3%
+
+Segro (Prologis bid)
+−14.9%
+
+Land Securities
+
+−16.5%
+
+Unibail-Rodamco-Westfield
+−25.6%
+
+British Land
+
+−27.8%
+
+Merlin Properties
+Vonovia
+
+−61.1%
+
+−60.0%
+
+−40.0%
+
+−20.0%
+
+0.0%
+
+Sources: Yahoo Finance closes of 29 December 2026; NTA per share from the results in Exhibit B (Landsec pro forma for its equity issue).
+Andra Markets arithmetic.
+
+Exhibit G. Valuers’ yields against the ten-year government bond yield
+
+Portfolio
+
+Yield measure
+
+Yield
+
+Change
+
+10-year govt
+
+Spread
+
+URW (Jun)
+
+net initial
+
+5.3%
+
+flat on Dec
+
+Bund 3.40%
+
+1.9pp
+
+Landsec (Sep)
+
+equivalent
+
+6.3%
+
++2bp in H1
+
+gilt 5.00%
+
+1.3pp
+
+British Land (Sep)
+
+net equivalent
+
+6.1%
+
++3bp in H1
+
+gilt 5.00%
+
+1.1pp
+
+Segro (Jun)
+
+net true equivalent
+
+5.6%
+
++10bp in H1
+
+gilt 5.00%
+
+0.6pp
+
+Sources: URW H1 2026 results (shopping centres and total portfolio); Landsec, British Land half-year results to 30 September; Segro H1
+2026 results, all read in the original; Bundesbank (29 December) and Bank of England (17 December) for bond yields. Spreads are Andra
+Markets arithmetic against current yields.
+
+Segro: 0.6pp
+over gilts
+
+Exhibit G shows why the valuers have held. Their yields have barely moved, so the cushion over
+government bonds has thinned: Segro’s portfolio is valued at only 0.6 percentage points over the tenyear gilt, and the London office landlords at 1.1-1.3. If gilt and Bund yields stay where they are, the
+year-end valuations in January are more likely to fall than rise, which would bring the books towards
+the share prices rather than the other way round.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN REAL ESTATE IN 2026
+
+3 OF 6
+
+median
+−21%
+
+4.0 Vonovia: A Bund Trade With Flats Attached
+low €15.98
+on 29 Oct
+
+−0.90 correlation
+
+Vonovia shows the year most clearly. Its operations improved: rental EBITDA rose 3.5% in nine
+months on a portfolio about 5,000 flats smaller, vacancy is 2.3% and the company expects adjusted
+EBITDA in the lower half of €2.95-3.05 billion this year and adjusted EBT at about the same level in
+2027. What went the other way was interest. The adjusted net financial result rose 16.5% to €637
+million, adjusted EBT per share fell 5.9% to €1.66, interest cover slipped to 3.5 times and loan-tovalue rose to 46.1%. The shares fell from €28.69 in February to €15.98 on 29 October, as the Bund
+rose from its March low; they have recovered 13% since, to €18.02, with a dividend of €1.25 that
+yields 6.9%. Berlin’s debate on socialising large landlords’ flats added noise, though the federal
+coalition has promised a statutory limit. At 39% of NTA, the market prices Vonovia’s flats at a yield
+well above what they change hands for; what would close the gap is lower rates, not better rents.
+
+ICR 3.5x;
+LTV 46.1%
+
+Exhibit 4. Vonovia’s share price (€, left) and the ten-year Bund yield (%, right), June 2025 to December 2026
+VONOVIA, € 18.0
+
+BUND 10Y, % (R) 3.4
+
+Bund peak 3.69%, 28 Sep
+
+30.0
+
+Bund up,
+Vonovia
+down
+
+3.6
+
+28.0
+3.4
+3.4
+
+26.0
+
+3.2
+
+24.0
+22.0
+
+3.0
+
+20.0
+2.8
+18.0
+
+18.0
+
+2.6
+
+16.0
+Jul 2025
+
+Oct 2025
+
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, BUNDESBANK, DAILY, 02JUN2025-29DEC2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (VNA.DE); Deutsche Bundesbank Svensson curve, 10 years, to 29 December 2026.
+
+5.0 Refinancing: Dearer, Not Difficult
+Merlin:
+€3.75bn at
+100bp
+
+Long debt, open markets
+
+Higher rates have raised the cost of debt without closing the market to the landlords. Vonovia
+refinanced about €4.2 billion in nine months at an average coupon of 3.2% and about eight years,
+including a €2 billion three-tranche bond at 3.87% in July and an €850 million zero-coupon
+convertible. URW raised €2.1 billion in the first half and €520 million more in the third quarter, won
+an upgrade to Baa1 from Moody’s and keeps its average cost at 2.3%. Merlin signed a €3.75 billion
+loan and credit line at a margin of 100 basis points on 30 October, repaid an €800 million bond in cash
+and has no maturity for three years. In London British Land arranged £2.9 billion, with no refinancing
+needed until 2030, and Landsec, rated AA, needs none until 2029 and raised £500 million of equity to
+buy shopping centres yielding 7.9%. The average cost of debt is still rising, by about 20 basis points a
+year at most of the six, because old cheap debt rolls into new debt at 3-4%: that, not access, is what
+holds earnings back.
+Exhibit C. Selected financings by the six in 2026
+
+Company
+
+Deal
+
+Terms
+
+Date
+
+Vonovia
+
+€2.0bn bond, 5, 8.5 and 12 years
+
+average coupon 3.87%
+
+6 Jul
+
+Vonovia
+
+€850m convertible, 2031
+
+zero coupon
+
+23 Jun
+
+Merlin
+
+€2.25bn loan + €1.5bn credit line
+
+margin 100bp; to 2032-34
+
+30 Oct
+
+URW
+
+€2.1bn in H1; €520m in Q3
+
+average cost 2.3%; Baa1
+
+2026
+
+British Land
+
+£775m credit line, 13 banks
+
+initial margin 90bp
+
+H1 FY27
+
+Landsec
+
+£500m equity issue
+
+funds £611m of retail at 7.9%
+
+Nov
+
+Sources: Vonovia Q3 2026 interim statement; Merlin 9M 2026 summary; URW H1 2026 results and Q3 2026 trading update; British Land
+and Landsec half-year results, all read in the original.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN REAL ESTATE IN 2026
+
+4 OF 6
+
+Moody’s:
+URW to Baa1
+
+6.0 Segro and the Private Bid
+0.0920 PLD
+per share;
+cash 1,031.7p
+
+How a discount closes
+
+The one discount that closed was closed by a buyer. Prologis made four proposals before Segro’s board
+agreed to a ‘best and final’ offer in July, and on 4 August the two announced terms: 0.0920 new
+Prologis shares for each Segro share, with a partial cash alternative at a fixed 1,031.7p, about £3.5
+billion in all. Shareholders approved it with 98% of the votes on 28 September, and completion is
+expected in the first half of 2027. On Tuesday’s closes the all-share terms are worth about 948p and the
+basic mix of cash and shares about 969p, against a Segro price of 977p, 8% above its NTA. Private and
+listed buyers are paying for the data-centre land and logistics rents that the market discounts. Prologis
+paid book value or more in a year of rising yields, which is the best evidence that the discounts at the
+others are too wide. US REITs saw the same this year, with cash buyers paying premiums of 12-34%
+(Andra Markets 2026-293).
+
+7.0 The Wider Sector and What Is New
+Aroundtown
+−27.6%
+
+98% voted
+for, 28 Sep
+
+Sweden and London lead
+
+The same split runs through the rest of the listed sector. German residential and office owners fell:
+Aroundtown 27.6%, LEG 6.8% and TAG 5.9%, while the Paris office landlords Gecina and Covivio
+lost about 17%. Shopping centres and London did better: Klépierre rose 18.8%, Derwent London
+16.0% and Castellum, in Stockholm, 34.2%. The iShares European Property Yield fund is down 3.9%,
+against a rise of 11.7% in the STOXX Europe 600, so property lagged the market by about 16 points in
+a year when its tenants paid more. Since our Bund report of 16 December the ten-year yield has added
+23 basis points, and the six landlords have moved by less than 3% since 23 December’s closes, with
+Segro’s 2.8% the largest move.
+
+STOXX 600
++11.7%
+
+Exhibit 5. European listed property in 2026: price change, YTD to 29 Dec (%)
+Segro
+Castellum
+Klépierre
+Landsec
+Derwent London
+STOXX Europe 600
+British Land
+URW
+LondonMetric
+WDP
+iShares Eur. Property Yield
+Colonial
+TAG Immobilien
+Merlin
+LEG
+Unite
+Balder
+Covivio
+Gecina
+Vonovia
+Aroundtown
+
+−26.6%
+−27.6%
+
+−30.0%
+
+−12.4%
+−14.6%
+−17.3%
+−17.4%
+
+−20.0%
+
++4.1%
++2.9%
+
+−3.9%
+−3.9%
+−5.8%
+−5.9%
+−6.3%
+−6.8%
+
+−10.0%
+
+0.0%
+
++35.6%
++34.2%
+
++18.8%
++18.0%
++16.0%
++11.7%
++10.4%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
+Source: Yahoo Finance closes in local currency, last 2025 close to 29 December 2026 (SGRO.L, CAST.ST, LI.PA, LAND.L, DLN.L,
+BLND.L, URW.PA, LMP.L, WDP.BR, IQQP.DE, COL.MC, MRL.MC, LEG.DE, UTG.L, BALD-B.ST, COV.PA, GFC.PA, VNA.DE, AT1.DE;
+^STOXX). Price returns.
+
+Exhibit F. What is new since our earlier reports
+
+Report
+
+Then
+
+Now (29 Dec)
+
+2026-267, Bunds (16 Dec)
+
+10-year Bund 3.17%
+
+3.40%, +23bp
+
+2026-276, ECB (21 Dec)
+
+deposit 2.75%; 10-year 3.25% (18 Dec)
+
+rate unchanged; 10-year +15bp
+
+2026-293, US REITs (22 Dec)
+
+cash buyers paid 12-34% premiums
+
+Prologis-Segro at about NTA
+
+2026-284, IBEX 35 (22 Dec)
+
+Merlin −10.3% YTD
+
+−6.3% YTD
+
+2026-193, data centres (11 Dec)
+
+record-low vacancy, dear money
+
+Merlin: 160 MW leased
+
+Sources: Andra Markets reports as named; current levels from the Bundesbank and Yahoo Finance; Merlin 9M 2026 summary.
+
+8.0 Our Reading and What to Watch
+
+Rates decide 2027
+
+The landlords end 2026 with stronger operations and weaker share prices, and the gap is rates. We
+expect one more ECB increase, to 3.00% in March (Andra Markets 2026-276), and the ten-year Bund
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN REAL ESTATE IN 2026
+
+5 OF 6
+
+London,
+Stockholm
+up; Berlin,
+Paris down
+
+between 3.1% and 3.7% in the first half; a Bund below 3% would be the trigger for a re-rating of the
+German residential names. We prefer Landsec and British Land, whose rents grow fastest and whose
+debt is longest, hold Merlin for its data centres, and treat Vonovia as a rates trade rather than a credit.
+Segro is a merger arbitrage now, not a property call.
+Exhibit D. Scenarios for 2027, with our odds
+
+Scenario
+
+Odds
+
+Bund 10y For the six
+
+Rates peak in spring
+
+50%
+
+3.0-3.4% discounts narrow; Vonovia, Merlin lead
+
+Higher for longer
+
+30%
+
+3.5-4.0% values start to fall; UK names hold
+
+Growth scare, fast cuts
+
+20%
+
+below 3.0% sharp rally; another take-private
+
+Source: Andra Markets Equity Research Desk judgement. Odds are not market prices.
+
+ECB: 3.00%
+in March?
+
+The risks run both ways. Another energy shock or a fourth and fifth ECB hike would push the Bund
+towards 4% and force the valuers to move, which would hit the most leveraged first: Vonovia at 46%
+loan-to-value and URW at 42%. A regulatory turn in Berlin, beyond the federal limit already promised,
+would hurt Vonovia’s rents rather than its yields. On the other side, a quick fall in inflation, or another
+bid like Prologis’s, could close the discounts faster than rates alone. Neither is our central case; we
+would add to Vonovia below €17 only with the Bund under 3.2%.
+Exhibit E. What to watch
+
+When
+
+Event
+
+Why it matters
+
+Jan
+
+Year-end valuations at the six
+
+whether valuers follow yields
+
+5 Feb
+
+ECB meeting; Bank of England
+
+a fourth hike, or a pause
+
+18 Feb
+
+Vonovia preliminary 2026 figures
+
+NTA and 2027 EBT guidance
+
+Feb
+
+Segro, URW and Merlin full-year results
+
+rents, NTA and dividends
+
+H1 2027
+
+Prologis-Segro court hearing and completion
+
+the end of the arbitrage
+
+Sources: company financial calendars (Vonovia via its investor page); ECB and Bank of England meeting calendars as in Andra Markets
+2026-275 and 2026-276; Segro scheme document. Dates marked by month follow past practice.
+
+reading: the buildings did their job, the bond market did not. rents rose
+everywhere; the discount is a rates bet. prefer london’s long-debt
+landlords, trade vonovia on the bund
+Methodology and Source Notes
+Method. Share prices are Yahoo Finance closes of 29 December 2026 in local currency; London was shut on 28 December. Year-todate returns run from the last 2025 close (30 December for Xetra, which was shut on 31 December) and are price returns. Bund yields
+are the Bundesbank’s Svensson curve; the ten-year gilt is the Bank of England’s par yield, latest 17 December. NTA, valuations, rents,
+LTV, costs of debt and financings are from the companies’ results and statements, read in the original; their measures differ and are
+compared as each company reports them. Discounts, the median, Vonovia’s 2026 correlation and the value of Prologis’s offer (at
+$131.64 and $1.2778) are Andra Markets arithmetic. Secondary, not checked against a primary source: Segro’s vote (via Kalkine and
+Market Review), Vonovia’s calendar dates and CFO appointment, and the Berlin debate beyond Vonovia’s own account. Scenarios and
+odds are the desk’s judgement. Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk.
+This note is analysis, not investment advice.
+Principal sources. Vonovia; Segro; Prologis (SEC Form 8-K, 4 August 2026); Unibail-Rodamco-Westfield; Land Securities; British
+Land; Merlin Properties; Deutsche Bundesbank; Bank of England; ECB; Yahoo Finance; Kalkine; Market Review; Andra Markets
+2026-193, 2026-267, 2026-275, 2026-276, 2026-284 and 2026-293.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+EUROPEAN REAL ESTATE IN 2026
+
+6 OF 6
+
+risks run
+both ways

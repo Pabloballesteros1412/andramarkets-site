@@ -1,0 +1,961 @@
+Andra Markets · Global Markets Research
+Equities · US Card Issuers and Networks
+
+Thematic Research
+
+Report No. 2026-451 · Wednesday, 30 December 2026
+
+Company Research · Card spending, the Platinum refresh, credit, net interest income, results, buybacks and valuation
+
+American Express in 2026:
+Record Spending, Best Credit,
+Lower Price
+American Express will finish 2026 with record revenue, earnings up about 15% and the
+lowest write-off rates among the big card issuers, and its shares are down 17.3%. They fell
+on every one of its four results days. This report reads card spending, the cost and payoff of
+the Platinum refresh, credit, net interest income, the results, buybacks and the price, and
+says what is new since our December reports on the card networks, consumer credit and
+Capital One.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. American Express closed at $305.86 on Tuesday, 17.3% lower this year and
+
+fees +16%
+per card
+$119 → $136
+
+20.3% below its high of $383.56 on 6 January, while the S&P 500 rose 8.0% and Visa 27.4%. The
+business has not slowed. Third-quarter revenue rose 9% to a record $20.1 billion, adjusted EPS 13% to
+$4.68, and the company raised its 2026 adjusted guide to $17.60-17.90. Card fees grew 16% as the
+refreshed Platinum card raised the average fee per card to $136 from $119, and net interest income
+grew 10%. Credit improved: US consumer cards wrote off 1.7% in November against 2.0% a year
+earlier. The shares fell on the 10% cap, February’s AI scare and each results day. The market is pricing
+Amex as a lender with a cap risk, not as a network with the best customers. At 17 times this year’s
+earnings, a third below its own level a year ago and half the networks’ multiple, we think the shares are
+cheap for a 13% grower.
+American Express shares,
+YTD to 29 Dec
+
+−17.3%
+$305.86; −20.3% from the
+6 Jan high; +1.1% since 23
+Dec
+
+Revenue, third quarter
+
+Average fee per card, Q3
+
+$20.1bn
+
+$136
+
++9%; adjusted EPS $4.68,
++13%; 2026 guide raised
+
+$119 a year earlier; net
+card fees +16% to $2.97bn
+
+US consumer write-off
+rate, Nov
+
+AXP −17.3%;
+S&P +8.0%
+
+Nov write-off
+1.7% vs 2.0%
+
+1.7%
+2.0% in Nov 2025; 30+
+days late 1.2% vs 1.3%
+
+Exhibit 1. American Express, Visa, Mastercard, Capital One and the S&P 500 in 2026 (31 December 2025 = 100);
+American Express minus the S&P 500 in points below
+
+23 & 27 Feb:
+−7.2%, −7.9%
+
+AXP (R1) 83
+
+V (R1) 127
+
+MA (R1) 120
+
+COF (R1) 70
+
+S&P 500 (R1) 108
+
+between the
+networks and
+the lenders
+
+127
+120
+120
+108
+
+100
+83
+
+80
+
+70
+
+American Express minus S&P 500 (pts)
+
+0
+
+gap −25 pts;
+widest −32
+on 6 Oct
+
+−20
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (AXP, V, MA, COF, ^GSPC), 31 December 2025 to 29 December 2026, price only. Andra Markets
+arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMERICAN EXPRESS IN 2026
+
+1 OF 6
+
+1.0 The Shares
+four results
+days: −1.8%,
+−4.3%, −4.3%,
+−3.7%
+
+Sold on the news, every time
+
+American Express made its high of the year in its first week, at $383.56 on 6 January, and has spent the
+rest of 2026 between the card networks it competes with and the card lenders it is priced with. It lost
+4.3% on 12 January after the President called for a 10% cap on card interest (Andra Markets 2026272), and 7.2% on 23 February, when a widely read scenario had AI agents paying with stablecoins
+instead of cards (Andra Markets 2026-240). On 27 February it fell another 7.9%, a day when Capital
+One, Synchrony and Bread fell 6% to 11% and Visa and Mastercard rose. Then came the pattern that
+defines the year: the shares fell on all four results days, 1.8% on 30 January, 4.3% on 23 April and 24
+July and 3.7% on 23 October, each time after a beat or a raised guide. They touched $289.07 on 16
+December, the low of the year, and have risen 5.8% since; at $305.86 they are 1.1% above the close of
+23 December used in our Capital One report (2026-401). In the third quarter the company bought its
+own stock at an average of $331.37. Investors have sold the good quarters because each one also
+showed costs rising with the refresh.
+
+Q3 buyback
+at $331.37:
+8% above
+today
+
+Exhibit 2. American Express: share-price change on its four results days and on the other days that moved it most in
+2026 (%)
+17 Dec
+30 Jan: Q4 results
+15 Dec
+23 Oct: Q3 results
+16 Sep: first Fed hike
+24 Jul: Q2 results
+23 Apr: Q1 results
+12 Jan: 10% cap post
+23 Feb: AI-stablecoin note
+27 Feb
+
++3.1%
+
+every results
+day lower
+
+−1.8%
+−3.5%
+−3.7%
+−3.7%
+−4.3%
+−4.3%
+−4.3%
+−7.2%
+−7.9%
+
+−8.0%
+
+−6.0%
+
+−4.0%
+
+−2.0%
+
+0.0%
+
++2.0%
+
++4.0%
+
+Source: Yahoo Finance daily closes, change from the previous close. Results dates from the company’s Forms 8-K (Item 2.02). Causes of
+the 12 January and 23 February moves from Andra Markets 2026-272 and 2026-240; the 27 February and 15 December moves are
+matched by date only.
+
+2.0 Card Spending
+
+Young customers, abroad and on planes
+
+Exhibit A. American Express by segment, third quarter of 2026
+
+Segment
+
+Billed
+Growth
+business
+
+Revenue Growth
+
+Pretax
+Growth
+income
+
+Writeoffs*
+
+US Consumer Services
+
+$194.2bn
+
++9%
+
+$9,840m
+
++11%
+
+$2,295m
+
++24%
+
+1.6%
+
+Commercial Services
+
+$140.7bn
+
++3%
+
+$4,553m
+
++6%
+
+$1,029m
+
+−6%
+
+2.3%
+
+International Card
+Services
+
+$118.8bn
+
++11%
+
+$3,682m
+
++10%
+
+$432m
+
+−2%
+
+1.8%
+
+Global Merchant and
+Network
+
+$517.9bn†
+
++8%
+
+$2,082m
+
++6%
+
+$1,082m
+
++4%
+
+n/a
+
+Company
+
+$454.0bn
+
++8% $20,062m
+
++9%
+
+$4,531m
+
++18%
+
+1.8%
+
+Source: American Express third-quarter 2026 statistical tables (Form 8-K, Exhibit 99.2, 23 October 2026), pages 1 and 7 to 11, via SEC
+EDGAR. *Net write-off rate, principal only; small business only for Commercial Services. †Total network volumes, including partnerissued cards. Company pretax income includes the $982m GBTG gain and $336m restructuring charge in Corporate and Other.
+
+billed
+$454bn, +8%
+
+Spending on American Express cards grew at a steady 8% to 10% all year. Billed business was $454.0
+billion in the third quarter, 8% more than a year earlier, and $1.34 trillion in nine months, up 9%. The
+growth comes from three places. US consumers spent 9% more, and the company says its Millennial
+and Gen-Z card members are its largest and fastest-growing group. Travel and entertainment spending
+rose 10%, led by airlines and restaurants, faster than goods and services at 7%. And International Card
+Services, the fastest-growing segment, billed 11% more. The slow part is Commercial Services, up 3%,
+partly because Amex exited two small-business cobrand portfolios it had held for sale, which also cut
+that segment’s cards in force by 11%. Total network volumes, including cards issued by partner banks,
+were $517.9 billion. Visa and Mastercard grew payments volume at a similar pace (Andra Markets
+2026-240), but each Amex dollar also earns a fee, an interest margin and a merchant rate, and the
+average card member spends $6,735 a quarter. Spending has not given the market a reason to sell.
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMERICAN EXPRESS IN 2026
+
+2 OF 6
+
+abroad +11%;
+corporate +3%
+
+3.0 The Premium Card Refresh
+
+Fees up 16%, benefits up 36%
+
+Exhibit 3. Net card fees and Card Member services expense by quarter ($ billion)
+Net card fees
+3.00
+
+Card Member services expense
+
+1.98
+
+1.95
+
+2.00
+
+benefits
+stepped up
+first
+
+2.97
+
+2.86
+
+2.75
+
+2.63
+
+2.55
+
+2.01
+
+1.95
+
+1.48
+
+1.00
+0.00
+
+Q3 25
+
+Q4 25
+
+Q1 26
+
+Q2 26
+
+Q3 26
+
+Source: American Express statistical tables, third quarter of 2026 (consolidated statements of income), via SEC EDGAR. The refreshed
+US Platinum card launched in the third quarter of 2025; Card Member services is the cost of lounges, travel credits and other benefits.
+
+fees +$418m;
+services
++$529m
+
+The refresh of the US Platinum card, announced in September 2025 with an annual fee of $895 instead
+of $695 and more credits and lounge access, is the year’s central bet, and Exhibit 3 shows why the
+market has been wary. The benefits arrived at once: Card Member services expense jumped 32%
+between the third and fourth quarters of 2025 and was 36% higher a year later, $529 million more in
+the third quarter. The fees arrive as cards renew: net card fees rose $418 million, or 16%, and the
+average fee per card from $119 to $136. Rewards cost $482 million more and marketing 11% more.
+Card members appear to accept the price: new proprietary cards were 3.1 million in the quarter, against
+3.2 million a year earlier, and Amex says retention is strong. The 10-Q gives the turning point: growth
+in these customer engagement costs should ‘moderate next quarter’ now that the refresh is in both
+years’ numbers, while fees keep rising as the rest of the base renews at the higher price. The Business
+Platinum card has had the same treatment, with new benefits and richer Membership Rewards that the
+10-Q also cites. 2027 is the first year the refresh is paid for by fees on every card.
+
+4.0 Credit Quality
+reserve
+2.9% → 2.5%
+of balances
+
+Lower losses, smaller reserve
+
+Credit is where American Express differs most from the lenders it trades with. Its US consumer cards
+wrote off 1.7% of balances in November and 1.6% in October, against 2.0% and 2.1% a year earlier;
+1.2% were 30 days late, against 1.3%. Small business, the weaker book, wrote off 2.3%, unchanged on
+the year. For comparison, Capital One’s domestic card book wrote off 4.64% in November (Andra
+Markets 2026-401). The June figure in Exhibit 4 is flattered by a sale of written-off balances, which
+the company says cut it by about 0.3 points. With losses falling the company has let its reserve shrink:
+it released $235 million on card balances in the third quarter, helped by changes to its loss models, and
+the reserve fell to 2.5% of card balances from 2.9% a year earlier, still 231% of past-due consumer and
+small-business balances. Provisions were $985 million, 23% less than a year ago. The risk is not
+losses; it is that releases stop flattering earnings in 2027.
+Exhibit 4. American Express US card balances: monthly net write-off rates and 30+ day delinquency, May 2024 to
+November 2026 (%)
+Small business write-off rate
+
+US consumer write-off rate
+
+June: debt
+sale
+
+2.3%
+
+2.2%
+2.0%
+1.8%
+
+1.7%
+
+1.5%
+1.2%
+
+1.2%
+
+Aug 24
+
+Nov 24
+
+Feb 25
+
+May 25
+
+Aug 25
+
+Nov 25
+
+Feb 26
+
+May 26
+
+Aug 26
+
+Nov 26
+
+Source: American Express monthly delinquency and write-off statistics (Forms 8-K, Item 7.01), including the restated history on the
+combined Card balances basis furnished on 15 May 2026, via SEC EDGAR. Principal only. June 2026 reflects a sale of previously
+written-off balances that lowered the consumer rate by about 0.3 points.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+Capital One
+4.64%;
+Amex 1.7%
+
+US consumer 30+ days past due
+
+2.5%
+
+May 24
+
+cost growth
+to ‘moderate’
+next quarter
+
+AMERICAN EXPRESS IN 2026
+
+3 OF 6
+
+5.0 Net Interest Income
+NII +10%;
+yield 8.5%
+
+The lender inside the network
+
+A quarter of Amex’s revenue is now interest. Net interest income rose 10% to $4.94 billion in the third
+quarter, as revolving card balances grew and deposit costs fell: interest on card balances rose 7% while
+interest paid on deposits fell 9%, and the net interest yield rose to 8.5% from 8.2%. Unlike Capital
+One, Amex loses a little when rates rise, because its $155 billion of deposits reprice faster than its card
+loans. Its 10-Q puts the cost of an immediate 100 basis-point rise at $210 million of annual net interest
+income, about 1% of the current run rate, and of 200 points at $655 million. So the Fed’s two hikes
+since September are a small headwind, and a third in January, which futures priced at about 86% on 23
+December (Andra Markets 2026-305), would be another. The 10% cap matters more. On our rough
+arithmetic Amex earns 15% to 16% on the balances that can revolve, so a cap at 10% would remove
+about a third of card interest, roughly a tenth of revenue, before any change in behaviour. Amex is less
+exposed than Capital One or Synchrony, but it is exposed.
+
++100 bp:
+−$210m a
+year
+
+Exhibit B. Interest, deposits and rate sensitivity, third quarter of 2026 against a year earlier
+
+Measure
+
+Q3 2025
+
+Q3 2026
+
+Change
+
+Net interest income
+
+$4,486m
+
+$4,940m
+
++10%
+
+Interest on card balances and other loans
+
+$5,970m
+
+$6,387m
+
++7%
+
+Interest expense on deposits
+
+$1,371m
+
+$1,242m
+
+−9%
+
+8.2%
+
+8.5%
+
++0.3 pts
+
+$149.9bn
+
+$155.0bn
+
++3%
+
+n/a
+
+−$210m / −$655m
+
+n/a
+
+Net interest yield on average card balances
+Customer deposits, period-end
+NII effect of +100 bp / +200 bp (30 Sep 2026)
+
+Sources: American Express third-quarter 2026 statistical tables (pages 1, 2 and 6) and 10-Q (Item 3, sensitivity of annual net interest
+income to instantaneous parallel rate shocks), via SEC EDGAR. The 16% yield in the text is Andra Markets arithmetic: annualised
+interest on card balances and other loans divided by card balances less pay-in-full balances, plus other loans, at quarter-end; it is
+approximate.
+
+6.0 Results and Guidance
+implied Q4:
+$4.11-4.41
+vs $3.53
+
+A fourth quarter up about a fifth
+
+The year’s accounts are clean once one sale is taken out. In the third quarter Amex sold its stake in
+Global Business Travel Group for a $982 million gain and spent $336 million of it on restructuring, so
+GAAP EPS of $5.42 became $4.68 adjusted, up 13%; a discrete tax benefit also cut the tax rate to
+18.1%. Nine-month adjusted EPS was $13.49, up 14%. The raised guide of $17.60-17.90 therefore
+implies $4.11-4.41 for the fourth quarter, 16% to 25% above the $3.53 of a year earlier, when the
+refresh costs began. Revenue is on track for the 10% growth promised in January. Two costs sit outside
+the guide’s comfort zone. On 8 October the Federal Reserve and the OCC issued orders on Amex’s
+financial-crimes compliance and its bank paid a $350 million civil penalty, part of it reserved earlier,
+and legal reserves rose in the quarter. And on 10 December Amex disclosed that the recordkeeper of its
+retirement plan had suffered a security incident, freezing employees’ accounts; the related trading
+blackout for insiders runs to 2 February, consistent with results in the last days of January. Neither
+changes the earnings path, but both add to the compliance costs that a Category II bank must now
+carry.
+Exhibit C. American Express by quarter since the third quarter of 2025
+
+Quarter
+
+Revenue
+
+Billed business
+
+NII
+
+Card fees
+
+Provisions
+
+Adj. EPS
+
+CET1
+
+Shares
+
+Q3 2025
+
+$18.43bn
+
+$421.0bn
+
+$4.49bn
+
+$2.55bn
+
+$1.29bn
+
+$4.14
+
+10.5%
+
+689m
+
+Q4 2025
+
+$18.98bn
+
+$445.1bn
+
+$4.52bn
+
+$2.63bn
+
+$1.41bn
+
+$3.53
+
+10.5%
+
+686m
+
+Q1 2026
+
+$18.91bn
+
+$428.0bn
+
+$4.69bn
+
+$2.75bn
+
+$1.25bn
+
+$4.28
+
+10.5%
+
+682m
+
+Q2 2026
+
+$19.64bn
+
+$455.8bn
+
+$4.65bn
+
+$2.86bn
+
+$1.08bn
+
+$4.53
+
+10.4%
+
+675m
+
+Q3 2026
+
+$20.06bn
+
+$454.0bn
+
+$4.94bn
+
+$2.97bn
+
+$0.99bn
+
+$4.68*
+
+10.9%
+
+671m
+
+Source: American Express third-quarter 2026 statistical tables (pages 1, 3 and 4) and earnings release (Appendix I), via SEC EDGAR.
+*GAAP EPS $5.42, including the GBTG gain net of the restructuring charge; other quarters have no adjustments. Shares are period-end
+common shares.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMERICAN EXPRESS IN 2026
+
+4 OF 6
+
+OCC: $350m
+penalty,
+8 October
+
+7.0 Capital and Buybacks
+$7.4bn
+returned in
+nine months
+
+Three per cent of the shares a year
+
+American Express returned $7.4 billion in nine months, $5.5 billion in buybacks and $1.9 billion in
+dividends, 77% of its earnings, and raised the quarterly dividend 16% to $0.95. Period-end shares fell
+to 671 million from 689 million a year earlier, 2.6% fewer. The CET1 ratio rose to 10.9%, the top of its
+10-11% target, after the GBTG gain, and in August the company refinanced $1.6 billion of preferred
+shares at 6.45%. Two rules shape what comes next. Amex became a Category II bank in the second
+quarter, because its cross-border activity passed $75 billion, which brings tougher capital and liquidity
+standards; and the capital proposals of March would, on its own estimate, leave risk-weighted assets
+between modestly lower and unchanged. At today’s price the buyback pace of about $7 billion a year
+retires roughly 3.5% of the company, a smaller share than Capital One’s 5% (Andra Markets 2026401) because Amex trades at six times book, not 1.7. Return on equity was 42.4% in the quarter,
+flattered by the gain. Amex earns too much capital to stay at the top of its CET1 range for long.
+
+8.0 Valuation
+AXP 17.2x;
+V 33.7x;
+COF 8.2x
+
+Priced as a lender, run as a network
+
+At $305.86 American Express trades at 17.2 times the midpoint of its 2026 adjusted guide and 18.0
+times its last four quarters, against 24.1 times its 2025 earnings of $15.38 at the end of last year. Visa
+and Mastercard trade at 34 to 35 times trailing earnings and Capital One at 8.2 times. The market has
+moved Amex from the network group toward the lenders, which is where the cap and the swipe-fee
+bills would hurt. We think that goes too far. About two-thirds of Amex’s revenue is the merchant
+discount and card fees that a rate cap does not touch, its write-off rate is less than half Capital One’s,
+and its earnings grew 14% this year with the refresh costs fully loaded. A return to 20 times 2026
+earnings, still below last year, would be worth about $355 a share. The risk is that the market is right
+about the cap: a binding 10% limit would cut roughly a tenth of revenue, and Amex’s higher multiple
+leaves less room than Capital One’s to absorb it. The dividend yield is 1.2%, and the shares are 8%
+below the price at which the company itself bought in the third quarter.
+Exhibit D. American Express, the networks and the card lenders at the close of 29 December 2026
+
+Company
+
+Price
+
+YTD to 29
+Dec
+
+Since 23
+Dec
+
+American
+Express
+
+$305.86
+
+−17.3%
+
++1.1% 17.2x 2026 adj. guide midpoint
+$17.75
+
+6.0x
+
+Visa
+
+$446.89
+
++27.4%
+
++1.4% 33.7x FY26 adj. EPS $13.27
+
+n/a
+
+Mastercard
+
+$683.18
+
++19.7%
+
++1.5% 34.7x trailing adj. EPS $19.70
+
+n/a
+
+Capital One
+
+$169.58
+
+−30.0%
+
+−0.7%
+
+8.2x trailing adj. EPS $20.78
+
+1.65x
+TBV
+
+Synchrony
+
+$62.71
+
+−24.8%
+
+−1.2%
+
+6.6x 2026 outlook ≈ $9.50
+
+n/a
+
+P / E Earnings basis
+
+P / book
+
+Sources: Yahoo Finance closes of 31 December 2025, 23 December and 29 December 2026, price only; American Express book value per
+share of $51.02 and guidance (third-quarter release); Visa and Mastercard earnings from Andra Markets 2026-240; Capital One and
+Synchrony earnings and tangible book of $102.72 from Andra Markets 2026-401. Andra Markets arithmetic.
+
+8.5 What to Watch
+2027 guide:
+EPS growth
+above 10%?
+
+Category II
+since Q2
+
+January decides the 2027 guide
+
+The fourth-quarter results, expected in the last days of January, will carry the 2027 guidance, the first
+with a full year of Platinum fees against a full year of Platinum costs. We would look for revenue
+growth near 9% to 10%, EPS growth in the low to mid teens and a word on reserve releases. The
+December credit statistics come in mid-January, the new Congress in its first week, and the Fed meets
+on 26-27 January. Inside the results three lines matter most: net card fees, which should keep growing
+in the mid-teens while cards renew at the new price; Card Member services, whose growth should fall
+well below 36% as the refresh laps; and the reserve, where another release would flatter earnings
+again. If fees outgrow benefits for a second quarter, the case that the refresh pays for itself is made; if
+benefits still outgrow fees, the market’s caution of 2026 was right. Buyback pace is the last line to
+read.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMERICAN EXPRESS IN 2026
+
+5 OF 6
+
+a year ago:
+24x trailing
+
+Exhibit E. The calendar for American Express
+
+Date
+
+Event
+
+Why it matters
+
+early Jan
+
+New Congress; Senate Banking under Warren
+
+a 10% cap bill and hearings
+
+8 Jan
+
+Fed G.19, November consumer credit
+
+revolving balances after the holidays
+
+mid-Jan
+
+December delinquency and write-off 8-K
+
+against 2.2% for consumers in Dec 2025
+
+26-27 Jan
+
+FOMC
+
+a third hike trims NII by about $50m a year
+
+late Jan
+
+Fourth-quarter results and 2027 guidance
+
+fees vs benefits; buybacks; reserves
+
+2 Feb
+
+Insider trading blackout ends
+
+after the recordkeeper incident
+
+Sources: American Express Forms 8-K of 10 and 15 December 2026; Federal Reserve FOMC calendar; Andra Markets 2026-272 and
+2026-305. The results date follows the company’s pattern and is not announced. The $50m is the 10-Q’s $210m for 100 bp scaled to 25 bp,
+Andra Markets arithmetic.
+
+9.0 Our Reading
+prefer AXP
+to V/MA for
+2027
+
+new since
+our December
+reports
+
+Buy the refresh, not the cap
+
+American Express has done in 2026 what it said it would: revenue up about 10%, adjusted EPS up
+about 15%, a premium card repriced without losing its customers, and write-offs below 2%. The shares
+fell 17% because the market priced in a cap on card interest and read each quarter’s rising benefit costs
+as a sign the refresh was expensive. We think 2027 reverses the second worry: the costs are now in the
+base and the fees are still rolling in. At 17 times earnings Amex is valued at half the networks’ multiple
+for growth close to theirs, and with far better credit than the lenders it trades with. We prefer it to Visa
+and Mastercard for 2027 and think it carries less cap risk than Capital One, which we also like on price
+(Andra Markets 2026-401).
+What is new since our earlier reports. On 15 and 16 December we described the networks’ year and the
+card lenders’ cap discount (2026-240, 2026-272); on 24 December we read Capital One (2026-401).
+This report adds Amex’s own accounts: the refresh’s cost and payoff, its small negative rate sensitivity,
+the October penalty, the December recordkeeper incident and three sessions in which the shares rose
+1.1%, from $302.54 to $305.86, while Capital One and Synchrony fell. Two things would change our
+view: a cap bill with Republican support, or a 2027 guide that shows benefit costs still outgrowing
+fees.
+
+reading: record spending, the best credit among the issuers and a
+refresh that is now paid for. at 17 times earnings the market prices
+amex as a lender facing a cap; we would own it into 2027
+Methodology and Source Notes
+Method. This report is based on American Express’s third-quarter 2026 earnings release and statistical tables (Form 8-K of 23
+October), its third-quarter 10-Q, its fourth-quarter 2025 release (30 January 2026), its monthly delinquency and write-off 8-Ks from
+October 2025 to 15 December 2026 (including the restated history of 15 May 2026), and its 8-Ks of 25 November, 3 December and 10
+December 2026, all via SEC EDGAR. Prices are Yahoo Finance closes to Tuesday 29 December 2026, price only; year-to-date figures
+run from the close of 31 December 2025. Multiples, the revolve-eligible yield, the cap arithmetic, the implied fourth quarter and the
+price at 20 times are Andra Markets calculations. Not verified against a primary source: the Platinum card’s $895 fee and its
+September 2025 announcement (company announcement as reported; the filings describe the refresh but not the fee), the causes of the
+12 January and 23 February moves and the futures pricing for January (carried from Andra Markets 2026-240, 2026-272 and 2026305), and the Visa, Mastercard, Capital One and Synchrony earnings figures, carried from Andra Markets 2026-240 and 2026-401.
+Data as of 30 December 2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not
+investment advice.
+Principal sources. American Express filings (SEC EDGAR); Federal Reserve; Yahoo Finance; Andra Markets 2026-240, 2026-272,
+2026-305 and 2026-401.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+AMERICAN EXPRESS IN 2026
+
+6 OF 6
+
+risk: a cap
+that passes

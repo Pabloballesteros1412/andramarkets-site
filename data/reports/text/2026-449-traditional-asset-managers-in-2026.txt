@@ -1,0 +1,985 @@
+Andra Markets · Global Markets Research
+Equities · Asset Managers
+
+Thematic Research
+
+Report No. 2026-449 · Wednesday, 30 December 2026
+
+Sector Review · Flows, fee rates, private-markets deals, results and valuation at the traditional managers
+
+Traditional Asset Managers in
+2026: Paid for the Mix, Not the
+Size
+The listed fund managers had a better year than their reputation: Amundi is up 43%,
+Franklin Templeton 32% and State Street 22%, while T. Rowe Price lost money and clients
+again. Schroders left the market, bought by Nuveen. This report reads the flows, the fee
+rates, the private-markets deals, the latest results and what the shares assume, and what
+has changed since our December reviews.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. The six managers in this report are up 17.0% on average this year to Tuesday’s
+
+TROW EFR
+39.1 → 37.8bp
+
+close, against 8.0% for the S&P 500, but the spread is wide: Amundi has gained 42.9% to a record, T.
+Rowe Price has lost 7.8%. Flows explain most of it. BlackRock took in $205 billion in the third
+quarter and Invesco $35 billion of long-term money, while T. Rowe lost $28 billion and another $15
+billion in October and November. Fee rates are falling where the mix is not changing: T. Rowe’s fell
+from 39.1 to 37.8 basis points in a year, Franklin’s by about 2.5 points; BlackRock’s held at 15.6
+because private markets earn it 80. The market pays for the mix of products, not the amount of assets.
+We prefer State Street and Franklin to BlackRock at 20 times, and would wait on T. Rowe despite its
+8.9 times.
+Amundi, YTD to 29 Dec
+
++42.9%
+€100.90, a record close;
+S&P 500 +8.0%
+
+BlackRock net inflows,
+Q3
+
+T. Rowe Price outflows,
+Jan–Nov
+
+$205bn
+
+−$64bn
+
+$869bn in 12 months;
+AUM $15.5tn
+
+9M −$48.5bn; Oct −
+$10.8bn; Nov −$4.6bn
+
+mix, not
+size
+
+Nuveen for Schroders
+
+£9.9bn
+590p cash; completed and
+delisted 1 Oct
+
+Exhibit 1. Amundi, Franklin Templeton, State Street, Invesco, BlackRock, T. Rowe Price and the S&P 500 in 2026
+(31 December 2025 = 100); the six managers’ equal-weighted average minus the S&P 500 in points below
+S&P 108
+
+AMUN 143
+
+BEN 132
+
+STT 122
+
+IVZ 107
+
+BLK 106
+
+TROW 92
+143
+
+140
+
+132
+122
+120
+108
+107
+106
+
+100
+92
+
+Six managers minus S&P 500 (pts)
+
+ahead by
+9.0 pts now
+
+10
+0
+Jan 2026
+
+Apr 2026
+
+Jul 2026
+
+Oct 2026
+
+YAHOO FINANCE, DAILY, 31DEC2025-29DEC2026
+
+Andra Markets
+
+Source: Yahoo Finance daily closes (AMUN.PA in euros; BEN, STT, IVZ, BLK, TROW, ^GSPC in dollars), 31 December 2025 to 29
+December 2026, price only. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+six +17.0%,
+S&P +8.0%
+
+TRADITIONAL ASSET MANAGERS IN 2026
+
+1 OF 6
+
+Amundi at a
+record on Tuesday
+
+1.0 The Shares
+AMUN +42.9%
+BEN +31.8%
+
+A good year, unevenly shared
+
+Five of the six managers rose this year, and the equal-weighted group is 9.0 points ahead of the S&P
+500 to the close of 29 December. Amundi gained 42.9%, closing on Tuesday at €100.90, its highest of
+the year, and Franklin 31.8%; State Street is up 21.9% but 19.1% below its 4 September high. Invesco
+(+6.8%) and BlackRock (+6.4%) trailed the index, and T. Rowe Price fell 7.8%, 22.4% below its July
+high. The day after the Fed’s second hike, 10 December, the five American managers fell between
+1.9% (State Street) and 4.4% (Franklin), before the rally since 15 December. The three sessions since
+our ETF review (2026-361) changed little: BlackRock and Franklin rose 0.8% each and State Street
+slipped 0.2%. The group beat the market, but the spread between the best and the worst is 51 points.
+
+10 Dec hike:
+−1.9% to −4.4%
+
+Exhibit 2. Change in share price, YTD to 29 Dec: traditional and listed managers, financials and the S&P 500 (%)
+Amundi
+Affiliated Managers
+Franklin Templeton
+State Street
+Northern Trust
+S&P 500
+Invesco
+BlackRock
+Financials (XLF)
+Ameriprise
+T. Rowe Price
+Artisan Partners
+Blackstone
+
++42.9%
+
+the outflow names
+at the bottom
+
++33.5%
++31.8%
++21.9%
++14.4%
++8.0%
++6.8%
++6.4%
++2.2%
+−2.2%
+−7.8%
+−21.9%
+−25.2%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
++40.0%
+
++50.0%
+
+Source: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026, price only, local currency (Amundi in euros). XLF is the
+Financial Select Sector SPDR fund. Schroders was delisted on 1 October after Nuveen’s 590p cash offer. Andra Markets arithmetic.
+
+2.0 The Flows
+BLK LTM
+$869bn
+
+Index and ETFs in, active equity out
+
+The third quarter split the group by what it sells. BlackRock took in $205.5 billion, $134.5 billion of it
+into iShares, and $869 billion in twelve months, though institutional index mandates lost $27.4 billion.
+Invesco gathered $35.1 billion of long-term money, its thirteenth quarter of inflows, and Franklin $20.8
+billion in its fiscal fourth quarter, $84.1 billion for the year despite $11.7 billion of outflows at Western
+Asset. Amundi reports €45.6 billion of inflows before a €39.1 billion reallocation of an institutional
+mandate at SBI Funds, its Indian joint venture. State Street’s total was only $7 billion because $62
+billion left its cash funds. T. Rowe Price lost $28.3 billion, $48.5 billion in nine months and $61.7
+billion from equity funds alone, and the outflows continued: $10.8 billion in October and $4.6 billion
+in November. Active US equity is still where the money leaves.
+
+TROW equity
+−$61.7bn in 9M
+
+Exhibit 3. Net flows in the third quarter of 2026 by manager ($ billion; Amundi in € billion)
+
+one outflow:
+T. Rowe
+
++174.8
+
+BlackRock, long-term
++45.6
+
+Amundi (€), ex transfer
+
++35.1
+
+Invesco, long-term
+
++20.8
+
+Franklin, long-term
++7.0
+
+State Street, total
+−28.3
+
+T. Rowe Price
+
+−50.0
+
+0.0
+
++50.0
+
++100.0
+
++150.0
+
++200.0
+
+Sources: third-quarter releases (Forms 8-K of BlackRock and State Street, 14 October; Invesco, 27 October; T. Rowe Price, 29 October;
+Franklin, 6 November, for July to September); Amundi via Idéal Investisseur (secondary), before the SBI Funds transfer. BlackRock and
+Invesco long-term; State Street total.
+
+3.0 Fee Compression
+PM: 2% of AUM,
+11% of fees
+
+Basis points by the quarter
+
+Divide the fees by the assets and the year’s pressure shows. T. Rowe Price’s effective fee rate fell from
+39.1 to 37.8 basis points in a year as clients moved from mutual funds to cheaper vehicles; Franklin’s
+management fees came to 43.2 points of average assets against 45.7, and Invesco’s net revenue to 22.0
+points against 23.0, diluted by QQQ. BlackRock’s held at 15.6 points even as iShares grew, because
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TRADITIONAL ASSET MANAGERS IN 2026
+
+2 OF 6
+
+private markets, 2% of its assets, earned 11% of its base fees, about 80 points on $336 billion. State
+Street’s management fees rose to 5.1 points as fixed income and multi-asset grew. Vanguard keeps
+setting the floor: its average fund costs 0.06% after February’s cuts (2026-361). Managers that cannot
+sell something dearer are being repriced lower every year.
+Exhibit 4. Fee rates: fees divided by average assets under management, third quarter of 2025 and 2026, annualized
+(basis points)
+Q3 2025
+50.0
+
+45.7
+
+Q3 2026
+
+BLK flat,
+TROW −1.3
+
+43.2
+39.1
+
+40.0
+
+37.8
+
+30.0
+
+23.0
+
+22.0
+
+20.0
+
+15.6
+
+15.6
+
+10.0
+0.0
+
+Vanguard avg
+0.06%
+
+5.1
+
+5.0
+
+T. Rowe Price
+
+Franklin
+
+Invesco
+
+State Street
+
+BlackRock
+
+Sources: third-quarter releases via SEC EDGAR. T. Rowe: effective fee rate as published; Franklin: investment management fees;
+Invesco: adjusted net revenues; BlackRock: base fees and securities lending; State Street: management fees over the average of quarterend AUM. Andra Markets arithmetic except T. Rowe.
+
+Exhibit 5. BlackRock: share of assets under management and of base fees by product, 30 September 2026 (%)
+Share of AUM
+60%
+
+private markets:
+2% → 11%
+
+Share of base fees
+
+57%
+51%
+
+40%
+22%
+
+20%
+
+18%
+9%
+
+0%
+
+Equity
+
+Fixed income
+
+7%
+
+Multi-asset
+
+7%
+
+11%
+6%
+
+Cash
+
+2%
+
+Private markets
+
+1%
+
+4%
+
+1%
+
+2%
+
+1%
+
+1%
+
+Liquid alts Commodities, FX Digital assets
+
+Source: BlackRock third-quarter 2026 earnings release (Form 8-K, 14 October 2026), business results by product type. Base fees include
+securities lending revenue. Shares as published, rounded.
+
+3.5 Two Platforms
+Aladdin
++14%
+
+BlackRock and State Street are less exposed to the fee rate than the others because part of what they
+sell is not a fund. BlackRock’s technology and subscription revenue, Aladdin and Preqin, rose 14% to
+$588 million in the third quarter, with annual contract value up 12%, and its performance fees more
+than doubled from the second quarter to $630 million. State Street is mostly a custodian: servicing fees
+rose 9.9% to $1.49 billion on $59.2 trillion of assets under custody or administration, and its net
+interest income rose 20.8% to $864 million, a line that the Fed’s two hikes help rather than hurt. Its
+management fees, $797 million, are a quarter of fee revenue. The platforms earn on volume and rates,
+which the pure fund managers cannot.
+
+4.0 Buying into Private Markets
+Schroders:
++29.4% premium
+
+Where fees do not depend on the fund
+
+Stakes, funds and one takeover
+
+The year’s biggest deal took a manager off the market. Nuveen, owned by TIAA, agreed on 12
+February to buy Schroders for 590 pence a share in cash, 29.4% above the 456 pence close of 11
+February, plus up to 22 pence of dividends, about £9.9 billion; it completed on 1 October, when the
+shares were delisted, and creates a manager of about $2.6 trillion with $400 billion in private markets.
+The others bought access rather than firms. Amundi now holds 9.9% of ICG for about €620 million,
+with a board seat and ten years as the exclusive wealth distributor of its evergreen funds. T. Rowe Price
+launched an interval fund with Goldman Sachs in July, and Franklin added Apera’s European private
+credit and, at Benefit Street, Encina’s lending book. The prize is the 401(k): the Labor Department’s
+safe harbour for private assets in plans takes effect on 16 February (2026-385), and target-date funds
+are where most 401(k) money sits.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+STT AUC/A
+$59.2tn
+
+TRADITIONAL ASSET MANAGERS IN 2026
+
+3 OF 6
+
+401(k) rule
+from 16 Feb
+
+Exhibit A. Private-markets moves by the traditional managers, 2025–2026
+
+Manager
+
+Move
+
+Terms When
+
+Nuveen (TIAA)
+
+acquires Schroders
+
+Amundi
+
+9.9% of ICG
+
+BlackRock
+
+HPS, GIP earn-outs
+
+T. Rowe Price
+
+fund with Goldman Sachs
+
+Franklin
+Invesco
+
+What it adds
+
+£9.9bn; 590p done 1 Oct
+
+$400bn private markets
+
+≈ €620m seat 31 Mar
+
+evergreen funds for wealth
+
+$564m Q3 charge Q3 2026
+
+PM AUM $336bn, 80bp
+
+interval fund Jul 2026
+
+private assets in 401(k)s
+
+Apera; Encina book
+
+AUM +$6.2bn Oct 2025
+
+PM raised $43.2bn, FY26
+
+MassMutual preferred
+
+$1.5bn bought 26 Oct
+
+$1bn left; less leverage
+
+Sources: BlackRock 8-K of 14 October; Franklin 8-K of 6 November and 10-K for fiscal 2026; Invesco 8-K of 27 October; trade press for
+Schroders (Pensions Age, 12 February; The TRADE, 1 October), ICG (Amundi releases as reported) and the T. Rowe fund (T. Rowe
+release, July). Earn-out charge is the change in fair value of contingent consideration.
+
+5.0 Results
+BLK adj. EPS
++38%
+
+Margins up almost everywhere
+
+Markets lifted every income statement in the third quarter, and the managers with inflows turned it into
+margin. BlackRock’s revenue rose 19% to $7.75 billion and adjusted EPS 38% to $15.93, with a
+47.8% adjusted margin against 44.6% a year earlier; Invesco’s adjusted margin rose 3.2 points in a
+quarter to 40.7% and Franklin’s to 31.8%, with adjusted EPS up 40% to $0.94. Amundi’s adjusted net
+income rose 20% to €409 million. T. Rowe Price grew revenue 5.9%, all from markets, and its adjusted
+EPS only 1.8%, as adjusted costs rose 5.8% with spending on ETFs, separate accounts and model
+portfolios. The shares rewarded the surprises: Franklin rose 4.7% on 6 November and T. Rowe 2.5%,
+while State Street, whose fee revenue fell 1.5% from the second quarter as foreign-exchange trading
+slowed, lost 4.1% on 14 October, against 1.1% for the S&P 500. Fourth-quarter numbers will carry the
+autumn sell-off: Invesco’s assets fell 5.5% from September to November and T. Rowe’s 3.8%, and
+BlackRock’s fourth quarter, which Larry Fink called its seasonally strongest, will depend on
+performance fees from its hedge funds.
+
+BEN +4.7%
+on results
+
+Exhibit B. Third-quarter 2026 results
+
+Company
+
+Revenue
+
+y/y
+
+EPS
+
+y/y
+
+Margin
+
+AUM
+
+Day
+
+BlackRock
+
+$7,752m
+
++19%
+
+$15.93 adj.
+
++38%
+
+47.8%
+
+$15.49tn
+
++0.7%
+
+State Street
+
+$4,004m
+
++13%
+
+$3.69
+
++33%
+
+34.6%*
+
+$6.31tn
+
+−4.1%
+
+Franklin (Jul–Sep)
+
+$2,435m
+
++4%
+
+$0.94 adj.
+
++40%
+
+31.8%
+
+$1.80tn
+
++4.7%
+
+T. Rowe Price
+
+$2,005m
+
++6%
+
+$2.86 adj.
+
++2%
+
+40.4%
+
+$1.86tn
+
++2.5%
+
+Invesco
+
+$1,382m
+
++16%
+
+$0.72 adj.
+
++18%
+
+40.7%
+
+$2.54tn
+
+−0.4%
+
+Amundi
+
+€409m net
+
++20%
+
+€2.04 adj.
+
++24%
+
+50.0% C/I
+
+€2.58tn
+
++2.0%
+
+Sources: Forms 8-K via SEC EDGAR (BlackRock and State Street 14 October, Invesco 27 October, T. Rowe Price 29 October, Franklin 6
+November); Amundi via Idéal Investisseur (secondary). Margins are adjusted operating margins; *State Street pre-tax margin; Amundi
+cost/income ratio. Revenue: Invesco adjusted net revenue, State Street total. ‘Day’: share price change on results day, Yahoo Finance.
+
+6.0 Valuation
+BLK 20.2x
+TROW 8.9x
+
+Cheap where the money leaves
+
+The multiples line up with the flows. BlackRock trades at 20.2 times nine months’ adjusted earnings
+annualized, at $187 billion worth more than four times State Street; State Street is at 12.0 times,
+Amundi about 12.8, Franklin 10.3 times its fiscal-year adjusted EPS and Invesco 9.7 times its third
+quarter. T. Rowe Price is the cheapest at 8.9 times with a 5.5% dividend yield, the price of outflows
+that have lasted for years and a fee rate falling 1.3 points a year. Franklin’s 4.2% yield comes with
+inflows and a $22.0 billion pipeline of won but unfunded mandates. Capital returns support the cheaper
+names: Amundi cancelled 3% of its shares in a €500 million buyback, Invesco is retiring the last $1
+billion of MassMutual’s preferred, BlackRock bought back $550 million in the quarter, and T. Rowe
+pays about half its adjusted earnings as dividends. A low multiple here measures the outflows, and it
+re-rates only when they stop.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TRADITIONAL ASSET MANAGERS IN 2026
+
+4 OF 6
+
+TROW yield
+5.5%
+
+Exhibit 6. Price to earnings at the close of 29 December 2026 (times)
+
+BLK twice
+TROW
+
+8.9x
+
+T. Rowe Price
+
+9.7x
+
+Invesco
+
+10.3x
+
+Franklin
+
+12.0x
+
+State Street
+
+12.8x
+
+Amundi
+
+20.2x
+
+BlackRock
+0.0x
+
+5.0x
+
+10.0x
+
+15.0x
+
+20.0x
+
+Sources: Yahoo Finance closes of 29 December; EPS from Forms 8-K (BlackRock adjusted $42.37 and State Street diluted $9.83 for nine
+months, T. Rowe adjusted $7.95, all × 4/3; Franklin fiscal 2026 adjusted $3.07; Invesco Q3 adjusted $0.72 × 4); Amundi nine-month
+adjusted net income of €1,189m on about 200m shares (secondary). Andra Markets arithmetic.
+
+Exhibit C. Valuation at the close of 29 December 2026
+
+Company
+
+Price
+
+YTD to 29 Dec
+
+From 2026 high
+
+Market value
+
+P/E
+
+Yield
+
+BlackRock
+
+$1,138.94
+
++6.4%
+
+−7.1%
+
+$187bn
+
+20.2x
+
+2.0%
+
+State Street
+
+$157.21
+
++21.9%
+
+−19.1%
+
+$43bn
+
+12.0x
+
+2.2%
+
+Amundi
+
+€100.90
+
++42.9%
+
+record
+
+≈ €20bn
+
+≈ 12.8x
+
+4.2%
+
+T. Rowe Price
+
+$94.38
+
+−7.8%
+
+−22.4%
+
+$20bn
+
+8.9x
+
+5.5%
+
+Franklin Templeton
+
+$31.49
+
++31.8%
+
+−13.3%
+
+$16bn
+
+10.3x
+
+4.2%
+
+Invesco
+
+$28.06
+
++6.8%
+
+−15.8%
+
+$12bn
+
+9.7x
+
+3.0%
+
+Sources: Yahoo Finance closes and dividends paid in the past twelve months; share counts from 10-Q and 10-K cover pages (BlackRock:
+164.5m diluted weighted shares, Q3). EPS bases as in Exhibit 6. Andra Markets arithmetic, not consensus.
+
+7.0 What Is New, and What to Watch
+Nov: TROW −
+$4.6bn,
+BEN +$1bn
+
+Since 2026-361 and 2026-385
+
+Since our ETF review of 24 December and the alternative managers’ of the same day, three things are
+new. November’s data show the autumn sell-off in the assets but not in the flows: Invesco took in
+$24.5 billion of long-term money, Franklin about $1 billion and T. Rowe lost $4.6 billion. Amundi has
+risen 1.5% to a record, the only one of the six at a high; State Street, Invesco and T. Rowe remain 16%
+to 22% below theirs. And on these numbers the fee gap is not closing: the managers selling active
+funds are still losing one to two and a half basis points a year, while the platforms with private markets
+or technology to sell are holding their rates. January’s results will show the first full quarter of higher
+rates and the first guides for 2027 expenses.
+Higher rates cut both ways for this group. The Fed has raised its target range twice since September, to
+4.00–4.25%, and the ten-year Treasury yield was 5.04% on 28 December, which lowers the value of
+bond funds, 22% of BlackRock’s assets. Cash funds should gain, but the flows have been volatile:
+State Street’s cash funds lost $62 billion in the third quarter and Invesco’s money market funds $21.6
+billion in November after taking in $52.9 billion in the third quarter. For State Street, a custodian, the
+hikes also lift net interest income, which rose 18.6% in nine months to $2.56 billion, 20.8% in the third
+quarter. Rates help the platforms and hurt the bond managers, which is one more reason the shares
+have diverged.
+Exhibit D. The latest monthly data: assets and flows to the end of November 2026
+
+Manager
+
+AUM, 30 Nov
+
+vs 30 Sep
+
+Invesco
+
+$2,397.3bn
+
+−5.5%
+
++$24.5bn 8-K, 8 Dec
+
+$1.79tn
+
+−3.8%
+
+−$4.6bn 10 Dec
+
+$1,784.3bn
+
+−0.6%
+
+≈ +$1bn prelim., Dec
+
+quarterly only
+
+—
+
+T. Rowe Price
+Franklin Templeton
+BlackRock, State Street, Amundi
+
+Nov long-term flows Release
+
+— Q4 in Jan–Feb
+
+Sources: Invesco Form 8-K of 8 December 2026 (money market outflows of $21.6bn not included); T. Rowe Price release of 10
+December; Franklin preliminary release via Business Wire (secondary). Change from 30 September is Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TRADITIONAL ASSET MANAGERS IN 2026
+
+5 OF 6
+
+10-year 5.04%;
+IVZ MMF −
+$21.6bn
+
+Exhibit E. The calendar
+
+Date
+
+Event
+
+Why it matters
+
+mid-January
+
+BlackRock, State Street Q4 results
+
+flows and Q4 performance fees
+
+26–27 January
+
+FOMC
+
+a third hike would hit fee assets
+
+late Jan–early Feb
+
+Invesco, Franklin, T. Rowe results
+
+whether outflows slowed
+
+2 February
+
+Amundi full-year 2026 results
+
+the record share price tested
+
+16 February
+
+DOL 401(k) safe harbour in force
+
+private assets in target-date funds
+
+Sources: Federal Reserve calendar; Amundi financial calendar; Federal Register, 91 FR 81280 (via 2026-385). Results months follow
+each company’s usual schedule and are not confirmed.
+
+8.0 Our Reading
+prefer STT,
+BEN
+
+Buy the inflows, not the yield
+
+The managers are being paid for the mix of what they sell. We prefer State Street, at 12 times with ETF
+and bond inflows and a fee rate that is rising, and Franklin, whose alternatives and ETFs have kept
+long-term money coming for four quarters and which yields 4.2%. BlackRock deserves a premium for
+private markets and Aladdin, but at 20 times it already has one. Amundi has earned its re-rating and
+now needs February’s results to hold it. T. Rowe Price is cheap for a reason: its outflows slowed in
+November but have not stopped, and its fee rate keeps falling, so a dividend yield of 5.5% is the main
+return on offer. Invesco is the cheapest way to own ETF flows, at 9.7 times, but QQQ makes it a bet on
+the Nasdaq-100 as much as on the industry, and QQQ alone is a fifth of its assets. The gap between the
+best and the worst performers this year, 51 points, is wider than the gap in their earnings growth, so
+some of it should narrow in 2027; we would expect it to narrow by T. Rowe’s flows improving rather
+than by Amundi’s or Franklin’s falling. Until then we would rather own the managers whose clients are
+adding money than the ones whose shares are cheapest, because in this industry the fees follow the
+flows and the earnings follow the fees. A fund manager whose clients leave can cut costs for a while,
+as T. Rowe has, but it cannot cut its way back to growth, and the market has stopped paying for the
+attempt.
+Two things would change this. A longer fall in markets would cut the fees of every manager in this
+report, BlackRock’s included, before it cut any multiple. And if the 401(k) rule brings private assets
+into target-date funds quickly, T. Rowe Price, with $597 billion in them, holds the most valuable shelf
+in the industry. Its January flows are the number to watch.
+
+reading: the managers are paid for their mix. prefer state street and
+franklin; blackrock fairly priced at 20 times; t. rowe cheap until its
+outflows stop
+Methodology and Source Notes
+Method. This report is based on the third-quarter 2026 earnings releases of BlackRock, State Street, T. Rowe Price and Invesco and
+Franklin’s fiscal fourth-quarter release and 10-K (Forms 8-K and 10-K via SEC EDGAR), Invesco’s November AUM release (8-K, 8
+December), T. Rowe Price’s November release (company website) and share counts from 10-Q cover pages. Prices are Yahoo Finance
+closes to 29 December 2026. Fee rates (except T. Rowe’s published rate), multiples, yields and returns are Andra Markets arithmetic.
+Secondary: Amundi’s results and the ICG terms (Idéal Investisseur, Amundi releases as reported), the Schroders terms and completion
+(Pensions Age, The TRADE), T. Rowe’s October flows and the Goldman fund (press reports and the T. Rowe release), Franklin’s
+November flows (Business Wire via Finviz) and the 401(k) rule and Vanguard’s fees (2026-385, 2026-361). Data as of 30 December
+2026. Handwritten notes and highlights are informal commentary by the desk. This note is analysis, not investment advice.
+Principal sources. BlackRock, State Street, T. Rowe Price, Invesco, Franklin Templeton (SEC EDGAR); Amundi; Schroders;
+Nuveen; Federal Reserve; Yahoo Finance; Idéal Investisseur; Pensions Age; The TRADE; Andra Markets 2026-361 and 2026-385.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+TRADITIONAL ASSET MANAGERS IN 2026
+
+6 OF 6
+
+TROW: wait
+for flows
+
+two risks

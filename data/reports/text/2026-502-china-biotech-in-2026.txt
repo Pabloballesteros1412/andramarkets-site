@@ -1,0 +1,976 @@
+Andra Markets · Global Markets Research
+China Equities · Biotechnology
+
+Thematic Research
+
+Report No. 2026-502 · Wednesday, 30 December 2026
+
+Sector Review · The licensing boom, BeOne, Hengrui, Akeso, Innovent, WuXi, the Biosecure Act and the price
+
+China’s Biotech in 2026: The
+West Buys the Molecules, Not
+the Shares
+Western drugmakers paid Chinese biotechs more in 2026 than in any year before, and the
+Hang Seng biotech ETF is up 3.3%. The money went to the licences, the contract makers
+and BeOne; the licensors’ own shares mostly fell. We read the deals, the companies, the
+Biosecure Act and the valuations.
+Global Markets Research · Equity Research Desk
+
+Prepared by Andra Markets
+
+Coverage summary. China is now the West’s biggest outside source of new drugs. In ten large deals
+
+FDA no to
+ivonescimab
+
+this year, filed with the Hong Kong exchange, AstraZeneca, Pfizer, Bristol Myers, Roche, Lilly,
+AbbVie, Novo Nordisk and Bayer paid $4.6 billion upfront for rights worth up to about $83 billion,
+and industry counts put the year’s total above $180 billion. Yet the shares that won the year were not
+the licensors: WuXi AppTec rose 104.0% after it was taken off the Pentagon’s list, BeOne 51.5% on
+Brukinsa, while Hengrui’s Hong Kong shares fell 43.2% and Akeso’s 31.6%, the latter after the FDA
+rejected ivonescimab on 15 November. The ChinaAMC Hang Seng biotech ETF is up just 3.3%,
+against 26.9% for XBI. Licensing turns a pipeline into cash, and the cash goes in instalments the
+market discounts. We prefer companies that sell drugs (BeOne, Innovent) and the contract makers to
+the licensors priced on milestones.
+HK biotech ETF (3069),
+YTD to 29 Dec
+
+Upfront paid in ten 2026
+
+BeOne 2026 revenue guide
+
+Akeso, YTD to 29 Dec
+
+deals
+
++3.3%
+
+$4.6bn
+
+$6.9–7.0bn
+
+−31.6%
+
+9M $5.11bn, +33%
+
+HK$14.83; Hang Seng
+−12.2%
+
+of ≈ $83bn headline, 5.5%
+
+−22.1% on 16 Nov,
++31.0% on 1 Dec
+
+$4.6bn upfront,
+$83bn headline
+
+ETF +3.3%,
+XBI +26.9%
+
+Exhibit 1. BeOne, Hengrui, Akeso, Innovent, WuXi AppTec and WuXi Biologics in Hong Kong, the Hang Seng
+biotech ETF and the Hang Seng in 2026 (31 Dec 2025 = 100); the ETF relative to the Hang Seng below (%)
+HSI 88
+
+ETF 103
+
+BEONE 151
+
+HENGRUI 57
+
+AKESO 68
+
+INNOVENT 108
+
+WuXi doubled,
+Hengrui halved
+
+WUXI 204
+204
+200
+151
+150
+108
+103
+100
+88
+68
+57
+
+50
+
+Biotech ETF relative to the Hang Seng (%)
+
+ETF beat the
+Hang Seng
+by 17.7%
+
+20
+0
+
+Jan 2026
+
+Apr 2026
+
+YAHOO FINANCE, HKEX, DAILY, 31DEC2025-29DEC2026
+
+Jul 2026
+
+Oct 2026
+
+Andra Markets
+
+Sources: Yahoo Finance daily closes (6160.HK, 1276.HK, 9926.HK, 1801.HK, 2359.HK, 2269.HK, 3069.HK, ^HSI), Hong Kong trading
+days, 31 December 2025 to 29 December 2026. The ChinaAMC ETF (3069) tracks the Hang Seng Hong Kong-listed Biotech Index and
+stands in for it. Andra Markets arithmetic.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S BIOTECH IN 2026
+
+1 OF 6
+
+1.0 A Record Year for Deals
+ten deals,
+$4.6bn cash
+
+Big pharma shops in Shanghai
+
+Western drugmakers facing the patent cliff we described in our big-pharma report (Andra Markets
+2026-299) went shopping in China, where a molecule costs less to discover and test. The ten largest
+deals of the year that we can verify in Hong Kong filings carried $4.6 billion of upfront cash and
+headline values of about $83 billion. AstraZeneca paid CSPC $1.2 billion upfront in January for a
+peptide platform worth up to $18.5 billion; Bristol Myers paid Hengrui $600 million for 13 early
+programmes worth about $15.2 billion; Roche paid Hansoh $400 million upfront and $110 million on
+the first anniversary for a deal worth more than $15 billion; Pfizer paid Innovent $650 million for a
+$10.5 billion package; AbbVie paid RemeGen $650 million for a PD-1/VEGF antibody. Industry
+trackers (PharmCube, quoted in the Chinese press) count 164 out-licensing deals worth $168.8 billion
+in eleven months, against $135.7 billion in all of 2025, and more than $180 billion by 9 December. The
+upfront share, about 5.4%, is the number that matters: the rest arrives only if trials succeed, over ten
+years or more.
+Exhibit 2. Upfront payments in the ten largest 2026 licences we can verify ($ million)
+
+CSPC alone
+$1.2bn
+
+1,200
+
+AstraZeneca–CSPC, 30 Jan
+650
+
+RemeGen–AbbVie, 12 Jan
+
+650
+
+Innovent–Pfizer, 29 May
+
+600
+
+Hengrui–BMS, 12 May
+400
+
+Hansoh–Roche, 19 Oct
+
+350
+
+Innovent–Lilly, 8 Feb
+
+300
+
+Hengrui–Novo Nordisk, 29 Sep
+200
+
+Sino Biopharm–AZ, 8 Jul
+
+150
+
+Hansoh–Bayer, 25 Nov
+75
+
+Simcere–Roche, 1 Sep
+0
+
+200
+
+400
+
+600
+
+800
+
+1,000
+
+1,200
+
+Sources: HKEX announcements of CSPC, RemeGen, Innovent, Hengrui, Hansoh, Sino Biopharm and Simcere, January to November
+2026. Excludes later anniversary payments (Hengrui–BMS $175 million plus a contingent $175 million; Hansoh–Roche $110 million).
+
+Exhibit A. The ten largest licences of 2026
+
+Date
+
+Licensor
+
+Buyer
+
+Asset
+
+Upfront
+
+Total
+
+30 Jan
+
+CSPC
+
+AstraZeneca
+
+peptide platform, obesity
+
+$1,200m
+
+$18.5bn
+
+12 May
+
+Hengrui
+
+Bristol Myers
+
+13 early programmes
+
+$600m
+
+$15.2bn
+
+19 Oct
+
+Hansoh
+
+Roche
+
+oncology programmes
+
+$400m
+
+>$15bn
+
+29 May
+
+Innovent
+
+Pfizer
+
+oncology programmes
+
+$650m
+
+$10.5bn
+
+8 Feb
+
+Innovent
+
+Lilly
+
+research collaboration
+
+$350m
+
+$8.5bn
+
+12 Jan
+
+RemeGen
+
+AbbVie
+
+RC148, PD-1/VEGF
+
+$650m
+
+$5.6bn
+
+25 Nov
+
+Hansoh
+
+Bayer
+
+licence
+
+$150m
+
+$3.3bn
+
+29 Sep
+
+Hengrui
+
+Novo Nordisk
+
+HRS-1596, oral GLP-1/GIP
+
+$300m
+
+$2.6bn
+
+8 Jul
+
+Sino Biopharm
+
+AstraZeneca
+
+TQC3721
+
+$200m
+
+$1.9bn
+
+1 Sep
+
+Simcere
+
+Roche
+
+SIM0660
+
+$75m
+
+$1.5bn
+
+Sources: HKEX announcements of each licensor. Totals are upfront plus all development, regulatory and sales milestones as announced;
+they are maximums, not forecasts.
+
+obesity,
+PD-1/VEGF,
+ADCs
+
+The buyers want three kinds of drug, and China has many of each. Obesity: AstraZeneca’s platform
+from CSPC, Novo Nordisk’s oral GLP-1/GIP pill from Hengrui and Pfizer’s licence from Sciwind for
+up to $495 million (Andra Markets 2026-299). PD-1/VEGF bispecific antibodies, the class Akeso
+pioneered, now licensed by AbbVie from RemeGen, after Summit from Akeso and Pfizer from 3SBio.
+And antibody-drug conjugates, where Bristol Myers paid SystImmune a second $250 million
+milestone in November. The common thread is speed: Chinese companies move from molecule to first
+human trial faster and cheaper, and Western buyers use that to refill pipelines before their patents lapse.
+Some buy the company outright: Gilead paid $2.175 billion in March for Ouro Medicines, a US
+company built on T-cell engagers licensed from China, in which Keymed held about 15%.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S BIOTECH IN 2026
+
+5.5% upfront
+
+2 OF 6
+
+2.0 Why the Licensors’ Shares Fell
+CSPC −10.2%
+on the deal day
+
+Sell the news, discount the milestones
+
+The deals were good news on the day and bad news after it. Innovent rose 11.4% on the Pfizer deal and
+Hansoh 8.3% on Roche’s, but CSPC fell 10.2% on the day of the biggest one, and most licensors ended
+the year lower than they began it: Hengrui’s Hong Kong shares 43.2%, 3SBio 46.8%, RemeGen
+21.0%, Hansoh 10.0% and CSPC 5.9%. Three things weighed. Investors bought in 2025, when the
+Hang Seng biotech index rose about 64.5%, and sold the news. Each deal hands the best rights outside
+China to the buyer, so the licensor keeps a royalty and a list of milestones that the market prices at a
+steep discount. And the home business is slower: Hengrui’s innovative-drug sales rose 17.1% in nine
+months to ¥13.87 billion, below the pace it set at the start of the year, while its generics fell 16.4%
+under volume-based procurement. Out-licensing income made up ¥2.78 billion of Hengrui’s ¥24.41
+billion revenue, and its profit rose 20.4%. The deals pay; they do not make a growth company.
+
+Hengrui H
+−43.2%
+
+Exhibit 3. Share-price change on the first session after each event (%)
+Akeso, HARMONi-3 data, 1 Dec
+Innovent, Pfizer deal, 29 May
+Hengrui, Q3 results, 28 Oct
+Hansoh, Roche deal, 20 Oct
+RemeGen, AbbVie deal, 13 Jan
+Innovent, Lilly deal, 9 Feb
+Hengrui, BMS deal, 12 May
+WuXi AppTec, off list, 10 Nov
+WuXi AppTec, on 1260H list, 9 Jun
+CSPC, AstraZeneca deal, 30 Jan
+Akeso, FDA rejection, 16 Nov
+
++31.0%
++11.4%
++10.8%
++8.3%
+
+trials move
+shares more
+than deals
+
++7.9%
++7.4%
++4.8%
++1.2%
+−3.7%
+−10.2%
+−22.1%
+
+−30.0%
+
+−20.0%
+
+−10.0%
+
+0.0%
+
++10.0%
+
++20.0%
+
++30.0%
+
+Sources: Yahoo Finance daily closes in Hong Kong; first Hong Kong session after each announcement, close to close. Events from HKEX
+filings and, for Akeso, Summit Therapeutics’ filings with the SEC (15 November and 30 November).
+
+3.0 BeOne and Innovent: Selling the Drugs
+Brukinsa
+$1.4bn a quarter
+
+The winners own sales
+
+The Chinese biotechs that rose this year are those that sell their own drugs abroad or at home. BeOne,
+the former BeiGene, now domiciled in Switzerland, reported third-quarter revenue of $1.89 billion, up
+34%, with Brukinsa at $1.4 billion and its US sales at $1.0 billion, and a GAAP profit of $385 million;
+it raised its 2026 revenue guide to $6.9–7.0 billion and its GAAP operating income to $1.2–1.3 billion.
+Its Nasdaq shares closed at $452.14, up 48.8% this year and 0.1% below their December record.
+Innovent’s product revenue rose more than 40% in the third quarter to above ¥4.7 billion; it sold two
+licences to Lilly and Pfizer for $1.0 billion upfront together, agreed on 21 December to buy Puhe
+Biopharma for ¥1.5 billion in cash, and targets ¥35–40 billion of revenue by 2030. Its shares are up
+8.3%, but 24.8% below their August high. Both show what the market rewards: revenue it can see, not
+milestones it has to imagine.
+Exhibit B. Results and guidance
+
+Company
+
+Latest period
+
+Revenue
+
+Change
+
+Profit Note
+
+BeOne
+
+Q3 2026
+
+$1,890m
+
++34%
+
+$385m GAAP guide $6.9–7.0bn
+
+Hengrui
+
+9M 2026
+
+¥24.41bn
+
++5.3%
+
+¥6.92bn Q3 profit +88.9%
+
+Innovent
+
+Q3 2026
+
+>¥4.7bn
+
+>+40%
+
+n/a product revenue only
+
+WuXi AppTec
+
+9M 2026
+
+¥45.5bn
+
++38.6%
+
+n/a backlog ¥76.7bn
+
+Akeso
+
+—
+
+—
+
+—
+
+— no quarterly report; CRL 15 Nov
+
+Sources: BeOne third-quarter release (HKEX, 5 November); Hengrui third-quarter report (HKEX, October); Innovent business update
+(HKEX); WuXi AppTec as read in Andra Markets 2026-435. Profit is attributable net profit.
+
+3.5 Hengrui: The Bellwether Changes Its Mix
+licence cash
+¥4.34bn
+
+Generics shrink, licences grow
+
+Hengrui, the largest Chinese drugmaker by market value, shows the change in one set of accounts. In
+the third quarter its revenue rose 20.6% to ¥8.95 billion and its profit 88.9% to ¥2.46 billion, lifted by
+licence income, and its Hong Kong shares rose 10.8% on the day. Over nine months, sales of
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S BIOTECH IN 2026
+
+3 OF 6
+
+Innovent:
+¥35–40bn
+by 2030
+
+innovative drugs rose 17.1% to ¥13.87 billion, generics fell 16.4% to ¥7.61 billion and out-licensing
+revenue rose 31.1% to ¥2.78 billion; the cash it received from licences was ¥4.34 billion. The licence
+money is real, but lumpy: it depends on when buyers pay upfronts and when milestones fall, and the
+market will not pay the multiple of a growing drug business for it.
+
+Q3 profit
++88.9%
+
+Exhibit 4. Hengrui: revenue by source in the first nine months of 2026, change on a year earlier (%)
++31.1%
+
+Out-licensing revenue
++17.1%
+
+Innovative drugs
++5.3%
+
+Total revenue
+Generic drugs
+
+generics
+−16.4%
+
+−16.4%
+
+−20.0%
+−10.0%
+0.0%
++10.0%
++20.0%
++30.0%
+Source: Jiangsu Hengrui Pharmaceuticals, third-quarter 2026 report (HKEX English version, October 2026). Nine-month revenue:
+innovative drugs ¥13.87bn, generics ¥7.61bn, out-licensing ¥2.78bn; total ¥24.41bn.
+
+4.0 Akeso: One Drug, Two Verdicts
+no OS,
+no approval
+
+FDA no, then a win in squamous lung
+
+Akeso carried the sector’s biggest hope, ivonescimab, a PD-1/VEGF bispecific antibody licensed
+outside China to Summit Therapeutics. On 15 November the FDA issued a complete response letter to
+Summit’s application in EGFR-mutant lung cancer after targeted therapy: it found that a progressionfree survival benefit without a statistically significant overall-survival benefit does not support
+approval, Summit’s filing states. Akeso fell 22.1% on the next session and Summit 16.5%. Two weeks
+later the HARMONi-3 trial in first-line squamous lung cancer, run by Summit worldwide, showed a
+hazard ratio of 0.70 for progression and four more months than Merck’s Keytruda, and Akeso rose
+31.0% on 1 December. It closed at HK$77.35 on Tuesday, down 31.6% this year and 48.8% below its
+April high, a market value of about $9.3 billion. The lesson for the sector is that Chinese data alone
+will not carry an American approval; overall survival in global trials will.
+
+5.0 WuXi and the Biosecure Act
+on list 8 Jun,
+off 10 Nov
+
+The threat that faded
+
+The year’s best Chinese health-care shares were the contract makers that Washington had tried to cut
+off. The Biosecure Act became law in the defence bill signed on 18 December 2025; unlike its 2024
+draft, it names no company, and leaves the list of ‘biotechnology companies of concern’ to the Office
+of Management and Budget, drawing on the Pentagon’s 1260H list of Chinese military companies.
+WuXi AppTec was added to that list on 8 June and fell 3.7%; a court blocked the listing in August, the
+Pentagon removed it on 10 November and the two sides dismissed the case on 13 November (Andra
+Markets 2026-435). The OMB list was due on 18 December; we have found no publication as of 30
+December, and rules run to about 2028 with five years of grandfathering for existing contracts. WuXi
+AppTec’s nine-month revenue rose 38.6% to ¥45.5 billion with a ¥76.7 billion backlog, and its Hong
+Kong shares have more than doubled, to HK$202.00. WuXi Biologics is up 63.5%. Western buyers
+kept their Chinese suppliers because there were none cheaper, and the law gave them years to decide.
+Exhibit C. The Biosecure Act and WuXi in 2026
+
+Date
+
+Event
+
+What it means
+
+18 Dec 2025
+
+Biosecure Act signed in the defence bill
+
+no company named in the text
+
+8 Jun 2026
+
+WuXi AppTec added to the 1260H list
+
+shares −3.7% next session
+
+7 Aug
+
+court blocks the listing
+
+injunction pending the case
+
+10 Nov
+
+Pentagon removes WuXi AppTec
+
+case dismissed jointly on 13 Nov
+
+18 Dec
+
+OMB list of companies due
+
+not found published by 30 Dec
+
+to ≈ 2028
+
+rules for federal contracts
+
+five-year grandfathering
+
+Sources: WuXi AppTec announcements (HKEX, 17 November); Andra Markets 2026-434 and 2026-435; National Defense Authorization
+Act for fiscal 2026, section 851. The absence of the OMB list rests on our searches of public sources.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+HR 0.70,
++4.0 months
+
+CHINA’S BIOTECH IN 2026
+
+4 OF 6
+
++104.0%
+
+6.0 The Market: An ETF That Lagged Its Own Stars
+
+Up 3.3%, peak in
+January
+
+peak 14 Jan
+HK$16.99
+
+The ChinaAMC Hang Seng biotech ETF, which we use for the Hang Seng Hong Kong-listed Biotech
+Index, closed at HK$14.83 on Tuesday, up 3.3% this year, after peaking at HK$16.99 on 14 January
+and falling to HK$11.95 in June. It has beaten the Hang Seng, down 12.2%, by 17.7%, but trailed
+American biotech: XBI is up 26.9% and IBB 30.6%, lifted by about $170 billion of takeovers (Andra
+Markets 2026-260). Since our report of 24 December on the contract makers (2026-435) the ETF has
+lost 1.5%, Akeso 5.3%, Hengrui 4.1% and 3SBio 5.8%, while WuXi AppTec gained 1.8%. Chinese
+biotechs also floated spin-offs in New York, among them Kailera, in which Hengrui holds about a fifth,
+and Braveheart Bio. New shares are the quiet drag: each listing asks the same pool of money to fund
+another pipeline.
+
+XBI +26.9%
+
+Exhibit 5. Change in share price in 2026 to 29 December: Chinese biotechs, contract makers, US biotech and the
+indices (%)
+WuXi AppTec (HK)
+WuXi Biologics
+BeOne (HK)
+Zai Lab (HK)
+iShares US biotech (IBB)
+SPDR US biotech (XBI)
+Kelun-Biotech
+Innovent
+HK biotech ETF (3069)
+CSPC
+Hansoh
+Hang Seng
+RemeGen
+Akeso
+Hengrui (HK)
+3SBio
+
+contract makers
+and BeOne lead
+
++104.0%
++63.5%
++51.5%
++39.5%
++30.6%
++26.9%
++9.2%
++8.3%
++3.3%
+−5.9%
+−10.0%
+−12.2%
+−21.0%
+−31.6%
+−43.2%
+−46.8%
+
+−50.0%
+
+−25.0%
+
+0.0%
+
++25.0%
+
++50.0%
+
++75.0%
+
++100.0%
+
++125.0%
+
+Sources: Yahoo Finance daily closes, 31 December 2025 and 29 December 2026; Hong Kong lines in Hong Kong dollars, XBI and IBB in
+dollars. Andra Markets arithmetic.
+
+7.0 Valuation
+BeOne
+7.4x sales
+
+Sales are priced, milestones are not
+
+At $51.6 billion BeOne is worth 7.4 times its 2026 revenue guide and about 28 times its nine-month
+adjusted profit annualized, a price for a company that grows a third a year. Hengrui, at ¥285 billion or
+$42.8 billion in Shanghai, trades at 31 times nine-month profit annualized, and its Hong Kong shares,
+listed in May 2025, are 24.5% cheaper than its A shares; they ended the year near their low. Innovent is
+worth $18.4 billion, about 6.5 times its third-quarter product revenue annualized, and Akeso $9.3
+billion. If the market paid even a quarter of the headline values of this year’s deals, the licensors would
+be worth far more than they are. Investors count the upfront cash and little else, and they have been
+right to: of the $83 billion headline, $4.6 billion has been paid.
+Exhibit D. Valuation at the close of 29 December 2026
+
+Price
+
+2026
+
+From high
+
+Market
+value
+
+Measure
+
+$452.14
+
++48.8%
+
+−0.1%
+
+$51.6bn
+
+7.4x 2026 sales
+
+Hengrui (Shanghai /
+HK)
+
+¥43.00 /
+HK$40.56
+
+−27.8% /
+−43.2%
+
+−33.4% /
+−48.7%
+
+$42.8bn
+
+31x 9M profit ann.
+
+Innovent
+
+HK$82.55
+
++8.3%
+
+−24.8%
+
+$18.4bn
+
+licences $1.0bn
+upfront
+
+Akeso
+
+HK$77.35
+
+−31.6%
+
+−48.8%
+
+$9.3bn
+
+one drug, two
+verdicts
+
+WuXi AppTec (HK)
+
+HK$202.00
+
++104.0%
+
+−7.6%
+
+n/a
+
+backlog ¥76.7bn
+
+WuXi Biologics
+
+HK$51.40
+
++63.5%
+
+−11.2%
+
+n/a
+
+—
+
+Company
+BeOne (Nasdaq)
+
+Sources: Yahoo Finance closes; share counts from HKEX monthly returns for November (BeOne 1,484.9m, 13 per ADS; Innovent
+1,748.2m; Akeso 941.1m) and Hengrui’s third-quarter report (6,637.2m). Market values at ¥6.672 and HK$7.838 per dollar. Andra
+Markets arithmetic, not consensus.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S BIOTECH IN 2026
+
+5 OF 6
+
+Hengrui H
+24.5% below A
+
+8.0 What Is New, What to Watch, and Our Reading
+
+Own the sellers of drugs
+
+Exhibit E. What is new since our earlier reports, and the calendar
+
+Subject
+
+What we reported
+
+New since / next
+
+US biotech
+
+XBI +27.9% to 14 Dec (2026-260)
+
++26.9% to 29 Dec
+
+WuXi AppTec
+
+off 1260H list; HK$198.40 (2026-435)
+
+HK$202.00, +104.0% for the year
+
+Biosecure list
+
+due 18 Dec (2026-434, 2026-435)
+
+not published as of 30 Dec
+
+Akeso
+
+—
+
+CRL 15 Nov; HARMONi-3 win 30 Nov
+
+Hengrui (HK)
+
+—
+
+year low HK$40.10 on 28 Dec
+
+Trade truce
+
+expires 10 Jan (2026-290)
+
+extended to 10 Jul 2027 on 23 Dec
+
+Jan 2027
+
+J.P. Morgan health-care conference
+
+the usual window for new licences
+
+Q1 2027
+
+OMB list of companies of concern
+
+WuXi’s exposure
+
+Mar 2027
+
+BeOne, Hengrui, Innovent full-year results
+
+2027 guides
+
+10 Jul 2027
+
+US–China trade truce ends
+
+tariffs, and Washington’s mood
+
+Sources: Andra Markets 2026-260, 2026-290, 2026-434 and 2026-435; company filings; Reuters on the truce (23 December). The OMB
+date is our estimate; the statute set 18 December 2026.
+
+prefer BeOne,
+Innovent,
+WuXi
+J.P. Morgan
+week first
+
+China’s biotech had its best year as a supplier of drugs and an ordinary one as an investment. We prefer
+the companies that sell medicines and the contract makers that supply the West’s pipelines: BeOne,
+Innovent and WuXi AppTec. We would not buy licensors for their headline deal values; buy them
+when the upfront cash is a large share of their market value. The risks are a wide OMB list that names
+WuXi after all, more FDA letters that reject Chinese-only data, and a trade truce that breaks in July.
+The first test comes in the second week of January, when the J.P. Morgan health-care conference in San
+Francisco usually brings a wave of licences; a year ago it brought RemeGen’s deal with AbbVie. If
+buyers pay more upfront, the gap between headline values and share prices should narrow; if they pay
+less, or Washington’s list reaches the contract makers, this year’s winners become next year’s sources
+of funds.
+
+reading: china sells its molecules at record prices, but the market pays
+for sales, not milestones. prefer beone, innovent and the contract
+makers to the licensors
+Methodology and Source Notes
+Method. This report is based on the HKEX announcements of CSPC, Hengrui, Hansoh, Innovent, RemeGen, Sino Biopharm and
+Simcere for the deal terms; BeOne’s, Hengrui’s and Innovent’s results filings (HKEX); Summit Therapeutics’ filings with the SEC of
+15 and 30 November for ivonescimab; and Andra Markets 2026-435 for WuXi. Prices are Yahoo Finance closes to 29 December; the
+ChinaAMC ETF 3069 stands in for the Hang Seng Hong Kong-listed Biotech Index, which we could not download. Multiples are
+Andra Markets arithmetic, not consensus. Secondary: the industry deal totals (PharmCube, via the Chinese press), the index’s 2025
+return, the SystImmune milestone, Gilead’s purchase of Ouro, Kailera’s holding and the absence of an OMB list, which rests on
+searches of public sources rather than a statement. Data as of 30 December 2026. Handwritten notes and highlights are informal
+commentary by the desk. This note is analysis, not investment advice.
+Principal sources. HKEX; CSPC; Jiangsu Hengrui; Hansoh; Innovent; RemeGen; Sino Biopharm; Simcere; BeOne; Akeso; Summit
+Therapeutics (SEC EDGAR); WuXi AppTec; Yahoo Finance; PharmCube; Andra Markets 2026-260, 2026-299, 2026-434 and 2026435.
+
+Disclaimer
+This document is produced by Andra Markets Global Markets Research for informational and educational purposes only. It is not
+investment, legal, accounting or tax advice, and it is not an offer, solicitation or recommendation to buy, sell or hold any security or
+financial instrument. Figures are drawn from public sources believed to be reliable but are not independently verified. Views are those
+of the desk at publication and may change without notice. Past performance is not indicative of future results. Andra Markets accepts
+no liability for any loss arising from the use of this material.
+
+ANDRA MARKETS · GLOBAL MARKETS RESEARCH
+
+CHINA’S BIOTECH IN 2026
+
+6 OF 6
+
+risk: a
+wide OMB list
