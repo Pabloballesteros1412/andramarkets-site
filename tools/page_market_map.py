@@ -7,7 +7,8 @@ commodity prices from the dashboards, the listed owners' last close from the com
 volcanoes of Now (tools/events_data.py) and the heat seen from space (tools/orbit_data.py). Without them the page still opens: a strait then says "Data pending" and a price is left out.
 
 The figures go out as scripts beside the page (the site publishes no data files): data.js comes with it, and lines.js, net.js, ships.js,
-world.js and heat.js when they are first needed. assets/market-map.js draws them with MapLibre, the maps' own copy (assets/hf/vendor/).
+world.js and heat.js when they are first needed, and cams.js and camw.js (the cameras: tools/cams_data.py keeps where they are,
+and each picture or stream is asked of its own source by the reader's browser) when Cameras is first opened. assets/market-map.js draws them with MapLibre, the maps' own copy (assets/hf/vendor/).
 """
 import datetime as dt
 import hashlib
@@ -82,6 +83,15 @@ def owners(site):
     return out
 
 
+def cameras(site):
+    """Where the cameras are, by source; Windy's, many more, apart. Without the cache, the streams placed by hand, unchecked."""
+    src = (hf.cache(site, "cams.json") or {}).get("src") or {}
+    rows = {k: v["cams"] for k, v in src.items() if v.get("cams")}
+    if "yt" not in rows:
+        rows["yt"] = [[c["p"][0], c["p"][1], c["n"], c["id"], c["k"], c["by"]] for c in read(site, "cams.json")["yt"]]
+    return {k: v for k, v in rows.items() if k != "windy"}, rows.get("windy")
+
+
 def script(site, name, var, data):
     raw = (f"window.{var}=" + json.dumps(data, separators=(",", ":"), ensure_ascii=False) + ";\n").encode("utf-8")
     folder = site.OUT / SLUG
@@ -114,6 +124,10 @@ def pages(site):
     heat = fresh((hf.cache(site, "orbit.json") or {}).get("thermal"))
     if heat:
         late["heat"] = script(site, "heat.js", "MMHEAT", [[p[0], p[1], round(p[2])] for p in heat["points"]])
+    cams, windy = cameras(site)
+    late["cams"] = script(site, "cams.js", "MMCAMS", cams)
+    if windy:
+        late["camw"] = script(site, "camw.js", "MMCAMW", windy)
     now = hf.cache(site, "events.json") or {}
     events = [{k: v for k, v in e.items() if k not in ("id", "r")} for part in ("quakes", "storms") if fresh(now.get(part)) for e in now[part]["events"]]
     back = read(site, "wayback.json")
@@ -122,10 +136,10 @@ def pages(site):
         "rep": {k: [index[k]["title"], f'{(d := dt.date.fromisoformat(index[k]["date"])).day} {d:%b %Y}'] for k in REPORTS if k in index},
         "places": read(site, "places.json"), "sea": read(site, "sea.json"), "cnt": counts, "late": late,
         "ev": events, "iso": ct["names"], "ct": {k: [c["n"], c.get("t")] for k, c in ct["countries"].items()}, "co": owners(site),
-        "wb": back["releases"], "tm": back["then"],
+        "wb": back["releases"], "tm": back["then"], "cam": {**{k: len(v) for k, v in cams.items()}, **({"windy": len(windy)} if windy else {})},
         "img": {k: f"../assets/map-{k}.{x}?v={site.ver(f'map-{k}.{x}')}" for k, x in (("world", "jpg"), ("lanes", "webp"))}})
     buttons = "".join(f'<button type="button" data-d="{k}" aria-expanded="false"><span>{t}</span>{CHEVRON if k != "n" else NOW}</button>'
-                      for k, t in (("n", "Now"), ("p", "Portfolio"), ("m", "Market"), ("l", "Layers"), ("s", "Sea"), ("e", "Explore")))
+                      for k, t in (("n", "Now"), ("p", "Portfolio"), ("m", "Market"), ("l", "Layers"), ("s", "Sea"), ("e", "Explore"), ("c", "Cameras")))
     body = f"""<main id="main" class="mm" data-league-api="{html.escape(site.SUPABASE_URL)}" data-league-key="{html.escape(site.SUPABASE_KEY)}">
 <div class="map" id="mm-map"></div>
 <p class="no">This map needs WebGL, which this browser has switched off.</p>
