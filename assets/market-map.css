@@ -84,3 +84,5 @@ html,body{height:100%}body{overflow:hidden;background:#05080c}body>.space{displa
 html.in-pane .mm .cd.big>.x{right:62px}html.in-pane .mm .cd.big>.cx{right:100px}html.in-pane .mm .cd.big>.ty .lv{margin-right:128px}html.in-pane .mm .cd.big>h2{right:240px}
 /* between the phone and a wide window (a pane of Split screen) the bar reaches the card: the card goes under it */
 @media(min-width:761px) and (max-width:1340px){.mm .cd:not(.big){top:124px;max-height:calc(100svh - 186px)}}
+/* in a pane, the rule that sizes the sections' own .ch (assets/gear.css) must not reach these chips */
+html.in-pane .mm .ch{height:auto}
