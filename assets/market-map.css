@@ -74,3 +74,13 @@ html,body{height:100%}body{overflow:hidden;background:#05080c}body>.space{displa
 .mm .cam{position:relative;margin:14px -20px 0;aspect-ratio:16/9;background:#000;overflow:hidden}.mm .cam iframe,.mm .cam img,.mm .cam video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.mm .cam .s{position:absolute;inset:0;margin:0;display:grid;place-items:center;text-align:center;padding:0 24px}.mm .cam .s[hidden]{display:none}
 .mm .cd .cr{display:flex;justify-content:space-between;gap:14px;margin-top:10px}.mm .cd .cr a{flex:none;color:var(--ink2);text-underline-offset:3px}.mm .cd .cr a:hover{color:var(--ink)}
 .mm .lv{display:inline-flex;align-items:center;gap:6px;margin:0 38px 0 auto;font-size:.75rem;color:var(--ink)}.mm .lv:before{content:"";width:7px;height:7px;border-radius:50%;background:#e58cff}
+/* Enlarge (owner, 2 Jan 2027): a camera takes the whole map of its window, or of its pane, under one line with its name */
+.mm .cd .cx{position:absolute;right:48px;top:10px;width:36px;height:36px;display:grid;place-items:center;border-radius:9px;color:var(--ink2)}.mm .cd .cx:hover{background:rgba(255,255,255,.1);color:var(--ink)}.mm .cd .cx svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.mm .cd .cx .b,.mm .cd .cx[aria-pressed=true] .a{display:none}.mm .cd .cx[aria-pressed=true] .b{display:inline}.mm .cd .cx~.ty .lv{margin-right:76px}
+.mm .cd.big{left:0;right:0;top:var(--nav-h,64px);bottom:0;width:auto;max-height:none;z-index:9;border-radius:0;padding:0;background:#000;overflow:hidden;transform:none;transition:none}
+.mm .cd.big>*{display:none}.mm .cd.big>.x,.mm .cd.big>.cx{display:grid;top:6px}
+.mm .cd.big>.ty{display:flex;position:absolute;left:20px;right:10px;top:0;height:48px}.mm .cd.big>.ty>span:not(.lv){display:none}
+.mm .cd.big>h2{display:block;position:absolute;left:52px;right:190px;top:0;margin:0;font-size:1rem;line-height:48px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mm .cd.big>.cam{display:block;position:absolute;inset:48px 0 0;margin:0;aspect-ratio:auto}.mm .cd.big>.cam img,.mm .cd.big>.cam video{object-fit:contain}
+html.in-pane .mm .cd.big>.x{right:62px}html.in-pane .mm .cd.big>.cx{right:100px}html.in-pane .mm .cd.big>.ty .lv{margin-right:128px}html.in-pane .mm .cd.big>h2{right:240px}
+/* between the phone and a wide window (a pane of Split screen) the bar reaches the card: the card goes under it */
+@media(min-width:761px) and (max-width:1340px){.mm .cd:not(.big){top:124px;max-height:calc(100svh - 186px)}}
